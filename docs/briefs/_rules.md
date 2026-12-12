@@ -29,5 +29,5 @@ Fields
 - Keep name, color, scene and summary clean: no research notes or hedges like "(episode not specified)" or "possibly". Put doubts in the notes file.
 
 Never invent anything: no brand, product name, price, date, episode or URL you didn't see. If unsure, leave it out or null.
-Don't try to get around any site's bot protection, paywall, 403 or 429. If a site blocks you, move on and note it.
+Don't try to get around any site's bot protection, paywall, 403 or 429. If a site blocks you, move on and note it. A block applies to every tool you have: don't open the same site through a second fetch tool, a different User-Agent or a cached copy after it has refused you.
 No personal-life content: no relationships, family, health or home life, and nothing from private moments (paparazzi shots of the person at home, with family or with a partner). Public appearances only: premieres, red carpets, award shows, press tours, talk shows, fashion shows, brand events, and street style while working (on the way to a show taping or an event).

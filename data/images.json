@@ -1131,6 +1131,30 @@
       "label": "Christian Louboutin Miss Z 100",
       "file": "data/appearances/tessa-thompson.json",
       "tried": "2026-12-12"
+    },
+    "https://www.chanel.com/us/fine-jewelry/p/J65375/lion-solaire-de-chanel-ring/": {
+      "reason": "page title doesn't name the product: \"18K Gold rings - Fine Jewelry | CHANEL\"",
+      "label": "Chanel Lion Solaire de Chanel Ring",
+      "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-12"
+    },
+    "https://khaite.com/products/hilda-dress-in-black": {
+      "reason": "page HTTP 429",
+      "label": "Khaite Hilda Dress",
+      "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.proenzaschouler.com/products/rocio-cardigan-in-cashmere-teal": {
+      "reason": "page HTTP 429",
+      "label": "Proenza Schouler Rocio Cardigan in Cashmere",
+      "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.proenzaschouler.com/products/fontana-jean-in-black-rigid-denim-black": {
+      "reason": "page HTTP 429",
+      "label": "Proenza Schouler Fontana Jean in Black Rigid Denim",
+      "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-12"
     }
   }
 }

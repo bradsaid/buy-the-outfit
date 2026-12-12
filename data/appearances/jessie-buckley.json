@@ -1,0 +1,140 @@
+{
+  "celeb": "jessie-buckley",
+  "appearances": [
+    {
+      "date": "2026-03-03",
+      "event": "The Bride! New York premiere",
+      "place": "Rose Theater, Jazz at Lincoln Center, New York",
+      "kind": "premiere",
+      "summary": "Chanel Métiers d'Art 2026 black turtleneck and tiered cheetah-print ballgown skirt, with black Gianvito Rossi sandals and Chanel's Lion Solaire ring",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Chanel",
+          "name": "Fitted turtleneck",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/jessie-buckley-black-top-blue-skirt-the-bride-new-york-premiere",
+          "source_note": "W Magazine, identified as Chanel Métiers d'Art 2026 by Matthieu Blazy, worn by Anok Yai on the runway; stylist Danielle Goldberg, Mar 2026"
+        },
+        {
+          "category": "skirt",
+          "brand": "Chanel",
+          "name": "Tiered ballgown skirt",
+          "color": "Blue-to-green ombré cheetah print",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/jessie-buckley-black-top-blue-skirt-the-bride-new-york-premiere",
+          "source_note": "W Magazine, identified as Chanel Métiers d'Art 2026, Mar 2026; RTÉ describes the teal and black cheetah print edged with white feathers"
+        },
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Ribbon Stiletto Sandals",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+          "source_note": "HELLO! Fashion (Tania Leslau), identified, Mar 2026"
+        },
+        {
+          "category": "ring",
+          "brand": "Chanel",
+          "name": "Lion Solaire de Chanel Ring",
+          "color": "White gold",
+          "price": null,
+          "product_url": "https://www.chanel.com/us/fine-jewelry/p/J65375/lion-solaire-de-chanel-ring/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+          "source_note": "HELLO! Fashion (Tania Leslau), identified, Mar 2026"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Khaite x Oliver Peoples",
+          "name": "1961C",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+          "source_note": "HELLO! Fashion (Tania Leslau), identified, Mar 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-09",
+      "event": "AFI Awards luncheon 2026",
+      "place": "Four Seasons Hotel Los Angeles at Beverly Hills",
+      "kind": "award show",
+      "summary": "Khaite leather Hilda dress with Khaite Jett d'Orsay pumps",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Khaite",
+          "name": "Hilda Dress",
+          "color": "Black",
+          "price": "$7,800 (Dec 2026)",
+          "product_url": "https://khaite.com/products/hilda-dress-in-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+          "source_note": "HELLO! Fashion (Tania Leslau), identified as Khaite's leather Hilda Dress, Mar 2026; W Magazine also credits a leather Khaite dress"
+        },
+        {
+          "category": "shoes",
+          "brand": "Khaite",
+          "name": "Jett D'Orsay Pump",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+          "source_note": "HELLO! Fashion (Tania Leslau), identified, Mar 2026"
+        }
+      ]
+    },
+    {
+      "date": "2025-12",
+      "event": "Hamnet photography exhibition, Even as a Shadow, Even as a Dream",
+      "place": "Tristan Hoare Gallery, Fitzroy Square, London",
+      "kind": "event",
+      "summary": "Proenza Schouler teal cashmere Rocio cardigan with black Fontana barrel-leg jeans",
+      "items": [
+        {
+          "category": "cardigan",
+          "brand": "Proenza Schouler",
+          "name": "Rocio Cardigan in Cashmere",
+          "color": "Teal",
+          "price": "$1,690 (Dec 2026)",
+          "product_url": "https://www.proenzaschouler.com/products/rocio-cardigan-in-cashmere-teal",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/fashion/fashion-news/jessie-buckley-barrel-leg-jeans-teal-cardigan/",
+          "source_note": "Woman & Home (Charlie Elizabeth Culverhouse), identified and linked in the article text, Mar 2026"
+        },
+        {
+          "category": "jeans",
+          "brand": "Proenza Schouler",
+          "name": "Fontana Jean in Black Rigid Denim",
+          "color": "Black",
+          "price": "$295 (Dec 2026)",
+          "product_url": "https://www.proenzaschouler.com/products/fontana-jean-in-black-rigid-denim-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/fashion/fashion-news/jessie-buckley-barrel-leg-jeans-teal-cardigan/",
+          "source_note": "Woman & Home (Charlie Elizabeth Culverhouse), identified and linked in the article text, Mar 2026"
+        }
+      ]
+    }
+  ]
+}
