@@ -1,0 +1,177 @@
+{
+  "slug": "florence-pugh",
+  "name": "Florence Pugh",
+  "bio": "English actress Florence Pugh made her screen debut in The Falling (2014) and won a British Independent Film Award for the period drama Lady Macbeth (2016), then broke through internationally in 2019 with Fighting with My Family, Midsommar and Little Women, the last of which earned her Oscar and BAFTA nominations for playing Amy March. She went on to play Yelena Belova in Marvel's Black Widow, Hawkeye, Thunderbolts* and Spider-Man: Brand New Day, Jean Tatlock in Oppenheimer, and Princess Irulan in Dune: Part Two and Dune: Part Three. Her later leading roles include the romantic drama We Live in Time (2024) and Netflix's limited series East of Eden (2026), and her honours include three Critics' Choice Awards.",
+  "bio_source": "https://en.wikipedia.org/wiki/Florence_Pugh",
+  "department": "women",
+  "credits": [
+    {
+      "title": "East of Eden",
+      "year": "2026",
+      "type": "series",
+      "role": "Catherine \"Cathy\" Ames",
+      "network": "Netflix"
+    },
+    {
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "type": "film",
+      "role": "Princess Irulan",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "year": "2026",
+      "type": "film",
+      "role": "Yelena Belova / Black Widow",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Thunderbolts*",
+      "year": "2025",
+      "type": "film",
+      "role": "Yelena Belova / Black Widow",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "We Live in Time",
+      "year": "2024",
+      "type": "film",
+      "role": "Almut Brühl",
+      "network": "A24 / StudioCanal"
+    },
+    {
+      "title": "Dune: Part Two",
+      "year": "2024",
+      "type": "film",
+      "role": "Princess Irulan",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Oppenheimer",
+      "year": "2023",
+      "type": "film",
+      "role": "Jean Tatlock",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "A Good Person",
+      "year": "2023",
+      "type": "film",
+      "role": "Allison",
+      "network": "Metro-Goldwyn-Mayer Pictures (United Artists Releasing)"
+    },
+    {
+      "title": "The Wonder",
+      "year": "2022",
+      "type": "film",
+      "role": "Elizabeth \"Lib\" Wright",
+      "network": "Netflix"
+    },
+    {
+      "title": "Don't Worry Darling",
+      "year": "2022",
+      "type": "film",
+      "role": "Alice Warren-Chambers",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Hawkeye",
+      "year": "2021",
+      "type": "series",
+      "role": "Yelena Belova / Black Widow",
+      "network": "Disney+"
+    },
+    {
+      "title": "Black Widow",
+      "year": "2021",
+      "type": "film",
+      "role": "Yelena Belova / Black Widow",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Little Women",
+      "year": "2019",
+      "type": "film",
+      "role": "Amy March",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Midsommar",
+      "year": "2019",
+      "type": "film",
+      "role": "Dani Ardor",
+      "network": "A24"
+    },
+    {
+      "title": "Fighting with My Family",
+      "year": "2019",
+      "type": "film",
+      "role": "Saraya \"Paige\" Knight",
+      "network": "Metro-Goldwyn-Mayer Pictures / Lionsgate"
+    },
+    {
+      "title": "The Little Drummer Girl",
+      "year": "2018",
+      "type": "series",
+      "role": "Charmian \"Charlie\" Ross",
+      "network": "BBC One"
+    },
+    {
+      "title": "Malevolent",
+      "year": "2018",
+      "type": "film",
+      "role": "Angela Sayers",
+      "network": "Netflix"
+    },
+    {
+      "title": "Outlaw King",
+      "year": "2018",
+      "type": "film",
+      "role": "Elizabeth de Burgh",
+      "network": "Netflix"
+    },
+    {
+      "title": "King Lear",
+      "year": "2018",
+      "type": "film",
+      "role": "Cordelia",
+      "network": "BBC Two"
+    },
+    {
+      "title": "The Commuter",
+      "year": "2018",
+      "type": "film",
+      "role": "Gwen",
+      "network": "Lionsgate / StudioCanal"
+    },
+    {
+      "title": "Lady Macbeth",
+      "year": "2016",
+      "type": "film",
+      "role": "Katherine Lester",
+      "network": "Altitude Film Distribution"
+    },
+    {
+      "title": "Marcella",
+      "year": "2016",
+      "type": "series",
+      "role": "Cara Thomas",
+      "network": "ITV"
+    },
+    {
+      "title": "The Falling",
+      "year": "2014",
+      "type": "film",
+      "role": "Abigail \"Abbie\" Mortimer",
+      "network": "Metrodome UK"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Florence_Pugh",
+  "stylists": [
+    {
+      "name": "Rebecca Corbin-Murray",
+      "source": "https://www.wmagazine.com/fashion/florence-pugh-dune-part-3-red-carpet-looks-photos"
+    }
+  ]
+}

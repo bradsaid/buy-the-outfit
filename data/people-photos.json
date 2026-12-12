@@ -279,6 +279,20 @@
       "date": "2019-09-09",
       "restrictions": null,
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg": {
+      "image": "people/florence-pugh-2026-d95f10.jpg",
+      "w": 400,
+      "h": 600,
+      "title": "File:Florence Pugh 2026.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg",
+      "artist": "Marlene Landu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Florence Pugh at the premiere of In The Shadows at the 70th BFI London Film Festival 2026, Vue Cinema Leceister Square, 9h October 2026",
+      "date": "2026-10-09",
+      "restrictions": "personality",
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -300,7 +314,8 @@
     "jessie-buckley": "https://commons.wikimedia.org/wiki/File:Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_(Cropped_&_Centered).jpg",
     "ariana-grande": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg",
     "margot-robbie": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
-    "meryl-streep": "https://commons.wikimedia.org/wiki/File:The_Laundromat_09_(48816216163).jpg"
+    "meryl-streep": "https://commons.wikimedia.org/wiki/File:The_Laundromat_09_(48816216163).jpg",
+    "florence-pugh": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {

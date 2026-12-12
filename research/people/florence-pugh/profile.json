@@ -1,0 +1,662 @@
+{
+  "celebs": [
+    {
+      "slug": "florence-pugh",
+      "name": "Florence Pugh",
+      "department": "women",
+      "bio": "English actress Florence Pugh made her screen debut in The Falling (2014) and won a British Independent Film Award for the period drama Lady Macbeth (2016), then broke through internationally in 2019 with Fighting with My Family, Midsommar and Little Women, the last of which earned her Oscar and BAFTA nominations for playing Amy March. She went on to play Yelena Belova in Marvel's Black Widow, Hawkeye, Thunderbolts* and Spider-Man: Brand New Day, Jean Tatlock in Oppenheimer, and Princess Irulan in Dune: Part Two and Dune: Part Three. Her later leading roles include the romantic drama We Live in Time (2024) and Netflix's limited series East of Eden (2026), and her honours include three Critics' Choice Awards.",
+      "bio_source": "https://en.wikipedia.org/wiki/Florence_Pugh",
+      "credits": [
+        {
+          "title": "East of Eden",
+          "year": "2026",
+          "type": "series",
+          "role": "Catherine \"Cathy\" Ames",
+          "network": "Netflix"
+        },
+        {
+          "title": "Dune: Part Three",
+          "year": "2026",
+          "type": "film",
+          "role": "Princess Irulan",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Spider-Man: Brand New Day",
+          "year": "2026",
+          "type": "film",
+          "role": "Yelena Belova / Black Widow",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Thunderbolts*",
+          "year": "2025",
+          "type": "film",
+          "role": "Yelena Belova / Black Widow",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "We Live in Time",
+          "year": "2024",
+          "type": "film",
+          "role": "Almut Brühl",
+          "network": "A24 / StudioCanal"
+        },
+        {
+          "title": "Dune: Part Two",
+          "year": "2024",
+          "type": "film",
+          "role": "Princess Irulan",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Oppenheimer",
+          "year": "2023",
+          "type": "film",
+          "role": "Jean Tatlock",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "A Good Person",
+          "year": "2023",
+          "type": "film",
+          "role": "Allison",
+          "network": "Metro-Goldwyn-Mayer Pictures (United Artists Releasing)"
+        },
+        {
+          "title": "The Wonder",
+          "year": "2022",
+          "type": "film",
+          "role": "Elizabeth \"Lib\" Wright",
+          "network": "Netflix"
+        },
+        {
+          "title": "Don't Worry Darling",
+          "year": "2022",
+          "type": "film",
+          "role": "Alice Warren-Chambers",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Hawkeye",
+          "year": "2021",
+          "type": "series",
+          "role": "Yelena Belova / Black Widow",
+          "network": "Disney+"
+        },
+        {
+          "title": "Black Widow",
+          "year": "2021",
+          "type": "film",
+          "role": "Yelena Belova / Black Widow",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Little Women",
+          "year": "2019",
+          "type": "film",
+          "role": "Amy March",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Midsommar",
+          "year": "2019",
+          "type": "film",
+          "role": "Dani Ardor",
+          "network": "A24"
+        },
+        {
+          "title": "Fighting with My Family",
+          "year": "2019",
+          "type": "film",
+          "role": "Saraya \"Paige\" Knight",
+          "network": "Metro-Goldwyn-Mayer Pictures / Lionsgate"
+        },
+        {
+          "title": "The Little Drummer Girl",
+          "year": "2018",
+          "type": "series",
+          "role": "Charmian \"Charlie\" Ross",
+          "network": "BBC One"
+        },
+        {
+          "title": "Malevolent",
+          "year": "2018",
+          "type": "film",
+          "role": "Angela Sayers",
+          "network": "Netflix"
+        },
+        {
+          "title": "Outlaw King",
+          "year": "2018",
+          "type": "film",
+          "role": "Elizabeth de Burgh",
+          "network": "Netflix"
+        },
+        {
+          "title": "King Lear",
+          "year": "2018",
+          "type": "film",
+          "role": "Cordelia",
+          "network": "BBC Two"
+        },
+        {
+          "title": "The Commuter",
+          "year": "2018",
+          "type": "film",
+          "role": "Gwen",
+          "network": "Lionsgate / StudioCanal"
+        },
+        {
+          "title": "Lady Macbeth",
+          "year": "2016",
+          "type": "film",
+          "role": "Katherine Lester",
+          "network": "Altitude Film Distribution"
+        },
+        {
+          "title": "Marcella",
+          "year": "2016",
+          "type": "series",
+          "role": "Cara Thomas",
+          "network": "ITV"
+        },
+        {
+          "title": "The Falling",
+          "year": "2014",
+          "type": "film",
+          "role": "Abigail \"Abbie\" Mortimer",
+          "network": "Metrodome UK"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Florence_Pugh",
+      "stylists": [
+        {
+          "name": "Rebecca Corbin-Murray",
+          "source": "https://www.wmagazine.com/fashion/florence-pugh-dune-part-3-red-carpet-looks-photos"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Spider-Man: Brand New Day",
+      "slug": "spider-man-brand-new-day",
+      "type": "film",
+      "years": "2026",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [
+        "Sanja Milkovic Hays"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Thunderbolts*",
+      "slug": "thunderbolts",
+      "type": "film",
+      "years": "2025",
+      "network": "Walt Disney Studios Motion Pictures",
+      "costume_designers": [
+        "Sanja Milkovic Hays"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Thunderbolts*",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "We Live in Time",
+      "slug": "we-live-in-time",
+      "type": "film",
+      "years": "2024",
+      "network": "A24 / StudioCanal",
+      "costume_designers": [
+        "Liza Bracey"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/we_live_in_time/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "A Good Person",
+      "slug": "a-good-person",
+      "type": "film",
+      "years": "2023",
+      "network": "Metro-Goldwyn-Mayer Pictures (United Artists Releasing)",
+      "costume_designers": [
+        "Tere Duncan"
+      ],
+      "costume_source": "https://www.motionpictures.org/2023/03/a-good-person-costume-designer-tere-duncan-on-dressing-florence-pughs-woman-in-crisis/",
+      "coverage": "low",
+      "articles": [
+        "https://www.motionpictures.org/2023/03/a-good-person-costume-designer-tere-duncan-on-dressing-florence-pughs-woman-in-crisis/"
+      ]
+    },
+    {
+      "title": "Hawkeye",
+      "slug": "hawkeye",
+      "type": "series",
+      "years": "2021",
+      "network": "Disney+",
+      "costume_designers": [
+        "Michael Crow"
+      ],
+      "costume_source": "https://comicbook.com/marvel/news/hawkeye-yelena-belova-black-widow-costume",
+      "coverage": "low",
+      "articles": [
+        "https://comicbook.com/marvel/news/hawkeye-yelena-belova-black-widow-costume"
+      ]
+    },
+    {
+      "title": "Black Widow",
+      "slug": "black-widow",
+      "type": "film",
+      "years": "2021",
+      "network": "Walt Disney Studios Motion Pictures",
+      "costume_designers": [
+        "Jany Temime"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/black_widow_2021/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Midsommar",
+      "slug": "midsommar",
+      "type": "film",
+      "years": "2019",
+      "network": "A24",
+      "costume_designers": [
+        "Andrea Flesch"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Midsommar",
+      "coverage": "low",
+      "articles": [
+        "https://a24films.com/notes/2019/10/so-you-think-you-can-dress-like-a-may-queen",
+        "https://www.bustle.com/p/the-meaning-of-the-midsommar-costumes-explained-by-designer-andrea-flesch-18166888"
+      ]
+    },
+    {
+      "title": "Fighting with My Family",
+      "slug": "fighting-with-my-family",
+      "type": "film",
+      "years": "2019",
+      "network": "Metro-Goldwyn-Mayer Pictures / Lionsgate",
+      "costume_designers": [
+        "Matthew Price"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/fighting_with_my_family/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "King Lear",
+      "slug": "king-lear",
+      "type": "film",
+      "years": "2018",
+      "network": "BBC Two",
+      "costume_designers": [
+        "Fotini Dimou"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/king_lear_2018/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Commuter",
+      "slug": "the-commuter",
+      "type": "film",
+      "years": "2018",
+      "network": "Lionsgate / StudioCanal",
+      "costume_designers": [
+        "Jill Taylor"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_commuter/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Marcella",
+      "slug": "marcella",
+      "type": "series",
+      "years": "2016",
+      "network": "ITV",
+      "costume_designers": [],
+      "costume_source": "",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-12-09",
+      "event": "Dune: Part Three UK premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-dune-part-3-red-carpet-looks-photos",
+        "https://hypebeast.com/?post=6832069",
+        "https://www.irishnews.com/entertainment/zendaya-anya-taylor-joy-and-florence-pugh-shine-on-dune-sand-carpet-7VJSL7F7AJKCRM533OJ7WUY6UI/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-12-07",
+      "event": "Avengers: Doomsday UK fan event",
+      "place": "London (Olympia)",
+      "kind": "event",
+      "articles": [
+        "https://www.cinemablend.com/movies/florence-pugh-incredible-lace-avengers-dress-intricate-watching-get-made-crazy",
+        "https://wwd.com/pop-culture/celebrity-news/florence-pugh-iris-van-herpen-avengers-doomsday-london-1239483861/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-12",
+      "event": "SiriusXM interview (Dune: Part Three press tour)",
+      "place": "",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-dune-part-3-red-carpet-looks-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "Jimmy Kimmel Live! (Dune: Part Three press tour)",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-dune-part-3-red-carpet-looks-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "Dune: Part Three world premiere",
+      "place": "Los Angeles (TCL Chinese Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-dune-part-3-red-carpet-looks-photos",
+        "https://www.cinemablend.com/movies/florence-pugh-brought-back-floating-shoulders-dune-3-twist",
+        "https://www.tatlerasia.com/style/fashion/best-looks-at-the-dune-part-three-premiere-zendaya-anya-taylor-joy"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-30",
+      "event": "East of Eden New York premiere",
+      "place": "New York (The Plaza Hotel)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/florence-pugh-east-of-eden-fashion",
+        "https://www.ksl.com/article/51631522/look-of-the-week-florence-pugh-assumes-her-villainous-final-form"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-29",
+      "event": "East of Eden evening event",
+      "place": "New York (San Vicente, West Village)",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pough-east-of-eden-style-lingerie-dressing"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-27",
+      "event": "East of Eden event at the Paley Center for Media",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/florence-pugh-east-of-eden-fashion",
+        "https://www.ksl.com/article/51631522/look-of-the-week-florence-pugh-assumes-her-villainous-final-form",
+        "https://www.wmagazine.com/fashion/florence-pough-east-of-eden-style-lingerie-dressing"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-25",
+      "event": "East of Eden BAFTA screening",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/florence-pugh-east-of-eden-fashion",
+        "https://www.ksl.com/article/51631522/look-of-the-week-florence-pugh-assumes-her-villainous-final-form"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09",
+      "event": "East of Eden press day (Dior jacquard coat)",
+      "place": "London",
+      "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/florence-pugh-60s-hair-ribbon",
+        "https://www.ksl.com/article/51631522/look-of-the-week-florence-pugh-assumes-her-villainous-final-form"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-14",
+      "event": "Emmy Awards 2026",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "articles": [
+        "https://www.cinemablend.com/streaming-news/see-florence-pugh-full-victorian-east-of-eden-netflix-romantic-bow-rodarte-pants",
+        "https://www.wmagazine.com/fashion/florence-pugh-best-red-carpet-moments"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-09",
+      "event": "Shopping day during the Venice Film Festival",
+      "place": "Venice",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-chloe-rodarte-boho-chic-venice-film-festival"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-08",
+      "event": "Arrival at the Hotel Excelsior, Venice Film Festival",
+      "place": "Venice",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-chloe-rodarte-boho-chic-venice-film-festival"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-29",
+      "event": "Spider-Man: Brand New Day UK premiere",
+      "place": "London (Odeon Luxe Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hola.com/us-es/moda/20260730915665/florence-pugh-vestido-escultorico-alta-costura-premier-spider-man-brand-new-day/",
+        "https://www.cinemablend.com/movies/florence-pugh-sports-silver-fringe-structured-shoulders-spider-man-premiere-look"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02",
+      "event": "Dracula opening night",
+      "place": "London (Noël Coward Theatre)",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-black-turtleneck-dress-dracula-opening-nigh-london"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-26",
+      "event": "Coach party celebrating Stuart Vevers's OBE",
+      "place": "London (Two Temple Place)",
+      "kind": "event",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/florence-pugh-pinstripe-bra-coach-stuart-vevers-investiture-1237954856/",
+        "https://wwd.com/fashion-news/fashion-features/stuart-vevers-obe-party-florence-pugh-will-poulter-1237954289/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-04-30",
+      "event": "Thunderbolts* screening hosted by The Cinema Society",
+      "place": "New York (Tribeca)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.thezoereport.com/culture/florence-pugh-leather-loewe-dress-back-cutouts",
+        "https://www.wmagazine.com/fashion/florence-pugh-thunderbolts-new-york-premiere-leather-dress",
+        "https://www.hellomagazine.com/hfm/fashion-trends/829159/florence-pugh-skin-tight-leather-midi-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-04-28",
+      "event": "Thunderbolts* Los Angeles premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-green-dress-thunderbolts-premiere-los-angeles",
+        "https://www.goodmorningamerica.com/style/story/thunderbolts-premiere-red-carpet-121087768"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-04",
+      "event": "Thunderbolts* press day",
+      "place": "Los Angeles",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-black-belt-dress-thunderbolts-los-angeles",
+        "https://cinemablend.com/movies/florence-pugh-take-the-little-black-dress-giving-seatbelts-coolest-way-possible"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-04-24",
+      "event": "Thunderbolts* photocall",
+      "place": "London (Corinthia Hotel)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-black-bra-skirt-leg-slit-thunderbolts-london",
+        "https://wwd.com/fashion-news/fashion-scoops/gallery/florence-pugh-francesco-murano-thunderbolts-london-photo-1237102099/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-04-22",
+      "event": "Thunderbolts* premiere after-party",
+      "place": "London",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-sheer-corset-dress-jacket-ballet-flats-london",
+        "https://www.wmagazine.com/fashion/florence-pugh-black-bra-skirt-leg-slit-thunderbolts-london"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-04-22",
+      "event": "Thunderbolts* European premiere",
+      "place": "London (Cineworld Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-sheer-black-dress-thunderbolts-premiere-london",
+        "https://www.wmagazine.com/fashion/florence-pugh-sheer-corset-dress-jacket-ballet-flats-london"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-12-20",
+      "event": "We Live in Time special screening",
+      "place": "London (Ham Yard Hotel)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.parismatch.be/actualites/people/2024/12/21/florence-pugh-divine-apparition-a-londres-en-labsence-de-son-binome-andrew-garfield-JFXSFPJSDNH4RHRGHFRPQTQHSI/",
+        "https://marieclaire.com/celebrity/florence-pugh-rodarte-lingerie-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-09",
+      "event": "We Live in Time special screening (A24)",
+      "place": "New York (Crosby Street Hotel)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-sheer-black-dress-bra-we-live-in-a-time-screening",
+        "https://www.marieclaire.com/fashion/florence-pugh-bra-underwear-see-through-lbd",
+        "https://www.goodmorningamerica.com/news/story/florence-pugh-sizzles-lace-live-time-premiere-113547715"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-09-06",
+      "event": "We Live in Time premiere, Toronto International Film Festival",
+      "place": "Toronto",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/florence-pugh-sheer-black-dress-bra-we-live-in-a-time-screening",
+        "https://cinemablend.com/movies/florence-pugh-pretty-pink-we-live-in-time-premiere-first-time-wanted-barbiecore-back",
+        "https://deadline.com/gallery/we-live-in-time-tiff-red-carpet-premiere-photos-florence-pugh-andrew-garfield-more"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02",
+      "event": "Dune: Part Two New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://marieclaire.com/fashion/florence-pugh-backless-dress-dune-part-two-new-york-premiere",
+        "https://www.wmagazine.com/fashion/florence-pugh-best-red-carpet-moments"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-18",
+      "event": "BAFTA Film Awards 2024",
+      "place": "London (Royal Festival Hall)",
+      "kind": "award show",
+      "articles": [
+        "https://www.aol.com/florence-pugh-puts-daring-shimmery-160600648.html",
+        "https://malaysia.news.yahoo.com/florence-pugh-put-sci-fi-192917995.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-15",
+      "event": "Dune: Part Two world premiere",
+      "place": "London (Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.rte.ie/entertainment/2024/0216/1432642-futuristic-fashion-dominates-at-dune-2-world-premiere",
+        "https://www.hola.com/us/fashion/20240215545688/stunning-looks-dune-part-2-premiere/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-05",
+      "event": "Dune: Part Two photocall",
+      "place": "Mexico City (Four Seasons Hotel)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.yahoo.com/lifestyle/florence-pughs-sheer-mirrored-set-184503631.html",
+        "https://www.hola.com/moda/tendencias/20240207248863/florence-pugh-vestido-premiere-dune-2-mexico/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-01",
+      "event": "Jimmy Kimmel Live! (Dune: Part Two press tour)",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "articles": [
+        "https://www.bustle.com/style/florence-pugh-bra-top-dune-part-two-press-tour"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
