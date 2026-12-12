@@ -539,6 +539,13 @@
       "h": 460,
       "source": "https://media.jimmychoo.com/image/upload/q_auto:best,f_auto,dpr_2.0,w_230,h_230,c_fit/USPROD_PRODUCT/images/original/AZIA95QUI_AA0009_SIDE_vg248.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.fwrd.com/product-daughter-argyle-slouch-crewneck-in-natural-burgundy/AHTF-WK38/": {
+      "image": "products/and-daughter-argyle-slouch-crewneck-f55b96.jpg",
+      "w": 387,
+      "h": 580,
+      "source": "https://is8.fwrdassets.com/images/p/fw/p/AHTF-WK38_V1.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1062,6 +1069,24 @@
       "reason": "page HTTP 429",
       "label": "Cuyana Mini System Tote (Croco)",
       "file": "data/appearances/emily-blunt.json",
+      "tried": "2026-12-12"
+    },
+    "https://losangelesapparel.net/products/rlh3012-leather-mini-pencil-skirt?variant=41766426738867": {
+      "reason": "page HTTP 429",
+      "label": "Los Angeles Apparel RLH3012 - Leather Mini Pencil Skirt",
+      "file": "data/titles/his-and-hers.json",
+      "tried": "2026-12-12"
+    },
+    "https://khaite.com/products/axel-belt-antique-gold-20mm-in-natural": {
+      "reason": "page HTTP 429",
+      "label": "Khaite Small Axel Belt",
+      "file": "data/titles/his-and-hers.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.mytheresa.com/us/en/women/khaite-benson-high-rise-wide-leg-jeans-blue-p01077546": {
+      "reason": "no product photo named on the page",
+      "label": "Khaite Benson High-Rise Wide-Leg Jeans",
+      "file": "data/titles/his-and-hers.json",
       "tried": "2026-12-12"
     }
   }

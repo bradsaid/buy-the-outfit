@@ -1,0 +1,151 @@
+{
+  "slug": "his-and-hers",
+  "title": "His & Hers",
+  "type": "series",
+  "years": "2026",
+  "network": "Netflix",
+  "costume_designers": [
+    "Mirren Gordon-Crozier"
+  ],
+  "costume_source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+  "looks": [
+    {
+      "celeb": "tessa-thompson",
+      "character": "Anna Andrews",
+      "season": 1,
+      "episode": 2,
+      "episode_title": null,
+      "scene": "Embedded in Dahlonega in an all-green look: snakeskin trench, leather mini skirt and silk blouse",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": "Los Angeles Apparel",
+          "name": "RLH3012 - Leather Mini Pencil Skirt",
+          "color": "Sabal Green",
+          "price": "$220 (Dec 2026)",
+          "product_url": "https://losangelesapparel.net/products/rlh3012-leather-mini-pencil-skirt?variant=41766426738867",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: the Los Angeles Apparel leather mini-skirt from episode two, whose green the trench was dyed to match; ELLE (Sarah Maberry, Jan 2026) links the Sabal Green colorway in its text"
+        },
+        {
+          "category": "coat",
+          "brand": "Isabel Marant",
+          "name": "Snakeskin trench coat",
+          "color": "Green",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: a neutral-hued Isabel Marant snakeskin trenchcoat custom-dyed green for the show"
+        },
+        {
+          "category": "top",
+          "brand": "Vince",
+          "name": "Silk blouse",
+          "color": "Green",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: 'a coordinating silky blouse by Vince'; ELLE (Jan 2026) also names Anna's silk Vince blouse"
+        }
+      ]
+    },
+    {
+      "celeb": "tessa-thompson",
+      "character": "Anna Andrews",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Off air around town in a belted trench over an argyle crewneck, carrying a vintage Chanel tote",
+      "items": [
+        {
+          "category": "belt",
+          "brand": "Khaite",
+          "name": "Small Axel Belt",
+          "color": "Natural",
+          "price": null,
+          "product_url": "https://khaite.com/products/axel-belt-antique-gold-20mm-in-natural",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: Anna cinches her Cos trench with 'a Khaite python belt', linked in the text to the Axel Antique Gold 20mm belt in Natural; Gordon-Crozier's own Substack (Jan 2026) also shows her Khaite snakeskin belt"
+        },
+        {
+          "category": "coat",
+          "brand": "COS",
+          "name": "Trench coat",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026; PureWow (Courtney Mason, Jan 2026) also names the COS trench with the &Daughter argyle and Khaite snakeskin belt"
+        },
+        {
+          "category": "sweater",
+          "brand": "&Daughter",
+          "name": "Argyle Slouch Crewneck",
+          "color": "Natural & Burgundy",
+          "price": null,
+          "product_url": "https://www.fwrd.com/product-daughter-argyle-slouch-crewneck-in-natural-burgundy/AHTF-WK38/",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: 'a multicolor argyle crewneck by &Daughter', linked in the text to FWRD's Argyle Slouch Crewneck in Natural & Burgundy"
+        },
+        {
+          "category": "bag",
+          "brand": "Chanel",
+          "name": "Cerf tote",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+          "source_note": "Costume designer Mirren Gordon-Crozier to The Setup, Jan 2026 (her own Chanel Cerf tote, 'my prized possession'); her Substack (Jan 2026) says it is worn throughout the show"
+        }
+      ]
+    },
+    {
+      "celeb": "tessa-thompson",
+      "character": "Anna Andrews",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Heading into the finale, in a belted wine leather jacket over a persimmon sweater with dark-wash jeans",
+      "items": [
+        {
+          "category": "jeans",
+          "brand": "Khaite",
+          "name": "Benson High-Rise Wide-Leg Jeans",
+          "color": "Dark wash",
+          "price": null,
+          "product_url": "https://www.mytheresa.com/us/en/women/khaite-benson-high-rise-wide-leg-jeans-blue-p01077546",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: 'dark-wash Khaite jeans', linked in the text to Mytheresa's Benson high-rise wide-leg jeans"
+        },
+        {
+          "category": "sweater",
+          "brand": "Sandy Liang",
+          "name": "Sweater",
+          "color": "Persimmon",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
+          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: 'persimmon Sandy Liang sweater'"
+        }
+      ]
+    }
+  ]
+}
