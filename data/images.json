@@ -546,6 +546,13 @@
       "h": 580,
       "source": "https://is8.fwrdassets.com/images/p/fw/p/AHTF-WK38_V1.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.toryburch.com/en-us/shoes/heels/pierced-pump/166571.html?color=006": {
+      "image": "products/tory-burch-pierced-pump-9080f6.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://s7.toryburch.com/is/image/ToryBurch/style/pierced-pump-angle.TB_166571_006_SLANG.pdp-1200x1200.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1087,6 +1094,42 @@
       "reason": "no product photo named on the page",
       "label": "Khaite Benson High-Rise Wide-Leg Jeans",
       "file": "data/titles/his-and-hers.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.mytheresa.com/us/en/women/jude-haze-leather-pumps-white-p01171550": {
+      "reason": "no product photo named on the page",
+      "label": "Jude Haze Leather Pumps",
+      "file": "data/appearances/tessa-thompson.json",
+      "tried": "2026-12-12"
+    },
+    "https://shopattersee.com/products/the-brea-bag-in-satin-cream": {
+      "reason": "page HTTP 429",
+      "label": "Attersee The Brea Bag in Satin",
+      "file": "data/appearances/tessa-thompson.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.eckhauslatta.com/products/gossamer-top-obsidian": {
+      "reason": "no product photo named on the page",
+      "label": "Eckhaus Latta Gossamer Top",
+      "file": "data/appearances/tessa-thompson.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.eckhauslatta.com/products/gossamer-skirt-obsidian": {
+      "reason": "no product photo named on the page",
+      "label": "Eckhaus Latta Gossamer Skirt",
+      "file": "data/appearances/tessa-thompson.json",
+      "tried": "2026-12-12"
+    },
+    "https://us.christianlouboutin.com/us_en/miss-z-black-lin-black-1250939b439.html": {
+      "reason": "page HTTP 403",
+      "label": "Christian Louboutin Miss Z 100",
+      "file": "data/appearances/tessa-thompson.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.harrods.com/en-us/p/christian-louboutin-miss-z-patent-leather-pumps-100-000000000007706960": {
+      "reason": "no product photo named on the page",
+      "label": "Christian Louboutin Miss Z 100",
+      "file": "data/appearances/tessa-thompson.json",
       "tried": "2026-12-12"
     }
   }

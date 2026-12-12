@@ -1,0 +1,210 @@
+{
+  "celeb": "tessa-thompson",
+  "appearances": [
+    {
+      "date": "2026-06-01",
+      "event": "The Fear of 13 press day, ABC Studios",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Giovanna Flores upcycled patchwork floral dress with white Jude Haze pumps and a cream Attersee satin bag",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Giovanna Flores",
+          "name": "Upcycled patchwork dress",
+          "color": "Mixed floral print",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/tessa-thompson-mixed-floral-dress",
+          "source_note": "W Magazine, identified, Jun 2026; Who What Wear also credits the Giovanna Flores dress"
+        },
+        {
+          "category": "shoes",
+          "brand": "Jude",
+          "name": "Haze Leather Pumps",
+          "color": "White",
+          "price": "$620 (Jun 2026)",
+          "product_url": "https://www.mytheresa.com/us/en/women/jude-haze-leather-pumps-white-p01171550",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/satin-handbag-trend-tessa-thompson",
+          "source_note": "Who What Wear, identified with a link to this pump at Mytheresa, Jun 2026; W Magazine links the same Mytheresa page and WWD names white Jude Haze pumps"
+        },
+        {
+          "category": "bag",
+          "brand": "Attersee",
+          "name": "The Brea Bag in Satin",
+          "color": "Cream",
+          "price": "$395 (Dec 2026)",
+          "product_url": "https://shopattersee.com/products/the-brea-bag-in-satin-cream",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/satin-handbag-trend-tessa-thompson",
+          "source_note": "Who What Wear, identified with a link to the brand's page, Jun 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "event": "Late Night with Seth Meyers",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Eckhaus Latta Gossamer top and skirt in Obsidian with black peep-toe heels",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Eckhaus Latta",
+          "name": "Gossamer Top",
+          "color": "Obsidian",
+          "price": "$350 (Dec 2026)",
+          "product_url": "https://www.eckhauslatta.com/products/gossamer-top-obsidian",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/pop-culture/celebrity-news/tessa-thompson-late-night-with-seth-meyers-outfit-1238682071/",
+          "source_note": "WWD, identified by name and color, Mar 2026"
+        },
+        {
+          "category": "skirt",
+          "brand": "Eckhaus Latta",
+          "name": "Gossamer Skirt",
+          "color": "Obsidian",
+          "price": "$375 (Dec 2026)",
+          "product_url": "https://www.eckhauslatta.com/products/gossamer-skirt-obsidian",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/pop-culture/celebrity-news/tessa-thompson-late-night-with-seth-meyers-outfit-1238682071/",
+          "source_note": "WWD, identified by name and color, Mar 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-02",
+      "event": "New York Theatre Workshop Benefit Gala 2026",
+      "place": "Gotham Hall, New York",
+      "kind": "event",
+      "summary": "Kallmeyer Fall 2026 black jacket over ivory silk and wide-leg trousers with black patent Louboutin Miss Z pumps",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Kallmeyer",
+          "name": "Silk-wrapped tailored jacket",
+          "color": "Black and ivory",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/tessa-thompson-louboutin-miss-z-pumps-nytw-benefit-gala-1238644044/",
+          "source_note": "WWD / Footwear News, identified as Kallmeyer Fall 2026 look 2, Mar 2026"
+        },
+        {
+          "category": "pants",
+          "brand": "Kallmeyer",
+          "name": "Wide-leg trousers",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/tessa-thompson-louboutin-miss-z-pumps-nytw-benefit-gala-1238644044/",
+          "source_note": "WWD / Footwear News, identified as Kallmeyer Fall 2026 look 2, Mar 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Miss Z 100",
+          "color": "Black patent",
+          "price": "$995 (Mar 2026)",
+          "product_url": "https://us.christianlouboutin.com/us_en/miss-z-black-lin-black-1250939b439.html",
+          "alt_urls": [
+            "https://www.harrods.com/en-us/p/christian-louboutin-miss-z-patent-leather-pumps-100-000000000007706960"
+          ],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/tessa-thompson-louboutin-miss-z-pumps-nytw-benefit-gala-1238644044/",
+          "source_note": "WWD / Footwear News, identified as black patent Miss Z 100mm pumps with retail price, Mar 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-06",
+      "event": "Golden Eve",
+      "place": "The Beverly Hilton, Beverly Hills",
+      "kind": "event",
+      "summary": "Monse Pre-Fall 2026 strapless slate gray column gown with black patent Louboutin Miss Z pumps",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Monse",
+          "name": "Strapless column gown",
+          "color": "Slate gray",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/tessa-thompson-black-christian-louboutin-heels-golden-eve-1238439970/",
+          "source_note": "WWD / Footwear News, identified as Monse Pre-Fall 2026, styled by Karla Welch, Jan 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Miss Z 100",
+          "color": "Black patent",
+          "price": "$995 (Jan 2026)",
+          "product_url": "https://us.christianlouboutin.com/us_en/miss-z-black-lin-black-1250939b439.html",
+          "alt_urls": [
+            "https://www.harrods.com/en-us/p/christian-louboutin-miss-z-patent-leather-pumps-100-000000000007706960"
+          ],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/tessa-thompson-black-christian-louboutin-heels-golden-eve-1238439970/",
+          "source_note": "WWD / Footwear News, identified with price, Jan 2026; WWD's Mar 2026 NYTW story says she wore the same patent Miss Z here"
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "event": "His & Hers screening, SAG-AFTRA Foundation",
+      "place": "New York",
+      "kind": "event",
+      "summary": "All-black Vaquera cinch-waist double-breasted blazer and wide-leg trousers with black Tory Burch Pierced pumps",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Vaquera",
+          "name": "Black Double-Breasted Blazer",
+          "color": "Black",
+          "price": "$1,194 (May 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/cinch-waist-blazer-big-pants-outfit-tessa-thompson",
+          "source_note": "Who What Wear, identified, May 2026"
+        },
+        {
+          "category": "pants",
+          "brand": "Vaquera",
+          "name": "Black Wide-Leg Baby Trousers",
+          "color": "Black",
+          "price": "$1,677 (May 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/cinch-waist-blazer-big-pants-outfit-tessa-thompson",
+          "source_note": "Who What Wear, identified, May 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Tory Burch",
+          "name": "Pierced Pump",
+          "color": "Black",
+          "price": "$279 (Dec 2026)",
+          "product_url": "https://www.toryburch.com/en-us/shoes/heels/pierced-pump/166571.html?color=006",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/cinch-waist-blazer-big-pants-outfit-tessa-thompson",
+          "source_note": "Who What Wear, identified as black Tory Burch Pierced Pumps with a link to this style, May 2026"
+        }
+      ]
+    }
+  ]
+}
