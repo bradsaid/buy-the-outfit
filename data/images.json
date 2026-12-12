@@ -464,18 +464,6 @@
       "label": "Versace Medusa '95 Tote Bag",
       "file": "data/appearances/sydney-sweeney.json",
       "tried": "2026-12-12"
-    },
-    "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB123_AN88_F098L_V_YON": {
-      "reason": "page names a placeholder image, not a product photo (thumbnail-fallback.png)",
-      "label": "Miu Miu Arcadie Matelassé Nappa Leather Bag",
-      "file": "data/appearances/sydney-sweeney.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.miumiu.com/us/en/p/corduroy-backpack/5BZ043_AF81_F0192_V_OOM": {
-      "reason": "page names a placeholder image, not a product photo (thumbnail-fallback.png)",
-      "label": "Miu Miu Corduroy Backpack",
-      "file": "data/appearances/sydney-sweeney.json",
-      "tried": "2026-12-12"
     }
   }
 }

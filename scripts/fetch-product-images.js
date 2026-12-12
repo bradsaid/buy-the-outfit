@@ -73,7 +73,9 @@ const STOP = new Set('the and with for from women womens mens men new dress top 
 function namesProduct(title, brand, name) {
   const t = ` ${String(title || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ')} `;
   const words = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w));
-  return [...words(brand), ...words(name)].some((w) => t.includes(` ${w} `));
+  // A word from the product's own name, not just the brand: a store's homepage title names the brand too.
+  const b = words(brand), n = words(name).filter((w) => !b.includes(w));
+  return (n.length ? n : b).some((w) => t.includes(` ${w} `));
 }
 const pageTitle = (html) => {
   const m = html.match(/<meta[^>]+property=["']og:title["'][^>]*content=["']([^"']+)["']/i) || html.match(/<title[^>]*>([^<]+)<\/title>/i);

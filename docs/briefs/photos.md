@@ -1,0 +1,31 @@
+Context: I'm building a static site, working name "Find the Look", that lists what actors wore in their shows, films and public appearances, with a source for every identification and a link to buy each piece. Every piece we promote needs the store's own product photo, which our script reads from the store's product page. Today is {{TODAY}}.
+
+Person: {{NAME}} (slug "{{SLUG}}"). This is the photo step: the pieces below are on the site already, sourced, but have no product photo, because the store page we have either refuses scripts or doesn't exist. Your job is to find the same exact piece for sale at a store whose pages our script can read.
+
+Stores whose product pages our script has read (prefer these, in any country):
+{{GOOD_STORES}}
+
+Stores that refused our script (a link there gives no photo; don't offer them as the only option):
+{{BAD_STORES}}
+
+Pieces (format: brand | name | color | where worn | problem):
+{{REPAIRS_ALL}}
+
+For each piece:
+- Find the same product (same style name, same color) at up to 3 stores, best first. Large stores carry many small labels: Revolve and FWRD, Net-a-Porter, Mytheresa, Selfridges, Bloomingdale's, Nordstrom, Shopbop, Harrods, Matches, Ssense, Moda Operandi.
+- Give the product page itself, never a search, category or brand page. Open each page to check it is the right piece and color; if a store lists the color as sold out, say so and still give the link only if other colors are for sale.
+- Never substitute a different or "similar" piece. If you can't find the exact piece anywhere but its own store, leave it out and say so in the notes.
+- Don't use Amazon, eBay, Poshmark, The RealReal or other resale or marketplace listings.
+- Don't try to get around a site that blocks you; note it and move on.
+
+Write JSON to {{OUT}}/photos.json in exactly this shape:
+{
+  "repairs": [{"brand": "Brand as listed above", "name": "Name as listed above", "alt_urls": ["https://..."], "note": "Revolve lists it in the same color, Dec 2026"}]
+}
+Also write {{OUT}}/photos_notes.md: for each piece you couldn't place, one line on where you looked.
+
+Then run: node scripts/check-research.js {{OUT}}/photos.json and fix anything it reports.
+
+Don't put any personal information about the operator in any request.
+
+When done, reply in under 120 words: how many of the pieces you placed, at which stores, and which you couldn't.

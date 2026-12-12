@@ -1,0 +1,512 @@
+{
+  "celebs": [
+    {
+      "slug": "zendaya",
+      "name": "Zendaya",
+      "department": "women",
+      "bio": "Zendaya became known as a teenager on the Disney Channel series Shake It Up and K.C. Undercover, then broke through on film as MJ in Spider-Man: Homecoming (2017). Playing Rue Bennett in HBO's Euphoria made her the youngest two-time winner of the Primetime Emmy for Outstanding Lead Actress in a Drama Series (2020 and 2022) and earned her a Golden Globe in 2023. She is also known for playing Chani in the Dune films and for the tennis drama Challengers (2024), and in 2026 she starred in The Drama, The Odyssey and Spider-Man: Brand New Day.",
+      "bio_source": "https://en.wikipedia.org/wiki/Zendaya",
+      "credits": [
+        {
+          "title": "Spider-Man: Brand New Day",
+          "year": "2026",
+          "type": "film",
+          "role": "Michelle \"MJ\" Jones-Watson",
+          "network": "Sony Pictures"
+        },
+        {
+          "title": "The Odyssey",
+          "year": "2026",
+          "type": "film",
+          "role": "Athena",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Euphoria",
+          "year": "2019–2026",
+          "type": "series",
+          "role": "Rue Bennett",
+          "network": "HBO"
+        },
+        {
+          "title": "The Drama",
+          "year": "2026",
+          "type": "film",
+          "role": "Emma Harwood",
+          "network": "A24"
+        },
+        {
+          "title": "Challengers",
+          "year": "2024",
+          "type": "film",
+          "role": "Tashi Duncan",
+          "network": "Amazon MGM Studios"
+        },
+        {
+          "title": "Dune: Part Two",
+          "year": "2024",
+          "type": "film",
+          "role": "Chani",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Spider-Man: No Way Home",
+          "year": "2021",
+          "type": "film",
+          "role": "Michelle \"MJ\" Jones-Watson",
+          "network": "Sony Pictures"
+        },
+        {
+          "title": "Dune",
+          "year": "2021",
+          "type": "film",
+          "role": "Chani",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Malcolm & Marie",
+          "year": "2021",
+          "type": "film",
+          "role": "Marie Jones",
+          "network": "Netflix"
+        },
+        {
+          "title": "Spider-Man: Far From Home",
+          "year": "2019",
+          "type": "film",
+          "role": "Michelle \"MJ\" Jones-Watson",
+          "network": "Sony Pictures"
+        },
+        {
+          "title": "The OA",
+          "year": "2019",
+          "type": "series",
+          "role": "Fola Udaki",
+          "network": "Netflix"
+        },
+        {
+          "title": "K.C. Undercover",
+          "year": "2015–2018",
+          "type": "series",
+          "role": "K.C. Cooper",
+          "network": "Disney Channel"
+        },
+        {
+          "title": "The Greatest Showman",
+          "year": "2017",
+          "type": "film",
+          "role": "Anne Wheeler",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Spider-Man: Homecoming",
+          "year": "2017",
+          "type": "film",
+          "role": "Michelle \"MJ\" Jones-Watson",
+          "network": "Sony Pictures"
+        },
+        {
+          "title": "Zapped",
+          "year": "2014",
+          "type": "film",
+          "role": "Zoey Stevens",
+          "network": "Disney Channel"
+        },
+        {
+          "title": "Shake It Up",
+          "year": "2010–2013",
+          "type": "series",
+          "role": "Rocky Blue",
+          "network": "Disney Channel"
+        },
+        {
+          "title": "Frenemies",
+          "year": "2012",
+          "type": "film",
+          "role": "Halley Brandon",
+          "network": "Disney Channel"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Zendaya",
+      "stylists": [
+        {
+          "name": "Law Roach",
+          "source": "https://www.wmagazine.com/fashion/zendaya-emmys-red-carpet-look-2026"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Euphoria",
+      "slug": "euphoria",
+      "type": "series",
+      "years": "2019–2026",
+      "network": "HBO",
+      "costume_designers": [
+        "Heidi Bivens (seasons 1–2)",
+        "Natasha Newman-Thomas (season 3)"
+      ],
+      "costume_source": "https://www.thefader.com/2026/04/17/rosalia-neck-brace-euphoria-season-3-costumes-designer",
+      "coverage": "high",
+      "articles": [
+        "https://www.complex.com/style/a/mike-destefano/heidi-bivens-euphoria-interview",
+        "https://www.complex.com/style/euphoria-season-2-where-to-buy-clothes",
+        "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+        "https://www.thepinknews.com/2026/04/14/euphoria-rue-designer-hoodie/"
+      ]
+    },
+    {
+      "title": "The Drama",
+      "slug": "the-drama",
+      "type": "film",
+      "years": "2026",
+      "network": "A24",
+      "costume_designers": [
+        "Katina Danabassis"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+      "coverage": "medium",
+      "articles": [
+        "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+        "https://elle.in/life-culture/the-fashion-symbolism-you-might-have-missed-in-the-drama-11703948",
+        "https://a-rabbitsfoot.com/?p=50064"
+      ]
+    },
+    {
+      "title": "Challengers",
+      "slug": "challengers",
+      "type": "film",
+      "years": "2024",
+      "network": "Amazon MGM Studios",
+      "costume_designers": [
+        "Jonathan Anderson"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/challengers-costumes-jonathan-anderson-luca-guadagnino-interview",
+      "coverage": "high",
+      "articles": [
+        "https://www.voguescandinavia.com/articles/challengers-film-jonathan-anderson-outfits",
+        "https://www.yahoo.com/lifestyle/ultimate-tashi-duncan-style-guide-160000783.html",
+        "https://www.culturedmag.com/article/2024/04/25/challengers-jonathan-anderson-costume-design-zendaya",
+        "https://www.yahoo.com/entertainment/zendaya-wore-330-loewe-tee-130000103.html"
+      ]
+    },
+    {
+      "title": "Malcolm & Marie",
+      "slug": "malcolm-and-marie",
+      "type": "film",
+      "years": "2021",
+      "network": "Netflix",
+      "costume_designers": [
+        "Law Roach"
+      ],
+      "costume_source": "https://refinery29.com/en-ca/2021/02/10295849/zendaya-dress-malcom-and-marie-costume-designer",
+      "coverage": "medium",
+      "articles": [
+        "https://refinery29.com/en-ca/2021/02/10295849/zendaya-dress-malcom-and-marie-costume-designer",
+        "https://www.nylon.com/fashion/how-to-buy-zendaya-cut-out-dress-from-malcolm-marie",
+        "https://www.thezoereport.com/culture/zendaya-malcolm-and-marie-dress-aliette-shop"
+      ]
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "slug": "spider-man-brand-new-day",
+      "type": "film",
+      "years": "2026",
+      "network": "Sony Pictures",
+      "costume_designers": [
+        "Sanja Milković Hays"
+      ],
+      "costume_source": "https://www.motionpictures.org/2026/08/no-stark-tech-available-brand-new-day-costume-designer-sanja-milkovic-hays-on-making-spider-man-homemade-again/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Spider-Man: No Way Home",
+      "slug": "spider-man-no-way-home",
+      "type": "film",
+      "years": "2021",
+      "network": "Sony Pictures",
+      "costume_designers": [
+        "Sanja Milković Hays"
+      ],
+      "costume_source": "https://variety.com/2021/artisans/news/spider-man-no-way-home-costumes-spidey-suits-villains-1235140288/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Spider-Man: Far From Home",
+      "slug": "spider-man-far-from-home",
+      "type": "film",
+      "years": "2019",
+      "network": "Sony Pictures",
+      "costume_designers": [
+        "Anna B. Sheppard"
+      ],
+      "costume_source": "https://www.syfy.com/syfy-wire/look-of-the-week-zendayas-laid-back-spider-man-style",
+      "coverage": "low",
+      "articles": [
+        "https://www.syfy.com/syfy-wire/look-of-the-week-zendayas-laid-back-spider-man-style"
+      ]
+    },
+    {
+      "title": "The OA",
+      "slug": "the-oa",
+      "type": "series",
+      "years": "2016–2019",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "K.C. Undercover",
+      "slug": "kc-undercover",
+      "type": "series",
+      "years": "2015–2018",
+      "network": "Disney Channel",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Spider-Man: Homecoming",
+      "slug": "spider-man-homecoming",
+      "type": "film",
+      "years": "2017",
+      "network": "Sony Pictures / Marvel Studios",
+      "costume_designers": [
+        "Louise Frogley"
+      ],
+      "costume_source": "https://www.syfy.com/syfy-wire/look-of-the-week-zendayas-laid-back-spider-man-style",
+      "coverage": "low",
+      "articles": [
+        "https://www.syfy.com/syfy-wire/look-of-the-week-zendayas-laid-back-spider-man-style"
+      ]
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-12-06",
+      "event": "Dune: Part Three Berlin press day",
+      "place": "Berlin",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-dune-part-3-press-tour-berlin-looks-photos",
+        "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-press-tour-snakeskin-suit-aniye-records/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "Dune: Part Three world premiere",
+      "place": "Los Angeles (TCL Chinese Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.complex.com/style/a/tracewilliamcowen/zendaya-law-roach-dune-part-three-premiere",
+        "https://www.dazeddigital.com/fashion/article/71464/1/zendaya-dune-part-three-premiere-timothee-chalamet-jean-paul-gaultier-gucci"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11-30",
+      "event": "Dune: Part Three press: SiriusXM interview",
+      "place": "Los Angeles",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/timothee-chalamet-zendaya-dune-issey-miyake-knits",
+        "https://www.whowhatwear.com/fashion/celebrity-style/zendaya-sweater-trend"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-14",
+      "event": "78th Primetime Emmy Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-emmys-red-carpet-look-2026",
+        "https://www.thezoereport.com/culture/zendaya-emmys-2026-dress-red-carpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07-13",
+      "event": "The Odyssey New York press day (The Today Show)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.harpersbazaar.in/celebrity/story/here-are-all-of-zendayas-the-odyssey-press-tour-looks-1425914-2026-07-17",
+        "https://www.marieclaire.com/fashion/celebrity-style/zendaya-t-shirt-dress-jacquemus-the-odyssey-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-01",
+      "event": "The Odyssey press tour, out in Tribeca",
+      "place": "New York (Tribeca)",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-goddess-dress-the-odyssey-press-tour-new-york-city",
+        "https://www.thezoereport.com/culture/zendaya-the-odyssey-fashion-red-carpet-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07",
+      "event": "Spider-Man: Brand New Day Shanghai press day",
+      "place": "Shanghai",
+      "kind": "press tour",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/zendayas-spider-man-brand-new-day-looks",
+        "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-15",
+      "event": "Spider-Man: Brand New Day Madrid photocall",
+      "place": "Madrid (Four Seasons Hotel)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-tom-holland-spider-man-little-black-dress",
+        "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-07",
+      "event": "Euphoria season 3 Los Angeles premiere",
+      "place": "Los Angeles (TCL Chinese Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-euphoria-season-three-premiere-dress",
+        "https://coveteur.com/zendaya-the-drama-press-tour-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-01",
+      "event": "The Drama New York press day (Good Morning America and The Tonight Show)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.bustle.com/style/zendaya-feathery-statement-skirt-tweed-jacket",
+        "https://www.wmagazine.com/fashion/zendaya-sheer-lace-dress-garters-lingerie-tonight-show"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-24",
+      "event": "The Drama Paris premiere and after-party",
+      "place": "Paris",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-pink-dresses-the-drama-press-tour-paris",
+        "https://www.wmagazine.com/fashion/zendaya-the-drama-press-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-17",
+      "event": "Dune: Part Three trailer launch",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://coveteur.com/zendaya-the-drama-press-tour-looks",
+        "http://tomandlorenzo.com/2026/03/cast-of-dune-part-three-at-the-trailer-launch-event/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-16",
+      "event": "Jimmy Kimmel Live! (The Drama press)",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-ai-wedding-photos-sheer-maxi-dress-jimmy-kimmel-live-los-angeles",
+        "https://coveteur.com/zendaya-the-drama-press-tour-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-30",
+      "event": "Louis Vuitton Spring/Summer 2026 show, Paris Fashion Week",
+      "place": "Paris (the Louvre)",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-silver-coat-bows-faux-fur-no-pants-louis-vuitton-show-paris",
+        "https://www.thezoereport.com/culture/zendaya-louis-vuitton-spring-summer-2026-show"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-05",
+      "event": "82nd Golden Globe Awards",
+      "place": "Beverly Hills (The Beverly Hilton)",
+      "kind": "award show",
+      "articles": [
+        "https://www.bustle.com/style/zendaya-golden-globes-2025-dress-cone-bra",
+        "https://www.bustle.com/style/zendaya-golden-globes-2025-plunging-second-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-05-06",
+      "event": "Met Gala 2024",
+      "place": "New York (Metropolitan Museum of Art)",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.bustle.com/style/zendaya-2024-met-gala-look",
+        "https://marieclaire.com/fashion/zendaya-met-gala-2024-second-look-bouquet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-04-23",
+      "event": "Challengers New York press day (Good Morning America)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-tory-burch-tennis-skirt-shirt-challengers",
+        "https://www.whowhatwear.com/fashion/celebrity-style/zendaya-tory-burch-tennis-set"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-22",
+      "event": "Challengers New York screening",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://wmagazine.com/fashion/zendaya-challengers-i-told-ya-shirt-where-to-buy",
+        "https://www.yahoo.com/entertainment/zendayas-told-ya-shirt-challengers-193600241.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-13",
+      "event": "Challengers photocall at the Rolex Monte-Carlo Masters",
+      "place": "Monte Carlo (Monte Carlo Country Club)",
+      "kind": "photo call",
+      "articles": [
+        "https://hellomagazine.com/fashion/celebrity-style/517502/zendaya-channels-princess-diana-tennis-themed-look",
+        "https://www.harpersbazaar.in/celebrity/story/zendaya-exudes-some-serious-rich-mom-energy-in-opulent-tennis-whites-989409-2024-04-25"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-14",
+      "event": "Dune: Part Two London photocall",
+      "place": "London (IET London)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/zendaya-roksanda-suit-dune-part-two-photo-call-london",
+        "https://www.marieclaire.com/fashion/zendaya-dune-part-two-press-tour-outfit-plum-suit"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}

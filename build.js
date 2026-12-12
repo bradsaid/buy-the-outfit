@@ -275,6 +275,9 @@ function build() {
       const look = { ...a, kind: 'appearance', id, celeb, character: null, title: null, scene: a.summary || '' };
       look.items = makeItems(a.items, look, `${f.file}: ${a.event}`);
       if (!look.items.length) continue;
+      // An appearance is on the site only while at least one piece can be bought. The data stays,
+      // so the page comes back if a store link is found again.
+      if (!look.items.some((it) => it.shop)) { warnings.push(`left off the site, nothing to buy: ${celeb.name} at ${a.event}`); continue; }
       look.page = look.items.length >= MIN_APPEARANCE_ITEMS;
       look.url = look.page ? `${celeb.url}${id}/` : `${celeb.url}#${id}`;
       appearances.push(look);

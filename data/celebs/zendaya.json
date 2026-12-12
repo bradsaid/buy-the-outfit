@@ -2,5 +2,134 @@
   "slug": "zendaya",
   "name": "Zendaya",
   "bio": "Zendaya is an American actress from Oakland, California, who first starred on the Disney Channel series Shake It Up (2010-2013) and K.C. Undercover (2015-2018). Playing Rue Bennett in HBO's Euphoria (2019-2026) won her the Primetime Emmy for Outstanding Lead Actress in a Drama Series in 2020 and 2022. On film she plays MJ in the Marvel Spider-Man films and Chani in the Dune films, and she starred in Challengers (2024) and The Drama (2026).",
-  "bio_source": "https://en.wikipedia.org/wiki/Zendaya"
+  "bio_source": "https://en.wikipedia.org/wiki/Zendaya",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Spider-Man: Brand New Day",
+      "year": "2026",
+      "type": "film",
+      "role": "Michelle \"MJ\" Jones-Watson",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "The Odyssey",
+      "year": "2026",
+      "type": "film",
+      "role": "Athena",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Euphoria",
+      "year": "2019–2026",
+      "type": "series",
+      "role": "Rue Bennett",
+      "network": "HBO"
+    },
+    {
+      "title": "The Drama",
+      "year": "2026",
+      "type": "film",
+      "role": "Emma Harwood",
+      "network": "A24"
+    },
+    {
+      "title": "Challengers",
+      "year": "2024",
+      "type": "film",
+      "role": "Tashi Duncan",
+      "network": "Amazon MGM Studios"
+    },
+    {
+      "title": "Dune: Part Two",
+      "year": "2024",
+      "type": "film",
+      "role": "Chani",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Spider-Man: No Way Home",
+      "year": "2021",
+      "type": "film",
+      "role": "Michelle \"MJ\" Jones-Watson",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "Dune",
+      "year": "2021",
+      "type": "film",
+      "role": "Chani",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Malcolm & Marie",
+      "year": "2021",
+      "type": "film",
+      "role": "Marie Jones",
+      "network": "Netflix"
+    },
+    {
+      "title": "Spider-Man: Far From Home",
+      "year": "2019",
+      "type": "film",
+      "role": "Michelle \"MJ\" Jones-Watson",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "The OA",
+      "year": "2019",
+      "type": "series",
+      "role": "Fola Udaki",
+      "network": "Netflix"
+    },
+    {
+      "title": "K.C. Undercover",
+      "year": "2015–2018",
+      "type": "series",
+      "role": "K.C. Cooper",
+      "network": "Disney Channel"
+    },
+    {
+      "title": "The Greatest Showman",
+      "year": "2017",
+      "type": "film",
+      "role": "Anne Wheeler",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "Spider-Man: Homecoming",
+      "year": "2017",
+      "type": "film",
+      "role": "Michelle \"MJ\" Jones-Watson",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "Zapped",
+      "year": "2014",
+      "type": "film",
+      "role": "Zoey Stevens",
+      "network": "Disney Channel"
+    },
+    {
+      "title": "Shake It Up",
+      "year": "2010–2013",
+      "type": "series",
+      "role": "Rocky Blue",
+      "network": "Disney Channel"
+    },
+    {
+      "title": "Frenemies",
+      "year": "2012",
+      "type": "film",
+      "role": "Halley Brandon",
+      "network": "Disney Channel"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Zendaya",
+  "stylists": [
+    {
+      "name": "Law Roach",
+      "source": "https://www.wmagazine.com/fashion/zendaya-emmys-red-carpet-look-2026"
+    }
+  ]
 }
