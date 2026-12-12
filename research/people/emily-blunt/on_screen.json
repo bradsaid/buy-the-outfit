@@ -1,0 +1,149 @@
+{
+  "titles": [
+    {
+      "slug": "the-devil-wears-prada-2",
+      "title": "The Devil Wears Prada 2",
+      "type": "film",
+      "years": "2026",
+      "network": "20th Century Studios",
+      "costume_designers": [
+        "Molly Rogers"
+      ],
+      "costume_source": "https://www.dazeddigital.com/fashion/article/70154/1/the-devil-wears-prada-2-costume-designer-molly-rogers-interview-anna-wintour"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "emily-blunt",
+      "title": "the-devil-wears-prada-2",
+      "character": "Emily Charlton",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Pinstripe corset over a white Dior logo shirt with pinstripe trousers and a black ribbon at the collar",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Dior",
+          "name": "DiorPacific B4I",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.neimanmarcus.com/p/dior-diorpacific-b4i-sunglasses-prod284830690",
+          "alt_urls": [
+            "https://www.dior.com/en_us/fashion/products/DPFCB4IQR_10A1"
+          ],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
+          "source_note": "Hello! (Leanne Bayley), Nov 2025: Emily wears the DiorPacific sunglasses in this scene, linked in the text to the DiorPacific B4I; Harper's Bazaar (Jul 2025) describes black oval shades"
+        },
+        {
+          "category": "bag",
+          "brand": "Dior",
+          "name": "Large D-Journey Bag",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
+          "source_note": "Hello! (Leanne Bayley), Nov 2025: her handbag is the Dior Large D-Journey Bag; W Magazine (Jul 2025) names Dior's D-Journey bag and Harper's Bazaar (Jul 2025) a slouchy black leather Dior handbag"
+        },
+        {
+          "category": "shoes",
+          "brand": "Brandon Blackwood",
+          "name": "Paloma Sneaker Heel",
+          "color": "Black mesh",
+          "price": null,
+          "product_url": "https://brandonblackwood.com/products/paloma-sneaker-heel-black-mesh",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
+          "source_note": "Hello! (Leanne Bayley), Nov 2025: Brandon Blackwood NYC 'Paloma' sneaker heels in black mesh"
+        },
+        {
+          "category": "top",
+          "brand": "Wiederhoeft",
+          "name": "Corset",
+          "color": "Dark gray with white pinstripes",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.aol.com/defense-devil-wears-prada-2-180000123.html",
+          "source_note": "ELLE (Alexandra Hildreth) via AOL, Aug 2025: Emily Blunt's Dior and custom Wiederhoeft corseted look; costume designer Molly Rogers to The New York Times (May 2026) names the Wiederhoeft corset"
+        },
+        {
+          "category": "shirt",
+          "brand": "Dior",
+          "name": "Logo button-down shirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.thestar.com.my/lifestyle/style/2026/05/07/a-deep-dive-into-the-fabulous-fashion-behind-039the-devil-wears-prada-2039",
+          "source_note": "Costume designer Molly Rogers to The New York Times, reprinted in The Star, May 2026: a white Dior button-down; Harper's Bazaar (Jul 2025) notes the house's name stamped in black along the front"
+        },
+        {
+          "category": "pants",
+          "brand": "Jean Paul Gaultier",
+          "name": "Pin-striped pants",
+          "color": "Black-and-white pinstripe",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.thestar.com.my/lifestyle/style/2026/05/07/a-deep-dive-into-the-fabulous-fashion-behind-039the-devil-wears-prada-2039",
+          "source_note": "Costume designer Molly Rogers to The New York Times, reprinted in The Star, May 2026: Gaultier black-and-white pin-striped pants; Hello! (Nov 2025) also names Jean Paul Gaultier"
+        }
+      ]
+    },
+    {
+      "celeb": "emily-blunt",
+      "title": "the-devil-wears-prada-2",
+      "character": "Emily Charlton",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Black-and-red striped Coach knit with red wide-leg trousers on the Upper East Side",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Dior",
+          "name": "DiorPacific B1U",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/emily-blunt-knitwear-with-tailoring/",
+          "source_note": "Woman & Home (Lucy Trievnor), Aug 2025: the cat eye DiorPacific B1U frames"
+        },
+        {
+          "category": "sweater",
+          "brand": "Coach",
+          "name": "Striped knit with NY apple",
+          "color": "Black and red striped",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/emily-blunt-knitwear-with-tailoring/",
+          "source_note": "Woman & Home (Lucy Trievnor), Aug 2025: a custom-made piece by Coach with a big apple and 'NY' on the front; Marie Claire (Meguire Hennes, Aug 2025) reports Coach made the sweater for the character"
+        },
+        {
+          "category": "bag",
+          "brand": "Prada",
+          "name": "Purse",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/emily-blunt-knitwear-with-tailoring/",
+          "source_note": "Woman & Home (Lucy Trievnor), Aug 2025: her purse had to be Prada; W Magazine (Matthew Velasco, Oct 2025) also gives her a Prada bag on set in August 2025"
+        }
+      ]
+    }
+  ]
+}

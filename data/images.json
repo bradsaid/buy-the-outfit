@@ -525,6 +525,13 @@
       "h": 600,
       "source": "https://www.prada.com/content/dam/pradabkg_products/1/1X9/1X923M/3AU1F0118/1X923M_3AU1_F0118_F_DD100_SLR.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.dior.com/en_us/fashion/products/DPFCB4IQR_10A1": {
+      "image": "products/dior-diorpacific-b4i-6421e4.jpg",
+      "w": 555,
+      "h": 600,
+      "source": "https://assets.christiandior.com/is/image/diorprod/DPFCB4IQR10A1_E03-3?$default_GH$&crop=403,781,1190,424&wid=1850&hei=2000&scale=0.875&extend=0,0,0,250",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1024,6 +1031,18 @@
       "reason": "page HTTP 429",
       "label": "Emilia Wickstead Neelam Dress",
       "file": "data/appearances/ella-bright.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.neimanmarcus.com/p/dior-diorpacific-b4i-sunglasses-prod284830690": {
+      "reason": "page HTTP 403",
+      "label": "Dior DiorPacific B4I",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://brandonblackwood.com/products/paloma-sneaker-heel-black-mesh": {
+      "reason": "page HTTP 429",
+      "label": "Brandon Blackwood Paloma Sneaker Heel",
+      "file": "data/titles/the-devil-wears-prada-2.json",
       "tried": "2026-12-12"
     }
   }
