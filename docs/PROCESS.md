@@ -13,8 +13,8 @@ We build one person at a time, all the way through, in roster order. Each step h
 | 1. Profile | `node scripts/brief.js profile <slug>` | `profile.json`: bio, credits, stylists, plus a map of which titles and appearances have documented outfits | Check, read the bio and credits, import |
 | 2. On screen | `node scripts/brief.js on-screen <slug>` | `on_screen.json`: looks from shows and films, piece by piece | Check, fix, import |
 | 3. Off screen | `node scripts/brief.js off-screen <slug>` | `off_screen.json`: public appearances, piece by piece | Check, fix, import |
-| 4. Stores and photos | | `data/images.json`, `src/assets/products/` | `node scripts/fetch-product-images.js` |
-| 5. Sources | | `reports/source-check.json` | `node scripts/verify-sources.js` |
+| 4. Stores and photos | `node scripts/brief.js photos <slug>` (after a first fetch) | `photos.json`: other stores for pieces with no photo; then `data/images.json`, `src/assets/products/` | `node scripts/fetch-product-images.js`, run the photos brief, check, import, fetch again |
+| 5. Sources | | `reports/source-check-<slug>.json` | `node scripts/verify-sources.js <slug>` |
 | 6. Build and review | | `dist/`, `reports/data-review.html` | Look at the person's page, render share cards, commit |
 
 Run one researcher at a time. Web searches are capped per round and shared by every researcher running at once, so two researchers in parallel each get half. Opening a page whose address is already known doesn't use up searches, which is why step 1's map of article links matters so much: the later steps open those pages directly.
@@ -32,6 +32,10 @@ Every piece we promote needs a store link and a product photo. The script opens 
 - finding the same piece at another store and adding it to `alt_urls` (in the first run, FWRD, Net-a-Porter, Reformation, Cartier and Claudie Pierlot pages worked; most small Shopify stores refused, and Farfetch and Mytheresa pages had no photo the script could read); or
 - opening the product page in a browser, copying the photo's address, and adding it as `image_source`.
 
+The photos brief does the first of these as a research step: it lists every piece of the person's with no photo, with the stores that have and haven't let our script read their pages, and asks for the same piece at stores that do. Small-label stores on Shopify answer scripts with HTTP 429 and a request for a signed bot identity (`web-bot-auth`): that is a deliberate gate, not a rate limit, so never retry them. Large stores that carry those labels (Revolve and FWRD, Net-a-Porter, Selfridges, Bloomingdale's) usually work.
+
+The fetch script also rejects a page whose title doesn't name the product itself (a dead product link often lands on the store's homepage, whose title names only the brand), placeholder or logo images, and a photo already used for a different product.
+
 Then look at every new photo in `reports/data-review.html`: it must show the piece in the color worn. If the store only sells other colors now, set `"color_sold_out": true` on the item: the link stays, the photo goes, and the card says the color is sold out.
 
 We never get around a site's bot protection. Photos are the brand's or store's own product shots. We never use photos of the person: no red-carpet, paparazzi, agency or Instagram photos. Agencies sue fashion sites over those.
@@ -39,6 +43,7 @@ We never get around a site's bot protection. Photos are the brand's or store's o
 ### Step 6: review
 
 - `reports/data-review.html` lists every piece with its source, store and photo.
+- An appearance with nothing left to buy (every piece custom, vintage, or without a live store link) stays in the data but is left off the site; the build lists these under its warnings. It comes back by itself if a store link is found.
 - Check the person's page and one appearance page at phone width.
 - `node scripts/render-share-cards.js && node build.js`, then commit.
 
@@ -54,3 +59,6 @@ What each person taught us about the process. Add a line after each one, and cha
 
 - Sydney Sweeney, step 1: clean, but the on-screen map cited two fan blogs for Anyone but You. Removed them by hand; the profile brief now bans fan blogs and uncited listicles in the map.
 - Sydney Sweeney, step 2 (on screen): 5 looks, 10 pieces, all Euphoria. Ran out of web searches partway, because it ran alongside step 3 and Zendaya's step 1. Everything for her other titles traced back to fan sites, so it was rightly left out. Changes: one researcher at a time; step 1 collects more article links (up to 8 per title).
+- Sydney Sweeney, step 3 (off screen): 12 appearances, 38 pieces, sourced mostly to Footwear News, Bustle, InStyle, Harper's Bazaar and stylist credits. The researcher matched two descriptive pieces (an Ermanno Scervino coat, a Coperni vest) to store pages by itself, with no source naming that product; those links were removed. The brief already says never to substitute; keep checking that every product_url traces to a source.
+- Sydney Sweeney, photos: the first fetch got 12 of 27 buyable pieces. Two Miu Miu pages gave the store logo instead of a photo, and two more were dead links landing on the homepage, which left two appearances with nothing to buy. Changes: placeholder, logo, duplicate and homepage-title checks in the fetch script; appearances with nothing to buy stay off the site; a separate photos brief, since steps 2 and 3 run out of searches before they reach their repairs.
+- Sydney Sweeney, sources: 61 of 62 source pages name the brand (one store refused the check). The check now ignores punctuation in brand names ("Shushu/Tong" is written "Shushu Tong"). One piece name added detail the source never gave ("leather shoulder bag" for "a cream Jimmy Choo purse"); names now stay with the source's words.
