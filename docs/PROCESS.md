@@ -19,7 +19,7 @@ We build one person at a time, all the way through, in roster order. Each step h
 
 Run one researcher at a time. Web searches are capped per round and shared by every researcher running at once, so two researchers in parallel each get half. Opening a page whose address is already known doesn't use up searches, which is why step 1's map of article links matters so much: the later steps open those pages directly.
 
-Steps 2 and 3 also carry **repairs**: the person's pieces already on the site that have no store page we could check (and so no photo). The researcher looks for the same piece at other stores, and the import adds those stores to the item.
+**Repairs** are the person's pieces already on the site that have no store page we could check (and so no photo). The photos brief in step 4 lists them; the researcher looks for the same piece at other stores, and the import adds those stores to the item. (Steps 2 and 3 used to carry them too, but ran out of searches before reaching them.)
 
 **Check** means `node scripts/check-research.js research/people/<slug>/<file>.json`. Errors must be fixed before importing. Warnings are judgment calls: read each one.
 
