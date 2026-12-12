@@ -1,0 +1,55 @@
+{
+  "slug": "beetlejuice-beetlejuice",
+  "title": "Beetlejuice Beetlejuice",
+  "type": "film",
+  "years": "2024",
+  "network": "Warner Bros. Pictures",
+  "costume_designers": [
+    "Colleen Atwood"
+  ],
+  "costume_source": "https://www.refinery29.com/en-us/2024/09/11778397/beetlejuice-beetlejuice-fashion-costumes",
+  "looks": [
+    {
+      "celeb": "jenna-ortega",
+      "character": "Astrid Deetz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Astrid's Halloween costume as Marie Curie",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Marie Curie costume gown",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.refinery29.com/en-us/2024/09/11778397/beetlejuice-beetlejuice-fashion-costumes",
+          "source_note": "Colleen Atwood to Refinery29 (Irina Grechko), Sept 2024: 'I used a Japanese fabric that's got metal and nylon in it.' InStyle (Sept 12, 2024) also describes it as made by Atwood to look 'like it might be radioactive.'"
+        }
+      ]
+    },
+    {
+      "celeb": "jenna-ortega",
+      "character": "Astrid Deetz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Astrid's date with Jeremy",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Small-floral chiffon dress",
+          "color": "Floral print",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://au.lifestyle.yahoo.com/beetlejuice-beetlejuice-fashion-comes-alive-114500045.html",
+          "source_note": "InStyle (Christina Perrier) via Yahoo, Sept 12, 2024: Atwood made 'a chiffon frock covered in small sunflowers' for the date. Refinery29 quotes Atwood that Astrid's floral dress came from 'a really old fabric I've been carrying around forever' (R29 calls the print daisies)."
+        }
+      ]
+    }
+  ]
+}

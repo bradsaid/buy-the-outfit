@@ -1,0 +1,34 @@
+{
+  "slug": "spider-man-homecoming",
+  "title": "Spider-Man: Homecoming",
+  "type": "film",
+  "years": "2017",
+  "network": "Sony Pictures / Marvel Studios",
+  "costume_designers": [
+    "Louise Frogley"
+  ],
+  "costume_source": "https://www.syfy.com/syfy-wire/look-of-the-week-zendayas-laid-back-spider-man-style",
+  "looks": [
+    {
+      "celeb": "zendaya",
+      "character": "Michelle 'MJ' Jones",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The Academic Decathlon team's visit to the Washington Monument",
+      "items": [
+        {
+          "category": "tee",
+          "brand": null,
+          "name": "T-shirt printed with a photograph of Sylvia Plath",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.syfy.com/syfy-wire/look-of-the-week-zendayas-laid-back-spider-man-style",
+          "source_note": "SYFY Wire (Emma Fraser), Aug 30, 2019, quoting costume designer Louise Frogley (2017): 'We spent lots of money buying rights to the Sylvia Plath photograph'"
+        }
+      ]
+    }
+  ]
+}

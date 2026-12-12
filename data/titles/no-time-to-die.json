@@ -1,0 +1,100 @@
+{
+  "slug": "no-time-to-die",
+  "title": "No Time to Die",
+  "type": "film",
+  "years": "2021",
+  "network": "MGM / Universal",
+  "costume_designers": [
+    "Suttirat Anne Larlarb"
+  ],
+  "costume_source": "https://www.refinery29.com/en-au/ana-de-armas-bond-no-time-to-die-paloma-dress",
+  "looks": [
+    {
+      "celeb": "ana-de-armas",
+      "character": "Paloma",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The Santiago de Cuba party scene, where Paloma meets Bond (her only sequence in the film)",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Michael Lo Sordo",
+          "name": "Alexandra gown",
+          "color": "Navy",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.christies.com.cn/en/lot/lot-6385181",
+          "source_note": "Christie's lot 8 (sale 21364, consigned by EON Productions): 'Michael Lo Sordo Alexandra gown, worn by Ana de Armas as Paloma', one of four made. Refinery29 Australia (Nov 2021) reported the designer then sold it as the Bond 007 Paloma Maxi Dress."
+        },
+        {
+          "category": "bag",
+          "brand": "Jimmy Choo",
+          "name": "Vivien clutch in liquid velvet with crystal 'deco' detail",
+          "color": "Blue",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.christies.com.cn/en/lot/lot-6385181",
+          "source_note": "Christie's lot 8 description (EON Productions consignment), 2022."
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Strappy sandals",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.christies.com.cn/en/lot/lot-6385181",
+          "source_note": "Christie's lot 8 description (EON Productions consignment), 2022."
+        },
+        {
+          "category": "accessory",
+          "brand": null,
+          "name": "Blue velvet ammunition garter",
+          "color": "Blue",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.christies.com.cn/en/lot/lot-6385181",
+          "source_note": "Christie's lot 8: 'designed and made by the costume department'"
+        },
+        {
+          "category": "necklace",
+          "brand": "Chopard",
+          "name": "Green Carpet Collection necklace, white gold and pear-shaped diamonds (about 43 ct)",
+          "color": "White gold",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.jckonline.com/?p=138454",
+          "source_note": "JCK (Karen Dybis), Oct 11, 2021, quoting Chopard co-president Caroline Scheufele on the pieces de Armas wore; Chopard was the film's official jewelry partner."
+        },
+        {
+          "category": "bracelet",
+          "brand": "Chopard",
+          "name": "Green Carpet Collection bracelet, white gold and diamonds (about 82 ct)",
+          "color": "White gold",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.jckonline.com/?p=138454",
+          "source_note": "JCK, Oct 11, 2021 (Chopard/Caroline Scheufele); also Tatler Asia, Sep 23, 2021."
+        },
+        {
+          "category": "earrings",
+          "brand": "Chopard",
+          "name": "Green Carpet Collection earrings, white gold and pear-shaped diamonds",
+          "color": "White gold",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.jckonline.com/?p=138454",
+          "source_note": "JCK, Oct 11, 2021, quoting Chopard co-president Caroline Scheufele. JCK gives two different carat weights, so we leave it out."
+        }
+      ]
+    }
+  ]
+}

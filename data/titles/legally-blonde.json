@@ -1,0 +1,87 @@
+{
+  "slug": "legally-blonde",
+  "title": "Legally Blonde",
+  "type": "film",
+  "years": "2001",
+  "network": "MGM",
+  "costume_designers": [
+    "Sophie de Rakoff"
+  ],
+  "costume_source": "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design",
+  "looks": [
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Elle Woods",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Arriving at a costume party in a pink bunny costume",
+      "items": [
+        {
+          "category": "costume",
+          "brand": "Trashy Lingerie",
+          "name": "Pink satin bunny costume, built for the film",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.bustle.com/entertainment/sophie-de-rakoff-legally-blonde-bunny-costume",
+          "source_note": "Costume designer Sophie de Rakoff to Bustle (Oct 2023): fitted in the back room of Trashy Lingerie on La Cienega, 'because they built [the outfit] for me.'"
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Elle Woods",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Her handbags throughout the film, with a scarf tied to the bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Bottega Veneta",
+          "name": "Handbags, with a scarf tied to the handle",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design",
+          "source_note": "De Rakoff to Vogue (Jul 2021): 'There were little things that I did, like the Bottega bags and the scarf that was tied on the bag.' 2001 styles; models not named."
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Elle Woods",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Signature accessories throughout the film",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "Tiffany & Co.",
+          "name": "Silver heart charm necklace",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design",
+          "source_note": "Vogue (Jul 2021): 'we know Elle to have worn that silver Tiffany's heart charm necklace and a Birkin.' Exact model not named."
+        },
+        {
+          "category": "bag",
+          "brand": "Hermès",
+          "name": "Birkin",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design",
+          "source_note": "Vogue (Jul 2021), same passage. Color and size not stated."
+        }
+      ]
+    }
+  ]
+}

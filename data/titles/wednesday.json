@@ -1,0 +1,119 @@
+{
+  "slug": "wednesday",
+  "title": "Wednesday",
+  "type": "series",
+  "years": "2022–",
+  "network": "Netflix",
+  "costume_designers": [
+    "Colleen Atwood",
+    "Mark Sutherland (co-costume designer, season 2)"
+  ],
+  "costume_source": "https://www.netflix.com/tudum/features/costumes-locations-sets-wednesday-season-2",
+  "looks": [
+    {
+      "celeb": "jenna-ortega",
+      "character": "Wednesday Addams",
+      "season": 1,
+      "episode": 4,
+      "episode_title": "Woe What a Night",
+      "scene": "The Rave'N school dance",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Alaïa",
+          "name": "Dress from the Fall 2021 collection, worn to the Rave'N dance",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.refinery29.com/en-gb/2022/12/11226701/netflix-wednesday-addams-fashion-outfits",
+          "source_note": "Costume designer Colleen Atwood to Refinery29 (Frances Solá-Santiago), Dec 2022: 'I saw that dress upstairs in the Alaïa store' (fall 2021 collection, found on London's Bond Street). Also told IndieWire and PEOPLE; Atwood modified the top. Past-season piece, no longer sold."
+        }
+      ]
+    },
+    {
+      "celeb": "jenna-ortega",
+      "character": "Wednesday Addams",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Her own version of the Nevermore Academy uniform (worn throughout season 1)",
+      "items": [
+        {
+          "category": "uniform",
+          "brand": null,
+          "name": "Nevermore uniform customized for Wednesday",
+          "color": "Black and gray",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://uk.news.yahoo.com/wednesday-costume-designer-colleen-atwood-140000935.html",
+          "source_note": "Colleen Atwood to PEOPLE (Hedy Phillips), Dec 23, 2022: 'she gets her uniform, which is customized for her.' Netflix Tudum (Nov 23, 2022) notes she skips the purple-and-white striped version."
+        }
+      ]
+    },
+    {
+      "celeb": "jenna-ortega",
+      "character": "Wednesday Addams",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Season 2 Nevermore uniform with hand-printed stripes",
+      "items": [
+        {
+          "category": "uniform",
+          "brand": null,
+          "name": "Nevermore uniform with hand-printed stripes",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://awardsfocus.com/awards/wednesday-costume-designers-colleen-atwood-and-mark-sutherland-on-evolving-nevermore-for-season-2/",
+          "source_note": "Atwood to Awards Focus (Ben Lei), June 10, 2026: 'We actually print them ourselves.' Co-costume designer Mark Sutherland to Coveteur (Sept 4, 2025): the stripes were made 'a hint stronger' to pop under her coat."
+        }
+      ]
+    },
+    {
+      "celeb": "jenna-ortega",
+      "character": "Wednesday Addams",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Staged break-in at the asylum",
+      "items": [
+        {
+          "category": "pants",
+          "brand": "Adidas",
+          "name": "Tearaway track pants",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/wednesday-season-2-costumes",
+          "source_note": "Coveteur (Marie Lodi), Sept 4, 2025, in an interview with Colleen Atwood and Mark Sutherland: 'she trades her scholarly pleats for Adidas tearaway track pants and a glossy black puffer vest.' The brand is in the writer's text; Sutherland is quoted on the snap-open sides."
+        }
+      ]
+    },
+    {
+      "celeb": "jenna-ortega",
+      "character": "Wednesday Addams",
+      "season": 2,
+      "episode": 7,
+      "episode_title": "Woe Me the Money",
+      "scene": "The Venetian masquerade gala",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Gala look with pannier skirt and sheer eye mask",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.netflix.com/tudum/videos/wednesday-season-2-costumes-deep-dive-colleen-atwood",
+          "source_note": "Netflix Tudum season 2 costume video: Atwood says the principals' gala costumes were made by the team rather than rented, and 'we just did the sheer eye mask on her.' Coveteur (Sept 2025) describes the designed pannier silhouettes; Tudum's season 2 feature (Sept 8, 2025) places the gala in Episode 7."
+        }
+      ]
+    }
+  ]
+}

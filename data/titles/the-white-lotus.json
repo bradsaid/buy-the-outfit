@@ -1,0 +1,77 @@
+{
+  "slug": "the-white-lotus",
+  "title": "The White Lotus",
+  "type": "series",
+  "years": "2021–",
+  "network": "HBO",
+  "costume_designers": [
+    "Alex Bovaird"
+  ],
+  "costume_source": "https://www.glossy.co/fashion/the-white-lotus-costume-designer-alex-bovaird-on-gen-z-style-vintage-and-traffic-jackets-being-cool/",
+  "looks": [
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Olivia Mossbacher",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Poolside at the resort",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": "Frankies Bikinis",
+          "name": "Cash Terry One-Piece Swimsuit (floral print with cut-out)",
+          "color": "Tropical floral (Summer Melon)",
+          "price": null,
+          "product_url": "https://frankiesbikinis.com/products/cash-terry-one-piece-swimsuit-summer-melon",
+          "status": "confirmed",
+          "source": "https://www.glossy.co/fashion/the-white-lotus-costume-designer-alex-bovaird-on-gen-z-style-vintage-and-traffic-jackets-being-cool/",
+          "source_note": "Costume designer Alex Bovaird to Glossy (Sara Spruch-Feiner), Aug 15, 2021: the floral cut-out suit is 'from Frankie's Bikinis'; style name from The Zoe Report, Feb 9, 2022.",
+          "product_url_from": "source article"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Olivia Mossbacher",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Olivia's go-to resort footwear throughout the season",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Givenchy",
+          "name": "Logo slides",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.glossy.co/fashion/the-white-lotus-costume-designer-alex-bovaird-on-gen-z-style-vintage-and-traffic-jackets-being-cool/",
+          "source_note": "Alex Bovaird to Glossy, Aug 15, 2021: 'She's like all thrift store, but then she has her Givenchy slides'"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Olivia Mossbacher",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "A 'mean girl' moment by the pool aimed at Rachel",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": null,
+          "name": "Striped tank and skater-skirt swim set",
+          "color": "Striped",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
+          "source_note": "The Hollywood Reporter (Fawnia Soo Hoo), Jul 30, 2022, with costume designer Alex Bovaird."
+        }
+      ]
+    }
+  ]
+}

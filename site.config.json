@@ -1,0 +1,30 @@
+{
+  "site_name": "Find the Look",
+  "_site_name_note": "Working name. Change it here (and site_url/cname) once the domain is chosen.",
+  "tagline": "What she wore on screen, who confirmed it, and where to buy it.",
+  "site_url": "https://example.com",
+  "base_path": "",
+  "cname": "",
+  "amazon_tag": "",
+  "_amazon_tag_note": "Create a new tracking ID for this site in Amazon Associates (and add the site to the account's website list) before launch.",
+  "ga4_id": "",
+  "contact_email": "",
+  "affiliate": {
+    "_note": "Fill in IDs as programs approve you; the build rewrites store links to match. See README > Affiliate programs.",
+    "skimlinks_id": "",
+    "sovrn_key": "",
+    "rakuten_id": "",
+    "awin_id": "",
+    "cj_pid": "",
+    "similar_at": [],
+    "script_html": ""
+  },
+  "ads": {
+    "_note": "Once an ad network approves the site, paste its <head> snippet into head_html and its ads.txt lines into ads_txt; set network_name and privacy_url for the privacy page.",
+    "network_name": "",
+    "privacy_url": "",
+    "head_html": "",
+    "ads_txt": ""
+  },
+  "privacy_updated": "2026-12-11"
+}

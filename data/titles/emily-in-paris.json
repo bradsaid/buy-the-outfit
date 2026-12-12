@@ -1,0 +1,639 @@
+{
+  "slug": "emily-in-paris",
+  "title": "Emily in Paris",
+  "type": "series",
+  "years": "2020–",
+  "network": "Netflix",
+  "costume_designers": [
+    "Marylin Fitoussi",
+    "Patricia Field (consulting costume designer, seasons 1–2)"
+  ],
+  "costume_source": "https://about.netflix.com/en/news/emily-in-paris-costume-designers-go-for-bolder-and-brighter-in-season-2",
+  "looks": [
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Belted patchwork-dress look styled by Patricia Field",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Dope Tavio",
+          "name": "Patchwork dress (re-cut to fit)",
+          "color": "Multicolor patchwork with white",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.papermag.com/patricia-field-emily-in-paris-costumes",
+          "source_note": "Patricia Field to Paper (Aaron Royce), Oct 2, 2020: a piece from her ARTFashion Gallery that was 'cut down to fit her.' One-of-a-kind; not available to buy."
+        },
+        {
+          "category": "jacket",
+          "brand": "Chanel",
+          "name": "Jacket",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.papermag.com/patricia-field-emily-in-paris-costumes",
+          "source_note": "Paper, Oct 2, 2020: Field paired the belted patchwork dress with a Chanel jacket."
+        },
+        {
+          "category": "boots",
+          "brand": "Vivienne Westwood",
+          "name": "White boots with deep scalloped trim",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.papermag.com/patricia-field-emily-in-paris-costumes",
+          "source_note": "Patricia Field to Paper, Oct 2, 2020: 'I teamed it up with a Vivienne Westwood white boot that has big, deep scallop finishes.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Night at the ballet/opera, an Audrey Hepburn homage",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Christian Siriano",
+          "name": "Black tulle dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.papermag.com/patricia-field-emily-in-paris-costumes",
+          "source_note": "Patricia Field to Paper, Oct 2, 2020: 'I used a beautiful black tulle dress by Christian Siriano.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Bright pink coat repeated across several season 1 outfits",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Kenzo",
+          "name": "Pink coat",
+          "color": "Bright pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html",
+          "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'Emily's bright pink Kenzo coat was the centerpiece of several season 1 outfits.' Season 1 piece; likely no longer sold."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 1,
+      "episode": 10,
+      "episode_title": "Cancel Couture",
+      "scene": "Celebrating Pierre Cadault's Fashion Week show",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Off-White",
+          "name": "Floral-print puffer coat (with matching skirt)",
+          "color": "Pink and yellow floral",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html",
+          "source_note": "PEOPLE, Dec 20, 2022: 'a pink-and-yellow floral-printed puffer coat'; the article says the matching skirt is also Off-White. Season 1 piece; likely no longer sold."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 2,
+      "episode": 10,
+      "episode_title": "French Revolution",
+      "scene": "Watching a runway show with Madeline",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Giambattista Valli x H&M",
+          "name": "Red tulle gown",
+          "color": "Crimson red",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html",
+          "source_note": "PEOPLE, Dec 20, 2022: 'a crimson red tulle gown from Giambattista Valli's H&M collaboration.' The collaboration was a limited 2019 release, so it is no longer sold new."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 3,
+      "episode": 1,
+      "episode_title": "I Have Two Lovers",
+      "scene": "Dream sequence at the Eiffel Tower in the season 3 premiere",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Pink-and-red feathered coat, designed by costume designer Marylin Fitoussi",
+          "color": "Pink and red",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.today.com/popculture/tv/emily-in-paris-fashion-outfits-rcna61606",
+          "source_note": "Marylin Fitoussi to TODAY (Chrissy Callahan), Dec 21, 2022: she couldn't find a suitable piece, so she designed it and had it dyed pink and red to match Emily's dress. 'I wanted her to fall like a bird of paradise.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 4,
+      "episode": 3,
+      "episode_title": "Masquerade",
+      "scene": "The black-and-white ball",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": "Nina Ricci",
+          "name": "Striped jumpsuit",
+          "color": "Black and white",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html",
+          "source_note": "Yahoo Entertainment (Philiana Ng), Sept 12, 2024, via AOL, in an interview with Marylin Fitoussi; the brand is named in the writer's text: 'Collins's striped Nina Ricci jumpsuit.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Early scooter ride with Marcello in Rome",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Vivienne Westwood",
+          "name": "Polka-dot dress with petticoat",
+          "color": "Multicolor polka dot",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html",
+          "source_note": "Yahoo Entertainment, Sept 12, 2024: 'a multicolored polka-dot Vivienne Westwood dress and petticoat'; Fitoussi discusses the look's Lollobrigida/Loren inspiration."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Casual Rome look on Marcello's scooter",
+      "items": [
+        {
+          "category": "bag",
+          "brand": null,
+          "name": "Red butterfly backpack, custom-made by a German designer",
+          "color": "Fire-engine red",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html",
+          "source_note": "Yahoo Entertainment, Sept 12, 2024: the backpack was 'custom-made by a German designer for the show'; worn with a blue off-the-shoulder polka-dot top."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Black big-flower print look",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Balmain",
+          "name": "Black outfit with a big-flower print",
+          "color": "Black floral",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.bustle.com/style/emily-in-paris-season-4-costume-designer-marylin-fitoussi-interview",
+          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Aug 15, 2024: 'She wears a beautiful Balmain outfit in a black pattern with big flowers.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 1,
+      "episode_title": "La Dolce Emily",
+      "scene": "Selfie-ready striped look in Rome in the season opener",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Sebline",
+          "name": "Embroidered Smoking Jacket",
+          "color": "Green and white stripe",
+          "price": "$940 (W Magazine, updated Dec 19, 2025)",
+          "product_url": "https://sebline.fr/products/women-embroidered-smoking-jacket-green-and-white",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), Oct 23, 2025, updated Dec 19, 2025: 'a green-and-white striped Sebline blazer and shirt.'"
+        },
+        {
+          "category": "shorts",
+          "brand": "Claudie Pierlot",
+          "name": "Tie-Up Printed Shorts",
+          "color": "Green and white",
+          "price": "€175 (W Magazine, Dec 2025)",
+          "product_url": "https://int.claudiepierlot.com/en/p/tie-up-printed-shorts/etincellee20/3609140371871.html",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025: 'Claudie Pierlot green-and-white printed shorts.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 1,
+      "episode_title": "La Dolce Emily",
+      "scene": "At the agency office",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Bernadette",
+          "name": "Bowery Dress",
+          "color": "Black floral (buttercups)",
+          "price": "$890 (W Magazine, Dec 2025)",
+          "product_url": "https://bernadetteantwerp.com/en-us/products/dress-bowery-black-buttercups",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025: 'a floral off-the-shoulder number from Bernadette.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 2,
+      "episode_title": "Got to Be Real",
+      "scene": "Morning date with Marcello",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": "Diane von Furstenberg",
+          "name": "Print jumpsuit",
+          "color": "Brown and white",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
+          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: the 'brown-and-white print Diane von Furstenberg jumpsuit' at the end of Episode 2. Fitoussi: 'We love Diane.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 2,
+      "episode_title": "Got to Be Real",
+      "scene": "Pitch meeting at Fendi",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Dolce & Gabbana",
+          "name": "Roses Tie-Front Crop Shirt",
+          "color": "Red rose print",
+          "price": "$1,395 ($558 on sale) at Saks (W Magazine, Dec 2025)",
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025: 'a Dolce & Gabbana set.' Netflix Tudum (Apr 2026) describes the same red-rose print shirt and shorts at the Fendi pitch, without naming the brand."
+        },
+        {
+          "category": "shorts",
+          "brand": "Dolce & Gabbana",
+          "name": "Roses Fitted Shorts",
+          "color": "Red rose print",
+          "price": "$995 ($398 on sale) at Saks (W Magazine, Dec 2025)",
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025 (same set)."
+        },
+        {
+          "category": "bag",
+          "brand": "Fendi",
+          "name": "Baguette-style bag made for the show",
+          "color": "Brown",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag",
+          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025: she declined to make a fake ('It's piracy'), so the team asked Fendi to create the replica Baguette themselves, and the label agreed."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 3,
+      "episode_title": "Intimissimi Issues",
+      "scene": "Night out in Rome on cobblestone streets",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Huishan Zhang",
+          "name": "Mirabel Double-Breasted Floral Jacquard Coat",
+          "color": "Jade/turquoise and gold jacquard",
+          "price": "$2,918 ($1,460 on sale) (W Magazine, Dec 2025)",
+          "product_url": "https://huishanzhang.com/products/mirabel-coat-jade-jacuard-aw25-preorder",
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
+          "source_note": "Netflix Tudum, Apr 16, 2026, with Fitoussi: the 'turquoise Huishan Zhang dress and coat in Episode 3.' Style names from W Magazine (Dec 2025)."
+        },
+        {
+          "category": "dress",
+          "brand": "Huishan Zhang",
+          "name": "Sidra Floral Jacquard Midi Dress",
+          "color": "Jade/turquoise jacquard",
+          "price": "$3,357 ($1,679 on sale) (W Magazine, Dec 2025)",
+          "product_url": "https://huishanzhang.com/products/sidra-dress-jade-jacquard-aw25-preorder",
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
+          "source_note": "Netflix Tudum, Apr 16, 2026 (matching dress). Style name from W Magazine (Dec 2025)."
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Heels",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
+          "source_note": "Netflix Tudum, Apr 16, 2026: 'Collins opted for Aquazzura heels' for this look."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 4,
+      "episode_title": "Rome Has Fallen",
+      "scene": "Event in Solitano",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Antonio Marras",
+          "name": "Bustier Dress Ibiscus Print",
+          "color": "Hibiscus print",
+          "price": "€3,500 (W Magazine, Dec 2025)",
+          "product_url": "https://antoniomarras.com/products/ss25-women-bustier-dress-ibiscus-print",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025: 'Emily wears an Antonio Marras dress, Fendi belt, and Malone Souliers raffia heels.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 5,
+      "episode_title": "Bonjour Paris!",
+      "scene": "First day back at the Paris office",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Kate Barton",
+          "name": "Goldfish Accessory Bag",
+          "color": null,
+          "price": "$275 (W Magazine, Dec 2025)",
+          "product_url": "https://katebarton.com/products/goldfish-accessory-bag",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025: worn with a floral Gucci blazer and pants and a Ganni shirt; '...and Kate Barton goldfish bag.'"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 7,
+      "episode_title": "Second Chances",
+      "scene": "Gray suit for a team gathering",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "John Galliano for Dior",
+          "name": "Suit jacket and pencil skirt from 1997",
+          "color": "Gray",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.thedailybeast.com/emily-in-paris-costume-designer-on-the-shows-iconic-looks",
+          "source_note": "Marylin Fitoussi to The Daily Beast (Marie M. Lodi), Dec 23, 2025: 'A beautiful John Galliano for Dior suit and pencil skirt from 1997.' Also confirmed to Bustle (Dec 18, 2025); episode placement from W Magazine."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 8,
+      "episode_title": "Fashion Statement",
+      "scene": "Night on the town",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Markgong",
+          "name": "Bow Tie Bodice Top",
+          "color": null,
+          "price": "$420 (W Magazine, Dec 2025)",
+          "product_url": "https://www.markgongstudio.com/products/bow-tie-bodice-top",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025: 'Emily looks especially chic in a Markgong set with a silver clutch.'"
+        },
+        {
+          "category": "skirt",
+          "brand": "Markgong",
+          "name": "Bow Tie Mini Skirt",
+          "color": null,
+          "price": "$434 (W Magazine, Dec 2025)",
+          "product_url": "https://www.markgongstudio.com/products/bow-tie-mini-skirt",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025 (same set)."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 10,
+      "episode_title": "Veni, Vidi, Venezia",
+      "scene": "Boat trip in Venice",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Stine Goya",
+          "name": "Polka-dot set in a custom XXL print",
+          "color": "Polka dot",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag",
+          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025, on Stine Goya: 'she did this XXL polka dot print custom-made for Lily.' W Magazine (Dec 2025) places 'a polka dot set from Stine Goya' on the Venice boat trip."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 10,
+      "episode_title": "Veni, Vidi, Venezia",
+      "scene": "Dinner in Venice (the red look Collins called 'one of my favorite looks')",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Marine Serre",
+          "name": "Sheer patterned long-sleeve top, Fall/Winter 2024",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
+          "source_note": "Us Weekly (Samantha Benitz) via Yahoo, Dec 29, 2025, after Collins posted the look on Instagram calling it 'one of my favorite looks'; W Magazine (Dec 2025) also names Marine Serre."
+        },
+        {
+          "category": "shoes",
+          "brand": "Paul Andrew",
+          "name": "Glass pumps",
+          "color": "Tomato spazzolato",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
+          "source_note": "Us Weekly via Yahoo, Dec 29, 2025: 'Glass' Paul Andrew pumps in 'tomato spazzolato' with a plexiglass heel."
+        },
+        {
+          "category": "bag",
+          "brand": "Mesh Mesh",
+          "name": "Alhambra Bag",
+          "color": "Ruby",
+          "price": "$746 (Us Weekly, Dec 29, 2025); $745.08 (W Magazine, Dec 2025)",
+          "product_url": "https://mesh--mesh.com/products/alhambra-bag-in-ruby",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025: '...with Paul Andrew pumps and a Mesh Mesh bag'; Us Weekly also names the 3D-printed Alhambra bag."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 10,
+      "episode_title": "Veni, Vidi, Venezia",
+      "scene": "Gondola ride in Venice",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Mary Katrantzou",
+          "name": "Emile Dress",
+          "color": "Embroidered floral",
+          "price": "$4,250 (W Magazine, Dec 2025)",
+          "product_url": "https://marykatrantzou.com/products/emile-dress-embroidered-farinifera",
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
+          "source_note": "Netflix Tudum, Apr 16, 2026, with Fitoussi: 'the Mary Katrantzou floral dress on the Venetian gondola.' Style name and price from W Magazine."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": 10,
+      "episode_title": "Veni, Vidi, Venezia",
+      "scene": "All-red suit in the season finale",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Barbara Bui",
+          "name": "Suit jacket in red wool gabardine",
+          "color": "Red",
+          "price": "€850 (W Magazine, Dec 2025)",
+          "product_url": "https://barbarabui.com/en-uk/products/veste-de-costume-en-gabardine-de-laine-rouge-e1210deg-23",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.' Matching trousers (€470) and vest (€375) are also linked."
+        },
+        {
+          "category": "bag",
+          "brand": "L'Alingi",
+          "name": "Silver Plated Metal Meleni Bag",
+          "color": "Silver",
+          "price": "$1,450 (W Magazine, Dec 2025)",
+          "product_url": "https://www.lalingi.com/products/silver-metal-meleni-bag",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
+          "source_note": "W Magazine, Dec 2025 (same sentence); style name from W's shop card."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "character": "Emily Cooper",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Casual orange hoodie look",
+      "items": [
+        {
+          "category": "sweatshirt",
+          "brand": "Not From Paris Madame",
+          "name": "Hoodie",
+          "color": "Orange",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag",
+          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025: 'It was just a simple orange hoodie from Not From Paris Madame.'"
+        }
+      ]
+    }
+  ]
+}

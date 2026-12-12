@@ -1,0 +1,76 @@
+{
+  "slug": "friends",
+  "title": "Friends",
+  "type": "series",
+  "years": "1994–2004",
+  "network": "NBC",
+  "costume_designers": [
+    "Debra McGuire"
+  ],
+  "costume_source": "https://www.nylon.com/friends-costume-designer-fashion-secrets",
+  "looks": [
+    {
+      "celeb": "jennifer-aniston",
+      "character": "Rachel Green",
+      "season": 5,
+      "episode": 2,
+      "episode_title": "The One with All the Kissing",
+      "scene": "Out on a date in the famous yellow dress",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Strapless embroidered jacquard dress with a high slit, bought at the London boutique Idol",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.thezoereport.com/culture/jennifer-aniston-favorite-rachel-green-outfit",
+          "source_note": "Costume designer Debra McGuire to The Zoe Report (Oct 2019): bought at London boutique Idol, which has since closed; Aniston has named it her favorite Rachel outfit. McGuire repeats this to Nylon (Sept 2019) and Bustle (2023)."
+        }
+      ]
+    },
+    {
+      "celeb": "jennifer-aniston",
+      "character": "Rachel Green",
+      "season": 7,
+      "episode": 23,
+      "episode_title": "The One with Monica and Chandler's Wedding",
+      "scene": "As a bridesmaid at Monica and Chandler's wedding",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Bridesmaid dress, bought at Neiman Marcus",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.theknot.com/content/friends-tv-show-wedding",
+          "source_note": "McGuire to Racked (June 2017), quoted by The Knot: 'We bought them at Neiman Marcus… They weren't by a big name, just some random formalwear brand.' Brand not named; the dress McGuire says got the most enquiries."
+        }
+      ]
+    },
+    {
+      "celeb": "jennifer-aniston",
+      "character": "Rachel Green",
+      "season": 10,
+      "episode": 12,
+      "episode_title": "The One with Phoebe's Wedding",
+      "scene": "As a bridesmaid at Phoebe's wedding",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Michael Kors",
+          "name": "Bridesmaid dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.theknot.com/content/friends-tv-show-wedding",
+          "source_note": "McGuire to Racked (June 2017), quoted by The Knot: 'Rachel and Monica wore Michael Kors dresses for Phoebe's ceremony,' each with her own coat."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "_note": "Stores and their affiliate programs. 'network' is rakuten, cj, awin or impact; fill in 'mid' (the store's ID in that network) once the store approves you, and your publisher ID in site.config.json 'affiliate'. 'template' takes a store-specific deep link with {url}. 'search' (with {q}) powers 'Similar at …' links when the store's key is listed in affiliate.similar_at; only add one after checking it works in a browser. Commission figures are third-party estimates from research on 2026-12-11; confirm them in the network dashboard. Stores not listed here go through the catch-all network (Skimlinks or Sovrn) if one is set.",
+  "retailers": [
+    {
+      "key": "nordstrom",
+      "name": "Nordstrom",
+      "domain": "nordstrom.com",
+      "network": "rakuten",
+      "mid": "",
+      "commission": "about 2–5% (third-party)",
+      "cookie": "7 days",
+      "source": "https://www.nichepursuits.com/nordstrom-affiliate-program/"
+    },
+    {
+      "key": "nordstrom-rack",
+      "name": "Nordstrom Rack",
+      "domain": "nordstromrack.com",
+      "network": "rakuten",
+      "mid": "",
+      "commission": "1.6–3.2% (FlexOffers listing)",
+      "cookie": "",
+      "source": "https://www.flexoffers.com/affiliate-programs/nordstrom-rack-affiliate-program"
+    },
+    {
+      "key": "revolve",
+      "name": "Revolve",
+      "domain": "revolve.com",
+      "also": [
+        "fwrd.com"
+      ],
+      "network": "cj",
+      "mid": "",
+      "commission": "about 5% (CJ, third-party)",
+      "cookie": "7 days",
+      "source": "https://www.creator-hero.com/blog/revolve-affiliate-program-in-depth-review-pros-and-cons",
+      "note": "FWRD is Revolve's luxury site; confirm it is covered by the same CJ program."
+    },
+    {
+      "key": "shopbop",
+      "name": "Shopbop",
+      "domain": "shopbop.com",
+      "network": "",
+      "mid": "",
+      "commission": "",
+      "cookie": "",
+      "source": "https://www.shopbop.com/ci/v2/shopbop_affiliate_program.html",
+      "note": "No general publisher program found (its page is a campus ambassador program via ShopMy). Earns through Skimlinks/Sovrn."
+    },
+    {
+      "key": "net-a-porter",
+      "name": "Net-a-Porter",
+      "domain": "net-a-porter.com",
+      "network": "rakuten",
+      "mid": "",
+      "commission": "3–6% (third-party)",
+      "cookie": "",
+      "source": "https://affilimate.com/blog/luxury-affiliate-programs",
+      "note": "Some sources say the Rakuten program is invite-only; reachable through Sovrn at a lower rate."
+    },
+    {
+      "key": "mytheresa",
+      "name": "Mytheresa",
+      "domain": "mytheresa.com",
+      "network": "cj",
+      "mid": "",
+      "commission": "about 8% (third-party)",
+      "cookie": "30 days",
+      "source": "https://www.mytheresa.com/en-gb/service/affiliate/",
+      "note": "Mytheresa's own page: apply through CJ or Rakuten. Screens for luxury fit."
+    },
+    {
+      "key": "anthropologie",
+      "name": "Anthropologie",
+      "domain": "anthropologie.com",
+      "network": "rakuten",
+      "mid": "",
+      "commission": "7–10% (third-party)",
+      "cookie": "30 days",
+      "source": "https://creator-hero.com/blog/anthropologie-affiliate-program-in-depth-review-pros-and-cons"
+    },
+    {
+      "key": "free-people",
+      "name": "Free People",
+      "domain": "freepeople.com",
+      "network": "rakuten",
+      "mid": "",
+      "commission": "3–11% (third-party, conflicting)",
+      "cookie": "14–30 days",
+      "source": "https://www.freepeople.com/help/affiliates/"
+    },
+    {
+      "key": "jcrew",
+      "name": "J.Crew",
+      "domain": "jcrew.com",
+      "network": "cj",
+      "mid": "",
+      "commission": "about 2.4–3% (third-party)",
+      "cookie": "3 days",
+      "source": "https://uppromote.com/affiliate-directory/j-crew/"
+    },
+    {
+      "key": "madewell",
+      "name": "Madewell",
+      "domain": "madewell.com",
+      "network": "cj",
+      "mid": "",
+      "commission": "1.5–5% (third-party, conflicting)",
+      "cookie": "3 days",
+      "source": "https://uppromote.com/affiliate-directory/madewell/"
+    },
+    {
+      "key": "asos",
+      "name": "ASOS",
+      "domain": "asos.com",
+      "network": "rakuten",
+      "mid": "",
+      "commission": "1–6% (third-party)",
+      "cookie": "45 days",
+      "source": "https://www.creator-hero.com/blog/asos-affiliate-program-in-depth-review-pros-and-cons"
+    },
+    {
+      "key": "mango",
+      "name": "Mango",
+      "domain": "mango.com",
+      "network": "rakuten",
+      "mid": "",
+      "commission": "unverified",
+      "cookie": "",
+      "source": "https://shop.mango.com/us/en/affiliate"
+    },
+    {
+      "key": "hm",
+      "name": "H&M",
+      "domain": "hm.com",
+      "network": "",
+      "mid": "",
+      "commission": "varies by region",
+      "cookie": "",
+      "source": "https://getlasso.co/affiliate/hm/",
+      "note": "Awin in the UK/EU, CJ or Rakuten elsewhere. Use the catch-all until one is joined."
+    },
+    {
+      "key": "quince",
+      "name": "Quince",
+      "domain": "quince.com",
+      "also": [
+        "onequince.com"
+      ],
+      "network": "impact",
+      "mid": "",
+      "commission": "5–10% (third-party)",
+      "cookie": "30 days",
+      "source": "https://affi.io/m/quince",
+      "search": "https://www.quince.com/search?q={q}",
+      "search_checked": "2026-12-11",
+      "note": "Impact links are store-specific: paste the store's deep-link template from Impact into 'template', with {url} where the product URL goes."
+    },
+    {
+      "key": "zara",
+      "name": "Zara",
+      "domain": "zara.com",
+      "network": "",
+      "mid": "",
+      "commission": "none",
+      "cookie": "",
+      "source": "https://uppromote.com/affiliate-directory/zara/",
+      "no_catch_all": true,
+      "note": "No open affiliate program. Zara pieces earn nothing; the 'similar' links are what pay."
+    },
+    {
+      "key": "saks",
+      "name": "Saks Fifth Avenue",
+      "domain": "saksfifthavenue.com",
+      "network": "",
+      "mid": "",
+      "commission": "",
+      "cookie": "",
+      "source": "",
+      "note": "Not researched yet."
+    }
+  ]
+}

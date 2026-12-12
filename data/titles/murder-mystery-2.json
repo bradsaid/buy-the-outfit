@@ -1,0 +1,34 @@
+{
+  "slug": "murder-mystery-2",
+  "title": "Murder Mystery 2",
+  "type": "film",
+  "years": "2023",
+  "network": "Netflix",
+  "costume_designers": [
+    "Debra McGuire"
+  ],
+  "costume_source": "https://www.netflix.com/tudum/articles/adam-sandler-suit-sherwani-murder-mystery-2",
+  "looks": [
+    {
+      "celeb": "jennifer-aniston",
+      "character": "Audrey Spitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "At the Maharajah's wedding festivities in India",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Manish Malhotra",
+          "name": "Beaded lehenga (custom)",
+          "color": "Cream",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.netflix.com/tudum/articles/adam-sandler-suit-sherwani-murder-mystery-2",
+          "source_note": "Netflix Tudum (Mar 2023): costume designer Debra McGuire 'commissioned a cream-colored lehenga covered with beadwork' from Manish Malhotra."
+        }
+      ]
+    }
+  ]
+}

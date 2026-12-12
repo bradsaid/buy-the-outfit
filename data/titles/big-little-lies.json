@@ -1,0 +1,98 @@
+{
+  "slug": "big-little-lies",
+  "title": "Big Little Lies",
+  "type": "series",
+  "years": "2017–2019",
+  "network": "HBO",
+  "costume_designers": [
+    "Alix Friedberg"
+  ],
+  "costume_source": "https://www.wmagazine.com/story/big-little-lies-mommy-style-costume-designer-alix-friedberg",
+  "looks": [
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Madeline Mackenzie",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Somebody's Dead",
+      "scene": "Kindergarten orientation on the first day of school",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Dolce & Gabbana",
+          "name": "Floral dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/story/big-little-lies-mommy-style-costume-designer-alix-friedberg",
+          "source_note": "W Magazine (Mar 2017), interview with costume designer Alix Friedberg: 'Madeline shows up in a floral Dolce & Gabbana dress and heels.' Brand named by the writer."
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Madeline Mackenzie",
+      "season": 1,
+      "episode": 7,
+      "episode_title": "You Get What You Need",
+      "scene": "Audrey Hepburn trivia night, dressed as Holly Golightly from Breakfast at Tiffany's",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": "Céline",
+          "name": "Men's-style white shirt worn as a dress, reworked from a Céline piece",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.cinemablend.com/television/2475368/reese-witherspoons-5-best-fashion-moments-on-big-little-lies",
+          "source_note": "Costume designer Alix Friedberg to Entertainment Weekly (Dec 2017), as reported by CinemaBlend: 'the shirt was a reworked Céline piece.'"
+        },
+        {
+          "category": "accessory",
+          "brand": null,
+          "name": "Sleep mask, bought on Etsy and trimmed by the costume team",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.cinemablend.com/television/2475368/reese-witherspoons-5-best-fashion-moments-on-big-little-lies",
+          "source_note": "Friedberg to EW via CinemaBlend: bought on Etsy and enhanced with trim and eyelashes."
+        },
+        {
+          "category": "earrings",
+          "brand": null,
+          "name": "Tassel earrings, made for the show",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.cinemablend.com/television/2475368/reese-witherspoons-5-best-fashion-moments-on-big-little-lies",
+          "source_note": "Friedberg to EW via CinemaBlend: the tassel earrings were custom-made. CinemaBlend describes them as pink."
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Madeline Mackenzie",
+      "season": 2,
+      "episode": 4,
+      "episode_title": "She Knows",
+      "scene": "At the '70s disco-themed birthday party",
+      "items": [
+        {
+          "category": "pants",
+          "brand": null,
+          "name": "Vintage pants",
+          "color": "Hot pink",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.bustle.com/p/how-the-big-little-lies-fashion-in-season-2-reflects-the-inner-turmoil-of-the-monterey-five-according-to-the-shows-costume-designer-18162122",
+          "source_note": "Friedberg to Bustle (Jul 2019): 'The hot pink pants Witherspoon wears are vintage'; her pink track jacket came from an unnamed teen fashion retailer."
+        }
+      ]
+    }
+  ]
+}

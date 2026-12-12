@@ -1,0 +1,162 @@
+{
+  "slug": "the-drama",
+  "title": "The Drama",
+  "type": "film",
+  "years": "2026",
+  "network": "A24",
+  "costume_designers": [
+    "Katina Danabassis"
+  ],
+  "costume_source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+  "looks": [
+    {
+      "celeb": "zendaya",
+      "character": "Emma",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The opening scenes, when Emma first catches Charlie's attention",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "6397",
+          "name": "Fine-knit sweater",
+          "color": "Chartreuse green",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+          "source_note": "W Magazine's costume feature with costume designer Katina Danabassis (Apr 2, 2026) names the brand; the exact style isn't confirmed."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Emma",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "First-dance rehearsal and the wedding-venue tasting",
+      "items": [
+        {
+          "category": "sweatshirt",
+          "brand": "The Great",
+          "name": "The Slouch Sweatshirt",
+          "color": "True navy",
+          "price": "$185 (W Magazine, Apr 2, 2026)",
+          "product_url": "https://thisisthegreat.com/products/the-slouch-sweatshirt-true-navy",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+          "source_note": "W Magazine (Fawnia Soo Hoo), costume feature built on an interview with costume designer Katina Danabassis, Apr 2, 2026; brand named in the article's narration."
+        },
+        {
+          "category": "skirt",
+          "brand": "6397",
+          "name": "Gathered Skirt (low-slung nylon maxi)",
+          "color": "Black",
+          "price": "$225, marked down from $375 (W Magazine, Apr 2, 2026)",
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+          "source_note": "W Magazine (Fawnia Soo Hoo), costume feature built on an interview with costume designer Katina Danabassis, Apr 2, 2026; brand named in the article's narration."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Emma",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The wedding-photo test session (all-black outfit)",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "YMC",
+          "name": "Boxy sweater",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+          "source_note": "W Magazine (Fawnia Soo Hoo), costume feature built on an interview with costume designer Katina Danabassis, Apr 2, 2026; brand named in the article's narration."
+        },
+        {
+          "category": "jeans",
+          "brand": "YMC",
+          "name": "Deadbeat Trouser (barrel-leg jeans)",
+          "color": "Black",
+          "price": "$255 (W Magazine, Apr 2, 2026)",
+          "product_url": "https://www.endclothing.com/us/ymc-deadbeat-trouser-q4czc-01.html",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+          "source_note": "W Magazine (Fawnia Soo Hoo), costume feature built on an interview with costume designer Katina Danabassis, Apr 2, 2026; brand named in the article's narration."
+        },
+        {
+          "category": "shoes",
+          "brand": "Ralph Lauren",
+          "name": "Pointed Leather Ballet Flat",
+          "color": null,
+          "price": "$199, marked down from $398 (W Magazine, Apr 2, 2026)",
+          "product_url": "https://www.ralphlauren.com/women-footwear-shoes/pointed-leather-ballet-flat/0079581070.html",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+          "source_note": "W Magazine (Fawnia Soo Hoo), costume feature built on an interview with costume designer Katina Danabassis, Apr 2, 2026; brand named in the article's narration ('her go-to Ralph Lauren flats')"
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Emma",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Brainstorming wedding vows with her friends",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "MHL x Mizuno",
+          "name": "Quarter-zip",
+          "color": "Acid green",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+          "source_note": "W Magazine (Fawnia Soo Hoo), costume feature built on an interview with costume designer Katina Danabassis, Apr 2, 2026; brand named in the article's narration."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Emma",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The wedding day, walking down the aisle",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Jenny Yoo",
+          "name": "Lawrence Gown, customized with sheer side panels",
+          "color": "Ivory",
+          "price": "$1,475 made to order (Dec 2026)",
+          "product_url": "https://www.jennyyoo.com/products/lawrence",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+          "source_note": "W Magazine's costume feature (Apr 2, 2026): a Jenny by Jenny Yoo Lawrence gown, with sheer side cut-outs that Zendaya suggested."
+        },
+        {
+          "category": "bag",
+          "brand": null,
+          "name": "Vintage bag, Emma's 'something blue'",
+          "color": "Blue",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.wmagazine.com/culture/zendaya-the-drama-outfits-wedding-dress-shop",
+          "source_note": "Costume designer Katina Danabassis, paraphrased in W Magazine, Apr 2, 2026."
+        }
+      ]
+    }
+  ]
+}

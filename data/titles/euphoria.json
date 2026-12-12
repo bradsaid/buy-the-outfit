@@ -1,0 +1,259 @@
+{
+  "slug": "euphoria",
+  "title": "Euphoria",
+  "type": "series",
+  "years": "2019–",
+  "network": "HBO",
+  "costume_designers": [
+    "Heidi Bivens (seasons 1–2)",
+    "Natasha Newman-Thomas (season 3)"
+  ],
+  "costume_source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+  "looks": [
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Cassie Howard",
+      "season": 2,
+      "episode": 1,
+      "episode_title": "Trying to Get to Heaven Before They Close the Door",
+      "scene": "The New Year's Eve party; Cassie spends much of it in the bathroom",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "House of CB",
+          "name": "Ella mini dress in printed ruched organza mesh",
+          "color": "Sky blue",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
+          "source_note": "Costume designer Heidi Bivens to Interview Magazine (Mel Ottenberg), Jan 11, 2022, named House of CB for Cassie's dress; style name from Uproxx (Dane Rivera), Jan 12, 2022."
+        },
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "White patent leather heeled sandals (bought secondhand)",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
+          "source_note": "Heidi Bivens to Interview Magazine, Jan 2022 ('white Prada heels from The Real Real'); THR, Jul 2022, calls them vintage Prada kitten heels; Uproxx names them Prada appliqued patent leather sandals (sold out)"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Cassie Howard",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Cassie's country-inspired outfit for a school day (the school bathroom scene)",
+      "items": [
+        {
+          "category": "top",
+          "brand": null,
+          "name": "Blue gingham puff-sleeve wrap top",
+          "color": "Blue and white gingham",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
+          "source_note": "The Hollywood Reporter (Fawnia Soo Hoo), Jul 30, 2022, with costume designer Heidi Bivens."
+        },
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Matching floral inverted-pleat mini skirt, built with Seth Pratt",
+          "color": "Blue floral",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
+          "source_note": "The Hollywood Reporter, Jul 30, 2022, with Heidi Bivens."
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Cassie Howard",
+      "season": 2,
+      "episode": 4,
+      "episode_title": "You Who Cannot See, Think of Those Who Can",
+      "scene": "Maddy's birthday party, the hot tub scene",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": "Frankies Bikinis",
+          "name": "Gemma Wrap One-Piece Swimsuit",
+          "color": "Pink (Pink Punch)",
+          "price": null,
+          "product_url": "https://frankiesbikinis.com/products/gemma-wrap-one-piece-swimsuit-pink-punch",
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/sydney-sweeney-bikini-one-piece-swimsuits/amp",
+          "source_note": "The Zoe Report (Valerie Stepanova), Feb 9, 2022, identified the pink cut-out one-piece from Cassie's viral season 2 swim scene; Uproxx (Mar 2023) reports Sweeney wore a Frankies piece in a season 2 episode; Hypebae (Jan 31, 2022) places Cassie's pink swimsuit in episode 4.",
+          "product_url_from": "source article"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Cassie Howard",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The intervention for Rue at Cassie and Lexi's house",
+      "items": [
+        {
+          "category": "sweatshirt",
+          "brand": null,
+          "name": "Corseted cropped sweatshirt",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.bustle.com/style/heidi-bivens-euphorias-costume-designer-zendaya-kept-rue-outfits",
+          "source_note": "Heidi Bivens to Bustle (Alyssa Lapid), Apr 2023: 'the sweatshirt that Cassie's wearing is something I built'"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Cassie Howard",
+      "season": 3,
+      "episode": 3,
+      "episode_title": null,
+      "scene": "Cassie and Nate's wedding (ceremony and reception)",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Wiederhoeft",
+          "name": "Custom wedding gown with a long bustle and twisted skirt (several versions, including minis)",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.bustle.com/style/euphoria-cassie-wedding-dress-maddy-gown-details",
+          "source_note": "Costume designer Natasha Newman-Thomas to Bustle (Alyssa Lapid), Apr 27, 2026; designed with Jackson Wiederhoeft."
+        },
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Platform heels",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.nylon.com/fashion/euphoria-season-3-episode-3-fashion-recap",
+          "source_note": "Nylon (Kevin LeBlanc), Apr 27, 2026, wedding fashion recap."
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Cassie Howard",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "A pink Balenciaga dress later in the season",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Balenciaga",
+          "name": "Pink dress (two matching ones, bought secondhand on Depop)",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+          "source_note": "Costume designer Natasha Newman-Thomas to Coveteur (Marie Lodi), May 12, 2026; secondhand, not a current-season piece."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Rue Bennett",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "A season 2 look that costume designer Heidi Bivens calls 'all thrifted'",
+      "items": [
+        {
+          "category": "vest",
+          "brand": "Jean Paul Gaultier",
+          "name": "Vest, worn over a thrifted vintage thermal",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
+          "source_note": "Heidi Bivens to Interview Magazine, Jan 11, 2022 (spelled 'John Paul Gaultier' in the article); she says the whole look is thrifted."
+        },
+        {
+          "category": "pants",
+          "brand": "Roberto Cavalli",
+          "name": "Vintage pants",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
+          "source_note": "Heidi Bivens to Interview Magazine, Jan 11, 2022: 'the pants are vintage Roberto Cavalli'"
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Rue Bennett",
+      "season": 3,
+      "episode": 1,
+      "episode_title": null,
+      "scene": "Rue's hoodie in the season 3 premiere",
+      "items": [
+        {
+          "category": "sweatshirt",
+          "brand": "Saint Michael",
+          "name": "'Angel of Death' hoodie",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+          "source_note": "Coveteur, May 12, 2026, on costume designer Natasha Newman-Thomas’s season 3 wardrobe."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Rue Bennett",
+      "season": 3,
+      "episode": 3,
+      "episode_title": null,
+      "scene": "A wedding guest at Cassie and Nate's wedding",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "1950s men's suit, worn with a vintage shirt",
+          "color": "Dusty blue",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+          "source_note": "Coveteur, May 12, 2026; color per Nylon, Apr 27, 2026."
+        },
+        {
+          "category": "sneakers",
+          "brand": "Converse",
+          "name": "Sneakers, worn scuffed",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+          "source_note": "Coveteur, May 12, 2026 ('her signature Converse'); also Nylon, Apr 27, 2026."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "blonde",
+  "title": "Blonde",
+  "type": "film",
+  "years": "2022",
+  "network": "Netflix",
+  "costume_designers": [
+    "Jennifer Johnson"
+  ],
+  "costume_source": "https://newsletter.oscars.org/features/blonde-costume-design-jennifer-johnson-interview",
+  "looks": [
+    {
+      "celeb": "ana-de-armas",
+      "character": "Norma Jeane / Marilyn Monroe",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Recreation of the subway-grate scene from The Seven Year Itch",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Re-creation of William Travilla's white pleated halter dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://newsletter.oscars.org/features/blonde-costume-design-jennifer-johnson-interview",
+          "source_note": "Costume designer Jennifer Johnson to A.frame (Academy), Sep 28, 2022; pleating laid out by Jose Bello per Who What Wear, Oct 2022."
+        }
+      ]
+    },
+    {
+      "celeb": "ana-de-armas",
+      "character": "Norma Jeane / Marilyn Monroe",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Recreation of a Some Like It Hot performance look",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Re-creation of Orry-Kelly's beaded nude gown, made by Bill Hargate Costumes",
+          "color": "Nude",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://whowhatwear.com/blonde-movie-costume-designer-interview",
+          "source_note": "Costume designer Jennifer Johnson to Who What Wear (Erin Fitzpatrick), Oct 2022."
+        }
+      ]
+    },
+    {
+      "celeb": "ana-de-armas",
+      "character": "Norma Jeane / Marilyn Monroe",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Recreation of 'Diamonds Are a Girl's Best Friend' from Gentlemen Prefer Blondes",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Re-creation of the pink strapless gown with an oversized bow",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://newsletter.oscars.org/features/blonde-costume-design-jennifer-johnson-interview",
+          "source_note": "A.frame (Academy) interview with Jennifer Johnson, Sep 28, 2022, lists the Gentlemen Prefer Blondes pink gown among the recreations."
+        },
+        {
+          "category": "jewelry",
+          "brand": null,
+          "name": "Imitation diamond jewelry from the dealer House Fisher",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://whowhatwear.com/blonde-movie-costume-designer-interview",
+          "source_note": "Jennifer Johnson to Who What Wear, Oct 2022: Chopard could not supply pieces, so fakes were sourced from David at House Fisher."
+        }
+      ]
+    },
+    {
+      "celeb": "ana-de-armas",
+      "character": "Norma Jeane / Marilyn Monroe",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Recreation of a Niagara look",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Re-creation of the pink dress from Niagara",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://newsletter.oscars.org/features/blonde-costume-design-jennifer-johnson-interview",
+          "source_note": "Jennifer Johnson to A.frame, Sep 28, 2022 (describes the fitting; the article does not detail construction)"
+        }
+      ]
+    },
+    {
+      "celeb": "ana-de-armas",
+      "character": "Norma Jeane / Marilyn Monroe",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Everyday, off-set scenes",
+      "items": [
+        {
+          "category": "pants",
+          "brand": null,
+          "name": "Capri pants",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://whowhatwear.com/blonde-movie-costume-designer-interview",
+          "source_note": "Costume designer Jennifer Johnson to Who What Wear, Oct 2022: 'the everyday uniforms of Capri pants', cut by cutter-fitter Lydia Jakubowski."
+        }
+      ]
+    }
+  ]
+}

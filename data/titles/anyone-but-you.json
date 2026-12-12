@@ -1,0 +1,34 @@
+{
+  "slug": "anyone-but-you",
+  "title": "Anyone but You",
+  "type": "film",
+  "years": "2023",
+  "network": "Sony Pictures",
+  "costume_designers": [
+    "Amelia Gebler"
+  ],
+  "costume_source": "https://www.yahoo.com/lifestyle/sydney-sweeney-anyone-blue-dress-151231250.html",
+  "looks": [
+    {
+      "celeb": "sydney-sweeney",
+      "character": "Bea",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Bea's light-blue off-the-shoulder gown",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Off-the-shoulder silk gown, custom-made by costume designer Amelia Gebler",
+          "color": "Light blue",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.yahoo.com/lifestyle/sydney-sweeney-anyone-blue-dress-151231250.html",
+          "source_note": "StyleCaster (Kleigh Balugo), Apr 24, 2024: 'custom-made by the film's costume designer Amelia Gebler'"
+        }
+      ]
+    }
+  ]
+}

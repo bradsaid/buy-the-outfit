@@ -1,0 +1,564 @@
+{
+  "slug": "only-murders-in-the-building",
+  "title": "Only Murders in the Building",
+  "type": "series",
+  "years": "2021–",
+  "network": "Hulu",
+  "costume_designers": [
+    "Dana Covarrubias"
+  ],
+  "costume_source": "https://www.wmagazine.com/culture/only-murders-in-the-building-costume-designer-dana-covarrubias-coats-selena-gomez-interview",
+  "looks": [
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "True Crime",
+      "scene": "Mabel's marigold faux-fur jacket look, walking the city in the series premiere",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Michael Kors",
+          "name": "Cropped faux fur jacket",
+          "color": "Marigold yellow",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.yahoo.com/lifestyle/only-murders-costume-designer-dana-194400185.html",
+          "source_note": "Costume designer Dana Covarrubias names 'that marigold Michael Kors cropped jacket' in a Q&A with Cosmopolitan (Emma Baty), Aug 22, 2022; also confirmed in CinemaBlend (Sept 2023) and ELLE.com (Sept 6, 2023). Season 1 piece; current availability unknown."
+        },
+        {
+          "category": "boots",
+          "brand": "Kurt Geiger",
+          "name": "Boots",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
+          "source_note": "ELLE.com (Lauren Puckett-Pope), syndicated on Yahoo, Sept 6, 2023: 'the coat is Michael Kors and the boots Kurt Geiger.'"
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 1,
+      "episode": 4,
+      "episode_title": "The Sting",
+      "scene": "Mabel's luxe teddy coat in episode 4",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Sies Marjan",
+          "name": "Teddy coat",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
+          "source_note": "ELLE.com, Sept 6, 2023, with Covarrubias quoted on altering it (the team removed a noisy built-in lining). Sies Marjan ceased operations in 2020, so the coat is no longer sold."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 2,
+      "episode": 3,
+      "episode_title": "The Last Day of Bunny Folger",
+      "scene": "Mabel's lime-green checkerboard knit in episode 3",
+      "items": [
+        {
+          "category": "cardigan",
+          "brand": "Lisa Says Gah",
+          "name": "Checkered knit",
+          "color": "Lime green check",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
+          "source_note": "ELLE.com, Sept 6, 2023: 'the eye-catching piece is undoubtedly the sweater from Lisa Says Gah.' ELLE's shop card for this look is a lookalike from another brand, not the exact piece."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 3,
+      "episode": 5,
+      "episode_title": "Ah, Love!",
+      "scene": "Mabel's 'platonic' date with Tobert",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Farm Rio",
+          "name": "Red mini dress",
+          "color": "Crimson",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
+          "source_note": "ELLE.com, Sept 6, 2023: 'Mabel sports this rich crimson dress from Farm Rio, paired with a simple Zara pearl bag.' ELLE's shop card links Farm Rio's 'Red Shiny Flowers Mini Dress' ($206.50) but doesn't say it is the exact dress."
+        },
+        {
+          "category": "bag",
+          "brand": "Zara",
+          "name": "Pearl bag",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
+          "source_note": "ELLE.com, Sept 6, 2023 (same sentence as the Farm Rio dress). No product link given."
+        },
+        {
+          "category": "necklace",
+          "brand": "Rellery",
+          "name": "Marigold necklace",
+          "color": "Gold",
+          "price": "$155 (ELLE.com shop card, Sept 6, 2023)",
+          "product_url": "https://rellery.com/products/dainty-marigold-necklace",
+          "status": "confirmed",
+          "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
+          "source_note": "Covarrubias told ELLE.com (Sept 6, 2023) she used Rellery marigold necklaces, which Gomez wears with multiple looks across seasons, including the season 1 premiere: 'Marigolds are very important in Mexican iconography and culture.' ELLE's card names it 'Marigold Initial Necklace'; the exact style per scene isn't specified. Also mentioned by E! News, Aug 2022."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Mabel's oxford shoes, season 3",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Angela Scott",
+          "name": "Oxford shoes",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.cinemablend.com/interviews/how-to-dress-like-selena-gomez-in-only-murders-in-the-building-costume-designer",
+          "source_note": "CinemaBlend (Riley Utley), Sept 28, 2023, interview with Covarrubias: many of the oxfords Mabel wears this season 'were by Angela Scott.' (Writer's paraphrase of the designer.)"
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": 1,
+      "episode_title": "Once Upon a Time in the West",
+      "scene": "Hollywood Hills industry party during the trio's Los Angeles trip",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Rotate Birger Christensen",
+          "name": "Sequin-Embellished Mini Dress",
+          "color": "Teal green",
+          "price": "$325 (W Magazine shop link, Sept 12, 2024)",
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
+          "source_note": "W Magazine (Fawnia Soo Hoo), Sept 12, 2024: 'a glittering, sequin-covered teal green mini-dress by Rotate.' Covarrubias discusses the dress's Wizard of Oz inspiration in the same piece but the brand ID is the writer's."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": 1,
+      "episode_title": "Once Upon a Time in the West",
+      "scene": "Meeting with Paramount executive Bev Melon in Los Angeles",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Jacquemus",
+          "name": "Liamo cropped linen jacket",
+          "color": "Khaki",
+          "price": null,
+          "product_url": "https://www.theoutnet.com/en-us/shop/product/jacquemus/jackets/casual-jackets/liamo-cropped-linen-jacket/1647597332521645",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
+          "source_note": "W Magazine, Sept 12, 2024: 'a khaki Jacquemus cropped linen jacket' (W links the Liamo style).",
+          "product_url_from": "source article"
+        },
+        {
+          "category": "skirt",
+          "brand": "Aritzia",
+          "name": "Olive Micro Skirt",
+          "color": null,
+          "price": "$88 (W Magazine, Sept 12, 2024)",
+          "product_url": "https://www.aritzia.com/us/en/product/olive-micro-skirt/116002.html",
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
+          "source_note": "W Magazine, Sept 12, 2024: 'pleated Aritiza [sic] mini-skirt'; product name from W's link."
+        },
+        {
+          "category": "sweater",
+          "brand": "Helmut Lang",
+          "name": "Turtleneck",
+          "color": "Black",
+          "price": "$135 (W Magazine, Sept 12, 2024)",
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
+          "source_note": "W Magazine, Sept 12, 2024: 'a black Helmut Lang turtleneck sweater and thick Wolford tights.'"
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": 3,
+      "episode_title": "Two for the Road",
+      "scene": "At the Arconia murder board when the movie's actors come to study the trio",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": "Akris Punto",
+          "name": "Buffalo Check Wrap Miniskirt",
+          "color": "Black and white",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
+          "source_note": "Identified by W Magazine (Sept 12, 2024) and ELLE.com (Erica Gonzales, Oct 29, 2024, via AOL). ELLE says the exact skirt is sold out."
+        },
+        {
+          "category": "jacket",
+          "brand": "Wilfred",
+          "name": "Collared button-up jacket",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
+          "source_note": "W Magazine, Sept 12, 2024: 'buttoned-up and collared Wilfred jacket.'"
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": 4,
+      "episode_title": "The Stunt Man",
+      "scene": "Patchwork coat in the final scene of episode 4",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Rixo",
+          "name": "Milly Patchwork Suede Coat",
+          "color": "Multicolor patchwork",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
+          "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024, via AOL: the coat 'only appears in the last scene of episode 4'; 'the exact match from Rixo is sold out.'"
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Detective-style pleated trench while working the season's case",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Sandro",
+          "name": "Vino Pleated Trench Coat",
+          "color": null,
+          "price": "$790 (W Magazine shop link, Sept 12, 2024)",
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
+          "source_note": "W Magazine (Sept 12, 2024) and ELLE.com (Oct 29, 2024): 'This pleated version is by the French brand Sandro.'"
+        },
+        {
+          "category": "sweater",
+          "brand": "Ganni",
+          "name": "Argyle sweater",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
+          "source_note": "ELLE.com, Oct 29, 2024, via AOL: 'which pairs nicely with her Ganni argyle sweater.'"
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": 8,
+      "episode_title": "Lifeboat",
+      "scene": "Mabel's two-tone geometric top in episode 8",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Simon Miller",
+          "name": "Two-tone geometric print top",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
+          "source_note": "ELLE.com, Oct 29, 2024: 'In episode 8, she pops in a two-tone geometric print top by Simon Miller.' ELLE links Simon Miller's Wendel Geometric Mesh Top but doesn't say it's the exact style."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": 9,
+      "episode_title": "Escape from Planet Klongo",
+      "scene": "Oxblood croc coat with a striped sweater and leather mini",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Alohas",
+          "name": "Blair two-tone ankle boots",
+          "color": "Black/cream",
+          "price": null,
+          "product_url": "https://alohas.com/en-us/products/blair-black-cream",
+          "status": "identified",
+          "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
+          "source_note": "ELLE.com, Oct 29, 2024: 'She completes the fall-appropriate ensemble with a striped sweater, leather mini skirt, and Alohas two-tone boots.' Style name from ELLE's link."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Black shearling jacket with a contrast-stitch skirt",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": "Cinq à Sept",
+          "name": "Ciara Skirt",
+          "color": "Navy/white",
+          "price": null,
+          "product_url": "https://cinqasept.nyc/products/ciara-skirt-in-navy-white",
+          "status": "identified",
+          "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
+          "source_note": "ELLE.com, Oct 29, 2024: 'Mabel continues her chic skirt streak with this contrast-stitch number from Cinq à Sept.' Style name from ELLE's link."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Two-tone coat over a bright top",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Alice + Olivia",
+          "name": "Nevada Trench Coat",
+          "color": "Two-tone",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
+          "source_note": "ELLE.com, Oct 29, 2024: 'Mabel wraps her vibrant top with a two-tone coat by Alice & Olivia'; ELLE says the exact version is sold out."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 4,
+      "episode": 10,
+      "episode_title": "My Best Friend's Wedding",
+      "scene": "At the wedding in the season 4 finale",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Rebecca Vallance",
+          "name": "Puff-sleeve dress with side slits",
+          "color": "Barbie pink",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
+          "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024: 'She wore a Barbie-pink Rebecca Valance [sic] puff sleeve dress with side slits'; exact style sold out."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 5,
+      "episode": 4,
+      "episode_title": "Dirty Birds",
+      "scene": "Cream pinstripe coat in episode 4",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Favorite Daughter",
+          "name": "The Charles Trench",
+          "color": "Warm sand pinstripe",
+          "price": "$428 (ELLE.com, Oct 28, 2025)",
+          "product_url": "https://shopfavoritedaughter.com/products/the-charles-trench-warm-sand-pinstripe",
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
+          "source_note": "ELLE.com (Erica Gonzales), Oct 28, 2025, via Yahoo: 'This cream pinstriped number by Favorite Daughter'; photo captioned with the episode. Style name from ELLE's shop link."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 5,
+      "episode": 6,
+      "episode_title": "Flatbush",
+      "scene": "Investigating in Flatbush with Charles and Detective Williams",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Veronica Beard",
+          "name": "Blue suit set",
+          "color": "Blue",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
+          "source_note": "ELLE.com, Oct 28, 2025: 'she wears a blue Veronica beard set over a crisp, white button-down top.' ELLE's Veronica Beard shop cards are not confirmed as the exact pieces."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 5,
+      "episode": 8,
+      "episode_title": "Cuckoo Chicks",
+      "scene": "Ladies' night at the Arconia's underground casino",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Retrofête",
+          "name": "Aura Dress",
+          "color": "Gold metallic",
+          "price": "$1,998 (ELLE.com, Oct 28, 2025)",
+          "product_url": "https://retrofete.com/products/aura-dress-gld",
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
+          "source_note": "ELLE.com, Oct 28, 2025: 'She wears a strapless metallic minidress by Retrofête, which you can shop below.'"
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 5,
+      "episode": 9,
+      "episode_title": "LESTR",
+      "scene": "Denim trench layered over a darker-wash jean set",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "L'Agence",
+          "name": "Denim trench coat",
+          "color": "Denim blue",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
+          "source_note": "ELLE.com, Oct 28, 2025: 'a denim trench by L'Agence, layered over a darker wash jean set.' ELLE's card (Bradley Belted Cotton Denim Trench Coat, $402.50 at Saks) is not confirmed as the exact style."
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Cozy rainbow knit in a scene with Richard Kind",
+      "items": [
+        {
+          "category": "cardigan",
+          "brand": "Mother",
+          "name": "Ombré rainbow knit cardigan",
+          "color": "Rainbow ombré",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
+          "source_note": "ELLE.com, Oct 28, 2025: 'The exact cardigan from Mother is sold out.'"
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Black sleeveless shift dress",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Ramy Brook",
+          "name": "Sleeveless shift dress with leather and silver buttons",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
+          "source_note": "ELLE.com, Oct 28, 2025: 'The exact dress is sold out from Ramy Brook.'"
+        }
+      ]
+    },
+    {
+      "celeb": "selena-gomez",
+      "character": "Mabel Mora",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Recurring basics worn across seasons",
+      "items": [
+        {
+          "category": "tights",
+          "brand": "Sheertex",
+          "name": "Sheer tights",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.cinemablend.com/interviews/how-to-dress-like-selena-gomez-in-only-murders-in-the-building-costume-designer",
+          "source_note": "Covarrubias to CinemaBlend, Sept 28, 2023: 'We always use Sheertex tights because she's running around.'"
+        },
+        {
+          "category": "earrings",
+          "brand": "Jennifer Fisher",
+          "name": "Hoop earrings (various styles)",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.eonline.com/news/1341205/decoding-selena-gomezs-coats-and-more-only-murders-in-the-building-style-secrets",
+          "source_note": "E! News (Natalie Finn), Aug 10, 2022: Covarrubias describes Mabel's jewelry as 'including a variety of Jennifer Fisher hoops.'"
+        }
+      ]
+    }
+  ]
+}

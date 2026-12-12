@@ -1,0 +1,130 @@
+# Find the Look (working name)
+
+A static site listing what actors wore in their TV shows and films. Every piece links its source, carries a label for how sure the identification is, and links to a store (or a "similar on Amazon" search).
+
+`node build.js` writes the site to `dist/`. It needs no dependencies.
+
+## Data
+
+| Path | What it holds |
+|---|---|
+| `data/celebs/<slug>.json` | One actor: `name`, a 2–3 sentence career `bio` and its `bio_source`. No personal life. |
+| `data/titles/<slug>.json` | One show or film: `title`, `type` (`series` or `film`), `years`, `network`, `costume_designers`, `costume_source`, and `looks`. |
+| `data/colors.json` | Color and pattern words used to draw the swatch beside each item. |
+
+A look is one outfit in one scene:
+
+```json
+{
+  "celeb": "kristen-bell", "character": "Joanne",
+  "season": 1, "episode": 1, "episode_title": "Pilot",
+  "scene": "At the dinner party where she meets Noah",
+  "items": [{
+    "category": "sweater", "brand": "Brand", "name": "Product name", "color": "Cream",
+    "price": "$298 (Oct 2025)", "product_url": "https://brand.com/...",
+    "status": "confirmed",
+    "source": "https://www.vogue.com/...", "source_note": "Costume designer X to Vogue, Oct 2025"
+  }]
+}
+```
+
+Rules:
+
+- **Every item needs a `source` URL.** The build leaves out any item without one and lists it under Warnings.
+- **`status`** is one of:
+  - `confirmed`: the costume designer, brand, studio or actor named the piece.
+  - `identified`: a fashion publication identified it.
+  - `custom`: made for the production.
+  - `vintage`: vintage or no longer made.
+- **Don't use fan ID sites** (WornOnTV, Spotern, ShopYourTV, TheTake, Reddit, Pinterest) as sources, and don't copy their data.
+- **`product_url`** is optional. Only use a URL you have opened. Run `node scripts/check-links.js` now and then to catch dead ones.
+- **`similar`** (optional) overrides the Amazon search text. Otherwise the build makes one from the color, style words in the name and the category.
+- **No photos of actors**: no stills, screenshots, paparazzi or red-carpet shots. Swatches stand in for photos.
+
+`node scripts/import-research.js file.json` merges a research file shaped `{celebs, titles, looks}` into `data/`. Each look in that file names its title with a `title` slug.
+
+## Pages
+
+| Page | URL |
+|---|---|
+| Home | `/` |
+| Celebrities | `/celebrities/` and `/celebrities/<slug>/` |
+| TV shows | `/shows/<slug>/`, episode by episode |
+| Films | `/movies/<slug>/` |
+| Brands | `/brands/`, plus `/brands/<slug>/` for any brand with two or more pieces |
+| About | `/about/`: sourcing, labels, disclosure |
+| Privacy | `/privacy/`: analytics, ads, shopping links |
+| Search | `/search/` (not indexed), fed by `search-index.json` |
+
+A show or film needs at least 3 pieces (`MIN_TITLE_ITEMS` in `build.js`) for its own page. Below that, its looks appear only on the actor's page, and links point to the anchor there. This keeps thin pages out of search engines.
+
+## Config
+
+`site.config.json` holds:
+
+- `site_name`, `tagline`, `site_url`, `base_path`, `cname`
+- `amazon_tag`: create a separate tracking ID for this site in Amazon Associates, and add the site to the account.
+- `ga4_id`, `contact_email`, `privacy_updated`
+- `affiliate` and `ads`: see below.
+
+To change the name, edit `site_name` and run `scripts/render-og.sh` to redraw the default share image, then re-render the page images (see Share images).
+
+## Affiliate programs
+
+Store links are rewritten when the site is built (`lib/affiliate.js`), so the data keeps plain store URLs. For each link the build uses the first of these that applies:
+
+1. **The store's own network.** The store is in `data/retailers.json` with a `network` (`rakuten`, `awin` or `cj`) and its `mid`, and your publisher ID for that network is in `config.affiliate` (`rakuten_id`, `awin_id`, `cj_pid`).
+2. **The store's `template`**, a deep link with `{url}` in it, for programs not listed above (Impact, for one).
+3. **A catch-all network.** Fill in `skimlinks_id` or `sovrn_key` and every other store link goes through it. Stores with `no_catch_all` (Zara, which has no program) are left alone.
+4. **The plain link.**
+
+Set `"joined": false` on a store to stop linking through it. The build prints how many store links went through each route.
+
+"Similar at Amazon" links are Amazon searches tagged with `amazon_tag`. Skimlinks and Sovrn don't pay on Amazon links, so the tag is still needed. To add "Similar at <store>" links, give the store a `search` template with `{q}` (check it works in a browser first) and list its key in `affiliate.similar_at`. Only Quince has a checked one so far.
+
+Some programs review a site only once their script is on it (Sovrn Commerce does this). Paste that script into `affiliate.script_html` and it goes into every page's `<head>`.
+
+Suggested order:
+
+1. **Now:** Amazon tag, plus Skimlinks (wants about 10 original pages) or Sovrn Commerce. Either covers most stores in the data at once.
+2. **With traffic:** apply directly to the stores that send the most clicks, through Rakuten (Nordstrom, Anthropologie, Free People, ASOS), CJ (Revolve, J.Crew, Madewell, Mytheresa) or Impact (Quince). Fill in the `mid`, and those links stop going through the catch-all, which keeps about a quarter of the commission.
+3. **With a following:** LTK (about 5,000 followers) and ShopMy (about 1,000) are for creators with social accounts.
+
+Commission and cookie figures in `retailers.json` are third-party estimates. Check them in each network's dashboard.
+
+## Ads
+
+Once an ad network approves the site:
+
+- `ads.head_html`: its `<head>` snippet. It goes on content pages only, not About, Privacy or Search.
+- `ads.ads_txt`: its `ads.txt` lines, written to `dist/ads.txt`.
+- `ads.network_name` and `ads.privacy_url`: shown on the privacy page.
+
+Journey by Mediavine starts at about 5,000 sessions a month, Raptive at 25,000 pageviews.
+
+## Share images
+
+Each show, film and actor page has a 1200x630 image for link previews and a 1000x1500 image for Pinterest. Both are drawn from the page's own data (title, swatches, brands), never photos.
+
+```sh
+node build.js && node scripts/render-share-cards.js && node build.js
+```
+
+The script uses headless Chrome and `sips` (macOS), re-renders only pages whose data changed, and deletes images for pages that are gone. The images go in `src/assets/og/` and `src/assets/pins/` and are committed with the site.
+
+## Scripts
+
+| Script | What it does |
+|---|---|
+| `node build.js` | Builds the site to `dist/`. Also writes `reports/data-review.html`, a single page listing every item for checking. |
+| `node scripts/render-share-cards.js` | Draws the share images (see above). `FORCE=1` redraws all of them. |
+| `scripts/render-og.sh` | Draws the default share image from `scripts/og/default.html`. |
+| `node scripts/check-links.js [--stores-only]` | Fetches store and source links and writes `reports/link-check.json`. 404 or 410 means gone. 403 or 429 means the site blocks scripts, so check it in a browser. |
+| `node scripts/verify-sources.js` | Checks that each source page names the item's brand. Writes `reports/source-check.json`. |
+| `node scripts/import-research.js file.json` | Merges a research file into `data/`, skipping looks already there. |
+
+`reports/` is not committed.
+
+## Deploy
+
+`.github/workflows/deploy.yml` builds and publishes to GitHub Pages on every push to `main`, the same setup as the Alone site.
