@@ -1,0 +1,47 @@
+{
+  "verdicts": [
+    {
+      "id": "beetlejuice-beetlejuice#0.0",
+      "verdict": "keep",
+      "reason": "Refinery29 (Irina Grechko, Sept 2024) says Astrid wears a Marie Curie Halloween costume, 'the silver gown, featuring a high neck and full skirt', and quotes Atwood on making 'a period costume' from 'a Japanese fabric that's got metal and nylon in it'. Name, silver color and custom status all match.",
+      "evidence": "https://www.refinery29.com/en-us/2024/09/11778397/beetlejuice-beetlejuice-fashion-costumes"
+    },
+    {
+      "id": "beetlejuice-beetlejuice#1.0",
+      "verdict": "unchecked",
+      "reason": "The cited source is a Yahoo copy of an InStyle article, and InStyle refuses us, so I did not open it. The only other source I opened, Refinery29, describes a 'daisy-print dress with a plaid shirt tied around the waist' in a scene shared with Lydia. It says nothing about Jeremy, a date or chiffon, so it can't confirm this piece.",
+      "evidence": "https://www.refinery29.com/en-us/2024/09/11778397/beetlejuice-beetlejuice-fashion-costumes"
+    },
+    {
+      "id": "wednesday#0.0",
+      "verdict": "fix",
+      "fix": { "color": "Black and brown tie-dye" },
+      "reason": "Refinery29 (Frances Solá-Santiago, Dec 2022) says that in episode 4 Wednesday wears to the school dance 'an Alaïa fall 2021 dress', which Atwood found in the Alaïa store in London. Brand, name and episode hold. But Atwood tells PEOPLE the dress 'was also tie-dyed black and brown', so 'Black' leaves out the designer's own color and pattern.",
+      "evidence": "https://www.refinery29.com/en-gb/2022/12/11226701/netflix-wednesday-addams-fashion-outfits ; https://uk.news.yahoo.com/wednesday-costume-designer-colleen-atwood-140000935.html"
+    },
+    {
+      "id": "wednesday#1.0",
+      "verdict": "keep",
+      "reason": "Atwood to PEOPLE (Yahoo copy, Dec 23, 2022): 'she gets her uniform, which is customized for her.' The PEOPLE piece gives no color, but Netflix Tudum (Nov 23, 2022) quotes Atwood calling it 'a more gray-and-black Wednesday Addams school uniform' instead of the purple-and-white one, which supports 'Black and gray'.",
+      "evidence": "https://uk.news.yahoo.com/wednesday-costume-designer-colleen-atwood-140000935.html ; https://www.netflix.com/tudum/articles/jenna-ortega-wednesday-costumes-colleen-atwood"
+    },
+    {
+      "id": "wednesday#2.0",
+      "verdict": "keep",
+      "reason": "Atwood to Awards Focus (Ben Lei, June 10, 2026): 'Wednesday's stripes are hand-screened onto the fabric. They're not woven that way. We actually print them ourselves.' Coveteur (Sept 4, 2025) has Sutherland on the stripes being 'a hint stronger' and 'hand-printed', which matches the name. No color is given, so leaving color empty is correct.",
+      "evidence": "https://awardsfocus.com/awards/wednesday-costume-designers-colleen-atwood-and-mark-sutherland-on-evolving-nevermore-for-season-2/ ; https://coveteur.com/wednesday-season-2-costumes"
+    },
+    {
+      "id": "wednesday#3.0",
+      "verdict": "keep",
+      "reason": "Coveteur (Marie Lodi, Sept 4, 2025), in the writer's own text: 'When she stages a break-in at the asylum, she trades her scholarly pleats for Adidas tearaway track pants and a glossy black puffer vest.' Brand, name, scene and 'identified' hold. No source I found names the exact model or color, so no store link.",
+      "evidence": "https://coveteur.com/wednesday-season-2-costumes"
+    },
+    {
+      "id": "wednesday#4.0",
+      "verdict": "keep",
+      "reason": "The Netflix Tudum video (Sept 5, 2025) quotes Atwood: 'we just did the sheer eye mask on her', the costume is 'really thin silk bobinette', and 'on the principals, we made our own clothes'. Coveteur names 'Wednesday, Morticia, and Grandmama donning full-on panniers', and Tudum's Sept 8, 2025 feature places the 'Venetian masquerade ball' gala in Episode 7. The scene, name and custom status all hold.",
+      "evidence": "https://www.netflix.com/tudum/videos/wednesday-season-2-costumes-deep-dive-colleen-atwood ; https://coveteur.com/wednesday-season-2-costumes ; https://www.netflix.com/tudum/features/costumes-locations-sets-wednesday-season-2"
+    }
+  ]
+}
