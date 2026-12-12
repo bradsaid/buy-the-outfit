@@ -17,6 +17,7 @@
 //
 //   node scripts/fetch-product-images.js            # fetch photos that are missing
 //   RETRY=1 node scripts/fetch-product-images.js    # also retry pages that failed before
+//   node scripts/fetch-product-images.js --try <url> "<brand>" "<name>"   # test one page, save nothing
 //   FORCE=1 node scripts/fetch-product-images.js    # re-fetch every photo
 'use strict';
 
@@ -146,6 +147,20 @@ async function main() {
     const usedFor = Object.entries(store.images).find(([u, im]) => im.source === img && u !== url);
     if (usedFor) throw new Error(`page names the same photo as another product (${usedFor[0]})`);
     return img;
+  }
+
+  // --try <url> "<brand>" "<name>": can this script read the page and find the product photo?
+  // For researchers checking a candidate store page. Saves nothing.
+  const ti = process.argv.indexOf('--try');
+  if (ti > 0) {
+    const [url, brand = '', name = ''] = process.argv.slice(ti + 1);
+    try {
+      const img = await photoFromPage(url, { brand, name });
+      console.log(`ok    our script can read this page and found the photo:\n      ${img}`);
+    } catch (e) {
+      console.log(`FAIL  ${e.message}`);
+    }
+    return;
   }
 
   async function savePhoto(imgUrl, key, label) {

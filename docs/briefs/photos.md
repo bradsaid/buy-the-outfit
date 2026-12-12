@@ -17,6 +17,9 @@ For each piece:
 - Never substitute a different or "similar" piece. If you can't find the exact piece anywhere but its own store, leave it out and say so in the notes.
 - Don't use Amazon, eBay, Poshmark, The RealReal or other resale or marketplace listings.
 - Don't try to get around a site that blocks you; note it and move on.
+- A store your own browsing can't open may still work for our script, and the reverse. Before you give up on a page, or before you give it as the answer, test it with ours:
+  node scripts/fetch-product-images.js --try "<url>" "<brand>" "<name>"
+  "ok" means our script found the product photo there (it saves nothing). "FAIL" means we can't use that page; try another store. Prefer pages that print "ok". Don't run it more than about twice a minute on one store.
 
 Write JSON to {{OUT}}/photos.json in exactly this shape:
 {
