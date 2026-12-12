@@ -19,6 +19,8 @@ We build one person at a time, all the way through, in roster order. Each step h
 
 Steps 2 and 3 run at the same time; both need step 1's map.
 
+Steps 2 and 3 also carry **repairs**: the person's pieces already on the site that have no store page we could check (and so no photo). The researcher looks for the same piece at other stores, and the import adds those stores to the item.
+
 **Check** means `node scripts/check-research.js research/people/<slug>/<file>.json`. Errors must be fixed before importing. Warnings are judgment calls: read each one.
 
 **Import** means `node scripts/import-research.js research/people/<slug>/<file>.json`. It never overwrites what's already on file, so it's safe to re-run.

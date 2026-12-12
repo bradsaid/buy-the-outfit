@@ -55,6 +55,29 @@ function existingApps() {
   return lines.length ? lines.join('\n') : '- Nothing yet.';
 }
 
+// This person's pieces already on the site that can't be promoted yet: no store link we could
+// check, so no photo. The researcher looks for the same piece at other stores.
+function repairs(kindWanted) {
+  const images = fs.existsSync(path.join(ROOT, 'data/images.json')) ? read(path.join(ROOT, 'data/images.json')) : { images: {}, failed: {} };
+  const lines = [];
+  const consider = (it, where) => {
+    if (['custom', 'vintage'].includes(it.status) || it.color_sold_out || !it.brand) return;
+    if (it.product_url && images.images && images.images[it.product_url]) return;
+    const why = !it.product_url ? 'no store link yet' : `store link refused our check (${(images.failed[it.product_url] || {}).reason || 'not checked yet'}): ${it.product_url}`;
+    lines.push(`- ${it.brand} | ${it.name} | ${it.color || 'color not given'} | worn in ${where} | ${why}`);
+  };
+  if (kindWanted === 'screen') {
+    for (const f of fs.readdirSync(path.join(ROOT, 'data/titles')).filter((x) => x.endsWith('.json'))) {
+      const t = read(path.join(ROOT, 'data/titles', f));
+      for (const l of t.looks || []) if (l.celeb === slug) for (const it of l.items || []) consider(it, `${t.title}${l.season != null ? ` S${l.season}${l.episode != null ? `E${l.episode}` : ''}` : ''}`);
+    }
+  } else {
+    const p = path.join(ROOT, 'data/appearances', `${slug}.json`);
+    if (fs.existsSync(p)) for (const a of read(p).appearances || []) for (const it of a.items || []) consider(it, `${a.event} (${a.date})`);
+  }
+  return lines.length ? lines.join('\n') : '- None.';
+}
+
 const rank = { high: 0, medium: 1, low: 2, none: 3 };
 const titles = () => (profile.on_screen_map || []).filter((t) => t.coverage !== 'none')
   .sort((a, b) => (rank[a.coverage] ?? 3) - (rank[b.coverage] ?? 3))
@@ -76,6 +99,7 @@ const fill = {
   TITLES: titles, APPEARANCES: apps, STYLISTS: stylists,
   SITE_TITLES: () => fs.readdirSync(path.join(ROOT, 'data/titles')).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, '')).join(', '),
   EXISTING: () => (kind === 'off-screen' ? existingApps() : existingScreen()),
+  REPAIRS: () => repairs(kind === 'off-screen' ? 'off' : 'screen'),
 };
 text = text.replace(/\{\{([A-Z_]+)\}\}/g, (m, k) => {
   if (!(k in fill)) throw new Error(`Unknown placeholder ${m} in docs/briefs/${kind}.md`);

@@ -84,6 +84,13 @@ for (const file of process.argv.slice(2)) {
     if ((a.items || []).length && !a.items.some((it) => isHttp(it.product_url))) add('WARN', w, 'nothing in this appearance can be bought');
     for (const it of a.items || []) checkItem(it, w, seen);
   }
+
+  for (const rep of r.repairs || []) {
+    const w = `${f} › repair ${rep.brand} ${rep.name}`;
+    if (!rep.brand || !rep.name) add('ERROR', w, 'repair without brand and name');
+    if (!(rep.alt_urls || []).length) add('WARN', w, 'repair without store URLs');
+    for (const a of rep.alt_urls || []) if (!isHttp(a) || BANNED.test(a)) add('ERROR', w, `bad store URL: ${a}`);
+  }
 }
 
 const errors = issues.filter((x) => x.startsWith('ERROR')).length;

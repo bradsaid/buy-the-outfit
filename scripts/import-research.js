@@ -4,6 +4,8 @@
 //   titles:      [{ slug, title, type, years, network, costume_designers, costume_source }]
 //   looks:       [{ celeb, title, character, season, episode, episode_title, scene, items }]
 //   appearances: [{ celeb, date, event, place, kind, summary, items }]
+//   repairs:     [{ brand, name, alt_urls }]  more stores for pieces already on file (matched by
+//                person, brand and name); the photo script then tries them
 //
 // New people and titles get new files. For a person already on file, empty fields are filled in
 // (bio, credits, stylists...) but nothing written by hand is overwritten. Looks and appearances are
@@ -14,7 +16,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const write = (p, obj) => fs.writeFileSync(p, JSON.stringify(obj, null, 2) + '\n');
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
-const counts = { celebs: 0, updated: 0, titles: 0, looks: 0, appearances: 0, items: 0, skipped: 0 };
+const counts = { celebs: 0, updated: 0, titles: 0, looks: 0, appearances: 0, items: 0, skipped: 0, repaired: 0 };
 const empty = (v) => v == null || v === '' || (Array.isArray(v) && !v.length);
 const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
@@ -74,5 +76,38 @@ for (const file of process.argv.slice(2)) {
     counts.appearances++;
     counts.items += (a.items || []).length;
   }
+
+  // Repairs: the person is the research folder's name (research/people/<slug>/...) unless given.
+  const folderSlug = (file.match(/people\/([^/]+)\//) || [])[1];
+  for (const rep of r.repairs || []) {
+    const who = rep.celeb || folderSlug;
+    const urls = (rep.alt_urls || []).filter((u) => /^https?:\/\//.test(u));
+    if (!who || !urls.length) { counts.skipped++; continue; }
+    let hit = 0;
+    const fix = (it) => {
+      if (norm(it.brand) !== norm(rep.brand) || norm(it.name) !== norm(rep.name)) return false;
+      const all = [it.product_url, ...(it.alt_urls || []), ...urls].filter(Boolean);
+      const uniq = [...new Set(all)];
+      it.product_url = uniq[0];
+      it.alt_urls = uniq.slice(1);
+      if (!it.alt_urls.length) delete it.alt_urls;
+      return true;
+    };
+    for (const f of fs.readdirSync(path.join(ROOT, 'data/titles')).filter((x) => x.endsWith('.json'))) {
+      const p = path.join(ROOT, 'data/titles', f);
+      const t = read(p);
+      let changed = false;
+      for (const l of t.looks || []) if (l.celeb === who) for (const it of l.items || []) if (fix(it)) { changed = true; hit++; }
+      if (changed) write(p, t);
+    }
+    const ap = path.join(ROOT, 'data/appearances', `${who}.json`);
+    if (fs.existsSync(ap)) {
+      const cur = read(ap);
+      let changed = false;
+      for (const a of cur.appearances || []) for (const it of a.items || []) if (fix(it)) { changed = true; hit++; }
+      if (changed) write(ap, cur);
+    }
+    if (hit) counts.repaired++; else { console.warn(`Repair matched nothing: ${rep.brand} | ${rep.name}`); counts.skipped++; }
+  }
 }
-console.log(`Imported ${counts.celebs} new people (${counts.updated} updated), ${counts.titles} titles, ${counts.looks} looks, ${counts.appearances} appearances (${counts.items} items); ${counts.skipped} skipped as duplicates or unmatched.`);
+console.log(`Imported ${counts.celebs} new people (${counts.updated} updated), ${counts.titles} titles, ${counts.looks} looks, ${counts.appearances} appearances (${counts.items} items), ${counts.repaired} repairs; ${counts.skipped} skipped as duplicates or unmatched.`);

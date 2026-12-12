@@ -12,6 +12,10 @@ Already on the site for this person (don't repeat these pieces; adding new piece
 
 For each title, find every piece someone credible has identified, scene by scene or episode by episode, and where to buy it. Aim for as many well-sourced, buyable pieces as exist; there is no cap. Work through the titles in order and finish the best-documented ones fully before moving on. For a series, give season and episode only when the source states them or names the episode; otherwise null, and say what the source says in the scene ("in season 2").
 
+Repairs: these pieces are already on the site but can't be promoted yet, because we have no store page we could check (most small brand stores refuse scripts, so we can't confirm the page or get its photo). For each, look for the same exact piece (same name and color) for sale at other stores, especially large ones, and give up to 3 store URLs. Skip any you can't find; never substitute a different piece.
+Format: brand | name | color | where worn | problem
+{{REPAIRS}}
+
 {{RULES}}
 
 Write JSON to {{OUT}}/on_screen.json in exactly this shape:
@@ -25,7 +29,8 @@ Write JSON to {{OUT}}/on_screen.json in exactly this shape:
       "price": "$298 (Oct 2025)", "product_url": "https://... or null", "alt_urls": ["https://..."],
       "status": "confirmed", "source": "https://...", "source_note": "Costume designer X to Vogue, Oct 2025"
     }]
-  }]
+  }],
+  "repairs": [{"brand": "Brand", "name": "Product name as listed above", "alt_urls": ["https://..."]}]
 }
 Include a "titles" record for every title you use, even if it's already on the site. One look = one outfit in one scene; several looks can share an episode.
 Also write {{OUT}}/on_screen_notes.md: sources used, sites that blocked you, pieces you left out and why, and anything doubtful.
