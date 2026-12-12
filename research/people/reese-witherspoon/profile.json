@@ -1,0 +1,482 @@
+{
+  "celebs": [
+    {
+      "slug": "reese-witherspoon",
+      "name": "Reese Witherspoon",
+      "department": "women",
+      "bio": "Reese Witherspoon broke through in 1999 as Tracy Flick in Election, then became a star as Elle Woods in Legally Blonde (2001) and its 2003 sequel and led the box-office hit Sweet Home Alabama. She won the Academy Award for Best Actress for playing June Carter Cash in Walk the Line (2005), a role that also brought her Golden Globe, BAFTA and SAG awards, and earned a second Oscar nomination for Wild (2014). Through her company Hello Sunshine she has produced and starred in HBO's Big Little Lies, which won her a Primetime Emmy as a producer of the Outstanding Limited Series, Hulu's Little Fires Everywhere, and Apple TV+'s The Morning Show (2019–), where she plays anchor Bradley Jackson.",
+      "bio_source": "https://en.wikipedia.org/wiki/Reese_Witherspoon",
+      "credits": [
+        {
+          "title": "You're Cordially Invited",
+          "year": "2025",
+          "type": "film",
+          "role": "Margot",
+          "network": "Amazon MGM Studios"
+        },
+        {
+          "title": "Your Place or Mine",
+          "year": "2023",
+          "type": "film",
+          "role": "Debbie Dunne",
+          "network": "Netflix"
+        },
+        {
+          "title": "Little Fires Everywhere",
+          "year": "2020",
+          "type": "series",
+          "role": "Elena Richardson",
+          "network": "Hulu"
+        },
+        {
+          "title": "The Morning Show",
+          "year": "2019–",
+          "type": "series",
+          "role": "Bradley Jackson",
+          "network": "Apple TV+"
+        },
+        {
+          "title": "A Wrinkle in Time",
+          "year": "2018",
+          "type": "film",
+          "role": "Mrs. Whatsit",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Home Again",
+          "year": "2017",
+          "type": "film",
+          "role": "Alice Kinney",
+          "network": "Open Road Films"
+        },
+        {
+          "title": "Big Little Lies",
+          "year": "2017–2019",
+          "type": "series",
+          "role": "Madeline Martha Mackenzie",
+          "network": "HBO"
+        },
+        {
+          "title": "Hot Pursuit",
+          "year": "2015",
+          "type": "film",
+          "role": "Officer Rose Cooper",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Inherent Vice",
+          "year": "2014",
+          "type": "film",
+          "role": "Penny Kimball",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "The Good Lie",
+          "year": "2014",
+          "type": "film",
+          "role": "Carrie Davis",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Wild",
+          "year": "2014",
+          "type": "film",
+          "role": "Cheryl Strayed",
+          "network": "Fox Searchlight"
+        },
+        {
+          "title": "Mud",
+          "year": "2012",
+          "type": "film",
+          "role": "Juniper",
+          "network": "Roadside Attractions"
+        },
+        {
+          "title": "This Means War",
+          "year": "2012",
+          "type": "film",
+          "role": "Lauren Scott",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Water for Elephants",
+          "year": "2011",
+          "type": "film",
+          "role": "Marlena Rosenbluth",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "How Do You Know",
+          "year": "2010",
+          "type": "film",
+          "role": "Lisa Jorgenson",
+          "network": "Sony Pictures"
+        },
+        {
+          "title": "Four Christmases",
+          "year": "2008",
+          "type": "film",
+          "role": "Kate Kinkaid",
+          "network": "New Line Cinema"
+        },
+        {
+          "title": "Walk the Line",
+          "year": "2005",
+          "type": "film",
+          "role": "June Carter Cash",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Just like Heaven",
+          "year": "2005",
+          "type": "film",
+          "role": "Elizabeth Masterson",
+          "network": "DreamWorks SKG"
+        },
+        {
+          "title": "Vanity Fair",
+          "year": "2004",
+          "type": "film",
+          "role": "Becky Sharp",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Legally Blonde 2: Red, White & Blonde",
+          "year": "2003",
+          "type": "film",
+          "role": "Elle Woods",
+          "network": "MGM"
+        },
+        {
+          "title": "Sweet Home Alabama",
+          "year": "2002",
+          "type": "film",
+          "role": "Melanie Smooter",
+          "network": "Touchstone Pictures"
+        },
+        {
+          "title": "Legally Blonde",
+          "year": "2001",
+          "type": "film",
+          "role": "Elle Woods",
+          "network": "MGM"
+        },
+        {
+          "title": "Friends",
+          "year": "2000",
+          "type": "series",
+          "role": "Jill Green",
+          "network": "NBC"
+        },
+        {
+          "title": "Election",
+          "year": "1999",
+          "type": "film",
+          "role": "Tracy Flick",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Cruel Intentions",
+          "year": "1999",
+          "type": "film",
+          "role": "Annette Hargrove",
+          "network": "Columbia Pictures"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Reese_Witherspoon_filmography",
+      "stylists": [
+        {
+          "name": "Petra Flannery",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/reese-witherspoon-pink-prada-dress-legally-blonde-25th-anniversary-lexi-minetree/"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "You're Cordially Invited",
+      "slug": "youre-cordially-invited",
+      "type": "film",
+      "years": "2025",
+      "network": "Amazon MGM Studios",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Your Place or Mine",
+      "slug": "your-place-or-mine",
+      "type": "film",
+      "years": "2023",
+      "network": "Netflix",
+      "costume_designers": [
+        "Sophie de Rakoff"
+      ],
+      "costume_source": "https://www.bustle.com/entertainment/sophie-de-rakoff-legally-blonde-bunny-costume",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Morning Show",
+      "slug": "the-morning-show",
+      "type": "series",
+      "years": "2019–",
+      "network": "Apple TV+",
+      "costume_designers": [
+        "Sophie de Rakoff"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon",
+      "coverage": "medium",
+      "articles": [
+        "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon",
+        "https://www.bustle.com/entertainment/sophie-de-rakoff-legally-blonde-bunny-costume",
+        "https://www.thezoereport.com/culture/the-morning-show-womens-suiting",
+        "https://www.americanamanhasset.com/fashion-news/lafayette148-x-the-morning-show/",
+        "https://www.marieclaire.com/fashion/reese-witherspoon-fall-2024-wide-leg-denim-trend/"
+      ]
+    },
+    {
+      "title": "Home Again",
+      "slug": "home-again",
+      "type": "film",
+      "years": "2017",
+      "network": "Open Road Films",
+      "costume_designers": [
+        "Courtney Bright"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/home_again_2017/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Big Little Lies",
+      "slug": "big-little-lies",
+      "type": "series",
+      "years": "2017–2019",
+      "network": "HBO",
+      "costume_designers": [
+        "Alix Friedberg"
+      ],
+      "costume_source": "https://www.wmagazine.com/story/big-little-lies-mommy-style-costume-designer-alix-friedberg",
+      "coverage": "low",
+      "articles": [
+        "https://www.wmagazine.com/story/big-little-lies-mommy-style-costume-designer-alix-friedberg",
+        "https://www.thezoereport.com/p/reese-witherspoons-floral-blouse-in-big-little-lies-season-2-episode-5-is-from-this-it-girl-brand-18176777",
+        "https://www.whowhatwear.com/big-little-lies-season-2-outfits",
+        "https://www.cinemablend.com/television/2475368/reese-witherspoons-5-best-fashion-moments-on-big-little-lies",
+        "https://www.bustle.com/p/how-the-big-little-lies-fashion-in-season-2-reflects-the-inner-turmoil-of-the-monterey-five-according-to-the-shows-costume-designer-18162122",
+        "https://www.mic.com/articles/172495/an-exhaustive-guide-to-madeline-martha-mackenzies-iconic-wardrobe-on-big-little-lies"
+      ]
+    },
+    {
+      "title": "Hot Pursuit",
+      "slug": "hot-pursuit",
+      "type": "film",
+      "years": "2015",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Catherine Marie Thomas"
+      ],
+      "costume_source": "https://www.motionpictures.org/2015/05/wardrobe-change-costume-designer-catherine-marie-thomass-many-looks-for-hot-pursuit/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Legally Blonde",
+      "slug": "legally-blonde",
+      "type": "film",
+      "years": "2001",
+      "network": "MGM",
+      "costume_designers": [
+        "Sophie de Rakoff"
+      ],
+      "costume_source": "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design",
+      "coverage": "low",
+      "articles": [
+        "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design",
+        "https://www.bustle.com/entertainment/sophie-de-rakoff-legally-blonde-bunny-costume",
+        "https://www.wmagazine.com/fashion/reese-witherspoon-lexi-minetree-elle-legally-blonde-celebrity-style",
+        "https://www.thezoereport.com/culture/reese-witherspoon-lexi-minetree-ellle-woods-celebrity-style"
+      ]
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-06-23",
+      "event": "Elle world premiere (Prime Video)",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.purewow.com/news/reese-witherspoon-sheer-dress-elle-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-06-20",
+      "event": "Elle World pop-up launch, Legally Blonde 25th anniversary",
+      "place": "Hall des Lumières, New York",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/reese-witherspoon-pink-prada-dress-legally-blonde-25th-anniversary-lexi-minetree/",
+        "https://www.wmagazine.com/fashion/reese-witherspoon-lexi-minetree-elle-legally-blonde-celebrity-style",
+        "https://www.thezoereport.com/culture/reese-witherspoon-lexi-minetree-ellle-woods-celebrity-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-06",
+      "event": "Harper's Bazaar Women of the Year Awards 2025 (Cultural Icon award)",
+      "place": "Claridge's, London",
+      "kind": "award show",
+      "articles": [
+        "https://tomandlorenzo.com/2025/11/reese-witherspoon-at-the-harpers-bazaar-women-of-the-year-awards-in-or-out/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025",
+      "event": "Gone Before Goodbye book tour, final day",
+      "place": "Not stated",
+      "kind": "press tour",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/reese-witherspoon-victoria-beckham-midi-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10",
+      "event": "Promoting The Morning Show season 4 and Gone Before Goodbye (burgundy Altuzarra and Tory Burch look)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/reese-witherspoon-colour-drenching-merlot-outfit/",
+        "https://www.aol.com/shopping/style/article/reese-witherspoon-suits-2025-143428881.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09",
+      "event": "Promoting The Morning Show season 4 (Bottega Veneta navy skirt suit)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/reese-witherspoon-navy-skirt-suit/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-09",
+      "event": "The Morning Show season 4 world premiere",
+      "place": "Museum of Modern Art, New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jennifer-aniston-reese-witherspoon-the-morning-show-premiere-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-18",
+      "event": "Cannes Lions 2025, Hello Sunshine session",
+      "place": "Cannes, France",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/reese-witherspoon-little-white-dress-alexander-mcqueen/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-01",
+      "event": "F1: The Academy screening (Hello Sunshine and Netflix)",
+      "place": "The Fillmore, Miami",
+      "kind": "premiere",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/reese-witherspoon-white-mini-dress-chanel/",
+        "https://www.marieclaire.com/fashion/reese-witherspoon-little-white-dress-alexander-mcqueen/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-29",
+      "event": "Good Morning America appearance, You're Cordially Invited press tour",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.yournextshoes.com/reese-witherspoon-youre-cordially-invited/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-28",
+      "event": "You're Cordially Invited New York screening",
+      "place": "Jazz at Lincoln Center, New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.goodmorningamerica.com/style/story/reese-witherspoon-nyc-skirt-suit-youre-cordially-invited-118219094",
+        "https://tomandlorenzo.com/2025/01/reese-witherspoon-and-will-ferrell-at-the-youre-cordially-invited-new-york-screening/",
+        "https://www.yournextshoes.com/reese-witherspoon-youre-cordially-invited/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01",
+      "event": "You're Cordially Invited London special screening",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://tomandlorenzo.com/2025/01/will-ferrell-and-reese-witherspoon-at-the-youre-cordially-invited-london-special-screening/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-10-29",
+      "event": "WSJ. Magazine 2024 Innovator Awards",
+      "place": "Museum of Modern Art, New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.foxnews.com/entertainment/reese-witherspoon-penelope-cruz-linda-evangelista-turn-heads-star-studded-red-carpet-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-15",
+      "event": "76th Primetime Emmy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/reese-witherspoon/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-24",
+      "event": "30th SAG Awards",
+      "place": "Shrine Auditorium, Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/reese-witherspoon-style-evolution"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-01-14",
+      "event": "29th Critics Choice Awards",
+      "place": "Barker Hangar, Santa Monica",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/critics-choice-awards-2024-red-carpet-dresses"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-01-07",
+      "event": "81st Golden Globe Awards",
+      "place": "The Beverly Hilton, Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/golden-globes-red-carpet-dresses-2024"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}
