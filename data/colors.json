@@ -156,7 +156,9 @@
     "light amethyst": "#c9a7d8",
     "maple": "#7a4a26",
     "platinum": "#d9d9d6",
-    "caramelo": "#a86b3c"
+    "caramelo": "#a86b3c",
+    "natural": "#d8c8a8",
+    "persimmon": "#e4572e"
   },
   "patterns": {
     "stripe": "stripe",
@@ -237,7 +239,8 @@
         "sand",
         "stone",
         "nude",
-        "khaki"
+        "khaki",
+        "natural"
       ]
     },
     "brown": {
@@ -322,7 +325,8 @@
         "salmon",
         "melon",
         "rust",
-        "terracotta"
+        "terracotta",
+        "persimmon"
       ]
     },
     "yellow": {
