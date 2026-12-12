@@ -237,9 +237,9 @@
           "color": "Light blue",
           "price": null,
           "product_url": null,
-          "status": "identified",
-          "source": "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon",
-          "source_note": "W Magazine, identified, Oct 2023"
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com.au/fashion/morning-wars-fashion/",
+          "source_note": "Costume designer Sophie de Rakoff to Marie Claire Australia (Chanelle Mansour), Sep 27, 2023: \"the David Koma ice blue suit that she wears in the first episode\". W Magazine (Oct 2023) also identifies it."
         }
       ]
     },
@@ -247,7 +247,7 @@
       "celeb": "reese-witherspoon",
       "character": "Bradley Jackson",
       "season": 3,
-      "episode": null,
+      "episode": 7,
       "episode_title": null,
       "scene": "Anchoring the evening news in a monochrome burgundy suit",
       "items": [
@@ -260,7 +260,7 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.bustle.com/entertainment/sophie-de-rakoff-legally-blonde-bunny-costume",
-          "source_note": "De Rakoff to Bustle (Oct 2023): 'a custom-made suit from Lafayette 148… burgundy on burgundy on burgundy.' Made with creative director Emily Smith; W Magazine also mentions it."
+          "source_note": "De Rakoff to Bustle (Oct 2023): 'a custom-made suit from Lafayette 148… burgundy on burgundy on burgundy.' De Rakoff to Marie Claire Australia (Sep 27, 2023): \"in episode seven she's got a burgundy suit with a burgundy shirt underneath\". W Magazine says de Rakoff and Lafayette 148 designed a slate of suits, including a burgundy one."
         }
       ]
     },
