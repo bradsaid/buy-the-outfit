@@ -59,8 +59,10 @@
           "name": "Lidia Slingback Pumps",
           "color": "Bordeaux",
           "price": null,
-          "product_url": null,
-          "alt_urls": [],
+          "product_url": "https://www.net-a-porter.com/en-us/shop/product/paris-texas/shoes/high-heel/lidia-105-patent-leather-slingback-pumps/1647597315079715",
+          "alt_urls": [
+            "https://www.harrods.com/en-us/p/paris-texas-patent-leather-lidia-slingback-pumps-105-000000000007632573"
+          ],
           "status": "identified",
           "source": "http://tomandlorenzo.com/2025/12/the-housemaid-star-sydney-sweeney-in-alex-perry-on-the-tonight-show-starring-jimmy-fallon/",
           "source_note": "Tom + Lorenzo style credits, Dec 2025; Bordeaux color per Harper's Bazaar, Dec 2025"
@@ -91,8 +93,7 @@
           "name": "Arcadie Matelassé Nappa Leather Bag",
           "color": "Caramel",
           "price": null,
-          "product_url": null,
-          "alt_urls": [],
+          "product_url": "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB142_AN88_F098L_V_OON",
           "status": "identified",
           "source": "https://www.aol.com/articles/sydney-sweeney-bloody-good-time-183200246.html",
           "source_note": "Harper's Bazaar (via AOL), identified, Dec 2025"
@@ -136,8 +137,10 @@
           "name": "Corduroy Backpack",
           "color": "Ebony",
           "price": null,
-          "product_url": null,
-          "alt_urls": [],
+          "product_url": "https://www.selfridges.com/US/en/product/miu-miu-brand-appliqu-large-cotton-corduroy-backpack_R04572776/",
+          "alt_urls": [
+            "https://www.harrods.com/en-gb/p/miu-miu-large-corduroy-leather-trim-backpack-000000000007949089"
+          ],
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/866245/sydney-sweeney-five-designer-outfit-changes-in-24-hours",
           "source_note": "Hello! Fashion, identified by name, Nov 2025; Harper's Bazaar also names a Miu Miu corduroy backpack"
@@ -272,7 +275,9 @@
           "color": "Black",
           "price": "$3,200 (Jun 2025)",
           "product_url": "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB142_AN88_F0002_V_OON",
-          "alt_urls": [],
+          "alt_urls": [
+            "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB142_AN88_F098L_V_OON"
+          ],
           "status": "identified",
           "source": "https://www.bustle.com/style/sydney-sweeney-exposed-bra-trend-miu-miu-event",
           "source_note": "Bustle, identified, June 2025"

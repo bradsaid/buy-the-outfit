@@ -1,0 +1,38 @@
+{
+  "repairs": [
+    {
+      "brand": "Miu Miu",
+      "name": "Arcadie Matelassé Nappa Leather Bag",
+      "alt_urls": [
+        "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB142_AN88_F098L_V_OON"
+      ],
+      "note": "Opened, Dec 2026: miumiu.com US lists it in Caramel (code 5BB142_AN88_F098L), $3,500, in stock. The page title names the bag and its photo is the caramel bag. Miu Miu uses this name for three sizes, and no source says which size she carried. This is the regular size, the same code as her black Arcadie in June 2025. The smaller caramel page (5BB123) now redirects to the homepage. FWRD lists an 'Arcadie Bag in Caramel' (MIUF-WY245, $3,370), but its size isn't shown and FWRD timed out when I tried to open it, so I left it out."
+    },
+    {
+      "brand": "Miu Miu",
+      "name": "Corduroy Backpack",
+      "alt_urls": [
+        "https://www.selfridges.com/US/en/product/miu-miu-brand-appliqu-large-cotton-corduroy-backpack_R04572776/",
+        "https://www.harrods.com/en-gb/p/miu-miu-large-corduroy-leather-trim-backpack-000000000007949089"
+      ],
+      "note": "Seen in search, Dec 2026, but not opened: Selfridges and Harrods both refused my check (403). Selfridges lists this backpack in EBANO (Italian for ebony), 29.5 x 25 x 12.5 cm, £1,930 / about $2,300. Harrods lists the Large Corduroy Leather-Trim Backpack in F0192, Miu Miu's code for Ebony. Both are the large size (Miu Miu code 5BZ042). Her size isn't confirmed. The small 5BZ043 Ebony page on miumiu.com now redirects to the homepage. Check that the photo shows the ebony bag."
+    },
+    {
+      "brand": "Paris Texas",
+      "name": "Lidia Slingback Pumps",
+      "alt_urls": [
+        "https://www.net-a-porter.com/en-us/shop/product/paris-texas/shoes/high-heel/lidia-105-patent-leather-slingback-pumps/1647597315079715",
+        "https://www.harrods.com/en-us/p/paris-texas-patent-leather-lidia-slingback-pumps-105-000000000007632573"
+      ],
+      "note": "Seen in search, Dec 2026, but not opened: Net-a-Porter and Harrods both refused my check (403). Net-a-Porter lists the Lidia 105 in patent leather that its copy calls 'Rouge Noir' and its color field calls burgundy, $695, with some sizes sold out. Harrods lists the Lidia Slingback Pumps 105 in Wine. Harper's Bazaar's 'Bordeaux' describes the color rather than naming it, and this is the only dark-red patent Lidia I found. Her heel height isn't confirmed."
+    },
+    {
+      "brand": "Danielle Guizio",
+      "name": "Scoop Neck Knit Top",
+      "alt_urls": [
+        "https://www.revolve.com/danielle-guizio-scoop-neck-knit-top/dp/DGUI-WS51/"
+      ],
+      "note": "Seen in search, Dec 2026, but not opened: Revolve timed out on my check. Revolve lists it as 'GUIZIO Scoop Neck Knit Top in Allure Blue', $248, with the same style name as the brand's URL. Allure Blue is the only color shown, and it also names the matching Knit Dual-Color Mini Skirt (DGUI-WQ14), so it should be the baby-blue, lime-trim set. Stock isn't confirmed. Check the photo shows the lime trim."
+    }
+  ]
+}
