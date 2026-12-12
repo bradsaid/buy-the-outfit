@@ -32,7 +32,9 @@ async function get(url) {
       const r = await fetch(url, { redirect: 'follow', headers: { 'user-agent': UA, accept: 'text/html' }, signal: AbortSignal.timeout(25000) });
       if (!r.ok) return { status: r.status };
       const html = await r.text();
-      return { status: r.status, text: norm(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&#(x?)([0-9a-f]+);/gi, (m, x, n) => String.fromCodePoint(parseInt(n, x ? 16 : 10))).replace(/&nbsp;/g, ' ')) };
+      // Product links in the page count too: an article may link the product without naming the brand.
+      const links = [...html.matchAll(/href=["']([^"']+)["']/gi)].map((m) => decodeURIComponent(m[1].replace(/&amp;/g, '&')).toLowerCase()).join(' ');
+      return { status: r.status, links, text: norm(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&#(x?)([0-9a-f]+);/gi, (m, x, n) => String.fromCodePoint(parseInt(n, x ? 16 : 10))).replace(/&nbsp;/g, ' ')) };
     } catch (e) { return { status: 0, error: e.name }; }
   })());
   return pages.get(url);
@@ -49,6 +51,10 @@ async function get(url) {
       const brandWords = it.brand ? norm(it.brand).replace(/\b(new york|paris|london)\b/g, '').trim() : null;
       const brandAlts = brandWords ? [brandWords, brandWords.replace(/[^a-z0-9 ]/g, ''), brandWords.replace(/ & /g, ' and '), brandWords.replace(/[^a-z0-9]+/g, ' ').trim(), brandWords.split(/[^a-z0-9]+/)[0], ...(BRAND_SPELLINGS[brandWords] || [])] : [];
       r.brandFound = brandWords ? brandAlts.some((b) => b && b.length > 2 && p.text.includes(b)) : null;
+      if (r.brandFound === false && it.product_url) {
+        const prod = it.product_url.toLowerCase().replace(/[?#].*$/, '');
+        if (p.links.includes(prod) || p.links.includes(prod.replace(/^https?:\/\/(www\.)?/, ''))) { r.brandFound = true; r.linked = true; }
+      }
       const words = norm(it.name).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter((w) => w.length > 3 && !STOP.has(w));
       r.nameWords = words.length ? `${words.filter((w) => p.text.includes(w)).length}/${words.length}` : '-';
       r.result = r.brandFound === false ? 'BRAND NOT FOUND' : 'ok';
