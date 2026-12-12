@@ -469,6 +469,27 @@
       "h": 440,
       "source": "https://media.bulgari.com/image/upload/c_pad,h_440,w_440/459669.png",
       "fetched": "2026-12-12"
+    },
+    "https://www.shopbop.com/roslyn-jelly-wedge-schutz/vp/v=1/1505825258.htm": {
+      "image": "products/schutz-roslyn-wedge-sandals-9608ab.jpg",
+      "w": 338,
+      "h": 600,
+      "source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/schut/schut31646172b4/schut31646172b4_1772816493008_2-0.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.revolve.com/studio-amelia-wishbone-90-heel-in-beige/dp/SAML-WZ28/": {
+      "image": "products/studio-amelia-wishbone-90-heel-77b756.jpg",
+      "w": 350,
+      "h": 600,
+      "source": "https://is8.revolveassets.com/images/p4/n/d/SAML-WZ28_V1.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.asos.com/us/tiger-mist/tiger-mist-octavia-cami-scoop-neck-open-back-mesh-diamante-floral-mini-dress-in-red/prd/209369814": {
+      "image": "products/tiger-mist-octavia-dress-6360ae.jpg",
+      "w": 313,
+      "h": 400,
+      "source": "https://images.asos-media.com/products/tiger-mist-octavia-cami-scoop-neck-open-back-mesh-diamante-floral-mini-dress-in-red/209369814-1-red",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -932,6 +953,30 @@
       "reason": "page HTTP 429",
       "label": "Princess Polly Cielo Mesh Halter Top",
       "file": "data/titles/obsession.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.mirrorpalais.com/products/amantes-long-sleeve-top-in-caramelo": {
+      "reason": "page HTTP 429",
+      "label": "Mirror Palais Amantes Long Sleeve Top",
+      "file": "data/appearances/millie-bobby-brown.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.manieredevoir.com/products/pointelle-knit-bardot-jumpsuit-with-belt-black": {
+      "reason": "page HTTP 429",
+      "label": "Manière De Voir Martine Pointelle Knit Bardot Jumpsuit with Belt",
+      "file": "data/appearances/millie-bobby-brown.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.nordstrom.com/s/martine-pointelle-knit-bardot-jumpsuit-with-belt/8880641": {
+      "reason": "no product photo named on the page",
+      "label": "Manière De Voir Martine Pointelle Knit Bardot Jumpsuit with Belt",
+      "file": "data/appearances/millie-bobby-brown.json",
+      "tried": "2026-12-12"
+    },
+    "https://tigermist.com/products/octavia-dress-red-cherry-red": {
+      "reason": "page HTTP 429",
+      "label": "Tiger Mist Octavia Dress",
+      "file": "data/appearances/millie-bobby-brown.json",
       "tried": "2026-12-12"
     }
   }

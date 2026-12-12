@@ -155,7 +155,8 @@
     "rouge noir": "#4a1420",
     "light amethyst": "#c9a7d8",
     "maple": "#7a4a26",
-    "platinum": "#d9d9d6"
+    "platinum": "#d9d9d6",
+    "caramelo": "#a86b3c"
   },
   "patterns": {
     "stripe": "stripe",
@@ -261,7 +262,8 @@
         "oak",
         "bitter sweet",
         "desert",
-        "maple"
+        "maple",
+        "caramelo"
       ]
     },
     "red": {

@@ -1,0 +1,144 @@
+{
+  "appearances": [
+    {
+      "celeb": "millie-bobby-brown",
+      "date": "2026-07-09",
+      "event": "Blooms by Play-Doh launch",
+      "place": "New York",
+      "kind": "event",
+      "summary": "Donde Esteban off-the-shoulder floral silk chiffon gown with Schutz jelly thong wedge sandals",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Donde Esteban",
+          "name": "Flores Silk Chiffon Long Dress",
+          "color": "Cream floral",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/millie-bobby-brown-thong-wedge-sandals-1239062674/",
+          "source_note": "Footwear News (WWD), identified, Jul 2026; ¡HOLA! USA also credits Donde Esteban, Jul 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Schutz",
+          "name": "Roslyn Wedge Sandals",
+          "color": "Sugar White",
+          "price": "$138 (Jul 2026)",
+          "product_url": "https://www.shopbop.com/roslyn-jelly-wedge-schutz/vp/v=1/1505825258.htm",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/millie-bobby-brown-thong-wedge-sandals-1239062674/",
+          "source_note": "Footwear News (WWD), identified, Jul 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "millie-bobby-brown",
+      "date": "2026-06-25",
+      "event": "Enola Holmes 3 world premiere after-party",
+      "place": "New York",
+      "kind": "event",
+      "summary": "Sheer nude Mirror Palais lace-appliqué top and skirt set with Studio Amelia strappy heels and an Epona Valley head scarf",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Mirror Palais",
+          "name": "Amantes Long Sleeve Top",
+          "color": "Caramelo",
+          "price": null,
+          "product_url": "https://www.mirrorpalais.com/products/amantes-long-sleeve-top-in-caramelo",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/millie-bobby-brown-enola-holmes-3-after-party-naked-skirt-set/",
+          "source_note": "Marie Claire, identified, Jun 2026; E! Online also credits Mirror Palais, Jun 2026"
+        },
+        {
+          "category": "skirt",
+          "brand": "Mirror Palais",
+          "name": "Amantes Lady Length Skirt",
+          "color": "Caramelo",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/millie-bobby-brown-enola-holmes-3-after-party-naked-skirt-set/",
+          "source_note": "Marie Claire, identified, Jun 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Studio Amelia",
+          "name": "Wishbone 90 Heel",
+          "color": "Beige",
+          "price": null,
+          "product_url": "https://www.revolve.com/studio-amelia-wishbone-90-heel-in-beige/dp/SAML-WZ28/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.eonline.com/news/1433392/millie-bobby-brown-wears-daring-sheer-fashion-to-enola-holmes-3-party",
+          "source_note": "E! Online, identified, Jun 2026"
+        },
+        {
+          "category": "scarf",
+          "brand": "Epona Valley",
+          "name": "Head scarf",
+          "color": "Floral",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/millie-bobby-brown-enola-holmes-3-after-party-naked-skirt-set/",
+          "source_note": "Marie Claire, identified, Jun 2026; E! Online describes a floral head scarf, Jun 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "millie-bobby-brown",
+      "date": "2025-12-07",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Sheer black Manière De Voir pointelle knit jumpsuit with a belt, worn over black boy shorts with pointed black heels",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": "Manière De Voir",
+          "name": "Martine Pointelle Knit Bardot Jumpsuit with Belt",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.manieredevoir.com/products/pointelle-knit-bardot-jumpsuit-with-belt-black",
+          "alt_urls": [
+            "https://www.nordstrom.com/s/martine-pointelle-knit-bardot-jumpsuit-with-belt/8880641"
+          ],
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/celebrity/latest/a69675798/millie-bobby-brown-pointelle-catsuit-naked-dressing-streak-lily-allen/",
+          "source_note": "Harper's Bazaar, identified with a link to this product, Dec 2025; WWD also names the Manière de Voir pointelle knit bardot jumpsuit with belt (stylist Ryan Young), Dec 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "millie-bobby-brown",
+      "date": "2025-11-11",
+      "event": "Florence by Mills Stay Plush launch party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Crimson Tiger Mist floral mini slip dress with silver peep-toe heels and a long black coat",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Tiger Mist",
+          "name": "Octavia Dress",
+          "color": "Cherry Red",
+          "price": null,
+          "product_url": "https://tigermist.com/products/octavia-dress-red-cherry-red",
+          "alt_urls": [
+            "https://www.asos.com/us/tiger-mist/tiger-mist-octavia-cami-scoop-neck-open-back-mesh-diamante-floral-mini-dress-in-red/prd/209369814"
+          ],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/867085/millie-bobby-brown-red-hair-mini-dress-beauty-event",
+          "source_note": "HELLO! Fashion, identified as Tiger Mist's Octavia Mini Dress, Nov 2025"
+        }
+      ]
+    }
+  ]
+}
