@@ -52,11 +52,12 @@
           "price": "$87 (Dec 2026)",
           "product_url": "https://www.jwpei.com/products/delphine-faux-suede-top-handle-bag-black",
           "alt_urls": [],
-          "status": "identified",
+          "status": "confirmed",
           "source": "https://wwd.com/pop-culture/celebrity-news/selena-gomez-black-velvet-oufits-jimmy-kimmel-1239460444/",
-          "source_note": "WWD, named in article text as JW PEI's Delphine Faux Suede Top Handle Bag, Nov 2026"
+          "source_note": "WWD, named in article text as JW PEI's Delphine Faux Suede Top Handle Bag, Nov 2026; JW PEI's own Instagram post (Df82dxFxgTs) shows her with the bag on her way to Jimmy Kimmel Live"
         }
-      ]
+      ],
+      "instagram": "https://www.instagram.com/p/Df82dxFxgTs/"
     },
     {
       "date": "2026-11-19",
@@ -384,9 +385,9 @@
           "price": "$170 (Dec 2026)",
           "product_url": "https://us.self-portrait.com/products/pf24-white-knit-peplum-mini-dress",
           "alt_urls": [],
-          "status": "identified",
+          "status": "confirmed",
           "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
-          "source_note": "Bustle, named in article text, May 2024"
+          "source_note": "Bustle, named in article text, May 2024; stylist Erin Walsh's Instagram post (C7FLinHpyn9, \"SEL x CANNES Day 1, look 1\") credits the dress to Self-Portrait"
         },
         {
           "category": "shoes",
@@ -396,9 +397,9 @@
           "price": null,
           "product_url": null,
           "alt_urls": [],
-          "status": "identified",
+          "status": "confirmed",
           "source": "https://www.yahoo.com/entertainment/selena-gomez-roger-vivier-slingbacks-154925850.html",
-          "source_note": "Footwear News (via Yahoo), named in article text, May 2024; Bustle (May 2024) calls them two-tone patent-leather slingback pumps"
+          "source_note": "Footwear News (via Yahoo), named in article text, May 2024; Bustle (May 2024) calls them two-tone patent-leather slingback pumps; stylist Erin Walsh's Instagram post (C7FLinHpyn9, \"SEL x CANNES Day 1, look 1\") credits the shoes to Roger Vivier"
         },
         {
           "category": "bag",
@@ -420,9 +421,9 @@
           "price": null,
           "product_url": null,
           "alt_urls": [],
-          "status": "identified",
+          "status": "confirmed",
           "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
-          "source_note": "Bustle, identified in article text, May 2024"
+          "source_note": "Bustle, identified in article text, May 2024; stylist Erin Walsh's Instagram post (C7FLinHpyn9, \"SEL x CANNES Day 1, look 1\") credits the jewelry to Jennifer Meyer"
         },
         {
           "category": "sunglasses",
@@ -436,7 +437,8 @@
           "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
           "source_note": "Bustle, identified in article text, May 2024"
         }
-      ]
+      ],
+      "instagram": "https://www.instagram.com/p/C7FLinHpyn9/"
     },
     {
       "date": "2024-05-01",
