@@ -167,6 +167,20 @@
       "date": "2025-09-05",
       "restrictions": "personality",
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png": {
+      "image": "people/millie-bobby-brown-2025-1-0301e3.jpg",
+      "w": 450,
+      "h": 600,
+      "title": "File:Millie Bobby Brown 2025 (1).png",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
+      "artist": "TheWrap",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "description": "Millie Bobby Brown promoting Stranger Things season 5 in 2025",
+      "date": "2025-11-07",
+      "restrictions": null,
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -180,7 +194,8 @@
     "sydney-sweeney": "https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_01_(3x4_cropped_and_rotated).jpg",
     "zendaya": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg",
     "anne-hathaway": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg",
-    "inde-navarrette": "https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped).jpg"
+    "inde-navarrette": "https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped).jpg",
+    "millie-bobby-brown": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {

@@ -1,0 +1,79 @@
+{
+  "slug": "millie-bobby-brown",
+  "name": "Millie Bobby Brown",
+  "bio": "Millie Bobby Brown broke out as Eleven in Netflix's Stranger Things (2016–2025), a role that brought her Primetime Emmy nominations in 2017 and 2018 and a share of the 2017 Screen Actors Guild Award for drama ensemble. She went on to play Madison Russell in Godzilla: King of the Monsters and Godzilla vs. Kong, and to star in and produce Netflix's Enola Holmes films (2020–2026), alongside leads in Damsel (2024) and The Electric State (2025). In 2018 she became the youngest person ever named to the Time 100.",
+  "bio_source": "https://en.wikipedia.org/wiki/Millie_Bobby_Brown",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Enola Holmes 3",
+      "year": "2026",
+      "type": "film",
+      "role": "Enola Holmes",
+      "network": "Netflix"
+    },
+    {
+      "title": "Stranger Things",
+      "year": "2016–2025",
+      "type": "series",
+      "role": "Eleven / Jane Hopper",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Electric State",
+      "year": "2025",
+      "type": "film",
+      "role": "Michelle Greene",
+      "network": "Netflix"
+    },
+    {
+      "title": "Damsel",
+      "year": "2024",
+      "type": "film",
+      "role": "Elodie",
+      "network": "Netflix"
+    },
+    {
+      "title": "Enola Holmes 2",
+      "year": "2022",
+      "type": "film",
+      "role": "Enola Holmes",
+      "network": "Netflix"
+    },
+    {
+      "title": "Godzilla vs. Kong",
+      "year": "2021",
+      "type": "film",
+      "role": "Madison Russell",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Enola Holmes",
+      "year": "2020",
+      "type": "film",
+      "role": "Enola Holmes",
+      "network": "Netflix"
+    },
+    {
+      "title": "Godzilla: King of the Monsters",
+      "year": "2019",
+      "type": "film",
+      "role": "Madison Russell",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Intruders",
+      "year": "2014",
+      "type": "series",
+      "role": "Madison O'Donnell",
+      "network": "BBC America"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Millie_Bobby_Brown",
+  "stylists": [
+    {
+      "name": "Ryan Young",
+      "source": "https://www.bustle.com/style/millie-bobby-brown-plunging-naked-dress"
+    }
+  ]
+}

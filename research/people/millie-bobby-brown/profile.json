@@ -1,0 +1,366 @@
+{
+  "celebs": [
+    {
+      "slug": "millie-bobby-brown",
+      "name": "Millie Bobby Brown",
+      "department": "women",
+      "bio": "Millie Bobby Brown broke out as Eleven in Netflix's Stranger Things (2016–2025), a role that brought her Primetime Emmy nominations in 2017 and 2018 and a share of the 2017 Screen Actors Guild Award for drama ensemble. She went on to play Madison Russell in Godzilla: King of the Monsters and Godzilla vs. Kong, and to star in and produce Netflix's Enola Holmes films (2020–2026), alongside leads in Damsel (2024) and The Electric State (2025). In 2018 she became the youngest person ever named to the Time 100.",
+      "bio_source": "https://en.wikipedia.org/wiki/Millie_Bobby_Brown",
+      "credits": [
+        {
+          "title": "Enola Holmes 3",
+          "year": "2026",
+          "type": "film",
+          "role": "Enola Holmes",
+          "network": "Netflix"
+        },
+        {
+          "title": "Stranger Things",
+          "year": "2016–2025",
+          "type": "series",
+          "role": "Eleven / Jane Hopper",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Electric State",
+          "year": "2025",
+          "type": "film",
+          "role": "Michelle Greene",
+          "network": "Netflix"
+        },
+        {
+          "title": "Damsel",
+          "year": "2024",
+          "type": "film",
+          "role": "Elodie",
+          "network": "Netflix"
+        },
+        {
+          "title": "Enola Holmes 2",
+          "year": "2022",
+          "type": "film",
+          "role": "Enola Holmes",
+          "network": "Netflix"
+        },
+        {
+          "title": "Godzilla vs. Kong",
+          "year": "2021",
+          "type": "film",
+          "role": "Madison Russell",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Enola Holmes",
+          "year": "2020",
+          "type": "film",
+          "role": "Enola Holmes",
+          "network": "Netflix"
+        },
+        {
+          "title": "Godzilla: King of the Monsters",
+          "year": "2019",
+          "type": "film",
+          "role": "Madison Russell",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Intruders",
+          "year": "2014",
+          "type": "series",
+          "role": "Madison O'Donnell",
+          "network": "BBC America"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Millie_Bobby_Brown",
+      "stylists": [
+        {
+          "name": "Ryan Young",
+          "source": "https://www.bustle.com/style/millie-bobby-brown-plunging-naked-dress"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Godzilla vs. Kong",
+      "slug": "godzilla-vs-kong",
+      "type": "film",
+      "years": "2021",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Ann Foley"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Godzilla_vs._Kong",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Godzilla: King of the Monsters",
+      "slug": "godzilla-king-of-the-monsters",
+      "type": "film",
+      "years": "2019",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Louise Mingenbach"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Godzilla:_King_of_the_Monsters_(2019_film)",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-07-09",
+      "event": "Blooms by Play-Doh launch",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.hola.com/us/celebrities/20260713912626/millie-bobby-brown-romantic-floral-gown-colombian-designer/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06",
+      "event": "The Tonight Show Starring Jimmy Fallon (Enola Holmes 3 promotion)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/millie-bobby-brown-fashion-kaftan-summer-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-25",
+      "event": "Enola Holmes 3 world premiere after-party",
+      "place": "New York (The Plaza Hotel)",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/millie-bobby-brown-enola-holmes-3-after-party-naked-skirt-set/",
+        "https://www.hellomagazine.com/fashion/celebrity-style/909568/millie-bobby-brown-naked-dress-loved-up/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-25",
+      "event": "Enola Holmes 3 world premiere",
+      "place": "New York (The Plaza Hotel)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.galialahav.com/blogs/news/millie-bobby-brown-wears-custom-galia-lahav-for-the-enola-holmes-3-world-premiere",
+        "https://www.cinemablend.com/streaming-news/millie-bobby-brown-playing-detective-but-enola-holmes-3-premiere-dress-giving-cinderella"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-05-13",
+      "event": "Netflix Upfront 2026",
+      "place": "New York (Sunset Pier 94 Studios)",
+      "kind": "event",
+      "articles": [
+        "https://www.realitytea.com/2026/05/14/millie-bobby-brown-plunging-corset-georges-hobeika-netflix-upfronts/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-17",
+      "event": "Joy Awards 2026",
+      "place": "Riyadh",
+      "kind": "award show",
+      "articles": [
+        "https://www.aol.com/articles/millie-bobby-brown-debuts-her-145050671.html",
+        "https://gulfnews.com/entertainment/the-must-see-looks-from-the-joy-awards-2026-1.500414329",
+        "https://www.bustle.com/style/millie-bobby-brown-2026-joy-awards-bob-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12",
+      "event": "Florence by Mills x Delsey appearance at Macy's Herald Square",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/culture/872725/millie-bobby-brown-scoop-neck-bodysuit-and-jeans-combo"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-07",
+      "event": "The Tonight Show Starring Jimmy Fallon (guest co-host)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/culture/871649/millie-bobby-brown-sheer-catsuit",
+        "https://lifestyle.si.com/fashion-beauty/millie-bobby-brown-is-all-about-fishnet-garments-this-fall"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-13",
+      "event": "Stranger Things season 5 London screening",
+      "place": "London (Odeon Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.aol.com/articles/millie-bobby-brown-wears-lingerie-151900808.html",
+        "https://www.hellomagazine.com/hfm/culture/867512/millie-bobby-brown-lingerie-inspired-corset",
+        "https://www.bustle.com/style/millie-bobby-brown-sadie-sink-naked-stranger-things-press-tour-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-11",
+      "event": "Florence by Mills Stay Plush launch party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/867085/millie-bobby-brown-red-hair-mini-dress-beauty-event"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-08",
+      "event": "Stranger Things For Your Consideration event",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/millie-bobby-brown-plunging-naked-dress",
+        "https://www.marieclaire.com/fashion/celebrity-style/millie-bobby-brown-naked-dress-trend-stranger-things-bronx-and-banco",
+        "https://www.bustle.com/style/millie-bobby-brown-sadie-sink-naked-stranger-things-press-tour-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-06",
+      "event": "Stranger Things season 5 world premiere after-party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.aol.com/lifestyle/millie-bobby-brown-transparent-lace-170200284.html",
+        "https://www.hellomagazine.com/hfm/culture/866256/millie-bobby-brown-mini-skirt-and-a-matching-corset-stranger-things"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-06",
+      "event": "Stranger Things season 5 world premiere",
+      "place": "Los Angeles (TCL Chinese Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.bustle.com/style/millie-bobby-brown-sheer-lace-dress-stranger-things-season-5-premiere",
+        "https://www.aol.com/lifestyle/millie-bobby-brown-transparent-lace-170200284.html",
+        "https://www.wmagazine.com/fashion/millie-bobby-brown-style-evolution"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-03-11",
+      "event": "The Electric State fan screening",
+      "place": "New York (Paris Theater)",
+      "kind": "premiere",
+      "articles": [
+        "https://tomandlorenzo.com/?p=454969",
+        "https://www.soapcentral.com/fashion/what-millie-bobby-brown-wear-the-electric-state-screening-the-paris-theatre-look-decoded"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-03-04",
+      "event": "The Electric State London special screening and photocall",
+      "place": "London (Battersea Power Station)",
+      "kind": "premiere",
+      "articles": [
+        "https://cinemablend.com/streaming-news/millie-bobby-brown-full-glamour-ruby-red-gown-after-telling-people-stop-bullying-fashion-choices",
+        "https://www.hola.com/us/celebrities/20250305818034/millie-bobby-brown-stuns-electric-state-screening-after-calling-out-criticism/?viewas=amp",
+        "https://tg24.sky.it/spettacolo/cinema/2025/03/13/look-millie-bobby-brown-the-electric-state"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-01",
+      "event": "BRIT Awards 2025",
+      "place": "London (The O2)",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.co.uk/fashion/brit-awards-2025-red-carpet",
+        "https://www.harpersbazaararabia.com/bestdressed/best-dressed-brit-awards-2025",
+        "https://tag24.com/entertainment/celebrities/millie-bobby-brown/millie-bobby-brown-stuns-in-futuristic-chainmail-look-at-2025-brits-3364440"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02-27",
+      "event": "The Electric State Madrid premiere",
+      "place": "Madrid",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hola.com/us/fashion/20250228817250/millie-bobby-brown-gwyneth-paltrows-dress",
+        "https://cinemablend.com/streaming-news/millie-bobby-brown-famous-gwyneth-paltrow-sheer-look-tagged-her",
+        "https://marieclaire.com/fashion/millie-bobby-brown-wears-gwyneth-paltrow-1998-armani-naked-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02-27",
+      "event": "The Electric State Madrid press conference",
+      "place": "Madrid",
+      "kind": "press tour",
+      "articles": [
+        "https://tg24.sky.it/spettacolo/cinema/2025/03/13/look-millie-bobby-brown-the-electric-state"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02-24",
+      "event": "The Electric State world premiere",
+      "place": "Los Angeles (Egyptian Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://au.lifestyle.yahoo.com/millie-bobby-brown-opts-exaggerated-142500736.html",
+        "https://hellomagazine.com/hfm/fashion-trends/816386/millie-bobby-brown-c-vintage-glamour-annies-ibiza"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02-23",
+      "event": "31st Screen Actors Guild Awards",
+      "place": "Los Angeles (Shrine Auditorium)",
+      "kind": "award show",
+      "articles": [
+        "https://marieclaire.com/fashion/millie-bobby-brown-jake-bongiovi-2025-sag-awards",
+        "https://www.wmagazine.com/fashion/millie-bobby-brown-style-evolution"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-03-05",
+      "event": "Louis Vuitton Fall/Winter 2024 show, Paris Fashion Week",
+      "place": "Paris (Cour Carrée du Louvre)",
+      "kind": "fashion show",
+      "articles": [
+        "https://hellomagazine.com/hfm/fashion-trends/514848/millie-bobby-brown-mini-dress-and-knee-high-boots-louis-vuitton"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-01",
+      "event": "Damsel New York premiere",
+      "place": "New York (Paris Theater)",
+      "kind": "premiere",
+      "articles": [
+        "https://fashionpress.it/louis-vuitton-damsel-65022.html/amp",
+        "https://ca.news.yahoo.com/millie-bobby-brown-rocks-metallic-060614118.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-29",
+      "event": "Damsel photo call",
+      "place": "New York (The Plaza Hotel)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.bustle.com/style/millie-bobby-brown-corset-jeans-outfit",
+        "https://hellomagazine.com/hfm/fashion-trends/514555/millie-bobby-browns-latest-corset-look-was-a-bridgerton-cosplay"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
