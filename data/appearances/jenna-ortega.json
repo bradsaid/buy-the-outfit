@@ -1,0 +1,239 @@
+{
+  "celeb": "jenna-ortega",
+  "appearances": [
+    {
+      "date": "2026-01-24",
+      "event": "The Gallerist premiere, Sundance Film Festival",
+      "place": "Park City, Utah",
+      "kind": "premiere",
+      "summary": "Camel Mugler Spring 2026 skirt suit with a green JW Pei Carmen top-handle bag",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Mugler",
+          "name": "Skirt suit",
+          "color": "Camel",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/jenna-ortega-preppy-plaid-skirt-suit-sundance",
+          "source_note": "Bustle, identified, Jan 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "JW Pei",
+          "name": "Carmen Top Handle Bag",
+          "color": "Green",
+          "price": "$119 (Jan 2026)",
+          "product_url": "https://www.jwpei.com/products/carmen-top-handle-bag-green",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.purewow.com/fashion/jenna-ortega-jw-pei-carmen-bag-sundance",
+          "source_note": "PureWow, identified, Jan 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-11",
+      "event": "83rd Golden Globe Awards",
+      "place": "The Beverly Hilton, Beverly Hills",
+      "kind": "award show",
+      "summary": "Black Dilara Findikoglu Spring 2026 gown with Simone Jewels diamond earrings and Sumi rings",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Dilara Findikoglu",
+          "name": "Spring 2026 gown",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-dilara-findikoglu-dress-golden-globes-red-carpet-2026/",
+          "source_note": "Stylist Enrique Melendez to Marie Claire, Jan 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "Simone Jewels",
+          "name": "Earrings from the Birds in Poetry collection",
+          "color": "White gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://thediamondcollective.world/culture-and-style/golden-globes-2026/",
+          "source_note": "The Diamond Collective (Natural Diamond Council), identified, Jan 2026"
+        },
+        {
+          "category": "ring",
+          "brand": "Simone Jewels",
+          "name": "Simone x Tomo Sumi Ring (Diamond)",
+          "color": "White gold",
+          "price": "S$5,900 (Dec 2026)",
+          "product_url": "https://simonejewels.com/products/collaboration-capsule-simone-x-tomo-20",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://thediamondcollective.world/culture-and-style/golden-globes-2026/",
+          "source_note": "The Diamond Collective (Natural Diamond Council), identified, Jan 2026"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-14",
+      "event": "Emmy Awards 2025",
+      "place": "Peacock Theater, Los Angeles",
+      "kind": "award show",
+      "summary": "Givenchy top made of multicolored gems and crystals with a Pomellato Nudo prasiolite bracelet",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Givenchy",
+          "name": "Top made of multicolored gems and crystals",
+          "color": "Multicolor",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.jckonline.com/editorial-article/2025-emmy-jewelry/",
+          "source_note": "JCK, identified, Sep 2025"
+        },
+        {
+          "category": "bracelet",
+          "brand": "Pomellato",
+          "name": "Nudo Classic & Petit Bracelet",
+          "color": "Rose gold with prasiolite",
+          "price": "$11,600 (Dec 2026)",
+          "product_url": "https://pomellato.com/en-us/products/nudo-classic-petit-bracelet-pbc1006-o7whr-db0pa",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.jckonline.com/editorial-article/2025-emmy-jewelry/",
+          "source_note": "JCK, identified, Sep 2025"
+        }
+      ]
+    },
+    {
+      "date": "2025-09",
+      "event": "Wednesday season 2 press day",
+      "place": null,
+      "kind": "press tour",
+      "summary": "Gabriel & Co. diamond stud earrings and a pavé signet ring in 14K white gold",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Gabriel & Co.",
+          "name": "14K White Gold Three Bar Diamond Stud Earrings",
+          "color": "White gold",
+          "price": "$1,725 (Dec 2026)",
+          "product_url": "https://www.gabrielny.com/14k-white-gold-three-bar-diamond-stud-earrings-eg13653w45jj",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.gabrielny.com/press/celebs?pm_celebs_pub_year=2025&p=5",
+          "source_note": "Gabriel & Co. celebrity press page, Sep 2025"
+        },
+        {
+          "category": "ring",
+          "brand": "Gabriel & Co.",
+          "name": "14K White Gold Diamond Pave Signet Ring",
+          "color": "White gold",
+          "price": "$4,750 (Dec 2026)",
+          "product_url": "https://www.gabrielny.com/14k-white-gold-diamond-pave-signet-ring-size-5-lr51795w45jj",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.gabrielny.com/press/celebs?pm_celebs_pub_year=2025&p=5",
+          "source_note": "Gabriel & Co. celebrity press page, Sep 2025"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-14",
+      "event": "Wednesday season 2 fan event, Sydney",
+      "place": "Sydney",
+      "kind": "event",
+      "summary": "Valentino Resort 2026 fur coat with a black Valentino Panthea bag and black Miista lace-up boots",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Valentino",
+          "name": "Fur coat",
+          "color": "Black and white",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/jenna-ortega-rihanna-bella-hadid-valentino-panthea-bag/",
+          "source_note": "Marie Claire, identified, Aug 2025"
+        },
+        {
+          "category": "bag",
+          "brand": "Valentino Garavani",
+          "name": "Panthea Shoulder Bag in Nappa Leather with Chevron Pattern",
+          "color": "Black",
+          "price": "$3,800 (Dec 2026)",
+          "product_url": "https://www.valentino.com/en-us/product-valentino-garavani-panthea-shoulder-bag-in-nappa-leather-with-chevron-pattern--WB0S70UYF_0NO",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/jenna-ortega-rihanna-bella-hadid-valentino-panthea-bag/",
+          "source_note": "Marie Claire, identified, Aug 2025"
+        },
+        {
+          "category": "boots",
+          "brand": "Miista",
+          "name": "Lace-up boots",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/jenna-ortega-rihanna-bella-hadid-valentino-panthea-bag/",
+          "source_note": "Marie Claire, identified, Aug 2025"
+        }
+      ]
+    },
+    {
+      "date": "2024-08-30",
+      "event": "Beetlejuice Beetlejuice photocall, London",
+      "place": "One Marylebone, London",
+      "kind": "photo call",
+      "summary": "Burgundy McQueen Resort 2025 double-breasted blazer with red Calzedonia tights and red Le Silla Uma slingbacks",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "McQueen",
+          "name": "Double-breasted blazer",
+          "color": "Burgundy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/715728/jenna-ortegas-red-tights-and-no-trousers/",
+          "source_note": "HELLO!, identified, Aug 2024"
+        },
+        {
+          "category": "tights",
+          "brand": "Calzedonia",
+          "name": "Tights",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/715728/jenna-ortegas-red-tights-and-no-trousers/",
+          "source_note": "HELLO!, identified, Aug 2024"
+        },
+        {
+          "category": "shoes",
+          "brand": "Le Silla",
+          "name": "Uma Slingback 140 mm",
+          "color": "Red",
+          "price": "$1,132 (Dec 2026)",
+          "product_url": "https://www.lesilla.com/en-us/products/uma-slingback-140-mm-red-2861v090r1ppkab111",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/jenna-ortega-beetlejuice-tux-tribute/",
+          "source_note": "Marie Claire, identified, Aug 2024"
+        }
+      ]
+    }
+  ]
+}

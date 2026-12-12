@@ -721,6 +721,27 @@
       "h": 600,
       "source": "https://us.self-portrait.com/cdn/shop/files/PF24-174S-W_1.jpg?v=1733141548&width=1200",
       "fetched": "2026-12-12"
+    },
+    "https://www.gabrielny.com/14k-white-gold-three-bar-diamond-stud-earrings-eg13653w45jj": {
+      "image": "products/gabriel-and-co-14k-white-gold-three-bar-diamond-stud-earring-168067.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-White-Gold-Three-Bar-Diamond-Stud-Earrings~EG13653W45JJ-1.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.gabrielny.com/14k-white-gold-diamond-pave-signet-ring-size-5-lr51795w45jj": {
+      "image": "products/gabriel-and-co-14k-white-gold-diamond-pave-signet-ring-ca4f92.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-White-Gold-Diamond-Pave-Signet-Ring~LR51795W45JJ-1.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.valentino.com/en-us/product-valentino-garavani-panthea-shoulder-bag-in-nappa-leather-with-chevron-pattern--WB0S70UYF_0NO": {
+      "image": "products/valentino-garavani-panthea-shoulder-bag-in-nappa-leather-wit-5c5dc2.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/a8727c01-cced-40b7-8374-76e04fdc95db/ihqstx/std/500x0/Valentino-Garavani-Panthea-Shoulder-Bag-In-Nappa-Leather-With-Chevron-Pattern-?quality=80&size=35&format=auto",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1466,6 +1487,54 @@
       "reason": "page title doesn't name the product: \"BB\"",
       "label": "Manolo Blahnik BB Pointed Toe Pumps",
       "file": "data/appearances/selena-gomez.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.jwpei.com/products/carmen-top-handle-bag-green": {
+      "reason": "page HTTP 429",
+      "label": "JW Pei Carmen Top Handle Bag",
+      "file": "data/appearances/jenna-ortega.json",
+      "tried": "2026-12-12"
+    },
+    "https://simonejewels.com/products/collaboration-capsule-simone-x-tomo-20": {
+      "reason": "page HTTP 429",
+      "label": "Simone Jewels Simone x Tomo Sumi Ring (Diamond)",
+      "file": "data/appearances/jenna-ortega.json",
+      "tried": "2026-12-12"
+    },
+    "https://pomellato.com/en-us/products/nudo-classic-petit-bracelet-pbc1006-o7whr-db0pa": {
+      "reason": "page HTTP 429",
+      "label": "Pomellato Nudo Classic & Petit Bracelet",
+      "file": "data/appearances/jenna-ortega.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.lesilla.com/en-us/products/uma-slingback-140-mm-red-2861v090r1ppkab111": {
+      "reason": "page HTTP 429",
+      "label": "Le Silla Uma Slingback 140 mm",
+      "file": "data/appearances/jenna-ortega.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.victoriabeckham.com/en-us/products/eve-midi-dress-in-fig": {
+      "reason": "page HTTP 429",
+      "label": "Victoria Beckham Eve Midi Dress",
+      "file": "data/appearances/reese-witherspoon.json",
+      "tried": "2026-12-12"
+    },
+    "https://demellierlondon.com/products/the-midi-new-york-black-small-grain": {
+      "reason": "page HTTP 429",
+      "label": "DeMellier The Midi New York",
+      "file": "data/appearances/reese-witherspoon.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/victoria-beckham/clothing/blazers/twill-blazer/1647597357045888": {
+      "reason": "page HTTP 403",
+      "label": "Victoria Beckham Twill blazer",
+      "file": "data/appearances/reese-witherspoon.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.celine.com/en-us/celine-shop-women/handbags/camille/small-camille-16-soft-bag-in-smooth-calfskin-120693FX9.04LU.html": {
+      "reason": "page HTTP 403",
+      "label": "Celine Small Camille 16 Soft Bag in Smooth Calfskin",
+      "file": "data/appearances/reese-witherspoon.json",
       "tried": "2026-12-12"
     }
   }
