@@ -5,6 +5,8 @@
 //   node scripts/verify-sources.js          # everyone
 //   node scripts/verify-sources.js <slug>   # one person's pieces (shows, films and appearances)
 'use strict';
+// Other ways sources write a brand.
+const BRAND_SPELLINGS = { bulgari: ['bvlgari'], 'saint laurent': ['ysl', 'yves saint laurent'] };
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');
@@ -45,7 +47,7 @@ async function get(url) {
       const r = { title: it.title, brand: it.brand, name: it.name, source: it.source, status: p.status };
       if (!p.text) { r.result = 'unchecked'; results.push(r); continue; }
       const brandWords = it.brand ? norm(it.brand).replace(/\b(new york|paris|london)\b/g, '').trim() : null;
-      const brandAlts = brandWords ? [brandWords, brandWords.replace(/[^a-z0-9 ]/g, ''), brandWords.replace(/ & /g, ' and '), brandWords.replace(/[^a-z0-9]+/g, ' ').trim(), brandWords.split(/[^a-z0-9]+/)[0]] : [];
+      const brandAlts = brandWords ? [brandWords, brandWords.replace(/[^a-z0-9 ]/g, ''), brandWords.replace(/ & /g, ' and '), brandWords.replace(/[^a-z0-9]+/g, ' ').trim(), brandWords.split(/[^a-z0-9]+/)[0], ...(BRAND_SPELLINGS[brandWords] || [])] : [];
       r.brandFound = brandWords ? brandAlts.some((b) => b && b.length > 2 && p.text.includes(b)) : null;
       const words = norm(it.name).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter((w) => w.length > 3 && !STOP.has(w));
       r.nameWords = words.length ? `${words.filter((w) => p.text.includes(w)).length}/${words.length}` : '-';

@@ -583,7 +583,7 @@
       "event": "The Idea of You world premiere, SXSW",
       "place": "Austin (Paramount Theatre)",
       "kind": "premiere",
-      "summary": "White rhinestone-embellished Patou baby doll mini dress with Bulgari Fiorever diamonds and a Serpenti Viper bracelet",
+      "summary": "White rhinestone-embellished Patou baby doll mini dress with Bulgari Fiorever diamonds, a Serpenti Viper bracelet and a silver Serpenti Baia bag",
       "items": [
         {
           "category": "dress",
@@ -603,8 +603,10 @@
           "name": "Fiorever Ring",
           "color": "White gold with diamonds",
           "price": "€15,000 (Dec 2026)",
-          "product_url": "https://www.bulgari.com/en-int/356916.html",
-          "alt_urls": [],
+          "product_url": "https://www.bulgari.com/en-us/jewelry/rings/fiorever-ring-white-gold-356916",
+          "alt_urls": [
+            "https://www.bulgari.com/en-int/356916.html"
+          ],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
           "source_note": "The Zoe Report, identified with a link to this ring (ref. 356916), Mar 2024"
@@ -615,11 +617,22 @@
           "name": "Fiorever Earrings",
           "color": "White gold with diamonds",
           "price": null,
-          "product_url": null,
+          "product_url": "https://www.bulgari.com/en-us/jewelry/earrings/fiorever-earrings-white-gold-356911",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
-          "source_note": "The Zoe Report, identified with a link to Bulgari's Fiorever earrings, Mar 2024"
+          "source_note": "The Zoe Report, identified with a link to these earrings (ref. 356911), Mar 2024"
+        },
+        {
+          "category": "bag",
+          "brand": "Bulgari",
+          "name": "Serpenti Baia Shoulder Bag",
+          "color": "Metallic silver",
+          "price": null,
+          "product_url": "https://www.bulgari.com/en-us/bags-and-accessories/womens/handbags/shoulder-bags/serpenti-baia-shoulder-bag-calf-leather-silver-293349",
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
+          "source_note": "The Zoe Report, identified with a link to this bag (ref. 293349), Mar 2024"
         },
         {
           "category": "bracelet",
@@ -627,8 +640,10 @@
           "name": "Serpenti Viper Bracelet",
           "color": "White gold with diamonds",
           "price": "$69,000 (Mar 2024)",
-          "product_url": "https://www.bulgari.com/en-ca/357277.html",
-          "alt_urls": [],
+          "product_url": "https://www.bulgari.com/en-us/357277.html",
+          "alt_urls": [
+            "https://www.bulgari.com/en-ca/357277.html"
+          ],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
           "source_note": "The Zoe Report, identified with a link to this bracelet (ref. 357277) and its price, Mar 2024"
