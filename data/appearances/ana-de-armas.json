@@ -1,0 +1,62 @@
+{
+  "celeb": "ana-de-armas",
+  "appearances": [
+    {
+      "date": "2025-05-13",
+      "event": "Ballerina 'Run x Lift: Fight Like a Ballerina' class at Barry's NoHo",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Celine ivory floral lace bolero over a Fleur du Mal ivory satin triangle bra, mid-blue Celine straight-leg jeans and black leather boots, with Louis Vuitton's black Speedy Cargo Vibe bag",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Celine",
+          "name": "Floral lace bolero",
+          "color": "Ivory",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/831927/ana-de-armas-bralette-lace-bolero/",
+          "source_note": "Hello!, identified, May 2025; Marie Claire also calls it an ivory lace jacket from Celine, May 2025"
+        },
+        {
+          "category": "top",
+          "brand": "Fleur du Mal",
+          "name": "Luxe Triangle Bra",
+          "color": "Ivory",
+          "price": "$98 (Dec 2026)",
+          "product_url": "https://fleurdumal.com/products/luxe-triangle-bra-ivory",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/ana-de-armas-louis-vuitton-speedy-cargo-bag/",
+          "source_note": "Marie Claire, identified with a link to the ivory Luxe Triangle Bra, May 2025; Who What Wear also names the Fleur du Mal Luxe Triangle Bra ($98), May 2025"
+        },
+        {
+          "category": "jeans",
+          "brand": "Celine",
+          "name": "Straight-leg high-rise jeans",
+          "color": "Mid-blue wash",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/831927/ana-de-armas-bralette-lace-bolero/",
+          "source_note": "Hello!, identified, May 2025"
+        },
+        {
+          "category": "bag",
+          "brand": "Louis Vuitton",
+          "name": "Speedy Cargo Vibe",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://us.louisvuitton.com/eng-us/products/speedy-cargo-vibe-h34-nvprod6090079v/M12934",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/ana-de-armas-louis-vuitton-speedy-cargo-bag/",
+          "source_note": "Marie Claire, identified with a link to this product, May 2025; Hello! also names the Speedy Cargo Vibe in midnight black, May 2025"
+        }
+      ]
+    }
+  ]
+}

@@ -1536,6 +1536,18 @@
       "label": "Celine Small Camille 16 Soft Bag in Smooth Calfskin",
       "file": "data/appearances/reese-witherspoon.json",
       "tried": "2026-12-12"
+    },
+    "https://fleurdumal.com/products/luxe-triangle-bra-ivory": {
+      "reason": "page HTTP 429",
+      "label": "Fleur du Mal Luxe Triangle Bra",
+      "file": "data/appearances/ana-de-armas.json",
+      "tried": "2026-12-12"
+    },
+    "https://us.louisvuitton.com/eng-us/products/speedy-cargo-vibe-h34-nvprod6090079v/M12934": {
+      "reason": "page HTTP 403",
+      "label": "Louis Vuitton Speedy Cargo Vibe",
+      "file": "data/appearances/ana-de-armas.json",
+      "tried": "2026-12-12"
     }
   }
 }
