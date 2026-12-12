@@ -176,12 +176,12 @@
       "season": 2,
       "episode": null,
       "episode_title": null,
-      "scene": "A season 2 look that costume designer Heidi Bivens calls 'all thrifted'",
+      "scene": "A season 2 look that costume designer Heidi Bivens calls 'all thrifted', with a vintage thermal under the vest",
       "items": [
         {
           "category": "vest",
           "brand": "Jean Paul Gaultier",
-          "name": "Vest, worn over a thrifted vintage thermal",
+          "name": "Vest",
           "color": null,
           "price": null,
           "product_url": null,
@@ -229,12 +229,12 @@
       "season": 3,
       "episode": 3,
       "episode_title": null,
-      "scene": "A wedding guest at Cassie and Nate's wedding",
+      "scene": "A wedding guest at Cassie and Nate's wedding, in a vintage suit and shirt",
       "items": [
         {
           "category": "suit",
           "brand": null,
-          "name": "1950s men's suit, worn with a vintage shirt",
+          "name": "1950s men's suit",
           "color": "Dusty blue",
           "price": null,
           "product_url": null,
@@ -245,7 +245,7 @@
         {
           "category": "sneakers",
           "brand": "Converse",
-          "name": "Sneakers, worn scuffed",
+          "name": "Sneakers",
           "color": null,
           "price": null,
           "product_url": null,

@@ -27,6 +27,7 @@ function checkItem(it, where, seen) {
   if (!it.name && !it.brand) add('ERROR', w, 'no brand and no name');
   if (/^(unknown|none|n\/a|custom|vintage)$/i.test(String(it.brand || '').trim())) add('ERROR', w, `brand "${it.brand}" should be null`);
   for (const f of ['name', 'color', 'brand']) if (it[f] && HEDGES.test(it[f])) add('WARN', w, `${f} reads like a research note: "${it[f]}"`);
+  if (it.name && /,\s*(worn|styled|paired|layered|teamed|with)\b/i.test(it.name)) add('WARN', w, `name carries a styling note (put it in the scene or summary): "${it.name}"`);
   if (it.product_url != null && !isHttp(it.product_url)) add('ERROR', w, `product_url isn't a URL: ${it.product_url}`);
   if (isHttp(it.product_url) && BANNED.test(it.product_url)) add('ERROR', w, `product_url is a banned or Amazon link`);
   if (isHttp(it.product_url) && /[?&](q|query|search|s)=|\/search\b|\/s\?/i.test(it.product_url)) add('ERROR', w, 'product_url is a search page');
