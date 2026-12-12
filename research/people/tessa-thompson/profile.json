@@ -1,0 +1,621 @@
+{
+  "celebs": [
+    {
+      "slug": "tessa-thompson",
+      "name": "Tessa Thompson",
+      "department": "women",
+      "bio": "Tessa Thompson broke through as Samantha White in Justin Simien's Dear White People (2014), which won her the Gotham Award for Breakthrough Performer, and reached a wide audience as Bianca Taylor in the Creed trilogy (2015–2023) and as Valkyrie in Thor: Ragnarok and later Marvel films. She also starred in HBO's Westworld, Sorry to Bother You, Men in Black: International and Passing, which brought her a BAFTA nomination for Best Actress. Her title role in Hedda (2025) earned her a Golden Globe nomination, and in 2026 she led the Netflix series His & Hers and made her Broadway debut in The Fear of 13.",
+      "bio_source": "https://en.wikipedia.org/wiki/Tessa_Thompson",
+      "credits": [
+        {
+          "title": "His & Hers",
+          "year": "2026",
+          "type": "series",
+          "role": "Anna Andrews",
+          "network": "Netflix"
+        },
+        {
+          "title": "Hedda",
+          "year": "2025",
+          "type": "film",
+          "role": "Hedda Gabler",
+          "network": "Amazon MGM Studios (Prime Video)"
+        },
+        {
+          "title": "Creed III",
+          "year": "2023",
+          "type": "film",
+          "role": "Bianca Taylor",
+          "network": "Metro-Goldwyn-Mayer Pictures / Warner Bros. Pictures"
+        },
+        {
+          "title": "The Listener",
+          "year": "2022",
+          "type": "film",
+          "role": "Beth",
+          "network": "Vertical Entertainment"
+        },
+        {
+          "title": "Westworld",
+          "year": "2016–2022",
+          "type": "series",
+          "role": "Charlotte Hale / Dolores Abernathy",
+          "network": "HBO"
+        },
+        {
+          "title": "Thor: Love and Thunder",
+          "year": "2022",
+          "type": "film",
+          "role": "King Valkyrie",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Passing",
+          "year": "2021",
+          "type": "film",
+          "role": "Irene Redfield",
+          "network": "Netflix"
+        },
+        {
+          "title": "Sylvie's Love",
+          "year": "2020",
+          "type": "film",
+          "role": "Sylvie Parker",
+          "network": "Amazon Studios"
+        },
+        {
+          "title": "Men in Black: International",
+          "year": "2019",
+          "type": "film",
+          "role": "Molly Wright / Agent M",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Avengers: Endgame",
+          "year": "2019",
+          "type": "film",
+          "role": "Valkyrie",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Creed II",
+          "year": "2018",
+          "type": "film",
+          "role": "Bianca Taylor",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Sorry to Bother You",
+          "year": "2018",
+          "type": "film",
+          "role": "Detroit",
+          "network": "Annapurna Pictures"
+        },
+        {
+          "title": "Little Woods",
+          "year": "2018",
+          "type": "film",
+          "role": "Oleander \"Ollie\" Hale",
+          "network": "Neon"
+        },
+        {
+          "title": "Annihilation",
+          "year": "2018",
+          "type": "film",
+          "role": "Josie Radek",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Thor: Ragnarok",
+          "year": "2017",
+          "type": "film",
+          "role": "Valkyrie",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "War on Everyone",
+          "year": "2016",
+          "type": "film",
+          "role": "Jackie Hollis",
+          "network": "Icon Film Distribution"
+        },
+        {
+          "title": "Creed",
+          "year": "2015",
+          "type": "film",
+          "role": "Bianca Taylor",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Selma",
+          "year": "2014",
+          "type": "film",
+          "role": "Diane Nash",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Dear White People",
+          "year": "2014",
+          "type": "film",
+          "role": "Samantha \"Sam\" White",
+          "network": "Lionsgate / Roadside Attractions"
+        },
+        {
+          "title": "Copper",
+          "year": "2012–2013",
+          "type": "series",
+          "role": "Sara Freeman",
+          "network": "BBC America"
+        },
+        {
+          "title": "For Colored Girls",
+          "year": "2010",
+          "type": "film",
+          "role": "Nyla Adrose",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Mississippi Damned",
+          "year": "2009",
+          "type": "film",
+          "role": "Kari Peterson",
+          "network": "ARRAY"
+        },
+        {
+          "title": "Hidden Palms",
+          "year": "2007",
+          "type": "series",
+          "role": "Nikki Barnes",
+          "network": "The CW"
+        },
+        {
+          "title": "When a Stranger Calls",
+          "year": "2006",
+          "type": "film",
+          "role": "Scarlet",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Veronica Mars",
+          "year": "2005–2006",
+          "type": "series",
+          "role": "Jackie Cook",
+          "network": "UPN"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Tessa_Thompson#Acting_credits",
+      "stylists": [
+        {
+          "name": "Karla Welch",
+          "source": "https://www.whowhatwear.com/uk/fashion/red-carpet/met-gala-2026-best-dressed-red-carpet"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "His & Hers",
+      "slug": "his-and-hers",
+      "type": "series",
+      "years": "2026",
+      "network": "Netflix",
+      "costume_designers": [
+        "Mirren Gordon-Crozier"
+      ],
+      "costume_source": "https://www.purewow.com/fashion/his-and-hers-netflix-anna-andrews-fashion",
+      "coverage": "medium",
+      "articles": [
+        "https://www.purewow.com/fashion/his-and-hers-netflix-anna-andrews-fashion",
+        "https://www.aol.com/articles/why-tessa-thompson-only-wears-223400220.html"
+      ]
+    },
+    {
+      "title": "Creed III",
+      "slug": "creed-iii",
+      "type": "film",
+      "years": "2023",
+      "network": "Metro-Goldwyn-Mayer Pictures / Warner Bros. Pictures",
+      "costume_designers": [
+        "Lizz Wolf"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/creed_iii/cast-and-crew",
+      "coverage": "low",
+      "articles": [
+        "https://citizen.co.za/lifestyle/fashion-and-beauty/tessa-thompson-thebe-magugu-creed-iii"
+      ]
+    },
+    {
+      "title": "The Listener",
+      "slug": "the-listener",
+      "type": "film",
+      "years": "2022",
+      "network": "Vertical Entertainment",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Westworld",
+      "slug": "westworld",
+      "type": "series",
+      "years": "2016–2022",
+      "network": "HBO",
+      "costume_designers": [
+        "Debra Beebe (season 4)"
+      ],
+      "costume_source": "https://www.motionpictures.org/2022/08/westworld-costume-designer-debra-beebe-on-living-in-charlotte-hales-world/",
+      "coverage": "low",
+      "articles": [
+        "https://www.wmagazine.com/culture/westworld-costume-designer-debra-beebe-interview-characters-cast-season-4",
+        "https://www.motionpictures.org/2022/08/westworld-costume-designer-debra-beebe-on-living-in-charlotte-hales-world/"
+      ]
+    },
+    {
+      "title": "Men in Black: International",
+      "slug": "men-in-black-international",
+      "type": "film",
+      "years": "2019",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [
+        "Penny Rose"
+      ],
+      "costume_source": "https://www.apparelnews.net/news/2019/may/23/paul-smith-goes-cinema-men-black/",
+      "coverage": "low",
+      "articles": [
+        "https://www.apparelnews.net/news/2019/may/23/paul-smith-goes-cinema-men-black/",
+        "https://www.harpersbazaararabia.com/fashion/the-style/paul-smith-just-launched-his-new-men-in-black-capsule",
+        "https://fashionista.com/2019/06/men-in-black-international-suit-costumes-outfits"
+      ]
+    },
+    {
+      "title": "Creed II",
+      "slug": "creed-ii",
+      "type": "film",
+      "years": "2018",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Lizz Wolf"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/creed_ii/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Sorry to Bother You",
+      "slug": "sorry-to-bother-you",
+      "type": "film",
+      "years": "2018",
+      "network": "Annapurna Pictures",
+      "costume_designers": [
+        "Deirdra Elizabeth Govan"
+      ],
+      "costume_source": "https://nylon.com/articles/sorry-to-bother-you-costume-designer-interview-deirdra-govan",
+      "coverage": "medium",
+      "articles": [
+        "https://nylon.com/articles/sorry-to-bother-you-costume-designer-interview-deirdra-govan",
+        "https://refinery29.com/en-us/2018/07/203792/sorry-to-bother-you-fashion-designer-deirdra-elizabath-govan-interview",
+        "https://inverse.com/article/46116-sorry-to-bother-you-costume-designer-on-dressing-in-a-dystopia",
+        "https://www.motionpictures.org/2018/07/sorry-to-bother-yous-costume-deisgner-deirdra-govan/",
+        "https://hypebae.com/2018/7/deirdra-govan-sorry-to-bother-you-costume-designer-interview"
+      ]
+    },
+    {
+      "title": "Little Woods",
+      "slug": "little-woods",
+      "type": "film",
+      "years": "2018",
+      "network": "Neon",
+      "costume_designers": [
+        "Colin Wilkes"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/little_woods/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Annihilation",
+      "slug": "annihilation",
+      "type": "film",
+      "years": "2018",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Sammy Sheldon"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/annihilation/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "War on Everyone",
+      "slug": "war-on-everyone",
+      "type": "film",
+      "years": "2016",
+      "network": "Icon Film Distribution",
+      "costume_designers": [
+        "Terry Anderson"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/war_on_everyone/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Creed",
+      "slug": "creed",
+      "type": "film",
+      "years": "2015",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Antoinette Messam",
+        "Emma Potter",
+        "Sekinah Brown"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/creed_2015/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-06-01",
+      "event": "The Fear of 13 press appearance",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/tessa-thompson-mixed-floral-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.whowhatwear.com/uk/fashion/red-carpet/met-gala-2026-best-dressed-red-carpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026",
+      "event": "New York Theatre Workshop benefit gala",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://wwd.com/footwear-news/shoe-trends/tessa-thompson-louboutin-miss-z-pumps-nytw-benefit-gala-1238644044/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026",
+      "event": "Late Night with Seth Meyers",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/tessa-thompson-late-night-with-seth-meyers-outfit-1238682071/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03",
+      "event": "Tory Burch fall 2026 runway look (outing)",
+      "place": "Not stated",
+      "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/red-brown-color-combination-trend-tessa-thompson",
+        "https://www.marieclaire.co.uk/fashion/shopping/tessa-thompson-tory-burch-outfit"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-15",
+      "event": "Film Independent Spirit Awards 2026",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/film-independent-spirit-awards-red-carpet-2026"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026",
+      "event": "Aspen outing (Moncler look)",
+      "place": "Aspen",
+      "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/sheer-shirt-trend-tessa-thompson"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-15",
+      "event": "His & Hers promotion day (Acne Studios and Chanel looks)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/tessa-thompson-sheer-brown-skirt-yellow-shirt-sweater-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "Golden Globe Awards 2026",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/best-dressed-stars-golden-globes-2026-photos",
+        "https://www.whowhatwear.com/fashion/red-carpet/every-golden-globes-2026-red-carpet-look",
+        "https://www.irishtimes.com/life-style/fashion/2026/01/12/golden-globes-red-carpet-2026-jessie-buckley-wears-irish-crafted-dior-while-paul-mescal-sports-gucci/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-10",
+      "event": "Vanity Fair x Amazon MGM Studios Awards Season Party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://schiaparelli.com/blogs/news/tessa-thompson-wears-schiaparelli-at-the-2026-vanity-fair-x-amazon-mgm-studios-awards-season-party"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-08",
+      "event": "Los Angeles appearance in Schiaparelli (event not named)",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://schiaparelli.com/blogs/news/tessa-thompson-wears-schiaparelli"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-06",
+      "event": "Golden Eve",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "articles": [
+        "https://wwd.com/footwear-news/shoe-trends/tessa-thompson-black-christian-louboutin-heels-golden-eve-1238439970/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-09",
+      "event": "Critics Choice Association Celebration of Black Cinema & Television",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/tessa-thompson-pink-dress-ruffles-critics-choice-association-los-angeles"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-01",
+      "event": "Gotham Independent Film Awards 2025",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://schiaparelli.com/blogs/news/tessa-thompson-wears-schiaparelli-at-the-35th-gotham-independent-film-awards"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-21",
+      "event": "Hedda press: LIVE with Kelly and Mark",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/tessa-thompson-burgundy-heels-red-skirt-sweater-new-york",
+        "https://graziamagazine.com/us/articles/tessa-thompson-outfits/",
+        "https://coveteur.com/tessa-thompson-hedda-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-21",
+      "event": "Hedda press: Tory Burch spring 2026 look (Watch What Happens Live)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://graziamagazine.com/us/articles/tessa-thompson-outfits/",
+        "https://www.whowhatwear.com/fashion/celebrity-style/red-skirt-tessa-thompson",
+        "https://coveteur.com/tessa-thompson-hedda-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-21",
+      "event": "Hedda press: evening look in Willy Chavarria",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://graziamagazine.com/us/articles/tessa-thompson-outfits/",
+        "https://coveteur.com/tessa-thompson-hedda-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-20",
+      "event": "Hedda screening at the Museum of Arts and Design",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/tessa-thompson-burgundy-heels-red-skirt-sweater-new-york",
+        "https://coveteur.com/tessa-thompson-hedda-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-19",
+      "event": "Newport Beach Film Festival Honors",
+      "place": "Newport Beach",
+      "kind": "award show",
+      "articles": [
+        "https://coveteur.com/tessa-thompson-hedda-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-18",
+      "event": "Academy Museum Gala 2025",
+      "place": "Los Angeles",
+      "kind": "red carpet",
+      "articles": [
+        "https://graziamagazine.com/us/articles/tessa-thompson-outfits/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10",
+      "event": "Hedda screening, BFI London Film Festival",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://coveteur.com/tessa-thompson-hedda-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025",
+      "event": "Hedda Los Angeles screening",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://coveteur.com/tessa-thompson-hedda-press-tour",
+        "https://www.wmagazine.com/fashion/tessa-thompson-best-style-moments-red-carpet-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09",
+      "event": "Tribeca Chanel Women's Filmmaker Program luncheon (outing)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/tweed-jacket-t-shirt-trend-tessa-thompson"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-07",
+      "event": "Hedda premiere, Toronto International Film Festival",
+      "place": "Toronto",
+      "kind": "premiere",
+      "articles": [
+        "https://coveteur.com/tessa-thompson-hedda-press-tour"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-05",
+      "event": "Met Gala 2025",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.papermag.com/met-gala-2025-looks",
+        "https://www.wmagazine.com/fashion/tessa-thompson-best-style-moments-red-carpet-photos"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}

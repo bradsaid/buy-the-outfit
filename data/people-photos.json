@@ -209,6 +209,20 @@
       "date": "2026-01-09",
       "restrictions": "personality",
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:TessaThompson-byPhilipRomano.jpg": {
+      "image": "people/tessathompson-byphilipromano-0c4ffe.jpg",
+      "w": 399,
+      "h": 600,
+      "title": "File:TessaThompson-byPhilipRomano.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:TessaThompson-byPhilipRomano.jpg",
+      "artist": "PhilipRomanoPhoto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Tessa Thompson at the opening night of \"Fear of 13\" on Broadway - April 15, 2026",
+      "date": "2026-04-15",
+      "restrictions": "personality",
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -225,7 +239,8 @@
     "inde-navarrette": "https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped).jpg",
     "millie-bobby-brown": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
     "sadie-sink": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_in_2022.jpg",
-    "emily-blunt": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg"
+    "emily-blunt": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg",
+    "tessa-thompson": "https://commons.wikimedia.org/wiki/File:TessaThompson-byPhilipRomano.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
