@@ -165,7 +165,8 @@
     "cigar": "#5c3a21",
     "transparent": "#eef1f3",
     "diamond": "#e8edf1",
-    "amethyst": "#9966cc"
+    "amethyst": "#9966cc",
+    "vermilion": "#e34234"
   },
   "patterns": {
     "stripe": "stripe",
@@ -191,7 +192,8 @@
     "zebra": "animal",
     "snake": "animal",
     "python": "animal",
-    "croc": "animal"
+    "croc": "animal",
+    "pinstripes": "stripe"
   },
   "families": {
     "black": {
@@ -291,7 +293,8 @@
         "crimson",
         "tomato",
         "poinsettia",
-        "ruby"
+        "ruby",
+        "vermilion"
       ]
     },
     "burgundy": {
