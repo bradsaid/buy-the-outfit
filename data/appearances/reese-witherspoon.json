@@ -1,0 +1,92 @@
+{
+  "celeb": "reese-witherspoon",
+  "appearances": [
+    {
+      "date": "2025-10",
+      "event": "Gone Before Goodbye book tour, final day",
+      "place": null,
+      "kind": "press tour",
+      "summary": "Fig Victoria Beckham Eve wool midi dress with a V-neck and gathered waist",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Victoria Beckham",
+          "name": "Eve Midi Dress",
+          "color": "Fig",
+          "price": null,
+          "product_url": "https://www.victoriabeckham.com/en-us/products/eve-midi-dress-in-fig",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/fashion/fashion-news/reese-witherspoon-victoria-beckham-midi-dress/",
+          "source_note": "Woman & Home, identified with a link to Victoria Beckham, Nov 2025"
+        }
+      ]
+    },
+    {
+      "date": "2025-09",
+      "event": "The Morning Show season 4 press tour",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Tailored skirt set with a black DeMellier Midi New York tote",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "DeMellier",
+          "name": "The Midi New York",
+          "color": "Black",
+          "price": "$595 (Sep 2025)",
+          "product_url": "https://demellierlondon.com/products/the-midi-new-york-black-small-grain",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/shopping/style/article/reese-witherspoon-demellier-bag-swap-183620305.html",
+          "source_note": "AOL Shopping, identified with a link to DeMellier, Sep 2025"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-29",
+      "event": "Good Morning America",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Sky-blue Victoria Beckham suit with wide-leg trousers under a camel overcoat, with a Celine Small Camille 16 bag",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Victoria Beckham",
+          "name": "Twill blazer",
+          "color": "Bluebell",
+          "price": null,
+          "product_url": "https://www.net-a-porter.com/en-us/shop/product/victoria-beckham/clothing/blazers/twill-blazer/1647597357045888",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.purewow.com/fashion/reese-witherspoon-sky-blue-monochrome",
+          "source_note": "PureWow, identified with a link to Net-a-Porter, Feb 2025"
+        },
+        {
+          "category": "pants",
+          "brand": "Victoria Beckham",
+          "name": "Wide-leg trousers",
+          "color": "Sky blue",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.purewow.com/fashion/reese-witherspoon-sky-blue-monochrome",
+          "source_note": "PureWow, identified as part of the Victoria Beckham suit, Feb 2025"
+        },
+        {
+          "category": "bag",
+          "brand": "Celine",
+          "name": "Small Camille 16 Soft Bag in Smooth Calfskin",
+          "color": null,
+          "price": null,
+          "product_url": "https://www.celine.com/en-us/celine-shop-women/handbags/camille/small-camille-16-soft-bag-in-smooth-calfskin-120693FX9.04LU.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/reese-witherspoon-celine-bag",
+          "source_note": "Who What Wear, identified as her exact bag with a link to Celine, Feb 2025"
+        }
+      ]
+    }
+  ]
+}
