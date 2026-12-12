@@ -1,0 +1,112 @@
+{
+  "verdicts": [
+    {
+      "id": "friends#0.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Strapless embroidered midi dress",
+        "color": "Yellow floral"
+      },
+      "reason": "TZR (Oct 2019) has McGuire, in a phone interview with TZR, saying it came from 'a popular London boutique called Idol' that has since closed. Aniston recalls 'a yellow dress that had embroidery on it', and the writer describes its 'delicate floral print, midi-length, and strapless silhouette'. The article never says jacquard or slit, and 'bought at the London boutique Idol' is a note, not a name.",
+      "evidence": "https://www.thezoereport.com/culture/jennifer-aniston-favorite-rachel-green-outfit"
+    },
+    {
+      "id": "friends#1.0",
+      "verdict": "unchecked",
+      "reason": "The Knot returned HTTP 403 to our fetch tool, so the McGuire/Racked quote could not be read. I found no other opened source: the original Racked piece didn't turn up, and the AOL copy of a PureWow article that quotes it returned 404.",
+      "evidence": "https://www.theknot.com/content/friends-tv-show-wedding"
+    },
+    {
+      "id": "friends#2.0",
+      "verdict": "unchecked",
+      "reason": "The Knot returned HTTP 403, so I couldn't read the 'Michael Kors dresses for Phoebe's ceremony' quote. No other source I could open names Michael Kors for this episode.",
+      "evidence": "https://www.theknot.com/content/friends-tv-show-wedding"
+    },
+    {
+      "id": "murder-mystery-2#0.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Beaded lehenga",
+        "scene": "At the Maharajah's wedding festivities"
+      },
+      "reason": "Tudum (John DiLillo, Mar 31, 2023): McGuire 'commissioned a cream-colored lehenga covered with beadwork from iconic Bollywood designer Manish Malhotra' for 'the Maharajah's wedding festivities'. Brand, color and custom status hold. '(custom)' doesn't belong in the name, and the article never says the wedding is in India; only the page title says 'Indian Wedding'.",
+      "evidence": "https://www.netflix.com/tudum/articles/adam-sandler-suit-sherwani-murder-mystery-2"
+    },
+    {
+      "id": "the-morning-show#0.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified",
+        "source": "https://timeandtidewatches.com/jennifer-aniston-has-a-far-better-watch-collection-then-you-do/",
+        "source_note": "TIME+TIDE, identified, Aug 2022 (43mm L.U.C Regulator in rose gold); WorldTempus, Nov 2021 (worn throughout season 1)"
+      },
+      "reason": "THR redirected to its TollBit bot paywall (HTTP 402), so the Hallworths' confirmation couldn't be read. TIME+TIDE names 'the imposing 43mm L.U.C Regulator' among Alex's pieces in 'preferred rose gold', and WorldTempus says she 'sports a Chopard L.U.C Quattro Regulateur throughout season 1'. The name, size and color hold, but the status can only be identified.",
+      "evidence": "https://timeandtidewatches.com/jennifer-aniston-has-a-far-better-watch-collection-then-you-do/ ; https://en.worldtempus.com/article/watches/trends-and-style/chopard-the-watches-of-the-morning-show-30825.html"
+    },
+    {
+      "id": "the-morning-show#1.0",
+      "verdict": "unchecked",
+      "reason": "THR, the only source for the Valentino Fall/Winter 2018 attribution and the S1E3 awards scene, redirected to TollBit (HTTP 402). ET Online (Jan 2019) describes a strapless red jumpsuit worn while filming but names no brand.",
+      "evidence": "https://www.hollywoodreporter.com/news/general-news/jennifer-aniston-morning-show-watch-brands-revealed-1257569/"
+    },
+    {
+      "id": "the-morning-show#1.1",
+      "verdict": "unchecked",
+      "reason": "THR is blocked (TollBit, HTTP 402). TIME+TIDE and WorldTempus both name a rose-gold L.U.C XPS (TIME+TIDE: 40mm), but neither mentions a red strap or ties it to the S1E3 awards ceremony. Those two details rest on THR alone.",
+      "evidence": "https://www.hollywoodreporter.com/news/general-news/jennifer-aniston-morning-show-watch-brands-revealed-1257569/"
+    },
+    {
+      "id": "the-morning-show#2.0",
+      "verdict": "unchecked",
+      "reason": "THR is blocked (TollBit, HTTP 402). The only other site naming a Dior Bar jacket for Alex is WornOnTV, which doesn't count as a source.",
+      "evidence": "https://www.hollywoodreporter.com/news/general-news/jennifer-aniston-morning-show-watch-brands-revealed-1257569/"
+    },
+    {
+      "id": "the-morning-show#2.1",
+      "verdict": "unchecked",
+      "reason": "THR is blocked (TollBit, HTTP 402). The only other site naming a Burberry trench for Alex is WornOnTV, which doesn't count as a source.",
+      "evidence": "https://www.hollywoodreporter.com/news/general-news/jennifer-aniston-morning-show-watch-brands-revealed-1257569/"
+    },
+    {
+      "id": "the-morning-show#3.0",
+      "verdict": "keep",
+      "reason": "WorldTempus (David Chokron, Nov 30, 2021): 'Later in season 1 and in season 2' Alex switches to 'an all-rose-gold Alpine Eagle', which the Hallworths got on loan. Brand, model, color and scene all hold, and identified is the right status.",
+      "evidence": "https://en.worldtempus.com/article/watches/trends-and-style/chopard-the-watches-of-the-morning-show-30825.html"
+    },
+    {
+      "id": "the-morning-show#4.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified",
+        "source": "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon",
+        "source_note": "W Magazine, identified, Oct 2023"
+      },
+      "reason": "Our fetch tool refused Harper's Bazaar, so McGuire's quote couldn't be read. W Magazine (Oct 24, 2023), in Alex's season 3 section: 'There's a strapless Khaite jumpsuit that makes an appearance'. That is the writer's narration, so the status is identified, not confirmed.",
+      "evidence": "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon"
+    },
+    {
+      "id": "the-morning-show#5.0",
+      "verdict": "unchecked",
+      "reason": "Our fetch tool refused Harper's Bazaar. W Magazine mentions only 'an Alexander McQueen look that unfortunately gets hidden behind a podium', which supports the brand and podium but not 'pantsuit'.",
+      "evidence": "https://www.harpersbazaar.com/culture/film-tv/a45138060/morning-show-season-3-costume-interview/"
+    },
+    {
+      "id": "the-morning-show#6.0",
+      "verdict": "unchecked",
+      "reason": "Our fetch tool refused Harper's Bazaar. W Magazine names Saint Laurent only as one of Alex's brands, and no other source I opened mentions a turtleneck.",
+      "evidence": "https://www.harpersbazaar.com/culture/film-tv/a45138060/morning-show-season-3-costume-interview/"
+    },
+    {
+      "id": "the-morning-show#7.0",
+      "verdict": "keep",
+      "reason": "Bustle (Alyssa Lapid, Oct 31, 2023) quotes McGuire: 'Alex has a lot of amazing clothes this season, [like] the Jil Sander — the sleeveless, nude knit long dress'. The show is in its third season at the time. Brand, description, color and confirmed status hold.",
+      "evidence": "https://www.bustle.com/style/debra-mcguire-friends-jennifer-aniston-yellow-dress"
+    },
+    {
+      "id": "the-morning-show#8.0",
+      "verdict": "keep",
+      "reason": "Marie Claire (Rachel Burchfield, Oct 18, 2023), quoting People: in S3E7, at the Valentino party, Alex 'makes a grand entrance wearing a one-shoulder black dress with a dramatic slit'. McGuire told People that Valentino re-made Aniston's 2010 Golden Globes dress for her. Brand, color, episode and custom status hold.",
+      "evidence": "https://www.marieclaire.com/celebrity/jennifer-aniston-valentino-gown-replica/"
+    }
+  ]
+}
