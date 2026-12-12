@@ -1,0 +1,211 @@
+#!/usr/bin/env node
+// Photos of the people, from sources we're allowed to show:
+//
+//   1. Portraits: the lead photo of each person's Wikipedia article (data/celebs/<slug>.json
+//      bio_source), or the Commons file named in its "portrait" field. Wikipedia only uses free
+//      photos of living people; the license is still checked here.
+//   2. Outfit photos from Wikimedia Commons: a look or appearance whose "photo" field names a
+//      Commons file page (https://commons.wikimedia.org/wiki/File:...).
+//   3. Instagram posts: a look or appearance whose "instagram" field names a post. The site shows
+//      it with Instagram's own embed (nothing is copied). This script checks each post through its
+//      public embed page and records the account and caption, so a deleted or wrong post is caught.
+//      The post's picture is saved to reports/instagram/ for review only; it is never published.
+//
+// Commons files are kept only if their license allows reuse with credit (CC BY, CC BY-SA, CC0,
+// public domain). Each is shrunk and saved to src/assets/people/, with its photographer, license
+// and file page recorded in data/people-photos.json, so the page can credit it.
+//
+//   node scripts/fetch-people-photos.js            # new files and unchecked posts
+//   RECHECK=1 node scripts/fetch-people-photos.js  # also re-check every Instagram post
+//   FORCE=1 node scripts/fetch-people-photos.js    # refetch everything
+//   node scripts/fetch-people-photos.js --check <post URL or code>...   # look at candidate posts only
+'use strict';
+
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const crypto = require('crypto');
+const { execFileSync } = require('child_process');
+
+const ROOT = path.join(__dirname, '..');
+const STORE = path.join(ROOT, 'data/people-photos.json');
+const OUT_DIR = path.join(ROOT, 'src/assets/people');
+const REVIEW_DIR = path.join(ROOT, 'reports/instagram');
+const FORCE = process.env.FORCE === '1';
+const RECHECK = FORCE || process.env.RECHECK === '1';
+const WIKI_UA = 'FindTheLook-static-build/1.0 (static site build script; low volume)';
+const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
+const today = new Date().toISOString().slice(0, 10);
+const FREE = /^(CC BY(-SA)? \d(\.\d)?( [A-Za-z-]+)?|CC0( 1\.0)?|Public domain|PD.*)$/i;
+
+const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
+const write = (p, d) => fs.writeFileSync(p, JSON.stringify(d, null, 2) + '\n');
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const strip = (s) => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&#(x?)([0-9a-f]+);/gi, (m, x, n) => String.fromCodePoint(parseInt(n, x ? 16 : 10))).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
+const slugify = (s) => String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+const store = fs.existsSync(STORE) ? read(STORE) : {};
+store.commons = store.commons || {};
+store.portraits = store.portraits || {};
+store.instagram = store.instagram || {};
+store.failed = store.failed || {};
+fs.mkdirSync(OUT_DIR, { recursive: true });
+
+// One request at a time per host, with a pause between.
+const lastHit = {};
+async function get(url, ua, accept = 'text/html,application/json') {
+  const host = new URL(url).host;
+  const wait = (lastHit[host] || 0) + 1500 - Date.now();
+  if (wait > 0) await sleep(wait);
+  lastHit[host] = Date.now();
+  return fetch(url, { headers: { 'user-agent': ua, accept }, redirect: 'follow', signal: AbortSignal.timeout(30000) });
+}
+
+// ---------- what the data asks for ----------
+const want = { portraits: [], commons: new Map(), instagram: new Map() };
+for (const f of fs.readdirSync(path.join(ROOT, 'data/celebs')).filter((x) => x.endsWith('.json'))) {
+  const c = read(path.join(ROOT, 'data/celebs', f));
+  want.portraits.push(c);
+}
+function collect(look, label) {
+  if (look.photo) want.commons.set(look.photo, label);
+  if (look.instagram) want.instagram.set(normPost(look.instagram), label);
+}
+function normPost(u) {
+  const m = String(u).match(/instagram\.com\/(?:[A-Za-z0-9_.]+\/)?(p|reel|tv)\/([A-Za-z0-9_-]+)/);
+  return m ? `https://www.instagram.com/p/${m[2]}/` : u;
+}
+for (const f of fs.readdirSync(path.join(ROOT, 'data/titles')).filter((x) => x.endsWith('.json'))) {
+  const t = read(path.join(ROOT, 'data/titles', f));
+  for (const l of t.looks || []) collect(l, `${t.title}: ${l.character}`);
+}
+const appDir = path.join(ROOT, 'data/appearances');
+if (fs.existsSync(appDir)) for (const f of fs.readdirSync(appDir).filter((x) => x.endsWith('.json'))) {
+  const d = read(path.join(appDir, f));
+  for (const a of d.appearances || []) collect(a, `${d.celeb}: ${a.event}`);
+}
+
+// ---------- Wikimedia Commons ----------
+const fileTitle = (u) => {
+  const m = decodeURIComponent(String(u)).match(/File:(.+)$/);
+  return m ? `File:${m[1].replace(/_/g, ' ')}` : null;
+};
+const filePage = (title) => `https://commons.wikimedia.org/wiki/${encodeURI(title.replace(/ /g, '_'))}`;
+
+async function leadImage(wikiUrl) {
+  const m = String(wikiUrl || '').match(/^https:\/\/(\w+)\.wikipedia\.org\/wiki\/(.+)$/);
+  if (!m) return null;
+  const api = `https://${m[1]}.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=name&format=json&formatversion=2&titles=${m[2]}`;
+  const r = await get(api, WIKI_UA);
+  if (!r.ok) throw new Error(`Wikipedia API HTTP ${r.status}`);
+  const page = ((await r.json()).query || {}).pages?.[0];
+  return page && page.pageimage ? `File:${page.pageimage.replace(/_/g, ' ')}` : null;
+}
+
+async function fetchCommons(title, width) {
+  const api = `https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=${width}&format=json&formatversion=2&titles=${encodeURIComponent(title)}`;
+  const r = await get(api, WIKI_UA);
+  if (!r.ok) throw new Error(`Commons API HTTP ${r.status}`);
+  const page = ((await r.json()).query || {}).pages?.[0];
+  if (!page || page.missing || !page.imageinfo) throw new Error('not a file on Wikimedia Commons (a photo kept only on Wikipedia may not be free)');
+  const ii = page.imageinfo[0];
+  const meta = (k) => strip((ii.extmetadata[k] || {}).value);
+  const license = meta('LicenseShortName');
+  if (!FREE.test(license)) throw new Error(`license "${license}" doesn't allow reuse`);
+  const img = await get(ii.thumburl || ii.url, WIKI_UA, 'image/jpeg,image/png,image/*');
+  if (!img.ok) throw new Error(`photo HTTP ${img.status}`);
+  const buf = Buffer.from(await img.arrayBuffer());
+  const id = `${slugify(title.replace(/^File:/, '').replace(/\.\w+$/, '')).slice(0, 60)}-${crypto.createHash('sha1').update(title).digest('hex').slice(0, 6)}`;
+  const tmp = path.join(os.tmpdir(), `${id}.img`);
+  fs.writeFileSync(tmp, buf);
+  const file = `${id}.jpg`;
+  execFileSync('sips', ['-Z', String(width), '-s', 'format', 'jpeg', '-s', 'formatOptions', '84', tmp, '--out', path.join(OUT_DIR, file)], { stdio: 'ignore' });
+  fs.rmSync(tmp, { force: true });
+  const dims = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', path.join(OUT_DIR, file)], { encoding: 'utf8' });
+  const w = +dims.match(/pixelWidth: (\d+)/)[1], h = +dims.match(/pixelHeight: (\d+)/)[1];
+  return {
+    image: `people/${file}`, w, h, title, file_page: ii.descriptionurl || filePage(title),
+    artist: meta('Artist') || 'Unknown photographer', license, license_url: meta('LicenseUrl') || null,
+    description: meta('ImageDescription').slice(0, 300), date: meta('DateTimeOriginal').slice(0, 10) || null,
+    restrictions: meta('Restrictions') || null, fetched: today,
+  };
+}
+
+async function commons(title, width, label) {
+  const key = filePage(title);
+  if (store.commons[key] && !FORCE) return key;
+  try {
+    store.commons[key] = await fetchCommons(title, width);
+    delete store.failed[key];
+    console.log(`ok    ${label}  ${title}  (${store.commons[key].license}, ${store.commons[key].artist})`);
+    return key;
+  } catch (e) {
+    store.failed[key] = { reason: e.message, label, tried: today };
+    console.log(`FAIL  ${label}  ${title}: ${e.message}`);
+    return null;
+  }
+}
+
+// ---------- Instagram ----------
+async function checkPost(url, label) {
+  const code = url.match(/\/p\/([^/]+)\//)[1];
+  const r = await get(`https://www.instagram.com/p/${code}/embed/captioned/`, BROWSER_UA);
+  const out = { checked: today, ok: false };
+  if (!r.ok) { out.reason = `embed page HTTP ${r.status}`; return out; }
+  const html = await r.text();
+  const user = (html.match(/class="UsernameText"[^>]*>([^<]+)</) || [])[1];
+  if (!user) { out.reason = 'no post on the embed page (deleted, private, or embedding turned off)'; return out; }
+  const capStart = html.indexOf('class="Caption"');
+  const caption = capStart >= 0 ? strip(html.slice(capStart, capStart + 4000).replace(/^[^>]*>/, '').split(/<div class="CaptionComments|View all [\d,]+ comments|Add a comment|<script/)[0]) : '';
+  out.ok = true;
+  out.account = user.trim();
+  out.caption = caption.replace(new RegExp(`^${out.account}\\s*`), '').slice(0, 400);
+  // The post's picture, for checking the outfit by eye. Never published.
+  const img = (html.match(/class="EmbeddedMediaImage"[^>]*src="([^"]+)"/) || [])[1];
+  if (img) {
+    try {
+      const ir = await get(img.replace(/&amp;/g, '&'), BROWSER_UA, 'image/*');
+      if (ir.ok) { fs.mkdirSync(REVIEW_DIR, { recursive: true }); fs.writeFileSync(path.join(REVIEW_DIR, `${code}.jpg`), Buffer.from(await ir.arrayBuffer())); out.review = `reports/instagram/${code}.jpg`; }
+    } catch { /* review copy is optional */ }
+  }
+  return out;
+}
+
+(async () => {
+  const ci = process.argv.indexOf('--check');
+  if (ci > 0) {
+    for (const arg of process.argv.slice(ci + 1)) {
+      const u = normPost(/^https?:/.test(arg) ? arg : `https://www.instagram.com/p/${arg}/`);
+      const p = await checkPost(u, arg);
+      console.log(`${u}\n  ${p.ok ? `@${p.account}: ${p.caption}` : `FAIL ${p.reason}`}${p.review ? `\n  picture: ${p.review}` : ''}`);
+    }
+    return;
+  }
+  for (const c of want.portraits) {
+    let title = c.portrait ? fileTitle(c.portrait) : null;
+    try { if (!title) title = await leadImage(c.bio_source); } catch (e) { console.log(`FAIL  portrait ${c.slug}: ${e.message}`); continue; }
+    if (!title) { console.log(`--    portrait ${c.slug}: no lead photo on the Wikipedia article`); delete store.portraits[c.slug]; continue; }
+    const key = await commons(title, 600, `portrait ${c.slug}`);
+    if (key) store.portraits[c.slug] = key; else delete store.portraits[c.slug];
+  }
+  for (const [u, label] of want.commons) {
+    const title = fileTitle(u);
+    if (!title) { console.log(`FAIL  ${label}: "${u}" isn't a Commons file page`); continue; }
+    await commons(title, 720, label);
+  }
+  for (const [u, label] of want.instagram) {
+    if (store.instagram[u] && !RECHECK) continue;
+    try {
+      store.instagram[u] = await checkPost(u, label);
+    } catch (e) { store.instagram[u] = { checked: today, ok: false, reason: e.message }; }
+    const p = store.instagram[u];
+    console.log(p.ok ? `ok    ${label}  @${p.account}: ${p.caption.slice(0, 90)}` : `FAIL  ${label}  ${u}: ${p.reason}`);
+  }
+  // Forget what the data no longer names, and delete its file.
+  const keep = new Set([...Object.values(store.portraits), ...[...want.commons.keys()].map((u) => { const t = fileTitle(u); return t && filePage(t); })]);
+  for (const [k, v] of Object.entries(store.commons)) if (!keep.has(k)) { fs.rmSync(path.join(ROOT, 'src/assets', v.image), { force: true }); delete store.commons[k]; }
+  for (const k of Object.keys(store.instagram)) if (!want.instagram.has(k)) delete store.instagram[k];
+  write(STORE, store);
+  const okPosts = Object.values(store.instagram).filter((p) => p.ok).length;
+  console.log(`\n${Object.keys(store.portraits).length} portraits, ${Object.keys(store.commons).length - Object.keys(store.portraits).length} outfit photos from Commons, ${okPosts} of ${Object.keys(store.instagram).length} Instagram posts live.`);
+})();

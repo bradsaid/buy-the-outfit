@@ -7,6 +7,8 @@
 //   data/titles/<slug>.json       one show or film: details, costume designers and every sourced look
 //   data/appearances/<slug>.json  one person's public appearances (premieres, red carpets, press, street)
 //   data/images.json              product photos, fetched by scripts/fetch-product-images.js
+//   data/people-photos.json       portraits and outfit photos (Wikimedia Commons) and checked
+//                                 Instagram posts, from scripts/fetch-people-photos.js
 //   data/colors.json              color and pattern words: swatches and the color filter in search
 //
 // Every item must carry a source. Items without one are left off the site and listed as warnings.
@@ -176,6 +178,24 @@ function build() {
     const im = url && imageData[url];
     return im && im.image && fs.existsSync(path.join(ROOT, 'src/assets', im.image)) ? im : null;
   };
+  // Photos of the people (scripts/fetch-people-photos.js): free-licensed portraits and outfit
+  // photos from Wikimedia Commons, credited, and Instagram posts shown with Instagram's own embed.
+  // A post is shown only if the script found it live; a Commons file only if it was saved.
+  const peoplePhotos = fs.existsSync(path.join(ROOT, 'data/people-photos.json')) ? readJSON('data/people-photos.json') : {};
+  const commonsKey = (u) => { const m = decodeURIComponent(String(u || '')).match(/File:(.+)$/); return m ? `https://commons.wikimedia.org/wiki/${encodeURI(`File:${m[1]}`.replace(/ /g, '_'))}` : null; };
+  const commonsFor = (key) => {
+    const c = key && (peoplePhotos.commons || {})[key];
+    return c && fs.existsSync(path.join(ROOT, 'src/assets', c.image)) ? c : null;
+  };
+  const postFor = (u) => {
+    const m = String(u || '').match(/instagram\.com\/(?:[A-Za-z0-9_.]+\/)?(?:p|reel|tv)\/([A-Za-z0-9_-]+)/);
+    if (!m) return null;
+    const url = `https://www.instagram.com/p/${m[1]}/`;
+    const p = (peoplePhotos.instagram || {})[url];
+    return p && p.ok ? { url, code: m[1], account: p.account } : null;
+  };
+  const portraitFor = (slug) => commonsFor((peoplePhotos.portraits || {})[slug]);
+  const credit = (c) => `Photo: ${esc(c.artist.length > 60 ? `${c.artist.slice(0, 57)}…` : c.artist)}, ${c.license_url ? `<a href="${esc(c.license_url)}" ${EXT}>${esc(c.license)}</a>` : esc(c.license)}, via <a href="${esc(c.file_page)}" ${EXT}>Wikimedia Commons</a>`;
   const addBrand = (it) => {
     if (!it.brandSlug) return;
     let b = brands.get(it.brandSlug);
@@ -492,6 +512,20 @@ ${body}
 </li>`;
   }
   const appearanceMeta = (a) => [KINDS[a.kind] || cap(a.kind || ''), fmtDate(a.date), a.place].filter(Boolean).map(esc).join(' · ');
+  // The person in the outfit: their (or their stylist's, the brand's, the show's) Instagram post,
+  // shown with Instagram's embed so nothing is copied here; or a credited free-licensed photo.
+  function lookMedia(l) {
+    const who = l.kind === 'appearance' ? `${l.celeb.name} at ${l.event}` : `${l.character}${l.celeb ? ` (${l.celeb.name})` : ''}`;
+    const post = postFor(l.instagram);
+    if (post) return `<figure class="look-media ig">
+    <iframe class="ig-frame" src="https://www.instagram.com/p/${esc(post.code)}/embed/" title="Instagram post by @${esc(post.account)}: ${esc(who)}" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
+    <figcaption>Posted by <a href="${esc(post.url)}" ${EXT}>@${esc(post.account)}</a> on Instagram</figcaption>
+  </figure>`;
+    const ph = commonsFor(commonsKey(l.photo));
+    if (ph) return `<figure class="look-media"><img src="${u('/assets/' + ph.image)}" alt="${esc(who)}" width="${ph.w}" height="${ph.h}" loading="lazy" decoding="async"><figcaption>${credit(ph)}</figcaption></figure>`;
+    return '';
+  }
+
   function lookBlock(l, { heading = 'h3', idPrefix = '', bare = false } = {}) {
     const app = l.kind === 'appearance';
     const ep = app ? appearanceMeta(l) : epLabel(l);
@@ -505,7 +539,11 @@ ${body}
     <${heading} class="look-who">${who}</${heading}>
     ${l.scene ? `<p class="look-scene">${esc(l.scene)}</p>` : ''}
   </header>`}
-  <ul class="items">${l.items.map((it) => itemCard(it)).join('')}</ul>
+  ${(() => {
+    const items = `<ul class="items">${l.items.map((it) => itemCard(it)).join('')}</ul>`;
+    const media = lookMedia(l);
+    return media ? `<div class="look-body has-media">${media}${items}</div>` : items;
+  })()}
   <p class="look-disc">${paid} here may earn us a commission. <a href="${u('/about/#disclosure')}">Disclosure</a></p>
 </article>`;
   }
@@ -533,7 +571,7 @@ ${body}
     return `<span class="thumbs">${withImg.map((it) => `<img src="${u('/assets/' + it.img.image)}" alt="" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async">`).join('')}</span>`;
   };
   const celebCard = (c) => `<a class="card" href="${u(c.url)}">
-  ${thumbRow(c.items)}
+  ${(() => { const p = portraitFor(c.slug); return p ? `<span class="card-portrait"><img src="${u('/assets/' + p.image)}" alt="" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"></span>` : thumbRow(c.items); })()}
   <span class="card-title">${esc(c.name)}</span>
   <span class="card-sub">${esc(cap(celebSources(c)))}</span>
   <span class="card-meta">${statLine(c.items)}</span>
@@ -669,7 +707,8 @@ ${appearances.length ? `<section class="wrap block">
         alt: `${possessive(c.name)} outfits from ${celebSources(c)}, with where to buy them`,
       },
       jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${possessive(c.name)} outfits`, url: abs(c.url), about: { '@type': 'Person', name: c.name, ...(c.bio_source && /wikipedia\.org/.test(c.bio_source) ? { sameAs: c.bio_source } : {}) } }],
-      body: `<section class="wrap page-head">
+      body: `<section class="wrap page-head${portraitFor(c.slug) ? ' has-portrait' : ''}">
+  ${(() => { const p = portraitFor(c.slug); return p ? `<figure class="portrait"><img src="${u('/assets/' + p.image)}" alt="${esc(c.name)}" width="${p.w}" height="${p.h}" decoding="async"><figcaption>${credit(p)}</figcaption></figure>` : ''; })()}
   <p class="eyebrow">${both ? 'On screen and off' : c.titleList.length ? 'On-screen wardrobe' : 'Public appearances'}</p>
   <h1>${esc(possessive(c.name))} outfits</h1>
   ${c.bio ? `<p class="lede">${esc(c.bio)}${isHttp(c.bio_source) ? ` <a class="src" href="${esc(c.bio_source)}" ${EXT}>(source)</a>` : ''}</p>` : ''}
@@ -824,7 +863,9 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
   <h2>“Similar on Amazon”</h2>
   <p>Those buttons run an Amazon search for the piece's color and style. They are not the exact item, and we don't claim they are. They're there for pieces that sold out, cost a fortune or were made for the show.</p>
   <h2 id="photos">Photos</h2>
-  <p>Product photos are the brand's or store's own photo of the piece we link to, and they belong to their owners. Where we don't have one, a color chip drawn from the color the source describes stands in. We don't publish screenshots, stills, red-carpet or paparazzi photos of the people named here. If you own a photo shown here and want it removed, tell us and we'll take it down.</p>
+  <p>Product photos are the brand's or store's own photo of the piece we link to, and they belong to their owners. Where we don't have one, a color chip drawn from the color the source describes stands in.</p>
+  <p>Photos of the people come from two places only. Portraits and some outfit photos are free-licensed photos from Wikimedia Commons, credited to the photographer with their license; they don't mean the person endorses this site or anything on it. Other outfits are shown with the original Instagram post (usually the person's, their stylist's, or the brand's), using Instagram's own embed: the post stays on Instagram and disappears here if it's taken down there. We don't copy screenshots, stills, red-carpet, agency or paparazzi photos.</p>
+  <p>If you own a photo shown here and want it removed, tell us and we'll take it down.</p>
   <h2 id="disclosure">How the site makes money</h2>
   <p>Some links are affiliate links. If you buy something after clicking one, we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Commissions never decide what we list: a piece is listed because a source identified it, whether or not it can be bought.</p>
   <h2>Independence</h2>
@@ -854,6 +895,8 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
   ${adsHead ? `<p>Ads on this site are served by ${esc(ADS.network_name || 'an advertising partner')} and the companies it works with. They may use cookies and similar technologies to show ads based on your visits to this and other sites, and to measure how ads perform.${ADS.privacy_url ? ` See <a href="${esc(ADS.privacy_url)}" ${EXT}>${esc(ADS.network_name || 'their')} privacy policy</a> for your choices.` : ''} You can also manage interest-based ads at <a href="https://optout.aboutads.info/" ${EXT}>aboutads.info</a> and <a href="https://www.youronlinechoices.eu/" ${EXT}>youronlinechoices.eu</a>.</p>` : '<p>We don\'t show ads at the moment. If that changes, this section will name the ad partner and explain your choices.</p>'}
   <h2>Shopping links</h2>
   <p>When you follow a link to Amazon or another store, that store (and the affiliate network that tracks the referral${(config.affiliate || {}).skimlinks_id ? ', such as Skimlinks' : (config.affiliate || {}).sovrn_key ? ', such as Sovrn' : ''}) sets cookies so it can credit us if you buy something. Their own privacy policies apply once you leave this site. See <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ" ${EXT}>Amazon's privacy notice</a>.</p>
+  <h2>Instagram posts</h2>
+  <p>Some outfits are shown with an embedded Instagram post. It loads from Instagram (Meta) only when you scroll to it, and Instagram may then set cookies and collect data as described in <a href="https://privacycenter.instagram.com/policy" ${EXT}>Instagram's privacy policy</a>.</p>
   <h2>Hosting</h2>
   <p>The site is hosted on GitHub Pages, which keeps standard server logs, including visitors' IP addresses, for security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" ${EXT}>GitHub's privacy statement</a>.</p>
   <h2>Your choices</h2>

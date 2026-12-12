@@ -211,3 +211,15 @@
   form.addEventListener('submit', function (e) { e.preventDefault(); });
   if (!state.q && !location.search) input.focus();
 })();
+
+// Instagram embeds report their height by postMessage once loaded; size each frame to its post.
+(function () {
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://www.instagram.com') return;
+    var d = e.data;
+    try { if (typeof d === 'string') d = JSON.parse(d); } catch (err) { return; }
+    if (!d || d.type !== 'MEASURE' || !d.details || !d.details.height) return;
+    var frames = document.querySelectorAll('iframe.ig-frame');
+    for (var i = 0; i < frames.length; i++) if (frames[i].contentWindow === e.source) frames[i].style.height = Math.ceil(d.details.height) + 'px';
+  });
+})();
