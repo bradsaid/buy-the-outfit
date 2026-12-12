@@ -164,7 +164,8 @@
     "tobacco": "#6f4a2a",
     "cigar": "#5c3a21",
     "transparent": "#eef1f3",
-    "diamond": "#e8edf1"
+    "diamond": "#e8edf1",
+    "amethyst": "#9966cc"
   },
   "patterns": {
     "stripe": "stripe",
@@ -424,7 +425,8 @@
         "eggplant",
         "orchid",
         "plum",
-        "light amethyst"
+        "light amethyst",
+        "amethyst"
       ]
     },
     "gold": {
