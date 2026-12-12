@@ -2,5 +2,162 @@
   "slug": "selena-gomez",
   "name": "Selena Gomez",
   "bio": "Selena Gomez began acting as a child on Barney & Friends and became widely known as Alex Russo on Disney Channel's Wizards of Waverly Place (2007–2012). Her screen work includes Spring Breakers, the Hotel Transylvania films (voicing Mavis) and Emilia Pérez (2024), and she has starred as Mabel Mora in Hulu's Only Murders in the Building since 2021. She has also released albums including Revival (2015) and Rare (2020), executive produced 13 Reasons Why, and founded the cosmetics company Rare Beauty.",
-  "bio_source": "https://en.wikipedia.org/wiki/Selena_Gomez"
+  "bio_source": "https://en.wikipedia.org/wiki/Selena_Gomez",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Wizards Beyond Waverly Place",
+      "year": "2024–2026",
+      "type": "series",
+      "role": "Alex Russo",
+      "network": "Disney Channel"
+    },
+    {
+      "title": "Emilia Pérez",
+      "year": "2024",
+      "type": "film",
+      "role": "Jessi Del Monte",
+      "network": "Netflix"
+    },
+    {
+      "title": "Only Murders in the Building",
+      "year": "2021–",
+      "type": "series",
+      "role": "Mabel Mora",
+      "network": "Hulu"
+    },
+    {
+      "title": "The Dead Don't Die",
+      "year": "2019",
+      "type": "film",
+      "role": "Zoe",
+      "network": "Focus Features"
+    },
+    {
+      "title": "A Rainy Day in New York",
+      "year": "2019",
+      "type": "film",
+      "role": "Chan Tyrell",
+      "network": "MPI Media Group"
+    },
+    {
+      "title": "In Dubious Battle",
+      "year": "2016",
+      "type": "film",
+      "role": "Lisa",
+      "network": "Momentum Pictures"
+    },
+    {
+      "title": "Neighbors 2: Sorority Rising",
+      "year": "2016",
+      "type": "film",
+      "role": "Madison",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Fundamentals of Caring",
+      "year": "2016",
+      "type": "film",
+      "role": "Dot",
+      "network": "Netflix"
+    },
+    {
+      "title": "Behaving Badly",
+      "year": "2014",
+      "type": "film",
+      "role": "Nina Pennington",
+      "network": "Vertical Entertainment"
+    },
+    {
+      "title": "Rudderless",
+      "year": "2014",
+      "type": "film",
+      "role": "Kate",
+      "network": "Samuel Goldwyn Films"
+    },
+    {
+      "title": "Getaway",
+      "year": "2013",
+      "type": "film",
+      "role": "The Kid",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Spring Breakers",
+      "year": "2012",
+      "type": "film",
+      "role": "Faith",
+      "network": "A24"
+    },
+    {
+      "title": "Monte Carlo",
+      "year": "2011",
+      "type": "film",
+      "role": "Grace / Cordelia Winthrop Scott",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "Ramona and Beezus",
+      "year": "2010",
+      "type": "film",
+      "role": "Beezus Quimby",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "Princess Protection Program",
+      "year": "2009",
+      "type": "film",
+      "role": "Carter",
+      "network": "Disney Channel"
+    },
+    {
+      "title": "Wizards of Waverly Place: The Movie",
+      "year": "2009",
+      "type": "film",
+      "role": "Alex Russo",
+      "network": "Disney Channel"
+    },
+    {
+      "title": "Another Cinderella Story",
+      "year": "2008",
+      "type": "film",
+      "role": "Mary Santiago",
+      "network": "Warner Premiere"
+    },
+    {
+      "title": "Wizards of Waverly Place",
+      "year": "2007–2012",
+      "type": "series",
+      "role": "Alex Russo",
+      "network": "Disney Channel"
+    },
+    {
+      "title": "Hannah Montana",
+      "year": "2007–2008",
+      "type": "series",
+      "role": "Mikayla",
+      "network": "Disney Channel"
+    },
+    {
+      "title": "Walker, Texas Ranger: Trial by Fire",
+      "year": "2005",
+      "type": "film",
+      "role": "Julie",
+      "network": "CBS"
+    },
+    {
+      "title": "Barney & Friends",
+      "year": "2002–2004",
+      "type": "series",
+      "role": "Gianna",
+      "network": "PBS Kids"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Selena_Gomez_videography",
+  "stylists": [
+    {
+      "name": "Erin Walsh",
+      "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-dress-emmys-2026-red-carpet-photos/"
+    }
+  ]
 }

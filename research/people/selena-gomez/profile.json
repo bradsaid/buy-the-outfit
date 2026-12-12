@@ -1,0 +1,575 @@
+{
+  "celebs": [
+    {
+      "slug": "selena-gomez",
+      "name": "Selena Gomez",
+      "department": "women",
+      "bio": "Selena Gomez began acting as a child on Barney & Friends and became a Disney Channel star as Alex Russo on Wizards of Waverly Place (2007–2012), then moved into films such as Ramona and Beezus, Spring Breakers and The Dead Don't Die while voicing Mavis in the Hotel Transylvania series. Since 2021 she has starred in and executive produced Hulu's Only Murders in the Building as Mabel Mora, a role that has earned her Primetime Emmy and four Golden Globe nominations. In 2024 she shared the Cannes Best Actress award with her co-stars for Jacques Audiard's Emilia Pérez, which also brought her BAFTA and Golden Globe supporting-actress nominations.",
+      "bio_source": "https://en.wikipedia.org/wiki/Selena_Gomez_videography",
+      "credits": [
+        {
+          "title": "Wizards Beyond Waverly Place",
+          "year": "2024–2026",
+          "type": "series",
+          "role": "Alex Russo",
+          "network": "Disney Channel"
+        },
+        {
+          "title": "Emilia Pérez",
+          "year": "2024",
+          "type": "film",
+          "role": "Jessi Del Monte",
+          "network": "Netflix"
+        },
+        {
+          "title": "Only Murders in the Building",
+          "year": "2021–",
+          "type": "series",
+          "role": "Mabel Mora",
+          "network": "Hulu"
+        },
+        {
+          "title": "The Dead Don't Die",
+          "year": "2019",
+          "type": "film",
+          "role": "Zoe",
+          "network": "Focus Features"
+        },
+        {
+          "title": "A Rainy Day in New York",
+          "year": "2019",
+          "type": "film",
+          "role": "Chan Tyrell",
+          "network": "MPI Media Group"
+        },
+        {
+          "title": "In Dubious Battle",
+          "year": "2016",
+          "type": "film",
+          "role": "Lisa",
+          "network": "Momentum Pictures"
+        },
+        {
+          "title": "Neighbors 2: Sorority Rising",
+          "year": "2016",
+          "type": "film",
+          "role": "Madison",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Fundamentals of Caring",
+          "year": "2016",
+          "type": "film",
+          "role": "Dot",
+          "network": "Netflix"
+        },
+        {
+          "title": "Behaving Badly",
+          "year": "2014",
+          "type": "film",
+          "role": "Nina Pennington",
+          "network": "Vertical Entertainment"
+        },
+        {
+          "title": "Rudderless",
+          "year": "2014",
+          "type": "film",
+          "role": "Kate",
+          "network": "Samuel Goldwyn Films"
+        },
+        {
+          "title": "Getaway",
+          "year": "2013",
+          "type": "film",
+          "role": "The Kid",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Spring Breakers",
+          "year": "2012",
+          "type": "film",
+          "role": "Faith",
+          "network": "A24"
+        },
+        {
+          "title": "Monte Carlo",
+          "year": "2011",
+          "type": "film",
+          "role": "Grace / Cordelia Winthrop Scott",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Ramona and Beezus",
+          "year": "2010",
+          "type": "film",
+          "role": "Beezus Quimby",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Princess Protection Program",
+          "year": "2009",
+          "type": "film",
+          "role": "Carter",
+          "network": "Disney Channel"
+        },
+        {
+          "title": "Wizards of Waverly Place: The Movie",
+          "year": "2009",
+          "type": "film",
+          "role": "Alex Russo",
+          "network": "Disney Channel"
+        },
+        {
+          "title": "Another Cinderella Story",
+          "year": "2008",
+          "type": "film",
+          "role": "Mary Santiago",
+          "network": "Warner Premiere"
+        },
+        {
+          "title": "Wizards of Waverly Place",
+          "year": "2007–2012",
+          "type": "series",
+          "role": "Alex Russo",
+          "network": "Disney Channel"
+        },
+        {
+          "title": "Hannah Montana",
+          "year": "2007–2008",
+          "type": "series",
+          "role": "Mikayla",
+          "network": "Disney Channel"
+        },
+        {
+          "title": "Walker, Texas Ranger: Trial by Fire",
+          "year": "2005",
+          "type": "film",
+          "role": "Julie",
+          "network": "CBS"
+        },
+        {
+          "title": "Barney & Friends",
+          "year": "2002–2004",
+          "type": "series",
+          "role": "Gianna",
+          "network": "PBS Kids"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Selena_Gomez_videography",
+      "stylists": [
+        {
+          "name": "Erin Walsh",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-dress-emmys-2026-red-carpet-photos/"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Only Murders in the Building",
+      "slug": "only-murders-in-the-building",
+      "type": "series",
+      "years": "2021–",
+      "network": "Hulu",
+      "costume_designers": [
+        "Dana Covarrubias"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/only-murders-in-the-building-costume-designer-dana-covarrubias-coats-selena-gomez-interview",
+      "coverage": "high",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-only-murders-in-the-building-season-5-outfits/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
+        "https://www.marieclaire.com/fashion/selena-gomez-studded-leather-coat/",
+        "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
+        "https://www.aol.com/articles/found-selena-gomez-outfits-only-163200868.html",
+        "https://www.bustle.com/style/selena-gomez-wore-this-sold-out-hot-pink-dress-on-the-set-of-only-murders-in-the-building",
+        "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
+        "https://www.eonline.com/news/1341205/decoding-selena-gomezs-coats-and-more-only-murders-in-the-building-style-secrets"
+      ]
+    },
+    {
+      "title": "Emilia Pérez",
+      "slug": "emilia-perez",
+      "type": "film",
+      "years": "2024",
+      "network": "Netflix",
+      "costume_designers": [
+        "Virginie Montel"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/features/behind-the-scenes-of-emilia-perez",
+      "coverage": "low",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-emilia-perez-saint-laurent-coat/",
+        "https://au.lifestyle.yahoo.com/emilia-p-rez-costumes-pay-211012626.html"
+      ]
+    },
+    {
+      "title": "Wizards Beyond Waverly Place",
+      "slug": "wizards-beyond-waverly-place",
+      "type": "series",
+      "years": "2024–2026",
+      "network": "Disney Channel",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Dead Don't Die",
+      "slug": "the-dead-dont-die",
+      "type": "film",
+      "years": "2019",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Catherine George"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_dead_dont_die_2019/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "A Rainy Day in New York",
+      "slug": "a-rainy-day-in-new-york",
+      "type": "film",
+      "years": "2019",
+      "network": "MPI Media Group",
+      "costume_designers": [
+        "Suzy Benzinger"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/a_rainy_day_in_new_york/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Fundamentals of Caring",
+      "slug": "the-fundamentals-of-caring",
+      "type": "film",
+      "years": "2016",
+      "network": "Netflix",
+      "costume_designers": [
+        "Peggy Stamper"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_fundamentals_of_caring/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-14",
+      "event": "Rare Impact Fund Benefit 2026",
+      "place": "Hollywood Palladium",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/selena-gomez-rare-impact-fund-benefit-2026-prada"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-17",
+      "event": "Fast Company Innovation Festival (arriving to speak)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-longchamp-east-west-bag/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-14",
+      "event": "2026 Emmy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-dress-emmys-2026-red-carpet-photos/",
+        "https://www.thezoereport.com/culture/selena-gomez-2026-emmys-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-05-06",
+      "event": "Marty, Life Is Short premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/spring-jewelry-trends-selena-gomez-marty-life-is-short-premiere-carolina-herrera-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-02",
+      "event": "Rare Beauty True to Myself foundation launch party",
+      "place": "The West Hollywood Edition, West Hollywood",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/spring-dress-trend-selena-gomez/",
+        "https://www.thezoereport.com/culture/selena-gomez-pink-prada-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "2026 Golden Globe Awards",
+      "place": null,
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-custom-chanel-dress-golden-globes-red-carpet-2026/",
+        "https://www.purewow.com/news/selena-gomez-chanel-dress-golden-globes-2026"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-29",
+      "event": "Rare Impact Fund Benefit 2025",
+      "place": "NYA Studios, Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-2025-rare-impact-fund-benefit-dresses/",
+        "https://www.wmagazine.com/fashion/selena-gomez-laufey-rare-impact-fund-benefit-los-angeles"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-20",
+      "event": "The Jennifer Hudson Show",
+      "place": null,
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-jennifer-hudson-show-interview-suit/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-14",
+      "event": "2025 Emmy Awards",
+      "place": "Peacock Theater",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-red-louis-vuitton-dress-emmys-2025-red-carpet/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-09",
+      "event": "The Tonight Show Starring Jimmy Fallon (Only Murders season 5)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/selena-gomez-black-scarf-red-floral-dress-new-york",
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-2025-emmys-red-carpet-warm-up-designer-dresses/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-08",
+      "event": "Rare Impact Fund appearances",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-jacquemus-mini-dresses/",
+        "https://www.hellomagazine.com/hfm/fashion-trends/854661/selena-gomez-red-hot-micro-mini-dress/",
+        "https://www.bustle.com/style/selena-gomez-red-hot-minidress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-26",
+      "event": "Rare Beauty event",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-spring-2025-color-trends/",
+        "https://www.bustle.com/style/selena-gomez-red-minidress-coquette-rosette"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-25",
+      "event": "The Drew Barrymore Show",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/cropped-blazer-trend-selena-gomez/",
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-jennifer-hudson-show-interview-suit/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-20",
+      "event": "The Tonight Show Starring Jimmy Fallon (I Said I Love You First)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-vintage-mugler-dress-leather-set/",
+        "https://www.nylon.com/fashion/selena-gomez-album-press-tour-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-23",
+      "event": "2025 SAG Awards",
+      "place": null,
+      "kind": "award show",
+      "articles": [
+        "https://www.bustle.com/style/selena-gomez-plunging-sag-awards-dress-old-hollywood"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02-18",
+      "event": "I Said I Love You First promotion, greeting fans",
+      "place": "London",
+      "kind": "press tour",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-red-coat-dress-rare-lipstick/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-16",
+      "event": "2025 BAFTA Film Awards",
+      "place": "Royal Festival Hall, London",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-red-coat-dress-rare-lipstick/",
+        "https://www.bustle.com/style/selena-gomez-plunging-sag-awards-dress-old-hollywood"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-01",
+      "event": "2025 Golden Globe Awards",
+      "place": null,
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-custom-chanel-dress-golden-globes-red-carpet-2026/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-19",
+      "event": "ELLE Women in Hollywood",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-black-ralph-lauren-suit/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-10-10",
+      "event": "Emilia Pérez photocall, BFI London Film Festival",
+      "place": "London",
+      "kind": "photo call",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-velvet-schiaparelli-gown/",
+        "https://www.hola.com/us/fashion/20241014723763/all-of-selena-gomez-red-carpet-looks-for-emilia-perez/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-10-03",
+      "event": "Ordre des Arts et des Lettres ceremony for the Emilia Pérez team",
+      "place": "French Institute for Culture and Education, New York",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-black-blazer-dress-ordre-des-arts-et-des-lettres-pin/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08-22",
+      "event": "Only Murders in the Building season 4 premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/714243/selena-gomez-sparkly-little-black-dress/",
+        "https://www.bustle.com/style/selena-gomez-naked-shoes-diamonds",
+        "https://www.bustle.com/style/selena-gomez-plunging-mini-dress-only-murders-in-the-building"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08",
+      "event": "Sephora Managers Conference",
+      "place": "Las Vegas",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-business-casual-blazer-jeans/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-26",
+      "event": "Jimmy Kimmel Live",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-gigi-hadid-versace-dress-runway/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-19",
+      "event": "Emilia Pérez photocall, Cannes Film Festival",
+      "place": "Cannes",
+      "kind": "photo call",
+      "articles": [
+        "https://www.hola.com/us/fashion/20241014723763/all-of-selena-gomez-red-carpet-looks-for-emilia-perez/",
+        "https://uk.news.yahoo.com/selena-gomez-wears-red-off-140900724.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-18",
+      "event": "Emilia Pérez premiere, Cannes Film Festival",
+      "place": "Cannes",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-cannes-2024-red-carpet-gown/",
+        "https://www.hola.com/us/fashion/20241014723763/all-of-selena-gomez-red-carpet-looks-for-emilia-perez/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-05-17",
+      "event": "Cannes Film Festival, first day of Emilia Pérez appearances",
+      "place": "Cannes",
+      "kind": "press tour",
+      "articles": [
+        "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-01",
+      "event": "Rare Beauty 3rd Annual Mental Health Summit",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-all-white-summer-work-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-06",
+      "event": "Rare Beauty blush collection launch",
+      "place": "Studio 525, New York",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/selena-gomez-black-outfit-change-new-york-city/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-29",
+      "event": "Steve! (Martin): A Documentary in 2 Pieces premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/selena-gomez-goes-glam-oscar-170609168.html"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
