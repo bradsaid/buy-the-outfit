@@ -1,0 +1,178 @@
+{
+  "titles": [
+    {
+      "slug": "euphoria",
+      "title": "Euphoria",
+      "type": "series",
+      "years": "2019–2026",
+      "network": "HBO",
+      "costume_designers": ["Heidi Bivens (seasons 1–2)", "Natasha Newman-Thomas (season 3)"],
+      "costume_source": "https://www.thefader.com/2026/04/17/rosalia-neck-brace-euphoria-season-3-costumes-designer"
+    },
+    {
+      "slug": "malcolm-and-marie",
+      "title": "Malcolm & Marie",
+      "type": "film",
+      "years": "2021",
+      "network": "Netflix",
+      "costume_designers": ["Law Roach"],
+      "costume_source": "https://www.thecut.com/2021/02/law-roach-on-zendayas-timeless-malcolm-and-marie-costumes.html"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "zendaya",
+      "title": "euphoria",
+      "character": "Rue Bennett",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Rue's go-to look in the first half of season 1, including a Narcotics Anonymous meeting",
+      "items": [
+        {
+          "category": "sweatshirt",
+          "brand": "Hanes",
+          "name": "Oversized hoodie",
+          "color": "Burgundy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hollywoodreporter.com/lifestyle/style/euphoria-costume-designer-talks-shows-street-style-1221315/",
+          "source_note": "The Hollywood Reporter (Bronwyn Cosgrave), June 27, 2019: the 'oversize burgundy Hanes hoodie' Rue wears for the first half of the series; costume designer Heidi Bivens calls it her 'hero piece'."
+        },
+        {
+          "category": "sneakers",
+          "brand": "Converse",
+          "name": "Chuck Taylor All Star High Top",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.converse.com/shop/p/chuck-taylor-all-star-canvas-unisex-high-top-shoe/M9160.html?dwvar_M9160_color=black",
+          "alt_urls": ["https://www.nordstrom.com/s/chuck-taylor-all-star-high-top-sneaker-men/2855511"],
+          "status": "identified",
+          "source": "https://www.hollywoodreporter.com/lifestyle/style/euphoria-costume-designer-talks-shows-street-style-1221315/",
+          "source_note": "The Hollywood Reporter (Bronwyn Cosgrave), June 27, 2019, feature with costume designer Heidi Bivens: Rue's 'well-worn Converse Chuck Taylor All Star black high tops'."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "title": "euphoria",
+      "character": "Rue Bennett",
+      "season": 2,
+      "episode": 7,
+      "episode_title": "The Theater and Its Double",
+      "scene": "In the school bathroom with Jules on the night of Lexi's play",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Peels",
+          "name": "Z Jacket",
+          "color": "Navy",
+          "price": null,
+          "product_url": "https://peels.nyc/products/z-jacket",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-7-where-to-buy/",
+          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022: 'Peels NYC Z Jacket With Custom Embroidery' from the label's Fall-Winter 2021 season, linked to Peels. NYLON (India Roby), Feb 22, 2022, gives the navy color in the bathroom scene; RUSSH also names a Peels jacket for the play episode. NYLON's episode 2 recap (Jan 18, 2022) links the same Z Jacket for an earlier look."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "title": "euphoria",
+      "character": "Rue Bennett",
+      "season": 3,
+      "episode": 1,
+      "episode_title": "Ándale",
+      "scene": "The season's opening scene, on a drug run in Mexico",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Saint Michael x Shermer Academy",
+          "name": "Safari Jacket",
+          "color": "Multi",
+          "price": null,
+          "product_url": "https://feature.com/products/saint-michael-x-shermer-academy-safari-jacket-multi-saint-michael",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
+          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: Rue's 'multicoloured jacket by Saint Michael' on the drug-mule mission that opens episode 1, linked as the Saint Michael x Shermer Academy Safari Jacket. Vanity Teen (May 29, 2026) also places a multicolored Saint Michael safari jacket in the opening scene."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "title": "malcolm-and-marie",
+      "character": "Marie Jones",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Home from Malcolm's premiere screening, through the first part of the argument",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Aliétte",
+          "name": "Zee Dress",
+          "color": "Pewter",
+          "price": "$1,200 (Feb 2021)",
+          "product_url": "https://alietteny.com/products/zee-gown",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.nylon.com/fashion/how-to-buy-zendaya-cut-out-dress-from-malcolm-marie",
+          "source_note": "Costume designer Law Roach to Refinery29 (Feb 4, 2021) and The Cut (Feb 5, 2021): a custom metallic pewter gown made with Aliétte designer Jason Rembert. NYLON (Jacquelyn Greenfield) and The Zoe Report (Marina Liao), Feb 18, 2021: Aliétte now sells it as the 'Zee Dress', $1,200."
+        },
+        {
+          "category": "tights",
+          "brand": "Wolford",
+          "name": "Individual 10 Back Seam Tights",
+          "color": null,
+          "price": null,
+          "product_url": "https://www.shopbop.com/individual-back-seam-tights-wolford/vp/v=1/1599447435.htm",
+          "alt_urls": [
+            "https://www.bergdorfgoodman.com/p/wolford-individual-10-back-seam-tights-prod132540145",
+            "https://www.bloomingdales.com/shop/product/wolford-individual-10-back-seam-tights?ID=444491"
+          ],
+          "status": "identified",
+          "source": "https://www.refinery29.com/en-ca/2021/02/10295849/zendaya-dress-malcom-and-marie-costume-designer",
+          "source_note": "Refinery29 (Irina Grechko), Feb 4, 2021, linked Wolford's Individual 10 Back Seam Tights for the 'Wolford tights with a back seam'; costume designer Law Roach to The Cut, Feb 5, 2021: 'The pantyhose are Wolford.'"
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "So Kate covered in black crystals",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.thecut.com/2021/02/law-roach-on-zendayas-timeless-malcolm-and-marie-costumes.html",
+          "source_note": "Costume designer Law Roach to The Cut (Sangeeta Singh-Kurtz), Feb 5, 2021: a custom pair Christian Louboutin made for Zendaya."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "title": "malcolm-and-marie",
+      "character": "Marie Jones",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "After her bath, in a white tank and briefs for the later part of the argument",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Aerie",
+          "name": "No BS Tank Top",
+          "color": "White",
+          "price": null,
+          "product_url": "https://www.ae.com/us/en/p/aerie/tops/tank-tops/aerie-no-bs-tank-top/0441_2469_100",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.refinery29.com/en-ca/2021/02/10295849/zendaya-dress-malcom-and-marie-costume-designer",
+          "source_note": "Refinery29 (Irina Grechko), Feb 4, 2021, in its interview with costume designer Law Roach: 'a ribbed tank from Aerie', linked to the Aerie No BS Tank Top in white; The Cut, Feb 5, 2021, describes it as a white tank."
+        }
+      ]
+    }
+  ]
+}

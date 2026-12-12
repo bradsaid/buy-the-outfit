@@ -421,6 +421,86 @@
           "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: 'vintage Dior sunglasses', listed as Dior Butterfly Sunglasses (linked to a vintage resale listing)."
         }
       ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Rue Bennett",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Rue's go-to look in the first half of season 1, including a Narcotics Anonymous meeting",
+      "items": [
+        {
+          "category": "sweatshirt",
+          "brand": "Hanes",
+          "name": "Oversized hoodie",
+          "color": "Burgundy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hollywoodreporter.com/lifestyle/style/euphoria-costume-designer-talks-shows-street-style-1221315/",
+          "source_note": "The Hollywood Reporter (Bronwyn Cosgrave), June 27, 2019: the 'oversize burgundy Hanes hoodie' Rue wears for the first half of the series; costume designer Heidi Bivens calls it her 'hero piece'."
+        },
+        {
+          "category": "sneakers",
+          "brand": "Converse",
+          "name": "Chuck Taylor All Star High Top",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.converse.com/shop/p/chuck-taylor-all-star-canvas-unisex-high-top-shoe/M9160.html?dwvar_M9160_color=black",
+          "alt_urls": [
+            "https://www.nordstrom.com/s/chuck-taylor-all-star-high-top-sneaker-men/2855511"
+          ],
+          "status": "identified",
+          "source": "https://www.hollywoodreporter.com/lifestyle/style/euphoria-costume-designer-talks-shows-street-style-1221315/",
+          "source_note": "The Hollywood Reporter (Bronwyn Cosgrave), June 27, 2019, feature with costume designer Heidi Bivens: Rue's 'well-worn Converse Chuck Taylor All Star black high tops'."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Rue Bennett",
+      "season": 2,
+      "episode": 7,
+      "episode_title": "The Theater and Its Double",
+      "scene": "In the school bathroom with Jules on the night of Lexi's play",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Peels",
+          "name": "Z Jacket",
+          "color": "Navy",
+          "price": null,
+          "product_url": "https://peels.nyc/products/z-jacket",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-7-where-to-buy/",
+          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022: 'Peels NYC Z Jacket With Custom Embroidery' from the label's Fall-Winter 2021 season, linked to Peels. NYLON (India Roby), Feb 22, 2022, gives the navy color in the bathroom scene; RUSSH also names a Peels jacket for the play episode. NYLON's episode 2 recap (Jan 18, 2022) links the same Z Jacket for an earlier look."
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "character": "Rue Bennett",
+      "season": 3,
+      "episode": 1,
+      "episode_title": "Ándale",
+      "scene": "The season's opening scene, on a drug run in Mexico",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Saint Michael x Shermer Academy",
+          "name": "Safari Jacket",
+          "color": "Multi",
+          "price": null,
+          "product_url": "https://feature.com/products/saint-michael-x-shermer-academy-safari-jacket-multi-saint-michael",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
+          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: Rue's 'multicoloured jacket by Saint Michael' on the drug-mule mission that opens episode 1, linked as the Saint Michael x Shermer Academy Safari Jacket. Vanity Teen (May 29, 2026) also places a multicolored Saint Michael safari jacket in the opening scene."
+        }
+      ]
     }
   ]
 }

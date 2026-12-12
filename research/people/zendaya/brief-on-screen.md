@@ -20,9 +20,9 @@ Already on the site for this person (don't repeat these pieces; adding new piece
 - Challengers, Tashi Duncan: Adidas Superstar
 - Challengers, Tashi Duncan: Loewe Cotton shirt dress, knotted at the waist; Chanel Espadrilles; Cartier Love bracelet; Cartier Trinity necklace
 - Challengers, Tashi Duncan: Loewe Flamenco tote
-- Euphoria S2, Rue Bennett: Jean Paul Gaultier Vest, worn over a thrifted vintage thermal; Roberto Cavalli Vintage pants
+- Euphoria S2, Rue Bennett: Jean Paul Gaultier Vest; Roberto Cavalli Vintage pants
 - Euphoria S3E1, Rue Bennett: Saint Michael 'Angel of Death' hoodie
-- Euphoria S3E3, Rue Bennett: 1950s men's suit, worn with a vintage shirt; Converse Sneakers, worn scuffed
+- Euphoria S3E3, Rue Bennett: 1950s men's suit; Converse Sneakers
 - Spider-Man: Homecoming, Michelle 'MJ' Jones: T-shirt printed with a photograph of Sylvia Plath
 - The Drama, Emma: 6397 Fine-knit sweater
 - The Drama, Emma: The Great The Slouch Sweatshirt; 6397 Gathered Skirt (low-slung nylon maxi)
@@ -33,7 +33,7 @@ Already on the site for this person (don't repeat these pieces; adding new piece
 For each title, find every piece someone credible has identified, scene by scene or episode by episode, and where to buy it. Aim for as many well-sourced, buyable pieces as exist; there is no cap. Work through the titles in order and finish the best-documented ones fully before moving on. For a series, give season and episode only when the source states them or names the episode; otherwise null, and say what the source says in the scene ("in season 2").
 
 
-Rules for every outfit item (shared by the on-screen and off-screen briefs):
+Rules for every outfit item:
 
 Sources
 - Good sources: costume designer or stylist interviews, the brand's own post or press release, studio or network press (Netflix Tudum, HBO, Apple TV), the person themself, and established fashion or entertainment outlets (Vogue, ELLE, Harper's Bazaar, InStyle, Who What Wear, Glamour, Marie Claire, People, Us Weekly, E! News, WWD, Hollywood Reporter, Variety, PopSugar, Today, Page Six Style, Footwear News).

@@ -154,6 +154,27 @@
       "h": 400,
       "source": "https://images.selfridges.com/is/image/selfridges/R04572776_EBANO_M",
       "fetched": "2026-12-12"
+    },
+    "https://www.converse.com/shop/p/chuck-taylor-all-star-canvas-unisex-high-top-shoe/M9160.html?dwvar_M9160_color=black": {
+      "image": "products/converse-chuck-taylor-all-star-high-top-83ecc8.jpg",
+      "w": 406,
+      "h": 378,
+      "source": "https://www.converse.com/dw/image/v2/BCZC_PRD/on/demandware.static/-/Sites-cnv-master-catalog/default/dw2d4e5f95/images/a_107/M9160C_A_107X1.jpg?sw=406&strip=false",
+      "fetched": "2026-12-12"
+    },
+    "https://www.shopbop.com/individual-back-seam-tights-wolford/vp/v=1/1599447435.htm": {
+      "image": "products/wolford-individual-10-back-seam-tights-ef8a53.jpg",
+      "w": 338,
+      "h": 600,
+      "source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/wolfo/wolfo3000912867/wolfo3000912867_q1_2-0.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.ae.com/us/en/p/aerie/tops/tank-tops/aerie-no-bs-tank-top/0441_2469_100": {
+      "image": "products/aerie-no-bs-tank-top-42e609.jpg",
+      "w": 468,
+      "h": 600,
+      "source": "https://s7d2.scene7.com/is/image/aeo/0441_2469_100_of",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -491,6 +512,24 @@
       "reason": "page HTTP 503",
       "label": "Versace Medusa '95 Tote Bag",
       "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://peels.nyc/products/z-jacket": {
+      "reason": "page HTTP 429",
+      "label": "Peels Z Jacket",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-12"
+    },
+    "https://feature.com/products/saint-michael-x-shermer-academy-safari-jacket-multi-saint-michael": {
+      "reason": "page HTTP 429",
+      "label": "Saint Michael x Shermer Academy Safari Jacket",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-12"
+    },
+    "https://alietteny.com/products/zee-gown": {
+      "reason": "page HTTP 429",
+      "label": "Aliétte Zee Dress",
+      "file": "data/titles/malcolm-and-marie.json",
       "tried": "2026-12-12"
     }
   }
