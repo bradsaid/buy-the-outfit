@@ -1,0 +1,639 @@
+{
+  "celeb": "anne-hathaway",
+  "appearances": [
+    {
+      "date": "2026-09-09",
+      "event": "Bulgari auruBOROS installation unveiling",
+      "place": "New York",
+      "kind": "event",
+      "summary": "Strapless lilac chiffon McQueen Fall 2026 gown with a purple Bulgari Serpenti Cuore 1968 top-handle bag and Bulgari diamonds",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "McQueen",
+          "name": "Strapless chiffon gown",
+          "color": "Lilac",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-new-york-fashion-week-2026-purple-bulgari-bag/",
+          "source_note": "Marie Claire, identified as a gown from McQueen's Fall 2026 show (styled by Erin Walsh), Sep 2026; W Magazine also names a lilac McQueen dress"
+        },
+        {
+          "category": "bag",
+          "brand": "Bulgari",
+          "name": "Serpenti Cuore 1968 Top Handle",
+          "color": "Light amethyst",
+          "price": null,
+          "product_url": "https://www.bulgari.com/en-ie/295311.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-new-york-fashion-week-2026-purple-bulgari-bag/",
+          "source_note": "Marie Claire, identified by name (purple Serpenti Cuore 1968 top-handle bag, on loan from Bulgari), Sep 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-16",
+      "event": "Disney Legends Awards, D23 2026",
+      "place": "California",
+      "kind": "event",
+      "summary": "Cobalt blue pleated Aflalo column dress with Grecian cape sleeves and a Bulgari Serpenti Tubogas watch",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Aflalo",
+          "name": "Pleated column dress with cape sleeves",
+          "color": "Cobalt blue",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/cobalt-blue-color-trend-anne-hathaway-aflalo-dress-2026/",
+          "source_note": "Marie Claire, identified (sourced by stylist Erin Walsh), Aug 2026"
+        },
+        {
+          "category": "watch",
+          "brand": "Bulgari",
+          "name": "Serpenti Tubogas Watch",
+          "color": "Yellow gold with carnelian dial",
+          "price": "$54,000 (Aug 2026)",
+          "product_url": "https://www.bulgari.com/en-int/watches/womens/serpenti-tubogas-watch-yellow-gold-red-104302",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/cobalt-blue-color-trend-anne-hathaway-aflalo-dress-2026/",
+          "source_note": "Marie Claire, identified with a link to this watch (ref. 104302), Aug 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-10",
+      "event": "Jimmy Kimmel Live",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "summary": "All-black Lein look, a ruffled halter top with wide-leg trousers, with a Bulgari Vimini gold necklace",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Lein",
+          "name": "Alexandra Top",
+          "color": "Black",
+          "price": "$1,298 (Dec 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/all-black-summer-maternity-look-anne-hathaway-lein/",
+          "source_note": "Marie Claire, identified by name (styled by Erin Walsh), Aug 2026; W Magazine also credits Lein"
+        },
+        {
+          "category": "pants",
+          "brand": "Lein",
+          "name": "Banks Trouser",
+          "color": "Black",
+          "price": "$1,798 (Dec 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/all-black-summer-maternity-look-anne-hathaway-lein/",
+          "source_note": "Marie Claire, identified by name, Aug 2026"
+        },
+        {
+          "category": "necklace",
+          "brand": "Bulgari",
+          "name": "Vimini Necklace",
+          "color": "Yellow gold",
+          "price": null,
+          "product_url": "https://www.bulgari.com/en-us/product/CL860499",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/all-black-summer-maternity-look-anne-hathaway-lein/",
+          "source_note": "Marie Claire, identified with a link to this necklace, Aug 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-09",
+      "event": "The End of Oak Street world premiere",
+      "place": "Burbank (Warner Bros. Studios)",
+      "kind": "premiere",
+      "summary": "Custom sky blue Prabal Gurung halter top with a red-lined train over La Ligne Jenny jeans and bright pink Aquazzura pumps",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Prabal Gurung",
+          "name": "Custom halter top with train",
+          "color": "Sky blue with red lining",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.goodmorningamerica.com/style/story/anne-hathaway-fun-maternity-fashion-end-oak-street-135521641",
+          "source_note": "Stylist Erin Walsh on her Instagram story (custom Atelier Prabal Gurung), via Good Morning America, Aug 2026"
+        },
+        {
+          "category": "jeans",
+          "brand": "La Ligne",
+          "name": "Jenny Mid-Rise Drawstring Jean",
+          "color": "Dexter medium blue",
+          "price": "$225 (Dec 2026)",
+          "product_url": "https://lalignenyc.com/products/the-jenny-jean-dexter-medium-blue",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-maternity-crop-top",
+          "source_note": "The Zoe Report, identified with a link to this product, Aug 2026; Marie Claire also names her Jenny jeans from La Ligne"
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Gia Sling 105",
+          "color": "Bright pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-maternity-crop-top",
+          "source_note": "The Zoe Report, identified with a link to the Aquazzura Gia Sling 105, Aug 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-28",
+      "event": "The End of Oak Street press day, New York",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Stella McCartney white mesh T-shirt and blue-and-white striped column skirt with pink Aquazzura Botanica fruit-embellished sandals",
+      "items": [
+        {
+          "category": "tee",
+          "brand": "Stella McCartney",
+          "name": "High Summer Hybrid T-shirt in Net",
+          "color": "White",
+          "price": null,
+          "product_url": "https://oman.ounass.com/shop-stella-mccartney-high-summer-hybrid-t-shirt-in-net-for-women-219653496_26.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/semi-sheer-pregnancy-shirt-trend-anne-hathaway/",
+          "source_note": "Marie Claire, identified with a link to this product (styled by Erin Walsh), Jul 2026; Who What Wear also credits a Stella McCartney T-shirt"
+        },
+        {
+          "category": "skirt",
+          "brand": "Stella McCartney",
+          "name": "Striped column skirt",
+          "color": "Blue and white striped",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/semi-sheer-pregnancy-shirt-trend-anne-hathaway/",
+          "source_note": "Marie Claire, identified, Jul 2026; Who What Wear also credits a Stella McCartney striped skirt"
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Botanica 105 Sandals",
+          "color": "Pink",
+          "price": "$1,220 (Jul 2026)",
+          "product_url": "https://us.levelshoes.com/aquazzura-botanica-105-sandals-pink-raffia-women-sandals-gouif2",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/anne-hathaway-blue-striped-skirt-and-embellished-pink-sandals",
+          "source_note": "Who What Wear, identified by name (Aquazzura Botanica Heeled Sandals) with a price, Jul 2026; Marie Claire also names peony pink Aquazzura pumps with fruit and ladybug appliqués"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "event": "The Odyssey press tour, New York street style",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Black T-shirt and navy La Ligne Colby wide-leg trousers under a blue open-knit Brunello Cucinelli blazer",
+      "items": [
+        {
+          "category": "pants",
+          "brand": "La Ligne",
+          "name": "Colby Pant",
+          "color": "Navy",
+          "price": "$325 (Dec 2026)",
+          "product_url": "https://lalignenyc.com/products/colby-pant-navy",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
+          "source_note": "The Zoe Report, identified with a link to this product, Jul 2026; Marie Claire also names La Ligne Colby Pants"
+        },
+        {
+          "category": "blazer",
+          "brand": "Brunello Cucinelli",
+          "name": "Net knit blazer",
+          "color": "Blue",
+          "price": "£8,350 (Dec 2026)",
+          "product_url": "https://shop.brunellocucinelli.com/en-gb/netknitblazer-261MDV762116C422403.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
+          "source_note": "The Zoe Report, identified with a link to this product (ref. 261MDV762116), Jul 2026; Marie Claire and W Magazine also credit Brunello Cucinelli"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "event": "The Odyssey press, leaving ABC Studios",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "All-white look with a white tank, La Ligne trousers and a Chloé pointelle cardigan, with a green Valentino Devain bag",
+      "items": [
+        {
+          "category": "cardigan",
+          "brand": "Chloé",
+          "name": "Pointelle scalloped cotton cardigan",
+          "color": "White",
+          "price": "£875 (Dec 2026)",
+          "product_url": "https://www.chloe.com/en-gb/p/ready-to-wear/cardigan/CH26AMC10850101.html",
+          "alt_urls": [
+            "https://www.mytheresa.com/us/en/women/chloe-pointelle-scalloped-cotton-cardigan-white-p01167205"
+          ],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/anne-hathaway-white-crochet-cardigan-and-wide-leg-trousers/",
+          "source_note": "Woman & Home, identified by name with a link to this product, Aug 2026; W Magazine also names a cotton knit Chloé cardigan at ABC Studios"
+        },
+        {
+          "category": "pants",
+          "brand": "La Ligne",
+          "name": "Wide-leg pants",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/anne-hathaway-pregnancy-style-odyssey-press-tour",
+          "source_note": "W Magazine, identified in its Odyssey press tour roundup, Jul 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "Valentino Garavani",
+          "name": "Devain Small Shoulder Bag in Jacquard Lurex Fabric",
+          "color": "Gold/green",
+          "price": "$2,200 (Dec 2026)",
+          "product_url": "https://www.valentino.com/en-us/product-valentino-garavani-devain-small-shoulder-bag-in-jacquard-lurex-fabric--WB0T31FBY_CYP",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
+          "source_note": "The Zoe Report, identified with a link to this product, Jul 2026; W Magazine, Woman & Home and Marie Claire also name the Valentino Devain"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-30",
+      "event": "The Odyssey press day, New York, second look",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Head-to-toe red: a sleeveless ruffle-trimmed Ashlyn top, La Ligne trousers and Vivaia Emeline kitten-heel sandals",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Ashlyn",
+          "name": "Sleeveless ruffle-trimmed top",
+          "color": "Red",
+          "price": "$750 (Jul 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-heeled-flip-flops-trend-pregnancy-outfit/",
+          "source_note": "Marie Claire, identified with price (styled by Erin Walsh), Jul 2026"
+        },
+        {
+          "category": "pants",
+          "brand": "La Ligne",
+          "name": "Trousers",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
+          "source_note": "The Zoe Report, identified, Jul 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Vivaia",
+          "name": "Round-Toe Kitten-Heel Sandals (Emeline)",
+          "color": "Ruby Red",
+          "price": "$129 (Jul 2026)",
+          "product_url": "https://www.vivaia.com/products/XRPD01295/Emeline",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
+          "source_note": "The Zoe Report, identified with a link to this product, Jul 2026; Marie Claire says her exact shade is still available for $129, Jul 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-30",
+      "event": "The Odyssey press tour kickoff",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Red Ashlyn Spring 2026 peplum jumpsuit worn back to front with red Aquazzura sandals, an Alaïa Le Coeur bag, Krewe Sasha sunglasses and a Bulgari Tubogas necklace",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": "Ashlyn",
+          "name": "Drop-waist peplum jumpsuit",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-pregnant-red-jumpsuit-maternity-style",
+          "source_note": "The Zoe Report, identified, Jun 2026; W Magazine and Marie Claire also credit Ashlyn Spring 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Bellini Beauty Sandals",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-pregnant-red-jumpsuit-maternity-style",
+          "source_note": "The Zoe Report, identified by name, Jun 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "Alaïa",
+          "name": "Le Coeur leather shoulder bag",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/anne-hathaway-pregnancy-baby-bump-jumpsuit-celebrity-style",
+          "source_note": "W Magazine, identified by name, Jun 2026; The Zoe Report also names Alaïa's Le Coeur bag"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Krewe",
+          "name": "Sasha",
+          "color": "Maple",
+          "price": "$335 (Dec 2026)",
+          "product_url": "https://www.krewe.com/products/sasha-maple-sunglasses",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-pregnant-red-jumpsuit-maternity-style",
+          "source_note": "The Zoe Report, identified with a link to this product, Jun 2026; W Magazine links the same Krewe Sasha in Maple"
+        },
+        {
+          "category": "necklace",
+          "brand": "Bulgari",
+          "name": "Bvlgari Tubogas Necklace",
+          "color": "Yellow gold with diamonds",
+          "price": null,
+          "product_url": "https://www.bulgari.com/en-us/jewelry/necklaces/bvlgari-tubogas-necklace-yellow-gold-diamonds-359948",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-dior-cigale-bag-pregnancy-outfit/",
+          "source_note": "Marie Claire, identified as the same Bulgari collar she wore on The Late Show in April, Jun 2026; W Magazine also names a Bulgari Tubogas necklace"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-15",
+      "event": "The Late Show with Stephen Colbert",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Vintage Versace Fall 1991 black velvet mini dress with a black JW Pei Lucia bag and a Bulgari Tubogas diamond necklace",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Versace",
+          "name": "Fall 1991 mini dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-jw-pei-bag-bulgari-diamond-necklace/",
+          "source_note": "Stylist Erin Walsh on Instagram, via Marie Claire, Apr 2026; W Magazine also identifies Versace Fall 1991"
+        },
+        {
+          "category": "bag",
+          "brand": "JW Pei",
+          "name": "Lucia Classic Top Handle Bag",
+          "color": "Black",
+          "price": "$99 (Apr 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-jw-pei-bag-bulgari-diamond-necklace/",
+          "source_note": "Marie Claire, identified by name and price, Apr 2026; PureWow and The Daily Beast name the black Lucia"
+        },
+        {
+          "category": "necklace",
+          "brand": "Bulgari",
+          "name": "Bvlgari Tubogas Necklace",
+          "color": "Yellow gold with diamonds",
+          "price": null,
+          "product_url": "https://www.bulgari.com/en-us/jewelry/necklaces/bvlgari-tubogas-necklace-yellow-gold-diamonds-359948",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-jw-pei-bag-bulgari-diamond-necklace/",
+          "source_note": "Marie Claire, identified with a link to this necklace (ref. 359948), Apr 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-14",
+      "event": "Mother Mary press, New York",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Sheer black Calvin Klein Fall 2026 mesh dress under a black Valentino blazer with a Longchamp Le Roseau XS bag",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Calvin Klein",
+          "name": "Sheer knotted mesh dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-longchamp-bag-naked-dress/",
+          "source_note": "Marie Claire, identified as Calvin Klein Fall 2026 (styled by Erin Walsh), Apr 2026"
+        },
+        {
+          "category": "blazer",
+          "brand": "Valentino",
+          "name": "Blazer",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-longchamp-bag-naked-dress/",
+          "source_note": "Marie Claire, identified, Apr 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "Longchamp",
+          "name": "Le Roseau XS Handbag",
+          "color": "Black",
+          "price": "$690 (Apr 2026)",
+          "product_url": "https://www.longchamp.com/us/en/products/handbag-xs-10278HFP001.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-longchamp-bag-naked-dress/",
+          "source_note": "Marie Claire, identified with a link to this product and price, Apr 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-30",
+      "event": "The Devil Wears Prada 2 Mexico City press conference",
+      "place": "Mexico City (Museo Frida Kahlo)",
+      "kind": "press tour",
+      "summary": "Head-to-toe Schiaparelli Fall 2025: black fringed cowboy shirt, fringed pencil skirt and the gold Eye Bijou belt",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": "Schiaparelli",
+          "name": "Fringed Cowboy Shirt",
+          "color": "Black",
+          "price": "$7,600 (Dec 2026)",
+          "product_url": "https://schiaparelli.com/en/products/ch00522824999",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-devil-wears-prada-2-press-tour-outfits-photos/",
+          "source_note": "Marie Claire, identified with a link to this product (styled by Erin Walsh), Mar 2026; W Magazine also credits Schiaparelli Fall 2025"
+        },
+        {
+          "category": "skirt",
+          "brand": "Schiaparelli",
+          "name": "Fringed Pencil Skirt",
+          "color": "Black",
+          "price": "$6,500 (Dec 2026)",
+          "product_url": "https://schiaparelli.com/en/products/ju01422824999",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-devil-wears-prada-2-press-tour-outfits-photos/",
+          "source_note": "Marie Claire, identified with a link to this product, Mar 2026"
+        },
+        {
+          "category": "belt",
+          "brand": "Schiaparelli",
+          "name": "Eye Bijou Belt",
+          "color": "Black and gold",
+          "price": "$6,600 (Dec 2026)",
+          "product_url": "https://schiaparelli.com/en/products/pm657500999",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-devil-wears-prada-2-press-tour-outfits-photos/",
+          "source_note": "Marie Claire, identified with a link to this product, Mar 2026"
+        }
+      ],
+      "short_event": "Devil Wears Prada 2 Mexico City press conference"
+    },
+    {
+      "date": "2024-04-29",
+      "event": "Live with Kelly and Mark",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Turquoise Simkhai ribbed mesh tank and ruffle-hem midi skirt with blue Christian Louboutin So Kate pumps",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Simkhai",
+          "name": "Oakley ribbed mesh top",
+          "color": "Turquoise",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-the-idea-of-you-press-tour-outfits",
+          "source_note": "The Zoe Report, identified with a link to this product, Apr 2024"
+        },
+        {
+          "category": "skirt",
+          "brand": "Simkhai",
+          "name": "Kelso Skirt",
+          "color": "Turquoise",
+          "price": null,
+          "product_url": "https://www.shopbop.com/kelso-skirt-simkhai/vp/v=1/1503179607.htm",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-the-idea-of-you-press-tour-outfits",
+          "source_note": "The Zoe Report, identified with a link to the Simkhai Kelso midi skirt, Apr 2024",
+          "color_sold_out": true
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "So Kate pumps",
+          "color": "Blue",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/lifestyle/anne-hathaway-wears-3-striking-022543602.html",
+          "source_note": "Footwear News (via Yahoo), identified, Apr 2024"
+        }
+      ]
+    },
+    {
+      "date": "2024-03-16",
+      "event": "The Idea of You world premiere, SXSW",
+      "place": "Austin (Paramount Theatre)",
+      "kind": "premiere",
+      "summary": "White rhinestone-embellished Patou baby doll mini dress with Bulgari Fiorever diamonds and a Serpenti Viper bracelet",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Patou",
+          "name": "Rhinestone-embellished baby doll mini dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
+          "source_note": "The Zoe Report, identified as an adaptation of a Patou Spring/Summer 2024 design (styled by Erin Walsh), Mar 2024"
+        },
+        {
+          "category": "ring",
+          "brand": "Bulgari",
+          "name": "Fiorever Ring",
+          "color": "White gold with diamonds",
+          "price": "€15,000 (Dec 2026)",
+          "product_url": "https://www.bulgari.com/en-int/356916.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
+          "source_note": "The Zoe Report, identified with a link to this ring (ref. 356916), Mar 2024"
+        },
+        {
+          "category": "earrings",
+          "brand": "Bulgari",
+          "name": "Fiorever Earrings",
+          "color": "White gold with diamonds",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
+          "source_note": "The Zoe Report, identified with a link to Bulgari's Fiorever earrings, Mar 2024"
+        },
+        {
+          "category": "bracelet",
+          "brand": "Bulgari",
+          "name": "Serpenti Viper Bracelet",
+          "color": "White gold with diamonds",
+          "price": "$69,000 (Mar 2024)",
+          "product_url": "https://www.bulgari.com/en-ca/357277.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
+          "source_note": "The Zoe Report, identified with a link to this bracelet (ref. 357277) and its price, Mar 2024"
+        }
+      ]
+    }
+  ]
+}

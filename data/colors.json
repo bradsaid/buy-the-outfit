@@ -152,7 +152,9 @@
     "bitter sweet": "#4a2a1f",
     "desert": "#b38b5d",
     "bianco": "#fbfaf7",
-    "rouge noir": "#4a1420"
+    "rouge noir": "#4a1420",
+    "light amethyst": "#c9a7d8",
+    "maple": "#7a4a26"
   },
   "patterns": {
     "stripe": "stripe",
@@ -257,7 +259,8 @@
         "ebony",
         "oak",
         "bitter sweet",
-        "desert"
+        "desert",
+        "maple"
       ]
     },
     "red": {
@@ -402,7 +405,8 @@
         "aubergine",
         "eggplant",
         "orchid",
-        "plum"
+        "plum",
+        "light amethyst"
       ]
     },
     "gold": {

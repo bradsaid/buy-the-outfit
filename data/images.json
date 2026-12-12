@@ -273,6 +273,97 @@
       "h": 600,
       "source": "https://assets.christiandior.com/is/image/diorprod/841M55A3332X1700_E01-2?$default_GH$&crop=600,164,723,1673&wid=1850&hei=2000&scale=0.875&extend=0,0,0,250",
       "fetched": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-ie/295311.html": {
+      "image": "products/bulgari-serpenti-cuore-1968-top-handle-b8a18d.jpg",
+      "w": 520,
+      "h": 520,
+      "source": "https://media2.bulgari.com/f_auto,q_auto,c_pad,h_520,w_520/production/dw0d73fb4e/images/images/1684896.png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-int/watches/womens/serpenti-tubogas-watch-yellow-gold-red-104302": {
+      "image": "products/bulgari-serpenti-tubogas-watch-3f25d2.jpg",
+      "w": 520,
+      "h": 520,
+      "source": "https://media2.bulgari.com/f_auto,q_auto,c_pad,h_520,w_520/production/dw343fdc65/images/images/1706146.png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/product/CL860499": {
+      "image": "products/bulgari-vimini-necklace-389111.jpg",
+      "w": 440,
+      "h": 440,
+      "source": "https://media.bulgari.com/image/upload/c_pad,h_440,w_440/1692376.png",
+      "fetched": "2026-12-12"
+    },
+    "https://lalignenyc.com/products/the-jenny-jean-dexter-medium-blue": {
+      "image": "products/la-ligne-jenny-mid-rise-drawstring-jean-d68995.jpg",
+      "w": 447,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/2233/8277/files/THE-JENNY-JEAN-DEXTER-0015.jpg?v=1740411879",
+      "fetched": "2026-12-12"
+    },
+    "https://oman.ounass.com/shop-stella-mccartney-high-summer-hybrid-t-shirt-in-net-for-women-219653496_26.html": {
+      "image": "products/stella-mccartney-high-summer-hybrid-t-shirt-in-net-2a1ce4.jpg",
+      "w": 240,
+      "h": 360,
+      "source": "https://ounass-om.atgcdn.ae/small_light(dw=240,of=webp)/pub/media/catalog/product/2/1/219653496_wht_in.jpg?ts=1779009240.889",
+      "fetched": "2026-12-12"
+    },
+    "https://us.levelshoes.com/aquazzura-botanica-105-sandals-pink-raffia-women-sandals-gouif2": {
+      "image": "products/aquazzura-botanica-105-sandals-822d86.jpg",
+      "w": 428,
+      "h": 600,
+      "source": "https://assets.levelshoes.com/cdn-cgi/image/width=720,height=1008,quality=85,format=webp/media/catalog/product/b/t/btchigs0-wrn-wms_1.jpg?ts=20260430020601",
+      "fetched": "2026-12-12"
+    },
+    "https://lalignenyc.com/products/colby-pant-navy": {
+      "image": "products/la-ligne-colby-pant-b3082c.jpg",
+      "w": 447,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/2233/8277/files/RESHOOT-NAVY-CREPE-COLBY-7088.jpg?v=1776200908",
+      "fetched": "2026-12-12"
+    },
+    "https://www.chloe.com/en-gb/p/ready-to-wear/cardigan/CH26AMC10850101.html": {
+      "image": "products/chloe-pointelle-scalloped-cotton-cardigan-e39acf.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.chloe.com/dw/image/v2/BLMX_PRD/on/demandware.static/-/Sites-chloe-master/default/dw2e4d2878/images/all-images/CH26AMC10850101/Rz1lyfKGQ5e6WIDSyTOPEg_eefbd1c0.jpeg?sw=1440&sfrm=png&q=90",
+      "fetched": "2026-12-12"
+    },
+    "https://www.valentino.com/en-us/product-valentino-garavani-devain-small-shoulder-bag-in-jacquard-lurex-fabric--WB0T31FBY_CYP": {
+      "image": "products/valentino-garavani-devain-small-shoulder-bag-in-jacquard-lur-ea8b15.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/50e67937-9a86-43e3-8a85-640415f72c3b/ihqstx/std/500x0/Valentino-Garavani-DeVain-Small-Shoulder-Bag-In-Jacquard-Lurex-Fabric-?quality=80&size=35&format=auto",
+      "fetched": "2026-12-12"
+    },
+    "https://www.vivaia.com/products/XRPD01295/Emeline": {
+      "image": "products/vivaia-round-toe-kitten-heel-sandals-emeline-b29e2f.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdnimg.vivaia.com/vivaia/products/1793778599-e34ac1db-f573-4ace-a09c-4bddf639fa9e.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.krewe.com/products/sasha-maple-sunglasses": {
+      "image": "products/krewe-sasha-1ce10f.jpg",
+      "w": 420,
+      "h": 600,
+      "source": "https://www.krewe.com/cdn/shop/files/Sasha-Maple-Front-Web.jpg?v=1774995369&width=1364",
+      "fetched": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/jewelry/necklaces/bvlgari-tubogas-necklace-yellow-gold-diamonds-359948": {
+      "image": "products/bulgari-bvlgari-tubogas-necklace-a0acd1.jpg",
+      "w": 440,
+      "h": 440,
+      "source": "https://media.bulgari.com/image/upload/c_pad,h_440,w_440/1606123.png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.longchamp.com/us/en/products/handbag-xs-10278HFP001.html": {
+      "image": "products/longchamp-le-roseau-xs-handbag-9f452f.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.longchamp.com/dw/image/v2/BCVX_PRD/on/demandware.static/-/Sites-LC-master-catalog/default/dwb60c4816/images/DIS/10278HFP001_0.png?sw=800&sh=800&sm=fit",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -702,10 +793,40 @@
       "file": "data/titles/the-devil-wears-prada-2.json",
       "tried": "2026-12-12"
     },
-    "https://www.coggles.com/p/footwear/isabel-marant-lispa-suede-heeled-knee-boots/13755487": {
-      "reason": "page redirected to https://www.flannels.com/ (product may be gone)",
-      "label": "Isabel Marant Lispa suede knee boots",
-      "file": "data/titles/the-idea-of-you.json",
+    "https://shop.brunellocucinelli.com/en-gb/netknitblazer-261MDV762116C422403.html": {
+      "reason": "page HTTP 502",
+      "label": "Brunello Cucinelli Net knit blazer",
+      "file": "data/appearances/anne-hathaway.json",
+      "tried": "2026-12-12"
+    },
+    "https://schiaparelli.com/en/products/ch00522824999": {
+      "reason": "page title doesn't name the product: \"Maison Schiaparelli - Haute Couture &amp; Ready-to-Wear\"",
+      "label": "Schiaparelli Fringed Cowboy Shirt",
+      "file": "data/appearances/anne-hathaway.json",
+      "tried": "2026-12-12"
+    },
+    "https://schiaparelli.com/en/products/ju01422824999": {
+      "reason": "page HTTP 429",
+      "label": "Schiaparelli Fringed Pencil Skirt",
+      "file": "data/appearances/anne-hathaway.json",
+      "tried": "2026-12-12"
+    },
+    "https://schiaparelli.com/en/products/pm657500999": {
+      "reason": "page HTTP 429",
+      "label": "Schiaparelli Eye Bijou Belt",
+      "file": "data/appearances/anne-hathaway.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-int/356916.html": {
+      "reason": "page HTTP 403",
+      "label": "Bulgari Fiorever Ring",
+      "file": "data/appearances/anne-hathaway.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-ca/357277.html": {
+      "reason": "page HTTP 403",
+      "label": "Bulgari Serpenti Viper Bracelet",
+      "file": "data/appearances/anne-hathaway.json",
       "tried": "2026-12-12"
     }
   }

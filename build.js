@@ -729,8 +729,8 @@ ${appearances.length ? `<section class="wrap block">
     // Titles use the event without its bracketed detail or anything after the first comma;
     // the page heading keeps the full name. Two pages left alike get their dates.
     const short = (e) => e.replace(/\s*\([^)]*\)/g, '').split(', ')[0].trim();
-    const ev = short(a.event);
-    const twin = a.date && c.appearances.some((x) => x !== a && x.page && short(x.event) === ev);
+    const ev = a.short_event || short(a.event); // short_event: a shorter name for page titles
+    const twin = a.date && c.appearances.some((x) => x !== a && x.page && (x.short_event || short(x.event)) === ev);
     let title = twin ? `${possessive(c.name)} ${ev} Outfit, ${fmtDate(a.date, 'short')}` : `${possessive(c.name)} ${ev} Outfit: Where to Buy It`;
     if (title.length > 62) title = `${possessive(c.name)} ${ev} Outfit`;
     if (title.length > 62) title = `${c.name} at ${ev}`;
