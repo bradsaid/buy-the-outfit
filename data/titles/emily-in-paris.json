@@ -21,13 +21,13 @@
         {
           "category": "dress",
           "brand": "Dope Tavio",
-          "name": "Patchwork dress (re-cut to fit)",
+          "name": "Patchwork dress",
           "color": "Multicolor patchwork with white",
           "price": null,
           "product_url": null,
-          "status": "vintage",
+          "status": "confirmed",
           "source": "https://www.papermag.com/patricia-field-emily-in-paris-costumes",
-          "source_note": "Patricia Field to Paper (Aaron Royce), Oct 2, 2020: a piece from her ARTFashion Gallery that was 'cut down to fit her.' One-of-a-kind; not available to buy."
+          "source_note": "Patricia Field to Paper (Aaron Royce), Oct 2, 2020: an oversized Dope Tavio patchwork dress from her ARTFashion Gallery boutique that she had 'cut down to fit her.'"
         },
         {
           "category": "jacket",
@@ -91,7 +91,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html",
-          "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'Emily's bright pink Kenzo coat was the centerpiece of several season 1 outfits.' Season 1 piece; likely no longer sold."
+          "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'Emily's bright pink Kenzo coat was the centerpiece of several season 1 outfits.'"
         }
       ]
     },
@@ -106,13 +106,13 @@
         {
           "category": "coat",
           "brand": "Off-White",
-          "name": "Floral-print puffer coat (with matching skirt)",
+          "name": "Floral-printed puffer coat",
           "color": "Pink and yellow floral",
           "price": null,
           "product_url": null,
           "status": "identified",
           "source": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html",
-          "source_note": "PEOPLE, Dec 20, 2022: 'a pink-and-yellow floral-printed puffer coat'; the article says the matching skirt is also Off-White. Season 1 piece; likely no longer sold."
+          "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'a pink-and-yellow floral-printed puffer coat and matching skirt from Off-White.'"
         }
       ]
     },
@@ -148,7 +148,7 @@
         {
           "category": "coat",
           "brand": null,
-          "name": "Pink-and-red feathered coat, designed by costume designer Marylin Fitoussi",
+          "name": "Feathered coat",
           "color": "Pink and red",
           "price": null,
           "product_url": null,
@@ -211,7 +211,7 @@
         {
           "category": "bag",
           "brand": null,
-          "name": "Red butterfly backpack, custom-made by a German designer",
+          "name": "Butterfly backpack",
           "color": "Fire-engine red",
           "price": null,
           "product_url": null,
@@ -253,24 +253,26 @@
         {
           "category": "blazer",
           "brand": "Sebline",
-          "name": "Embroidered Smoking Jacket",
+          "name": "Striped blazer",
           "color": "Green and white stripe",
-          "price": "$940 (W Magazine, updated Dec 19, 2025)",
-          "product_url": "https://sebline.fr/products/women-embroidered-smoking-jacket-green-and-white",
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), Oct 23, 2025, updated Dec 19, 2025: 'a green-and-white striped Sebline blazer and shirt.'"
+          "source_note": "W Magazine (Carolyn Twersky Winkler), Oct 23, 2025, updated Dec 19, 2025: 'a green-and-white striped Sebline blazer and shirt.'",
+          "alt_urls": []
         },
         {
           "category": "shorts",
           "brand": "Claudie Pierlot",
-          "name": "Tie-Up Printed Shorts",
+          "name": "Printed shorts",
           "color": "Green and white",
-          "price": "€175 (W Magazine, Dec 2025)",
-          "product_url": "https://int.claudiepierlot.com/en/p/tie-up-printed-shorts/etincellee20/3609140371871.html",
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'Claudie Pierlot green-and-white printed shorts.'"
+          "source_note": "W Magazine, Dec 2025: 'Claudie Pierlot green-and-white printed shorts.'",
+          "alt_urls": []
         }
       ]
     },
@@ -285,13 +287,14 @@
         {
           "category": "dress",
           "brand": "Bernadette",
-          "name": "Bowery Dress",
-          "color": "Black floral (buttercups)",
-          "price": "$890 (W Magazine, Dec 2025)",
-          "product_url": "https://bernadetteantwerp.com/en-us/products/dress-bowery-black-buttercups",
+          "name": "Floral off-the-shoulder dress",
+          "color": "Black floral",
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'a floral off-the-shoulder number from Bernadette.'"
+          "source_note": "W Magazine, Dec 2025: 'a floral off-the-shoulder number from Bernadette.'",
+          "alt_urls": []
         }
       ]
     },
@@ -327,9 +330,9 @@
         {
           "category": "top",
           "brand": "Dolce & Gabbana",
-          "name": "Roses Tie-Front Crop Shirt",
+          "name": "Rose-print shirt",
           "color": "Red rose print",
-          "price": "$1,395 ($558 on sale) at Saks (W Magazine, Dec 2025)",
+          "price": null,
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
@@ -338,9 +341,9 @@
         {
           "category": "shorts",
           "brand": "Dolce & Gabbana",
-          "name": "Roses Fitted Shorts",
+          "name": "Rose-print shorts",
           "color": "Red rose print",
-          "price": "$995 ($398 on sale) at Saks (W Magazine, Dec 2025)",
+          "price": null,
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
@@ -370,24 +373,26 @@
         {
           "category": "coat",
           "brand": "Huishan Zhang",
-          "name": "Mirabel Double-Breasted Floral Jacquard Coat",
-          "color": "Jade/turquoise and gold jacquard",
-          "price": "$2,918 ($1,460 on sale) (W Magazine, Dec 2025)",
-          "product_url": "https://huishanzhang.com/products/mirabel-coat-jade-jacuard-aw25-preorder",
+          "name": "Jacquard coat",
+          "color": "Green and gold jacquard",
+          "price": null,
+          "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum, Apr 16, 2026, with Fitoussi: the 'turquoise Huishan Zhang dress and coat in Episode 3.' Style names from W Magazine (Dec 2025)."
+          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.'",
+          "alt_urls": []
         },
         {
           "category": "dress",
           "brand": "Huishan Zhang",
-          "name": "Sidra Floral Jacquard Midi Dress",
-          "color": "Jade/turquoise jacquard",
-          "price": "$3,357 ($1,679 on sale) (W Magazine, Dec 2025)",
-          "product_url": "https://huishanzhang.com/products/sidra-dress-jade-jacquard-aw25-preorder",
+          "name": "Jacquard dress",
+          "color": "Green and gold jacquard",
+          "price": null,
+          "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum, Apr 16, 2026 (matching dress). Style name from W Magazine (Dec 2025)."
+          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.'",
+          "alt_urls": []
         },
         {
           "category": "shoes",
@@ -413,13 +418,14 @@
         {
           "category": "dress",
           "brand": "Antonio Marras",
-          "name": "Bustier Dress Ibiscus Print",
-          "color": "Hibiscus print",
-          "price": "€3,500 (W Magazine, Dec 2025)",
-          "product_url": "https://antoniomarras.com/products/ss25-women-bustier-dress-ibiscus-print",
+          "name": "Dress",
+          "color": "Black and white plaid",
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'Emily wears an Antonio Marras dress, Fendi belt, and Malone Souliers raffia heels.'"
+          "source_note": "W Magazine, Dec 2025: 'Emily wears an Antonio Marras dress, Fendi belt, and Malone Souliers raffia heels.'",
+          "alt_urls": []
         }
       ]
     },
@@ -434,9 +440,9 @@
         {
           "category": "bag",
           "brand": "Kate Barton",
-          "name": "Goldfish Accessory Bag",
+          "name": "Goldfish Bag",
           "color": null,
-          "price": "$275 (W Magazine, Dec 2025)",
+          "price": "$275 (Dec 2026)",
           "product_url": "https://katebarton.com/products/goldfish-accessory-bag",
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
@@ -474,26 +480,16 @@
       "scene": "Night on the town",
       "items": [
         {
-          "category": "top",
+          "category": "set",
           "brand": "Markgong",
-          "name": "Bow Tie Bodice Top",
-          "color": null,
-          "price": "$420 (W Magazine, Dec 2025)",
-          "product_url": "https://www.markgongstudio.com/products/bow-tie-bodice-top",
+          "name": "Set",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'Emily looks especially chic in a Markgong set with a silver clutch.'"
-        },
-        {
-          "category": "skirt",
-          "brand": "Markgong",
-          "name": "Bow Tie Mini Skirt",
-          "color": null,
-          "price": "$434 (W Magazine, Dec 2025)",
-          "product_url": "https://www.markgongstudio.com/products/bow-tie-mini-skirt",
-          "status": "identified",
-          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025 (same set)."
+          "source_note": "W Magazine, Dec 2025: 'Emily looks especially chic in a Markgong set with a silver clutch.'",
+          "alt_urls": []
         }
       ]
     },
@@ -509,7 +505,7 @@
           "category": "set",
           "brand": "Stine Goya",
           "name": "Polka-dot set in a custom XXL print",
-          "color": "Polka dot",
+          "color": "Black and white polka dot",
           "price": null,
           "product_url": null,
           "status": "custom",
@@ -553,11 +549,11 @@
           "brand": "Mesh Mesh",
           "name": "Alhambra Bag",
           "color": "Ruby",
-          "price": "$746 (Us Weekly, Dec 29, 2025); $745.08 (W Magazine, Dec 2025)",
+          "price": "$746 (Dec 2025)",
           "product_url": "https://mesh--mesh.com/products/alhambra-bag-in-ruby",
           "status": "identified",
-          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: '...with Paul Andrew pumps and a Mesh Mesh bag'; Us Weekly also names the 3D-printed Alhambra bag."
+          "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
+          "source_note": "Us Weekly (Samantha Benitz) via Yahoo, Dec 29, 2025: Collins 'carried the 3D-printed Alhambra bag courtesy of Egyptian brand MESH–MESH, which retails for $746.'"
         }
       ]
     },
@@ -572,13 +568,14 @@
         {
           "category": "dress",
           "brand": "Mary Katrantzou",
-          "name": "Emile Dress",
-          "color": "Embroidered floral",
-          "price": "$4,250 (W Magazine, Dec 2025)",
-          "product_url": "https://marykatrantzou.com/products/emile-dress-embroidered-farinifera",
+          "name": "Floral dress",
+          "color": "Black and white floral",
+          "price": null,
+          "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum, Apr 16, 2026, with Fitoussi: 'the Mary Katrantzou floral dress on the Venetian gondola.' Style name and price from W Magazine."
+          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the Mary Katrantzou floral dress on the Venetian gondola.'",
+          "alt_urls": []
         }
       ]
     },
@@ -593,24 +590,26 @@
         {
           "category": "blazer",
           "brand": "Barbara Bui",
-          "name": "Suit jacket in red wool gabardine",
+          "name": "Suit jacket",
           "color": "Red",
-          "price": "€850 (W Magazine, Dec 2025)",
-          "product_url": "https://barbarabui.com/en-uk/products/veste-de-costume-en-gabardine-de-laine-rouge-e1210deg-23",
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.' Matching trousers (€470) and vest (€375) are also linked."
+          "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.'",
+          "alt_urls": []
         },
         {
           "category": "bag",
           "brand": "L'Alingi",
-          "name": "Silver Plated Metal Meleni Bag",
-          "color": "Silver",
-          "price": "$1,450 (W Magazine, Dec 2025)",
-          "product_url": "https://www.lalingi.com/products/silver-metal-meleni-bag",
+          "name": "Bag",
+          "color": null,
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025 (same sentence); style name from W's shop card."
+          "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.'",
+          "alt_urls": []
         }
       ]
     },

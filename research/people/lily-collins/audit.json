@@ -1,0 +1,324 @@
+{
+  "verdicts": [
+    {
+      "id": "emily-in-paris#0.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Patchwork dress",
+        "status": "confirmed",
+        "source_note": "Patricia Field to Paper (Aaron Royce), Oct 2, 2020: an oversized Dope Tavio patchwork dress from her ARTFashion Gallery boutique that she had 'cut down to fit her.'"
+      },
+      "reason": "Field names 'an oversized Dope Tavio patchwork dress' from her ARTFashion Gallery boutique, re-cut to fit Collins, so the piece holds and the costume designer said it (confirmed). Nothing on the page says it is vintage or one-of-a-kind, so 'vintage', the '(re-cut to fit)' aside in the name and the 'One-of-a-kind; not available to buy' line in the note are unsupported.",
+      "evidence": "https://www.papermag.com/patricia-field-emily-in-paris-costumes"
+    },
+    {
+      "id": "emily-in-paris#0.1",
+      "verdict": "keep",
+      "reason": "Paper: Field 'also belted and paired [the patchwork dress] with a Chanel jacket.' Brand and piece are named for this look; no color is given and none is recorded.",
+      "evidence": "https://www.papermag.com/patricia-field-emily-in-paris-costumes"
+    },
+    {
+      "id": "emily-in-paris#0.2",
+      "verdict": "keep",
+      "reason": "Field to Paper: 'I teamed it up with a Vivienne Westwood white boot that has big, deep scallop finishes. It picked up the white in the patchwork dress.' Brand, piece and color all match.",
+      "evidence": "https://www.papermag.com/patricia-field-emily-in-paris-costumes"
+    },
+    {
+      "id": "emily-in-paris#1.0",
+      "verdict": "keep",
+      "reason": "Field to Paper: 'when she went to the opera — to the ballet — I did an homage to Audrey Hepburn ... I used a beautiful black tulle dress by Christian Siriano.' Matches the piece and scene.",
+      "evidence": "https://www.papermag.com/patricia-field-emily-in-paris-costumes"
+    },
+    {
+      "id": "emily-in-paris#2.0",
+      "verdict": "fix",
+      "fix": {
+        "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'Emily's bright pink Kenzo coat was the centerpiece of several season 1 outfits.'"
+      },
+      "reason": "PEOPLE's text names 'Emily's bright pink Kenzo coat' across several season 1 outfits, so the piece holds. The note ends with a hedge the page doesn't support ('Season 1 piece; likely no longer sold'), and the site prints source_note, so it should go.",
+      "evidence": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html"
+    },
+    {
+      "id": "emily-in-paris#3.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Floral-printed puffer coat",
+        "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'a pink-and-yellow floral-printed puffer coat and matching skirt from Off-White.'"
+      },
+      "reason": "PEOPLE, S1E10: Emily celebrated Pierre Cadault's Fashion Week show 'in a pink-and-yellow floral-printed puffer coat and matching skirt from Off-White'. The identification holds, but the name carries an aside '(with matching skirt)' and the note ends with the hedge 'likely no longer sold'.",
+      "evidence": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html"
+    },
+    {
+      "id": "emily-in-paris#4.0",
+      "verdict": "keep",
+      "reason": "PEOPLE, S2E10: 'a crimson red tulle gown from Giambattista Valli's H&M collaboration to watch a runway show alongside Madeline.' Piece, color and scene match.",
+      "evidence": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html"
+    },
+    {
+      "id": "emily-in-paris#5.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Feathered coat"
+      },
+      "reason": "Fitoussi to TODAY: in the S3 premiere's Eiffel Tower nightmare Emily wears a 'pink coat'; she couldn't find one, so she designed the 'feathered frock' and had it dyed pink and red to match the dress (custom). The name has the designer credit folded into it; that belongs in the note, which already says it.",
+      "evidence": "https://www.today.com/popculture/tv/emily-in-paris-fashion-outfits-rcna61606"
+    },
+    {
+      "id": "emily-in-paris#6.0",
+      "verdict": "keep",
+      "reason": "Yahoo Entertainment, interviewing Fitoussi about the S4E3 black-and-white ball: 'Collins's striped Nina Ricci jumpsuit has echoes of ... My Fair Lady.' Brand named in the writer's text, so identified is right.",
+      "evidence": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html"
+    },
+    {
+      "id": "emily-in-paris#7.0",
+      "verdict": "keep",
+      "reason": "Yahoo Entertainment: 'In one of Emily and Marcello's early outings on his scooter, she wears a multicolored polka-dot Vivienne Westwood dress and petticoat.' Matches.",
+      "evidence": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html"
+    },
+    {
+      "id": "emily-in-paris#8.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Butterfly backpack"
+      },
+      "reason": "Yahoo Entertainment: 'the fire-engine-red butterfly backpack, which was custom-made by a German designer for the show'; the article's still shows it on Marcello's scooter. Color and status are right, but the name repeats the color and carries the 'custom-made by a German designer' note.",
+      "evidence": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html"
+    },
+    {
+      "id": "emily-in-paris#9.0",
+      "verdict": "keep",
+      "reason": "Fitoussi to Bustle (Aug 15, 2024): 'She wears a beautiful Balmain outfit in a black pattern with big flowers.' Matches the name and color.",
+      "evidence": "https://www.bustle.com/style/emily-in-paris-season-4-costume-designer-marylin-fitoussi-interview"
+    },
+    {
+      "id": "emily-in-paris#10.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Striped blazer"
+      },
+      "reason": "Unlink, plus name and price. W's text says only 'a green-and-white striped Sebline blazer and shirt' and has no links in its paragraphs. The Embroidered Smoking Jacket link, its name and its $940 price all come from W's product card, which doesn't count as identifying the piece.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#10.1",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Printed shorts"
+      },
+      "reason": "Unlink, plus name and price. W's text: 'Claudie Pierlot green-and-white printed shorts.' The 'Tie-Up Printed Shorts' name, link and €175 price come only from W's product card.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#11.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Floral off-the-shoulder dress",
+        "color": "Black floral"
+      },
+      "reason": "Unlink, plus name, color and price. W's text: 'a floral off-the-shoulder number from Bernadette', and its still shows a black dress with white flowers. 'Bowery Dress', '(buttercups)', the link and the $890 price come only from W's product card.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#12.0",
+      "verdict": "keep",
+      "reason": "Tudum with Fitoussi: 'the brown-and-white print Diane von Furstenberg jumpsuit that Emily wears at the end of episode 2'. W puts the same DVF jumpsuit on the morning date with Marcello.",
+      "evidence": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes"
+    },
+    {
+      "id": "emily-in-paris#13.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Rose-print shirt",
+        "price": null
+      },
+      "reason": "W's text says only 'a Dolce & Gabbana set' for the Fendi meeting; Tudum describes it as 'the crisp shirt and shorts in a red-rose print'. The 'Roses Tie-Front Crop Shirt' name and the Saks price come from a W product card, which is exactly the 'set in the text, product in the box' case.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop ; https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes"
+    },
+    {
+      "id": "emily-in-paris#13.1",
+      "verdict": "fix",
+      "fix": {
+        "name": "Rose-print shorts",
+        "price": null
+      },
+      "reason": "Same set: W's text says 'a Dolce & Gabbana set', and Tudum says the set is a red-rose print shirt and shorts. The 'Roses Fitted Shorts' name and the Saks price come only from W's product card.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop ; https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes"
+    },
+    {
+      "id": "emily-in-paris#13.2",
+      "verdict": "keep",
+      "reason": "Fitoussi to Bustle: Star asked for a fake Baguette, and 'they came up with the idea to ask Fendi to create the fake themselves — and the label agreed.' W's text: 'a brown leather version of the classic bag, made specifically for the show.' Custom and brown both hold.",
+      "evidence": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag"
+    },
+    {
+      "id": "emily-in-paris#14.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Jacquard coat",
+        "color": "Green and gold jacquard",
+        "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.'"
+      },
+      "reason": "Unlink, plus name, color, price and note. Tudum names the 'jacquard, turquoise Huishan Zhang dress and coat in Episode 3' but links nothing, and W's text says 'green and gold jacquard Huishan Zhang coat and matching dress'. The Mirabel name, the 'jade' color, the preorder link and the price all come from W's product card. W's still shows green and gold.",
+      "evidence": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes ; https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#14.1",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Jacquard dress",
+        "color": "Green and gold jacquard",
+        "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.'"
+      },
+      "reason": "Unlink, plus name, color, price and note. This is the matching dress from the same Tudum and W text. The Sidra name, link and price come only from W's product card.",
+      "evidence": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes ; https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#14.2",
+      "verdict": "keep",
+      "reason": "Tudum: for the Huishan Zhang look in Episode 3, 'Though flat shoes were offered, Collins opted for Aquazzura heels.' No color is given and none is recorded.",
+      "evidence": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes"
+    },
+    {
+      "id": "emily-in-paris#15.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Dress",
+        "color": "Black and white plaid"
+      },
+      "reason": "Unlink, plus name, color and price. W's text: 'Emily wears an Antonio Marras dress, Fendi belt, and Malone Souliers raffia heels to her big event in Solitano.' The 'Bustier Dress Ibiscus Print' came from a product card, and W's own still contradicts it: a beige bustier over black-and-white plaid, no hibiscus print. The card's page also returns 404.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop ; https://antoniomarras.com/products/ss25-women-bustier-dress-ibiscus-print (404)"
+    },
+    {
+      "id": "emily-in-paris#16.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Goldfish Bag",
+        "price": "$275 (Dec 2026)"
+      },
+      "reason": "W's text names the 'Kate Barton goldfish bag'. Kate Barton sells exactly one product by that name, 'Goldfish Bag' (single variant, in stock), so the link points at the product the text names, even though W put it in a card. The name should be the brand's own, and the price should come from the brand's page, not W's card.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop ; https://katebarton.com/products/goldfish-accessory-bag"
+    },
+    {
+      "id": "emily-in-paris#17.0",
+      "verdict": "keep",
+      "reason": "Fitoussi to The Daily Beast: 'A beautiful John Galliano for Dior suit and pencil skirt from 1997'; Bustle (Dec 18, 2025) also quotes her on the gray 1997 Galliano suit, and W puts the vintage Galliano suit at the Episode 7 team gathering. Vintage is right.",
+      "evidence": "https://www.thedailybeast.com/emily-in-paris-costume-designer-on-the-shows-iconic-looks"
+    },
+    {
+      "id": "emily-in-paris#18.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Set",
+        "color": "Black"
+      },
+      "reason": "Unlink, plus name, color and price. W's text says only 'a Markgong set with a silver clutch', and its still shows a black bow-front bodice. The separate 'Bow Tie Bodice Top' name, link and $420 price come from a product card, so this piece should stand for the set as a whole. Its category also needs changing to 'set' by hand (see notes).",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#18.1",
+      "verdict": "drop",
+      "reason": "W's text names 'a Markgong set', not a skirt, and its still shows nothing below the waist. The 'Bow Tie Mini Skirt' exists here only as a product-card pick. The set is kept as 18.0.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#19.0",
+      "verdict": "fix",
+      "fix": {
+        "color": "Black and white polka dot"
+      },
+      "reason": "Fitoussi to Bustle: Stine Goya 'did this XXL polka dot print custom-made for Lily', and W places 'a polka dot set from Stine Goya' on the Venice boat trip. The identification and the custom status hold. 'Polka dot' isn't a color, though: W's still shows a white set with big black dots.",
+      "evidence": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag ; https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#20.0",
+      "verdict": "keep",
+      "reason": "Us Weekly: 'a red sheer long-sleeved top with an intricate pattern and skirt with a striking bubble hem silhouette from Marine Serre's Fall/Winter 2024 collection'. W's text also gives a Marine Serre mesh long-sleeve top for the Venice dinner.",
+      "evidence": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html"
+    },
+    {
+      "id": "emily-in-paris#20.1",
+      "verdict": "keep",
+      "reason": "Us Weekly: 'pointed toe \"Glass\" Paul Andrew pumps in \"tomato spazzolato\"' with a plexiglass heel. Name and color match; no link is recorded.",
+      "evidence": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html"
+    },
+    {
+      "id": "emily-in-paris#20.2",
+      "verdict": "fix",
+      "fix": {
+        "price": "$746 (Dec 2025)",
+        "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
+        "source_note": "Us Weekly (Samantha Benitz) via Yahoo, Dec 29, 2025: Collins 'carried the 3D-printed Alhambra bag courtesy of Egyptian brand MESH–MESH, which retails for $746.'"
+      },
+      "reason": "W's text says only 'a Mesh Mesh bag'. Us Weekly's text names the Alhambra bag and its price, and W says the look is 'all red'. The brand sells the Alhambra only in Ruby (live, in stock), so the link holds, but the source should be Us Weekly. The '$745.08 (W Magazine)' price came from W's product card.",
+      "evidence": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html ; https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop ; https://mesh--mesh.com/products/alhambra-bag-in-ruby"
+    },
+    {
+      "id": "emily-in-paris#21.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Floral dress",
+        "color": "Black and white floral",
+        "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the Mary Katrantzou floral dress on the Venetian gondola.'"
+      },
+      "reason": "Unlink, plus name, color, price and note. Tudum and W's text both say only 'Mary Katrantzou floral dress'. The 'Emile Dress' name, 'Embroidered floral', the link and the $4,250 price come from W's product card. W's still shows a white dress with black flowers.",
+      "evidence": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes ; https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#22.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Suit jacket",
+        "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.'"
+      },
+      "reason": "Unlink, plus name, price and note. W's text says only 'an all-red Barbara Bui suit'. The 'red wool gabardine' jacket page, the €850 price and the trouser and vest prices in the note all come from product cards.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#22.1",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "name": "Bag",
+        "color": null,
+        "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.'"
+      },
+      "reason": "Unlink, plus name, color, price and note. W's text says only 'L'Alingi bag'. The note itself says the 'Silver Plated Metal Meleni' name came from W's shop card, and so do 'Silver', the link and the $1,450 price. W's still doesn't show the bag.",
+      "evidence": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop"
+    },
+    {
+      "id": "emily-in-paris#23.0",
+      "verdict": "keep",
+      "reason": "Fitoussi to Bustle: 'It was just a simple orange hoodie from Not From Paris Madame.' Matches.",
+      "evidence": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag"
+    }
+  ]
+}
