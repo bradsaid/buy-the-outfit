@@ -490,6 +490,13 @@
       "h": 400,
       "source": "https://images.asos-media.com/products/tiger-mist-octavia-cami-scoop-neck-open-back-mesh-diamante-floral-mini-dress-in-red/209369814-1-red",
       "fetched": "2026-12-12"
+    },
+    "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-charlie-top-handle-crossbody/182935.html?color=001": {
+      "image": "products/tory-burch-mini-charlie-top-handle-crossbody-f062b2.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-charlie-top-handle-crossbody-angle.TB_182935_001_SLANG.pdp-1200x1200.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -977,6 +984,18 @@
       "reason": "page HTTP 429",
       "label": "Tiger Mist Octavia Dress",
       "file": "data/appearances/millie-bobby-brown.json",
+      "tried": "2026-12-12"
+    },
+    "https://emiliawickstead.com/products/neelam-dress-lemon-moire-mikado": {
+      "reason": "page HTTP 429",
+      "label": "Emilia Wickstead Neelam Dress",
+      "file": "data/appearances/ella-bright.json",
+      "tried": "2026-12-12"
+    },
+    "https://overthemoon.com/products/neelam-dress-lemon-moire-mikado": {
+      "reason": "page HTTP 429",
+      "label": "Emilia Wickstead Neelam Dress",
+      "file": "data/appearances/ella-bright.json",
       "tried": "2026-12-12"
     }
   }

@@ -1,0 +1,40 @@
+{
+  "appearances": [
+    {
+      "celeb": "ella-bright",
+      "date": "2026-05-21",
+      "event": "New York Knicks game, courtside",
+      "place": "New York",
+      "kind": "event",
+      "summary": "Lemon yellow Emilia Wickstead moiré mini dress with black accessories: block-heel pumps, a Tory Burch Mini Charlie bag, oversize hoops and slim sunglasses",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Emilia Wickstead",
+          "name": "Neelam Dress",
+          "color": "Lemon Moire Mikado",
+          "price": null,
+          "product_url": "https://emiliawickstead.com/products/neelam-dress-lemon-moire-mikado",
+          "alt_urls": [
+            "https://overthemoon.com/products/neelam-dress-lemon-moire-mikado"
+          ],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/ella-bright-off-campus-lemon-yellow-color-trend/",
+          "source_note": "Marie Claire US (Meguire Hennes), identified with a product link under its text, May 2026; Fashion Times also names Emilia Wickstead moiré, May 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "Tory Burch",
+          "name": "Mini Charlie Top-Handle Crossbody",
+          "color": "Black",
+          "price": "$375 (Dec 2026)",
+          "product_url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-charlie-top-handle-crossbody/182935.html?color=001",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/ella-bright-off-campus-lemon-yellow-color-trend/",
+          "source_note": "Marie Claire US (Meguire Hennes), identified, May 2026; Fashion Times names and links it, May 2026"
+        }
+      ]
+    }
+  ]
+}
