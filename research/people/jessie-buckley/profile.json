@@ -1,0 +1,240 @@
+{
+  "celebs": [
+    {
+      "slug": "jessie-buckley",
+      "name": "Jessie Buckley",
+      "department": "women",
+      "bio": "Irish actress and singer Jessie Buckley first drew notice as runner-up on the BBC talent show I'd Do Anything, then broke through on screen in BBC dramas such as War & Peace and in the country-music drama Wild Rose (2018), which earned her a BAFTA nomination. She went on to star in Chernobyl, Fargo, I'm Thinking of Ending Things, Men and Women Talking, earned her first Oscar nomination as the younger Leda in Maggie Gyllenhaal's 2021 drama, and won an Olivier Award as Sally Bowles in the West End revival of Cabaret. Her lead role as Agnes Shakespeare in Hamnet (2025) swept the major best-actress prizes, including the Golden Globe, the BAFTA, the Actor Award and the Academy Award, making her the first Irish winner of the Oscar for Best Actress.",
+      "bio_source": "https://en.wikipedia.org/wiki/Jessie_Buckley",
+      "credits": [
+        {"title": "The Bride!", "year": "2026", "type": "film", "role": "Ida / Penelope Rogers / The Bride / Mary Shelley's Ghost", "network": "Warner Bros. Pictures"},
+        {"title": "Hamnet", "year": "2025", "type": "film", "role": "Agnes Shakespeare", "network": "Focus Features"},
+        {"title": "Wicked Little Letters", "year": "2023", "type": "film", "role": "Rose Gooding", "network": "Sony Pictures Classics"},
+        {"title": "Fingernails", "year": "2023", "type": "film", "role": "Anna", "network": "Apple TV+"},
+        {"title": "Women Talking", "year": "2022", "type": "film", "role": "Mariche Loewen", "network": "United Artists Releasing"},
+        {"title": "Men", "year": "2022", "type": "film", "role": "Harper Marlowe", "network": "A24"},
+        {"title": "The Lost Daughter", "year": "2021", "type": "film", "role": "Young Leda Caruso", "network": "Netflix"},
+        {"title": "Romeo & Juliet", "year": "2021", "type": "film", "role": "Juliet", "network": "Sky Arts"},
+        {"title": "Fargo", "year": "2020", "type": "series", "role": "Oraetta Mayflower", "network": "FX"},
+        {"title": "I'm Thinking of Ending Things", "year": "2020", "type": "film", "role": "Young Woman", "network": "Netflix"},
+        {"title": "Misbehaviour", "year": "2020", "type": "film", "role": "Jo Robinson", "network": "20th Century Fox"},
+        {"title": "The Courier", "year": "2020", "type": "film", "role": "Sheila Wynne", "network": "Roadside Attractions"},
+        {"title": "Dolittle", "year": "2020", "type": "film", "role": "Queen Victoria", "network": "Universal Pictures"},
+        {"title": "Chernobyl", "year": "2019", "type": "series", "role": "Lyudmila Ignatenko", "network": "HBO / Sky Atlantic"},
+        {"title": "Judy", "year": "2019", "type": "film", "role": "Rosalyn Wilder", "network": "Roadside Attractions"},
+        {"title": "Wild Rose", "year": "2018", "type": "film", "role": "Rose-Lynn Harlan", "network": "Neon"},
+        {"title": "The Woman in White", "year": "2018", "type": "series", "role": "Marian Halcombe", "network": "BBC One"},
+        {"title": "Beast", "year": "2017", "type": "film", "role": "Moll Huntford", "network": "Roadside Attractions"},
+        {"title": "Taboo", "year": "2017", "type": "series", "role": "Lorna Bow", "network": "BBC One / FX"},
+        {"title": "The Last Post", "year": "2017", "type": "series", "role": "Honor Martin", "network": "BBC One"},
+        {"title": "War & Peace", "year": "2016", "type": "series", "role": "Marya Bolkonskaya", "network": "BBC One"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Jessie_Buckley#Acting_credits",
+      "stylists": [
+        {"name": "Danielle Goldberg", "source": "https://www.wmagazine.com/fashion/jessie-buckley-oscars-dress-chanel-interview"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Fingernails", "slug": "fingernails", "type": "film", "years": "2023", "network": "Apple TV+",
+      "costume_designers": ["Bina Daigeler"], "costume_source": "https://watch.afi.com/movie/fingernails",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Men", "slug": "men", "type": "film", "years": "2022", "network": "A24",
+      "costume_designers": ["Lisa Duncan"], "costume_source": "https://www.rottentomatoes.com/m/men_2022/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "The Lost Daughter", "slug": "the-lost-daughter", "type": "film", "years": "2021", "network": "Netflix",
+      "costume_designers": ["Edward K. Gibbon"], "costume_source": "https://awardsdaily.com/2022/01/edward-k-gibbon-interview",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "I'm Thinking of Ending Things", "slug": "im-thinking-of-ending-things", "type": "film", "years": "2020", "network": "Netflix",
+      "costume_designers": ["Melissa Toth"], "costume_source": "https://www.rottentomatoes.com/m/im_thinking_of_ending_things/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Wild Rose", "slug": "wild-rose", "type": "film", "years": "2018", "network": "Neon",
+      "costume_designers": ["Anna Robbins"], "costume_source": "https://www.rottentomatoes.com/m/wild_rose_2019/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Beast", "slug": "beast", "type": "film", "years": "2017", "network": "Roadside Attractions",
+      "costume_designers": ["Jo Thompson"], "costume_source": "https://www.rottentomatoes.com/m/beast_2018/cast-and-crew",
+      "coverage": "none", "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-03-15", "event": "Academy Awards 2026", "place": "Los Angeles", "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jessie-buckley-oscars-dress-chanel-interview",
+        "https://www.irishtimes.com/culture/film/2026/03/16/oscars-2026-red-carpet-fashion-jessie-buckley-paul-mescal-kerry-condon-and-more/",
+        "https://www.hellomagazine.com/us/889599/jessie-buckley-stuns-in-breathtaking-chanel-dress-on-the-oscars-2026-red-carpet/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-14", "event": "Chanel and Charles Finch pre-Oscars dinner", "place": "Polo Lounge, The Beverly Hills Hotel, Beverly Hills", "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/chanel-2026-pre-oscars-dinner-best-dressed-celebrities",
+        "https://www.rte.ie/lifestyle/fashion/2026/0315/1563504-jessie-buckley-dazzles-in-chanel-at-2026-pre-oscar-dinner"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-03", "event": "The Bride! New York premiere", "place": "Rose Theater, Jazz at Lincoln Center, New York", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jessie-buckley-black-top-blue-skirt-the-bride-new-york-premiere",
+        "https://www.rte.ie/lifestyle/fashion/2026/0304/1561557-jessie-buckley-dazzles-in-feathered-gown-at-the-bride-premiere",
+        "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-01", "event": "Actor Awards 2026", "place": "Shrine Auditorium, Los Angeles", "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos",
+        "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+        "https://www.marieclaire.com/fashion/every-actor-awards-sag-2026-red-carpet-look/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-26", "event": "The Bride! world premiere", "place": "Leicester Square, London", "kind": "premiere",
+      "articles": [
+        "https://www.rte.ie/lifestyle/fashion/2026/0227/1560740-jessie-buckley-is-a-sheer-delight-in-vampy-couture-gown",
+        "https://www.marieclaire.com/fashion/celebrity-style/jessie-buckley-naked-dress-the-bride-london-premiere-maison-margiela",
+        "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-25", "event": "The Bride! London photocall", "place": "Corinthia London", "kind": "photo call",
+      "articles": [
+        "https://www.rte.ie/lifestyle/fashion/2026/0226/1560532-jessie-buckley-steps-into-new-era-in-gothic-look-at-london-event",
+        "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-22", "event": "BAFTA Film Awards 2026", "place": "Royal Festival Hall, London", "kind": "award show",
+      "articles": [
+        "https://www.irishtimes.com/life-style/fashion/2026/02/23/baftas-2026-red-carpet-fashion-jessie-buckley-paul-mescal-maura-higgins-cillian-murphy-and-more/",
+        "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-10", "event": "Oscar Nominees Luncheon 2026", "place": "The Beverly Hilton, Beverly Hills", "kind": "event",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/2026-oscar-nominees-wore-annual-144229163.html",
+        "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+        "https://www.rte.ie/lifestyle/fashion/2026/0210/1557798-jessie-buckley-leads-stylish-celebs-at-oscars-nominee-luncheon"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-01", "event": "Critics' Circle Film Awards 2026", "place": "May Fair Hotel, London", "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos",
+        "https://www.rte.ie/lifestyle/fashion/2026/0203/1556504-jessie-buckley-dazzles-in-white-at-critics-circle-film-awards"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-11", "event": "Golden Globe Awards 2026", "place": "The Beverly Hilton, Beverly Hills", "kind": "award show",
+      "articles": [
+        "https://www.irishtimes.com/life-style/fashion/2026/01/12/golden-globes-red-carpet-2026-jessie-buckley-wears-irish-crafted-dior-while-paul-mescal-sports-gucci/",
+        "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+        "https://www.hola.com/moda/20260306887698/jessie-buckley-mejor-actriz-oscar-vestidos-chanel-dior/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-09", "event": "AFI Awards luncheon 2026", "place": "Four Seasons Hotel Los Angeles at Beverly Hills", "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-04", "event": "Critics Choice Awards 2026", "place": "Barker Hangar, Santa Monica", "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/889280/jessie-buckley-best-fashion-moments/",
+        "https://www.hola.com/moda/20260306887698/jessie-buckley-mejor-actriz-oscar-vestidos-chanel-dior/",
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-03", "event": "Palm Springs International Film Awards 2026", "place": "Palm Springs Convention Center, Palm Springs", "kind": "award show",
+      "articles": [
+        "https://www.thewrap.com/culture-lifestyle/fashion/palm-springs-film-festival-red-carpet-photos-2026",
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12", "event": "Hamnet photography exhibition", "place": "Tristan Hoare Gallery, London", "kind": "event",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/jessie-buckley-barrel-leg-jeans-teal-cardigan/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-01", "event": "Gotham Film Awards 2025", "place": "Cipriani Wall Street, New York", "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/gotham-awards-2025-red-carpet-fashion-dresses-photos",
+        "https://www.hola.com/moda/20260306887698/jessie-buckley-mejor-actriz-oscar-vestidos-chanel-dior/",
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-18", "event": "Hamnet Los Angeles premiere", "place": "Academy Museum of Motion Pictures, Los Angeles", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos",
+        "https://www.rte.ie/lifestyle/fashion/2025/1119/1544827-jessie-buckley-oozes-glam-in-black-and-white-at-hamnet-premiere"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-17", "event": "ELLE Women in Hollywood 2025", "place": "Four Seasons Hotel, Beverly Hills", "kind": "event",
+      "articles": [
+        "https://www.rte.ie/lifestyle/fashion/2025/1119/1544745-jessie-buckley-delivers-powerful-speech-on-womanhood-at-elle-gala"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-11", "event": "Hamnet screening, BFI London Film Festival", "place": "Royal Festival Hall, London", "kind": "premiere",
+      "articles": [
+        "https://www.rte.ie/lifestyle/fashion/2025/1012/1538176-paul-mescal-and-jessie-buckley-dazzle-at-bfi-london-film-festival",
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-12-08", "event": "British Independent Film Awards 2024", "place": "Roundhouse, London", "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos",
+        "https://www.rte.ie/lifestyle/fashion/2024/1209/1485419-ronan-kneecap-more-among-stars-at-british-indie-film-awards",
+        "https://www.hellomagazine.com/fashion/celebrity-style/734737/saoirse-ronan-leads-the-best-dressed-at-the-27th-british-independent-film-awards"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-13", "event": "Wicked Little Letters European premiere", "place": "Odeon Luxe, London", "kind": "premiere",
+      "articles": [
+        "https://www.rte.ie/lifestyle/fashion/2024/0214/1432568-jessie-buckley-wears-simone-rocha-to-london-premiere",
+        "https://www.wmagazine.com/fashion/jessie-buckley-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}

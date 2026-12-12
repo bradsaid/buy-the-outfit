@@ -223,6 +223,20 @@
       "date": "2026-04-15",
       "restrictions": "personality",
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_(Cropped_&_Centered).jpg": {
+      "image": "people/jessie-buckley-at-the-toronto-international-film-festival-01-712b4b.jpg",
+      "w": 450,
+      "h": 600,
+      "title": "File:Jessie Buckley at the Toronto International Film Festival 01.jpg (Cropped & Centered).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_(Cropped_%26_Centered).jpg",
+      "artist": "Jay Dixit",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Jessie Buckley at the premiere of Hamnet at the Toronto International Film Festival",
+      "date": "2025-09-07",
+      "restrictions": "personality",
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -240,7 +254,8 @@
     "millie-bobby-brown": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
     "sadie-sink": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_in_2022.jpg",
     "emily-blunt": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg",
-    "tessa-thompson": "https://commons.wikimedia.org/wiki/File:TessaThompson-byPhilipRomano.jpg"
+    "tessa-thompson": "https://commons.wikimedia.org/wiki/File:TessaThompson-byPhilipRomano.jpg",
+    "jessie-buckley": "https://commons.wikimedia.org/wiki/File:Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_(Cropped_&_Centered).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
