@@ -259,6 +259,20 @@
       "h": 600,
       "source": "https://s7.toryburch.com/is/image/ToryBurch/style/tech-piqu%C3%A9-tennis-skirt-front.TB_143446_359_SLFRO.pdp-1200x1200.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/toteme/+-net-sustain-curved-ribbed-stretch-organic-cotton-jersey-tank/17957409490182036": {
+      "image": "products/toteme-curved-ribbed-stretch-organic-cotton-jersey-tank-732795.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.net-a-porter.com/variants/images/17957409490182036/in/w2000_q60.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.dior.com/en_us/fashion/products/841M55A3332_X1700": {
+      "image": "products/dior-trench-coat-336b32.jpg",
+      "w": 555,
+      "h": 600,
+      "source": "https://assets.christiandior.com/is/image/diorprod/841M55A3332X1700_E01-2?$default_GH$&crop=600,164,723,1673&wid=1850&hei=2000&scale=0.875&extend=0,0,0,250",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -638,6 +652,60 @@
       "reason": "page HTTP 403",
       "label": "Bulgari Serpenti Viper 18K White Gold & 3.04 TCW Diamond Bracelet",
       "file": "data/appearances/zendaya.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.coach.com/products/empire-carryall-bag-34/CCM57-B4%2FBK.html": {
+      "reason": "no product photo named on the page",
+      "label": "Coach Empire Carryall Bag 34",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://fashion.rabanne.com/en-us/products/1969-nano-silver-bag-20pss0127met001-p040": {
+      "reason": "page HTTP 429",
+      "label": "Rabanne Nano 1969 Bag",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.farfetch.com/shopping/women/rabanne-iconic-silver-nano-1969-bag-item-16706182.aspx": {
+      "reason": "no product photo named on the page",
+      "label": "Rabanne Nano 1969 Bag",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://fashionclinic.com/products/gabriela-hearst-aurora-multi-niki-patchwork-maxi-dress-2254548e009amu": {
+      "reason": "page HTTP 429",
+      "label": "Gabriela Hearst Niki Patchwork Embroidered Maxi Dress",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://overthemoon.com/products/squash-blossom-bead-choker": {
+      "reason": "page HTTP 429",
+      "label": "Marlo Laz Squash Blossom Bead Choker",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://gabrielahearst.com/products/coleridge-vest-bordeaux-wool-silk": {
+      "reason": "page HTTP 429",
+      "label": "Gabriela Hearst Coleridge Vest",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://us.paristexasbrand.com/products/pointed-knee-high-boots-in-rouge-noir-soft-croco-embossed-leatherpx548xcocorougenoir": {
+      "reason": "page HTTP 429",
+      "label": "Paris Texas Stiletto Boot 85",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.nordstrom.com/s/sacai-pleated-cargo-midi-skirt/7870082": {
+      "reason": "no product photo named on the page",
+      "label": "Sacai Pleated Cargo Midi Skirt",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.coggles.com/p/footwear/isabel-marant-lispa-suede-heeled-knee-boots/13755487": {
+      "reason": "page redirected to https://www.flannels.com/ (product may be gone)",
+      "label": "Isabel Marant Lispa suede knee boots",
+      "file": "data/titles/the-idea-of-you.json",
       "tried": "2026-12-12"
     }
   }

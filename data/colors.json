@@ -151,7 +151,8 @@
     "oak": "#7b4b2a",
     "bitter sweet": "#4a2a1f",
     "desert": "#b38b5d",
-    "bianco": "#fbfaf7"
+    "bianco": "#fbfaf7",
+    "rouge noir": "#4a1420"
   },
   "patterns": {
     "stripe": "stripe",
@@ -281,7 +282,8 @@
         "wine",
         "maroon",
         "merlot",
-        "bordeaux"
+        "bordeaux",
+        "rouge noir"
       ]
     },
     "pink": {

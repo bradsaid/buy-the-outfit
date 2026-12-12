@@ -1,0 +1,93 @@
+{
+  "slug": "the-idea-of-you",
+  "title": "The Idea of You",
+  "type": "film",
+  "years": "2024",
+  "network": "Amazon MGM Studios",
+  "costume_designers": [
+    "Jacqueline Demeterio"
+  ],
+  "costume_source": "https://www.wmagazine.com/culture/idea-of-you-fashion-inspiration-anne-hathaway-nicholas-galitzine",
+  "looks": [
+    {
+      "celeb": "anne-hathaway",
+      "character": "Solène Marchand",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Visiting Hayes at his New York hotel for the first time",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Dior",
+          "name": "Trench Coat",
+          "color": "Beige",
+          "price": null,
+          "product_url": "https://www.dior.com/en_us/fashion/products/841M55A3332_X1700",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.yahoo.com/entertainment/idea-costume-designer-nicholas-galitzine-154403714.html",
+          "source_note": "Costume designer Jacqueline Demeterio to Variety (Anna Tingley), May 2024: 'that Dior trench is so chic'; Variety links this Dior trench as the one Solène wears"
+        },
+        {
+          "category": "set",
+          "brand": "Fendi",
+          "name": "Sheer two-piece top and skirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.aol.com/idea-nails-cool-mom-style-181400234.html",
+          "source_note": "Costume designer Jacqueline Demeterio to ELLE (Ilana Kaplan), May 2024: 'That two-piece was Fendi'; Jezebel (May 2024) quotes her calling it vintage Fendi"
+        },
+        {
+          "category": "shoes",
+          "brand": "Alaïa",
+          "name": "Strappy stilettos",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.aol.com/anne-hathaway-own-ala-heels-152800273.html",
+          "source_note": "Costume designer Jacqueline Demeterio to Harper's Bazaar, May 2024: the Alaïa heels are Hathaway's own"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Solène Marchand",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "At the gallery near the end of the film",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Acne Studios",
+          "name": "Pleated halter dress",
+          "color": "Lilac",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.yahoo.com/entertainment/idea-costume-designer-nicholas-galitzine-154403714.html",
+          "source_note": "Costume designer Jacqueline Demeterio to Variety (Anna Tingley), May 2024: 'This purple dress is by Acne', worn to the gallery at the end of the film; W Magazine (May 2024) describes a pleated lilac halter dress with bows at the shoulders"
+        },
+        {
+          "category": "boots",
+          "brand": "Isabel Marant",
+          "name": "Lispa suede knee boots",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.yahoo.com/entertainment/idea-costume-designer-nicholas-galitzine-154403714.html",
+          "source_note": "Costume designer Jacqueline Demeterio to Variety, May 2024: 'Her suede boots are Isabel Marant', in tan early in the film and in black here; Variety links the black Lispa"
+        }
+      ]
+    }
+  ]
+}

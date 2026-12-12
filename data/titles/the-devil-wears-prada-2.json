@@ -1,0 +1,267 @@
+{
+  "slug": "the-devil-wears-prada-2",
+  "title": "The Devil Wears Prada 2",
+  "type": "film",
+  "years": "2026",
+  "network": "20th Century Studios",
+  "costume_designers": [
+    "Molly Rogers"
+  ],
+  "costume_source": "https://www.motionpictures.org/2026/05/from-cerulean-to-crimson-costume-designer-molly-rogers-redefines-power-dressing-in-the-devil-wears-prada-2/",
+  "looks": [
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "All-black look with a long black coat on a Manhattan street",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Coach",
+          "name": "Empire Carryall Bag 34",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.coach.com/products/empire-carryall-bag-34/CCM57-B4%2FBK.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.grazia.my/fashion/the-devil-wears-prada-2-is-finally-here-heres-all-the-exact-outfits/",
+          "source_note": "Grazia (Hitanshi Kamdar), May 2026: Coach Empire Carryall 34 with the black Khaite maxi; Marie Claire (Aug 2025) and Harper's Bazaar (Aug 2025) also name Coach's glazed-leather Empire Carryall"
+        },
+        {
+          "category": "dress",
+          "brand": "Khaite",
+          "name": "Wes dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), set-photo guide updated Oct 2025: Khaite's Wes dress under a longline black top coat; Harper's Bazaar (Aug 2025) describes it as a black pin-tucked Khaite dress"
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Pumps with clear slingback straps",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/lifestyle/anne-hathaway-sleek-black-look-172200668.html",
+          "source_note": "Harper's Bazaar (Joel Calfee) via AOL, Aug 2025: inky Aquazzura pumps with clear slingback straps"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Evening out in downtown Manhattan in a sparkling Rabanne dress",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Rabanne",
+          "name": "Sparkling pleated dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: sparkling pleated dress from Rabanne's resort 2026 collection, filmed Aug 5, 2025"
+        },
+        {
+          "category": "bag",
+          "brand": "Rabanne",
+          "name": "Nano 1969 Bag",
+          "color": "Silver",
+          "price": null,
+          "product_url": "https://fashion.rabanne.com/en-us/products/1969-nano-silver-bag-20pss0127met001-p040",
+          "alt_urls": [
+            "https://www.farfetch.com/shopping/women/rabanne-iconic-silver-nano-1969-bag-item-16706182.aspx"
+          ],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: paired with the label's Nano 1969 bag; W links the silver Nano 1969"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Catching the Jitney to the Hamptons with a Runway garment bag",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Gabriela Hearst",
+          "name": "Niki Patchwork Embroidered Maxi Dress",
+          "color": "Aurora Multi",
+          "price": null,
+          "product_url": "https://fashionclinic.com/products/gabriela-hearst-aurora-multi-niki-patchwork-maxi-dress-2254548e009amu",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Gabriela Hearst dress in a colorful patchwork pattern; W and Hello! (Nov 2025) both link the Niki Patchwork Embroidered Maxi Dress in Aurora Multi Linen"
+        },
+        {
+          "category": "bag",
+          "brand": "Fendi",
+          "name": "Basket Forty8",
+          "color": "Blue",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: a plastic mesh tote bag from Fendi, linked to the blue Basket Forty8"
+        },
+        {
+          "category": "necklace",
+          "brand": "Jemma Wynne",
+          "name": "Forme Emerald-Cut Diamond Toggle Pendant Necklace",
+          "color": "Yellow gold",
+          "price": "$14,910 (Jul 2025)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://nationaljeweler.com/articles/14129-piece-of-the-week-jemma-wynne-s-forme-necklace",
+          "source_note": "Jemma Wynne co-founders Jenny Klatt and Stephanie Wynne Lalin to National Jeweler, Jul 2025: Hathaway wears the Forme diamond toggle necklace in The Devil Wears Prada 2; W Magazine places it in this look"
+        },
+        {
+          "category": "necklace",
+          "brand": "Marlo Laz",
+          "name": "Squash Blossom Bead Choker",
+          "color": "Yellow gold",
+          "price": null,
+          "product_url": "https://overthemoon.com/products/squash-blossom-bead-choker",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.grazia.my/fashion/the-devil-wears-prada-2-is-finally-here-heres-all-the-exact-outfits/",
+          "source_note": "Grazia (Hitanshi Kamdar), May 2026, links the Marlo Laz Squash Blossom Bead Choker; W Magazine (Oct 2025) names a beaded choker by Marlo Laz in this look"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Burgundy Gabriela Hearst vest over a pinstriped midi dress with croc-embossed knee boots",
+      "items": [
+        {
+          "category": "vest",
+          "brand": "Gabriela Hearst",
+          "name": "Coleridge Vest",
+          "color": "Bordeaux",
+          "price": null,
+          "product_url": "https://gabrielahearst.com/products/coleridge-vest-bordeaux-wool-silk",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Gabriela Hearst's burgundy vest, linked to the Coleridge vest; Grazia (May 2026) also names the Coleridge vest"
+        },
+        {
+          "category": "boots",
+          "brand": "Paris Texas",
+          "name": "Stiletto Boot 85",
+          "color": "Rouge Noir croco-embossed",
+          "price": null,
+          "product_url": "https://us.paristexasbrand.com/products/pointed-knee-high-boots-in-rouge-noir-soft-croco-embossed-leatherpx548xcocorougenoir",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Paris Texas boots, linked to the Stiletto Boot 85 in rouge noir croco-embossed leather"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Full Sacai look with a pleated cargo skirt and a crisp white shirt",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": "Sacai",
+          "name": "Pleated Cargo Midi Skirt",
+          "color": "Khaki",
+          "price": null,
+          "product_url": "https://www.nordstrom.com/s/sacai-pleated-cargo-midi-skirt/7870082",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Sachs's skirt is from Sacai, linked to the Sacai Pleated Cargo Midi Skirt; Tom & Lorenzo (Aug 2025) describes it as khaki"
+        },
+        {
+          "category": "shirt",
+          "brand": "Sacai",
+          "name": "White shirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/shopping/the-devil-wears-prada-2-outfits",
+          "source_note": "Who What Wear (Marina Avraam), May 2026: a full Sacai look, the pleated skirt balanced by a crisp white shirt"
+        },
+        {
+          "category": "shoes",
+          "brand": "Gabriela Hearst",
+          "name": "Andres Braided Pump",
+          "color": "Navy Multi",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: braided Gabriela Hearst heels, linked to the Andres Braided Pump in Navy Multi Leather"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Andy's first look: denim maxi skirt, white tank and open black vest, with a newspaper in hand",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Toteme",
+          "name": "Curved ribbed stretch organic cotton-jersey tank",
+          "color": "White",
+          "price": null,
+          "product_url": "https://www.net-a-porter.com/en-us/shop/product/toteme/+-net-sustain-curved-ribbed-stretch-organic-cotton-jersey-tank/17957409490182036",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
+          "source_note": "Hello! (Leanne Bayley), Nov 2025: Andy's chunky sandals teamed with a Toteme ribbed tank, linked to this Net-a-Porter piece"
+        },
+        {
+          "category": "skirt",
+          "brand": "Agolde",
+          "name": "Della Denim Maxi Skirt",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: a longline denim skirt from Agolde, linked to the Della Denim Maxi Skirt"
+        }
+      ]
+    }
+  ]
+}
