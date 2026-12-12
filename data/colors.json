@@ -149,7 +149,9 @@
     "bordeaux": "#5f1a26",
     "ebony": "#3a2b24",
     "oak": "#7b4b2a",
-    "bitter sweet": "#4a2a1f"
+    "bitter sweet": "#4a2a1f",
+    "desert": "#b38b5d",
+    "bianco": "#fbfaf7"
   },
   "patterns": {
     "stripe": "stripe",
@@ -211,7 +213,8 @@
         "optic white",
         "off-white",
         "off white",
-        "clear"
+        "clear",
+        "bianco"
       ]
     },
     "cream": {
@@ -252,7 +255,8 @@
         "cheetah",
         "ebony",
         "oak",
-        "bitter sweet"
+        "bitter sweet",
+        "desert"
       ]
     },
     "red": {

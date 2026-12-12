@@ -175,6 +175,55 @@
       "h": 600,
       "source": "https://s7d2.scene7.com/is/image/aeo/0441_2469_100_of",
       "fetched": "2026-12-12"
+    },
+    "https://www.aniyerecords.com/en/blazer-lizy": {
+      "image": "products/aniye-records-blazer-lizy-9987b7.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://www.aniyerecords.com/media/cache/sylius_shop_product_large_thumbnail/fb/39/dd662ef3680cbb88bbae352a0f4d.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.aniyerecords.com/en/lizy-pants": {
+      "image": "products/aniye-records-lizy-pants-34d928.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://www.aniyerecords.com/media/cache/sylius_shop_product_large_thumbnail/51/4e/21c65f338f1e38f88d63c10bcb94.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.tiffany.com/jewelry/earrings/tiffany-hardwear-18k-white-gold-round-brilliant-diamonds-earrings-70353148.html": {
+      "image": "products/tiffany-and-co-tiffany-hardwear-large-link-earrings-6e3d6a.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://media.tiffany.com/is/image/tco/70353148_ER_MAIN1X1",
+      "fetched": "2026-12-12"
+    },
+    "https://www.cartier.com/en-us/jewelry/rings/clash-de-cartier/clash-de-cartier-ring-medium-model-CRB4233000.html": {
+      "image": "products/cartier-clash-de-cartier-ring-medium-model-1f3e94.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwd3ff83eb/images/large/d712da927cf65ab1b1929893f75907c5.png?sw=750&sh=750&sm=fit&sfrm=png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.cartier.com/en-us/jewelry/earrings/clash-de-cartier/clash-de-cartier-hoop-earrings-small-model--CRB8301534.html": {
+      "image": "products/cartier-clash-de-cartier-hoop-earrings-small-model-a7b08d.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw04fed0ce/images/large/7a2a63577706518ab95384b502d867d8.png?sw=750&sh=750&sm=fit&sfrm=png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.cartier.com/en-us/jewelry/bracelets/clash-de-cartier/clash-de-cartier-bracelet-medium-model-B6065717.html": {
+      "image": "products/cartier-clash-de-cartier-bracelet-medium-model-c9d9d2.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwec619d9c/images/large/6a24231eca9253e881f77087839b9715.png?sw=750&sh=750&sm=fit&sfrm=png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/christian-louboutin/shoes/high-heel/kate-100-leather-pumps/43769801095500757": {
+      "image": "products/christian-louboutin-kate-100-leather-pumps-8ec30a.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.net-a-porter.com/variants/images/43769801095500757/in/w2000_q60.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -530,6 +579,24 @@
       "reason": "page HTTP 429",
       "label": "Aliétte Zee Dress",
       "file": "data/titles/malcolm-and-marie.json",
+      "tried": "2026-12-12"
+    },
+    "https://us.christianlouboutin.com/us_en/miss-z-bianco-lin-bianco-1250916w302.html": {
+      "reason": "page HTTP 403",
+      "label": "Christian Louboutin Miss Z 120mm Patent Leather Pumps",
+      "file": "data/appearances/zendaya.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.luisaviaroma.com/en-gb/p/khaite/women/82I-40H016": {
+      "reason": "page HTTP 403",
+      "label": "Khaite Miles Loafer 35",
+      "file": "data/appearances/zendaya.json",
+      "tried": "2026-12-12"
+    },
+    "https://marissacollections.com/products/stefere-diamond-sapphire-long-line-earrings": {
+      "reason": "page HTTP 429",
+      "label": "Stéfère Diamond Sapphire Long Line Earrings",
+      "file": "data/appearances/zendaya.json",
       "tried": "2026-12-12"
     }
   }

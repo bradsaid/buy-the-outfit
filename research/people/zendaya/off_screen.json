@@ -1,0 +1,381 @@
+{
+  "appearances": [
+    {
+      "celeb": "zendaya",
+      "date": "2026-12-06",
+      "event": "Dune: Part Three Berlin press day",
+      "place": "Berlin",
+      "kind": "press tour",
+      "summary": "Aniye Records snakeskin leather suit in Desert, an oversized blazer worn without a shirt and flared pants, with pointy Le Silla stilettos",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Aniye Records",
+          "name": "Blazer Lizy",
+          "color": "Desert",
+          "price": "$572 (Dec 2026)",
+          "product_url": "https://www.aniyerecords.com/en/blazer-lizy",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-press-tour-snakeskin-suit-aniye-records/",
+          "source_note": "Marie Claire, identified with a link to this product (styled by Law Roach), Dec 2026; W Magazine also credits Aniye Records, Dec 2026"
+        },
+        {
+          "category": "pants",
+          "brand": "Aniye Records",
+          "name": "Lizy Pants",
+          "color": "Desert",
+          "price": "$451 (Dec 2026)",
+          "product_url": "https://www.aniyerecords.com/en/lizy-pants",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-press-tour-snakeskin-suit-aniye-records/",
+          "source_note": "Marie Claire, identified with a link to this product, Dec 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Le Silla",
+          "name": "Pointed stilettos",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-press-tour-snakeskin-suit-aniye-records/",
+          "source_note": "Marie Claire, identified, Dec 2026; W Magazine also names Le Silla pumps, Dec 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "date": "2026-07",
+      "event": "Spider-Man: Brand New Day Shanghai press day, second look",
+      "place": "Shanghai",
+      "kind": "press tour",
+      "summary": "Red collared shirt, black trousers and beige leather tie from Coach's Fall 2026 collection, with white Christian Louboutin Miss Z pumps",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": "Coach",
+          "name": "Red collared shirt",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
+          "source_note": "The Zoe Report, identified as Coach Fall 2026 (styled by Law Roach), Jul 2026; Tatler Asia also credits a Coach red button-down, Aug 2026"
+        },
+        {
+          "category": "pants",
+          "brand": "Coach",
+          "name": "Black trousers",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
+          "source_note": "The Zoe Report, identified as Coach Fall 2026, Jul 2026"
+        },
+        {
+          "category": "tie",
+          "brand": "Coach",
+          "name": "Leather tie",
+          "color": "Beige",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
+          "source_note": "The Zoe Report, identified as part of the Coach Fall 2026 runway look, Jul 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Miss Z 120mm Patent Leather Pumps",
+          "color": "Bianco",
+          "price": null,
+          "product_url": "https://us.christianlouboutin.com/us_en/miss-z-bianco-lin-bianco-1250916w302.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
+          "source_note": "The Zoe Report, identified as white Miss Z pumps with a link to the Miss Z 120mm patent pump in Bianco, Jul 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "date": "2026-07",
+      "event": "Spider-Man: Brand New Day Shanghai press day, first look",
+      "place": "Shanghai",
+      "kind": "press tour",
+      "summary": "Black Conner Ives suit with a structured blazer and collared silk trim, worn with Khaite Miles loafers",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Conner Ives",
+          "name": "Suit with collared silk trim",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
+          "source_note": "The Zoe Report, identified from Law Roach's Instagram Story, Jul 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Khaite",
+          "name": "Miles Loafer 35",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.luisaviaroma.com/en-gb/p/khaite/women/82I-40H016",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
+          "source_note": "The Zoe Report, identified with a link to Khaite's Miles Loafer 35 in black leather, Jul 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "date": "2026-06-17",
+      "event": "Spider-Man: Brand New Day fan event, Amsterdam",
+      "place": "Amsterdam",
+      "kind": "event",
+      "summary": "Black Louis Vuitton Cruise 2027 tailcoat over a cropped red skirt, with white Christian Louboutin So Kate pumps and Tiffany HardWear diamond earrings",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Louis Vuitton",
+          "name": "Tailcoat",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-spider-man-brand-new-day-amsterdam-louis-vuitton-cruise-2027/",
+          "source_note": "Marie Claire, identified as Look 3 from the Louis Vuitton Cruise 2027 show (styled by Law Roach), Jun 2026; The Zoe Report also credits Louis Vuitton"
+        },
+        {
+          "category": "skirt",
+          "brand": "Louis Vuitton",
+          "name": "Red miniskirt",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-spider-man-brand-new-day-amsterdam-louis-vuitton-cruise-2027/",
+          "source_note": "Marie Claire, identified as a Cruise 2027 skirt cropped and altered for her, Jun 2026; The Zoe Report calls it a customized red leather miniskirt"
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "So Kate pumps",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-spider-man-brand-new-day-amsterdam-louis-vuitton-cruise-2027/",
+          "source_note": "Marie Claire, identified, Jun 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "Tiffany & Co.",
+          "name": "Tiffany HardWear Large Link Earrings",
+          "color": "White gold with pavé diamonds",
+          "price": null,
+          "product_url": "https://www.tiffany.com/jewelry/earrings/tiffany-hardwear-18k-white-gold-round-brilliant-diamonds-earrings-70353148.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-spider-man-brand-new-day-amsterdam-louis-vuitton-cruise-2027/",
+          "source_note": "Marie Claire, identified with a link to Tiffany product 70353148 (Large Link Earrings in White Gold with Pavé Diamonds), Jun 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "date": "2026-06-15",
+      "event": "Spider-Man: Brand New Day Madrid premiere",
+      "place": "Madrid",
+      "kind": "premiere",
+      "summary": "Strapless black Christian Cowan Fall 2026 dress with a corseted bodice and swinging fringe, black So Kate pumps and Stéfère sapphire and diamond earrings",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Christian Cowan",
+          "name": "Strapless corseted dress with fringe",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/zendaya-tom-holland-spider-man-little-black-dress",
+          "source_note": "W Magazine, identified as Christian Cowan Fall 2026 (styled by Law Roach), Jun 2026; Marie Claire and The Zoe Report also credit Christian Cowan"
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "So Kate pumps",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/zendaya-tom-holland-spider-man-little-black-dress",
+          "source_note": "W Magazine, identified as black leather So Kate pumps, Jun 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "Stéfère",
+          "name": "Diamond Sapphire Long Line Earrings",
+          "color": "Blue sapphire and white diamond",
+          "price": "$19,510 (Jun 2026)",
+          "product_url": "https://marissacollections.com/products/stefere-diamond-sapphire-long-line-earrings",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/fringe-trend-zendaya-spider-man-brand-new-day-premiere-madrid/",
+          "source_note": "Marie Claire, identified with a link to this product, Jun 2026; W Magazine and The Zoe Report also credit Stéfère"
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "date": "2026-03-10",
+      "event": "Louis Vuitton Fall/Winter 2026 show, Paris Fashion Week",
+      "place": "Paris (Cour Carrée du Louvre)",
+      "kind": "fashion show",
+      "summary": "White Louis Vuitton button-down and high-low bubble-hem skirt with a black belt, worn with Clash de Cartier jewelry",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Louis Vuitton",
+          "name": "Pointed-collar button-down and bubble-hem skirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
+          "source_note": "Marie Claire, identified as a Louis Vuitton Spring 2026 two-piece (styled by Law Roach), Mar 2026"
+        },
+        {
+          "category": "ring",
+          "brand": "Cartier",
+          "name": "Clash de Cartier Ring, Medium Model",
+          "color": "White gold",
+          "price": "$4,200 (Mar 2026)",
+          "product_url": "https://www.cartier.com/en-us/jewelry/rings/clash-de-cartier/clash-de-cartier-ring-medium-model-CRB4233000.html",
+          "alt_urls": [
+            "https://www.cartier.com/en-lu/clash-de-cartier-ring-medium-model_cod25372685655710152.html",
+            "https://www.selfridges.com/GB/en/product/cartier-clash-de-cartier-medium-18ct-white-gold-ring_R02074511"
+          ],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
+          "source_note": "Marie Claire, identified with a link to reference CRB4233000, Mar 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "Cartier",
+          "name": "Clash de Cartier Hoop Earrings, Small Model",
+          "color": "White gold",
+          "price": "$5,550 (Mar 2026)",
+          "product_url": "https://www.cartier.com/en-us/jewelry/earrings/clash-de-cartier/clash-de-cartier-hoop-earrings-small-model--CRB8301534.html",
+          "alt_urls": [
+            "https://www.harrods.com/en-gb/p/cartier-small-white-gold-clash-de-cartier-hoop-earrings-000000000007962723"
+          ],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
+          "source_note": "Marie Claire, identified with a link to reference CRB8301534, Mar 2026; theFashionSpot also names silver Clash de Cartier hoops, Mar 2026"
+        },
+        {
+          "category": "bracelet",
+          "brand": "Cartier",
+          "name": "Clash de Cartier Bracelet, Medium Model",
+          "color": "White gold",
+          "price": "$12,300 (Mar 2026)",
+          "product_url": "https://www.cartier.com/en-us/jewelry/bracelets/clash-de-cartier/clash-de-cartier-bracelet-medium-model-B6065717.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
+          "source_note": "Marie Claire, identified with a link to reference B6065717, Mar 2026; theFashionSpot also names a matching Clash bracelet, Mar 2026"
+        },
+        {
+          "category": "bracelet",
+          "brand": "Cartier",
+          "name": "Love Unlimited Bracelet",
+          "color": "Yellow gold",
+          "price": "$9,400 (Mar 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
+          "source_note": "Marie Claire, identified, Mar 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "zendaya",
+      "date": "2024-04-23",
+      "event": "Challengers press day, New York",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Forest-green Tory Sport chevron polo and side-stripe tennis skirt, with white Christian Louboutin Kate 100 pumps and a Bulgari Serpenti Viper bracelet",
+      "items": [
+        {
+          "category": "polo",
+          "brand": "Tory Sport",
+          "name": "Tech Piqué Chevron Polo",
+          "color": "Forest green",
+          "price": "$138 (Apr 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/zendaya-tory-burch-tennis-set",
+          "source_note": "Who What Wear, identified with a link to this product (styled by Law Roach), Apr 2024; W Magazine also credits the Tory Burch set, Apr 2024"
+        },
+        {
+          "category": "skirt",
+          "brand": "Tory Sport",
+          "name": "Side-Stripe Tennis Skirt",
+          "color": "Forest green",
+          "price": "$148 (Apr 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/zendaya-tory-burch-tennis-set",
+          "source_note": "Who What Wear, identified with a link to this product, Apr 2024; W Magazine also links it, Apr 2024"
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Kate 100 Leather Pumps",
+          "color": "White",
+          "price": "$795 (Apr 2024)",
+          "product_url": "https://www.net-a-porter.com/en-us/shop/product/christian-louboutin/shoes/high-heel/kate-100-leather-pumps/43769801095500757",
+          "alt_urls": [
+            "https://us.christianlouboutin.com/us_en/kate-bianco-3190048w222.html"
+          ],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/zendaya-tory-burch-tennis-set",
+          "source_note": "Who What Wear, identified with a link to this product, Apr 2024"
+        },
+        {
+          "category": "bracelet",
+          "brand": "Bulgari",
+          "name": "Serpenti Viper 18K White Gold & 3.04 TCW Diamond Bracelet",
+          "color": "White gold",
+          "price": "$39,400 (Apr 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/zendaya-tory-burch-tennis-set",
+          "source_note": "Who What Wear, identified with a link to this product, Apr 2024"
+        }
+      ]
+    }
+  ]
+}
