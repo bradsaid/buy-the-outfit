@@ -105,7 +105,7 @@ for (const file of process.argv.slice(2)) {
     if (ig && !/^https:\/\/www\.instagram\.com\/(p|reel)\/[A-Za-z0-9_-]+\/?$/.test(ig)) add('ERROR', w, `not an Instagram post URL (https://www.instagram.com/p/CODE/): ${ig}`);
     if (ph && !/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(ph)) add('ERROR', w, `not a Wikimedia Commons file page: ${ph}`);
     if (!p.account) add('WARN', w, 'no account or photographer named');
-    if (p.account && /(fan|fashion_?id|outfits?of|style(file|watch)|closet|wardrobe|paparazzi|getty|backgrid|splash|shutterstock)/i.test(p.account)) add('WARN', w, `account looks like a fan, outfit-ID or agency account: ${p.account}`);
+    if (p.account && /(fan|fashion_?id|outfits?of|style(file|watch)|closet|wardrobe|paparazzi|getty|backgrid|splash|shutterstock|justjared|dailymail|tmz|pagesix|hollywoodlife|perezhilton|celebrityaccess)/i.test(p.account)) add('WARN', w, `account looks like a fan, outfit-ID or agency account: ${p.account}`);
   }
 }
 
