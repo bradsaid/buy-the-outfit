@@ -1,0 +1,447 @@
+{
+  "celebs": [
+    {
+      "slug": "jennifer-aniston",
+      "name": "Jennifer Aniston",
+      "department": "women",
+      "bio": "Jennifer Aniston became one of television's biggest stars as Rachel Green on NBC's Friends (1994–2004), a role that won her the Primetime Emmy Award for Outstanding Lead Actress in a Comedy Series and a Golden Globe. On film she has led hit comedies including Office Space, Bruce Almighty, The Break-Up, Marley & Me, Horrible Bosses, We're the Millers and Netflix's Murder Mystery, alongside dramatic turns in The Good Girl and Cake, the latter bringing Golden Globe and SAG Award nominations. Since 2019 she has starred in and executive produced Apple TV+'s The Morning Show as anchor Alex Levy, winning a Screen Actors Guild Award for its first season.",
+      "bio_source": "https://en.wikipedia.org/wiki/Jennifer_Aniston",
+      "credits": [
+        {
+          "title": "The Morning Show",
+          "year": "2019–",
+          "type": "series",
+          "role": "Alex Levy",
+          "network": "Apple TV+"
+        },
+        {
+          "title": "Murder Mystery 2",
+          "year": "2023",
+          "type": "film",
+          "role": "Audrey Spitz",
+          "network": "Netflix"
+        },
+        {
+          "title": "Murder Mystery",
+          "year": "2019",
+          "type": "film",
+          "role": "Audrey Spitz",
+          "network": "Netflix"
+        },
+        {
+          "title": "Dumplin'",
+          "year": "2018",
+          "type": "film",
+          "role": "Rosie Dickson",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Yellow Birds",
+          "year": "2017",
+          "type": "film",
+          "role": "Maureen Murphy",
+          "network": "Saban Films"
+        },
+        {
+          "title": "Office Christmas Party",
+          "year": "2016",
+          "type": "film",
+          "role": "Carol Vanstone",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Mother's Day",
+          "year": "2016",
+          "type": "film",
+          "role": "Sandy Newhouse",
+          "network": "Open Road Films"
+        },
+        {
+          "title": "Cake",
+          "year": "2014",
+          "type": "film",
+          "role": "Claire Bennett",
+          "network": "Cinelou Releasing"
+        },
+        {
+          "title": "Horrible Bosses 2",
+          "year": "2014",
+          "type": "film",
+          "role": "Dr. Julia Harris",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Life of Crime",
+          "year": "2013",
+          "type": "film",
+          "role": "Margaret \"Mickey\" Dawson",
+          "network": "Lionsgate and Roadside Attractions"
+        },
+        {
+          "title": "We're the Millers",
+          "year": "2013",
+          "type": "film",
+          "role": "Rose O'Reilly",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Wanderlust",
+          "year": "2012",
+          "type": "film",
+          "role": "Linda Gergenblatt",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Horrible Bosses",
+          "year": "2011",
+          "type": "film",
+          "role": "Dr. Julia Harris",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Just Go with It",
+          "year": "2011",
+          "type": "film",
+          "role": "Katherine Murphy",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "The Switch",
+          "year": "2010",
+          "type": "film",
+          "role": "Kassie Larson",
+          "network": "Miramax Films"
+        },
+        {
+          "title": "The Bounty Hunter",
+          "year": "2010",
+          "type": "film",
+          "role": "Nicole Hurley",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "He's Just Not That Into You",
+          "year": "2009",
+          "type": "film",
+          "role": "Beth Murphy",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Marley & Me",
+          "year": "2008",
+          "type": "film",
+          "role": "Jenny Grogan",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "The Break-Up",
+          "year": "2006",
+          "type": "film",
+          "role": "Brooke Meyers",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Friends with Money",
+          "year": "2006",
+          "type": "film",
+          "role": "Olivia",
+          "network": "Sony Pictures Classics"
+        },
+        {
+          "title": "Along Came Polly",
+          "year": "2004",
+          "type": "film",
+          "role": "Polly Prince",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Friends",
+          "year": "1994–2004",
+          "type": "series",
+          "role": "Rachel Green",
+          "network": "NBC"
+        },
+        {
+          "title": "Bruce Almighty",
+          "year": "2003",
+          "type": "film",
+          "role": "Grace Connelly",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Good Girl",
+          "year": "2002",
+          "type": "film",
+          "role": "Justine Last",
+          "network": "Fox Searchlight Pictures"
+        },
+        {
+          "title": "Office Space",
+          "year": "1999",
+          "type": "film",
+          "role": "Joanna",
+          "network": "20th Century Fox"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/List_of_Jennifer_Aniston_performances",
+      "stylists": [
+        {
+          "name": "Ryan Hastings",
+          "source": "https://sg.news.yahoo.com/jennifer-aniston-trades-her-signature-010833585.html"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "The Morning Show",
+      "slug": "the-morning-show",
+      "type": "series",
+      "years": "2019–",
+      "network": "Apple TV+",
+      "costume_designers": [
+        "Debra McGuire",
+        "Sophie de Rakoff"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon",
+      "coverage": "medium",
+      "articles": [
+        "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon",
+        "https://uk.style.yahoo.com/jennifer-aniston-became-tvs-ultimate-122100199.html",
+        "https://www.bustle.com/style/debra-mcguire-friends-jennifer-aniston-yellow-dress",
+        "https://www.marieclaire.com/celebrity/jennifer-aniston-valentino-gown-replica/",
+        "https://en.worldtempus.com/article/watches/trends-and-style/chopard-the-watches-of-the-morning-show-30825.html",
+        "https://the-ethos.co/the-morning-show-costume-designers-the-realreal/"
+      ]
+    },
+    {
+      "title": "Murder Mystery 2",
+      "slug": "murder-mystery-2",
+      "type": "film",
+      "years": "2023",
+      "network": "Netflix",
+      "costume_designers": [
+        "Debra McGuire"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/articles/adam-sandler-suit-sherwani-murder-mystery-2",
+      "coverage": "low",
+      "articles": [
+        "https://www.netflix.com/tudum/articles/adam-sandler-suit-sherwani-murder-mystery-2"
+      ]
+    },
+    {
+      "title": "Murder Mystery",
+      "slug": "murder-mystery",
+      "type": "film",
+      "years": "2019",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Dumplin'",
+      "slug": "dumplin",
+      "type": "film",
+      "years": "2018",
+      "network": "Netflix",
+      "costume_designers": [
+        "Bina Daigeler"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/dumplin/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Yellow Birds",
+      "slug": "the-yellow-birds",
+      "type": "film",
+      "years": "2017",
+      "network": "Saban Films",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Office Christmas Party",
+      "slug": "office-christmas-party",
+      "type": "film",
+      "years": "2016",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Karen Patch"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/office_christmas_party/cast-and-crew",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Mother's Day",
+      "slug": "mothers-day",
+      "type": "film",
+      "years": "2016",
+      "network": "Open Road Films",
+      "costume_designers": [
+        "Marilyn Vance",
+        "Beverley Woods"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/mothers_day_2016/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Friends",
+      "slug": "friends",
+      "type": "series",
+      "years": "1994–2004",
+      "network": "NBC",
+      "costume_designers": [
+        "Debra McGuire"
+      ],
+      "costume_source": "https://www.nylon.com/friends-costume-designer-fashion-secrets",
+      "coverage": "low",
+      "articles": [
+        "https://www.thezoereport.com/culture/jennifer-aniston-favorite-rachel-green-outfit",
+        "https://www.bustle.com/style/debra-mcguire-friends-jennifer-aniston-yellow-dress",
+        "https://www.nylon.com/friends-costume-designer-fashion-secrets"
+      ]
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-06-07",
+      "event": "The Morning Show Emmy FYC red carpet",
+      "place": "Los Angeles (Directors Guild of America theater)",
+      "kind": "event",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/jennifer-aniston-victoria-beckham-midi-dress",
+        "https://www.womanandhome.com/us/fashion/fashion-news/jennifer-aniston-victoria-beckham-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-19",
+      "event": "Variety x Apple TV reception for The Morning Show season 4 finale",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.aol.com/lifestyle/jennifer-anistons-latest-lbd-teeny-195704171.html",
+        "https://www.bustle.com/style/jennifer-aniston-cheugy-high-low-dress-morning-show",
+        "https://www.womanandhome.com/fashion/fashion-news/jennifer-aniston-little-black-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-17",
+      "event": "ELLE Women in Hollywood 2025",
+      "place": "Four Seasons hotel",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/jennifer-aniston-vintage-black-dress-elle-women-in-hollywood",
+        "https://www.aol.com/lifestyle/jennifer-anistons-latest-lbd-teeny-195704171.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-11",
+      "event": "The Morning Show season 4 press week: out in New York in Adidas Sambas",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/jennifer-aniston-adidas-sambas-sneakers/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-10",
+      "event": "The Late Show with Stephen Colbert",
+      "place": "New York (Ed Sullivan Theater)",
+      "kind": "talk show",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-aniston-wore-tom-ford-143446221.html",
+        "https://www.aol.com/articles/jennifer-aniston-perfects-nyc-going-174200306.html",
+        "https://www.aol.com/articles/jennifer-aniston-tiny-halter-minidress-140107453.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-10",
+      "event": "The Morning Show season 4 press tour, day three",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/jennifer-aniston-dune-london-bucket-bag-katie-holmes/",
+        "https://www.hellomagazine.com/shopping/855295/jennifer-aniston-dune-london-bucket-bag/",
+        "https://www.womanandhome.com/fashion/fashion-news/jennifer-aniston-dune-london-handbag/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-09",
+      "event": "The Morning Show season 4 world premiere",
+      "place": "New York (Museum of Modern Art)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jennifer-aniston-reese-witherspoon-the-morning-show-premiere-new-york",
+        "https://www.whowhatwear.com/fashion/celebrity-style/strappy-sandals-black-dress-outfit-jennifer-aniston-rosie-huntington-whiteley"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-15",
+      "event": "76th Primetime Emmy Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jennifer-aniston-2024-emmys-red-carpet-naked-dress-trend/",
+        "https://www.bustle.com/style/jennifer-aniston-2024-emmy-awards-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-06-02",
+      "event": "The Morning Show Emmy FYC event",
+      "place": "Los Angeles (Paramount Studios)",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jennifer-aniston-reformation-dress-red-carpet",
+        "https://www.thezoereport.com/culture/jennifer-aniston-red-floral-reformation-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-24",
+      "event": "30th Screen Actors Guild Awards",
+      "place": "Los Angeles (Shrine Auditorium)",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/celebrity-jennifer-aniston-2024-sag-awards-shimmering-gown-slit/",
+        "https://ca.style.yahoo.com/jennifer-aniston-wears-shimmering-celine-004800958.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-01-14",
+      "event": "29th Critics' Choice Awards",
+      "place": "Santa Monica (Barker Hangar)",
+      "kind": "award show",
+      "articles": [
+        "https://sg.news.yahoo.com/jennifer-aniston-trades-her-signature-010833585.html",
+        "https://www.hellomagazine.com/fashion/celebrity-style/511249/jennifer-aniston-looks-unreal-sensational-feathered-cinching-jumpsuit/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-01-07",
+      "event": "81st Golden Globe Awards",
+      "place": "Beverly Hills (The Beverly Hilton)",
+      "kind": "award show",
+      "articles": [
+        "https://sg.news.yahoo.com/jennifer-aniston-trades-her-signature-010833585.html"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}

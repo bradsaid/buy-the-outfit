@@ -2,5 +2,190 @@
   "slug": "jennifer-aniston",
   "name": "Jennifer Aniston",
   "bio": "Jennifer Aniston rose to international fame as Rachel Green on NBC's Friends (1994–2004), a role that won her the Primetime Emmy Award for Outstanding Lead Actress in a Comedy Series. Her films include Office Space, The Good Girl, Bruce Almighty, Marley & Me, Horrible Bosses, We're the Millers and Netflix's Murder Mystery (2019). In 2019 she returned to television as a producer and star of Apple TV+'s The Morning Show, which earned her a Screen Actors Guild Award, and she co-founded the production company Echo Films.",
-  "bio_source": "https://en.wikipedia.org/wiki/Jennifer_Aniston"
+  "bio_source": "https://en.wikipedia.org/wiki/Jennifer_Aniston",
+  "department": "women",
+  "credits": [
+    {
+      "title": "The Morning Show",
+      "year": "2019–",
+      "type": "series",
+      "role": "Alex Levy",
+      "network": "Apple TV+"
+    },
+    {
+      "title": "Murder Mystery 2",
+      "year": "2023",
+      "type": "film",
+      "role": "Audrey Spitz",
+      "network": "Netflix"
+    },
+    {
+      "title": "Murder Mystery",
+      "year": "2019",
+      "type": "film",
+      "role": "Audrey Spitz",
+      "network": "Netflix"
+    },
+    {
+      "title": "Dumplin'",
+      "year": "2018",
+      "type": "film",
+      "role": "Rosie Dickson",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Yellow Birds",
+      "year": "2017",
+      "type": "film",
+      "role": "Maureen Murphy",
+      "network": "Saban Films"
+    },
+    {
+      "title": "Office Christmas Party",
+      "year": "2016",
+      "type": "film",
+      "role": "Carol Vanstone",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "Mother's Day",
+      "year": "2016",
+      "type": "film",
+      "role": "Sandy Newhouse",
+      "network": "Open Road Films"
+    },
+    {
+      "title": "Cake",
+      "year": "2014",
+      "type": "film",
+      "role": "Claire Bennett",
+      "network": "Cinelou Releasing"
+    },
+    {
+      "title": "Horrible Bosses 2",
+      "year": "2014",
+      "type": "film",
+      "role": "Dr. Julia Harris",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Life of Crime",
+      "year": "2013",
+      "type": "film",
+      "role": "Margaret \"Mickey\" Dawson",
+      "network": "Lionsgate and Roadside Attractions"
+    },
+    {
+      "title": "We're the Millers",
+      "year": "2013",
+      "type": "film",
+      "role": "Rose O'Reilly",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Wanderlust",
+      "year": "2012",
+      "type": "film",
+      "role": "Linda Gergenblatt",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Horrible Bosses",
+      "year": "2011",
+      "type": "film",
+      "role": "Dr. Julia Harris",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Just Go with It",
+      "year": "2011",
+      "type": "film",
+      "role": "Katherine Murphy",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "The Switch",
+      "year": "2010",
+      "type": "film",
+      "role": "Kassie Larson",
+      "network": "Miramax Films"
+    },
+    {
+      "title": "The Bounty Hunter",
+      "year": "2010",
+      "type": "film",
+      "role": "Nicole Hurley",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "He's Just Not That Into You",
+      "year": "2009",
+      "type": "film",
+      "role": "Beth Murphy",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Marley & Me",
+      "year": "2008",
+      "type": "film",
+      "role": "Jenny Grogan",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "The Break-Up",
+      "year": "2006",
+      "type": "film",
+      "role": "Brooke Meyers",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Friends with Money",
+      "year": "2006",
+      "type": "film",
+      "role": "Olivia",
+      "network": "Sony Pictures Classics"
+    },
+    {
+      "title": "Along Came Polly",
+      "year": "2004",
+      "type": "film",
+      "role": "Polly Prince",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Friends",
+      "year": "1994–2004",
+      "type": "series",
+      "role": "Rachel Green",
+      "network": "NBC"
+    },
+    {
+      "title": "Bruce Almighty",
+      "year": "2003",
+      "type": "film",
+      "role": "Grace Connelly",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Good Girl",
+      "year": "2002",
+      "type": "film",
+      "role": "Justine Last",
+      "network": "Fox Searchlight Pictures"
+    },
+    {
+      "title": "Office Space",
+      "year": "1999",
+      "type": "film",
+      "role": "Joanna",
+      "network": "20th Century Fox"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/List_of_Jennifer_Aniston_performances",
+  "stylists": [
+    {
+      "name": "Ryan Hastings",
+      "source": "https://sg.news.yahoo.com/jennifer-aniston-trades-her-signature-010833585.html"
+    }
+  ]
 }
