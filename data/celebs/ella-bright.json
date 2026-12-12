@@ -1,0 +1,46 @@
+{
+  "slug": "ella-bright",
+  "name": "Ella Bright",
+  "bio": "Ella Bright made her West End debut in Harry Potter and the Cursed Child and broke through as Darrell Rivers, the lead of the CBBC adaptation of Enid Blyton's Malory Towers (2020–2025), a role that earned her a BAFTA nomination for Young Performer and two Emmy nominations for Outstanding Lead Performer in the family-programming categories. After playing a young Catherine Middleton in an episode of Netflix's The Crown, she became best known as Hannah Wells, the lead of Prime Video's Off Campus (2026–), adapted from Elle Kennedy's novels. Her film work includes Holmes & Watson (2018), and she has been cast in Sony Pictures' Narcs, due in 2027.",
+  "bio_source": "https://en.wikipedia.org/wiki/Ella_Bright",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Off Campus",
+      "year": "2026–",
+      "type": "series",
+      "role": "Hannah Wells",
+      "network": "Prime Video"
+    },
+    {
+      "title": "The Crown",
+      "year": "2023",
+      "type": "series",
+      "role": "Young Catherine Middleton",
+      "network": "Netflix"
+    },
+    {
+      "title": "Malory Towers",
+      "year": "2020–2025",
+      "type": "series",
+      "role": "Darrell Rivers",
+      "network": "CBBC"
+    },
+    {
+      "title": "Holmes & Watson",
+      "year": "2018",
+      "type": "film",
+      "role": "Bridgette",
+      "network": "Columbia Pictures"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Ella_Bright",
+  "stylists": [
+    {
+      "name": "Aimée Croysdill",
+      "source": "https://www.nylon.com/nylon-nights/ella-bright-off-campus-premiere-getting-ready-grwm"
+    }
+  ],
+  "portrait": false,
+  "portrait_note": "Wikipedia's photo (File:Ella Bright.jpg) is a professional premiere shot uploaded as CC0 by a personal account; likely an agency photo, so not used."
+}

@@ -2,7 +2,7 @@
 // Photos of the people, from sources we're allowed to show:
 //
 //   1. Portraits: the lead photo of each person's Wikipedia article (data/celebs/<slug>.json
-//      bio_source), or the Commons file named in its "portrait" field. Wikipedia only uses free
+//      bio_source), or the Commons file named in its "portrait" field (false for none). Wikipedia only uses free
 //      photos of living people; the license is still checked here.
 //   2. Outfit photos from Wikimedia Commons: a look or appearance whose "photo" field names a
 //      Commons file page (https://commons.wikimedia.org/wiki/File:...).
@@ -141,6 +141,8 @@ async function commons(title, width, label) {
     store.commons[key] = await fetchCommons(title, width);
     delete store.failed[key];
     console.log(`ok    ${label}  ${title}  (${store.commons[key].license}, ${store.commons[key].artist})`);
+    // A professional event photo "released" into the public domain by a personal account is often an agency picture.
+    if (/cc0|public domain/i.test(store.commons[key].license)) console.log('  WARN  public-domain claim on a recent photo: check it is the uploader\'s own work before using it ("portrait": false turns it off)');
     return key;
   } catch (e) {
     store.failed[key] = { reason: e.message, label, tried: today };
@@ -186,6 +188,8 @@ async function checkPost(url, label) {
     return;
   }
   for (const c of want.portraits) {
+    // "portrait": false turns the portrait off, e.g. when the Wikipedia photo's free license looks doubtful.
+    if (c.portrait === false) { if (store.portraits[c.slug]) console.log(`--    portrait ${c.slug}: turned off in the data`); delete store.portraits[c.slug]; continue; }
     let title = c.portrait ? fileTitle(c.portrait) : null;
     // Already have one (and no different file was asked for): don't ask Wikipedia again.
     const have = store.portraits[c.slug];

@@ -1,0 +1,135 @@
+{
+  "celebs": [
+    {
+      "slug": "ella-bright",
+      "name": "Ella Bright",
+      "department": "women",
+      "bio": "Ella Bright made her West End debut in Harry Potter and the Cursed Child and broke through as Darrell Rivers, the lead of the CBBC adaptation of Enid Blyton's Malory Towers (2020–2025), a role that earned her a BAFTA nomination for Young Performer and two Emmy nominations for Outstanding Lead Performer in the family-programming categories. After playing a young Catherine Middleton in an episode of Netflix's The Crown, she became best known as Hannah Wells, the lead of Prime Video's Off Campus (2026–), adapted from Elle Kennedy's novels. Her film work includes Holmes & Watson (2018), and she has been cast in Sony Pictures' Narcs, due in 2027.",
+      "bio_source": "https://en.wikipedia.org/wiki/Ella_Bright",
+      "credits": [
+        {
+          "title": "Off Campus",
+          "year": "2026–",
+          "type": "series",
+          "role": "Hannah Wells",
+          "network": "Prime Video"
+        },
+        {
+          "title": "The Crown",
+          "year": "2023",
+          "type": "series",
+          "role": "Young Catherine Middleton",
+          "network": "Netflix"
+        },
+        {
+          "title": "Malory Towers",
+          "year": "2020–2025",
+          "type": "series",
+          "role": "Darrell Rivers",
+          "network": "CBBC"
+        },
+        {
+          "title": "Holmes & Watson",
+          "year": "2018",
+          "type": "film",
+          "role": "Bridgette",
+          "network": "Columbia Pictures"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Ella_Bright",
+      "stylists": [
+        {
+          "name": "Aimée Croysdill",
+          "source": "https://www.nylon.com/nylon-nights/ella-bright-off-campus-premiere-getting-ready-grwm"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Off Campus",
+      "slug": "off-campus",
+      "type": "series",
+      "years": "2026–",
+      "network": "Prime Video",
+      "costume_designers": ["Charlene Akuamoah"],
+      "costume_source": "https://www.bustle.com/style/off-campus-designer-hannah-wells-style",
+      "coverage": "low",
+      "articles": [
+        "https://elle.in/fashion/off-campus-hannah-allie-bras-costume-designer-charlene-akuamoah-interview-12004964",
+        "https://www.bustle.com/style/off-campus-allie-hannah-style",
+        "https://www.bustle.com/style/off-campus-designer-hannah-wells-style",
+        "https://www.bustle.com/style/off-campus-boy-hot-vs-girl-hot-debate",
+        "https://www.bustle.com/style/off-campus-bra-lingerie-reaction"
+      ]
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-30",
+      "event": "The Fashion Awards 2026",
+      "place": "London (Royal Albert Hall)",
+      "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/938101/fashion-awards-2026-best-dressed-guests/",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/17-most-dazzling-daring-red-183745031.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-27",
+      "event": "2026 MTV Video Music Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "articles": [
+        "https://www.women.com/2271505/2026-mtv-vmas-looks-prove-this-neutral-is-exciting-again/",
+        "https://www.wmagazine.com/fashion/mtv-vmas-2026-red-carpet-fashion-dresses-photos",
+        "https://www.thefashionspot.com/fashion-news/974327-ella-bright-curves-plunging-dress-roberto-cavalli-vmas/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07-06",
+      "event": "Dior Haute Couture Fall/Winter 2026–27 show",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.purseblog.com/dior/the-best-bags-guests-carried-to-diors-fall-2026-couture-show/",
+        "https://graziamagazine.com/es/articles/los-invitados-al-desfile-de-alta-costura-fw26-de-dior/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-21",
+      "event": "New York Knicks game, courtside, during Off Campus promotion",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/ella-bright-off-campus-lemon-yellow-color-trend/",
+        "https://shopping.yahoo.com/style/clothing/articles/off-campus-star-ella-brights-163439821.html",
+        "https://www.fashiontimes.com/lemon-yellow-celebrity-style-color-summer-2026-off-campus-star-ella-bright-says-yes-14356"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-29",
+      "event": "Off Campus premiere",
+      "place": "Los Angeles (Linwood Dunn Theater)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.nylon.com/nylon-nights/ella-bright-off-campus-premiere-getting-ready-grwm"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026",
+      "event": "Coach Spring 2026 look after the Off Campus press junket",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.purseblog.com/coach/ella-bright-coach-tabby-bag/"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
