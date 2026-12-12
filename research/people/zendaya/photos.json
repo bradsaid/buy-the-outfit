@@ -1,0 +1,44 @@
+{
+  "repairs": [
+    {
+      "brand": "Tory Sport",
+      "name": "Tech Piqué Chevron Polo",
+      "alt_urls": [
+        "https://www.toryburch.com/en-us/clothing/tops/tech-pique-chevron-polo/150636.html?color=359"
+      ],
+      "note": "Opened, Dec 2026: toryburch.com (Tory Sport's own store) lists style 150636 in color 359, which the page calls Conifer. Who What Wear linked this same style and color code in Apr 2024. $150. Only XS is in stock; S to XL are sold out. Our script read the page (ok), and its photo is the 359 colorway."
+    },
+    {
+      "brand": "Tory Sport",
+      "name": "Side-Stripe Tennis Skirt",
+      "alt_urls": [
+        "https://www.toryburch.com/en-us/clothing/bottoms/tech-pique-tennis-skirt/143446.html?color=359"
+      ],
+      "note": "Opened, Dec 2026: Who What Wear's Apr 2024 link (side-stripe-tennis-skirt/143446.html?color=359) now redirects here. Tory Burch has renamed the skirt 'Tech Piqué Tennis Skirt', but it keeps the same style number (143446) and color (359, Conifer). $160. Only XL is in stock. Our script read the page (ok), and its photo is the 359 colorway."
+    },
+    {
+      "brand": "Cartier",
+      "name": "Trinity necklace",
+      "alt_urls": [
+        "https://www.cartier.com/en-us/jewelry/necklaces/trinity/trinity-pendant-paved-B7224808.html"
+      ],
+      "note": "Opened, Dec 2026: Town & Country's $3,250 'Trinity necklace' (May 2024) links to Cartier ref. B7224808. cartier.com now names it 'Trinity pendant, paved', in white, yellow and rose gold with diamonds, at $3,650. The page data shows it in stock. Our script read the page (ok). The site lists no color for this piece, so 'tri-gold, paved' could be added."
+    },
+    {
+      "brand": "Cartier",
+      "name": "Love Unlimited Bracelet",
+      "alt_urls": [
+        "https://www.cartier.com/en-us/jewelry/bracelets/love/love-unlimited-bracelet-flexible-B6088917.html"
+      ],
+      "note": "Opened, Dec 2026: cartier.com lists the 'LOVE Unlimited Bracelet, flexible' in yellow gold, ref. B6088917, at $9,400, the same price as the one on file. The page data shows it in stock. Our script read the page (ok). The diamond version (B6094117, $21,600) is a different piece."
+    },
+    {
+      "brand": "Bulgari",
+      "name": "Serpenti Viper 18K White Gold & 3.04 TCW Diamond Bracelet",
+      "alt_urls": [
+        "https://www.bulgari.com/en-us/BR857492.html"
+      ],
+      "note": "Opened, Dec 2026: bulgari.com lists the one-coil Serpenti Viper in 18 kt white gold with full pavé diamonds (ref. 351844) at $49,200, in stock. Our script read the page (ok). SIZE CAVEAT: this page is size S, with 2.8 ct of diamonds. The 3.04 ct weight on file matches the size M. Bulgari's size-M rose-gold Viper (353793) is also 3.04 ct. The white-gold size M (351845) no longer has a live US page, and Saks refused. The photo is the same model in the same metal. Drop this link if the size has to match exactly."
+    }
+  ]
+}

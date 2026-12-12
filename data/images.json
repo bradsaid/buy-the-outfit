@@ -224,6 +224,41 @@
       "h": 600,
       "source": "https://www.net-a-porter.com/variants/images/43769801095500757/in/w2000_q60.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.cartier.com/en-us/jewelry/necklaces/trinity/trinity-pendant-paved-B7224808.html": {
+      "image": "products/cartier-trinity-necklace-a03b22.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw7c13bb1a/images/large/62cdc5fb38c65952a87764b34e2f6707.png?sw=750&sh=750&sm=fit&sfrm=png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/christian-louboutin/so-kate-120-leather-pumps/210639440247": {
+      "image": "products/christian-louboutin-so-kate-pumps-5baa5b.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.net-a-porter.com/variants/images/210639440247/in/w2000_q60.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.cartier.com/en-us/jewelry/bracelets/love/love-unlimited-bracelet-flexible-B6088917.html": {
+      "image": "products/cartier-love-unlimited-bracelet-5d8755.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwdc1aa924/images/large/f99992ea84095a02b85a719889afa3fc.png?sw=750&sh=750&sm=fit&sfrm=png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.toryburch.com/en-us/clothing/tops/tech-pique-chevron-polo/150636.html?color=359": {
+      "image": "products/tory-sport-tech-pique-chevron-polo-f6952e.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://s7.toryburch.com/is/image/ToryBurch/style/tech-piqu%C3%A9-chevron-polo-front.TB_150636_359_SLFRO.pdp-1200x1200.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.toryburch.com/en-us/clothing/bottoms/tech-pique-tennis-skirt/143446.html?color=359": {
+      "image": "products/tory-sport-side-stripe-tennis-skirt-291dd5.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://s7.toryburch.com/is/image/ToryBurch/style/tech-piqu%C3%A9-tennis-skirt-front.TB_143446_359_SLFRO.pdp-1200x1200.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -596,6 +631,12 @@
     "https://marissacollections.com/products/stefere-diamond-sapphire-long-line-earrings": {
       "reason": "page HTTP 429",
       "label": "Stéfère Diamond Sapphire Long Line Earrings",
+      "file": "data/appearances/zendaya.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/BR857492.html": {
+      "reason": "page HTTP 403",
+      "label": "Bulgari Serpenti Viper 18K White Gold & 3.04 TCW Diamond Bracelet",
       "file": "data/appearances/zendaya.json",
       "tried": "2026-12-12"
     }

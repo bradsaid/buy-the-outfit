@@ -218,7 +218,7 @@
           "name": "So Kate pumps",
           "color": "Black",
           "price": null,
-          "product_url": null,
+          "product_url": "https://www.net-a-porter.com/en-us/shop/product/christian-louboutin/so-kate-120-leather-pumps/210639440247",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/zendaya-tom-holland-spider-man-little-black-dress",
@@ -304,8 +304,7 @@
           "name": "Love Unlimited Bracelet",
           "color": "Yellow gold",
           "price": "$9,400 (Mar 2026)",
-          "product_url": null,
-          "alt_urls": [],
+          "product_url": "https://www.cartier.com/en-us/jewelry/bracelets/love/love-unlimited-bracelet-flexible-B6088917.html",
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
           "source_note": "Marie Claire, identified, Mar 2026"
@@ -325,8 +324,7 @@
           "name": "Tech Piqué Chevron Polo",
           "color": "Forest green",
           "price": "$138 (Apr 2024)",
-          "product_url": null,
-          "alt_urls": [],
+          "product_url": "https://www.toryburch.com/en-us/clothing/tops/tech-pique-chevron-polo/150636.html?color=359",
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/zendaya-tory-burch-tennis-set",
           "source_note": "Who What Wear, identified with a link to this product (styled by Law Roach), Apr 2024; W Magazine also credits the Tory Burch set, Apr 2024"
@@ -337,8 +335,7 @@
           "name": "Side-Stripe Tennis Skirt",
           "color": "Forest green",
           "price": "$148 (Apr 2024)",
-          "product_url": null,
-          "alt_urls": [],
+          "product_url": "https://www.toryburch.com/en-us/clothing/bottoms/tech-pique-tennis-skirt/143446.html?color=359",
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/zendaya-tory-burch-tennis-set",
           "source_note": "Who What Wear, identified with a link to this product, Apr 2024; W Magazine also links it, Apr 2024"
@@ -363,8 +360,7 @@
           "name": "Serpenti Viper 18K White Gold & 3.04 TCW Diamond Bracelet",
           "color": "White gold",
           "price": "$39,400 (Apr 2024)",
-          "product_url": null,
-          "alt_urls": [],
+          "product_url": "https://www.bulgari.com/en-us/BR857492.html",
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/zendaya-tory-burch-tennis-set",
           "source_note": "Who What Wear, identified with a link to this product, Apr 2024"
