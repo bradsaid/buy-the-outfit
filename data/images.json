@@ -42,6 +42,90 @@
       "h": 580,
       "source": "https://is8.fwrdassets.com/images/p/fw/p/KTAH-WS284_V1.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.whistles.com/product/dahlia-lace-up-boot-30202.html": {
+      "image": "products/whistles-dahlia-lace-up-boot-efbbcf.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://www.whistles.com/dw/image/v2/BDCH_PRD/on/demandware.static/-/Sites-whistles-master-catalog/default/dw57b2270c/images/01603020249/whistles-dahlia-lace-up-boot-stone-01.jpg?sw=1000&sh=1500&strip=false",
+      "fetched": "2026-12-12"
+    },
+    "https://www.revolveclothing.com.au/frankies-bikinis-cola-bikini-top-in-rosewater-print/dp/FRBI-WX1282/": {
+      "image": "products/frankies-bikinis-cola-bikini-top-26c487.jpg",
+      "w": 350,
+      "h": 600,
+      "source": "https://is8.revolveassets.com/images/p4/n/d/FRBI-WX1282_V1.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.revolveclothing.com.au/frankies-bikinis-ghaia-bikini-bottom-in-rosewater-print/dp/FRBI-WX1283/": {
+      "image": "products/frankies-bikinis-ghaia-bikini-bottom-0d8d8e.jpg",
+      "w": 350,
+      "h": 600,
+      "source": "https://is8.revolveassets.com/images/p4/n/d/FRBI-WX1283_V1.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://congtri.com/product/organza-striped-sheer-mesh-mini-dress/": {
+      "image": "products/cong-tri-organza-striped-sheer-mesh-mini-dress-c8695d.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://congtri.com/wp-content/uploads/2025/10/CT0927SS2608E_1.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.net-a-porter.com/en-gb/shop/product/manolo-blahnik/maysale-buckled-suede-pumps/1283909": {
+      "image": "products/manolo-blahnik-maysale-50-suede-pumps-2895a2.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.net-a-porter.com/variants/images/34480784411991856/in/w2000_q60.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.fwrd.com/product-mimchik-gumdrop-dress-in-houndstooth/MMCF-WD10/": {
+      "image": "products/mimchik-gumdrop-dress-ba1141.jpg",
+      "w": 387,
+      "h": 580,
+      "source": "https://is8.fwrdassets.com/images/p/fw/p/MMCF-WD10_V1.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.miumiu.com/us/en/p/aventure-nappa-leather-top-handle-bag/5BB169_2BBL_F0316_V_OOO": {
+      "image": "products/miu-miu-aventure-nappa-leather-top-handle-bag-10c961.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BB/5BB169/2BBLF0316/5BB169_2BBL_F0316_V_OOO_SLF.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.miumiu.com/us/en/p/miu-miu-logo-sunglasses/SMUA54_E26C_FE09Z_C_051": {
+      "image": "products/miu-miu-miu-miu-logo-sunglasses-6c3c92.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.miumiu.com/content/dam/miumiubkg_products/S/SMU/SMUA54/E26CFE09Z/SMUA54_E26C_FE09Z_C_051_SLF.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB142_AN88_F0002_V_OON": {
+      "image": "products/miu-miu-arcadie-matelasse-nappa-leather-bag-747b7b.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BB/5BB142/AN88F0002/5BB142_AN88_F0002_V_OON_SLF.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.selfridges.com/US/en/product/miu-miu-arcadie-leather-top-handle-bag_R04536720/": {
+      "image": "products/miu-miu-arcadie-leather-top-handle-bag-4b2f85.jpg",
+      "w": 307,
+      "h": 400,
+      "source": "https://images.selfridges.com/is/image/selfridges/R04536720_NERO_M",
+      "fetched": "2026-12-12"
+    },
+    "https://www.miumiu.com/us/en/p/miu-regard-sunglasses/SMU04Z_E1AB_F05S0_C_050": {
+      "image": "products/miu-miu-miu-regard-sunglasses-df400c.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.miumiu.com/content/dam/miumiubkg_products/S/SMU/SMU04Z/E1ABF05S0/SMU04Z_E1AB_F05S0_C_050_SLF.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://bloomingdales.com/shop/product/versace-medusa-95-medium-tote?ID=4993325": {
+      "image": "products/versace-medusa-95-tote-bag-5e1580.jpg",
+      "w": 320,
+      "h": 400,
+      "source": "https://images.bloomingdalesassets.com/is/image/BLM/products/0/optimized/13407450_fpx.tif",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -301,6 +385,96 @@
       "reason": "page HTTP 429",
       "label": "Frankies Bikinis Cash Terry One-Piece Swimsuit (floral print with cut-out)",
       "file": "data/titles/the-white-lotus.json",
+      "tried": "2026-12-12"
+    },
+    "https://shop437.com/products/the-kenzie-top-rose": {
+      "reason": "page HTTP 429",
+      "label": "437 The Kenzie Top",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-12"
+    },
+    "https://danielleguiziony.com/products/scoop-neck-knit-top": {
+      "reason": "page HTTP 429",
+      "label": "Danielle Guizio Scoop Neck Knit Top",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-12"
+    },
+    "https://danielleguiziony.com/products/knit-dual-color-miniskirt": {
+      "reason": "page HTTP 429",
+      "label": "Danielle Guizio Knit Dual-Color Miniskirt",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-12"
+    },
+    "https://syrn.com/products/date-night-corset-satin-bts": {
+      "reason": "page HTTP 429",
+      "label": "SYRN Date Night Satin Corset",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.alexperry.com.au/products/long-sleeve-draped-dress-in-satin-crepe-red": {
+      "reason": "page HTTP 429",
+      "label": "Alex Perry Long Sleeve Draped Dress in Satin Crepe",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.anitako.com/products/tear-drop-earrings?variant=31305558786181": {
+      "reason": "page HTTP 429",
+      "label": "Anita Ko Claw Earrings",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.anitako.com/collections/rings/products/diamond-twist-ring?variant=42436859134195": {
+      "reason": "page HTTP 429",
+      "label": "Anita Ko Diamond Twist Ring",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.anitako.com/collections/rings/products/oval-diamond-twist-ring?variant=42928209494259": {
+      "reason": "page HTTP 429",
+      "label": "Anita Ko Oval Diamond Twist Ring",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.saksfifthavenue.com/product/miu-miu-arcadie-leather-top-handle-bag-0400023025622.html": {
+      "reason": "page HTTP 403",
+      "label": "Miu Miu Arcadie Leather Top-Handle Bag",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.harrods.com/en-gb/p/miu-miu-leather-arcadie-top-handle-bag-000000000007663764": {
+      "reason": "no product photo named on the page",
+      "label": "Miu Miu Arcadie Leather Top-Handle Bag",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.calzedonia.com/us/product/sheer_essential_20_denier_tights-LIC034.html": {
+      "reason": "no product photo named on the page",
+      "label": "Calzedonia Sheer Essential 20 Denier Tights",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.calzedonia.com/us/product/invisible_20_denier_sheer_tights-LIC031.html": {
+      "reason": "photo HTTP 403",
+      "label": "Calzedonia Invisible 20 Denier Sheer Tights",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.versace.com/us/en/medusa-95-tote-bag-black/Variants_Bags_ToteMedusa95.html": {
+      "reason": "page HTTP 503",
+      "label": "Versace Medusa '95 Tote Bag",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB123_AN88_F098L_V_YON": {
+      "reason": "page names a placeholder image, not a product photo (thumbnail-fallback.png)",
+      "label": "Miu Miu Arcadie Matelassé Nappa Leather Bag",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.miumiu.com/us/en/p/corduroy-backpack/5BZ043_AF81_F0192_V_OOM": {
+      "reason": "page names a placeholder image, not a product photo (thumbnail-fallback.png)",
+      "label": "Miu Miu Corduroy Backpack",
+      "file": "data/appearances/sydney-sweeney.json",
       "tried": "2026-12-12"
     }
   }

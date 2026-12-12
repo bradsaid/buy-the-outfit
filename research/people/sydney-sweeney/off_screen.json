@@ -1,0 +1,586 @@
+{
+  "appearances": [
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2026-01-10",
+      "event": "W Magazine's Best Performances Party 2026",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "White Cong Tri sheer mesh minidress with organza stripes and a long side-tied overlay, worn with sheer Jimmy Choo pumps",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Cong Tri",
+          "name": "Organza-Striped Sheer Mesh Mini Dress",
+          "color": "White",
+          "price": null,
+          "product_url": "https://congtri.com/product/organza-striped-sheer-mesh-mini-dress/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.ibtimes.co.uk/sydney-sweeney-ditches-2026-golden-globes-stuns-ribbon-draped-dress-w-magazine-party",
+          "source_note": "IBTimes UK, identified with a link to this product (styled by Molly Dickson), Jan 2026; Bustle also credits Cong Tri, Jan 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Sheer tulle pumps",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.ibtimes.co.uk/sydney-sweeney-ditches-2026-golden-globes-stuns-ribbon-draped-dress-w-magazine-party",
+          "source_note": "IBTimes UK, identified, Jan 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-12-01",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Long-sleeve copper-red Alex Perry satin crepe dress with a hip drape, worn with Paris Texas Lidia slingback pumps",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Alex Perry",
+          "name": "Long Sleeve Draped Dress in Satin Crepe",
+          "color": "Red",
+          "price": null,
+          "product_url": "https://www.alexperry.com.au/products/long-sleeve-draped-dress-in-satin-crepe-red",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "http://tomandlorenzo.com/2025/12/the-housemaid-star-sydney-sweeney-in-alex-perry-on-the-tonight-show-starring-jimmy-fallon/",
+          "source_note": "Tom + Lorenzo style credits (styled by Molly Dickson), Dec 2025; Harper's Bazaar also credits Alex Perry"
+        },
+        {
+          "category": "shoes",
+          "brand": "Paris Texas",
+          "name": "Lidia Slingback Pumps",
+          "color": "Bordeaux",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "http://tomandlorenzo.com/2025/12/the-housemaid-star-sydney-sweeney-in-alex-perry-on-the-tonight-show-starring-jimmy-fallon/",
+          "source_note": "Tom + Lorenzo style credits, Dec 2025; Bordeaux color per Harper's Bazaar, Dec 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-12-01",
+      "event": "The Housemaid press day, Midtown",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Camel Ermanno Scervino overcoat with alpaca fur lapels over a cream minidress, with white boots, Prada sunglasses and a caramel Miu Miu Arcadie bag",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Ermanno Scervino",
+          "name": "Camel wool overcoat with alpaca fur lapels",
+          "color": "Camel",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.aol.com/articles/sydney-sweeney-bloody-good-time-183200246.html",
+          "source_note": "Harper's Bazaar (via AOL), identified, Dec 2025"
+        },
+        {
+          "category": "bag",
+          "brand": "Miu Miu",
+          "name": "Arcadie Matelassé Nappa Leather Bag",
+          "color": "Caramel",
+          "price": null,
+          "product_url": "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB123_AN88_F098L_V_YON",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/sydney-sweeney-bloody-good-time-183200246.html",
+          "source_note": "Harper's Bazaar (via AOL), identified, Dec 2025"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Prada",
+          "name": "Sunglasses",
+          "color": "Dark brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/sydney-sweeney-bloody-good-time-183200246.html",
+          "source_note": "Harper's Bazaar (via AOL), identified, Dec 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-11-05",
+      "event": "Christy press day, Midtown",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Archival chocolate-brown suede Miu Miu minidress with brown suede Gianvito Rossi knee boots and a Miu Miu corduroy backpack carried as a handbag",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Miu Miu",
+          "name": "Suede mini dress",
+          "color": "Chocolate brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/866245/sydney-sweeney-five-designer-outfit-changes-in-24-hours",
+          "source_note": "Hello! Fashion, identified as from the Miu Miu archives (stylist Molly Dickson), Nov 2025"
+        },
+        {
+          "category": "bag",
+          "brand": "Miu Miu",
+          "name": "Corduroy Backpack",
+          "color": "Ebony",
+          "price": "$2,350 (Dec 2026)",
+          "product_url": "https://www.miumiu.com/us/en/p/corduroy-backpack/5BZ043_AF81_F0192_V_OOM",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/866245/sydney-sweeney-five-designer-outfit-changes-in-24-hours",
+          "source_note": "Hello! Fashion, identified by name, Nov 2025; Harper's Bazaar also names a Miu Miu corduroy backpack"
+        },
+        {
+          "category": "boots",
+          "brand": "Gianvito Rossi",
+          "name": "Suede knee-high boots",
+          "color": "Brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/sydney-sweeney-trades-naked-dresses-205700460.html",
+          "source_note": "Harper's Bazaar (via AOL), identified, Nov 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-11-04",
+      "event": "Good Morning America",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Cream 1996 Gianni Versace skirt suit with beige suede Manolo Blahnik Maysale kitten-heel pumps and a cream Jimmy Choo bag",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Versace",
+          "name": "Skirt suit, Spring 1996",
+          "color": "Cream",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sydney-sweeney-manolo-shoes-good-morning-america-1238335617/",
+          "source_note": "Footwear News (WWD), identified, Nov 2025"
+        },
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "Maysale 50 suede pumps",
+          "color": "Beige",
+          "price": "$965 (Nov 2025)",
+          "product_url": "https://www.net-a-porter.com/en-gb/shop/product/manolo-blahnik/maysale-buckled-suede-pumps/1283909",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sydney-sweeney-manolo-shoes-good-morning-america-1238335617/",
+          "source_note": "Footwear News (WWD), identified, Nov 2025"
+        },
+        {
+          "category": "bag",
+          "brand": "Jimmy Choo",
+          "name": "Leather shoulder bag",
+          "color": "Cream",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sydney-sweeney-manolo-shoes-good-morning-america-1238335617/",
+          "source_note": "Footwear News (WWD), identified, Nov 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-10-27",
+      "event": "SCAD Savannah Film Festival 2025 (Spotlight Award)",
+      "place": "Savannah, Georgia",
+      "kind": "event",
+      "summary": "Strapless houndstooth Mimchik minidress with a brown belt through the neckline, sheer tights, vintage Sergio Rossi knee boots, Miu Miu logo sunglasses and an oak Miu Miu Aventure bag",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Mimchik",
+          "name": "Gumdrop Dress",
+          "color": "Houndstooth",
+          "price": null,
+          "product_url": "https://www.fwrd.com/product-mimchik-gumdrop-dress-in-houndstooth/MMCF-WD10/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://lifestyle.si.com/fashion-beauty/sydney-sweeney-y2k-inspired-plaid-mini-closer-look-dramatic-haircut",
+          "source_note": "SI Lifestyle, identified with a link to this product (styled by Molly Dickson), Oct 2025; InStyle also credits Mimchik, Oct 2025"
+        },
+        {
+          "category": "boots",
+          "brand": "Sergio Rossi",
+          "name": "Knee-high boots",
+          "color": "Cocoa brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.aol.com/lifestyle/sydney-sweeneys-strapless-minidress-includes-210116934.html",
+          "source_note": "InStyle (via AOL), identified as vintage, Oct 2025"
+        },
+        {
+          "category": "bag",
+          "brand": "Miu Miu",
+          "name": "Aventure Nappa Leather Top-Handle Bag",
+          "color": "Oak",
+          "price": "$3,900 (Oct 2025)",
+          "product_url": "https://www.miumiu.com/us/en/p/aventure-nappa-leather-top-handle-bag/5BB169_2BBL_F0316_V_OOO",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-strapless-minidress-2025-scad-festival",
+          "source_note": "Bustle, identified with a link to this product, Oct 2025"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Miu Miu",
+          "name": "Miu Miu Logo Sunglasses",
+          "color": null,
+          "price": "$550 (Oct 2025)",
+          "product_url": "https://www.miumiu.com/us/en/p/miu-miu-logo-sunglasses/SMUA54_E26C_FE09Z_C_051",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://lifestyle.si.com/fashion-beauty/sydney-sweeney-y2k-inspired-plaid-mini-closer-look-dramatic-haircut",
+          "source_note": "SI Lifestyle, identified with a link to this product, Oct 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-06-12",
+      "event": "Miu Miu London store re-opening",
+      "place": "London",
+      "kind": "event",
+      "summary": "Head-to-toe Miu Miu: a belted pink lamé mini dress with grey thigh-high socks, a brown fur stole and a black quilted Arcadie bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Miu Miu",
+          "name": "Arcadie matelassé nappa leather bag",
+          "color": "Black",
+          "price": "$3,200 (Jun 2025)",
+          "product_url": "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB142_AN88_F0002_V_OON",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-exposed-bra-trend-miu-miu-event",
+          "source_note": "Bustle, identified, June 2025"
+        },
+        {
+          "category": "dress",
+          "brand": "Miu Miu",
+          "name": "Belted lamé mini dress",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-exposed-bra-trend-miu-miu-event",
+          "source_note": "Bustle, identified, June 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-06-10",
+      "event": "Echo Valley press tour, London (Heart Breakfast)",
+      "place": "London",
+      "kind": "press tour",
+      "summary": "Navy pinstripe pantsuit with a built-in white tank, finished with Anita Ko diamond earrings and rings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Anita Ko",
+          "name": "Claw Earrings",
+          "color": null,
+          "price": "$5,900 (Jun 2025)",
+          "product_url": "https://www.anitako.com/products/tear-drop-earrings?variant=31305558786181",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-keyhole-cutout-diamonds-london-echo-valley",
+          "source_note": "Bustle, identified, June 2025"
+        },
+        {
+          "category": "ring",
+          "brand": "Anita Ko",
+          "name": "Diamond Twist Ring",
+          "color": null,
+          "price": "$10,625 (Jun 2025)",
+          "product_url": "https://www.anitako.com/collections/rings/products/diamond-twist-ring?variant=42436859134195",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-keyhole-cutout-diamonds-london-echo-valley",
+          "source_note": "Bustle, identified, June 2025"
+        },
+        {
+          "category": "ring",
+          "brand": "Anita Ko",
+          "name": "Oval Diamond Twist Ring",
+          "color": null,
+          "price": "$30,875 (Jun 2025)",
+          "product_url": "https://www.anitako.com/collections/rings/products/oval-diamond-twist-ring?variant=42928209494259",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-keyhole-cutout-diamonds-london-echo-valley",
+          "source_note": "Bustle, identified, June 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-06-04",
+      "event": "Good Morning America (Echo Valley press tour)",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Nautical Coperni set: black sailor-collar vest and pleated white mini skirt, with knee-high boots and a black Miu Miu Arcadie bag",
+      "items": [
+        {
+          "category": "vest",
+          "brand": "Coperni",
+          "name": "Sailor-collar vest with a white-striped collar",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-miniskirt-nautical-miu-miu-arcadie-bag",
+          "source_note": "Bustle, identified (styled by Molly Dickson), June 2025"
+        },
+        {
+          "category": "skirt",
+          "brand": "Coperni",
+          "name": "Pleated mini skirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/sydney-sweeney-5-outfit-press-183000367.html",
+          "source_note": "ELLE via AOL, identified, June 2025"
+        },
+        {
+          "category": "bag",
+          "brand": "Miu Miu",
+          "name": "Arcadie Leather Top-Handle Bag",
+          "color": "Black",
+          "price": "$3,050 (Jun 2025)",
+          "product_url": "https://www.saksfifthavenue.com/product/miu-miu-arcadie-leather-top-handle-bag-0400023025622.html",
+          "alt_urls": [
+            "https://www.harrods.com/en-gb/p/miu-miu-leather-arcadie-top-handle-bag-000000000007663764",
+            "https://www.selfridges.com/US/en/product/miu-miu-arcadie-leather-top-handle-bag_R04536720/"
+          ],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-miniskirt-nautical-miu-miu-arcadie-bag",
+          "source_note": "Bustle, identified, June 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2024-03-20",
+      "event": "Immaculate press tour, 92NY In Conversation with Josh Horowitz",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Black Shushu/Tong lace-and-ruffle halter minidress with sheer black Calzedonia tights, Aleví Milano pumps and a mini Miu Miu bag",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Shushu/Tong",
+          "name": "Ruffled lace halter mini dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/sydney-sweeney-shushu-tong-black-lace-mini-dress",
+          "source_note": "W Magazine, identified (spring 2024 collection), March 2024"
+        },
+        {
+          "category": "tights",
+          "brand": "Calzedonia",
+          "name": "Sheer Essential 20 Denier Tights",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.calzedonia.com/us/product/sheer_essential_20_denier_tights-LIC034.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/sydney-sweeney-shushu-tong-black-lace-mini-dress",
+          "source_note": "W Magazine, identified with a link to Calzedonia item LIC034 (then called 20 Denier Ultra Comfort Sheer Tights), March 2024"
+        },
+        {
+          "category": "shoes",
+          "brand": "Aleví Milano",
+          "name": "Ankle-strap pumps",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/sydney-sweeney-shushu-tong-black-lace-mini-dress",
+          "source_note": "W Magazine, identified, March 2024"
+        },
+        {
+          "category": "bag",
+          "brand": "Miu Miu",
+          "name": "Mini bag",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/sydney-sweeney-shushu-tong-black-lace-mini-dress",
+          "source_note": "W Magazine, identified, March 2024"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2024-03-05",
+      "event": "Miu Miu Fall/Winter 2024 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "summary": "Miu Miu crystal-and-sequin white briefs under an oversized black blazer and cropped top, with sheer black tights, a black velvet Wander bag and Miu Regard sunglasses",
+      "items": [
+        {
+          "category": "other",
+          "brand": "Miu Miu",
+          "name": "Sequin and crystal embellished briefs",
+          "color": "White",
+          "price": "$5,800 (Mar 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-sequin-underwear-miu-miu-paris-fashion-week",
+          "source_note": "Bustle, identified, March 2024"
+        },
+        {
+          "category": "blazer",
+          "brand": "Miu Miu",
+          "name": "Oversized blazer",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://whowhatwear.com/fashion/celebrity/celebrity-style/sydney-sweeney-pantsless-outfit",
+          "source_note": "Who What Wear, identified, March 2024"
+        },
+        {
+          "category": "top",
+          "brand": "Miu Miu",
+          "name": "Cropped camisole",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://whowhatwear.com/fashion/celebrity/celebrity-style/sydney-sweeney-pantsless-outfit",
+          "source_note": "Who What Wear, identified, March 2024"
+        },
+        {
+          "category": "tights",
+          "brand": "Calzedonia",
+          "name": "Invisible 20 Denier Sheer Tights",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.calzedonia.com/us/product/invisible_20_denier_sheer_tights-LIC031.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://whowhatwear.com/fashion/celebrity/celebrity-style/sydney-sweeney-pantsless-outfit",
+          "source_note": "Who What Wear, identified, March 2024"
+        },
+        {
+          "category": "bag",
+          "brand": "Miu Miu",
+          "name": "Wander Quilted Velvet Shoulder Bag",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://whowhatwear.com/fashion/celebrity/celebrity-style/sydney-sweeney-pantsless-outfit",
+          "source_note": "Who What Wear, identified; Bustle also names a black velvet Wander, March 2024"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Miu Miu",
+          "name": "Miu Regard sunglasses",
+          "color": "Black / Slate Gray Lenses",
+          "price": "$515 (Dec 2026)",
+          "product_url": "https://www.miumiu.com/us/en/p/miu-regard-sunglasses/SMU04Z_E1AB_F05S0_C_050",
+          "alt_urls": [
+            "https://www.levelshoes.com/miu-miu-miu-regard-sunglasses-black-acetate-women-round-frames-9qzh46.html"
+          ],
+          "status": "identified",
+          "source": "https://whowhatwear.com/fashion/celebrity/celebrity-style/sydney-sweeney-pantsless-outfit",
+          "source_note": "Who What Wear, identified (Miu Miu F/W 23 eyewear), March 2024"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2024-03-03",
+      "event": "Saturday Night Live after-party",
+      "place": "New York",
+      "kind": "event",
+      "summary": "All-black Versace: long-sleeve Medusa '95 mini dress with sheer tights, Medusa '95 corset slingback pumps and the Medusa '95 tote",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Versace",
+          "name": "Medusa '95 Folded Mini Dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/sydney-sweeney-snl-debut",
+          "source_note": "The Zoe Report, identified; Hello! names the same dress, March 2024"
+        },
+        {
+          "category": "shoes",
+          "brand": "Versace",
+          "name": "Medusa '95 Corset Slingback Pumps",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/sydney-sweeney-snl-debut",
+          "source_note": "The Zoe Report, identified, March 2024"
+        },
+        {
+          "category": "bag",
+          "brand": "Versace",
+          "name": "Medusa '95 Tote Bag",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.versace.com/us/en/medusa-95-tote-bag-black/Variants_Bags_ToteMedusa95.html",
+          "alt_urls": [
+            "https://bloomingdales.com/shop/product/versace-medusa-95-medium-tote?ID=4993325"
+          ],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/sydney-sweeney-snl-debut",
+          "source_note": "The Zoe Report, identified; Hello! also names the Medusa '95 tote, March 2024"
+        }
+      ]
+    }
+  ],
+  "repairs": []
+}

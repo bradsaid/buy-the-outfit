@@ -35,6 +35,7 @@ const RETRY = FORCE || process.env.RETRY === '1';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
 const today = new Date().toISOString().slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const PLACEHOLDER = /fallback|placeholder|no[-_]?image|default[-_]?(image|og|share)|og[-_]?(image|default)\.|share[-_]?image|\/logo[^/]*\.(png|jpe?g|svg|webp)/i;
 
 const hasSips = (() => { try { execFileSync('sips', ['--help'], { stdio: 'ignore' }); return true; } catch { return false; } })();
 const sips = (...args) => execFileSync('sips', args, { encoding: 'utf8' });
@@ -138,6 +139,10 @@ async function main() {
     if (title && !namesProduct(title, it.brand, it.name)) throw new Error(`page title doesn't name the product: "${title.slice(0, 80)}"`);
     const img = imageFromHtml(html, res.url);
     if (!img) throw new Error('no product photo named on the page');
+    // Pages for products that aren't shown (sold out, other region) often name a stock image instead.
+    if (PLACEHOLDER.test(img)) throw new Error(`page names a placeholder image, not a product photo (${img.split('/').pop()})`);
+    const usedFor = Object.entries(store.images).find(([u, im]) => im.source === img && u !== url);
+    if (usedFor) throw new Error(`page names the same photo as another product (${usedFor[0]})`);
     return img;
   }
 

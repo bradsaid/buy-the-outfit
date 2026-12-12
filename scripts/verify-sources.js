@@ -2,6 +2,8 @@
 // Checks that each item's source page actually names the item's brand (and, where possible, a word
 // from the product name). Writes reports/source-check.json and prints anything that needs a look.
 // Pages that block scripts (403/429) are listed as "unchecked": open those in a browser.
+//   node scripts/verify-sources.js          # everyone
+//   node scripts/verify-sources.js <slug>   # one person's pieces (shows, films and appearances)
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -9,10 +11,17 @@ const ROOT = path.join(__dirname, '..');
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36';
 const norm = (s) => String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&amp;/g, '&').replace(/[’'`]/g, '').replace(/\s+/g, ' ');
 const STOP = new Set(['the', 'and', 'with', 'for', 'in', 'a', 'of', 'her', 'from', 'made', 'worn', 'custom', 'vintage', 'dress', 'top', 'set', 'style', 'bought', 'show', 'film']);
+const only = process.argv[2];
 const items = [];
 for (const f of fs.readdirSync(path.join(ROOT, 'data/titles')).filter((x) => x.endsWith('.json'))) {
   const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/titles', f), 'utf8'));
-  for (const l of t.looks || []) for (const it of l.items || []) items.push({ title: t.slug, character: l.character, ...it });
+  for (const l of t.looks || []) if (!only || l.celeb === only) for (const it of l.items || []) items.push({ title: t.slug, character: l.character, ...it });
+}
+const appDir = path.join(ROOT, 'data/appearances');
+if (fs.existsSync(appDir)) for (const f of fs.readdirSync(appDir).filter((x) => x.endsWith('.json'))) {
+  const d = JSON.parse(fs.readFileSync(path.join(appDir, f), 'utf8'));
+  if (only && d.celeb !== only) continue;
+  for (const a of d.appearances || []) for (const it of a.items || []) items.push({ title: `${d.celeb}: ${a.event}`, ...it });
 }
 const pages = new Map();
 async function get(url) {
@@ -36,7 +45,7 @@ async function get(url) {
       const r = { title: it.title, brand: it.brand, name: it.name, source: it.source, status: p.status };
       if (!p.text) { r.result = 'unchecked'; results.push(r); continue; }
       const brandWords = it.brand ? norm(it.brand).replace(/\b(new york|paris|london)\b/g, '').trim() : null;
-      const brandAlts = brandWords ? [brandWords, brandWords.replace(/[^a-z0-9 ]/g, ''), brandWords.replace(/ & /g, ' and '), brandWords.split(' ')[0]] : [];
+      const brandAlts = brandWords ? [brandWords, brandWords.replace(/[^a-z0-9 ]/g, ''), brandWords.replace(/ & /g, ' and '), brandWords.replace(/[^a-z0-9]+/g, ' ').trim(), brandWords.split(/[^a-z0-9]+/)[0]] : [];
       r.brandFound = brandWords ? brandAlts.some((b) => b && b.length > 2 && p.text.includes(b)) : null;
       const words = norm(it.name).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter((w) => w.length > 3 && !STOP.has(w));
       r.nameWords = words.length ? `${words.filter((w) => p.text.includes(w)).length}/${words.length}` : '-';
@@ -45,7 +54,7 @@ async function get(url) {
     }
   }));
   fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, 'reports/source-check.json'), JSON.stringify(results, null, 1));
+  fs.writeFileSync(path.join(ROOT, only ? `reports/source-check-${only}.json` : 'reports/source-check.json'), JSON.stringify(results, null, 1));
   const by = (k) => results.filter((r) => r.result === k);
   console.log(`${results.length} items, ${pages.size} source pages: ${by('ok').length} ok, ${by('BRAND NOT FOUND').length} brand not found, ${by('unchecked').length} unchecked.`);
   for (const r of by('BRAND NOT FOUND')) console.log(`  BRAND NOT FOUND  ${r.title}: ${r.brand} — ${r.name}\n     ${r.source}`);

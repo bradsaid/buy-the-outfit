@@ -103,7 +103,10 @@ function build() {
   }
   const swatch = (color, cls = 'sw') => {
     const s = swatchOf(color);
-    return `<span class="${cls}${s.pattern ? ` p-${s.pattern}` : ''}${s.b ? ' two' : ''}" style="--a:${s.a}${s.b ? `;--b:${s.b}` : ''}" aria-hidden="true"></span>`;
+    // Near-white solids vanish against the white cards: mark them so the strip can draw an edge.
+    const rgb = /^#([0-9a-f]{6})$/i.test(s.a) ? [0, 2, 4].map((i) => parseInt(s.a.slice(1 + i, 3 + i), 16)) : null;
+    const light = rgb && !s.b && !s.pattern && 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2] > 238;
+    return `<span class="${cls}${s.pattern ? ` p-${s.pattern}` : ''}${s.b ? ' two' : ''}${light ? ' light' : ''}" style="--a:${s.a}${s.b ? `;--b:${s.b}` : ''}" aria-hidden="true"></span>`;
   };
 
   // ---------- categories ----------
@@ -493,7 +496,7 @@ ${body}
     const who = app
       ? `${l.page && !bare ? `<a href="${u(l.url)}">${esc(l.event)}</a>` : esc(l.event)}`
       : `${esc(l.character)}${l.celeb ? ` <span>${esc(l.celeb.name)}</span>` : ''}`;
-    return `<article class="look${app ? ' look-app' : ''}" id="${esc(idPrefix + l.id)}" data-char="${esc(slugify(l.character || ''))}">
+    return `<article class="look${app ? ' look-app' : ''}${bare ? ' look-bare' : ''}" id="${esc(idPrefix + l.id)}" data-char="${esc(slugify(l.character || ''))}">
   ${bare ? '' : `<header class="look-head">
     ${ep ? `<p class="look-ep">${ep}</p>` : ''}
     <${heading} class="look-who">${who}</${heading}>
@@ -678,9 +681,14 @@ ${appearances.length ? `<section class="wrap block">
   // ---------- appearance pages ----------
   for (const a of appearances.filter((x) => x.page)) {
     const c = a.celeb;
-    let title = `${possessive(c.name)} ${a.event} Outfit: Where to Buy It`;
-    if (title.length > 62) title = `${possessive(c.name)} ${a.event} Outfit`;
-    if (title.length > 62) title = `${c.name} at ${a.event}`;
+    // Titles use the event without its bracketed detail or anything after the first comma;
+    // the page heading keeps the full name. Two pages left alike get their dates.
+    const short = (e) => e.replace(/\s*\([^)]*\)/g, '').split(', ')[0].trim();
+    const ev = short(a.event);
+    const twin = a.date && c.appearances.some((x) => x !== a && x.page && short(x.event) === ev);
+    let title = twin ? `${possessive(c.name)} ${ev} Outfit, ${fmtDate(a.date, 'short')}` : `${possessive(c.name)} ${ev} Outfit: Where to Buy It`;
+    if (title.length > 62) title = `${possessive(c.name)} ${ev} Outfit`;
+    if (title.length > 62) title = `${c.name} at ${ev}`;
     const pieces = a.items.slice(0, 3).map((it) => [it.brandName, CATS[it.category].toLowerCase()].filter(Boolean).join(' '));
     const more = c.appearances.filter((x) => x !== a).slice(0, 6);
     page({
@@ -689,6 +697,12 @@ ${appearances.length ? `<section class="wrap block">
       description: `What ${c.name} wore to ${a.event}${a.date ? ` (${fmtDate(a.date)})` : ''}: ${listify(pieces)}${a.items.length > 3 ? ' and more' : ''}, with sources and where to buy each piece.`,
       crumbs: [{ name: 'Celebrities', path: '/celebrities/' }, { name: c.name, path: c.url }, { name: a.event, path: a.url }],
       shopping: true,
+      card: {
+        key: `look-${c.slug}-${a.id}`, eyebrow: a.date ? fmtDate(a.date) : 'Public appearance', title: c.name,
+        sub: `At ${ev}: what was worn, and where to buy each piece`,
+        listHead: plural(a.items.length, 'sourced piece'), rows: cardRows(a.items),
+        alt: `${c.name} at ${a.event}: ${listify(pieces)}${a.items.length > 3 ? ' and more' : ''}, with where to buy them`,
+      },
       jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${c.name} at ${a.event}`, url: abs(a.url), about: { '@type': 'Person', name: c.name } }],
       body: `<section class="wrap page-head">
   <p class="eyebrow">${appearanceMeta(a)}</p>
@@ -697,7 +711,8 @@ ${appearances.length ? `<section class="wrap block">
   <p class="meta-line">${statLine(a.items)}</p>
 </section>
 <div class="wrap"><section class="block"><div class="looks">${lookBlock(a, { bare: true })}</div></section>
-${more.length ? `<section class="block"><div class="block-head"><h2>More from ${esc(c.name)}</h2><a href="${u(c.url)}">All outfits</a></div><div class="grid">${more.map(appearanceCard).join('')}</div></section>` : ''}</div>`,
+${more.length ? `<section class="block"><div class="block-head"><h2>More from ${esc(c.name)}</h2><a href="${u(c.url)}">All outfits</a></div><div class="grid">${more.map(appearanceCard).join('')}</div></section>` : ''}</div>
+<!--pin-->`,
     });
   }
 
