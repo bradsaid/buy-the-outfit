@@ -1,0 +1,191 @@
+{
+  "slug": "emily-blunt",
+  "name": "Emily Blunt",
+  "bio": "Emily Blunt broke through as the frazzled first assistant Emily Charlton in The Devil Wears Prada (2006), the same year as the BBC television film that won her a Golden Globe for Best Supporting Actress. She went on to lead The Young Victoria, Edge of Tomorrow, Sicario, The Girl on the Train, A Quiet Place and Mary Poppins Returns, winning a Screen Actors Guild Award for A Quiet Place and an Academy Award nomination for playing Kitty Oppenheimer in Oppenheimer (2023). Her recent films include The Fall Guy, The Smashing Machine, Steven Spielberg's Disclosure Day and The Devil Wears Prada 2 (2026), in which she returned as Emily Charlton.",
+  "bio_source": "https://en.wikipedia.org/wiki/Emily_Blunt",
+  "department": "women",
+  "credits": [
+    {
+      "title": "The Devil Wears Prada 2",
+      "year": "2026",
+      "type": "film",
+      "role": "Emily Charlton",
+      "network": "20th Century Studios"
+    },
+    {
+      "title": "Disclosure Day",
+      "year": "2026",
+      "type": "film",
+      "role": "Margaret Fairchild",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Smashing Machine",
+      "year": "2025",
+      "type": "film",
+      "role": "Dawn Staples",
+      "network": "A24"
+    },
+    {
+      "title": "The Fall Guy",
+      "year": "2024",
+      "type": "film",
+      "role": "Jody Moreno",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Oppenheimer",
+      "year": "2023",
+      "type": "film",
+      "role": "Katherine \"Kitty\" Oppenheimer",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Pain Hustlers",
+      "year": "2023",
+      "type": "film",
+      "role": "Liza Drake",
+      "network": "Netflix"
+    },
+    {
+      "title": "The English",
+      "year": "2022",
+      "type": "series",
+      "role": "Cornelia Locke",
+      "network": "BBC Two / Amazon Prime Video"
+    },
+    {
+      "title": "Jungle Cruise",
+      "year": "2021",
+      "type": "film",
+      "role": "Lily Houghton",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "A Quiet Place Part II",
+      "year": "2020",
+      "type": "film",
+      "role": "Evelyn Abbott",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "Wild Mountain Thyme",
+      "year": "2020",
+      "type": "film",
+      "role": "Rosemary Muldoon",
+      "network": "Bleecker Street"
+    },
+    {
+      "title": "Mary Poppins Returns",
+      "year": "2018",
+      "type": "film",
+      "role": "Mary Poppins",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "A Quiet Place",
+      "year": "2018",
+      "type": "film",
+      "role": "Evelyn Abbott",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "The Girl on the Train",
+      "year": "2016",
+      "type": "film",
+      "role": "Rachel Watson",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Huntsman: Winter's War",
+      "year": "2016",
+      "type": "film",
+      "role": "Queen Freya",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Sicario",
+      "year": "2015",
+      "type": "film",
+      "role": "Kate Macer",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Into the Woods",
+      "year": "2014",
+      "type": "film",
+      "role": "The Baker's Wife",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Edge of Tomorrow",
+      "year": "2014",
+      "type": "film",
+      "role": "Rita Vrataski",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Looper",
+      "year": "2012",
+      "type": "film",
+      "role": "Sara",
+      "network": "Sony Pictures Entertainment"
+    },
+    {
+      "title": "The Five-Year Engagement",
+      "year": "2012",
+      "type": "film",
+      "role": "Violet Barnes",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Salmon Fishing in the Yemen",
+      "year": "2011",
+      "type": "film",
+      "role": "Harriet Chetwode-Talbot",
+      "network": "CBS Films"
+    },
+    {
+      "title": "The Adjustment Bureau",
+      "year": "2011",
+      "type": "film",
+      "role": "Elise Sellas",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Young Victoria",
+      "year": "2009",
+      "type": "film",
+      "role": "Queen Victoria",
+      "network": "Apparition"
+    },
+    {
+      "title": "Sunshine Cleaning",
+      "year": "2008",
+      "type": "film",
+      "role": "Norah Lorkowski",
+      "network": "Overture Films"
+    },
+    {
+      "title": "The Devil Wears Prada",
+      "year": "2006",
+      "type": "film",
+      "role": "Emily Charlton",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "My Summer of Love",
+      "year": "2004",
+      "type": "film",
+      "role": "Tamsin",
+      "network": "Focus Features"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/List_of_Emily_Blunt_performances",
+  "stylists": [
+    {
+      "name": "Jessica Paster",
+      "source": "https://www.cinemablend.com/movies/emily-blunt-makes-stylist-joke-haute-couture-dress-devil-wears-prada-2-carpet"
+    }
+  ]
+}

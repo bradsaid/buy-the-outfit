@@ -195,6 +195,20 @@
       "date": "2022-09-04",
       "restrictions": null,
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg": {
+      "image": "people/emily-blunt-at-wwd-style-awards-2026-02-768784.jpg",
+      "w": 480,
+      "h": 600,
+      "title": "File:Emily Blunt at WWD Style Awards 2026-02.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg",
+      "artist": "Kevin Paul",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Emily Blunt at the WWD Style Awards 2026",
+      "date": "2026-01-09",
+      "restrictions": "personality",
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -210,7 +224,8 @@
     "anne-hathaway": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg",
     "inde-navarrette": "https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped).jpg",
     "millie-bobby-brown": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
-    "sadie-sink": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_in_2022.jpg"
+    "sadie-sink": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_in_2022.jpg",
+    "emily-blunt": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {

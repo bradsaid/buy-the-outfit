@@ -1,0 +1,480 @@
+{
+  "celebs": [
+    {
+      "slug": "emily-blunt",
+      "name": "Emily Blunt",
+      "department": "women",
+      "bio": "Emily Blunt broke through as the frazzled first assistant Emily Charlton in The Devil Wears Prada (2006), the same year as the BBC television film that won her a Golden Globe for Best Supporting Actress. She went on to lead The Young Victoria, Edge of Tomorrow, Sicario, The Girl on the Train, A Quiet Place and Mary Poppins Returns, winning a Screen Actors Guild Award for A Quiet Place and an Academy Award nomination for playing Kitty Oppenheimer in Oppenheimer (2023). Her recent films include The Fall Guy, The Smashing Machine, Steven Spielberg's Disclosure Day and The Devil Wears Prada 2 (2026), in which she returned as Emily Charlton.",
+      "bio_source": "https://en.wikipedia.org/wiki/Emily_Blunt",
+      "credits": [
+        {"title": "The Devil Wears Prada 2", "year": "2026", "type": "film", "role": "Emily Charlton", "network": "20th Century Studios"},
+        {"title": "Disclosure Day", "year": "2026", "type": "film", "role": "Margaret Fairchild", "network": "Universal Pictures"},
+        {"title": "The Smashing Machine", "year": "2025", "type": "film", "role": "Dawn Staples", "network": "A24"},
+        {"title": "The Fall Guy", "year": "2024", "type": "film", "role": "Jody Moreno", "network": "Universal Pictures"},
+        {"title": "Oppenheimer", "year": "2023", "type": "film", "role": "Katherine \"Kitty\" Oppenheimer", "network": "Universal Pictures"},
+        {"title": "Pain Hustlers", "year": "2023", "type": "film", "role": "Liza Drake", "network": "Netflix"},
+        {"title": "The English", "year": "2022", "type": "series", "role": "Cornelia Locke", "network": "BBC Two / Amazon Prime Video"},
+        {"title": "Jungle Cruise", "year": "2021", "type": "film", "role": "Lily Houghton", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "A Quiet Place Part II", "year": "2020", "type": "film", "role": "Evelyn Abbott", "network": "Paramount Pictures"},
+        {"title": "Wild Mountain Thyme", "year": "2020", "type": "film", "role": "Rosemary Muldoon", "network": "Bleecker Street"},
+        {"title": "Mary Poppins Returns", "year": "2018", "type": "film", "role": "Mary Poppins", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "A Quiet Place", "year": "2018", "type": "film", "role": "Evelyn Abbott", "network": "Paramount Pictures"},
+        {"title": "The Girl on the Train", "year": "2016", "type": "film", "role": "Rachel Watson", "network": "Universal Pictures"},
+        {"title": "The Huntsman: Winter's War", "year": "2016", "type": "film", "role": "Queen Freya", "network": "Universal Pictures"},
+        {"title": "Sicario", "year": "2015", "type": "film", "role": "Kate Macer", "network": "Lionsgate"},
+        {"title": "Into the Woods", "year": "2014", "type": "film", "role": "The Baker's Wife", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "Edge of Tomorrow", "year": "2014", "type": "film", "role": "Rita Vrataski", "network": "Warner Bros. Pictures"},
+        {"title": "Looper", "year": "2012", "type": "film", "role": "Sara", "network": "Sony Pictures Entertainment"},
+        {"title": "The Five-Year Engagement", "year": "2012", "type": "film", "role": "Violet Barnes", "network": "Universal Pictures"},
+        {"title": "Salmon Fishing in the Yemen", "year": "2011", "type": "film", "role": "Harriet Chetwode-Talbot", "network": "CBS Films"},
+        {"title": "The Adjustment Bureau", "year": "2011", "type": "film", "role": "Elise Sellas", "network": "Universal Pictures"},
+        {"title": "The Young Victoria", "year": "2009", "type": "film", "role": "Queen Victoria", "network": "Apparition"},
+        {"title": "Sunshine Cleaning", "year": "2008", "type": "film", "role": "Norah Lorkowski", "network": "Overture Films"},
+        {"title": "The Devil Wears Prada", "year": "2006", "type": "film", "role": "Emily Charlton", "network": "20th Century Fox"},
+        {"title": "My Summer of Love", "year": "2004", "type": "film", "role": "Tamsin", "network": "Focus Features"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/List_of_Emily_Blunt_performances",
+      "stylists": [
+        {"name": "Jessica Paster", "source": "https://www.cinemablend.com/movies/emily-blunt-makes-stylist-joke-haute-couture-dress-devil-wears-prada-2-carpet"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "The Devil Wears Prada 2",
+      "slug": "the-devil-wears-prada-2",
+      "type": "film",
+      "years": "2026",
+      "network": "20th Century Studios",
+      "costume_designers": ["Molly Rogers"],
+      "costume_source": "https://www.dazeddigital.com/fashion/article/70154/1/the-devil-wears-prada-2-costume-designer-molly-rogers-interview-anna-wintour",
+      "coverage": "high",
+      "articles": [
+        "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
+        "https://www.aol.com/emily-blunt-main-character-pinstripe-191100074.html",
+        "https://graziamagazine.com/us/articles/devil-wears-prada-emily-blunt-stanley-tucci-fashion-photos/",
+        "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
+        "https://www.marieclaire.com/fashion/emily-blunt-custom-coach-sweater-the-devil-wears-prada-2",
+        "https://www.dazeddigital.com/fashion/article/70154/1/the-devil-wears-prada-2-costume-designer-molly-rogers-interview-anna-wintour",
+        "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop"
+      ]
+    },
+    {
+      "title": "Disclosure Day",
+      "slug": "disclosure-day",
+      "type": "film",
+      "years": "2026",
+      "network": "Universal Pictures",
+      "costume_designers": ["Paul Tazewell"],
+      "costume_source": "https://www.indiewire.com/features/commentary/disclosure-day-emily-blunt-sneakers-1235199317/",
+      "coverage": "low",
+      "articles": [
+        "https://www.indiewire.com/features/commentary/disclosure-day-emily-blunt-sneakers-1235199317/"
+      ]
+    },
+    {
+      "title": "The Fall Guy",
+      "slug": "the-fall-guy",
+      "type": "film",
+      "years": "2024",
+      "network": "Universal Pictures",
+      "costume_designers": ["Sarah Evelyn"],
+      "costume_source": "https://theartofcostume.com/2024/11/27/action-adventure-and-style-the-fall-guy-costume-designers-sarah-evelyn-and-annie-loppert-talk-action-and-ryan-gosling/",
+      "coverage": "low",
+      "articles": [
+        "https://theartofcostume.com/2024/11/27/action-adventure-and-style-the-fall-guy-costume-designers-sarah-evelyn-and-annie-loppert-talk-action-and-ryan-gosling/",
+        "https://www.newsbytesapp.com/news/entertainment/heres-how-emily-blunts-the-fall-guy-look-was-finalized/story"
+      ]
+    },
+    {
+      "title": "Pain Hustlers",
+      "slug": "pain-hustlers",
+      "type": "film",
+      "years": "2023",
+      "network": "Netflix",
+      "costume_designers": ["Colleen Atwood"],
+      "costume_source": "https://malaysia.news.yahoo.com/emily-blunts-pain-hustlers-looks-160000854.html",
+      "coverage": "low",
+      "articles": [
+        "https://malaysia.news.yahoo.com/emily-blunts-pain-hustlers-looks-160000854.html"
+      ]
+    },
+    {
+      "title": "A Quiet Place Part II",
+      "slug": "a-quiet-place-part-ii",
+      "type": "film",
+      "years": "2020",
+      "network": "Paramount Pictures",
+      "costume_designers": ["Kasia Walicka-Maimone"],
+      "costume_source": "https://www.rottentomatoes.com/m/a_quiet_place_part_ii/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Wild Mountain Thyme",
+      "slug": "wild-mountain-thyme",
+      "type": "film",
+      "years": "2020",
+      "network": "Bleecker Street",
+      "costume_designers": ["Triona Lillis"],
+      "costume_source": "https://www.rottentomatoes.com/m/wild_mountain_thyme/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "A Quiet Place",
+      "slug": "a-quiet-place",
+      "type": "film",
+      "years": "2018",
+      "network": "Paramount Pictures",
+      "costume_designers": ["Kasia Walicka-Maimone"],
+      "costume_source": "https://www.rottentomatoes.com/m/a_quiet_place/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Girl on the Train",
+      "slug": "the-girl-on-the-train",
+      "type": "film",
+      "years": "2016",
+      "network": "Universal Pictures",
+      "costume_designers": ["Ann Roth", "Michelle Matland"],
+      "costume_source": "https://www.rottentomatoes.com/m/the_girl_on_the_train_2016/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Sicario",
+      "slug": "sicario",
+      "type": "film",
+      "years": "2015",
+      "network": "Lionsgate",
+      "costume_designers": ["Renée April"],
+      "costume_source": "https://www.rottentomatoes.com/m/sicario_2015/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-12",
+      "event": "MoMA Film Benefit presented by Chanel",
+      "place": "New York (Museum of Modern Art)",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/chanel-2026-moma-film-benefit-celebrity-outfits"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-08",
+      "event": "Disclosure Day New York premiere",
+      "place": "New York (David H. Koch Theater)",
+      "kind": "premiere",
+      "articles": [
+        "https://cinemablend.com/movies/confused-how-emily-blunt-slat-corset-disclosure-day-red-carpet-new-york-dress",
+        "https://www.hola.com/moda/20260610906262/emily-blunt-reina-de-la-alfombra-roja-ultimos-looks-analisis-experto/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-06",
+      "event": "Watch What Happens Live with Andy Cohen (Disclosure Day press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thefashionspot.com/?p=955804"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-05",
+      "event": "Disclosure Day UK photocall",
+      "place": "London (Rose Court)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/emily-blunt-erdem-disclosure-day-red-carpet",
+        "https://www.yournextshoes.com/?p=467899",
+        "https://www.hola.com/moda/20260610906262/emily-blunt-reina-de-la-alfombra-roja-ultimos-looks-analisis-experto/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-04",
+      "event": "Disclosure Day UK premiere",
+      "place": "London (Cineworld Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/905619/emily-blunt-steals-the-show-in-dazzling-lilac-gown-on-the-red-carpet/",
+        "https://www.yournextshoes.com/?p=467899"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-06-02",
+      "event": "Disclosure Day Paris premiere",
+      "place": "Paris (Le Grand Rex)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/emily-blunt-alaia-disclosure-day-red-carpet",
+        "https://www.yournextshoes.com/?p=467899"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York (Metropolitan Museum of Art)",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.cosmopolitanme.com/fashion/emily-blunt-ashi-studio-2026-met-gala",
+        "https://vogue.sg/emily-blunt-met-gala-2026-mikimoto/",
+        "https://www.hola.com/moda/20260610906262/emily-blunt-reina-de-la-alfombra-roja-ultimos-looks-analisis-experto/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-24",
+      "event": "The Devil Wears Prada 2 London photocall",
+      "place": "London (V&A South Kensington)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.yournextshoes.com/?p=464503",
+        "https://www.hola.com/moda/20260610906262/emily-blunt-reina-de-la-alfombra-roja-ultimos-looks-analisis-experto/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "The Devil Wears Prada 2 European premiere",
+      "place": "London (Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/devil-wears-prada-2-red-carpet-london/",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+        "https://www.hellomagazine.com/us/897268/anne-hathaway-emily-blunt-devil-wears-prada-2-london-premiere/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "A Night With Runway gala reception (The Devil Wears Prada 2)",
+      "place": "London (National Gallery)",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+        "https://www.marieclaire.com.au/fashion/red-carpet/the-devil-wears-prada-2-press-tour-looks/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-20",
+      "event": "The Devil Wears Prada 2 world premiere",
+      "place": "New York (Lincoln Center)",
+      "kind": "premiere",
+      "articles": [
+        "https://schiaparelli.com/blogs/news/emily-blunt-wears-schiaparelli-haute-couture-to-the-devil-wears-prada-2-world-premiere",
+        "https://www.wmagazine.com/fashion/emily-blunt-celebrity-style-devil-wears-prada-2",
+        "https://www.cinemablend.com/movies/emily-blunt-makes-stylist-joke-haute-couture-dress-devil-wears-prada-2-carpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-20",
+      "event": "The Devil Wears Prada 2 New York premiere after-party",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+        "https://www.wmagazine.com/fashion/emily-blunt-celebrity-style-devil-wears-prada-2"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-13",
+      "event": "National Board of Review Awards Gala",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.aol.com/articles/emily-blunt-studs-nbr-awards-153900942.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "Golden Globes 2026",
+      "place": "Beverly Hills (The Beverly Hilton)",
+      "kind": "award show",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/emily-blunt-golden-globes-dress-white-dress/",
+        "https://www.numeronetherlands.com/fashion/golden-globes-stacy-martin-amp-emily-blunt-cut-to-measure-by-louis-vuitton",
+        "https://www.aol.com/articles/emily-blunt-sharp-louis-vuitton-014500379.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-11-16",
+      "event": "16th Governors Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://schiaparelli.com/en/blogs/news/emily-blunt-wears-schiaparelli-at-the-16th-governors-awards",
+        "https://www.aol.com/articles/emily-blunts-vibrant-schiaparelli-gown-152200855.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09",
+      "event": "The Smashing Machine Los Angeles premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.aol.com/articles/emily-blunt-drips-diamonds-red-175200293.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-24",
+      "event": "The Smashing Machine UK premiere (BAFTA special screening)",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/857859/emily-blunt-backless-mini-dress-and-sheer-polkadot-tights",
+        "https://www.cinemablend.com/movies/emily-blunt-cool-berlin-mini-dress-thumbholes-proves-brown-in-for-fall",
+        "https://www.aol.com/articles/emily-blunts-caramel-look-takes-202800608.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-08",
+      "event": "The Smashing Machine premiere, Toronto International Film Festival",
+      "place": "Toronto (Princess of Wales Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/854657/emily-blunts-sheer-red-carpet-outfit-tiff",
+        "https://www.aol.com/emily-blunts-tiff-look-may-140500803.html",
+        "https://www.marieclaire.com/fashion/celebrity-style/emily-blunt-toronto-international-film-festival-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-01",
+      "event": "The Smashing Machine premiere, Venice Film Festival",
+      "place": "Venice",
+      "kind": "premiere",
+      "articles": [
+        "https://www.aol.com/emily-blunt-sparkles-sculptural-gown-132235142.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-06-10",
+      "event": "American Institute for Stuttering 19th Annual Gala",
+      "place": "New York (583 Park Avenue)",
+      "kind": "event",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/837401/emily-blunt-stuns-in-princess-kate-approved-designer-two-piece"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-13",
+      "event": "IF New York premiere",
+      "place": "New York (SVA Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://malaysia.news.yahoo.com/emily-blunt-john-krasinski-step-022017964.html",
+        "https://hellomagazine.com/hfm/fashion-trends/553040/emily-blunt-70s-pink-plunging-gown-if-premiere-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-08",
+      "event": "The Kelly Clarkson Show (The Fall Guy press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://sg.news.yahoo.com/emily-blunt-plays-patterns-satin-122935380.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-30",
+      "event": "The Fall Guy Los Angeles premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/emily-blunt-sparkles-sequined-orange-153146077.html",
+        "https://malaysia.news.yahoo.com/emily-blunt-electric-orange-beaded-162200312.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-04-23",
+      "event": "The Fall Guy Paris premiere",
+      "place": "Paris (UGC Normandie)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/emily-blunt-loewe-the-fall-guy-premiere-paris",
+        "https://thezoereport.com/culture/emily-blunt-loewe-vegetable-matching-set",
+        "https://uk.news.yahoo.com/emily-blunt-embraces-quirky-turnip-150258997.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-22",
+      "event": "The Fall Guy London special screening",
+      "place": "London (BFI IMAX Waterloo)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/emily-blunt-shines-gold-black-205122787.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-19",
+      "event": "The Fall Guy Berlin premiere",
+      "place": "Berlin",
+      "kind": "premiere",
+      "articles": [
+        "https://uk.news.yahoo.com/emily-blunt-favors-florals-embroidered-135943754.html",
+        "https://www.yahoo.com/entertainment/emily-blunt-keeps-simple-jimmy-203518267.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-03-10",
+      "event": "Oscars 2024",
+      "place": "Los Angeles (Hollywood)",
+      "kind": "award show",
+      "articles": [
+        "https://graziamagazine.com/us/articles/oscars-2024-emily-blunt/",
+        "https://www.etonline.com/emily-blunt-and-john-krasinski-perfectly-coordinate-at-2024-oscars-220974",
+        "https://www.goodmorningamerica.com/style/story/emily-blunt-florence-pugh-wore-gravity-defying-2024-108009416"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-18",
+      "event": "BAFTA Film Awards 2024",
+      "place": "London (Royal Festival Hall)",
+      "kind": "award show",
+      "articles": [
+        "https://www.yahoo.com/entertainment/emily-blunt-glitters-beaded-gown-141550336.html",
+        "https://www.wmagazine.com/fashion/emily-blunt-style-evolution-fashion"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-01-07",
+      "event": "Golden Globes 2024",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://malaysia.news.yahoo.com/emily-blunt-wore-sheer-ombr-004621162.html",
+        "https://www.wmagazine.com/fashion/emily-blunt-style-evolution-fashion"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}
