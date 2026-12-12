@@ -8,20 +8,6 @@
       "source": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dwdfd7d803/images/large/8267287f98c1500abb3cba7cf1831f6a.png?sw=750&sh=750&sm=fit&sfrm=png",
       "fetched": "2026-12-12"
     },
-    "https://int.claudiepierlot.com/en/p/tie-up-printed-shorts/etincellee20/3609140371871.html": {
-      "image": "products/claudie-pierlot-tie-up-printed-shorts-37c5ad.jpg",
-      "w": 409,
-      "h": 600,
-      "source": "https://int.claudiepierlot.com/dw/image/v2/BCND_PRD/on/demandware.static/-/Sites-claudie-master-catalog/default/dwa6b96a9f/images/hi-res/Claudie_CFPSH00053-H009_H_1.jpg",
-      "fetched": "2026-12-12"
-    },
-    "https://bernadetteantwerp.com/en-us/products/dress-bowery-black-buttercups": {
-      "image": "products/bernadette-bowery-dress-257ba9.jpg",
-      "w": 450,
-      "h": 600,
-      "source": "https://cdn.shopify.com/s/files/1/0258/1672/7588/files/DRESSBOWERYBLACK-GREY_ca8d7c5b-0fa2-4c0e-bd89-f5dc2801d28e.jpg?v=1750778407",
-      "fetched": "2026-12-12"
-    },
     "https://www.fwrd.com/product-khaite-fritz-top-in-dahlia/KTAH-WS284/": {
       "image": "products/khaite-fritz-top-84d25b.jpg",
       "w": 387,
@@ -644,6 +630,27 @@
       "h": 600,
       "source": "https://media.marcjacobs.com/match/Product_Style_Code/3F3FBO001F02/NRF/001/Sequence/MAIN/?preset=PDP_CAROUSEL_450",
       "fetched": "2026-12-12"
+    },
+    "https://www.ladoublej.com/en-us/hidden-gems/anorak-jacket-DOW0009FAI001CHY0003.html": {
+      "image": "products/la-doublej-anorak-jacket-a04c1b.jpg",
+      "w": 471,
+      "h": 600,
+      "source": "https://www.ladoublej.com/on/demandware.static/-/Sites-11/default/dw7e72b406/images/zoom/DOW0009FAI001_CHY0003_0.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.messika.com/us_en/rose-gold-diamond-sliding-chain-necklace-lucky-move-07396-pg": {
+      "image": "products/messika-lucky-move-necklace-small-model-b2e21e.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.messika.com/media-cms/messika_paris_-_collier_lucky_move_pm_vue_6_07396_p-1200x1200.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.messika.com/us_en/white-gold-diamond-double-pave-ring-glamazone-05671-wg": {
+      "image": "products/messika-glam-azone-double-pave-diamond-ring-0c7fa1.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.messika.com/media-cms/bague-diamant-or-blanc-glamazone-2-rangs-pavee-05671_1-1200x1200.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -659,69 +666,15 @@
       "file": "data/titles/challengers.json",
       "tried": "2026-12-12"
     },
-    "https://sebline.fr/products/women-embroidered-smoking-jacket-green-and-white": {
-      "reason": "page HTTP 429",
-      "label": "Sebline Embroidered Smoking Jacket",
-      "file": "data/titles/emily-in-paris.json",
-      "tried": "2026-12-12"
-    },
-    "https://huishanzhang.com/products/mirabel-coat-jade-jacuard-aw25-preorder": {
-      "reason": "page HTTP 429",
-      "label": "Huishan Zhang Mirabel Double-Breasted Floral Jacquard Coat",
-      "file": "data/titles/emily-in-paris.json",
-      "tried": "2026-12-12"
-    },
-    "https://huishanzhang.com/products/sidra-dress-jade-jacquard-aw25-preorder": {
-      "reason": "page HTTP 429",
-      "label": "Huishan Zhang Sidra Floral Jacquard Midi Dress",
-      "file": "data/titles/emily-in-paris.json",
-      "tried": "2026-12-12"
-    },
-    "https://antoniomarras.com/products/ss25-women-bustier-dress-ibiscus-print": {
-      "reason": "page HTTP 429",
-      "label": "Antonio Marras Bustier Dress Ibiscus Print",
-      "file": "data/titles/emily-in-paris.json",
-      "tried": "2026-12-12"
-    },
     "https://katebarton.com/products/goldfish-accessory-bag": {
       "reason": "page HTTP 429",
       "label": "Kate Barton Goldfish Accessory Bag",
       "file": "data/titles/emily-in-paris.json",
       "tried": "2026-12-12"
     },
-    "https://www.markgongstudio.com/products/bow-tie-bodice-top": {
-      "reason": "page HTTP 429",
-      "label": "Markgong Bow Tie Bodice Top",
-      "file": "data/titles/emily-in-paris.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.markgongstudio.com/products/bow-tie-mini-skirt": {
-      "reason": "page HTTP 429",
-      "label": "Markgong Bow Tie Mini Skirt",
-      "file": "data/titles/emily-in-paris.json",
-      "tried": "2026-12-12"
-    },
     "https://mesh--mesh.com/products/alhambra-bag-in-ruby": {
       "reason": "page HTTP 429",
       "label": "Mesh Mesh Alhambra Bag",
-      "file": "data/titles/emily-in-paris.json",
-      "tried": "2026-12-12"
-    },
-    "https://marykatrantzou.com/products/emile-dress-embroidered-farinifera": {
-      "reason": "page HTTP 429",
-      "label": "Mary Katrantzou Emile Dress",
-      "file": "data/titles/emily-in-paris.json",
-      "tried": "2026-12-12"
-    },
-    "https://barbarabui.com/en-uk/products/veste-de-costume-en-gabardine-de-laine-rouge-e1210deg-23": {
-      "reason": "page HTTP 429",
-      "label": "Barbara Bui Suit jacket in red wool gabardine",
-      "file": "data/titles/emily-in-paris.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.lalingi.com/products/silver-metal-meleni-bag": {
-      "reason": "page HTTP 429",
-      "label": "L'Alingi Silver Plated Metal Meleni Bag",
       "file": "data/titles/emily-in-paris.json",
       "tried": "2026-12-12"
     },
@@ -1365,6 +1318,36 @@
       "reason": "page HTTP 429",
       "label": "DeMellier The Hudson",
       "file": "data/appearances/kristen-bell.json",
+      "tried": "2026-12-12"
+    },
+    "https://vassiliszoulias.com/collections/emily-in-paris/products/vertigo-short-jacket": {
+      "reason": "page HTTP 429",
+      "label": "Vassilis Zoulias Vertigo short jacket",
+      "file": "data/titles/emily-in-paris.json",
+      "tried": "2026-12-12"
+    },
+    "https://ozias.fr/products/the-panther?variant=45215016026378": {
+      "reason": "page HTTP 429",
+      "label": "Ozias The Panther",
+      "file": "data/titles/emily-in-paris.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.ottomanhands.com/products/aristea-earrings": {
+      "reason": "page HTTP 429",
+      "label": "Ottoman Hands Aristea Pearl and Gold Bead Hoop Earrings",
+      "file": "data/titles/emily-in-paris.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.ottomanhands.com/products/jale-antique-hoop-earrings": {
+      "reason": "page HTTP 429",
+      "label": "Ottoman Hands Jale Antique Gold Hoop Earrings",
+      "file": "data/titles/emily-in-paris.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.ottomanhands.com/products/tesoro-hand-hammered-double-chain-drop-earrings": {
+      "reason": "page HTTP 429",
+      "label": "Ottoman Hands Tesoro Chain Drop Earrings",
+      "file": "data/titles/emily-in-paris.json",
       "tried": "2026-12-12"
     }
   }

@@ -1,0 +1,358 @@
+{
+  "titles": [
+    {
+      "slug": "emily-in-paris",
+      "title": "Emily in Paris",
+      "type": "series",
+      "years": "2020–",
+      "network": "Netflix",
+      "costume_designers": [
+        "Marylin Fitoussi",
+        "Patricia Field (consulting costume designer, seasons 1–2)"
+      ],
+      "costume_source": "https://about.netflix.com/en/news/emily-in-paris-costume-designers-go-for-bolder-and-brighter-in-season-2"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "lily-collins",
+      "title": "emily-in-paris",
+      "character": "Emily Cooper",
+      "season": 2,
+      "episode": 4,
+      "episode_title": null,
+      "scene": "At the office in episode 4",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Vassilis Zoulias",
+          "name": "Vertigo short jacket",
+          "color": "Yellow floral",
+          "price": "€520 (Dec 2026)",
+          "product_url": "https://vassiliszoulias.com/collections/emily-in-paris/products/vertigo-short-jacket",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
+          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022, Patricia Field's favorite season 2 looks: in episode 4 Emily wears a 'Vassilis Zoulias cape', linked in the text to this jacket. Vassilis Zoulias lists it in its own 'Emily in Paris' collection ('Spotted on Emily'); Variety's still matches the brand's photo."
+        },
+        {
+          "category": "dress",
+          "brand": "Mary Katrantzou",
+          "name": "Dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
+          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022: 'a Marie Katrantzou dress' in the episode 4 look; Bustle (Dec 2021) also names a Mary Katrantzou dress with the Vassilis Zoulias jacket."
+        },
+        {
+          "category": "boots",
+          "brand": "Maison Skorpios",
+          "name": "Knee-high boots",
+          "color": "Brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/emily-in-paris-outfits-season-2",
+          "source_note": "Bustle (Avery Matera), Dec 23, 2021: 'knee-high boots from Maison Skorpios' with the Mary Katrantzou dress and Vassilis Zoulias jacket; Variety (Feb 2022) calls them 'brown Scorpios boots'."
+        },
+        {
+          "category": "hat",
+          "brand": "Shein",
+          "name": "Two-Tone Plaid Pattern Bucket Hat",
+          "color": "Black and white check",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
+          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022: 'a checkered hat from Shein', linked in the text to Shein's Two-Tone Plaid Pattern Bucket Hat."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "title": "emily-in-paris",
+      "character": "Emily Cooper",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Out for a morning jog",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "La DoubleJ",
+          "name": "Anorak Jacket",
+          "color": "Black Cherries",
+          "price": "$1,150 (Dec 2026)",
+          "product_url": "https://www.ladoublej.com/en-us/hidden-gems/anorak-jacket-DOW0009FAI001CHY0003.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/emily-in-paris-season-3-outfits",
+          "source_note": "Bustle (Dominique Norman), Dec 22, 2022: 'Even when going for a morning jog, Emily wears designer labels. This jacket ... comes courtesy of Italian brand Le Double J', linked in the text to La DoubleJ's Anorak Jacket in Black Cherries."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "title": "emily-in-paris",
+      "character": "Emily Cooper",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Messika Lucky Move necklace, season 3 (scene not given)",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "Messika",
+          "name": "Lucky Move Necklace, Small Model",
+          "color": "Pink gold",
+          "price": "$4,320 (Dec 2026)",
+          "product_url": "https://www.messika.com/us_en/rose-gold-diamond-sliding-chain-necklace-lucky-move-07396-pg",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.jckonline.com/editorial-article/parisian-jewelers-netflix-emily/",
+          "source_note": "JCK (Karen Dybis), Dec 21, 2022, on season 3: 'Emily Cooper will wear the Lucky Move PM necklace and the Glam'Azone double pavé ring', with the pink gold necklace linked in the text."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "title": "emily-in-paris",
+      "character": "Emily Cooper",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Messika Glam'Azone ring, season 3 (scene not given)",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "Messika",
+          "name": "Glam'Azone Double Pavé Diamond Ring",
+          "color": "White gold",
+          "price": "$9,390 (Dec 2026)",
+          "product_url": "https://www.messika.com/us_en/white-gold-diamond-double-pave-ring-glamazone-05671-wg",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.jckonline.com/editorial-article/parisian-jewelers-netflix-emily/",
+          "source_note": "JCK (Karen Dybis), Dec 21, 2022, on season 3: Emily wears 'the Glam'Azone double pavé ring', linked in the text to the white gold version."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "title": "emily-in-paris",
+      "character": "Emily Cooper",
+      "season": 4,
+      "episode": 1,
+      "episode_title": null,
+      "scene": "Head-to-toe yellow, out with Mindy in matching monochrome looks",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Possery",
+          "name": "Chemisette en Cuir Sabadell Waxy",
+          "color": "Jaune",
+          "price": "€987 (Dec 2026)",
+          "product_url": "https://possery.com/en/products/chemisette-en-cuir-sabadell-waxy",
+          "alt_urls": [],
+          "photo": false,
+          "status": "confirmed",
+          "source": "https://fashionunited.com/news/fashion/emily-in-paris-who-wears-what-in-season-4/2024082361542",
+          "source_note": "FashionUnited (Julia Garel), Aug 23, 2024: Emily 'rocks the Sabadell Waxy leather jacket by Parisian brand Possery.' Possery's own page says the Sabadell Waxy was seen in Emily in Paris in yellow (jaune). Marie Claire UK (Aug 2024) puts the all-yellow look in the first episode."
+        },
+        {
+          "category": "top",
+          "brand": "By Malene Birger",
+          "name": "Sheer ruffled blouse",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'The all-yellow Emily ... tops a sheer Marlene Birger ruffled blouse and Isabel Marant corduroy miniskirt with a yellow wax jacket from Possery.'"
+        },
+        {
+          "category": "skirt",
+          "brand": "Isabel Marant",
+          "name": "Corduroy miniskirt",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'Isabel Marant corduroy miniskirt' in the all-yellow look."
+        },
+        {
+          "category": "bag",
+          "brand": "Silvia Tcherassi",
+          "name": "Fringed bag",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'a quirky Silvia Tcherassi fringed bag'."
+        },
+        {
+          "category": "other",
+          "brand": "Marni",
+          "name": "Checkered socks",
+          "color": "Yellow check",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'yellow checkered Marni socks'."
+        },
+        {
+          "category": "shoes",
+          "brand": "Sergio Rossi",
+          "name": "Platform heels",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'platform Sergio Rossi heels'."
+        },
+        {
+          "category": "other",
+          "brand": "Lelet NY",
+          "name": "Pony cuff",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'a Lelet NY pony cuff in her hair'."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "title": "emily-in-paris",
+      "character": "Emily Cooper",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "At the office, unintentionally coordinating with Geneviève",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Ozias",
+          "name": "The Panther",
+          "color": "Black",
+          "price": "€1,490 (Dec 2026)",
+          "product_url": "https://ozias.fr/products/the-panther?variant=45215016026378",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.russh.com/emily-in-paris-season-4-where-to-buy/",
+          "source_note": "RUSSH (Cassandra Dimitroff), Sep 16, 2024, links 'Ozias bag' in its text to Ozias's The Panther for this look. W Magazine (June 2024) calls it 'a fur-lined shoulder bag from Ozias' and Marie Claire UK (Aug 2024) 'a black Ozias handbag'; W's still matches the brand's photo."
+        },
+        {
+          "category": "jacket",
+          "brand": "Miu Miu",
+          "name": "Red leather jacket",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'Emily wears a Miu Miu red leather jacket, floral black and white tie, checked shirt from Ralph Lauren spring 2014, and a fur-lined shoulder bag from Ozias.'"
+        },
+        {
+          "category": "shirt",
+          "brand": "Ralph Lauren",
+          "name": "Checked shirt",
+          "color": "Black and white check",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'checked shirt from Ralph Lauren spring 2014'."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "title": "emily-in-paris",
+      "character": "Emily Cooper",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "With a navy-and-white striped top, hair pulled back",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Ottoman Hands",
+          "name": "Aristea Pearl and Gold Bead Hoop Earrings",
+          "color": "Gold",
+          "price": "£69 (Dec 2026)",
+          "product_url": "https://www.ottomanhands.com/products/aristea-earrings",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.ottomanhands.com/products/aristea-earrings",
+          "source_note": "Ottoman Hands' own product page: 'As worn by Lily Collins on Netflix's Emily in Paris.' HELLO! (Dulcie Troup, Jan 2023, written in partnership with an advertiser) lists them 'AS WORN BY EMILY' with a still of the scene."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "title": "emily-in-paris",
+      "character": "Emily Cooper",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "With a green-and-white printed bomber jacket and an 'E' initial necklace",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Ottoman Hands",
+          "name": "Jale Antique Gold Hoop Earrings",
+          "color": "Gold",
+          "price": "£49 (Dec 2026)",
+          "product_url": "https://www.ottomanhands.com/products/jale-antique-hoop-earrings",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.hellomagazine.com/fashion/20230127162882/ottoman-hands-seen-emily-in-paris/",
+          "source_note": "HELLO! (Dulcie Troup), Jan 27, 2023, written in partnership with an advertiser: 'AS WORN BY EMILY: Jale Antique Gold Hoop Earrings', with a still of the scene. Ottoman Hands lists them in its 'Emily in Paris Jewellery' collection with a photo of Collins wearing them."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "title": "emily-in-paris",
+      "character": "Emily Cooper",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "In a green blazer over a pink collar, raising a glass at a table",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Ottoman Hands",
+          "name": "Tesoro Chain Drop Earrings",
+          "color": "Gold",
+          "price": "£49 (Dec 2026)",
+          "product_url": "https://www.ottomanhands.com/products/tesoro-hand-hammered-double-chain-drop-earrings",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.hellomagazine.com/fashion/20230127162882/ottoman-hands-seen-emily-in-paris/",
+          "source_note": "HELLO! (Dulcie Troup), Jan 27, 2023, written in partnership with an advertiser: 'AS WORN BY EMILY: Tesoro Hand-Hammered Earrings', with a still of the scene. Ottoman Hands lists them in its 'Emily in Paris Jewellery' collection with a photo of Collins wearing them."
+        }
+      ]
+    }
+  ]
+}
