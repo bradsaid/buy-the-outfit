@@ -35,8 +35,7 @@ const FORCE = process.env.FORCE === '1';
 // Captions that credit a photo agency: the picture is the agency's, not the posting account's.
 const AGENCY = /\b(getty|backgrid|splash news|shutterstock|gc images|mega agency|bauer-griffin|the image direct|xny\/star max|star max|aeon|wireimage|filmmagic|rex features|ap photo|reuters|afp|pa images|abaca|sipa)\b/i;
 const RECHECK = FORCE || process.env.RECHECK === '1';
-const WIKI_UA = 'FindTheLook-static-build/1.0 (static site build script; low volume)';
-const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
+const UA = require('./ua');
 const today = new Date().toISOString().slice(0, 10);
 const FREE = /^(CC BY(-SA)? \d(\.\d)?( [A-Za-z-]+)?|CC0( 1\.0)?|Public domain|PD.*)$/i;
 
@@ -98,7 +97,7 @@ async function leadImage(wikiUrl) {
   const m = String(wikiUrl || '').match(/^https:\/\/(\w+)\.wikipedia\.org\/wiki\/(.+)$/);
   if (!m) return null;
   const api = `https://${m[1]}.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=name&format=json&formatversion=2&titles=${m[2]}`;
-  const r = await get(api, WIKI_UA);
+  const r = await get(api, UA);
   if (!r.ok) throw new Error(`Wikipedia API HTTP ${r.status}`);
   const page = ((await r.json()).query || {}).pages?.[0];
   return page && page.pageimage ? `File:${page.pageimage.replace(/_/g, ' ')}` : null;
@@ -106,7 +105,7 @@ async function leadImage(wikiUrl) {
 
 async function fetchCommons(title, width) {
   const api = `https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=${width}&format=json&formatversion=2&titles=${encodeURIComponent(title)}`;
-  const r = await get(api, WIKI_UA);
+  const r = await get(api, UA);
   if (!r.ok) throw new Error(`Commons API HTTP ${r.status}`);
   const page = ((await r.json()).query || {}).pages?.[0];
   if (!page || page.missing || !page.imageinfo) throw new Error('not a file on Wikimedia Commons (a photo kept only on Wikipedia may not be free)');
@@ -114,7 +113,7 @@ async function fetchCommons(title, width) {
   const meta = (k) => strip((ii.extmetadata[k] || {}).value);
   const license = meta('LicenseShortName');
   if (!FREE.test(license)) throw new Error(`license "${license}" doesn't allow reuse`);
-  const img = await get(ii.thumburl || ii.url, WIKI_UA, 'image/jpeg,image/png,image/*');
+  const img = await get(ii.thumburl || ii.url, UA, 'image/jpeg,image/png,image/*');
   if (!img.ok) throw new Error(`photo HTTP ${img.status}`);
   const buf = Buffer.from(await img.arrayBuffer());
   // Our copy's file name leaves out personal-life words a Commons title may carry.
@@ -158,7 +157,7 @@ async function commons(title, width, label) {
 // ---------- Instagram ----------
 async function checkPost(url, label) {
   const code = url.match(/\/p\/([^/]+)\//)[1];
-  const r = await get(`https://www.instagram.com/p/${code}/embed/captioned/`, BROWSER_UA);
+  const r = await get(`https://www.instagram.com/p/${code}/embed/captioned/`, UA);
   const out = { checked: today, ok: false };
   if (!r.ok) { out.reason = `embed page HTTP ${r.status}`; return out; }
   const html = await r.text();
@@ -173,7 +172,7 @@ async function checkPost(url, label) {
   const img = (html.match(/class="EmbeddedMediaImage"[^>]*src="([^"]+)"/) || [])[1];
   if (img) {
     try {
-      const ir = await get(img.replace(/&amp;/g, '&'), BROWSER_UA, 'image/*');
+      const ir = await get(img.replace(/&amp;/g, '&'), UA, 'image/*');
       if (ir.ok) { fs.mkdirSync(REVIEW_DIR, { recursive: true }); fs.writeFileSync(path.join(REVIEW_DIR, `${code}.jpg`), Buffer.from(await ir.arrayBuffer())); out.review = `reports/instagram/${code}.jpg`; }
     } catch { /* review copy is optional */ }
   }

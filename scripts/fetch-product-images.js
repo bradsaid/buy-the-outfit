@@ -33,7 +33,7 @@ const OUT_DIR = path.join(ROOT, 'src/assets/products');
 const MAX = 600;
 const FORCE = process.env.FORCE === '1';
 const RETRY = FORCE || process.env.RETRY === '1';
-const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
+const UA = require('./ua');
 const today = new Date().toISOString().slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const PLACEHOLDER = /fallback|placeholder|no[-_]?image|default[-_]?(image|og|share)|og[-_]?(image|default)\.|share[-_]?image|\/logo[^/]*\.(png|jpe?g|svg|webp)/i;

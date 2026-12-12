@@ -10,7 +10,7 @@ const BRAND_SPELLINGS = { bulgari: ['bvlgari'], 'sa su phi': ['sasuphi'], 'saint
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');
-const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36';
+const UA = require('./ua');
 const norm = (s) => String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&amp;/g, '&').replace(/[’'`]/g, '').replace(/\s+/g, ' ');
 const STOP = new Set(['the', 'and', 'with', 'for', 'in', 'a', 'of', 'her', 'from', 'made', 'worn', 'custom', 'vintage', 'dress', 'top', 'set', 'style', 'bought', 'show', 'film']);
 const only = process.argv[2];
