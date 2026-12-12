@@ -2,5 +2,183 @@
   "slug": "jenna-ortega",
   "name": "Jenna Ortega",
   "bio": "Jenna Ortega began acting as a child, playing the young Jane in The CW's Jane the Virgin and leading Disney Channel's Stuck in the Middle (2016–2018). She appeared in Netflix's You (2019) and the horror films Scream (2022), X (2022) and Scream VI (2023). Since 2022 she has starred as Wednesday Addams in Netflix's Wednesday, earning Golden Globe, Emmy and SAG nominations, and she played Astrid Deetz in Beetlejuice Beetlejuice (2024).",
-  "bio_source": "https://en.wikipedia.org/wiki/Jenna_Ortega"
+  "bio_source": "https://en.wikipedia.org/wiki/Jenna_Ortega",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Klara and the Sun",
+      "year": "2026",
+      "type": "film",
+      "role": "Klara",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "The Gallerist",
+      "year": "2026",
+      "type": "film",
+      "role": "Kiki Gorman",
+      "network": "Roadside Attractions"
+    },
+    {
+      "title": "Hurry Up Tomorrow",
+      "year": "2025",
+      "type": "film",
+      "role": "Anima",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Death of a Unicorn",
+      "year": "2025",
+      "type": "film",
+      "role": "Ridley Kintner",
+      "network": "A24"
+    },
+    {
+      "title": "Beetlejuice Beetlejuice",
+      "year": "2024",
+      "type": "film",
+      "role": "Astrid Deetz",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Winter Spring Summer or Fall",
+      "year": "2024",
+      "type": "film",
+      "role": "Remi Aguilar",
+      "network": "Republic Pictures"
+    },
+    {
+      "title": "Miller's Girl",
+      "year": "2024",
+      "type": "film",
+      "role": "Cairo Sweet",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Finestkind",
+      "year": "2023",
+      "type": "film",
+      "role": "Mabel",
+      "network": "Paramount+"
+    },
+    {
+      "title": "Scream VI",
+      "year": "2023",
+      "type": "film",
+      "role": "Tara Carpenter",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "Wednesday",
+      "year": "2022–",
+      "type": "series",
+      "role": "Wednesday Addams",
+      "network": "Netflix"
+    },
+    {
+      "title": "American Carnage",
+      "year": "2022",
+      "type": "film",
+      "role": "Camila Montes",
+      "network": "Saban Films"
+    },
+    {
+      "title": "X",
+      "year": "2022",
+      "type": "film",
+      "role": "Lorraine Day",
+      "network": "A24"
+    },
+    {
+      "title": "Studio 666",
+      "year": "2022",
+      "type": "film",
+      "role": "Skye Willow",
+      "network": "Open Road Films"
+    },
+    {
+      "title": "Scream",
+      "year": "2022",
+      "type": "film",
+      "role": "Tara Carpenter",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "The Fallout",
+      "year": "2021",
+      "type": "film",
+      "role": "Vada Cavell",
+      "network": "HBO Max"
+    },
+    {
+      "title": "Yes Day",
+      "year": "2021",
+      "type": "film",
+      "role": "Katie Torres",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Babysitter: Killer Queen",
+      "year": "2020",
+      "type": "film",
+      "role": "Phoebe Atwell",
+      "network": "Netflix"
+    },
+    {
+      "title": "You",
+      "year": "2019",
+      "type": "series",
+      "role": "Ellie Alves",
+      "network": "Netflix"
+    },
+    {
+      "title": "Stuck in the Middle",
+      "year": "2016–2018",
+      "type": "series",
+      "role": "Harley Diaz",
+      "network": "Disney Channel"
+    },
+    {
+      "title": "Richie Rich",
+      "year": "2015",
+      "type": "series",
+      "role": "Darcy",
+      "network": "Netflix"
+    },
+    {
+      "title": "Jane the Virgin",
+      "year": "2014–2019",
+      "type": "series",
+      "role": "Young Jane Villanueva",
+      "network": "The CW"
+    },
+    {
+      "title": "Rake",
+      "year": "2014",
+      "type": "series",
+      "role": "Zoe Leon",
+      "network": "Fox"
+    },
+    {
+      "title": "Insidious: Chapter 2",
+      "year": "2013",
+      "type": "film",
+      "role": "Annie",
+      "network": "FilmDistrict"
+    },
+    {
+      "title": "Iron Man 3",
+      "year": "2013",
+      "type": "film",
+      "role": "Vice President's daughter",
+      "network": "Walt Disney Studios Motion Pictures"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/List_of_roles_and_awards_of_Jenna_Ortega",
+  "stylists": [
+    {
+      "name": "Enrique Melendez",
+      "source": "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-dilara-findikoglu-dress-golden-globes-red-carpet-2026/"
+    }
+  ]
 }

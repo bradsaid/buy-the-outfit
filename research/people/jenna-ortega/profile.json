@@ -1,0 +1,770 @@
+{
+  "celebs": [
+    {
+      "slug": "jenna-ortega",
+      "name": "Jenna Ortega",
+      "department": "women",
+      "bio": "Jenna Ortega began acting as a child, playing young Jane on The CW's Jane the Virgin and leading Disney Channel's Stuck in the Middle (2016–2018), then moved into darker roles in Netflix's You and the horror films Scream (2022), X (2022) and Scream VI (2023). Her breakthrough came as Wednesday Addams in Netflix's Wednesday (2022–), which she also produces from season 2 and which has earned her two Golden Globe nominations, two Screen Actors Guild Award (now Actor Awards) nominations and a Primetime Emmy nomination. She has since played Astrid Deetz in Tim Burton's Beetlejuice Beetlejuice (2024), which won her a Saturn Award, and starred in Death of a Unicorn (2025), The Gallerist (2026) and Klara and the Sun (2026).",
+      "bio_source": "https://en.wikipedia.org/wiki/Jenna_Ortega",
+      "credits": [
+        {
+          "title": "Klara and the Sun",
+          "year": "2026",
+          "type": "film",
+          "role": "Klara",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "The Gallerist",
+          "year": "2026",
+          "type": "film",
+          "role": "Kiki Gorman",
+          "network": "Roadside Attractions"
+        },
+        {
+          "title": "Hurry Up Tomorrow",
+          "year": "2025",
+          "type": "film",
+          "role": "Anima",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Death of a Unicorn",
+          "year": "2025",
+          "type": "film",
+          "role": "Ridley Kintner",
+          "network": "A24"
+        },
+        {
+          "title": "Beetlejuice Beetlejuice",
+          "year": "2024",
+          "type": "film",
+          "role": "Astrid Deetz",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Winter Spring Summer or Fall",
+          "year": "2024",
+          "type": "film",
+          "role": "Remi Aguilar",
+          "network": "Republic Pictures"
+        },
+        {
+          "title": "Miller's Girl",
+          "year": "2024",
+          "type": "film",
+          "role": "Cairo Sweet",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Finestkind",
+          "year": "2023",
+          "type": "film",
+          "role": "Mabel",
+          "network": "Paramount+"
+        },
+        {
+          "title": "Scream VI",
+          "year": "2023",
+          "type": "film",
+          "role": "Tara Carpenter",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Wednesday",
+          "year": "2022–",
+          "type": "series",
+          "role": "Wednesday Addams",
+          "network": "Netflix"
+        },
+        {
+          "title": "American Carnage",
+          "year": "2022",
+          "type": "film",
+          "role": "Camila Montes",
+          "network": "Saban Films"
+        },
+        {
+          "title": "X",
+          "year": "2022",
+          "type": "film",
+          "role": "Lorraine Day",
+          "network": "A24"
+        },
+        {
+          "title": "Studio 666",
+          "year": "2022",
+          "type": "film",
+          "role": "Skye Willow",
+          "network": "Open Road Films"
+        },
+        {
+          "title": "Scream",
+          "year": "2022",
+          "type": "film",
+          "role": "Tara Carpenter",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "The Fallout",
+          "year": "2021",
+          "type": "film",
+          "role": "Vada Cavell",
+          "network": "HBO Max"
+        },
+        {
+          "title": "Yes Day",
+          "year": "2021",
+          "type": "film",
+          "role": "Katie Torres",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Babysitter: Killer Queen",
+          "year": "2020",
+          "type": "film",
+          "role": "Phoebe Atwell",
+          "network": "Netflix"
+        },
+        {
+          "title": "You",
+          "year": "2019",
+          "type": "series",
+          "role": "Ellie Alves",
+          "network": "Netflix"
+        },
+        {
+          "title": "Stuck in the Middle",
+          "year": "2016–2018",
+          "type": "series",
+          "role": "Harley Diaz",
+          "network": "Disney Channel"
+        },
+        {
+          "title": "Richie Rich",
+          "year": "2015",
+          "type": "series",
+          "role": "Darcy",
+          "network": "Netflix"
+        },
+        {
+          "title": "Jane the Virgin",
+          "year": "2014–2019",
+          "type": "series",
+          "role": "Young Jane Villanueva",
+          "network": "The CW"
+        },
+        {
+          "title": "Rake",
+          "year": "2014",
+          "type": "series",
+          "role": "Zoe Leon",
+          "network": "Fox"
+        },
+        {
+          "title": "Insidious: Chapter 2",
+          "year": "2013",
+          "type": "film",
+          "role": "Annie",
+          "network": "FilmDistrict"
+        },
+        {
+          "title": "Iron Man 3",
+          "year": "2013",
+          "type": "film",
+          "role": "Vice President's daughter",
+          "network": "Walt Disney Studios Motion Pictures"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/List_of_roles_and_awards_of_Jenna_Ortega",
+      "stylists": [
+        {
+          "name": "Enrique Melendez",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-dilara-findikoglu-dress-golden-globes-red-carpet-2026/"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Klara and the Sun",
+      "slug": "klara-and-the-sun",
+      "type": "film",
+      "years": "2026",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [
+        "Mayes Rubeo",
+        "Joseph Feltus",
+        "Liz Krause"
+      ],
+      "costume_source": "https://www.romacinemafest.it/en/day-5-red-carpet2026/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Gallerist",
+      "slug": "the-gallerist",
+      "type": "film",
+      "years": "2026",
+      "network": "Roadside Attractions",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Hurry Up Tomorrow",
+      "slug": "hurry-up-tomorrow",
+      "type": "film",
+      "years": "2025",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Erin Benach",
+        "Hannah Jacobs"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/hurry_up_tomorrow/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Death of a Unicorn",
+      "slug": "death-of-a-unicorn",
+      "type": "film",
+      "years": "2025",
+      "network": "A24",
+      "costume_designers": [
+        "Andrea Flesch"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/death_of_a_unicorn/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Beetlejuice Beetlejuice",
+      "slug": "beetlejuice-beetlejuice",
+      "type": "film",
+      "years": "2024",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Colleen Atwood"
+      ],
+      "costume_source": "https://www.refinery29.com/en-us/2024/09/11778397/beetlejuice-beetlejuice-fashion-costumes",
+      "coverage": "low",
+      "articles": [
+        "https://www.refinery29.com/en-us/2024/09/11778397/beetlejuice-beetlejuice-fashion-costumes"
+      ]
+    },
+    {
+      "title": "Winter Spring Summer or Fall",
+      "slug": "winter-spring-summer-or-fall",
+      "type": "film",
+      "years": "2024",
+      "network": "Republic Pictures",
+      "costume_designers": [
+        "Alyson Hancey"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Winter_Spring_Summer_or_Fall",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Miller's Girl",
+      "slug": "millers-girl",
+      "type": "film",
+      "years": "2024",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Lauren Bott"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/millers_girl/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Finestkind",
+      "slug": "finestkind",
+      "type": "film",
+      "years": "2023",
+      "network": "Paramount+",
+      "costume_designers": [
+        "Deborah Newhall"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/finestkind/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Scream VI",
+      "slug": "scream-vi",
+      "type": "film",
+      "years": "2023",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Avery Plewes"
+      ],
+      "costume_source": "https://www.motionpictures.org/2023/03/scream-vi-costume-designer-avery-plewes-gives-ghostface-co-an-nyc-style-upgrade/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Wednesday",
+      "slug": "wednesday",
+      "type": "series",
+      "years": "2022–",
+      "network": "Netflix",
+      "costume_designers": [
+        "Colleen Atwood",
+        "Mark Sutherland"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/features/costumes-locations-sets-wednesday-season-2",
+      "coverage": "medium",
+      "articles": [
+        "https://coveteur.com/wednesday-season-2-costumes",
+        "https://www.netflix.com/tudum/features/costumes-locations-sets-wednesday-season-2",
+        "https://www.netflix.com/tudum/videos/wednesday-season-2-costumes-deep-dive-colleen-atwood",
+        "https://www.indiewire.com/features/general/wednesday-addams-costumes-fake-blood-1234785213/",
+        "https://www.refinery29.com/en-gb/2022/12/11226701/netflix-wednesday-addams-fashion-outfits",
+        "https://uk.news.yahoo.com/wednesday-costume-designer-colleen-atwood-140000935.html",
+        "https://www.capitalfm.com/news/tv-film/netflix/wednesday/shoes-outfits-where-to-buy-prada-naked-wolfe/"
+      ]
+    },
+    {
+      "title": "American Carnage",
+      "slug": "american-carnage",
+      "type": "film",
+      "years": "2022",
+      "network": "Saban Films",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Studio 666",
+      "slug": "studio-666",
+      "type": "film",
+      "years": "2022",
+      "network": "Open Road Films",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Scream",
+      "slug": "scream-2022",
+      "type": "film",
+      "years": "2022",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Emily Gunshor"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/scream_2022/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Fallout",
+      "slug": "the-fallout",
+      "type": "film",
+      "years": "2021",
+      "network": "HBO Max",
+      "costume_designers": [
+        "Tasha Goldthwait"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_fallout_2021/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Yes Day",
+      "slug": "yes-day",
+      "type": "film",
+      "years": "2021",
+      "network": "Netflix",
+      "costume_designers": [
+        "Susie DeSanto"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/yes_day/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Babysitter: Killer Queen",
+      "slug": "the-babysitter-killer-queen",
+      "type": "film",
+      "years": "2020",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "You",
+      "slug": "you",
+      "type": "series",
+      "years": "2019",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Stuck in the Middle",
+      "slug": "stuck-in-the-middle",
+      "type": "series",
+      "years": "2016–2018",
+      "network": "Disney Channel",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Richie Rich",
+      "slug": "richie-rich",
+      "type": "series",
+      "years": "2015",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-19",
+      "event": "Late Night with Seth Meyers (Klara and the Sun press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/jenna-ortega-klara-the-sun-press-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-19",
+      "event": "Klara and the Sun New York screening",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-klara-and-the-sun-corset-dress-elias-matso/",
+        "https://www.thezoereport.com/culture/jenna-ortega-klara-the-sun-press-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-15",
+      "event": "Klara and the Sun screening, BFI London Film Festival",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/us/929528/jenna-ortega-sizzles-in-sultry-lingerie-dress-with-the-thinnest-straps/",
+        "https://www.thezoereport.com/culture/jenna-ortega-klara-the-sun-press-looks",
+        "https://www.dazeddigital.com/fashion/article/71201/1/jeanna-ortega-klara-and-the-sun-press-tour-looks-celeb-style"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-01",
+      "event": "2026 Actor Awards",
+      "place": "Shrine Auditorium, Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-christian-cowan-gown-sag-actor-awards-red-carpet-2026/",
+        "https://www.eonline.com/news/1429150/actor-awards-2026-jenna-ortegas-red-carpet-look"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-24",
+      "event": "The Gallerist world premiere, Sundance Film Festival",
+      "place": "Park City, Utah",
+      "kind": "premiere",
+      "articles": [
+        "https://www.bustle.com/style/jenna-ortega-preppy-plaid-skirt-suit-sundance"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-24",
+      "event": "IndieWire Studio at Sundance (The Gallerist press)",
+      "place": "Park City, Utah",
+      "kind": "press tour",
+      "articles": [
+        "https://www.bustle.com/style/jenna-ortega-preppy-plaid-skirt-suit-sundance"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "83rd Golden Globe Awards",
+      "place": "The Beverly Hilton, Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-dilara-findikoglu-dress-golden-globes-red-carpet-2026/",
+        "https://www.eonline.com/news/1427117/golden-globes-2026-jenna-ortega-red-carpet-fashion-look",
+        "https://www.hola.com/us/fashion/20260112877422/jenna-ortega-2026-golden-globes-gown/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-28",
+      "event": "22nd Marrakech International Film Festival (opening red carpet)",
+      "place": "Marrakech, Morocco",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.thezoereport.com/culture/jenna-ortega-marrakech-film-festival-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-09",
+      "event": "Netflix Wednesday For Your Consideration event",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-pinstripe-suit-winter-2026-trend/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-23",
+      "event": "InStyle Imagemaker Awards 2025",
+      "place": "Bel Air, California",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-naked-dress-trend-amiri-gown/",
+        "https://www.hellomagazine.com/us/929528/jenna-ortega-sizzles-in-sultry-lingerie-dress-with-the-thinnest-straps/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-03",
+      "event": "Givenchy Spring/Summer 2026 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-givenchy-paris-fashion-week-show-red-dress-lydia-deetz-wedding/",
+        "https://www.bustle.com/style/jenna-ortega-paris-fashion-week-naked-dress-no-pants"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-01",
+      "event": "Dior Spring/Summer 2026 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.bustle.com/style/jenna-ortega-paris-fashion-week-naked-dress-no-pants",
+        "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-cuffed-denim-trend-fall-2025/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-14",
+      "event": "2025 Emmy Awards",
+      "place": "Peacock Theater, Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-givenchy-crystal-top-emmys-2025-kaia-gerber/",
+        "https://www.eonline.com/news/1422509/emmys-2025-jenna-ortega-red-carpet-fashion-look"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-08-14",
+      "event": "Wednesday season 2 fan event",
+      "place": "Sydney",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-rihanna-bella-hadid-valentino-panthea-bag/",
+        "https://hypebae.com/2025/9/jenna-ortega-wednesday-season-2-press-tour-looks-simone-rocha-vivienne-westwood"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-08",
+      "event": "Wednesday season 2 press conference",
+      "place": "Seoul",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jenna-ortega-green-bodysuit-black-shirt-chain-belt-seoul-wednesday-press",
+        "https://www.tatlerasia.com/style/fashion/jenna-ortega-wednesday-style",
+        "https://hypebae.com/2025/9/jenna-ortega-wednesday-season-2-press-tour-looks-simone-rocha-vivienne-westwood"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-08-05",
+      "event": "Wednesday season 2 New York premiere screening, Paris Theater",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-leather-slip-dress-kate-moss/",
+        "https://www.wmagazine.com/fashion/jenna-ortega-black-slip-dress-lace-up-boots-wednesday-premiere",
+        "https://www.tatlerasia.com/style/fashion/jenna-ortega-wednesday-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-08-04",
+      "event": "Late Night with Seth Meyers (Wednesday press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/jenna-ortega-corset-dress-sheer-shoes-new-york",
+        "https://www.hola.com/us/fashion/20250809849276/jenna-ortega-bleached-brows-gothic-glam/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-08-04",
+      "event": "Good Morning America (Wednesday press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-wednesday-season-2-wide-brimmed-hat-skirt-suit/",
+        "https://www.wmagazine.com/fashion/jenna-ortega-gray-jacket-black-shirt-heels-new-york",
+        "https://www.hola.com/us/fashion/20250809849276/jenna-ortega-bleached-brows-gothic-glam/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-07-31",
+      "event": "Wednesday season 2 Paris launch, Le Beach Club de Mercredi",
+      "place": "Port de Solférino, Paris",
+      "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/jenna-ortega-vivienne-westwood-wednesday-paris",
+        "https://www.wmagazine.com/fashion/jenna-ortega-brown-dress-exposed-corset-wednesday-paris-premiere",
+        "https://www.bustle.com/style/jenna-ortega-plunging-dress-goth-chic-tiktok-castlecore"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-07-30",
+      "event": "Wednesday season 2 world premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-wednesday-season-2-premiere-ashi-studio-couture/",
+        "https://hypebae.com/2025/9/jenna-ortega-wednesday-season-2-press-tour-looks-simone-rocha-vivienne-westwood"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-07-28",
+      "event": "Wednesday season 2 photocall, Natural History Museum",
+      "place": "London",
+      "kind": "photo call",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-wednesday-season-2-givenchy-dress-stylist-enrique-melendez/",
+        "https://www.thezoereport.com/culture/jenna-ortega-vivienne-westwood-wednesday-paris",
+        "https://www.tatlerasia.com/style/fashion/jenna-ortega-wednesday-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-31",
+      "event": "Netflix Tudum 2025 live event",
+      "place": "Kia Forum, Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/jenna-ortega-retro-goth-glam-hair-makeup"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-13",
+      "event": "Hurry Up Tomorrow world premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-carrie-bradshaw-newspaper-print-dior-dress/",
+        "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-best-red-carpet-fashion-2025-enrique-melendez-interview/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-05",
+      "event": "Met Gala 2025",
+      "place": "Metropolitan Museum of Art, New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.eonline.com/news/1417190/met-gala-2025-jenna-ortegas-balmain-ruler-look",
+        "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-best-red-carpet-fashion-2025-enrique-melendez-interview/",
+        "https://www.marieclaire.com/fashion/sabrina-carpenter-jenna-ortega-met-gala-2025-after-party-looks/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-04-01",
+      "event": "CinemaCon (Hurry Up Tomorrow presentation)",
+      "place": "Las Vegas",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-spring-color-trends-versace-suit/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-08",
+      "event": "Death of a Unicorn world premiere, SXSW",
+      "place": "The Paramount Theatre, Austin, Texas",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hola.com/us/celebrities/20250309818948/jenna-ortega-sxsw-premiere-of-death-of-a-unicorn/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08-30",
+      "event": "Beetlejuice Beetlejuice photocall, One Marylebone",
+      "place": "London",
+      "kind": "photo call",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-beetlejuice-tux-tribute/",
+        "https://www.hellomagazine.com/hfm/fashion-trends/715728/jenna-ortegas-red-tights-and-no-trousers/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08-28",
+      "event": "Beetlejuice Beetlejuice premiere, 81st Venice International Film Festival",
+      "place": "Venice",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-beetlejuice-red-wedding-dress-burgundy-suit/",
+        "https://www.hellomagazine.com/hfm/fashion-trends/713372/jenna-ortegas-beetlejuice-wardrobe/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-08-19",
+      "event": "Beetlejuice Beetlejuice press day (Lydia Deetz homage)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.nylon.com/fashion/jenna-ortega-thom-browne-beetlejuice-outfit",
+        "https://www.wmagazine.com/fashion/jenna-ortega-green-skirt-navy-cardigan-winona-ryder-beetlejuice",
+        "https://www.marieclaire.com/fashion/jenna-ortega-plaid-skirt-beetlejuice-bag/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08-18",
+      "event": "Beetlejuice Beetlejuice press (out in New York)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/jenna-ortega-bra-top-trend-beetlejuice-2-press-tour/",
+        "https://www.thezoereport.com/culture/jenna-ortega-beetlejuice-beetlejuice-press-tour-outfits"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
