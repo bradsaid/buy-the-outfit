@@ -243,6 +243,9 @@ function build() {
       for (let n = 2, base = id; usedIds.has(id); n++) id = `${base}-${n}`;
       usedIds.add(id);
       const look = { ...l, kind: 'screen', id, title: t, celeb, url: `${t.url}#${id}` };
+      const sceneKey = `${l.celeb}|${l.character}|${String(l.scene || '').toLowerCase().trim()}`;
+      if (l.scene && (t.sceneKeys = t.sceneKeys || new Set()).has(sceneKey)) warnings.push(`${t.title}: the same scene is recorded twice for ${l.character} ("${l.scene}"); merge the looks`);
+      if (l.scene) t.sceneKeys.add(sceneKey);
       look.items = makeItems(l.items, look, `${t.file}: ${l.character} look ${li + 1}`);
       return look;
     }).filter((l) => l.items.length);

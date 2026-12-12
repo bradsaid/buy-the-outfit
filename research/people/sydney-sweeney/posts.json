@@ -1,0 +1,53 @@
+{
+  "posts": [
+    {
+      "key": "A|2026-01-10|W Magazine's Best Performances Party 2026",
+      "instagram": "https://www.instagram.com/p/DTXGhb8D38L/",
+      "photo": null,
+      "account": "melissa.hernandez",
+      "note": "Found via the WordPress API of fictionhorizon.com/comicbasics.com (embedded in their Jan 12, 2026 posts); her makeup artist's post from the party night (Jan 10 PST, caption credits @mollyddickson), head-and-bodice shot of the white Cong Tri sheer mesh dress with organza stripes; shoes not in frame."
+    },
+    {
+      "key": "A|2025-12-01|The Tonight Show Starring Jimmy Fallon",
+      "instagram": "https://www.instagram.com/p/DRv1pULDSJ3/",
+      "photo": null,
+      "account": "fallontonightbts",
+      "note": "Found embedded in a lifestyle.si.com article; the show's verified BTS account (photo by Todd Owyoung), shows her standing before the Tonight Show logo in the long-sleeve red satin Alex Perry dress with the hip drape, cropped at the knee."
+    },
+    {
+      "key": "A|2025-11-05|Christy press day, Midtown",
+      "instagram": "https://www.instagram.com/p/DQr9bvnDzc1/",
+      "photo": null,
+      "account": "mollyddickson",
+      "note": "Found embedded in a Reality Tea article (via its WordPress API); stylist's post 'Sydney x archival Miu Miu, while in NYC for Christy press', full-length street shot of the chocolate suede collared minidress, brown suede knee boots and the brown corduroy Miu Miu backpack carried by hand."
+    },
+    {
+      "key": "L|euphoria|2|-|Cassie Howard|Cassie's country-inspired outfit for a school day (the school bathroom scene)",
+      "instagram": "https://www.instagram.com/p/CZKjsr4PuEZ/",
+      "photo": null,
+      "account": "sethpratt",
+      "note": "Embedded in the Grazia US source article; Seth Pratt's post on his custom look for Cassie in S2E3, shows Cassie in a school doorway in the blue gingham puff-sleeve tie-front top over the blue floral mini skirt."
+    },
+    {
+      "key": "L|euphoria|2|3|Cassie Howard|Cassie's country-inspired outfit for a school day (the school bathroom scene)",
+      "instagram": "https://www.instagram.com/p/CZKjsr4PuEZ/",
+      "photo": null,
+      "account": "sethpratt",
+      "note": "Same look (Grazia says the Luella bustier peeks out under the Seth Pratt top), embedded in the Grazia source; shows the gingham top and floral skirt, but the Whistles boots are out of frame and the bustier is barely visible."
+    },
+    {
+      "key": "L|euphoria|3|3|Cassie Howard|Cassie and Nate's wedding (ceremony and reception)",
+      "instagram": "https://www.instagram.com/p/DXpoPYvDqrN/",
+      "photo": null,
+      "account": "wiederhoeft",
+      "note": "Found embedded in a Reality Tea article (via its WordPress API); the designer's post on Cassie's custom Wiederhoeft gown, shows Cassie walking down the aisle in the strapless corset gown with veil and draped beaded skirt."
+    },
+    {
+      "key": "L|euphoria|3|1|Cassie Howard|The dog-costume scene with Nate",
+      "instagram": "https://www.instagram.com/p/DXFoW4MEvgJ/",
+      "photo": null,
+      "account": "syrn",
+      "note": "Found embedded in a Reality Tea article (via its WordPress API); SYRN's post 'Syd as Cassie in the Date Night Corset in Bitter Sweet for Euphoria season 3', mirror selfie in the brown satin corset with dog ears and collar."
+    }
+  ]
+}

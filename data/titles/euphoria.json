@@ -46,38 +46,6 @@
       "celeb": "sydney-sweeney",
       "character": "Cassie Howard",
       "season": 2,
-      "episode": null,
-      "episode_title": null,
-      "scene": "Cassie's country-inspired outfit for a school day (the school bathroom scene)",
-      "items": [
-        {
-          "category": "top",
-          "brand": null,
-          "name": "Blue gingham puff-sleeve wrap top",
-          "color": "Blue and white gingham",
-          "price": null,
-          "product_url": null,
-          "status": "custom",
-          "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
-          "source_note": "The Hollywood Reporter (Fawnia Soo Hoo), Jul 30, 2022, with costume designer Heidi Bivens."
-        },
-        {
-          "category": "skirt",
-          "brand": null,
-          "name": "Matching floral inverted-pleat mini skirt, built with Seth Pratt",
-          "color": "Blue floral",
-          "price": null,
-          "product_url": null,
-          "status": "custom",
-          "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
-          "source_note": "The Hollywood Reporter, Jul 30, 2022, with Heidi Bivens."
-        }
-      ]
-    },
-    {
-      "celeb": "sydney-sweeney",
-      "character": "Cassie Howard",
-      "season": 2,
       "episode": 4,
       "episode_title": "You Who Cannot See, Think of Those Who Can",
       "scene": "Maddy's birthday party, the hot tub scene",
@@ -147,7 +115,8 @@
           "source": "https://www.nylon.com/fashion/euphoria-season-3-episode-3-fashion-recap",
           "source_note": "Nylon (Kevin LeBlanc), Apr 27, 2026, wedding fashion recap."
         }
-      ]
+      ],
+      "instagram": "https://www.instagram.com/p/DXpoPYvDqrN/"
     },
     {
       "celeb": "sydney-sweeney",
@@ -286,6 +255,28 @@
       "scene": "Cassie's country-inspired outfit for a school day (the school bathroom scene)",
       "items": [
         {
+          "category": "top",
+          "brand": null,
+          "name": "Blue gingham puff-sleeve wrap top",
+          "color": "Blue and white gingham",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
+          "source_note": "The Hollywood Reporter (Fawnia Soo Hoo), Jul 30, 2022, with costume designer Heidi Bivens."
+        },
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Matching floral inverted-pleat mini skirt",
+          "color": "Blue floral",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
+          "source_note": "The Hollywood Reporter, Jul 30, 2022, with Heidi Bivens."
+        },
+        {
           "category": "boots",
           "brand": "Whistles",
           "name": "Dahlia Lace Up Boot",
@@ -311,7 +302,8 @@
           "source": "https://graziamagazine.com/us/articles/cassies-obsessive-nature-takes-her-down-the-country-road-in-euphoria/",
           "source_note": "Grazia USA (Hannah Militano), Jan 2022: the custom Seth Pratt look worn 'with For Love and Lemons Luella bustier peaking through' in the school bathroom scene."
         }
-      ]
+      ],
+      "instagram": "https://www.instagram.com/p/CZKjsr4PuEZ/"
     },
     {
       "celeb": "sydney-sweeney",
@@ -381,7 +373,8 @@
           "source": "https://www.complex.com/style/a/tracewilliamcowen/sydney-sweeney-syrn-lingerie-euphoria",
           "source_note": "Complex (Trace William Cowen), Apr 13, 2026: Cassie 'is seen wearing the brand's Date Night Satin Corset' in the season 3 premiere; shade Bitter Sweet per Page Six Style, Apr 13, 2026. SYRN is Sweeney's own lingerie brand."
         }
-      ]
+      ],
+      "instagram": "https://www.instagram.com/p/DXFoW4MEvgJ/"
     },
     {
       "celeb": "sydney-sweeney",

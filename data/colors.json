@@ -148,7 +148,8 @@
     "two-tone": "#8f8a83",
     "bordeaux": "#5f1a26",
     "ebony": "#3a2b24",
-    "oak": "#7b4b2a"
+    "oak": "#7b4b2a",
+    "bitter sweet": "#4a2a1f"
   },
   "patterns": {
     "stripe": "stripe",
@@ -250,7 +251,8 @@
         "leopard",
         "cheetah",
         "ebony",
-        "oak"
+        "oak",
+        "bitter sweet"
       ]
     },
     "red": {
