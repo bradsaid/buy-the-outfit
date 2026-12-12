@@ -1,0 +1,309 @@
+{
+  "celebs": [
+    {
+      "slug": "ariana-grande",
+      "name": "Ariana Grande",
+      "department": "women",
+      "bio": "Ariana Grande made her Broadway debut in the musical 13 and broke through on television as Cat Valentine in Nickelodeon's Victorious (2010–2013) and its spin-off Sam & Cat, before becoming one of pop's biggest stars with albums such as Thank U, Next and Eternal Sunshine, winning three Grammy Awards along the way. Playing Glinda in Wicked (2024) earned her Academy Award, BAFTA, Golden Globe and Actor Award nominations, and Wicked: For Good (2025) brought further Golden Globe, Critics' Choice and Actor Award nominations. Her other screen work includes Don't Look Up (2021), coaching on The Voice and the comedy Focker In-Law (2026).",
+      "bio_source": "https://en.wikipedia.org/wiki/Ariana_Grande",
+      "credits": [
+        {"title": "The Eternal Sunshine Tour", "year": "2026", "type": "film", "role": "Herself", "network": "Peacock"},
+        {"title": "Eternal Sunshine Diaries: The Making of the Tour", "year": "2026", "type": "film", "role": "Herself", "network": "Peacock"},
+        {"title": "Focker In-Law", "year": "2026", "type": "film", "role": "Olivia Jones", "network": "Universal Pictures"},
+        {"title": "Wicked: For Good", "year": "2025", "type": "film", "role": "Galinda \"Glinda\" Upland", "network": "Universal Pictures"},
+        {"title": "Wicked: One Wonderful Night", "year": "2025", "type": "film", "role": "Herself", "network": "NBC"},
+        {"title": "Brighter Days Ahead", "year": "2025", "type": "film", "role": "Peaches", "network": "Republic Records"},
+        {"title": "Wicked", "year": "2024", "type": "film", "role": "Galinda \"Glinda\" Upland", "network": "Universal Pictures"},
+        {"title": "Don't Look Up", "year": "2021", "type": "film", "role": "Riley Bina", "network": "Netflix"},
+        {"title": "The Voice", "year": "2021", "type": "series", "role": "Herself (coach)", "network": "NBC"},
+        {"title": "Ariana Grande: Excuse Me, I Love You", "year": "2020", "type": "film", "role": "Herself", "network": "Netflix"},
+        {"title": "Hairspray Live!", "year": "2016", "type": "film", "role": "Penny Pingleton", "network": "NBC"},
+        {"title": "Scream Queens", "year": "2015", "type": "series", "role": "Sonya Herfmann / Chanel #2", "network": "Fox"},
+        {"title": "Sam & Cat", "year": "2013–2014", "type": "series", "role": "Cat Valentine", "network": "Nickelodeon"},
+        {"title": "Swindle", "year": "2013", "type": "film", "role": "Amanda Benson", "network": "Nickelodeon"},
+        {"title": "Victorious", "year": "2010–2013", "type": "series", "role": "Cat Valentine", "network": "Nickelodeon"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Ariana_Grande_videography",
+      "stylists": [
+        {"name": "Law Roach", "source": "https://www.wmagazine.com/fashion/ariana-grande-focker-in-law-badgley-mischka-ricky-alvarez"},
+        {"name": "Mimi Cuttrell", "source": "https://www.wmagazine.com/fashion/ariana-grande-vintage-yellow-dress-golden-globes-2025"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Focker In-Law", "slug": "focker-in-law", "type": "film", "years": "2026", "network": "Universal Pictures",
+      "costume_designers": [], "costume_source": "",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Don't Look Up", "slug": "dont-look-up", "type": "film", "years": "2021", "network": "Netflix",
+      "costume_designers": ["Susan Matheson"], "costume_source": "https://www.netflix.com/tudum/articles/who-designed-riley-bina-outfits-dont-look-up",
+      "coverage": "low",
+      "articles": [
+        "https://www.netflix.com/tudum/articles/who-designed-riley-bina-outfits-dont-look-up",
+        "https://valentino.com/en-us/experience/valentino-looks-seen-on-tv",
+        "https://etalk.ca/movies/heres-what-all-the-absurd-costumes-mean-in-dont-look-up.html"
+      ]
+    },
+    {
+      "title": "The Voice", "slug": "the-voice", "type": "series", "years": "2021", "network": "NBC",
+      "costume_designers": [], "costume_source": "",
+      "coverage": "medium",
+      "articles": [
+        "https://www.refinery29.com/en-ca/2021/06/10520273/ariana-grande-the-voice-cult-gaia-top-mirror-palais-bra-trousers-tiktok-fashion",
+        "https://www.wmagazine.com/fashion/ariana-grande-vintage-versace-dress-jennifer-garner-13-going-on-30",
+        "https://www.nylon.com/fashion/ariana-grande-wore-jenna-rink-13-going-on-30-dress-the-voice",
+        "https://www.thezoereport.com/culture/ariana-grande-13-going-on-30-dress-the-voice",
+        "https://www.wmagazine.com/fashion/ariana-grande-just-look-up-performance-the-voice-finale-yellow-valentino-dress",
+        "https://www.whowhatwear.com/ariana-grande-valentino-gown"
+      ]
+    },
+    {
+      "title": "Scream Queens", "slug": "scream-queens", "type": "series", "years": "2015", "network": "Fox",
+      "costume_designers": ["Lou Eyrich"], "costume_source": "https://www.whowhatwear.com/scream-queens-fox-2015",
+      "coverage": "none", "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11", "event": "Leaving a Focker In-Law press junket", "place": "New York", "kind": "press tour",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/fur-trimmed-jacket-jeans-ballet-pumps-outfit-ariana-grande",
+        "https://www.marieclaire.com/fashion/celebrity-style/ballet-pumps-trend-ariana-grande/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-18", "event": "Focker In-Law London premiere", "place": "London", "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/ariana-grande-focker-in-law-london-premiere-vivienne-westwood-dress/",
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-focker-in-law-london-premiere-1239425392/",
+        "https://wwd.com/footwear-news/shoe-trends/ariana-grande-so-kate-louboutin-heels-focker-in-law-london-1239425834/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11-11", "event": "Focker In-Law world premiere", "place": "Beacon Theatre, New York", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/ariana-grande-focker-in-law-badgley-mischka-ricky-alvarez",
+        "https://www.thezoereport.com/culture/ariana-grande-focker-in-law-premiere-ricky-alvarez"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-11", "event": "Golden Globe Awards 2026", "place": "Beverly Hills", "kind": "award show",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-vivienne-westwood-2026-golden-globes-red-carpet-1238440701/",
+        "https://www.marieclaire.com/fashion/celebrity-style/ariana-grande-vivienne-westwood-dress-golden-globes-red-carpet-2026/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-04", "event": "Critics Choice Awards 2026", "place": "Barker Hangar, Santa Monica", "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/ariana-grande-critics-choice-awards-2026",
+        "https://www.wmagazine.com/fashion/ariana-grande-pink-cape-dress-diahann-carroll-critics-choice-awards-2026"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12-20", "event": "Saturday Night Live hosting (promo images and episode)", "place": "New York", "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/ariana-grande-snl-glinda-looks",
+        "https://www.wmagazine.com/fashion/ariana-grande-vintage-bob-mackie-dress-carol-burnett",
+        "https://www.thezoereport.com/culture/ariana-grande-vintage-bob-mackie-snl"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-11", "event": "Out promoting Wicked: For Good", "place": "New York", "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/light-wash-jeans-ariana-grade"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-17", "event": "Wicked: For Good New York premiere", "place": "Metropolitan Opera House, New York", "kind": "premiere",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-cynthia-erivo-wicked-for-good-nyc-premiere-1238352017/",
+        "https://www.marieclaire.com/fashion/celebrity-style/wicked-for-good-new-york-premiere-red-carpet-outfits/",
+        "https://www.wmagazine.com/fashion/ariana-grande-wicked-for-good-press-tour-style-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-11-13", "event": "Wicked: For Good Singapore premiere", "place": "Universal Studios Singapore", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/ariana-grande-pink-sequin-dress-wicked-for-good-singapore",
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-thom-browne-dress-wicked-for-good-singapore-1238347158/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-11-07", "event": "Wicked: For Good Paris premiere", "place": "Le Grand Rex, Paris", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/ariana-grande-vintage-pink-black-dress-wicked-for-good-paris-premiere",
+        "https://www.wmagazine.com/fashion/ariana-grande-vintage-dress-wicked-for-good-paris-premiere",
+        "https://www.wmagazine.com/fashion/ariana-grande-wicked-for-good-press-tour-style-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-07", "event": "MTV Video Music Awards 2025", "place": "UBS Arena, New York", "kind": "award show",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-fendi-dress-mtv-vmas-2025-1238121140/",
+        "https://www.marieclaire.com/fashion/ariana-grande-mtv-vmas-2025-fendi-dress-law-roach-red-carpet/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-03-02", "event": "97th Academy Awards", "place": "Los Angeles", "kind": "award show",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-schiaparelli-dress-oscars-1237012647/",
+        "https://www.wmagazine.com/fashion/ariana-grande-black-sheer-dress-oscars-2025",
+        "https://www.marieclaire.com/fashion/ariana-grande-schiaparelli-dress-oscars-2025-red-carpet/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02", "event": "Arrival at Haneda Airport", "place": "Tokyo", "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/ariana-grande-block-heel-pumps",
+        "https://www.marieclaire.com/fashion/ariana-grande-puffer-coat-coquette-lace-tights-kitten-heels/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02", "event": "Wicked screening", "place": "Not stated", "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/ariana-grande-gray-suit-red-tie-heels-wicked-event"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-05", "event": "82nd Golden Globe Awards", "place": "Beverly Hills", "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/ariana-grande-vintage-yellow-dress-golden-globes-2025",
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-givenchy-dress-golden-globes-1236789706/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-18", "event": "Wicked London premiere", "place": "Royal Festival Hall, London", "kind": "premiere",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/cynthia-erivo-ariana-grande-wicked-premiere-london-1236727004/",
+        "https://www.wmagazine.com/fashion/ariana-grande-wicked-press-tour-fashion-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-14", "event": "Wicked New York premiere", "place": "Museum of Modern Art, New York", "kind": "premiere",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-cynthia-erivo-dresses-wicked-nyc-premiere-1236723270/",
+        "https://www.thezoereport.com/culture/ariana-grande-cynthia-erivo-wicked-press-tour-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-12", "event": "Wicked promotional screening", "place": "New York", "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/ariana-grande-cynthia-erivo-wicked-press-tour-looks",
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-the-vampires-wife-dress-wicked-new-york-1236720640/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-11-11", "event": "Wicked Mexico City premiere", "place": "Auditorio Nacional, Mexico City", "kind": "premiere",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-atelier-versace-dress-mexico-city-premiere-1236718874/",
+        "https://www.bustle.com/style/ariana-grande-wicked-premiere-gown-mexico-city-2024",
+        "https://www.thezoereport.com/culture/ariana-grande-cynthia-erivo-wicked-press-tour-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-09", "event": "Wicked Los Angeles premiere", "place": "Dorothy Chandler Pavilion, Los Angeles", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/ariana-grande-wicked-press-tour-fashion-dresses-photos",
+        "https://www.thezoereport.com/culture/ariana-grande-cynthia-erivo-wicked-press-tour-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-06", "event": "Leaving Sydney (airport) during the Wicked press tour", "place": "Sydney", "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/ariana-grande-sequin-bag-heels-pink-top-airport-travel-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-11-03", "event": "Wicked world premiere", "place": "State Theatre, Sydney", "kind": "premiere",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-glinda-custom-vivienne-westwood-dress-wicked-sydney-premiere-1236710158/",
+        "https://www.thezoereport.com/culture/ariana-grande-cynthia-erivo-wicked-press-tour-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-02", "event": "Arrival in Sydney for the Wicked press tour", "place": "Sydney", "kind": "street style",
+      "articles": [
+        "https://www.thezoereport.com/culture/ariana-grande-cynthia-erivo-wicked-press-tour-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-10-29", "event": "WSJ. Magazine Innovator Awards 2024", "place": "Museum of Modern Art, New York", "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/ariana-grande-wedding-dress-sheer-bustier-2024-innovator-awards",
+        "https://fashionweekdaily.com/the-best-dressed-stars-at-the-2024-wsj-innovator-awards"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-10", "event": "Sandy Liang gingham skirt set and ballet flats", "place": "New York", "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/ariana-grande-sandy-liang-gingham-skirt-set-ballet-flats"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-10-10", "event": "Saturday Night Live hosting promo", "place": "New York", "kind": "press tour",
+      "articles": [
+        "https://www.bustle.com/style/ariana-grande-scoop-neck-mini-dress-snl-wicked"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08-28", "event": "Recording-studio photos posted to Instagram (Prada poppy-print set)", "place": "Not stated", "kind": "street style",
+      "articles": [
+        "https://www.thezoereport.com/culture/ariana-grande-prada-skirt-set"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-06", "event": "Met Gala 2024", "place": "Metropolitan Museum of Art, New York", "kind": "red carpet",
+      "articles": [
+        "https://www.bustle.com/style/ariana-grande-2024-met-gala-look",
+        "https://www.wmagazine.com/fashion/ariana-grande-sheer-corset-dress-met-gala-performance",
+        "https://www.thezoereport.com/culture/met-gala-2024-best-fashion-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-04-10", "event": "CinemaCon 2024", "place": "Las Vegas", "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/ariana-grande-oscar-de-la-renta-flower-dress-cinemacon"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-10", "event": "96th Academy Awards", "place": "Los Angeles", "kind": "award show",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/ariana-grande-oscars-dress-2024-pink-giambattista-valli-1236257375/",
+        "https://www.wmagazine.com/fashion/ariana-grande-wicked-press-tour-fashion-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}

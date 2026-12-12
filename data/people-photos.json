@@ -237,6 +237,20 @@
       "date": "2025-09-07",
       "restrictions": "personality",
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg": {
+      "image": "people/arianagrande-byphilipromano6-crop-1-891724.jpg",
+      "w": 400,
+      "h": 600,
+      "title": "File:ArianaGrande-byPhilipRomano6 (crop 1).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg",
+      "artist": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Ariana Grande at the world premiere of \" Focker In-Law \" in NYC - Nov 11, 2026",
+      "date": "2026-11-12",
+      "restrictions": null,
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -255,7 +269,8 @@
     "sadie-sink": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_in_2022.jpg",
     "emily-blunt": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg",
     "tessa-thompson": "https://commons.wikimedia.org/wiki/File:TessaThompson-byPhilipRomano.jpg",
-    "jessie-buckley": "https://commons.wikimedia.org/wiki/File:Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_(Cropped_&_Centered).jpg"
+    "jessie-buckley": "https://commons.wikimedia.org/wiki/File:Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_(Cropped_&_Centered).jpg",
+    "ariana-grande": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
