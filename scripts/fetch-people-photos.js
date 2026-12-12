@@ -129,6 +129,9 @@ async function fetchCommons(title, width) {
   return {
     image: `people/${file}`, w, h, title, file_page: ii.descriptionurl || filePage(title),
     artist: meta('Artist') || 'Unknown photographer', license, license_url: meta('LicenseUrl') || null,
+    // Some free-licensed sources (government Flickr accounts, for one) add a note that limits use to news
+    // or forbids cropping; that doesn't fit a commercial site, so flag it.
+    use_note: /only for publication|news organi[sz]ations|for public purposes|non-?commercial use|editorial use only|strictly prohibited|partial reproduction/i.test(meta('ImageDescription')) || undefined,
     description: meta('ImageDescription').slice(0, 300), date: meta('DateTimeOriginal').slice(0, 10) || null,
     restrictions: meta('Restrictions') || null, fetched: today,
   };
@@ -143,6 +146,7 @@ async function commons(title, width, label) {
     console.log(`ok    ${label}  ${title}  (${store.commons[key].license}, ${store.commons[key].artist})`);
     // A professional event photo "released" into the public domain by a personal account is often an agency picture.
     if (/cc0|public domain/i.test(store.commons[key].license)) console.log('  WARN  public-domain claim on a recent photo: check it is the uploader\'s own work before using it ("portrait": false turns it off)');
+    if (store.commons[key].use_note) console.log('  WARN  the file\'s description limits how it may be used (news only, no cropping or the like): pick another photo with "portrait": "File:..."');
     return key;
   } catch (e) {
     store.failed[key] = { reason: e.message, label, tried: today };
