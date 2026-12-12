@@ -616,6 +616,13 @@
       "h": 600,
       "source": "https://www.net-a-porter.com/variants/images/46376663162859084/in/w2000_q60.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.modaoperandi.com/women/p/renato-cipullo/amethyst-goccio-earrings/779133": {
+      "image": "products/renato-cipullo-amethyst-goccio-earrings-d8b320.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1125349/779133/medium_renato-cipullo-purple-amethyst-goccio-earrings.jpg?_v=1793712942",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1277,6 +1284,36 @@
       "reason": "page HTTP 403",
       "label": "Christian Louboutin Iriza 100 mm Pumps",
       "file": "data/appearances/margot-robbie.json",
+      "tried": "2026-12-12"
+    },
+    "https://brionyraymond.com/products/slim-sloan-diamond-ring": {
+      "reason": "page HTTP 429",
+      "label": "Briony Raymond Slim Sloan Diamond Ring",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://brionyraymond.com/products/jumbo-cobalt-necklace": {
+      "reason": "page HTTP 429",
+      "label": "Briony Raymond Jumbo Cobalt Necklace",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://brionyraymond.com/products/slim-sloan-ring": {
+      "reason": "page HTTP 429",
+      "label": "Briony Raymond Slim Sloan Ring",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://brionyraymond.com/products/jumbo-sloan-dome-earrings-4403": {
+      "reason": "page HTTP 429",
+      "label": "Briony Raymond Jumbo Sloan Dome Earrings",
+      "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.kwitjewelry.com/products/new-ring": {
+      "reason": "page HTTP 429",
+      "label": "kWIT The Mood Orb Ring",
+      "file": "data/titles/the-devil-wears-prada-2.json",
       "tried": "2026-12-12"
     }
   }

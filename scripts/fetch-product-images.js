@@ -205,7 +205,7 @@ async function main() {
   for (const df of files) {
     const groups = df.data.looks || df.data.appearances || [];
     for (const g of groups) for (const it of g.items || []) {
-      if (it.status === 'custom' || it.color_sold_out || !isHttp(it.product_url)) continue;
+      if (it.status === 'custom' || it.color_sold_out || it.photo === false || !isHttp(it.product_url)) continue;
       const label = `${it.brand || ''} ${it.name || ''}`.trim();
       const have = store.images[it.product_url];
       if (!FORCE && have && fs.existsSync(path.join(ROOT, 'src/assets', have.image)) && (!it.image_source || have.source === it.image_source)) { used.add(it.product_url); skipped++; continue; }

@@ -6,7 +6,7 @@
 //   node scripts/verify-sources.js <slug>   # one person's pieces (shows, films and appearances)
 'use strict';
 // Other ways sources write a brand.
-const BRAND_SPELLINGS = { bulgari: ['bvlgari'], 'saint laurent': ['ysl', 'yves saint laurent'] };
+const BRAND_SPELLINGS = { bulgari: ['bvlgari'], 'sa su phi': ['sasuphi'], 'saint laurent': ['ysl', 'yves saint laurent'] };
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');

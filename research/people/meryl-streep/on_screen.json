@@ -1,0 +1,250 @@
+{
+  "titles": [
+    {
+      "slug": "the-devil-wears-prada-2",
+      "title": "The Devil Wears Prada 2",
+      "type": "film",
+      "years": "2026",
+      "network": "20th Century Studios",
+      "costume_designers": ["Molly Rogers"],
+      "costume_source": "https://www.motionpictures.org/2026/05/from-cerulean-to-crimson-costume-designer-molly-rogers-redefines-power-dressing-in-the-devil-wears-prada-2/"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "meryl-streep",
+      "title": "the-devil-wears-prada-2",
+      "character": "Miranda Priestly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Peach trench over a purple blouse and cognac leather skirt in Manhattan, carrying a pink rhinestone water bottle",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Lanvin",
+          "name": "Trench coat",
+          "color": "Peach",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
+          "source_note": "Hello! (Leanne Bayley), Nov 2025: a pink blush trench coat by Lanvin, no longer available; W Magazine (Matthew Velasco, Oct 2025) also names a tangerine Lanvin coat; Dazed (Jul 2025) describes the peach trench on her first day on set"
+        },
+        {
+          "category": "skirt",
+          "brand": "Gabriela Hearst",
+          "name": "Leather skirt",
+          "color": "Cognac",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Jul 2025, updated Oct 2025: on July 23 Streep wore a cognac Gabriela Hearst skirt; Woman & Home and INSTORE describe it as a tan leather skirt"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Jimmy Choo",
+          "name": "Black sunglasses",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Jul 2025: bold Jimmy Choo glasses with the cognac skirt; Grazia (Hitanshi Kamdar, May 2026) also says her sunglasses in this look are Jimmy Choo"
+        },
+        {
+          "category": "ring",
+          "brand": "Briony Raymond",
+          "name": "Slim Sloan Diamond Ring",
+          "color": "18k white gold",
+          "price": "$12,650 (Apr 2026)",
+          "product_url": "https://brionyraymond.com/products/slim-sloan-diamond-ring",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: with a purple shirt and leather skirt, a Briony Raymond white gold Slim Sloan Diamond Ring; Grazia (May 2026) links the Slim Sloan Diamond Ring in this look; price from JCK (Karen Dybis), Apr 2026"
+        },
+        {
+          "category": "other",
+          "brand": "Collina Strada",
+          "name": "Rhinestone water bottle",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Jul 2025: a pink rhinestone water bottle from Collina Strada; Dazed (Elliot Hoste, Jul 2025) calls it Collina Strada's $100 bedazzled water bottle"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "title": "the-devil-wears-prada-2",
+      "character": "Miranda Priestly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Opening office scene at her editor-in-chief desk in a grey Sa Su Phi jacket and skirt",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Sa Su Phi",
+          "name": "Jacket and skirt",
+          "color": "Grey",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thestar.com.my/lifestyle/style/2026/03/12/still-think-the-devil-wears-prada-fashion-has-moved-on-she-now-wears-sasuphi",
+          "source_note": "The New York Times, Feb 2026, reprinted in The Star, Mar 2026: Miranda at her desk in a heather gray suit, the Sasuphi grey suit seen in the trailer; Istituto Marangoni's maze35 (Agnese Pasquinelli, Jun 2026) says Molly Rogers chose a grey Sa Su Phi jacket and skirt for the opening office scene"
+        },
+        {
+          "category": "shoes",
+          "brand": "DeiMille",
+          "name": "Heels",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.istitutomarangoni.com/en/maze35/community/the-devil-wears-prada-2-molly-rogers",
+          "source_note": "Istituto Marangoni's maze35 (Agnese Pasquinelli), Jun 2026: Rogers chose DeiMille heels for the opening office scene"
+        },
+        {
+          "category": "necklace",
+          "brand": "Briony Raymond",
+          "name": "Jumbo Cobalt Necklace",
+          "color": "White gold",
+          "price": null,
+          "product_url": "https://brionyraymond.com/products/jumbo-cobalt-necklace",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: a pale gray blazer and midi skirt suit with a Briony Raymond white gold Jumbo Cobalt Necklace; Istituto Marangoni (Jun 2026) also names a Briony Raymond necklace in the opening office scene"
+        },
+        {
+          "category": "ring",
+          "brand": "Briony Raymond",
+          "name": "Slim Sloan Ring",
+          "color": "Yellow gold",
+          "price": null,
+          "product_url": "https://brionyraymond.com/products/slim-sloan-ring",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: a yellow gold Slim Sloan Ring with the pale gray suit"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "title": "the-devil-wears-prada-2",
+      "character": "Miranda Priestly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Camel Sa Su Phi coat over a white shirt and navy trousers with scarlet Jacquemus slingbacks",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Sa Su Phi",
+          "name": "Coat",
+          "color": "Camel",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: in this scene Streep is in a Sa Su Phi camel coat, white shirt and navy pants; W Magazine (Oct 2025) names a power coat by Sasuphi and Grazia (May 2026) a Sa Su Phi coat with a ribbed white blouse and navy trousers"
+        },
+        {
+          "category": "shoes",
+          "brand": "Jacquemus",
+          "name": "Cubisto slingbacks",
+          "color": "Scarlet",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Jacquemus's scarlet Cubisto sling backs with Briony Raymond jewels and a Sasuphi power coat; Grazia (May 2026) describes ruby red Jacquemus heels"
+        },
+        {
+          "category": "necklace",
+          "brand": "Briony Raymond",
+          "name": "Jumbo Cobalt Necklace",
+          "color": "Yellow gold",
+          "price": null,
+          "product_url": "https://brionyraymond.com/products/jumbo-cobalt-necklace",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: Briony Raymond's yellow gold Jumbo Cobalt chain with the camel coat; W Magazine (Oct 2025) also names Briony Raymond jewels in this look"
+        },
+        {
+          "category": "earrings",
+          "brand": "Briony Raymond",
+          "name": "Jumbo Sloan Dome Earrings",
+          "color": "Yellow gold",
+          "price": null,
+          "product_url": "https://brionyraymond.com/products/jumbo-sloan-dome-earrings-4403",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: yellow gold Jumbo Sloan Dome Earrings with the camel coat"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "title": "the-devil-wears-prada-2",
+      "character": "Miranda Priestly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Pink tourmaline Mood Orb ring worn as Miranda in the film",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "kWIT",
+          "name": "The Mood Orb Ring",
+          "color": "Pink tourmaline",
+          "price": "$7,995 (Apr 2026)",
+          "product_url": "https://www.kwitjewelry.com/products/new-ring",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.jckonline.com/editorial-article/jewelry-devil-wears-prada-2/",
+          "source_note": "JCK (Karen Dybis), Apr 2026: kWIT Mood Orb ring with pink tourmaline, which she wears as Miranda Priestly in the movie; kWIT's own product page says the ring was spotted on Streep in the film"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "title": "the-devil-wears-prada-2",
+      "character": "Miranda Priestly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Amethyst and gold Goccio earrings worn as Miranda in the film",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Renato Cipullo",
+          "name": "Amethyst Goccio Earrings",
+          "color": "Amethyst",
+          "price": "$10,950 (Apr 2026)",
+          "product_url": "https://www.modaoperandi.com/women/p/renato-cipullo/amethyst-goccio-earrings/779133",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.jckonline.com/editorial-article/jewelry-devil-wears-prada-2/",
+          "source_note": "JCK (Karen Dybis), Apr 2026: Renato Cipullo amethyst, yellow sapphire and diamond Goccio earrings in 18k yellow gold ($10,950), seen on Streep on screen"
+        }
+      ]
+    }
+  ]
+}

@@ -219,7 +219,9 @@ function build() {
       item.shopLink = item.shop ? linker.link(item.shop) : null;
       // color_sold_out: the store still sells the piece, but not in the color worn, so its photo
       // would show the wrong color. Keep the link, drop the photo, and say so.
-      item.img = item.shop && !it.color_sold_out ? imageFor(item.shop) : null;
+      // photo: false: one store page sells several colors or metals and its photo may not show the
+      // one worn (e.g. the same necklace worn in white gold in one look and yellow gold in another).
+      item.img = item.shop && !it.color_sold_out && it.photo !== false ? imageFor(item.shop) : null;
       item.query = similarQuery(it, it.department || dept);
       item.amazon = amazonSearch(item.query);
       item.similarLinks = [{ label: 'Amazon', url: item.amazon }, ...linker.similar(item.query)];
