@@ -540,9 +540,9 @@
           "color": "Tomato spazzolato",
           "price": null,
           "product_url": null,
-          "status": "identified",
+          "status": "confirmed",
           "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
-          "source_note": "Us Weekly via Yahoo, Dec 29, 2025: 'Glass' Paul Andrew pumps in 'tomato spazzolato' with a plexiglass heel."
+          "source_note": "Us Weekly via Yahoo, Dec 29, 2025: 'Glass' Paul Andrew pumps in 'tomato spazzolato' with a plexiglass heel. Paul Andrew's own Instagram reel (DSkWgvFDX9W) says Lily Collins wears the Glass pump in tomato spazzolato in season 5."
         },
         {
           "category": "bag",
@@ -555,7 +555,8 @@
           "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
           "source_note": "Us Weekly (Samantha Benitz) via Yahoo, Dec 29, 2025: Collins 'carried the 3D-printed Alhambra bag courtesy of Egyptian brand MESH–MESH, which retails for $746.'"
         }
-      ]
+      ],
+      "instagram": "https://www.instagram.com/p/DSkWgvFDX9W/"
     },
     {
       "celeb": "lily-collins",
