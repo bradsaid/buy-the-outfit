@@ -364,6 +364,27 @@
       "h": 600,
       "source": "https://www.longchamp.com/dw/image/v2/BCVX_PRD/on/demandware.static/-/Sites-LC-master-catalog/default/dwb60c4816/images/DIS/10278HFP001_0.png?sw=800&sh=800&sm=fit",
       "fetched": "2026-12-12"
+    },
+    "https://www.bloomingdales.com/shop/product/coach-glazed-empire-34-medium-leather-carryall-top-handle-bag?ID=5430903": {
+      "image": "products/coach-empire-carryall-bag-34-9bfc48.jpg",
+      "w": 320,
+      "h": 400,
+      "source": "https://images.bloomingdalesassets.com/is/image/BLM/products/9/optimized/14469689_fpx.tif",
+      "fetched": "2026-12-12"
+    },
+    "https://www.shopbop.com/1969-nano-paco-rabanne/vp/v=1/1548604287.htm": {
+      "image": "products/rabanne-nano-1969-bag-b6695b.jpg",
+      "w": 338,
+      "h": 600,
+      "source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/pacoo/pacoo3045812208/pacoo3045812208_1675378878076_2-0.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.ssense.com/en-us/women/product/alaia/red-le-coeur-bag/16915341": {
+      "image": "products/alaia-le-coeur-leather-shoulder-bag-e31b77.jpg",
+      "w": 600,
+      "h": 525,
+      "source": "https://img.ssensemedia.com/images/251483F048001_1/alaia-red-le-coeur-bag.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -824,6 +845,30 @@
       "tried": "2026-12-12"
     },
     "https://www.bulgari.com/en-ca/357277.html": {
+      "reason": "page HTTP 403",
+      "label": "Bulgari Serpenti Viper Bracelet",
+      "file": "data/appearances/anne-hathaway.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/jewelry/rings/fiorever-ring-white-gold-356916": {
+      "reason": "page HTTP 403",
+      "label": "Bulgari Fiorever Ring",
+      "file": "data/appearances/anne-hathaway.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/jewelry/earrings/fiorever-earrings-white-gold-356911": {
+      "reason": "page HTTP 403",
+      "label": "Bulgari Fiorever Earrings",
+      "file": "data/appearances/anne-hathaway.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/bags-and-accessories/womens/handbags/shoulder-bags/serpenti-baia-shoulder-bag-calf-leather-silver-293349": {
+      "reason": "page HTTP 403",
+      "label": "Bulgari Serpenti Baia Shoulder Bag",
+      "file": "data/appearances/anne-hathaway.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/357277.html": {
       "reason": "page HTTP 403",
       "label": "Bulgari Serpenti Viper Bracelet",
       "file": "data/appearances/anne-hathaway.json",

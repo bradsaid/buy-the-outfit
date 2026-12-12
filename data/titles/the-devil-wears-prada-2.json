@@ -23,8 +23,11 @@
           "name": "Empire Carryall Bag 34",
           "color": "Black",
           "price": null,
-          "product_url": "https://www.coach.com/products/empire-carryall-bag-34/CCM57-B4%2FBK.html",
-          "alt_urls": [],
+          "product_url": "https://www.bloomingdales.com/shop/product/coach-glazed-empire-34-medium-leather-carryall-top-handle-bag?ID=5430903",
+          "alt_urls": [
+            "https://www.coach.com/products/empire-carryall-bag-34/CCM57-B4%2FBK.html",
+            "https://www.fwrd.com/product-coach-glazed-leather-empire-carryall-34-bag-in-black/COAH-WY54/"
+          ],
           "status": "identified",
           "source": "https://www.grazia.my/fashion/the-devil-wears-prada-2-is-finally-here-heres-all-the-exact-outfits/",
           "source_note": "Grazia (Hitanshi Kamdar), May 2026: Coach Empire Carryall 34 with the black Khaite maxi; Marie Claire (Aug 2025) and Harper's Bazaar (Aug 2025) also name Coach's glazed-leather Empire Carryall"
@@ -81,9 +84,11 @@
           "name": "Nano 1969 Bag",
           "color": "Silver",
           "price": null,
-          "product_url": "https://fashion.rabanne.com/en-us/products/1969-nano-silver-bag-20pss0127met001-p040",
+          "product_url": "https://www.shopbop.com/1969-nano-paco-rabanne/vp/v=1/1548604287.htm",
           "alt_urls": [
-            "https://www.farfetch.com/shopping/women/rabanne-iconic-silver-nano-1969-bag-item-16706182.aspx"
+            "https://fashion.rabanne.com/en-us/products/1969-nano-silver-bag-20pss0127met001-p040",
+            "https://www.farfetch.com/shopping/women/rabanne-iconic-silver-nano-1969-bag-item-16706182.aspx",
+            "https://www.selfridges.com/GB/en/product/rabanne-1969-nano-metal-shoulder-bag_R04072097/"
           ],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",

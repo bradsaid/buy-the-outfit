@@ -364,8 +364,10 @@
           "name": "Le Coeur leather shoulder bag",
           "color": "Red",
           "price": null,
-          "product_url": null,
-          "alt_urls": [],
+          "product_url": "https://www.ssense.com/en-us/women/product/alaia/red-le-coeur-bag/16915341",
+          "alt_urls": [
+            "https://www.net-a-porter.com/en-us/shop/product/alaia/bags/cross-body/le-coeur-leather-shoulder-bag/25185454455747737"
+          ],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/anne-hathaway-pregnancy-baby-bump-jumpsuit-celebrity-style",
           "source_note": "W Magazine, identified by name, Jun 2026; The Zoe Report also names Alaïa's Le Coeur bag"

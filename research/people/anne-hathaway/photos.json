@@ -1,0 +1,34 @@
+{
+  "repairs": [
+    {
+      "brand": "Coach",
+      "name": "Empire Carryall Bag 34",
+      "color": "Black",
+      "alt_urls": [
+        "https://www.bloomingdales.com/shop/product/coach-glazed-empire-34-medium-leather-carryall-top-handle-bag?ID=5430903",
+        "https://www.fwrd.com/product-coach-glazed-leather-empire-carryall-34-bag-in-black/COAH-WY54/"
+      ],
+      "note": "Seen in search, Dec 2026, but not opened: Bloomingdale's refused my browser (403) and FWRD timed out. Our script read both pages (ok), and I viewed both photos: each shows the black glazed-leather Empire Carryall 34 with gathered sides and gold hardware. Bloomingdale's lists the 'COACH Glazed Empire 34 Medium Leather Carryall Top Handle Bag' in Black and Maple, $475; stock in black isn't confirmed. Revolve's matching page (COAH-WY54) shows black sold out and points to FWRD for preorder, so FWRD stock isn't confirmed either. Shopbop's two Empire 34 pages are sold out (black) and Maple-only, and Selfridges' page shows Maple."
+    },
+    {
+      "brand": "Rabanne",
+      "name": "Nano 1969 Bag",
+      "color": "Silver",
+      "alt_urls": [
+        "https://www.shopbop.com/1969-nano-paco-rabanne/vp/v=1/1548604287.htm",
+        "https://www.selfridges.com/GB/en/product/rabanne-1969-nano-metal-shoulder-bag_R04072097/"
+      ],
+      "note": "Opened, Dec 2026: Shopbop lists 'rabanne Iconic Nano 1969 Bag' (style PACOO30458) in Silver only, steel disc chainmail, 15 x 10 x 2.5 cm, $1,290, in stock ('only 3 left'). Our script read it (ok). Selfridges' '1969 Nano metal shoulder bag' (R04072097, silver-toned, about £840) was seen in search but refused my browser (403); our script read it (ok) and its photo is the silver disc Nano on a chain strap. Stock there isn't confirmed. The two-tone 'Skyline' Nano at Net-a-Porter and Shopbop is a different bag."
+    },
+    {
+      "brand": "Alaïa",
+      "name": "Le Coeur leather shoulder bag",
+      "color": "Red",
+      "alt_urls": [
+        "https://www.ssense.com/en-us/women/product/alaia/red-le-coeur-bag/16915341",
+        "https://www.net-a-porter.com/en-us/shop/product/alaia/bags/cross-body/le-coeur-leather-shoulder-bag/25185454455747737"
+      ],
+      "note": "Opened, Dec 2026: SSENSE lists the 'Red Le Coeur Bag' (style 251483F048001) in buffed calfskin, supplier colour Lacquer red, 7 x 8.25 x 3 in, $1,400, in stock. W Magazine's own link (Saks, which refuses scripts) is the red leather Le Coeur convertible shoulder bag, the same regular-size calfskin bag. Net-a-Porter's 'Le Coeur leather shoulder bag' in red calf ($1,400 in search) refused my browser (403); our script read it (ok) and I viewed its photo, the red smooth-leather heart bag. Its stock isn't confirmed. Our script read both pages (ok). Maison Alaïa's garnet red Le Coeur is patent leather, a different piece."
+    }
+  ]
+}

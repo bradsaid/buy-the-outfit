@@ -136,6 +136,10 @@ async function main() {
     if (!res.ok) throw new Error(`page HTTP ${res.status}`);
     const finalPath = new URL(res.url).pathname;
     if (finalPath === '/' || finalPath.length < 3) throw new Error(`page redirected to ${res.url} (product may be gone)`);
+    // Sold-out products often redirect to a search or listing page that still names the product.
+    if (res.url !== url && /\/(search|s)(\/|$)|[?&](q|query|searchterm|keyword|oosredirected)=/i.test(new URL(res.url).pathname + new URL(res.url).search)) {
+      throw new Error(`page redirected to a search page: ${res.url} (product may be sold out)`);
+    }
     const html = await res.text();
     if (/captcha|access denied|are you a robot|px-captcha|cf-chl/i.test(html.slice(0, 5000)) && !/og:image/i.test(html)) throw new Error('page shows a bot check');
     const title = pageTitle(html);
