@@ -52,4 +52,4 @@ We never get around a site's bot protection. Photos are the brand's or store's o
 
 What each person taught us about the process. Add a line after each one, and change the briefs when something keeps going wrong.
 
-- (first person goes here)
+- Sydney Sweeney, step 1: clean, but the on-screen map cited two fan blogs for Anyone but You. Removed them by hand; the profile brief now bans fan blogs and uncited listicles in the map.

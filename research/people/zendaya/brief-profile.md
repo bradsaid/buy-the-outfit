@@ -1,0 +1,41 @@
+Context: I'm building a static site, working name "Find the Look", that lists what actors wore in their shows, films and public appearances, with a source for every identification and a link to buy each piece. We build one person at a time. Accuracy is the whole point: nothing is published without a source. Today is 2026-12-12.
+
+Person: Zendaya (slug "zendaya").
+
+This is step 1 of 3 for this person: a profile, film and TV credits, and a map of where outfit identifications for this person exist. Don't collect individual pieces yet; the next steps do that, using your map.
+
+Find:
+1. Bio: 2–3 sentences about the person's career, written in your own words: breakthrough role, best-known work, major awards. No relationships, family, health or personal life. One source URL (Wikipedia is fine).
+2. Credits: notable film and TV roles, newest first, up to 25. For each: title, year (a film's release year, or a series' run like "2019–" or "2017–2021"), type ("film" or "series"), role (character name), network or studio. Leave out voice roles, uncredited cameos and one-episode guest spots unless notable. One source URL for the list (a Wikipedia filmography page is ideal).
+3. Stylists: who dresses the person for red carpets and public appearances, now and in 2025–2026. Name and a source URL for each. Stylists are a main source of off-screen identifications.
+4. On-screen map (titles already on the site must keep their slugs: anyone-but-you, beetlejuice-beetlejuice, big-little-lies, blonde, challengers, emily-in-paris, euphoria, friends, legally-blonde, murder-mystery-2, no-time-to-die, nobody-wants-this, only-murders-in-the-building, spider-man-homecoming, the-drama, the-housemaid, the-morning-show, the-white-lotus, wednesday): for each credit from 2015 on with a modern-day wardrobe (skip period, fantasy and superhero costumes unless modern scenes are covered), how well is the wardrobe documented? Give the costume designer(s) with a source, and up to 4 article URLs that identify specific, named pieces worn on screen. Articles must come from credible outlets (fashion magazines, entertainment news, costume designer interviews, the studio or brand); never fan blogs, ranking listicles that cite nothing, or outfit-ID sites (WornOnTV, Spotern, ShopYourTV, TheTake, Pinterest, Reddit). Rate coverage "high" (several articles naming many pieces), "medium", "low" or "none".
+5. Off-screen map: up to 20 public appearances from 2024-01 to now where articles identify the specific pieces worn: premieres, red carpets, award shows, press tours, talk shows, fashion shows, brand events, street style while working. For each: date (YYYY-MM-DD if known), event, place, kind (one of: red carpet, premiere, press tour, award show, talk show, event, fashion show, street style, photo call), up to 2 article URLs from credible outlets (same rule as above), and "buyable": "likely" if the pieces are ready-to-wear a shopper could buy, "unlikely" if custom couture or archive. Favor appearances with likely-buyable pieces and lots of coverage.
+
+Write JSON to /Users/bradsaid/Desktop/projects/buy-the-outfit/research/people/zendaya/profile.json in exactly this shape:
+{
+  "celebs": [{
+    "slug": "zendaya", "name": "Zendaya", "department": "women",
+    "bio": "...", "bio_source": "https://...",
+    "credits": [{"title": "Title", "year": "2024–", "type": "series", "role": "Character", "network": "Netflix"}],
+    "credits_source": "https://...",
+    "stylists": [{"name": "Name", "source": "https://..."}]
+  }],
+  "on_screen_map": [{
+    "title": "Title", "slug": "title-slug", "type": "series", "years": "2024–", "network": "Netflix",
+    "costume_designers": ["Name"], "costume_source": "https://...",
+    "coverage": "high", "articles": ["https://..."]
+  }],
+  "off_screen_map": [{
+    "date": "2026-05-04", "event": "Met Gala 2026", "place": "New York", "kind": "red carpet",
+    "articles": ["https://..."], "buyable": "likely"
+  }]
+}
+Also write /Users/bradsaid/Desktop/projects/buy-the-outfit/research/people/zendaya/profile_notes.md: sources used, sites that blocked you, anything doubtful.
+
+Rules:
+- Only cite pages you actually opened or saw in search results. Never invent a title, year, role, date or URL.
+- Don't load amazon.com pages, and don't try to get around any site's bot protection, paywall, 403 or 429. If a site blocks you, move on and note it.
+- No personal-life content, and nothing from private moments.
+- Don't put any personal information about the operator in any request.
+
+When done, reply in under 200 words: number of credits, the on-screen titles rated high or medium, the number of off-screen appearances found and how many are likely buyable, and the stylist(s).
