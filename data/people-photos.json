@@ -125,6 +125,20 @@
       "date": "2026-07-14",
       "restrictions": null,
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg": {
+      "image": "people/annehathaway-byphilipromano-crop-4c238e.jpg",
+      "w": 399,
+      "h": 600,
+      "title": "File:AnneHathaway-byPhilipRomano-Crop.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg",
+      "artist": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Anne Hathaway at the NYC Premiere of \"The Odyssey\" - July 14, 2026",
+      "date": "2026-07-14",
+      "restrictions": null,
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -136,7 +150,8 @@
     "reese-witherspoon": "https://commons.wikimedia.org/wiki/File:Reese_Witherspoon_at_Nashville_Film_Festival_2026_(cropped_head_room).jpg",
     "selena-gomez": "https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_(cropped).jpg",
     "sydney-sweeney": "https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_01_(3x4_cropped_and_rotated).jpg",
-    "zendaya": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg"
+    "zendaya": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg",
+    "anne-hathaway": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {

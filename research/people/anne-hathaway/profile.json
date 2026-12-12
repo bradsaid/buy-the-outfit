@@ -1,0 +1,700 @@
+{
+  "celebs": [
+    {
+      "slug": "anne-hathaway",
+      "name": "Anne Hathaway",
+      "department": "women",
+      "bio": "Anne Hathaway broke through as Mia Thermopolis in Disney's The Princess Diaries (2001), then moved into adult roles in Brokeback Mountain and The Devil Wears Prada and earned her first Academy Award nomination in 2008. Playing Fantine in Les Misérables (2012) won her the Academy Award, Golden Globe, BAFTA and SAG Award for Best Supporting Actress, and she is also known for The Dark Knight Rises, Interstellar, Ocean's 8 and the miniseries WeCrashed. In 2026 she returned as Andy Sachs in The Devil Wears Prada 2 and starred in Mother Mary, Christopher Nolan's The Odyssey and Verity.",
+      "bio_source": "https://en.wikipedia.org/wiki/Anne_Hathaway",
+      "credits": [
+        {
+          "title": "Verity",
+          "year": "2026",
+          "type": "film",
+          "role": "Verity Crawford",
+          "network": "Amazon MGM Studios"
+        },
+        {
+          "title": "The End of Oak Street",
+          "year": "2026",
+          "type": "film",
+          "role": "Denise Platt",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "The Odyssey",
+          "year": "2026",
+          "type": "film",
+          "role": "Penelope",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Devil Wears Prada 2",
+          "year": "2026",
+          "type": "film",
+          "role": "Andrea \"Andy\" Sachs",
+          "network": "20th Century Studios"
+        },
+        {
+          "title": "Mother Mary",
+          "year": "2026",
+          "type": "film",
+          "role": "Mother Mary",
+          "network": "A24"
+        },
+        {
+          "title": "Mothers' Instinct",
+          "year": "2024",
+          "type": "film",
+          "role": "Celine Jennings",
+          "network": "Neon"
+        },
+        {
+          "title": "The Idea of You",
+          "year": "2024",
+          "type": "film",
+          "role": "Solène Marchand",
+          "network": "Amazon MGM Studios"
+        },
+        {
+          "title": "Eileen",
+          "year": "2023",
+          "type": "film",
+          "role": "Rebecca Saint John",
+          "network": "Neon"
+        },
+        {
+          "title": "She Came to Me",
+          "year": "2023",
+          "type": "film",
+          "role": "Patricia Jessup-Lauddem",
+          "network": "Vertical Entertainment"
+        },
+        {
+          "title": "Armageddon Time",
+          "year": "2022",
+          "type": "film",
+          "role": "Esther Graff",
+          "network": "Focus Features"
+        },
+        {
+          "title": "WeCrashed",
+          "year": "2022",
+          "type": "series",
+          "role": "Rebekah Neumann",
+          "network": "Apple TV+"
+        },
+        {
+          "title": "The Witches",
+          "year": "2020",
+          "type": "film",
+          "role": "The Grand High Witch",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Dark Waters",
+          "year": "2019",
+          "type": "film",
+          "role": "Sarah Barlage Bilott",
+          "network": "Focus Features"
+        },
+        {
+          "title": "The Hustle",
+          "year": "2019",
+          "type": "film",
+          "role": "Josephine Chesterfield",
+          "network": "United Artists Releasing"
+        },
+        {
+          "title": "Ocean's 8",
+          "year": "2018",
+          "type": "film",
+          "role": "Daphne Kluger",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Colossal",
+          "year": "2016",
+          "type": "film",
+          "role": "Gloria",
+          "network": "Neon"
+        },
+        {
+          "title": "The Intern",
+          "year": "2015",
+          "type": "film",
+          "role": "Jules Ostin",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Interstellar",
+          "year": "2014",
+          "type": "film",
+          "role": "Dr. Amelia Brand",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Les Misérables",
+          "year": "2012",
+          "type": "film",
+          "role": "Fantine",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Dark Knight Rises",
+          "year": "2012",
+          "type": "film",
+          "role": "Selina Kyle / Catwoman",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Love & Other Drugs",
+          "year": "2010",
+          "type": "film",
+          "role": "Maggie Murdock",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Rachel Getting Married",
+          "year": "2008",
+          "type": "film",
+          "role": "Kym Buchman",
+          "network": "Sony Pictures Classics"
+        },
+        {
+          "title": "The Devil Wears Prada",
+          "year": "2006",
+          "type": "film",
+          "role": "Andrea \"Andy\" Sachs",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Brokeback Mountain",
+          "year": "2005",
+          "type": "film",
+          "role": "Lureen Newsome Twist",
+          "network": "Focus Features"
+        },
+        {
+          "title": "The Princess Diaries",
+          "year": "2001",
+          "type": "film",
+          "role": "Amelia \"Mia\" Thermopolis",
+          "network": "Walt Disney Pictures"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Anne_Hathaway_on_screen_and_stage",
+      "stylists": [
+        {
+          "name": "Erin Walsh",
+          "source": "https://www.scmp.com/magazines/style/people/celebrities/article/3352848/meet-anne-hathaways-devil-wears-prada-2-tour-stylist-erin-walsh-who-has-book-out"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Verity",
+      "slug": "verity",
+      "type": "film",
+      "years": "2026",
+      "network": "Amazon MGM Studios",
+      "costume_designers": [
+        "Jacqueline Demeterio"
+      ],
+      "costume_source": "https://thenodmag.com/content/verity-costume-design-anne-hathaway-dakota-johnson-oufits-versace-red-dress",
+      "coverage": "high",
+      "articles": [
+        "https://thenodmag.com/content/verity-costume-design-anne-hathaway-dakota-johnson-oufits-versace-red-dress",
+        "https://www.marieclaire.com/fashion/verity-dakota-johnson-anne-hathaway-outfits-costume-designer-interview/",
+        "https://www.whowhatwear.com/fashion/celebrity-style/verity-movie-anne-hathaway-dakota-johnson-outfits"
+      ]
+    },
+    {
+      "title": "The Devil Wears Prada 2",
+      "slug": "the-devil-wears-prada-2",
+      "type": "film",
+      "years": "2026",
+      "network": "20th Century Studios",
+      "costume_designers": [
+        "Molly Rogers"
+      ],
+      "costume_source": "https://www.motionpictures.org/2026/05/from-cerulean-to-crimson-costume-designer-molly-rogers-redefines-power-dressing-in-the-devil-wears-prada-2/",
+      "coverage": "high",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/shopping/andy-sachs-outfits-the-devil-wears-prada-2",
+        "https://www.motionpictures.org/2026/05/from-cerulean-to-crimson-costume-designer-molly-rogers-redefines-power-dressing-in-the-devil-wears-prada-2/",
+        "https://www.dazeddigital.com/fashion/article/70154/1/the-devil-wears-prada-2-costume-designer-molly-rogers-interview-anna-wintour",
+        "https://www.thezoereport.com/culture/costume-designer-molly-rogers-devil-wears-prada-2",
+        "https://vogue.sg/the-devil-wears-prada-2-fashion/",
+        "https://www.marieclaire.co.uk/fashion/anne-hathaway-outfits-devil-wears-prada-2",
+        "https://www.marieclaire.com/fashion/anne-hathaway-vintage-coach-bag-trend-devil-wears-prada-2",
+        "https://www.thestar.com.my/lifestyle/style/2026/05/07/a-deep-dive-into-the-fabulous-fashion-behind-039the-devil-wears-prada-2039"
+      ]
+    },
+    {
+      "title": "Mother Mary",
+      "slug": "mother-mary",
+      "type": "film",
+      "years": "2026",
+      "network": "A24",
+      "costume_designers": [
+        "Bina Daigeler"
+      ],
+      "costume_source": "https://www.papermag.com/mother-mary-costume-design-interview",
+      "coverage": "low",
+      "articles": [
+        "https://www.papermag.com/mother-mary-costume-design-interview",
+        "https://marieclaire.com/fashion/mother-mary-fashion-costume-designer-bina-daigeler-interview"
+      ]
+    },
+    {
+      "title": "The Idea of You",
+      "slug": "the-idea-of-you",
+      "type": "film",
+      "years": "2024",
+      "network": "Amazon MGM Studios",
+      "costume_designers": [
+        "Jacqueline Demeterio"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/idea-of-you-fashion-inspiration-anne-hathaway-nicholas-galitzine",
+      "coverage": "high",
+      "articles": [
+        "https://www.wmagazine.com/culture/idea-of-you-fashion-inspiration-anne-hathaway-nicholas-galitzine",
+        "https://variety.com/2024/film/news/the-idea-of-you-costume-design-inspiration-anne-hathaway-nicholas-galitzine-1235991581",
+        "https://www.jezebel.com/anne-hathaway-nightgowns-the-idea-of-you-costume-designer-jacqueline-demeterio",
+        "https://www.aol.com/anne-hathaway-own-ala-heels-152800273.html",
+        "https://www.aol.com/idea-nails-cool-mom-style-181400234.html",
+        "https://www.aol.com/idea-nailed-age-gap-dressing-082044249.html"
+      ]
+    },
+    {
+      "title": "She Came to Me",
+      "slug": "she-came-to-me",
+      "type": "film",
+      "years": "2023",
+      "network": "Vertical Entertainment",
+      "costume_designers": [
+        "Marina Draghici"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/she_came_to_me/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "WeCrashed",
+      "slug": "wecrashed",
+      "type": "series",
+      "years": "2022",
+      "network": "Apple TV+",
+      "costume_designers": [
+        "Jacqueline Demeterio"
+      ],
+      "costume_source": "https://thenodmag.com/content/verity-costume-design-anne-hathaway-dakota-johnson-oufits-versace-red-dress",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Hustle",
+      "slug": "the-hustle",
+      "type": "film",
+      "years": "2019",
+      "network": "United Artists Releasing",
+      "costume_designers": [
+        "Emma Fryer"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_hustle_2019/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Ocean's 8",
+      "slug": "oceans-8",
+      "type": "film",
+      "years": "2018",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Sarah Edwards"
+      ],
+      "costume_source": "https://www.hollywoodreporter.com/news/oceans-8-costume-designer-talks-wardrobing-rihanna-cate-blanchett-fashionable-film-1095775",
+      "coverage": "medium",
+      "articles": [
+        "https://www.hollywoodreporter.com/news/oceans-8-costume-designer-talks-wardrobing-rihanna-cate-blanchett-fashionable-film-1095775",
+        "https://www.buzzfeednews.com/article/adambvary/oceans-8-costumes",
+        "https://nzherald.co.nz/viva/fashion/oceans-8-makes-a-fabulous-fashion-statement/UB6SG4X2M75WZIVYOI26AKZIGE",
+        "https://www.hola.com/fashion/lifestyle/2018060665188/oceans-8-joyas-cartier/",
+        "https://www.trendencias.com/ocio/vestuario-oceans-8-esta-cargado-creaciones-mejores-disenadores-mundo"
+      ]
+    },
+    {
+      "title": "Colossal",
+      "slug": "colossal",
+      "type": "film",
+      "years": "2016",
+      "network": "Neon",
+      "costume_designers": [
+        "Antoinette Messam"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/colossal/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Intern",
+      "slug": "the-intern",
+      "type": "film",
+      "years": "2015",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Jacqueline Demeterio"
+      ],
+      "costume_source": "https://clothesonfilm.net/2021/05/06/the-intern-jacqueline-oknaian-costume-interview-clothes-on-film/",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-09-29",
+      "event": "Verity New York premiere",
+      "place": "New York (AMC Lincoln Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anne-hathaway-dakota-johnson-verity-new-york-premiere-red-carpet",
+        "https://foxnews.com/entertainment/anne-hathaway-takes-charge-verity-red-carpet-viral-moment"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-08-09",
+      "event": "The End of Oak Street Los Angeles premiere",
+      "place": "Los Angeles (Warner Bros. Studios, Burbank)",
+      "kind": "premiere",
+      "articles": [
+        "https://elle.in/fashion/celebrity-style/anne-hathaways-blue-and-crimson-couture-moment-12247092",
+        "https://www.goodmorningamerica.com/style/story/anne-hathaway-fun-maternity-fashion-end-oak-street-135521641"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07-14",
+      "event": "The Odyssey New York premiere",
+      "place": "New York (AMC Lincoln Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.complex.com/style/a/jaelaniturnerwilliams/anne-hathaway-prada-odyssey-nyc-premiere",
+        "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07-06",
+      "event": "The Odyssey world premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.lofficielusa.com/fashion/the-odyssey-world-premiere-cast-outfits-red-carpet-zendaya-dress-hair-anne-hathaway-lupita-nyongo",
+        "https://elle.in/fashion/anne-hathaways-best-odyssey-looks-12151104",
+        "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07",
+      "event": "The Odyssey London photocall",
+      "place": "London",
+      "kind": "photo call",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-blumarine-white-dress-chanel-heart-bag/",
+        "https://elle.in/fashion/anne-hathaways-best-odyssey-looks-12151104",
+        "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-01",
+      "event": "The Odyssey press day",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
+        "https://elle.in/fashion/anne-hathaways-best-odyssey-looks-12151104"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-30",
+      "event": "The Odyssey press tour kickoff",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
+        "https://elle.in/fashion/anne-hathaways-best-odyssey-looks-12151104"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York (Metropolitan Museum of Art)",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.michaelkors.com/michaels-world/met-gala-2026.html",
+        "https://www.aol.com/anne-hathaway-met-gala-look-223900593.html",
+        "https://www.sheknows.com/entertainment/articles/1234999046/anne-hathaway-2026-met-gala-look/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "The Devil Wears Prada 2 European premiere",
+      "place": "London (Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/us/897268/anne-hathaway-emily-blunt-devil-wears-prada-2-london-premiere/",
+        "https://www.marieclaire.com/fashion/celebrity-style/devil-wears-prada-2-red-carpet-london/",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04",
+      "event": "The Devil Wears Prada 2 London press day",
+      "place": "London",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+        "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-devil-wears-prada-2-press-tour-outfits-photos/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-20",
+      "event": "The Devil Wears Prada 2 world premiere",
+      "place": "New York (David Geffen Hall, Lincoln Center)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+        "https://www.tatlerasia.com/style/fashion/the-devil-wears-prada-2-style-anne-hathaway-meryl-streep",
+        "https://www.whowhatwear.com/fashion/celebrity/the-devil-wears-prada-two-red-carpet-outfits-2026"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-13",
+      "event": "Mother Mary New York screening",
+      "place": "New York (Metrograph)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.thezoereport.com/culture/anne-hathaway-sheer-gown-mother-mary-premiere-nyc",
+        "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-mother-mary-premiere-nearly-naked-dress/",
+        "https://elle.in/fashion/anne-hathaway-wears-lever-couture-at-the-mother-mary-premiere-11728755"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-10",
+      "event": "The Devil Wears Prada 2 Shanghai premiere",
+      "place": "Shanghai",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/us/895021/anne-hathaway-stuns-in-sleeveless-ruffled-gown-in-shanghai/",
+        "https://www.wmagazine.com/fashion/anne-hathaway-meryl-streep-shanghai-devil-wears-prada-easter-eggs",
+        "https://www.tatlerasia.com/style/fashion/the-devil-wears-prada-2-style-anne-hathaway-meryl-streep"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-08",
+      "event": "The Devil Wears Prada 2 Seoul red carpet",
+      "place": "Seoul (Times Square, Yeongdeungpo)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/the-devil-wears-prada-2-style-anne-hathaway-meryl-streep",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-08",
+      "event": "The Devil Wears Prada 2 Seoul press conference",
+      "place": "Seoul (Four Seasons Hotel Seoul)",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+        "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-devil-wears-prada-2-press-tour-outfits-photos/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-30",
+      "event": "The Devil Wears Prada 2 Mexico City red carpet",
+      "place": "Mexico City",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anne-hathaway-meryl-streep-devil-wears-prada-2-press-tour-mexico-city",
+        "https://www.tatlerasia.com/style/fashion/the-devil-wears-prada-2-style-anne-hathaway-meryl-streep",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-30",
+      "event": "The Devil Wears Prada 2 Mexico City press conference",
+      "place": "Mexico City (Museo Frida Kahlo)",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anne-hathaway-meryl-streep-devil-wears-prada-2-press-tour-mexico-city",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-15",
+      "event": "98th Academy Awards",
+      "place": "Los Angeles (Dolby Theatre)",
+      "kind": "award show",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/anne-hathaway-oscars-2026/",
+        "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-2026-oscars-floral-gown",
+        "https://www.aol.com/lifestyle/groundbreaking-anne-hathaway-graces-oscars-235005025.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-04",
+      "event": "Balenciaga Spring/Summer 2026 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/anne-hathaway-balenciaga-paris-fashion-week-band-tee/",
+        "https://graziamagazine.com/us/articles/meghan-markle-anne-hathaway-pfw-balenciaga-cape-train-trend/",
+        "https://www.aol.com/articles/anne-hathaway-unexpected-outfit-steals-013809966.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-05",
+      "event": "Met Gala 2025",
+      "place": "New York (Metropolitan Museum of Art)",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.carolinaherrera.com/ww/en/editorial/fashion-met-gala-anne-hathaway-2025",
+        "https://www.sheknows.com/entertainment/articles/1234875852/anne-hathaway-2025-met-gala-look/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-04-17",
+      "event": "Ralph Lauren Fall 2025 show",
+      "place": "New York (Jack Shainman Gallery)",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anne-hathaway-trench-coat-ripped-sequin-pants-ralph-lauren-show",
+        "https://marieclaire.com/fashion/anne-hathaway-ralph-lauren-fall-2025-show",
+        "https://www.thezoereport.com/culture/celebrities-ralph-lauren-fall-2025"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-08",
+      "event": "Bulgari Infinity Serpents exhibition opening",
+      "place": "Shanghai",
+      "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/anne-hathaway-gold-oscar-de-la-renta-gown-bulgari",
+        "https://www.aol.com/anne-hathaway-serves-princess-genovia-205136743.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-20",
+      "event": "Bulgari event in Rome",
+      "place": "Rome",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anne-hathaway-white-corset-dress-bulgari-event-rome",
+        "https://marieclaire.com/fashion/anne-hathaway-gap-shirtdress-couture",
+        "https://www.nylon.com/fashion/anne-hathaway-gap-cotton-dress-preorder"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-29",
+      "event": "The Idea of You New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://marieclaire.com/fashion/anne-hathaway-versace-corset-dress-idea-of-you-premiere",
+        "https://www.yahoo.com/lifestyle/anne-hathaway-wears-3-striking-022543602.html",
+        "https://www.thezoereport.com/culture/anne-hathaway-the-idea-of-you-press-tour-outfits"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-04-29",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/anne-hathaway-the-idea-of-you-press-tour-outfits"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-29",
+      "event": "Live with Kelly and Mark",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.yahoo.com/lifestyle/anne-hathaway-wears-3-striking-022543602.html",
+        "https://www.thezoereport.com/culture/anne-hathaway-the-idea-of-you-press-tour-outfits"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-29",
+      "event": "Today show",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.yahoo.com/lifestyle/anne-hathaway-wears-3-striking-022543602.html",
+        "https://www.thezoereport.com/culture/anne-hathaway-the-idea-of-you-press-tour-outfits"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-16",
+      "event": "The Idea of You world premiere at SXSW",
+      "place": "Austin",
+      "kind": "premiere",
+      "articles": [
+        "https://www.thezoereport.com/culture/anne-hathaway-the-idea-of-you-press-tour-outfits",
+        "https://malaysia.news.yahoo.com/anne-hathaway-steals-show-sxsw-173221358.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-23",
+      "event": "Versace Fall/Winter 2024 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anne-hathaway-red-dress-versace-milan-fashion-week",
+        "https://www.marieclaire.com/fashion/anne-hathaway-versace-red-dress-milan-fashion-week",
+        "https://www.thezoereport.com/culture/anne-hathaway-red-versace-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-03",
+      "event": "Moncler Grenoble Fall 2024 show",
+      "place": "St. Moritz",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anne-hathaway-moncler-runway-photos-interview"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}

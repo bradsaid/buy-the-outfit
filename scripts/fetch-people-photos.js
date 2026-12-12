@@ -183,6 +183,9 @@ async function checkPost(url, label) {
   }
   for (const c of want.portraits) {
     let title = c.portrait ? fileTitle(c.portrait) : null;
+    // Already have one (and no different file was asked for): don't ask Wikipedia again.
+    const have = store.portraits[c.slug];
+    if (have && !FORCE && !RECHECK && (!title || have === filePage(title)) && store.commons[have]) continue;
     try { if (!title) title = await leadImage(c.bio_source); } catch (e) { console.log(`FAIL  portrait ${c.slug}: ${e.message}`); continue; }
     if (!title) { console.log(`--    portrait ${c.slug}: no lead photo on the Wikipedia article`); delete store.portraits[c.slug]; continue; }
     const key = await commons(title, 600, `portrait ${c.slug}`);

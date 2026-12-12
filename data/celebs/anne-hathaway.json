@@ -1,0 +1,191 @@
+{
+  "slug": "anne-hathaway",
+  "name": "Anne Hathaway",
+  "bio": "Anne Hathaway broke through as Mia Thermopolis in Disney's The Princess Diaries (2001), then moved into adult roles in Brokeback Mountain and The Devil Wears Prada and earned her first Academy Award nomination in 2008. Playing Fantine in Les Misérables (2012) won her the Academy Award, Golden Globe, BAFTA and SAG Award for Best Supporting Actress, and she is also known for The Dark Knight Rises, Interstellar, Ocean's 8 and the miniseries WeCrashed. In 2026 she returned as Andy Sachs in The Devil Wears Prada 2 and starred in Mother Mary, Christopher Nolan's The Odyssey and Verity.",
+  "bio_source": "https://en.wikipedia.org/wiki/Anne_Hathaway",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Verity",
+      "year": "2026",
+      "type": "film",
+      "role": "Verity Crawford",
+      "network": "Amazon MGM Studios"
+    },
+    {
+      "title": "The End of Oak Street",
+      "year": "2026",
+      "type": "film",
+      "role": "Denise Platt",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "The Odyssey",
+      "year": "2026",
+      "type": "film",
+      "role": "Penelope",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Devil Wears Prada 2",
+      "year": "2026",
+      "type": "film",
+      "role": "Andrea \"Andy\" Sachs",
+      "network": "20th Century Studios"
+    },
+    {
+      "title": "Mother Mary",
+      "year": "2026",
+      "type": "film",
+      "role": "Mother Mary",
+      "network": "A24"
+    },
+    {
+      "title": "Mothers' Instinct",
+      "year": "2024",
+      "type": "film",
+      "role": "Celine Jennings",
+      "network": "Neon"
+    },
+    {
+      "title": "The Idea of You",
+      "year": "2024",
+      "type": "film",
+      "role": "Solène Marchand",
+      "network": "Amazon MGM Studios"
+    },
+    {
+      "title": "Eileen",
+      "year": "2023",
+      "type": "film",
+      "role": "Rebecca Saint John",
+      "network": "Neon"
+    },
+    {
+      "title": "She Came to Me",
+      "year": "2023",
+      "type": "film",
+      "role": "Patricia Jessup-Lauddem",
+      "network": "Vertical Entertainment"
+    },
+    {
+      "title": "Armageddon Time",
+      "year": "2022",
+      "type": "film",
+      "role": "Esther Graff",
+      "network": "Focus Features"
+    },
+    {
+      "title": "WeCrashed",
+      "year": "2022",
+      "type": "series",
+      "role": "Rebekah Neumann",
+      "network": "Apple TV+"
+    },
+    {
+      "title": "The Witches",
+      "year": "2020",
+      "type": "film",
+      "role": "The Grand High Witch",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Dark Waters",
+      "year": "2019",
+      "type": "film",
+      "role": "Sarah Barlage Bilott",
+      "network": "Focus Features"
+    },
+    {
+      "title": "The Hustle",
+      "year": "2019",
+      "type": "film",
+      "role": "Josephine Chesterfield",
+      "network": "United Artists Releasing"
+    },
+    {
+      "title": "Ocean's 8",
+      "year": "2018",
+      "type": "film",
+      "role": "Daphne Kluger",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Colossal",
+      "year": "2016",
+      "type": "film",
+      "role": "Gloria",
+      "network": "Neon"
+    },
+    {
+      "title": "The Intern",
+      "year": "2015",
+      "type": "film",
+      "role": "Jules Ostin",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Interstellar",
+      "year": "2014",
+      "type": "film",
+      "role": "Dr. Amelia Brand",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "Les Misérables",
+      "year": "2012",
+      "type": "film",
+      "role": "Fantine",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Dark Knight Rises",
+      "year": "2012",
+      "type": "film",
+      "role": "Selina Kyle / Catwoman",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Love & Other Drugs",
+      "year": "2010",
+      "type": "film",
+      "role": "Maggie Murdock",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "Rachel Getting Married",
+      "year": "2008",
+      "type": "film",
+      "role": "Kym Buchman",
+      "network": "Sony Pictures Classics"
+    },
+    {
+      "title": "The Devil Wears Prada",
+      "year": "2006",
+      "type": "film",
+      "role": "Andrea \"Andy\" Sachs",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "Brokeback Mountain",
+      "year": "2005",
+      "type": "film",
+      "role": "Lureen Newsome Twist",
+      "network": "Focus Features"
+    },
+    {
+      "title": "The Princess Diaries",
+      "year": "2001",
+      "type": "film",
+      "role": "Amelia \"Mia\" Thermopolis",
+      "network": "Walt Disney Pictures"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Anne_Hathaway_on_screen_and_stage",
+  "stylists": [
+    {
+      "name": "Erin Walsh",
+      "source": "https://www.scmp.com/magazines/style/people/celebrities/article/3352848/meet-anne-hathaways-devil-wears-prada-2-tour-stylist-erin-walsh-who-has-book-out"
+    }
+  ]
+}
