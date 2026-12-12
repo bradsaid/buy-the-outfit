@@ -1348,6 +1348,24 @@
       "label": "SPANX Booty Boost 7/8 Leggings",
       "file": "data/titles/nobody-wants-this.json",
       "tried": "2026-12-12"
+    },
+    "https://demellierlondon.com/products/the-midi-hudson-black-small-grain": {
+      "reason": "page HTTP 429",
+      "label": "DeMellier The Midi Hudson",
+      "file": "data/appearances/kristen-bell.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.mytheresa.com/us/en/women/demellier-hudson-medium-leather-tote-bag-black-p01076261": {
+      "reason": "page title doesn't name the product: \"Women's Luxury Fashion & Designer Shopping | Mytheresa\"",
+      "label": "DeMellier The Midi Hudson",
+      "file": "data/appearances/kristen-bell.json",
+      "tried": "2026-12-12"
+    },
+    "https://demellierlondon.com/products/the-hudson-black-small-grain": {
+      "reason": "page HTTP 429",
+      "label": "DeMellier The Hudson",
+      "file": "data/appearances/kristen-bell.json",
+      "tried": "2026-12-12"
     }
   }
 }

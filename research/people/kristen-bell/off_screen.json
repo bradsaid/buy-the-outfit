@@ -1,0 +1,99 @@
+{
+  "appearances": [
+    {
+      "celeb": "kristen-bell",
+      "date": "2025-10-23",
+      "event": "Late-night talk show appearance (Nobody Wants This season 2 press)",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Oversized beige trench coat over a sheer knit top, satin button-up and glittering tailored trousers, with a black DeMellier Midi Hudson bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "DeMellier",
+          "name": "The Midi Hudson",
+          "color": "Black Small Grain",
+          "price": null,
+          "product_url": "https://demellierlondon.com/products/the-midi-hudson-black-small-grain",
+          "alt_urls": [
+            "https://www.mytheresa.com/us/en/women/demellier-hudson-medium-leather-tote-bag-black-p01076261"
+          ],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/kristen-bell-demellier-bag-trench-coat/",
+          "source_note": "Woman & Home, identified in the article text with a link to the black small grain bag, Oct 2025"
+        }
+      ],
+      "short_event": "Late-night talk show, Nobody Wants This season 2 press"
+    },
+    {
+      "celeb": "kristen-bell",
+      "date": "2025-10-22",
+      "event": "Nobody Wants This season 2 press tour, New York",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Brown Aya Muse coat over a brown turtleneck, black mini skirt and brown tights, with chocolate Vivaia knit sock boots and a black DeMellier Hudson bag",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Aya Muse",
+          "name": "Coat",
+          "color": "Brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/kristen-bell-sock-boot-trend-nobody-wants-this-press-tour",
+          "source_note": "Marie Claire, identified as Aya Muse Pre-Fall 2025 in a look by stylist Nicole Chavez, Oct 2025; Hello! and Woman & Home say the same"
+        },
+        {
+          "category": "boots",
+          "brand": "Vivaia",
+          "name": "2-in-1 Detachable Mid Heel Boots (Rita)",
+          "color": "Chocolate brown",
+          "price": "$239 (Oct 2025)",
+          "product_url": "https://www.vivaia.com/item/small-square-toe-mid-heeled-boots-rita-p_10032170.html",
+          "alt_urls": [],
+          "photo": false,
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/863324/kristen-bell-vivaia-sock-boots",
+          "source_note": "Hello!, identified in the article text with a link to the Rita boots, Oct 2025; Marie Claire and Woman & Home also name Vivaia's convertible knit boots at this outing"
+        },
+        {
+          "category": "bag",
+          "brand": "DeMellier",
+          "name": "The Hudson",
+          "color": "Black Small Grain",
+          "price": "$745 (Oct 2025)",
+          "product_url": "https://demellierlondon.com/products/the-hudson-black-small-grain",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/fashion/fashion-news/kristen-bell-vivaia-ankle-boots/",
+          "source_note": "Woman & Home, identified in the article text with a link to the black small grain bag, Oct 2025; Marie Claire names the $745 DeMellier top-handle bag at the same outing"
+        }
+      ]
+    },
+    {
+      "celeb": "kristen-bell",
+      "date": "2024-09",
+      "event": "Nobody Wants This New York screening",
+      "place": "New York",
+      "kind": "premiere",
+      "summary": "Head-to-toe burgundy: a long-sleeved button-down shirtdress and tall suede boots with a burgundy kate spade new york Deco bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Kate Spade New York",
+          "name": "Deco Pebbled Leather & Suede Chain Shoulder Bag",
+          "color": "Burgundy",
+          "price": "$358 (Oct 2024)",
+          "product_url": "https://www.katespade.com/products/deco-pebbled-leather-suede-chain-shoulder-bag/KI489.html",
+          "alt_urls": [],
+          "photo": false,
+          "status": "identified",
+          "source": "https://purewow.com/fashion/kristen-bell-kate-middleton-favorite-bag",
+          "source_note": "PureWow, identified in the article text with a link to the bag, Oct 2024"
+        }
+      ]
+    }
+  ]
+}
