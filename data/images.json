@@ -623,6 +623,27 @@
       "h": 512,
       "source": "https://cdn.modaoperandi.com/assets/images/products/1125349/779133/medium_renato-cipullo-purple-amethyst-goccio-earrings.jpg?_v=1793712942",
       "fetched": "2026-12-12"
+    },
+    "https://baredfootwear.com/us/products/mino-black-leather-hardware-heeled-boots": {
+      "image": "products/bared-footwear-mino-black-leather-and-hardware-heeled-boots-8c20c2.jpg",
+      "w": 550,
+      "h": 600,
+      "source": "https://image-proxy.baredfootwear.com/s/files/1/0322/6841/9208/files/Mino_BlackLeather_Hardware_2601_01_3000x3273_45b50c10-0b41-400d-ac9f-42d9cd0b905a_1200x.png?v=1769551512",
+      "fetched": "2026-12-12"
+    },
+    "https://www.chanel.com/us/eyewear/p/A71742X02016S222853OOCCI/square-sunglasses-black/": {
+      "image": "products/chanel-square-sunglasses-83df8a.jpg",
+      "w": 514,
+      "h": 600,
+      "source": "https://www.chanel.com/images/as///f_auto,t_fashioncommercial_trim//-77569484.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.lilysilk.com/us/the-scarlet-shirt.html": {
+      "image": "products/lilysilk-amalfi-stripe-silk-shirt-364531.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://img.lilysilk.com/cdn-cgi/image/width=600,quality=90/media/catalog/product/9879/203FL/1.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1314,6 +1335,24 @@
       "reason": "page HTTP 429",
       "label": "kWIT The Mood Orb Ring",
       "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://demellierlondon.com/products/the-hudson-black-small-grain?country=US": {
+      "reason": "page HTTP 429",
+      "label": "DeMellier The Hudson",
+      "file": "data/appearances/meryl-streep.json",
+      "tried": "2026-12-12"
+    },
+    "https://solebliss.com/products/riviera-black-suede": {
+      "reason": "page HTTP 429",
+      "label": "Sole Bliss Riviera",
+      "file": "data/appearances/meryl-streep.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.aldoshoes.com/products/amilie-medium-red": {
+      "reason": "page HTTP 429",
+      "label": "ALDO Amilie",
+      "file": "data/appearances/meryl-streep.json",
       "tried": "2026-12-12"
     }
   }

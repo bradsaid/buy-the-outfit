@@ -1,0 +1,435 @@
+{
+  "appearances": [
+    {
+      "celeb": "meryl-streep",
+      "date": "2026-04-20",
+      "event": "The Devil Wears Prada 2 press tour, SiriusXM",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Black tailored Celine look with four belts and Bared studded heeled boots",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Celine",
+          "name": "Tailored look with four belts",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+          "source_note": "W Magazine, identified, Apr 2026; Woman & Home names the belts as Celine leather belts with gold-tone buckles"
+        },
+        {
+          "category": "boots",
+          "brand": "Bared Footwear",
+          "name": "Mino Black Leather & Hardware Heeled Boots",
+          "color": "Black",
+          "price": "$419 (Dec 2026)",
+          "product_url": "https://baredfootwear.com/us/products/mino-black-leather-hardware-heeled-boots",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://lifestyle.si.com/fashion-beauty/meryl-streep-proves-shes-her-own-miranda-priestly",
+          "source_note": "Sports Illustrated Lifestyle, identified and text-linked for the SiriusXM Front Row recording, Apr 2026; W Magazine and ET also name Bared's Mino boots"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "date": "2026-04-06",
+      "event": "The Devil Wears Prada 2 Tokyo fan event",
+      "place": "Tokyo",
+      "kind": "event",
+      "summary": "Vermilion fringe-trimmed Chanel Métiers d'Art coat and midi skirt with Chanel slingbacks, quilted clutch and square sunglasses",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Chanel",
+          "name": "Fringe-trimmed coat and midi skirt",
+          "color": "Vermilion",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/meryl-streep-looks-incredible-matthieu-174041112.html",
+          "source_note": "Harper's Bazaar (via AOL), identified as Chanel Métiers d'Art Pre-Fall 2026 by Matthieu Blazy, Apr 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Chanel",
+          "name": "Slingbacks",
+          "color": "White with black toe",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/meryl-streep-looks-incredible-matthieu-174041112.html",
+          "source_note": "Harper's Bazaar (via AOL), identified, Apr 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "Chanel",
+          "name": "Quilted oval clutch",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/meryl-streep-looks-incredible-matthieu-174041112.html",
+          "source_note": "Harper's Bazaar (via AOL), identified, Apr 2026"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Chanel",
+          "name": "Square Sunglasses",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.chanel.com/us/eyewear/p/A71742X02016S222853OOCCI/square-sunglasses-black/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/meryl-streep-looks-incredible-matthieu-174041112.html",
+          "source_note": "Harper's Bazaar (via AOL), identified and text-linked, Apr 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "Fred Leighton",
+          "name": "18k yellow gold and black enamel diamond hoop earrings",
+          "color": "Yellow gold and black enamel",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.jckonline.com/editorial-article/jewelry-devil-wears-prada-2/",
+          "source_note": "JCK, identified, Apr 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "date": "2026-04-01",
+      "event": "The Late Show with Stephen Colbert, arrival",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Givenchy by Sarah Burton leopard pussy-bow coat with black trousers, DeMellier's Hudson bag and Gianvito Rossi slingbacks",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Givenchy",
+          "name": "Leopard print pussy bow coat",
+          "color": "Leopard",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+          "source_note": "W Magazine, identified as Givenchy by Sarah Burton pre-fall 2026, Apr 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "DeMellier",
+          "name": "The Hudson",
+          "color": "Black Small Grain",
+          "price": "$785 (Dec 2026)",
+          "product_url": "https://demellierlondon.com/products/the-hudson-black-small-grain?country=US",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/meryl-streep-demellier-hudson-bag/",
+          "source_note": "Woman & Home, identified and text-linked, Apr 2026; ET, W Magazine and Who What Wear also name the DeMellier Hudson"
+        },
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Slingbacks",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
+          "source_note": "Who What Wear, identified, Apr 2026; W Magazine describes the shoes as slingbacks"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Lapima",
+          "name": "Cat-eye sunglasses",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
+          "source_note": "Who What Wear, identified, Apr 2026; W Magazine describes cat-eye glasses"
+        },
+        {
+          "category": "earrings",
+          "brand": "FOPE",
+          "name": "Gold hoop earrings",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/meryl-streep-demellier-hudson-bag/",
+          "source_note": "Woman & Home, identified, Apr 2026; Who What Wear also credits Fope jewelry"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "date": "2026-04-01",
+      "event": "The Late Show with Stephen Colbert",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Custom cerulean J.Crew cable-knit sweater with Mejuri's silver Brioche Hoops and kWIT's pink tourmaline Mood Orb ring",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "J.Crew",
+          "name": "Custom cable-knit sweater",
+          "color": "Cerulean",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
+          "source_note": "Who What Wear, custom J.Crew sweater designed with stylist Micaela Erlanger, Apr 2026; W Magazine and Marie Claire also name J.Crew"
+        },
+        {
+          "category": "earrings",
+          "brand": "Mejuri",
+          "name": "Brioche Hoops",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.etonline.com/star-sightings-meryl-streep-looks-chic-in-new-york-city-machine-gun-kelly-performs-in-australia/",
+          "source_note": "ET, identified, Apr 2026; W Magazine also names silver Mejuri hoops"
+        },
+        {
+          "category": "ring",
+          "brand": "kWIT",
+          "name": "Mood Orb ring",
+          "color": "Pink tourmaline",
+          "price": "$7,995 (Apr 2026)",
+          "product_url": "https://www.kwitjewelry.com/collections/rings/products/new-ring",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.jckonline.com/editorial-article/jewelry-devil-wears-prada-2/",
+          "source_note": "JCK, identified and text-linked, with the designer quoted, Apr 2026",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "date": "2026-03-30",
+      "event": "The Devil Wears Prada 2 Mexico City premiere",
+      "place": "Mexico City",
+      "kind": "premiere",
+      "summary": "Navy Schiaparelli satin shirtdress with gold buttons and a wide tonal belt, Schiaparelli tooth earrings and Mini Face bag, and Sole Bliss Riviera heels",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Schiaparelli",
+          "name": "Textured satin shirt dress",
+          "color": "Navy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://schiaparelli.com/blogs/news/meryl-streep-wears-schiaparelli-to-the-devil-wears-prada-2-mexico-premiere",
+          "source_note": "Schiaparelli press page, Ready-to-Wear Fall-Winter 2025/26, Mar 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "Schiaparelli",
+          "name": "Tooth earrings",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://schiaparelli.com/blogs/news/meryl-streep-wears-schiaparelli-to-the-devil-wears-prada-2-mexico-premiere",
+          "source_note": "Schiaparelli press page, Mar 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "Schiaparelli",
+          "name": "Mini Face bag",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://schiaparelli.com/blogs/news/meryl-streep-wears-schiaparelli-to-the-devil-wears-prada-2-mexico-premiere",
+          "source_note": "Schiaparelli press page, Mar 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Sole Bliss",
+          "name": "Riviera",
+          "color": "Black Suede",
+          "price": null,
+          "product_url": "https://solebliss.com/products/riviera-black-suede",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/meryl-streep-sole-bliss-heels/",
+          "source_note": "Woman & Home, identified and text-linked, Apr 2026; Who What Wear also names Sole Bliss shoes"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "date": "2026-03-30",
+      "event": "The Devil Wears Prada 2 Mexico City press conference",
+      "place": "Mexico City (Museo Frida Kahlo)",
+      "kind": "press tour",
+      "summary": "Custom red Dolce & Gabbana suit with a pussy-bow blouse, red ALDO Amilie heels, red Emmanuelle Khanh cat-eye sunglasses and Fope gold hoops",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Dolce & Gabbana",
+          "name": "Custom suit",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+          "source_note": "W Magazine, custom Dolce & Gabbana, Apr 2026; People also calls it custom"
+        },
+        {
+          "category": "shoes",
+          "brand": "ALDO",
+          "name": "Amilie",
+          "color": "Red",
+          "price": null,
+          "product_url": "https://www.aldoshoes.com/products/amilie-medium-red",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/anne-hathaway-meryl-streep-wear-131749230.html",
+          "source_note": "People (via AOL), identified and text-linked, Mar 2026; Who What Wear also names Aldo shoes"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Emmanuelle Khanh",
+          "name": "Cat-eye sunglasses",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/anne-hathaway-meryl-streep-wear-131749230.html",
+          "source_note": "People (via AOL), identified, Mar 2026; W Magazine also names Emmanuelle Khanh cat-eye glasses"
+        },
+        {
+          "category": "earrings",
+          "brand": "FOPE",
+          "name": "Golden hoop earrings",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/anne-hathaway-meryl-streep-kick-213349265.html",
+          "source_note": "Harper's Bazaar (via AOL), identified, Mar 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "Olympia Le-Tan",
+          "name": "Custom clutch",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
+          "source_note": "Who What Wear, custom, Apr 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "date": "2024-05-14",
+      "event": "Cannes Film Festival 2024 photocall",
+      "place": "Cannes",
+      "kind": "photo call",
+      "summary": "White Michael Kors Collection crepe pantsuit over a navy-and-white Lilysilk striped silk shirt, with a Gigi Burris straw fedora, silver Jimmy Choo pumps and Prada cat-eye sunglasses",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Michael Kors Collection",
+          "name": "Crepe pantsuit",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/meryl-streep-gives-masterclass-wearing-155400147.html",
+          "source_note": "Town & Country (via Yahoo), identified, May 2024; People also names Michael Kors"
+        },
+        {
+          "category": "shirt",
+          "brand": "LILYSILK",
+          "name": "Amalfi Stripe Silk Shirt",
+          "color": "Blue-White-Pinstripes",
+          "price": "$179 (Dec 2026)",
+          "product_url": "https://www.lilysilk.com/us/the-scarlet-shirt.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/meryl-streep-gives-masterclass-wearing-155400147.html",
+          "source_note": "Town & Country (via Yahoo), identified by name and text-linked, May 2024; People also names the Lilysilk navy-and-white striped blouse"
+        },
+        {
+          "category": "hat",
+          "brand": "Gigi Burris",
+          "name": "Jeanne Straw Fedora",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/meryl-streep-gives-masterclass-wearing-155400147.html",
+          "source_note": "Town & Country (via Yahoo), identified and text-linked to Nordstrom, May 2024"
+        },
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Pointed-toe pumps",
+          "color": "Metallic silver",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://sg.news.yahoo.com/meryl-streep-delivers-stealth-wealth-190650769.html",
+          "source_note": "People (via Yahoo), identified, May 2024; Town & Country also names Jimmy Choo"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Prada",
+          "name": "PR 26ZS",
+          "color": "Shiny Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/meryl-streep-gives-masterclass-wearing-155400147.html",
+          "source_note": "Town & Country (via Yahoo), identified and text-linked to GlassesUSA, May 2024"
+        },
+        {
+          "category": "earrings",
+          "brand": "Zameer Kassam",
+          "name": "Hoops",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/meryl-streep-gives-masterclass-wearing-155400147.html",
+          "source_note": "Town & Country (via Yahoo), identified, May 2024"
+        }
+      ]
+    }
+  ]
+}
