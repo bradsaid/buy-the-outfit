@@ -166,7 +166,11 @@
     "transparent": "#eef1f3",
     "diamond": "#e8edf1",
     "amethyst": "#9966cc",
-    "vermilion": "#e34234"
+    "vermilion": "#e34234",
+    "jaune": "#e8c33a",
+    "fig": "#5b2a3c",
+    "bluebell": "#8fa8d8",
+    "mid-blue": "#4f7cb3"
   },
   "patterns": {
     "stripe": "stripe",
@@ -307,7 +311,8 @@
         "maroon",
         "merlot",
         "bordeaux",
-        "rouge noir"
+        "rouge noir",
+        "fig"
       ]
     },
     "pink": {
@@ -354,7 +359,8 @@
         "butter yellow",
         "marigold",
         "mustard",
-        "ochre"
+        "ochre",
+        "jaune"
       ]
     },
     "green": {
@@ -401,7 +407,10 @@
         "cerulean",
         "light wash",
         "mid wash",
-        "dusty blue"
+        "dusty blue",
+        "bluebell",
+        "mid-blue",
+        "mid-blue wash"
       ]
     },
     "navy": {

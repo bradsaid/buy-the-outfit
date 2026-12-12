@@ -37,42 +37,6 @@
     },
     {
       "date": "2025-12-01",
-      "event": "The Tonight Show Starring Jimmy Fallon",
-      "place": "New York",
-      "kind": "talk show",
-      "summary": "Long-sleeve copper-red Alex Perry satin crepe dress with a hip drape, worn with Paris Texas Lidia slingback pumps",
-      "items": [
-        {
-          "category": "dress",
-          "brand": "Alex Perry",
-          "name": "Long Sleeve Draped Dress in Satin Crepe",
-          "color": "Red",
-          "price": null,
-          "product_url": "https://www.alexperry.com.au/products/long-sleeve-draped-dress-in-satin-crepe-red",
-          "alt_urls": [],
-          "status": "identified",
-          "source": "http://tomandlorenzo.com/2025/12/the-housemaid-star-sydney-sweeney-in-alex-perry-on-the-tonight-show-starring-jimmy-fallon/",
-          "source_note": "Tom + Lorenzo style credits (styled by Molly Dickson), Dec 2025; Harper's Bazaar also credits Alex Perry"
-        },
-        {
-          "category": "shoes",
-          "brand": "Paris Texas",
-          "name": "Lidia Slingback Pumps",
-          "color": "Bordeaux",
-          "price": null,
-          "product_url": "https://www.net-a-porter.com/en-us/shop/product/paris-texas/shoes/high-heel/lidia-105-patent-leather-slingback-pumps/1647597315079715",
-          "alt_urls": [
-            "https://www.harrods.com/en-us/p/paris-texas-patent-leather-lidia-slingback-pumps-105-000000000007632573"
-          ],
-          "status": "identified",
-          "source": "http://tomandlorenzo.com/2025/12/the-housemaid-star-sydney-sweeney-in-alex-perry-on-the-tonight-show-starring-jimmy-fallon/",
-          "source_note": "Tom + Lorenzo style credits, Dec 2025; Bordeaux color per Harper's Bazaar, Dec 2025"
-        }
-      ],
-      "instagram": "https://www.instagram.com/p/DRv1pULDSJ3/"
-    },
-    {
-      "date": "2025-12-01",
       "event": "The Housemaid press day, Midtown",
       "place": "New York",
       "kind": "press tour",
