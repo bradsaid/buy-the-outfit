@@ -1,0 +1,475 @@
+{
+  "celeb": "selena-gomez",
+  "appearances": [
+    {
+      "date": "2026-11-19",
+      "event": "Jimmy Kimmel Live! (arrival)",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "summary": "Black velvet Saint Laurent mini with a satin neck scarf, sheer tights, Saint Laurent sunglasses and a JW PEI top-handle bag",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Saint Laurent",
+          "name": "Bow Dress in velvet and satin",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/selena-gomez-shoes-2026-photos-1239149236/",
+          "source_note": "Footwear News 2026 shoe gallery caption for this Kimmel arrival, Nov 2026; WWD (Nov 2026) describes the same velvet mini with attached satin scarf"
+        },
+        {
+          "category": "shoes",
+          "brand": "Saint Laurent",
+          "name": "Goya Satin Slingback Pumps",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/selena-gomez-shoes-2026-photos-1239149236/",
+          "source_note": "Footwear News 2026 shoe gallery caption for this Kimmel arrival, Nov 2026"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Saint Laurent",
+          "name": "SL 557 Shade",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.ysl.com/en-us/pr/sl-557-shade-713740Y99011000.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/pop-culture/celebrity-news/selena-gomez-black-velvet-oufits-jimmy-kimmel-1239460444/",
+          "source_note": "WWD, named in article text as Saint Laurent's Black SL 557 Shade Sunglasses, Nov 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "JW PEI",
+          "name": "Delphine Faux Suede Top Handle Bag",
+          "color": "Black",
+          "price": "$87 (Dec 2026)",
+          "product_url": "https://www.jwpei.com/products/delphine-faux-suede-top-handle-bag-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/pop-culture/celebrity-news/selena-gomez-black-velvet-oufits-jimmy-kimmel-1239460444/",
+          "source_note": "WWD, named in article text as JW PEI's Delphine Faux Suede Top Handle Bag, Nov 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "event": "Jimmy Kimmel Live! (departure)",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "summary": "Black velvet Khaite skirt suit with a cropped strong-shoulder jacket, black slingbacks and the same JW PEI bag",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Khaite",
+          "name": "Velvet skirt suit",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/pop-culture/celebrity-news/selena-gomez-black-velvet-oufits-jimmy-kimmel-1239460444/",
+          "source_note": "WWD, identified in article text as a black velvet skirt suit by Khaite, Nov 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "JW PEI",
+          "name": "Delphine Faux Suede Top Handle Bag",
+          "color": "Black",
+          "price": "$87 (Dec 2026)",
+          "product_url": "https://www.jwpei.com/products/delphine-faux-suede-top-handle-bag-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/pop-culture/celebrity-news/selena-gomez-black-velvet-oufits-jimmy-kimmel-1239460444/",
+          "source_note": "WWD, article text says she kept the same JW Pei bag for the departure, on sale for $87, Nov 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "event": "2026 Emmy Awards",
+      "place": "Peacock Theater, Los Angeles",
+      "kind": "award show",
+      "summary": "Custom gold beaded strapless Louis Vuitton mermaid gown with Tiffany & Co. diamonds",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Louis Vuitton",
+          "name": "Beaded strapless mermaid gown",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.thezoereport.com/culture/selena-gomez-2026-emmys-dress",
+          "source_note": "The Zoe Report and Marie Claire, Sep 2026"
+        },
+        {
+          "category": "bracelet",
+          "brand": "Tiffany & Co.",
+          "name": "Bird on a Rock bracelet",
+          "color": "Platinum and 18k yellow gold with diamonds",
+          "price": "$175,000 (Sep 2026)",
+          "product_url": "https://www.tiffany.com/jewelry/bracelets/platinum-and-18k-yellow-gold-round-brilliant-diamonds-bracelets-1055185897.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-dress-emmys-2026-red-carpet-photos/",
+          "source_note": "Marie Claire, linked in article text as a $175,000 bracelet from the Bird on a Rock line, Sep 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "Tiffany & Co.",
+          "name": "Bird on a Rock diamond earrings",
+          "color": "18k yellow gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/selena-gomez-2026-emmys-dress",
+          "source_note": "The Zoe Report, named in article text, Sep 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-09",
+      "event": "Arriving at the 2026 Fast Company Innovation Festival",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Pointy Gianvito Rossi pumps and a Longchamp east-west bag",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Pointed pumps",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-longchamp-east-west-bag/",
+          "source_note": "Marie Claire, Sep 2026: \"pointy Gianvito Rossi pumps\" for her trip to speak at the festival."
+        },
+        {
+          "category": "bag",
+          "brand": "Longchamp",
+          "name": "Looong Shoulder Bag",
+          "color": "Vanilla",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-longchamp-east-west-bag/",
+          "source_note": "Marie Claire, named in article text as Longchamp's Looong Shoulder Bag in Vanilla, Sep 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-06",
+      "event": "\"Marty, Life Is Short\" premiere",
+      "place": "The Egyptian Theatre, Los Angeles",
+      "kind": "premiere",
+      "summary": "Black Carolina Herrera crystal-drop midi dress with black patent Christian Louboutin Erozee pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Erozee 100mm Pumps",
+          "color": "Black patent",
+          "price": "$1,145 (May 2026)",
+          "product_url": "https://us.christianlouboutin.com/us_en/erozee-black-lin-black-1260293b439.html",
+          "alt_urls": [
+            "https://www.saksfifthavenue.com/product/christian-louboutin-erozee-100mm-patent-leather-pumps-0400026011706.html"
+          ],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/selena-gomez-christian-louboutin-erozee-martin-short-carpet-1238946625/",
+          "source_note": "Footwear News, named in article text as Christian Louboutin Erozee 100mm strappy pumps in black patent calf, May 2026"
+        },
+        {
+          "category": "dress",
+          "brand": "Carolina Herrera",
+          "name": "Crystal-drop applique stretch-wool midi dress",
+          "color": "Black",
+          "price": "$6,490 (May 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/selena-gomez-christian-louboutin-erozee-martin-short-carpet-1238946625/",
+          "source_note": "Footwear News, identified in article text as a black dress from the Carolina Herrera spring 2026 collection, May 2026"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-12",
+      "event": "The Testament of Ann Lee screening",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Off-the-shoulder little black dress with Tacori diamond hoops, black tights and black pumps",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Tacori",
+          "name": "Classic Crescent RoyalT Diamond Hoop Earrings",
+          "color": "18K white gold",
+          "price": "$26,389 (Dec 2025)",
+          "product_url": "https://www.tacori.com/products/jewelry-earring-classic-crescent-royalt-fe813c",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-little-black-dress-tacori-diamond-jewelry/",
+          "source_note": "Marie Claire, named and linked in article text in 18K White Gold, Dec 2025"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-08",
+      "event": "Rare Impact Fund appearances (black Jacquemus look)",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Black one-sleeve Jacquemus mini dress with black Black Suede Studio peep-toe mules",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Jacquemus",
+          "name": "La Mini Robe Trapeze",
+          "color": "Black",
+          "price": "$890 (Sep 2025)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/selena-gomez-red-hot-minidress",
+          "source_note": "Bustle, named and linked in article text, Sep 2025; Marie Claire (Sep 2025) ties the Jacquemus minis to her Rare Impact Fund trip"
+        },
+        {
+          "category": "shoes",
+          "brand": "Black Suede Studio",
+          "name": "Brea 100 Mule",
+          "color": "Black",
+          "price": "$300 (Dec 2026)",
+          "product_url": "https://blacksuedestudio.com/products/brea-blackgoat",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/selena-gomez-red-hot-minidress",
+          "source_note": "Bustle, linked in article text as peep-toe mules from Black Suede Studio, Sep 2025"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-10",
+      "event": "Emilia Pérez photocall",
+      "place": "London",
+      "kind": "photo call",
+      "summary": "Black velvet Schiaparelli keyhole column gown with gold BaubleBar earrings",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Schiaparelli",
+          "name": "Keyhole column gown",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/selena-gomez-velvet-schiaparelli-gown/",
+          "source_note": "Marie Claire, identified in article text, Oct 2024"
+        },
+        {
+          "category": "earrings",
+          "brand": "BaubleBar",
+          "name": "Jaskamal Earrings",
+          "color": "Gold",
+          "price": "$48 (Dec 2026)",
+          "product_url": "https://www.baublebar.com/products/pave-sun-hoop-earrings",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/selena-gomez-velvet-schiaparelli-gown/",
+          "source_note": "Marie Claire, linked in article text as a $48 pair of BaubleBar earrings, Oct 2024"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-15",
+      "event": "2024 Emmy Awards",
+      "place": "Peacock Theater, Los Angeles",
+      "kind": "award show",
+      "summary": "Custom black velvet Ralph Lauren halter mermaid gown with Tiffany & Co. diamond drop earrings",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Ralph Lauren",
+          "name": "Velvet halter mermaid gown",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-red-louis-vuitton-dress-emmys-2025-red-carpet/",
+          "source_note": "Marie Claire, custom Ralph Lauren per article text, Sep 2025; Marie Claire (Sep 2024) also credits Ralph Lauren"
+        },
+        {
+          "category": "earrings",
+          "brand": "Tiffany & Co.",
+          "name": "Tiffany Victoria Diamond Vine Drop Earrings",
+          "color": "Platinum",
+          "price": "$53,000 (Sep 2025)",
+          "product_url": "https://www.tiffany.com/jewelry/earrings/tiffany-victoria-platinum-round-brilliant-diamonds-earrings-1521158056.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-red-louis-vuitton-dress-emmys-2025-red-carpet/",
+          "source_note": "Marie Claire, linked in article text as the $53,000 diamond drop earrings she wore at the Sept. 2024 Emmys, Sep 2025"
+        }
+      ]
+    },
+    {
+      "date": "2024-08-22",
+      "event": "Only Murders in the Building season 4 premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "summary": "Sparkling black Self-Portrait halter mini with Marli diamonds and crystal Roger Vivier slingbacks",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Self-Portrait",
+          "name": "Black tinsel boucle halter mini dress",
+          "color": "Black",
+          "price": "$555 (Aug 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/714243/selena-gomez-sparkly-little-black-dress/",
+          "source_note": "Hello! names the AW24 black tinsel boucle halter mini dress from Self-Portrait, Aug 2024; Bustle (Aug 2024) gives the price"
+        },
+        {
+          "category": "earrings",
+          "brand": "Marli",
+          "name": "Fifth Avenue Drop Diamond Earrings",
+          "color": "White gold",
+          "price": "$11,850 (Dec 2026)",
+          "product_url": "https://marlinewyork.com/products/fifth-avenue-drop-diamond-earrings-white-gold",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/selena-gomez-naked-shoes-diamonds",
+          "source_note": "Bustle, linked in article text as Marli drop earrings, Aug 2024"
+        },
+        {
+          "category": "shoes",
+          "brand": "Roger Vivier",
+          "name": "I Love Vivier slingback pumps",
+          "color": null,
+          "price": "$2,499 (Aug 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/selena-gomez-naked-shoes-diamonds",
+          "source_note": "Bustle, named in article text, Aug 2024"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-17",
+      "event": "Cannes Film Festival, first day of Emilia Pérez appearances",
+      "place": "Cannes, France",
+      "kind": "press tour",
+      "summary": "White Self-Portrait knit peplum mini with black-and-white Roger Vivier slingbacks, a white raffia bag and white sunglasses",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Self-Portrait",
+          "name": "White Knit Peplum Mini Dress",
+          "color": "White",
+          "price": "$170 (Dec 2026)",
+          "product_url": "https://us.self-portrait.com/products/pf24-white-knit-peplum-mini-dress",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
+          "source_note": "Bustle, named in article text, May 2024"
+        },
+        {
+          "category": "shoes",
+          "brand": "Roger Vivier",
+          "name": "Viv' Canard Slingback Pumps",
+          "color": "Black and white patent",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/selena-gomez-roger-vivier-slingbacks-154925850.html",
+          "source_note": "Footwear News (via Yahoo), named in article text, May 2024; Bustle (May 2024) calls them two-tone patent-leather slingback pumps"
+        },
+        {
+          "category": "bag",
+          "brand": "Aspinal of London",
+          "name": "Midi Mayfair Raffia Bag",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
+          "source_note": "Bustle, named in article text, May 2024"
+        },
+        {
+          "category": "earrings",
+          "brand": "Jennifer Meyer",
+          "name": "Gold disc earrings",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
+          "source_note": "Bustle, identified in article text, May 2024"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Etnia Barcelona",
+          "name": "White sunglasses",
+          "color": "White",
+          "price": "$259 (May 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
+          "source_note": "Bustle, identified in article text, May 2024"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-01",
+      "event": "Rare Beauty 3rd Annual Mental Health Summit",
+      "place": "New York",
+      "kind": "event",
+      "summary": "White off-the-shoulder Maticevski gown with beige suede Manolo Blahnik BB pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "BB Pointed Toe Pumps",
+          "color": "Beige suede",
+          "price": "$895 (Dec 2026)",
+          "product_url": "https://www.manoloblahnik.com/us/bb-67045.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/selena-gomez-wears-beige-manolo-140517160.html",
+          "source_note": "Footwear News (via Yahoo), named and linked in article text as beige suede BB pumps, May 2024"
+        },
+        {
+          "category": "dress",
+          "brand": "Maticevski",
+          "name": "Off-the-shoulder gown",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/selena-gomez-all-white-summer-work-dress/",
+          "source_note": "Marie Claire, identified in article text as an all-white off-the-shoulder Maticevski gown at the summit, Jul 2024"
+        }
+      ]
+    }
+  ]
+}

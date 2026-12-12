@@ -686,6 +686,41 @@
       "h": 512,
       "source": "https://cdn.modaoperandi.com/assets/images/products/959768/599068/medium_alaia-black-ballerina-strap.jpg?_v=0",
       "fetched": "2026-12-12"
+    },
+    "https://www.jwpei.com/products/delphine-faux-suede-top-handle-bag-black": {
+      "image": "products/jw-pei-delphine-faux-suede-top-handle-bag-0b3a8c.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://www.jwpei.com/cdn/shop/files/1788169811069-pih5wgczs3h.jpg?v=1788172063&width=1920",
+      "fetched": "2026-12-12"
+    },
+    "https://www.tiffany.com/jewelry/bracelets/platinum-and-18k-yellow-gold-round-brilliant-diamonds-bracelets-1055185897.html": {
+      "image": "products/tiffany-and-co-bird-on-a-rock-bracelet-510af5.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://media.tiffany.com/is/image/tco/75872747_BLT_MAIN1X1",
+      "fetched": "2026-12-12"
+    },
+    "https://www.tacori.com/products/jewelry-earring-classic-crescent-royalt-fe813c": {
+      "image": "products/tacori-classic-crescent-royalt-diamond-hoop-earrings-cf97a9.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0979/3922/6934/files/fe813_10_1.jpg?v=1786382626",
+      "fetched": "2026-12-12"
+    },
+    "https://www.tiffany.com/jewelry/earrings/tiffany-victoria-platinum-round-brilliant-diamonds-earrings-1521158056.html": {
+      "image": "products/tiffany-and-co-tiffany-victoria-diamond-vine-drop-earrings-0104c5.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://media.tiffany.com/is/image/tco/66886298_ER_MAIN1X1",
+      "fetched": "2026-12-12"
+    },
+    "https://us.self-portrait.com/products/pf24-white-knit-peplum-mini-dress": {
+      "image": "products/self-portrait-white-knit-peplum-mini-dress-567d93.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://us.self-portrait.com/cdn/shop/files/PF24-174S-W_1.jpg?v=1733141548&width=1200",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -771,36 +806,6 @@
       "reason": "page HTTP 403",
       "label": "Sézane Farrow Bag",
       "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-12"
-    },
-    "https://rellery.com/products/dainty-marigold-necklace": {
-      "reason": "page HTTP 429",
-      "label": "Rellery Marigold necklace",
-      "file": "data/titles/only-murders-in-the-building.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.aritzia.com/us/en/product/olive-micro-skirt/116002.html": {
-      "reason": "page HTTP 403",
-      "label": "Aritzia Olive Micro Skirt",
-      "file": "data/titles/only-murders-in-the-building.json",
-      "tried": "2026-12-12"
-    },
-    "https://alohas.com/en-us/products/blair-black-cream": {
-      "reason": "page HTTP 429",
-      "label": "Alohas Blair two-tone ankle boots",
-      "file": "data/titles/only-murders-in-the-building.json",
-      "tried": "2026-12-12"
-    },
-    "https://cinqasept.nyc/products/ciara-skirt-in-navy-white": {
-      "reason": "page HTTP 429",
-      "label": "Cinq à Sept Ciara Skirt",
-      "file": "data/titles/only-murders-in-the-building.json",
-      "tried": "2026-12-12"
-    },
-    "https://shopfavoritedaughter.com/products/the-charles-trench-warm-sand-pinstripe": {
-      "reason": "page HTTP 429",
-      "label": "Favorite Daughter The Charles Trench",
-      "file": "data/titles/only-murders-in-the-building.json",
       "tried": "2026-12-12"
     },
     "https://retrofete.com/products/aura-dress-gld": {
@@ -1419,6 +1424,48 @@
       "reason": "page HTTP 403",
       "label": "Saint Laurent Gio Belt in Box Leather",
       "file": "data/appearances/lily-collins.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.ysl.com/en-us/pr/sl-557-shade-713740Y99011000.html": {
+      "reason": "page HTTP 403",
+      "label": "Saint Laurent SL 557 Shade",
+      "file": "data/appearances/selena-gomez.json",
+      "tried": "2026-12-12"
+    },
+    "https://us.christianlouboutin.com/us_en/erozee-black-lin-black-1260293b439.html": {
+      "reason": "page HTTP 403",
+      "label": "Christian Louboutin Erozee 100mm Pumps",
+      "file": "data/appearances/selena-gomez.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.saksfifthavenue.com/product/christian-louboutin-erozee-100mm-patent-leather-pumps-0400026011706.html": {
+      "reason": "page HTTP 403",
+      "label": "Christian Louboutin Erozee 100mm Pumps",
+      "file": "data/appearances/selena-gomez.json",
+      "tried": "2026-12-12"
+    },
+    "https://blacksuedestudio.com/products/brea-blackgoat": {
+      "reason": "page HTTP 429",
+      "label": "Black Suede Studio Brea 100 Mule",
+      "file": "data/appearances/selena-gomez.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.baublebar.com/products/pave-sun-hoop-earrings": {
+      "reason": "page HTTP 429",
+      "label": "BaubleBar Jaskamal Earrings",
+      "file": "data/appearances/selena-gomez.json",
+      "tried": "2026-12-12"
+    },
+    "https://marlinewyork.com/products/fifth-avenue-drop-diamond-earrings-white-gold": {
+      "reason": "page HTTP 429",
+      "label": "Marli Fifth Avenue Drop Diamond Earrings",
+      "file": "data/appearances/selena-gomez.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.manoloblahnik.com/us/bb-67045.html": {
+      "reason": "page title doesn't name the product: \"BB\"",
+      "label": "Manolo Blahnik BB Pointed Toe Pumps",
+      "file": "data/appearances/selena-gomez.json",
       "tried": "2026-12-12"
     }
   }
