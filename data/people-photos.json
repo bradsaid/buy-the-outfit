@@ -265,6 +265,20 @@
       "date": "2026-02-02",
       "restrictions": null,
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:The_Laundromat_09_(48816216163).jpg": {
+      "image": "people/the-laundromat-09-48816216163-a78bbe.jpg",
+      "w": 428,
+      "h": 600,
+      "title": "File:The Laundromat 09 (48816216163).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:The_Laundromat_09_(48816216163).jpg",
+      "artist": "GabboT",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "description": "Don't take my picture! Meryl Streep at the premiere of The Laundromat, 2019 Toronto Film Festival",
+      "date": "2019-09-09",
+      "restrictions": null,
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -285,7 +299,8 @@
     "tessa-thompson": "https://commons.wikimedia.org/wiki/File:TessaThompson-byPhilipRomano.jpg",
     "jessie-buckley": "https://commons.wikimedia.org/wiki/File:Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_(Cropped_&_Centered).jpg",
     "ariana-grande": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg",
-    "margot-robbie": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg"
+    "margot-robbie": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+    "meryl-streep": "https://commons.wikimedia.org/wiki/File:The_Laundromat_09_(48816216163).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {

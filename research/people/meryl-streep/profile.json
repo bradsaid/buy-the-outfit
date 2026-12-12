@@ -1,0 +1,380 @@
+{
+  "celebs": [
+    {
+      "slug": "meryl-streep",
+      "name": "Meryl Streep",
+      "department": "women",
+      "bio": "Meryl Streep broke through on film in The Deer Hunter (1978), which earned her first Academy Award nomination, and went on to win Oscars for Kramer vs. Kramer, Sophie's Choice and The Iron Lady; her 21 acting nominations are a record for any performer. Her best-known work also includes Out of Africa, The Bridges of Madison County, The Hours, The Devil Wears Prada, Mamma Mia!, Doubt and Julie & Julia, and her honors include eight Golden Globes, three Primetime Emmys, two BAFTAs, the Presidential Medal of Freedom and an honorary Palme d'Or. On television she played Mary Louise Wright in Big Little Lies and Loretta Durkin in Only Murders in the Building, and in 2026 she returned as Miranda Priestly in The Devil Wears Prada 2.",
+      "bio_source": "https://en.wikipedia.org/wiki/Meryl_Streep",
+      "credits": [
+        {"title": "The Devil Wears Prada 2", "year": "2026", "type": "film", "role": "Miranda Priestly", "network": "20th Century Studios"},
+        {"title": "Only Murders in the Building", "year": "2023–", "type": "series", "role": "Loretta Durkin", "network": "Hulu"},
+        {"title": "Don't Look Up", "year": "2021", "type": "film", "role": "President Janie Orlean", "network": "Netflix"},
+        {"title": "The Prom", "year": "2020", "type": "film", "role": "Dee Dee Allen", "network": "Netflix"},
+        {"title": "Let Them All Talk", "year": "2020", "type": "film", "role": "Alice Hughes", "network": "Warner Bros. Pictures / HBO Max"},
+        {"title": "Little Women", "year": "2019", "type": "film", "role": "Aunt March", "network": "Sony Pictures Releasing"},
+        {"title": "The Laundromat", "year": "2019", "type": "film", "role": "Ellen Martin / Elena", "network": "Netflix"},
+        {"title": "Big Little Lies", "year": "2019", "type": "series", "role": "Mary Louise Wright", "network": "HBO"},
+        {"title": "Mamma Mia! Here We Go Again", "year": "2018", "type": "film", "role": "Donna Sheridan", "network": "Universal Pictures"},
+        {"title": "The Post", "year": "2017", "type": "film", "role": "Katharine Graham", "network": "20th Century Fox"},
+        {"title": "Florence Foster Jenkins", "year": "2016", "type": "film", "role": "Florence Foster Jenkins", "network": "Paramount Pictures"},
+        {"title": "Ricki and the Flash", "year": "2015", "type": "film", "role": "Ricki Rendazzo", "network": "Sony Pictures Entertainment"},
+        {"title": "Into the Woods", "year": "2014", "type": "film", "role": "The Witch", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "August: Osage County", "year": "2013", "type": "film", "role": "Violet Weston", "network": "The Weinstein Company"},
+        {"title": "The Iron Lady", "year": "2011", "type": "film", "role": "Margaret Thatcher", "network": "The Weinstein Company"},
+        {"title": "Julie & Julia", "year": "2009", "type": "film", "role": "Julia Child", "network": "Columbia Pictures"},
+        {"title": "Doubt", "year": "2008", "type": "film", "role": "Sister Aloysius Beauvier", "network": "Miramax Films"},
+        {"title": "Mamma Mia!", "year": "2008", "type": "film", "role": "Donna Sheridan", "network": "Universal Pictures"},
+        {"title": "The Devil Wears Prada", "year": "2006", "type": "film", "role": "Miranda Priestly", "network": "20th Century Fox"},
+        {"title": "The Hours", "year": "2002", "type": "film", "role": "Clarissa Vaughan", "network": "Paramount Pictures"},
+        {"title": "The Bridges of Madison County", "year": "1995", "type": "film", "role": "Francesca Johnson", "network": "Warner Bros. Pictures"},
+        {"title": "Out of Africa", "year": "1985", "type": "film", "role": "Karen Blixen", "network": "Universal Pictures"},
+        {"title": "Sophie's Choice", "year": "1982", "type": "film", "role": "Sophie Zawistowski", "network": "Incorporated Television Company (ITC)"},
+        {"title": "Kramer vs. Kramer", "year": "1979", "type": "film", "role": "Joanna Kramer", "network": "Columbia Pictures"},
+        {"title": "The Deer Hunter", "year": "1978", "type": "film", "role": "Linda", "network": "Universal Pictures"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Meryl_Streep_on_screen_and_stage",
+      "stylists": [
+        {"name": "Micaela Erlanger", "source": "https://www.whowhatwear.com/fashion/celebrity-style/micaela-erlanger-devil-wears-prada-press-tour-tj-maxx-interview"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "The Devil Wears Prada 2",
+      "slug": "the-devil-wears-prada-2",
+      "type": "film",
+      "years": "2026",
+      "network": "20th Century Studios",
+      "costume_designers": ["Molly Rogers"],
+      "costume_source": "https://www.motionpictures.org/2026/05/from-cerulean-to-crimson-costume-designer-molly-rogers-redefines-power-dressing-in-the-devil-wears-prada-2/",
+      "coverage": "medium",
+      "articles": [
+        "https://www.hellomagazine.com/celebrities/897632/exclusive-shoppers-fought-the-devil-wears-prada-2s-costumes/",
+        "https://www.wmagazine.com/culture/the-devil-wears-prada-2-fashion-easter-eggs-designers-cameos-references",
+        "https://www.tatlerasia.com/style/fashion/devil-wears-prada-2-easter-eggs",
+        "https://www.nbcnewyork.com/entertainment/entertainment-news/devil-wears-prada-dolce-gabbana-runway-show-movie-sequel/6397170/",
+        "https://www.dazeddigital.com/fashion/article/70154/1/the-devil-wears-prada-2-costume-designer-molly-rogers-interview-anna-wintour"
+      ]
+    },
+    {
+      "title": "Only Murders in the Building",
+      "slug": "only-murders-in-the-building",
+      "type": "series",
+      "years": "2021–",
+      "network": "Hulu",
+      "costume_designers": ["Dana Covarrubias"],
+      "costume_source": "https://stylist.co.uk/entertainment/only-murders-in-the-building-interview-costume-designer-dana-covarrubias/826230",
+      "coverage": "low",
+      "articles": [
+        "https://ca.news.yahoo.com/surprising-broadway-stories-behind-best-184252815.html"
+      ]
+    },
+    {
+      "title": "Don't Look Up",
+      "slug": "dont-look-up",
+      "type": "film",
+      "years": "2021",
+      "network": "Netflix",
+      "costume_designers": ["Susan Matheson"],
+      "costume_source": "https://www.rottentomatoes.com/m/dont_look_up_2021/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Prom",
+      "slug": "the-prom",
+      "type": "film",
+      "years": "2020",
+      "network": "Netflix",
+      "costume_designers": ["Lou Eyrich"],
+      "costume_source": "https://www.refinery29.com/en-us/2020/12/10217850/the-prom-costumes-bright-colors-sequins-fashion-broadway",
+      "coverage": "low",
+      "articles": [
+        "https://www.refinery29.com/en-us/2020/12/10217850/the-prom-costumes-bright-colors-sequins-fashion-broadway",
+        "https://www.marieclaire.com.au/life/the-prom-netflix-costumes-facts/"
+      ]
+    },
+    {
+      "title": "Let Them All Talk",
+      "slug": "let-them-all-talk",
+      "type": "film",
+      "years": "2020",
+      "network": "Warner Bros. Pictures / HBO Max",
+      "costume_designers": ["Ellen Mirojnick"],
+      "costume_source": "https://www.rottentomatoes.com/m/let_them_all_talk/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Laundromat",
+      "slug": "the-laundromat",
+      "type": "film",
+      "years": "2019",
+      "network": "Netflix",
+      "costume_designers": ["Ellen Mirojnick"],
+      "costume_source": "https://www.rottentomatoes.com/m/the_laundromat/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Big Little Lies",
+      "slug": "big-little-lies",
+      "type": "series",
+      "years": "2017–2019",
+      "network": "HBO",
+      "costume_designers": ["Alix Friedberg"],
+      "costume_source": "https://www.bustle.com/p/how-the-big-little-lies-fashion-in-season-2-reflects-the-inner-turmoil-of-the-monterey-five-according-to-the-shows-costume-designer-18162122",
+      "coverage": "low",
+      "articles": [
+        "https://www.bustle.com/p/how-the-big-little-lies-fashion-in-season-2-reflects-the-inner-turmoil-of-the-monterey-five-according-to-the-shows-costume-designer-18162122",
+        "https://www.harpersbazaararabia.com/culture/the-best-costumes-from-big-little-lies-season-two-so-far"
+      ]
+    },
+    {
+      "title": "Mamma Mia! Here We Go Again",
+      "slug": "mamma-mia-here-we-go-again",
+      "type": "film",
+      "years": "2018",
+      "network": "Universal Pictures",
+      "costume_designers": ["Michele Clapton"],
+      "costume_source": "https://www.rottentomatoes.com/m/mamma_mia_here_we_go_again/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Ricki and the Flash",
+      "slug": "ricki-and-the-flash",
+      "type": "film",
+      "years": "2015",
+      "network": "Sony Pictures Entertainment",
+      "costume_designers": ["Ann Roth"],
+      "costume_source": "https://www.rottentomatoes.com/m/ricki_and_the_flash/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-04",
+      "event": "The Devil Wears Prada 2 press tour: out in New York in a red leather trench",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/meryl-streep-mulberry-bag/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "A Night With Runway reception after the London premiere of The Devil Wears Prada 2",
+      "place": "London (National Gallery)",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+        "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "The Devil Wears Prada 2 European premiere",
+      "place": "London (Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://10magazine.com/the-devil-wears-prada-2-london-premiere-a-night-with-runway-national-gallery/",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-20",
+      "event": "The Devil Wears Prada 2 world premiere",
+      "place": "New York (Lincoln Center)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.thezoereport.com/culture/the-devil-wears-prada-2-world-premiere",
+        "https://www.wmagazine.com/fashion/anne-hathaway-meryl-streep-celebrity-style-devil-wears-prada-2",
+        "https://lifestyle.si.com/fashion-beauty/meryl-streep-proves-shes-her-own-miranda-priestly"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-20",
+      "event": "SiriusXM studio visit, The Devil Wears Prada 2 press tour",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+        "https://www.womanandhome.com/fashion/fashion-news/meryl-streep-all-black-tailoring-and-celine-luggage-bag/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04",
+      "event": "The Devil Wears Prada 2 press tour: out in New York in a Dolce & Gabbana patent trench",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-10",
+      "event": "The Devil Wears Prada 2 Shanghai premiere",
+      "place": "Shanghai",
+      "kind": "premiere",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/micaela-erlanger-devil-wears-prada-press-tour-tj-maxx-interview",
+        "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-08",
+      "event": "The Devil Wears Prada 2 Seoul red carpet event",
+      "place": "Seoul (Times Square, Yeongdeungpo)",
+      "kind": "premiere",
+      "articles": [
+        "https://abc7.com/post/every-look-anne-hathaway-meryl-streep-wore-during-devil-wears-prada-2-press-tour/18817171/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-08",
+      "event": "The Devil Wears Prada 2 Seoul press conference",
+      "place": "Seoul",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-devil-wears-prada-2-red-suit-miuccia-reaction",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
+        "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-06",
+      "event": "The Devil Wears Prada 2 Tokyo fan event",
+      "place": "Tokyo",
+      "kind": "premiere",
+      "articles": [
+        "https://www.aol.com/meryl-streep-looks-incredible-matthieu-174041112.html",
+        "https://www.marieclaire.com/fashion/celebrity-style/meryl-streep-chanel-the-devil-wears-prada-2-tokyo-premiere"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-01",
+      "event": "The Late Show with Stephen Colbert (arrival and on-air look)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/meryl-streep-leopard-coat-blue-sweater-black-bag-new-york",
+        "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
+        "https://www.marieclaire.com/fashion/celebrity-style/meryl-streep-jcrew-cerulean-blue-sweater-devil-wears-prada"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-30",
+      "event": "The Devil Wears Prada 2 Mexico City premiere",
+      "place": "Mexico City",
+      "kind": "premiere",
+      "articles": [
+        "https://www.aol.com/articles/meryl-streep-anne-hathaway-kicked-153822609.html",
+        "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-30",
+      "event": "The Devil Wears Prada 2 Mexico City press day (red Dolce & Gabbana suit)",
+      "place": "Mexico City",
+      "kind": "press tour",
+      "articles": [
+        "https://www.aol.com/articles/meryl-streep-anne-hathaway-kicked-153822609.html",
+        "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
+        "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-15",
+      "event": "76th Primetime Emmy Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/meryl-streep-pink-suit",
+        "https://marieclaire.com/fashion/best-dressed-2024-emmy-awards-red-carpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-08-22",
+      "event": "Only Murders in the Building season 4 premiere",
+      "place": "Los Angeles (Paramount Studios)",
+      "kind": "premiere",
+      "articles": [
+        "https://au.lifestyle.yahoo.com/meryl-streep-keeps-barbiecore-going-001228800.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-14",
+      "event": "Cannes Film Festival opening ceremony and Le Deuxième Acte screening (honorary Palme d'Or)",
+      "place": "Cannes (Palais des Festivals)",
+      "kind": "red carpet",
+      "articles": [
+        "https://sg.news.yahoo.com/meryl-streep-shines-custom-dior-180851188.html",
+        "https://hellomagazine.com/fashion/celebrity-style/553130/meryl-streep-radiates-beauty-ethereal-white-gown"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-05-14",
+      "event": "Cannes Film Festival opening ceremony photocall",
+      "place": "Cannes",
+      "kind": "photo call",
+      "articles": [
+        "https://sg.news.yahoo.com/meryl-streep-delivers-stealth-wealth-190650769.html",
+        "https://www.yahoo.com/entertainment/meryl-streep-gives-masterclass-wearing-155400147.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-27",
+      "event": "49th AFI Life Achievement Award Gala honoring Nicole Kidman",
+      "place": "Los Angeles (Dolby Theatre)",
+      "kind": "event",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/541412/meryl-streep-floral-dress-amf-lifetime-acheivement-award-gala"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-24",
+      "event": "30th SAG Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sag-awards-2024-best-dressed-stars-photos",
+        "https://www.hellomagazine.com/hfm/fashion-trends/514128/sag-awards-2024-best-dressed-celebs-on-the-redcarpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-01-07",
+      "event": "81st Golden Globe Awards",
+      "place": "Beverly Hills (The Beverly Hilton)",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/celebrity/meryl-streep-miranda-priestly-golden-globes-2024",
+        "https://www.wmagazine.com/fashion/meryl-streep-best-fashion-red-carpet-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}

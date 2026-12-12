@@ -1,0 +1,193 @@
+{
+  "slug": "meryl-streep",
+  "name": "Meryl Streep",
+  "bio": "Meryl Streep broke through on film in The Deer Hunter (1978), which earned her first Academy Award nomination, and went on to win Oscars for Kramer vs. Kramer, Sophie's Choice and The Iron Lady; her 21 acting nominations are a record for any performer. Her best-known work also includes Out of Africa, The Bridges of Madison County, The Hours, The Devil Wears Prada, Mamma Mia!, Doubt and Julie & Julia, and her honors include eight Golden Globes, three Primetime Emmys, two BAFTAs, the Presidential Medal of Freedom and an honorary Palme d'Or. On television she played Mary Louise Wright in Big Little Lies and Loretta Durkin in Only Murders in the Building, and in 2026 she returned as Miranda Priestly in The Devil Wears Prada 2.",
+  "bio_source": "https://en.wikipedia.org/wiki/Meryl_Streep",
+  "department": "women",
+  "credits": [
+    {
+      "title": "The Devil Wears Prada 2",
+      "year": "2026",
+      "type": "film",
+      "role": "Miranda Priestly",
+      "network": "20th Century Studios"
+    },
+    {
+      "title": "Only Murders in the Building",
+      "year": "2023–",
+      "type": "series",
+      "role": "Loretta Durkin",
+      "network": "Hulu"
+    },
+    {
+      "title": "Don't Look Up",
+      "year": "2021",
+      "type": "film",
+      "role": "President Janie Orlean",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Prom",
+      "year": "2020",
+      "type": "film",
+      "role": "Dee Dee Allen",
+      "network": "Netflix"
+    },
+    {
+      "title": "Let Them All Talk",
+      "year": "2020",
+      "type": "film",
+      "role": "Alice Hughes",
+      "network": "Warner Bros. Pictures / HBO Max"
+    },
+    {
+      "title": "Little Women",
+      "year": "2019",
+      "type": "film",
+      "role": "Aunt March",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "The Laundromat",
+      "year": "2019",
+      "type": "film",
+      "role": "Ellen Martin / Elena",
+      "network": "Netflix"
+    },
+    {
+      "title": "Big Little Lies",
+      "year": "2019",
+      "type": "series",
+      "role": "Mary Louise Wright",
+      "network": "HBO"
+    },
+    {
+      "title": "Mamma Mia! Here We Go Again",
+      "year": "2018",
+      "type": "film",
+      "role": "Donna Sheridan",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Post",
+      "year": "2017",
+      "type": "film",
+      "role": "Katharine Graham",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "Florence Foster Jenkins",
+      "year": "2016",
+      "type": "film",
+      "role": "Florence Foster Jenkins",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "Ricki and the Flash",
+      "year": "2015",
+      "type": "film",
+      "role": "Ricki Rendazzo",
+      "network": "Sony Pictures Entertainment"
+    },
+    {
+      "title": "Into the Woods",
+      "year": "2014",
+      "type": "film",
+      "role": "The Witch",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "August: Osage County",
+      "year": "2013",
+      "type": "film",
+      "role": "Violet Weston",
+      "network": "The Weinstein Company"
+    },
+    {
+      "title": "The Iron Lady",
+      "year": "2011",
+      "type": "film",
+      "role": "Margaret Thatcher",
+      "network": "The Weinstein Company"
+    },
+    {
+      "title": "Julie & Julia",
+      "year": "2009",
+      "type": "film",
+      "role": "Julia Child",
+      "network": "Columbia Pictures"
+    },
+    {
+      "title": "Doubt",
+      "year": "2008",
+      "type": "film",
+      "role": "Sister Aloysius Beauvier",
+      "network": "Miramax Films"
+    },
+    {
+      "title": "Mamma Mia!",
+      "year": "2008",
+      "type": "film",
+      "role": "Donna Sheridan",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Devil Wears Prada",
+      "year": "2006",
+      "type": "film",
+      "role": "Miranda Priestly",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "The Hours",
+      "year": "2002",
+      "type": "film",
+      "role": "Clarissa Vaughan",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "The Bridges of Madison County",
+      "year": "1995",
+      "type": "film",
+      "role": "Francesca Johnson",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Out of Africa",
+      "year": "1985",
+      "type": "film",
+      "role": "Karen Blixen",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Sophie's Choice",
+      "year": "1982",
+      "type": "film",
+      "role": "Sophie Zawistowski",
+      "network": "Incorporated Television Company (ITC)"
+    },
+    {
+      "title": "Kramer vs. Kramer",
+      "year": "1979",
+      "type": "film",
+      "role": "Joanna Kramer",
+      "network": "Columbia Pictures"
+    },
+    {
+      "title": "The Deer Hunter",
+      "year": "1978",
+      "type": "film",
+      "role": "Linda",
+      "network": "Universal Pictures"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Meryl_Streep_on_screen_and_stage",
+  "stylists": [
+    {
+      "name": "Micaela Erlanger",
+      "source": "https://www.whowhatwear.com/fashion/celebrity-style/micaela-erlanger-devil-wears-prada-press-tour-tj-maxx-interview"
+    }
+  ],
+  "portrait": "File:The Laundromat 09 (48816216163).jpg",
+  "portrait_note": "Wikipedia's lead photo (Korean government Flickr, Apr 2026) carries a note limiting use to news or public purposes and forbidding partial reproduction, which doesn't fit a commercial site; this TIFF 2019 photo by GabboT is CC BY-SA 2.0 with no such note."
+}
