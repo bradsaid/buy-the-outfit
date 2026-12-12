@@ -182,11 +182,12 @@
           "name": "Liamo cropped linen jacket",
           "color": "Khaki",
           "price": null,
-          "product_url": "https://www.theoutnet.com/en-us/shop/product/jacquemus/jackets/casual-jackets/liamo-cropped-linen-jacket/1647597332521645",
+          "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
           "source_note": "W Magazine, Sept 12, 2024: 'a khaki Jacquemus cropped linen jacket' (W links the Liamo style).",
-          "product_url_from": "source article"
+          "product_url_from": "source article",
+          "alt_urls": []
         },
         {
           "category": "skirt",
