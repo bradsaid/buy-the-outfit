@@ -532,6 +532,13 @@
       "h": 600,
       "source": "https://assets.christiandior.com/is/image/diorprod/DPFCB4IQR10A1_E03-3?$default_GH$&crop=403,781,1190,424&wid=1850&hei=2000&scale=0.875&extend=0,0,0,250",
       "fetched": "2026-12-12"
+    },
+    "https://us.jimmychoo.com/en/women/shoes/azia-95/silver-liquid-metal-leather-sandals-AZIA95QUIAA0009.html": {
+      "image": "products/jimmy-choo-azia-95-b8e23e.jpg",
+      "w": 460,
+      "h": 460,
+      "source": "https://media.jimmychoo.com/image/upload/q_auto:best,f_auto,dpr_2.0,w_230,h_230,c_fit/USPROD_PRODUCT/images/original/AZIA95QUI_AA0009_SIDE_vg248.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1043,6 +1050,18 @@
       "reason": "page HTTP 429",
       "label": "Brandon Blackwood Paloma Sneaker Heel",
       "file": "data/titles/the-devil-wears-prada-2.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.nordstrom.com/s/satin-oversized-tote/8784632": {
+      "reason": "no product photo named on the page",
+      "label": "Donna Karan Satin Oversized Tote",
+      "file": "data/appearances/emily-blunt.json",
+      "tried": "2026-12-12"
+    },
+    "https://cuyana.com/products/mini-system-tote-croco": {
+      "reason": "page HTTP 429",
+      "label": "Cuyana Mini System Tote (Croco)",
+      "file": "data/appearances/emily-blunt.json",
       "tried": "2026-12-12"
     }
   }

@@ -1,0 +1,176 @@
+{
+  "appearances": [
+    {
+      "celeb": "emily-blunt",
+      "date": "2026-04-24",
+      "event": "The Devil Wears Prada 2 UK photocall",
+      "place": "V&A South Kensington, London",
+      "kind": "photo call",
+      "summary": "Michael Kors Fall 2026 black turtleneck and red floral-appliqué skirt with red Valentino Rockstud sandals",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "Michael Kors",
+          "name": "Fitted turtleneck",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/emily-blunt-valentino-rockstud-sandals-devil-wears-prada-2-1238929510/",
+          "source_note": "WWD, identified as a Michael Kors Fall 2026 look, Apr 2026"
+        },
+        {
+          "category": "skirt",
+          "brand": "Michael Kors",
+          "name": "High-waisted skirt with floral appliqués",
+          "color": "Red floral",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/emily-blunt-valentino-rockstud-sandals-devil-wears-prada-2-1238929510/",
+          "source_note": "WWD, identified as a Michael Kors Fall 2026 look, Apr 2026; Your Next Shoes describes red, maroon and black petal-like appliqués"
+        },
+        {
+          "category": "shoes",
+          "brand": "Valentino Garavani",
+          "name": "Rockstud Kidskin Sandal 100mm",
+          "color": "Red",
+          "price": "$1,190 (Apr 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/emily-blunt-valentino-rockstud-sandals-devil-wears-prada-2-1238929510/",
+          "source_note": "WWD, identified by name with retail price, Apr 2026; Your Next Shoes and Hola also name red Valentino Rockstud sandals"
+        }
+      ]
+    },
+    {
+      "celeb": "emily-blunt",
+      "date": "2026-04-16",
+      "event": "The Devil Wears Prada 2 press tour",
+      "place": null,
+      "kind": "press tour",
+      "summary": "Straight-leg jeans with Axel Arigato Dice T-Toe sneakers, a black Donna Karan satin tote",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Donna Karan",
+          "name": "Satin Oversized Tote",
+          "color": "Black/Gold",
+          "price": "$498 (Apr 2026)",
+          "product_url": "https://www.nordstrom.com/s/satin-oversized-tote/8784632",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/emily-blunt-wearing-designer-sneakers",
+          "source_note": "Who What Wear, identified with a link to this tote at Nordstrom, Apr 2026"
+        },
+        {
+          "category": "sneakers",
+          "brand": "Axel Arigato",
+          "name": "Dice T-Toe Sneakers",
+          "color": "White",
+          "price": "$255 (Apr 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/emily-blunt-wearing-designer-sneakers",
+          "source_note": "Who What Wear, identified by name and price, Apr 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "emily-blunt",
+      "date": "2024-04-29",
+      "event": "Jimmy Kimmel Live!",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "summary": "All-black Louis Vuitton turtleneck and Stella McCartney satin trousers with a croc-print Cuyana Mini System Tote, Nike sneakers and Celine sunglasses",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "Louis Vuitton",
+          "name": "Turtleneck",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/emily-blunt-cuyana-system-tote/",
+          "source_note": "Marie Claire, identified (styled by Jessica Paster), Apr 2024"
+        },
+        {
+          "category": "pants",
+          "brand": "Stella McCartney",
+          "name": "Satin trousers",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/emily-blunt-cuyana-system-tote/",
+          "source_note": "Marie Claire, identified, Apr 2024"
+        },
+        {
+          "category": "bag",
+          "brand": "Cuyana",
+          "name": "Mini System Tote (Croco)",
+          "color": "Black",
+          "price": "$498 (Dec 2026)",
+          "product_url": "https://cuyana.com/products/mini-system-tote-croco",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/emily-blunt-cuyana-system-tote/",
+          "source_note": "Marie Claire, identified with a link to this tote, Apr 2024"
+        },
+        {
+          "category": "sneakers",
+          "brand": "Nike",
+          "name": "Dunk",
+          "color": "Black and white",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/545858/emily-blunt-nike-trainers-it-shoe/",
+          "source_note": "Hello!, identified as Nike Dunks, Apr 2024; Marie Claire describes black-and-white Nike sneakers"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Celine",
+          "name": "Slender sunglasses",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/emily-blunt-cuyana-system-tote/",
+          "source_note": "Marie Claire, identified, Apr 2024"
+        }
+      ]
+    },
+    {
+      "celeb": "emily-blunt",
+      "date": "2024-04-25",
+      "event": "Tiffany & Co. Blue Book 2024 celebration",
+      "place": "The Beverly Hills Estate, Beverly Hills",
+      "kind": "event",
+      "summary": "Metallic silver Jimmy Choo Azia 95 sandals at Tiffany & Co.'s Blue Book 2024 party",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Azia 95",
+          "color": "Silver",
+          "price": "$950 (Apr 2024)",
+          "product_url": "https://us.jimmychoo.com/en/women/shoes/azia-95/silver-liquid-metal-leather-sandals-AZIA95QUIAA0009.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/emily-blunt-gleams-metallic-jimmy-202331246.html",
+          "source_note": "Footwear News (via Yahoo), identified with a link to this sandal (styled by Jessica Paster), Apr 2024"
+        }
+      ]
+    }
+  ]
+}
