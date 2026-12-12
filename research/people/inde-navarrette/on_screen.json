@@ -1,0 +1,17 @@
+{
+  "titles": [
+    {"slug": "obsession", "title": "Obsession", "type": "film", "years": "2025", "network": "Focus Features", "costume_designers": ["Blair James"], "costume_source": "https://www.dreadcentral.com/exclusive/580778/costumes-from-obsession-freaky-nikki/"}
+  ],
+  "looks": [
+    {
+      "celeb": "inde-navarrette", "title": "obsession", "character": "Nikki Freeman", "season": null, "episode": null, "episode_title": null,
+      "scene": "At a party at a friend's house with Bear",
+      "items": [
+        {"category": "top", "brand": "Princess Polly", "name": "Cielo Mesh Halter Top", "color": "Red zebra", "price": "$49 (Oct 2026)",
+         "product_url": "https://us.princesspolly.com/products/cielo-mesh-halter-top-red-zebra", "alt_urls": [],
+         "status": "identified", "source": "https://www.complex.com/style/a/tracewilliamcowen/obsession-nikki-halloween-costume",
+         "source_note": "Complex, Oct 2026: 'the exact Cielo Mesh Halter Top Nikki wears in the scene', with a link to this product"}
+      ]
+    }
+  ]
+}
