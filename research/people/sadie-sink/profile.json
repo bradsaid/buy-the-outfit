@@ -1,0 +1,349 @@
+{
+  "celebs": [
+    {
+      "slug": "sadie-sink",
+      "name": "Sadie Sink",
+      "department": "women",
+      "bio": "Sadie Sink broke out as Max Mayfield on Netflix's Stranger Things, which she joined in its second season in 2017 and played through the 2025 finale, winning a 2022 Hollywood Critics Association TV Award for the role. Her other screen work includes Netflix's Fear Street Part Two: 1978 and Part Three: 1666, Taylor Swift's All Too Well: The Short Film, The Whale (2022) and the role of Jean Grey in Spider-Man: Brand New Day (2026). On stage she earned a 2025 Tony nomination for Best Actress in a Play for John Proctor Is the Villain, then made her West End debut as Juliet in Romeo & Juliet in 2026.",
+      "bio_source": "https://en.wikipedia.org/wiki/Sadie_Sink",
+      "credits": [
+        {
+          "title": "Spider-Man: Brand New Day",
+          "year": "2026",
+          "type": "film",
+          "role": "Jean Grey",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Stranger Things",
+          "year": "2017–2025",
+          "type": "series",
+          "role": "Max Mayfield",
+          "network": "Netflix"
+        },
+        {
+          "title": "O'Dessa",
+          "year": "2025",
+          "type": "film",
+          "role": "O'Dessa Galloway",
+          "network": "Searchlight Pictures / Hulu"
+        },
+        {
+          "title": "A Sacrifice",
+          "year": "2024",
+          "type": "film",
+          "role": "Mazzy Monroe",
+          "network": "Vertical"
+        },
+        {
+          "title": "The Whale",
+          "year": "2022",
+          "type": "film",
+          "role": "Ellie",
+          "network": "A24"
+        },
+        {
+          "title": "Dear Zoe",
+          "year": "2022",
+          "type": "film",
+          "role": "Tess DeNunzio",
+          "network": "Freestyle Digital Media"
+        },
+        {
+          "title": "All Too Well: The Short Film",
+          "year": "2021",
+          "type": "film",
+          "role": "Her",
+          "network": "PolyGram Entertainment / Republic Records"
+        },
+        {
+          "title": "Fear Street Part Three: 1666",
+          "year": "2021",
+          "type": "film",
+          "role": "Constance / Ziggy Berman",
+          "network": "Netflix"
+        },
+        {
+          "title": "Fear Street Part Two: 1978",
+          "year": "2021",
+          "type": "film",
+          "role": "Christine \"Ziggy\" Berman",
+          "network": "Netflix"
+        },
+        {
+          "title": "Eli",
+          "year": "2019",
+          "type": "film",
+          "role": "Haley",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Glass Castle",
+          "year": "2017",
+          "type": "film",
+          "role": "Young Lori Walls",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Chuck",
+          "year": "2016",
+          "type": "film",
+          "role": "Kimberly Wepner",
+          "network": "IFC Films"
+        },
+        {
+          "title": "American Odyssey",
+          "year": "2015",
+          "type": "series",
+          "role": "Suzanne Ballard",
+          "network": "NBC"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Sadie_Sink",
+      "stylists": [
+        {
+          "name": "Molly Dickson",
+          "source": "https://www.thezoereport.com/culture/sadie-sink-spider-man-brand-new-day-premiere"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "A Sacrifice",
+      "slug": "a-sacrifice",
+      "type": "film",
+      "years": "2024",
+      "network": "Vertical",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Whale",
+      "slug": "the-whale",
+      "type": "film",
+      "years": "2022",
+      "network": "A24",
+      "costume_designers": [
+        "Danny Glicker"
+      ],
+      "costume_source": "https://watch.afi.com/movie/the-whale-2",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "All Too Well: The Short Film",
+      "slug": "all-too-well-the-short-film",
+      "type": "film",
+      "years": "2021",
+      "network": "PolyGram Entertainment / Republic Records",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Eli",
+      "slug": "eli",
+      "type": "film",
+      "years": "2019",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "American Odyssey",
+      "slug": "american-odyssey",
+      "type": "series",
+      "years": "2015",
+      "network": "NBC",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-09-22",
+      "event": "Prada Spring/Summer 2027 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.thezoereport.com/culture/prada-spring-2027-front-row-celebs"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-27",
+      "event": "Spider-Man: Brand New Day Los Angeles premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.thezoereport.com/culture/sadie-sink-spider-man-brand-new-day-premiere",
+        "https://t2online.in/goodlife/fashion-beauty/spotlighting-the-best-looks-from-spider-man--brand-new-day-los-angeles-premiere/2006807"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07-17",
+      "event": "Spider-Man: Brand New Day New York photocall",
+      "place": "New York",
+      "kind": "photo call",
+      "articles": [
+        "https://www.thezoereport.com/culture/sadie-sink-spider-man-brand-new-day-premiere",
+        "https://www.thezoereport.com/culture/sadie-sink-style-evolution"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-31",
+      "event": "Romeo & Juliet West End opening night party",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sadie-sink-pleated-dress-romeo-and-juliet-west-end-london",
+        "https://www.marieclaire.com/fashion/celebrity-style/sadie-sink-romeo-juliet-premiere-prada-wedding-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-22",
+      "event": "BAFTA Film Awards 2026",
+      "place": "London",
+      "kind": "award show",
+      "articles": [
+        "https://www.aol.com/entertainment/sadie-sink-bafta-prada-gown-064000831.html",
+        "https://www.aol.com/articles/sadie-sinks-sideless-backless-mint-192931592.html",
+        "https://www.aol.com/entertainment/most-glamorous-looks-2026-bafta-165711069.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-11-13",
+      "event": "Stranger Things 5 London screening",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.bustle.com/style/millie-bobby-brown-sadie-sink-naked-stranger-things-press-tour-looks",
+        "https://www.tatlerasia.com/style/fashion/sadie-sink-prada-style",
+        "https://www.wmagazine.com/fashion/sadie-sink-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-11-06",
+      "event": "Stranger Things 5 world premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.bustle.com/style/millie-bobby-brown-sadie-sink-naked-stranger-things-press-tour-looks",
+        "https://www.marieclaire.com/fashion/celebrity-style/stranger-things-cast-season-5-premiere-red-carpet-style",
+        "https://www.hellomagazine.com/fashion/celebrity-style/866361/stranger-things-sadie-sink-displays-toned-abs-bejeweled-bralette-season-5-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09",
+      "event": "Venice Film Festival 2025 (Armani suit)",
+      "place": "Venice",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/sadie-sink-venice-film-festival-2025-armani-suit"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-08",
+      "event": "Tony Awards 2025",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.thezoereport.com/culture/2025-tony-awards-red-carpet-fashion-moments",
+        "https://www.marieclaire.co.uk/fashion/10-best-looks-tony-awards-red-carpet-2025",
+        "https://www.tatlerasia.com/style/fashion/sadie-sink-prada-style"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-05",
+      "event": "Met Gala 2025",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.thezoereport.com/culture/sadie-sink-style-evolution",
+        "https://www.tatlerasia.com/style/fashion/sadie-sink-prada-style",
+        "https://www.wmagazine.com/fashion/sadie-sink-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-04-17",
+      "event": "Ralph Lauren Fall 2025 show",
+      "place": "New York",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.thezoereport.com/culture/celebrities-ralph-lauren-fall-2025",
+        "https://www.bustle.com/style/best-dressed-celebrities-ralph-lauren-fall-2025-show-anne-hathaway"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-04-14",
+      "event": "John Proctor Is the Villain Broadway opening night",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sadie-sink-vintage-black-corset-dress-red-lip-broadway",
+        "https://www.thezoereport.com/culture/sadie-sink-style-evolution",
+        "https://www.wmagazine.com/fashion/sadie-sink-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-03",
+      "event": "O'Dessa New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sadie-sink-archival-black-lace-givenchy-dress-odessa-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-03-08",
+      "event": "O'Dessa world premiere, SXSW",
+      "place": "Austin",
+      "kind": "premiere",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/sadie-sink-prada-style"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-06-25",
+      "event": "Chanel Fall/Winter 2024/25 Haute Couture show",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://ca.news.yahoo.com/celebrities-embraced-chanel-isms-brands-140513043.html",
+        "https://www.wmagazine.com/fashion/sadie-sink-pink-bow-top-pants-ashi-studio-runway-show"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05",
+      "event": "Chanel Cruise 2024/25 show",
+      "place": "Marseille",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.harpersbazaar.com.sg/celebrity/sadie-sink-has-been-wearing-chanel-she-was-14"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}

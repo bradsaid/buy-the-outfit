@@ -181,6 +181,20 @@
       "date": "2025-11-07",
       "restrictions": null,
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:Sadie_Sink_in_2022.jpg": {
+      "image": "people/sadie-sink-in-2022-9377d0.jpg",
+      "w": 450,
+      "h": 600,
+      "title": "File:Sadie Sink in 2022.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_in_2022.jpg",
+      "artist": "Pietro Luca Cassarino",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Press conference for \"The Whale\" in Venice, September 2022",
+      "date": "2022-09-04",
+      "restrictions": null,
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -195,7 +209,8 @@
     "zendaya": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg",
     "anne-hathaway": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg",
     "inde-navarrette": "https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped).jpg",
-    "millie-bobby-brown": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png"
+    "millie-bobby-brown": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
+    "sadie-sink": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_in_2022.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
