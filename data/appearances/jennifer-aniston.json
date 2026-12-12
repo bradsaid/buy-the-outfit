@@ -1,0 +1,26 @@
+{
+  "celeb": "jennifer-aniston",
+  "appearances": [
+    {
+      "date": "2026-06-07",
+      "event": "The Morning Show season 4 Emmy FYC red carpet",
+      "place": "Directors Guild of America theater, Los Angeles",
+      "kind": "red carpet",
+      "summary": "Ruched Victoria Beckham Bela midi dress in deep forest green with simple black heeled sandals",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Victoria Beckham",
+          "name": "Bela Midi Dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/jennifer-aniston-victoria-beckham-midi-dress",
+          "source_note": "Who What Wear, identified by name with a link to Victoria Beckham, Jun 2026; Woman & Home gives the color as very deep forest green, Jun 2026. Colour unsettled: Who What Wear's link was to the black dress (that page is gone), while Woman & Home's text calls it \"a very deep forest green\", so no store link."
+        }
+      ]
+    }
+  ]
+}
