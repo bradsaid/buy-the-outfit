@@ -1,0 +1,84 @@
+#!/usr/bin/env node
+// Fills in a research brief from docs/briefs/ for one person and prints it (and saves a copy in
+// research/people/<slug>/). The brief is what a research agent is given. See docs/PROCESS.md.
+//
+//   node scripts/brief.js profile <slug>
+//   node scripts/brief.js on-screen <slug>
+//   node scripts/brief.js off-screen <slug> [--since 2024-01]
+//
+// The person's name and department come from data/roster.json (or data/celebs/<slug>.json).
+// on-screen and off-screen read the step 1 output, research/people/<slug>/profile.json.
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const ROOT = path.join(__dirname, '..');
+const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
+const [kind, slug, ...rest] = process.argv.slice(2);
+const KINDS = ['profile', 'on-screen', 'off-screen'];
+if (!KINDS.includes(kind) || !slug) { console.error(`Usage: node scripts/brief.js <${KINDS.join('|')}> <slug> [--since YYYY-MM]`); process.exit(1); }
+const opt = (name, def) => { const i = rest.indexOf(`--${name}`); return i >= 0 ? rest[i + 1] : def; };
+
+const roster = fs.existsSync(path.join(ROOT, 'data/roster.json')) ? read(path.join(ROOT, 'data/roster.json')).people || [] : [];
+const celebFile = path.join(ROOT, 'data/celebs', `${slug}.json`);
+const celeb = fs.existsSync(celebFile) ? read(celebFile) : {};
+const person = roster.find((p) => p.slug === slug) || {};
+const name = person.name || celeb.name;
+if (!name) { console.error(`No one with slug "${slug}" in data/roster.json or data/celebs/.`); process.exit(1); }
+const dept = person.department || celeb.department || 'women';
+const outDir = path.join(ROOT, 'research/people', slug);
+fs.mkdirSync(outDir, { recursive: true });
+const profilePath = path.join(outDir, 'profile.json');
+const profile = fs.existsSync(profilePath) ? read(profilePath) : null;
+if (kind !== 'profile' && !profile) { console.error(`Run step 1 first: research/people/${slug}/profile.json is missing.`); process.exit(1); }
+const today = new Date().toISOString().slice(0, 10);
+const since = opt('since', `${new Date().getFullYear() - 2}-01`);
+
+// What's already on the site for this person, so research doesn't repeat it.
+function existingScreen() {
+  const lines = [];
+  const dir = path.join(ROOT, 'data/titles');
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+    const t = read(path.join(dir, f));
+    for (const l of t.looks || []) {
+      if (l.celeb !== slug) continue;
+      const ep = l.season != null ? ` S${l.season}${l.episode != null ? `E${l.episode}` : ''}` : '';
+      const pieces = (l.items || []).map((it) => [it.brand, it.name].filter(Boolean).join(' ')).join('; ');
+      lines.push(`- ${t.title}${ep}, ${l.character}: ${pieces}`);
+    }
+  }
+  return lines.length ? lines.join('\n') : '- Nothing yet.';
+}
+function existingApps() {
+  const p = path.join(ROOT, 'data/appearances', `${slug}.json`);
+  if (!fs.existsSync(p)) return '- Nothing yet.';
+  const lines = (read(p).appearances || []).map((a) => `- ${a.date || '?'} ${a.event}: ${(a.items || []).map((it) => [it.brand, it.name].filter(Boolean).join(' ')).join('; ')}`);
+  return lines.length ? lines.join('\n') : '- Nothing yet.';
+}
+
+const rank = { high: 0, medium: 1, low: 2, none: 3 };
+const titles = () => (profile.on_screen_map || []).filter((t) => t.coverage !== 'none')
+  .sort((a, b) => (rank[a.coverage] ?? 3) - (rank[b.coverage] ?? 3))
+  .map((t) => `- ${t.title} (slug "${t.slug}"; ${[t.years, t.type, t.network].filter(Boolean).join(', ')})${(t.costume_designers || []).length ? `, costume design ${t.costume_designers.join(' and ')}` : ''}; coverage ${t.coverage}${(t.articles || []).length ? `; articles: ${t.articles.join(' , ')}` : ''}`)
+  .join('\n') || '- None were rated; check the credits for modern-day roles.';
+const apps = () => (profile.off_screen_map || [])
+  .sort((a, b) => (a.buyable === 'likely' ? 0 : 1) - (b.buyable === 'likely' ? 0 : 1) || String(b.date).localeCompare(String(a.date)))
+  .map((a) => `- ${a.date || '?'} ${a.event}${a.place ? `, ${a.place}` : ''} (${a.kind || '?'}; buyable ${a.buyable || '?'})${(a.articles || []).length ? `: ${a.articles.join(' , ')}` : ''}`)
+  .join('\n') || '- None found in step 1; search for them.';
+const stylists = () => {
+  const s = ((profile.celebs || [])[0] || {}).stylists || celeb.stylists || [];
+  return s.length ? s.map((x) => x.name).join(', ') : 'not found in step 1';
+};
+
+let text = fs.readFileSync(path.join(ROOT, 'docs/briefs', `${kind}.md`), 'utf8');
+const fill = {
+  TODAY: today, NAME: name, SLUG: slug, DEPT: dept, OUT: outDir, SINCE: since,
+  RULES: () => fs.readFileSync(path.join(ROOT, 'docs/briefs/_rules.md'), 'utf8').trim(),
+  TITLES: titles, APPEARANCES: apps, STYLISTS: stylists,
+  EXISTING: () => (kind === 'off-screen' ? existingApps() : existingScreen()),
+};
+text = text.replace(/\{\{([A-Z]+)\}\}/g, (m, k) => {
+  if (!(k in fill)) throw new Error(`Unknown placeholder ${m} in docs/briefs/${kind}.md`);
+  return typeof fill[k] === 'function' ? fill[k]() : fill[k];
+});
+fs.writeFileSync(path.join(outDir, `brief-${kind}.md`), text);
+process.stdout.write(text);

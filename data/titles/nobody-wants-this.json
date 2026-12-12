@@ -72,7 +72,8 @@
           "status": "vintage",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
           "source_note": "Marie Claire, Oct 2024: Reformation Layla Skirt in 'Poinsettia Red', worn in episodes 1 and 2; that color was already sold out (other colors sold). Kline to Netflix Tudum (Apr 2025) and The Contending (Jun 2025) on why Joanne had to be in red.",
-          "product_url_from": "source article"
+          "product_url_from": "source article",
+          "color_sold_out": true
         },
         {
           "category": "cardigan",

@@ -172,5 +172,256 @@
     "snake": "animal",
     "python": "animal",
     "croc": "animal"
-  }
+  },
+  "families": {
+    "black": {
+      "label": "Black",
+      "hex": "#161616",
+      "words": [
+        "black",
+        "jet",
+        "onyx"
+      ]
+    },
+    "grey": {
+      "label": "Grey",
+      "hex": "#9a9a98",
+      "words": [
+        "charcoal",
+        "graphite",
+        "slate",
+        "grey",
+        "gray",
+        "heather grey",
+        "heather gray",
+        "pewter",
+        "grey marl",
+        "gray marl"
+      ]
+    },
+    "white": {
+      "label": "White",
+      "hex": "#fbfaf7",
+      "words": [
+        "white",
+        "optic white",
+        "off-white",
+        "off white",
+        "clear"
+      ]
+    },
+    "cream": {
+      "label": "Cream & beige",
+      "hex": "#e6dccb",
+      "words": [
+        "ivory",
+        "cream",
+        "ecru",
+        "oatmeal",
+        "oat",
+        "bone",
+        "vanilla",
+        "beige",
+        "sand",
+        "stone",
+        "nude",
+        "khaki"
+      ]
+    },
+    "brown": {
+      "label": "Brown & tan",
+      "hex": "#8c5a33",
+      "words": [
+        "taupe",
+        "tan",
+        "camel",
+        "caramel",
+        "cognac",
+        "toffee",
+        "mocha",
+        "brown",
+        "chocolate",
+        "espresso",
+        "tortoiseshell",
+        "tortoise",
+        "leopard",
+        "cheetah"
+      ]
+    },
+    "red": {
+      "label": "Red",
+      "hex": "#c0272d",
+      "words": [
+        "red",
+        "cherry",
+        "scarlet",
+        "crimson",
+        "tomato",
+        "poinsettia",
+        "ruby"
+      ]
+    },
+    "burgundy": {
+      "label": "Burgundy",
+      "hex": "#6e1a2b",
+      "words": [
+        "burgundy",
+        "oxblood",
+        "wine",
+        "maroon",
+        "merlot"
+      ]
+    },
+    "pink": {
+      "label": "Pink",
+      "hex": "#ebadbd",
+      "words": [
+        "pink",
+        "blush",
+        "rose",
+        "dusty rose",
+        "baby pink",
+        "hot pink",
+        "fuchsia",
+        "magenta",
+        "hibiscus",
+        "dahlia",
+        "berry",
+        "mauve"
+      ]
+    },
+    "orange": {
+      "label": "Orange & coral",
+      "hex": "#e67a2e",
+      "words": [
+        "orange",
+        "tangerine",
+        "apricot",
+        "peach",
+        "coral",
+        "salmon",
+        "melon",
+        "rust",
+        "terracotta"
+      ]
+    },
+    "yellow": {
+      "label": "Yellow",
+      "hex": "#f2d23c",
+      "words": [
+        "yellow",
+        "lemon",
+        "butter",
+        "butter yellow",
+        "marigold",
+        "mustard",
+        "ochre"
+      ]
+    },
+    "green": {
+      "label": "Green",
+      "hex": "#3f7f4c",
+      "words": [
+        "green",
+        "emerald",
+        "kelly green",
+        "forest",
+        "forest green",
+        "hunter",
+        "olive",
+        "khaki green",
+        "army",
+        "sage",
+        "mint",
+        "pistachio",
+        "lime",
+        "chartreuse",
+        "acid green",
+        "asparagus",
+        "jade",
+        "teal"
+      ]
+    },
+    "blue": {
+      "label": "Blue",
+      "hex": "#2d5fa8",
+      "words": [
+        "blue",
+        "cobalt",
+        "royal blue",
+        "sky blue",
+        "baby blue",
+        "powder blue",
+        "light blue",
+        "denim",
+        "chambray",
+        "cornflower",
+        "periwinkle",
+        "turquoise",
+        "aqua",
+        "cerulean",
+        "light wash",
+        "mid wash",
+        "dusty blue"
+      ]
+    },
+    "navy": {
+      "label": "Navy",
+      "hex": "#1d2a44",
+      "words": [
+        "navy",
+        "midnight",
+        "indigo",
+        "dark wash",
+        "deep cove",
+        "true navy"
+      ]
+    },
+    "purple": {
+      "label": "Purple",
+      "hex": "#6a3f8f",
+      "words": [
+        "purple",
+        "violet",
+        "lavender",
+        "lilac",
+        "aubergine",
+        "eggplant",
+        "orchid",
+        "plum"
+      ]
+    },
+    "gold": {
+      "label": "Gold",
+      "hex": "#c9a44c",
+      "words": [
+        "gold",
+        "yellow gold",
+        "rose gold",
+        "bronze",
+        "copper"
+      ]
+    },
+    "silver": {
+      "label": "Silver",
+      "hex": "#c4c6c8",
+      "words": [
+        "silver",
+        "white gold",
+        "metallic"
+      ]
+    },
+    "multi": {
+      "label": "Multicolor",
+      "hex": "#c9a44c",
+      "words": [
+        "multicolor",
+        "multi",
+        "rainbow"
+      ]
+    }
+  },
+  "no_family": [
+    "two-tone"
+  ]
 }
