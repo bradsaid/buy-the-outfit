@@ -228,7 +228,7 @@
       "season": 3,
       "episode": 1,
       "episode_title": "The Kármán Line",
-      "scene": "Season 3 opener in a 'performative' pale-blue two-piece",
+      "scene": "Season 3 opener in a 'performative' light-blue two-piece",
       "items": [
         {
           "category": "set",
@@ -237,9 +237,9 @@
           "color": "Light blue",
           "price": null,
           "product_url": null,
-          "status": "confirmed",
+          "status": "identified",
           "source": "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon",
-          "source_note": "Costume designer Sophie de Rakoff to W Magazine (Oct 2023): episode one found Bradley in a 'performative' light-blue two-piece set from David Koma."
+          "source_note": "W Magazine, identified, Oct 2023"
         }
       ]
     },
@@ -254,7 +254,7 @@
         {
           "category": "suit",
           "brand": "Lafayette 148 New York",
-          "name": "Custom suit (wide-leg trouser, fitted jacket)",
+          "name": "Custom-made suit with wide-legged pant",
           "color": "Burgundy",
           "price": null,
           "product_url": null,
@@ -291,7 +291,7 @@
       "season": 3,
       "episode": null,
       "episode_title": null,
-      "scene": "Anchoring in a camel jacket",
+      "scene": "In a camel jacket",
       "items": [
         {
           "category": "jacket",

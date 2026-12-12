@@ -20,7 +20,7 @@
         {
           "category": "costume",
           "brand": "Trashy Lingerie",
-          "name": "Pink satin bunny costume, built for the film",
+          "name": "Bunny costume",
           "color": "Pink",
           "price": null,
           "product_url": null,
@@ -41,13 +41,13 @@
         {
           "category": "bag",
           "brand": "Bottega Veneta",
-          "name": "Handbags",
-          "color": null,
+          "name": "Woven-leather handbag",
+          "color": "Cherry red",
           "price": null,
           "product_url": null,
-          "status": "vintage",
-          "source": "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design",
-          "source_note": "De Rakoff to Vogue (Jul 2021): 'There were little things that I did, like the Bottega bags and the scarf that was tied on the bag.' 2001 styles; models not named."
+          "status": "identified",
+          "source": "https://www.elitedaily.com/entertainment/elle-legally-blonde-red-bag-easter-egg",
+          "source_note": "Elite Daily, identified, July 2026 (Elle costume designer Sara Byblow: 'the red Bottega bag ... Elle Woods wears it in the movies')"
         }
       ]
     },
@@ -62,13 +62,13 @@
         {
           "category": "necklace",
           "brand": "Tiffany & Co.",
-          "name": "Silver heart charm necklace",
-          "color": "Silver",
+          "name": "Heart-toggle necklace",
+          "color": null,
           "price": null,
           "product_url": null,
           "status": "identified",
-          "source": "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design",
-          "source_note": "Vogue (Jul 2021): 'we know Elle to have worn that silver Tiffany's heart charm necklace and a Birkin.' Exact model not named."
+          "source": "https://www.thezoereport.com/p/elle-woods-best-outfits-in-legally-blonde-include-these-underrated-pieces-you-may-not-have-noticed-22918350",
+          "source_note": "The Zoe Report, identified, May 2020"
         },
         {
           "category": "bag",

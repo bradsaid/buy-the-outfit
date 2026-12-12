@@ -1,0 +1,132 @@
+{
+  "verdicts": [
+    {
+      "id": "big-little-lies#0.0",
+      "verdict": "keep",
+      "reason": "W Magazine (Emilia Petrarca, Mar 19, 2017) says that in the first episode, 'Somebody's Dead', 'It's kindergarten orientation and Madeline shows up in a floral Dolce & Gabbana dress and heels.' The writer names the brand, not Friedberg, so 'identified' is right. The name, the episode and the scene all match.",
+      "evidence": "https://www.wmagazine.com/story/big-little-lies-mommy-style-costume-designer-alix-friedberg"
+    },
+    {
+      "id": "big-little-lies#1.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Reworked shirt dress"
+      },
+      "reason": "CinemaBlend (Gina Carbone, Jun 21, 2019) reports that Friedberg told EW 'the shirt was a reworked Céline piece', and its text calls the look a 'very short shirt dress'. Its photo shows the shirt in white, and the episode (S1E7, trivia night) matches. The source never says 'men's-style', so I cut that and the color from the name.",
+      "evidence": "https://www.cinemablend.com/television/2475368/reese-witherspoons-5-best-fashion-moments-on-big-little-lies"
+    },
+    {
+      "id": "big-little-lies#1.1",
+      "verdict": "fix",
+      "fix": {
+        "name": "Sleep mask with trim and eyelashes",
+        "color": "Teal"
+      },
+      "reason": "CinemaBlend reports Friedberg telling EW 'they bought the sleep mask on Etsy and enhanced it with trim and eyelashes.' It also says her 'teal robe ... matched her later sleep mask', and its photo shows a teal mask. 'Bought on Etsy and trimmed by the costume team' is a note, not a name.",
+      "evidence": "https://www.cinemablend.com/television/2475368/reese-witherspoons-5-best-fashion-moments-on-big-little-lies"
+    },
+    {
+      "id": "big-little-lies#1.2",
+      "verdict": "fix",
+      "fix": {
+        "name": "Tassel earrings"
+      },
+      "reason": "CinemaBlend reports Friedberg telling EW 'the tassel earrings were custom-made'. Its text mentions 'her pink earrings', and its photo shows pink tassels. The color and the custom status hold. 'Made for the show' repeats the status, so it comes out of the name.",
+      "evidence": "https://www.cinemablend.com/television/2475368/reese-witherspoons-5-best-fashion-moments-on-big-little-lies"
+    },
+    {
+      "id": "big-little-lies#2.0",
+      "verdict": "keep",
+      "reason": "Bustle (Marie Lodi, Jul 3, 2019) covers S2E4, 'She Knows', with Amabella's '70s disco birthday party. Reporting what Friedberg told it, Bustle writes 'The hot pink pants Witherspoon wears are vintage', so the name, color, status and scene all hold.",
+      "evidence": "https://www.bustle.com/p/how-the-big-little-lies-fashion-in-season-2-reflects-the-inner-turmoil-of-the-monterey-five-according-to-the-shows-costume-designer-18162122"
+    },
+    {
+      "id": "legally-blonde#0.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Bunny costume"
+      },
+      "reason": "De Rakoff tells Bustle (Alyssa Lapid, Oct 11, 2023) about 'The bunny costume': 'we went and did the fitting at Trashy Lingerie on La Cienega ... because they built [the outfit] for me.' The brand, custom status and pink color hold, and the article's photo shows the pink costume. The text says 'satin' only of the 'bunny ears', and 'built for the film' is a note, not a name.",
+      "evidence": "https://www.bustle.com/entertainment/sophie-de-rakoff-legally-blonde-bunny-costume"
+    },
+    {
+      "id": "legally-blonde#1.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Woven-leather handbag",
+        "color": "Cherry red",
+        "status": "identified",
+        "scene": "Toting her red Bottega bag around Harvard Law School",
+        "source": "https://www.elitedaily.com/entertainment/elle-legally-blonde-red-bag-easter-egg",
+        "source_note": "Elite Daily, identified, July 2026 (Elle costume designer Sara Byblow: 'the red Bottega bag ... Elle Woods wears it in the movies')"
+      },
+      "reason": "Our fetch tool refused vogue.com, so the de Rakoff quote about 'Bottega bags' and a scarf couldn't be read. Elite Daily (Jul 1, 2026) says 'Elle carries a cherry-red, woven-leather Bottega Veneta handbag in various scenes', most notably as she 'totes it around campus to her introductory classes' at Harvard. Its costume designer Sara Byblow also calls it 'the red Bottega bag'. No opened source mentions the scarf, and none says the bag is no longer made.",
+      "evidence": "https://www.elitedaily.com/entertainment/elle-legally-blonde-red-bag-easter-egg"
+    },
+    {
+      "id": "legally-blonde#2.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Heart-toggle necklace",
+        "color": null,
+        "source": "https://www.thezoereport.com/p/elle-woods-best-outfits-in-legally-blonde-include-these-underrated-pieces-you-may-not-have-noticed-22918350",
+        "source_note": "The Zoe Report, identified, May 2020"
+      },
+      "reason": "Our fetch tool refused vogue.com, so I couldn't read the Vogue line about the 'silver Tiffany's heart charm necklace'. The Zoe Report (Danielle Naer, May 20, 2020) names 'her Tiffany heart-toggle necklace' among Elle's signature pieces in the original film, which supports the brand and 'identified'. It gives no color.",
+      "evidence": "https://www.thezoereport.com/p/elle-woods-best-outfits-in-legally-blonde-include-these-underrated-pieces-you-may-not-have-noticed-22918350"
+    },
+    {
+      "id": "legally-blonde#2.1",
+      "verdict": "unchecked",
+      "reason": "Vogue is the only source and our fetch tool refused vogue.com. No other source I opened or saw in search results says Elle carries a Hermès Birkin. Elite Daily and The Zoe Report name only the red Bottega bag.",
+      "evidence": "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design"
+    },
+    {
+      "id": "the-morning-show#9.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified",
+        "source_note": "W Magazine, identified, Oct 2023",
+        "scene": "Season 3 opener in a 'performative' light-blue two-piece"
+      },
+      "reason": "W Magazine (Carolyn Twersky Winkler, Oct 24, 2023) says, in the writer's own voice, 'Episode one found Bradley in a \"performative\" light-blue two-piece set from David Koma'. The sentence isn't attributed to de Rakoff, so the status can only be 'identified'. The source says light-blue, not pale-blue.",
+      "evidence": "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon"
+    },
+    {
+      "id": "the-morning-show#10.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Custom-made suit with wide-legged pant"
+      },
+      "reason": "De Rakoff tells Bustle (Oct 11, 2023), answering about her favorite Season 3 look: 'It's a custom-made suit from Lafayette 148; It's a wide-legged pant; It's monochromatic; It's burgundy on burgundy on burgundy.' The brand, color, custom status and anchor scene hold. Bustle never mentions a 'fitted jacket', and the parentheses don't belong in the name.",
+      "evidence": "https://www.bustle.com/entertainment/sophie-de-rakoff-legally-blonde-bunny-costume"
+    },
+    {
+      "id": "the-morning-show#11.0",
+      "verdict": "keep",
+      "reason": "The Zoe Report (Kathy Lee, Dec 17, 2023) says de Rakoff worked with Lafayette 148's Emily Smith on 'Bradley's navy suit' for 'episode nine' of Season 3. It calls it 'the navy custom suit by Lafayette 148' and quotes de Rakoff on it. The name, color, status and episode all hold.",
+      "evidence": "https://www.thezoereport.com/culture/the-morning-show-womens-suiting"
+    },
+    {
+      "id": "the-morning-show#12.0",
+      "verdict": "fix",
+      "fix": {
+        "scene": "In a camel jacket during season 3"
+      },
+      "reason": "W Magazine (Oct 24, 2023) says the 'custom pieces from Lafayette 148', 'including a burgundy suit and a camel jacket', are 'peppered throughout the season'. The brand, color and custom status hold. The article never says she wears the jacket while anchoring, so the scene claims more than the source gives.",
+      "evidence": "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon"
+    },
+    {
+      "id": "the-morning-show#13.0",
+      "verdict": "unchecked",
+      "reason": "Harper's Bazaar is the only source, and it refuses our fetch tool, so I didn't open it or any copy of it. W Magazine, The Zoe Report and Bustle don't mention Frame or leather jeans. The Messenger returned 403, Gold Derby redirected to its TollBit paywall, and search turned up no other outlet naming them.",
+      "evidence": "https://www.harpersbazaar.com/culture/film-tv/a45138060/morning-show-season-3-costume-interview/"
+    },
+    {
+      "id": "the-morning-show#14.0",
+      "verdict": "keep",
+      "reason": "De Rakoff tells Bustle (Oct 11, 2023) that in Season 2, 'There's an episode where Bradley gets outed as gay', and the costume 'was [a] Diane von Furstenberg pink and black print dress', chosen so she would 'appear incredibly feminine'. The brand, name, color, status and season hold, and no episode number is given.",
+      "evidence": "https://www.bustle.com/entertainment/sophie-de-rakoff-legally-blonde-bunny-costume"
+    }
+  ]
+}

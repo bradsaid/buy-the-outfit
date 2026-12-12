@@ -41,7 +41,7 @@
         {
           "category": "shirt",
           "brand": "Céline",
-          "name": "Men's-style white shirt worn as a dress, reworked from a Céline piece",
+          "name": "Reworked shirt dress",
           "color": "White",
           "price": null,
           "product_url": null,
@@ -52,8 +52,8 @@
         {
           "category": "accessory",
           "brand": null,
-          "name": "Sleep mask, bought on Etsy and trimmed by the costume team",
-          "color": null,
+          "name": "Sleep mask with trim and eyelashes",
+          "color": "Teal",
           "price": null,
           "product_url": null,
           "status": "custom",
@@ -63,7 +63,7 @@
         {
           "category": "earrings",
           "brand": null,
-          "name": "Tassel earrings, made for the show",
+          "name": "Tassel earrings",
           "color": "Pink",
           "price": null,
           "product_url": null,
