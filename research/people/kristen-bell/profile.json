@@ -1,0 +1,409 @@
+{
+  "celebs": [
+    {
+      "slug": "kristen-bell",
+      "name": "Kristen Bell",
+      "department": "women",
+      "bio": "Kristen Bell made her Broadway debut in The Adventures of Tom Sawyer (2001) and had her breakout playing the title role in Veronica Mars (2004–2007), which she reprised in the 2014 film and the 2019 Hulu revival. She voiced Princess Anna in Disney's Frozen (2013) and Frozen 2 (2019) and starred in comedies including Forgetting Sarah Marshall and Bad Moms. Her leading roles in NBC's The Good Place (2016–2020) and Netflix's Nobody Wants This (2024–) earned her Golden Globe nominations, and Nobody Wants This also brought her Primetime Emmy nominations.",
+      "bio_source": "https://en.wikipedia.org/wiki/Kristen_Bell",
+      "credits": [
+        {"title": "Violent Night 2", "year": "2026", "type": "film", "role": "Mrs. Claus", "network": "Universal Pictures"},
+        {"title": "Nobody Wants This", "year": "2024–", "type": "series", "role": "Joanne Williams", "network": "Netflix"},
+        {"title": "The People We Hate at the Wedding", "year": "2022", "type": "film", "role": "Alice Stevenson", "network": "Amazon Prime Video"},
+        {"title": "The Woman in the House Across the Street from the Girl in the Window", "year": "2022", "type": "series", "role": "Anna Whitaker", "network": "Netflix"},
+        {"title": "Queenpins", "year": "2021", "type": "film", "role": "Connie Kaminski", "network": "STXfilms / Paramount+"},
+        {"title": "Like Father", "year": "2018", "type": "film", "role": "Rachel Hamilton", "network": "Netflix"},
+        {"title": "A Bad Moms Christmas", "year": "2017", "type": "film", "role": "Kiki Moore", "network": "STXfilms"},
+        {"title": "How to Be a Latin Lover", "year": "2017", "type": "film", "role": "Cindy", "network": "Pantelion Films"},
+        {"title": "CHiPs", "year": "2017", "type": "film", "role": "Karen Baker", "network": "Warner Bros. Pictures"},
+        {"title": "The Good Place", "year": "2016–2020", "type": "series", "role": "Eleanor Shellstrop", "network": "NBC"},
+        {"title": "Bad Moms", "year": "2016", "type": "film", "role": "Kiki Moore", "network": "STXfilms"},
+        {"title": "The Boss", "year": "2016", "type": "film", "role": "Claire Rawlings", "network": "Universal Pictures"},
+        {"title": "Veronica Mars", "year": "2014", "type": "film", "role": "Veronica Mars", "network": "Warner Bros. Pictures"},
+        {"title": "House of Lies", "year": "2012–2016", "type": "series", "role": "Jeannie van der Hooven", "network": "Showtime"},
+        {"title": "Hit and Run", "year": "2012", "type": "film", "role": "Annie Bean", "network": "Open Road Films"},
+        {"title": "Big Miracle", "year": "2012", "type": "film", "role": "Jill Jerard", "network": "Universal Pictures"},
+        {"title": "Burlesque", "year": "2010", "type": "film", "role": "Nicole Finnegan", "network": "Sony Pictures Releasing"},
+        {"title": "You Again", "year": "2010", "type": "film", "role": "Marni Olivia Olsen", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "When in Rome", "year": "2010", "type": "film", "role": "Beth Martin", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "Couples Retreat", "year": "2009", "type": "film", "role": "Cynthia Smith", "network": "Universal Pictures"},
+        {"title": "Forgetting Sarah Marshall", "year": "2008", "type": "film", "role": "Sarah Marshall", "network": "Universal Pictures"},
+        {"title": "Heroes", "year": "2007–2008", "type": "series", "role": "Elle Bishop", "network": "NBC"},
+        {"title": "Veronica Mars", "year": "2004–2007, 2019", "type": "series", "role": "Veronica Mars", "network": "UPN / The CW / Hulu"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/List_of_Kristen_Bell_performances",
+      "stylists": [
+        {"name": "Nicole Chavez", "source": "https://www.marieclaire.com/fashion/celebrity-style/kristen-bell-dress-emmys-2026-red-carpet-photos/"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Nobody Wants This",
+      "slug": "nobody-wants-this",
+      "type": "series",
+      "years": "2024–",
+      "network": "Netflix",
+      "costume_designers": ["Negar Ali Kline"],
+      "costume_source": "https://www.netflix.com/tudum/articles/nobody-wants-this-costumes-season-1",
+      "coverage": "high",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/nobody-wants-this-season-2-outfits",
+        "https://www.marieclaire.com/fashion/nobody-wants-this-season-3-outfits-costume-designer-negar-ali-kline/",
+        "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
+        "https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits",
+        "https://thegloss.ie/nobody-wants-this-a-shopping-list-of-viral-buys-from-season-two-of-the-rom-com/",
+        "https://www.thezoereport.com/culture/nobody-wants-this-joanne-morgan-style",
+        "https://www.marieclaire.com/fashion/celebrity-style/kristen-bell-guest-in-residence-shirt-nobody-wants-this-season-3/"
+      ]
+    },
+    {
+      "title": "The People We Hate at the Wedding",
+      "slug": "the-people-we-hate-at-the-wedding",
+      "type": "film",
+      "years": "2022",
+      "network": "Amazon Prime Video",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Woman in the House Across the Street from the Girl in the Window",
+      "slug": "the-woman-in-the-house-across-the-street-from-the-girl-in-the-window",
+      "type": "series",
+      "years": "2022",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Queenpins",
+      "slug": "queenpins",
+      "type": "film",
+      "years": "2021",
+      "network": "STXfilms / Paramount+",
+      "costume_designers": ["Julie Carnahan"],
+      "costume_source": "https://www.rottentomatoes.com/m/queenpins/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Veronica Mars",
+      "slug": "veronica-mars",
+      "type": "series",
+      "years": "2004–2007, 2019",
+      "network": "UPN / The CW / Hulu",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Like Father",
+      "slug": "like-father",
+      "type": "film",
+      "years": "2018",
+      "network": "Netflix",
+      "costume_designers": ["Brenda Abbandandolo"],
+      "costume_source": "https://www.rottentomatoes.com/m/like_father_2018/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "A Bad Moms Christmas",
+      "slug": "a-bad-moms-christmas",
+      "type": "film",
+      "years": "2017",
+      "network": "STXfilms",
+      "costume_designers": ["Julia Caston"],
+      "costume_source": "https://www.rottentomatoes.com/m/a_bad_moms_christmas/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "How to Be a Latin Lover",
+      "slug": "how-to-be-a-latin-lover",
+      "type": "film",
+      "years": "2017",
+      "network": "Pantelion Films",
+      "costume_designers": ["Molly Grundman"],
+      "costume_source": "https://www.rottentomatoes.com/m/how_to_be_a_latin_lover/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "CHiPs",
+      "slug": "chips",
+      "type": "film",
+      "years": "2017",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": ["Diane Crooke"],
+      "costume_source": "https://www.rottentomatoes.com/m/chips_2017/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Good Place",
+      "slug": "the-good-place",
+      "type": "series",
+      "years": "2016–2020",
+      "network": "NBC",
+      "costume_designers": ["Kirston Mann"],
+      "costume_source": "https://www.syfy.com/syfywire/look-of-the-week-power-dressing-on-the-good-place",
+      "coverage": "low",
+      "articles": [
+        "https://www.syfy.com/syfywire/look-of-the-week-power-dressing-on-the-good-place"
+      ]
+    },
+    {
+      "title": "Bad Moms",
+      "slug": "bad-moms",
+      "type": "film",
+      "years": "2016",
+      "network": "STXfilms",
+      "costume_designers": ["Julia Caston"],
+      "costume_source": "https://www.rottentomatoes.com/m/bad_moms/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Boss",
+      "slug": "the-boss",
+      "type": "film",
+      "years": "2016",
+      "network": "Universal Pictures",
+      "costume_designers": ["Wendy Chuck"],
+      "costume_source": "https://www.rottentomatoes.com/m/the_boss_2016/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "House of Lies",
+      "slug": "house-of-lies",
+      "type": "series",
+      "years": "2012–2016",
+      "network": "Showtime",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-22",
+      "event": "The Tonight Show Starring Jimmy Fallon (Nobody Wants This season 3 press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": ["https://www.whowhatwear.com/fashion/celebrity-style/kristen-bell-autumn-capsule-wardrobe-2026"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-22",
+      "event": "Empire State Building appearance (Nobody Wants This season 3 launch day)",
+      "place": "New York (Empire State Building)",
+      "kind": "press tour",
+      "articles": ["https://www.whowhatwear.com/fashion/celebrity-style/kristen-bell-autumn-capsule-wardrobe-2026"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-20",
+      "event": "SoHo street style ahead of the Nobody Wants This season 3 premiere",
+      "place": "New York (SoHo)",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/kristen-bell-guest-in-residence-shirt-nobody-wants-this-season-3/",
+        "https://www.whowhatwear.com/fashion/celebrity-style/kristen-bell-autumn-capsule-wardrobe-2026"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-14",
+      "event": "Emmy Awards 2026",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/kristen-bell-dress-emmys-2026-red-carpet-photos/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026",
+      "event": "Nobody Wants This special screening",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": ["https://www.ynetnews.com/culture/article/s1dc3mqrge"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-01",
+      "event": "Actor Awards 2026 (host)",
+      "place": "Los Angeles (Shrine Auditorium)",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/kristen-bell-actors-awards-looks-preview",
+        "https://www.aol.com/kristen-bells-crystal-naked-dress-224701976.html",
+        "https://www.ynetnews.com/culture/article/s1dc3mqrge"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "Golden Globe Awards 2026",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": ["https://www.ynetnews.com/culture/article/s1dc3mqrge"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-04",
+      "event": "Critics Choice Awards 2026",
+      "place": "Santa Monica (Barker Hangar)",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/critics-choice-awards-2026-red-carpet-fashion-dresses-photos",
+        "https://www.ynetnews.com/culture/article/s1dc3mqrge"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-23",
+      "event": "Late-night talk show appearance (Nobody Wants This season 2 press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": ["https://www.womanandhome.com/us/fashion/fashion-news/kristen-bell-demellier-bag-trench-coat/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-22",
+      "event": "Nobody Wants This season 2 press day",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/kristen-bell-sock-boot-trend-nobody-wants-this-press-tour",
+        "https://www.hellomagazine.com/shopping/863324/kristen-bell-vivaia-sock-boots"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-17",
+      "event": "GO Campaign Gala 2025",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "articles": [
+        "https://www.ynetnews.com/culture/article/s1dc3mqrge",
+        "https://www.aol.com/articles/kristen-bells-top-nothing-backless-143421427.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-16",
+      "event": "Nobody Wants This season 2 premiere",
+      "place": "Los Angeles (Egyptian Theatre Hollywood)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.cinemablend.com/streaming-news/kristen-bell-rocked-little-red-dress-nobody-wants-this-season-2-premiere-kids-said-too-sexy",
+        "https://www.aol.com/articles/kristen-bell-red-hot-backless-162736281.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-14",
+      "event": "Emmy Awards 2025",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/kristen-bell-emmys-2025-interview",
+        "https://www.marieclaire.com/fashion/celebrity-style/kristen-bell-giorgio-armani-prive-dress-emmys/",
+        "https://www.aol.com/articles/kristen-bell-armani-emmys-dress-000400092.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025",
+      "event": "Nobody Wants This Emmy For Your Consideration event",
+      "place": "Los Angeles (Hollywood)",
+      "kind": "event",
+      "articles": [
+        "https://www.tportal.hr/lifestyle/clanak/sve-samo-ne-obican-sako-zvijezda-netflixove-serije-u-crnom-od-glave-do-pete-foto-20250603",
+        "https://www.ynetnews.com/culture/article/s1dc3mqrge"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-23",
+      "event": "SAG Awards 2025 (host)",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sag-awards-2025-red-carpet-fashion-dresses-photos",
+        "https://www.thezoereport.com/culture/2025-sag-awards-fashion-looks",
+        "https://www.ynetnews.com/culture/article/s1dc3mqrge"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02-07",
+      "event": "Critics Choice Awards 2025",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/critics-choice-awards-red-carpet-2025",
+        "https://fashionweekdaily.com/looks-we-love-from-the-2025-critics-choice-awards-red-carpet",
+        "https://www.ynetnews.com/culture/article/s1dc3mqrge"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-05",
+      "event": "Golden Globe Awards 2025",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/kristen-bell-golden-globes-2025-dress/",
+        "https://www.ynetnews.com/culture/article/s1dc3mqrge"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-12-10",
+      "event": "Academy Women's Luncheon presented by Chanel",
+      "place": "Los Angeles (Academy Museum of Motion Pictures)",
+      "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/celebrities-academy-womens-luncheon-chanel",
+        "https://www.bustle.com/style/best-dressed-chanel-academy-womens-luncheon"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-23",
+      "event": "Nobody Wants This season 1 press day (Good Morning America and The View)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://au.lifestyle.yahoo.com/kristen-bell-embraces-sheer-trend-155757789.html",
+        "https://www.purewow.com/news/kristen-bell-sheer-outfits",
+        "https://www.aol.com/kristen-bells-stylist-calls-her-200600149.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024",
+      "event": "Nobody Wants This Los Angeles screening",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": ["https://www.ynetnews.com/culture/article/s1dc3mqrge"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-30",
+      "event": "Reefer Madness: The Musical opening night",
+      "place": "Los Angeles (The Whitley)",
+      "kind": "event",
+      "articles": ["https://ca.news.yahoo.com/kristen-bell-slips-navy-silk-164324383.html"],
+      "buyable": "likely"
+    }
+  ]
+}

@@ -2,5 +2,176 @@
   "slug": "kristen-bell",
   "name": "Kristen Bell",
   "bio": "Kristen Bell made her Broadway debut in The Adventures of Tom Sawyer (2001) and had her breakout playing the title role in Veronica Mars (2004–2007), which she reprised in the 2014 film and the 2019 Hulu revival. She voiced Princess Anna in Disney's Frozen (2013) and Frozen 2 (2019) and starred in comedies including Forgetting Sarah Marshall and Bad Moms. Her leading roles in NBC's The Good Place (2016–2020) and Netflix's Nobody Wants This (2024–) earned her Golden Globe nominations, and Nobody Wants This also brought her Primetime Emmy nominations.",
-  "bio_source": "https://en.wikipedia.org/wiki/Kristen_Bell"
+  "bio_source": "https://en.wikipedia.org/wiki/Kristen_Bell",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Violent Night 2",
+      "year": "2026",
+      "type": "film",
+      "role": "Mrs. Claus",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Nobody Wants This",
+      "year": "2024–",
+      "type": "series",
+      "role": "Joanne Williams",
+      "network": "Netflix"
+    },
+    {
+      "title": "The People We Hate at the Wedding",
+      "year": "2022",
+      "type": "film",
+      "role": "Alice Stevenson",
+      "network": "Amazon Prime Video"
+    },
+    {
+      "title": "The Woman in the House Across the Street from the Girl in the Window",
+      "year": "2022",
+      "type": "series",
+      "role": "Anna Whitaker",
+      "network": "Netflix"
+    },
+    {
+      "title": "Queenpins",
+      "year": "2021",
+      "type": "film",
+      "role": "Connie Kaminski",
+      "network": "STXfilms / Paramount+"
+    },
+    {
+      "title": "Like Father",
+      "year": "2018",
+      "type": "film",
+      "role": "Rachel Hamilton",
+      "network": "Netflix"
+    },
+    {
+      "title": "A Bad Moms Christmas",
+      "year": "2017",
+      "type": "film",
+      "role": "Kiki Moore",
+      "network": "STXfilms"
+    },
+    {
+      "title": "How to Be a Latin Lover",
+      "year": "2017",
+      "type": "film",
+      "role": "Cindy",
+      "network": "Pantelion Films"
+    },
+    {
+      "title": "CHiPs",
+      "year": "2017",
+      "type": "film",
+      "role": "Karen Baker",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "The Good Place",
+      "year": "2016–2020",
+      "type": "series",
+      "role": "Eleanor Shellstrop",
+      "network": "NBC"
+    },
+    {
+      "title": "Bad Moms",
+      "year": "2016",
+      "type": "film",
+      "role": "Kiki Moore",
+      "network": "STXfilms"
+    },
+    {
+      "title": "The Boss",
+      "year": "2016",
+      "type": "film",
+      "role": "Claire Rawlings",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Veronica Mars",
+      "year": "2014",
+      "type": "film",
+      "role": "Veronica Mars",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "House of Lies",
+      "year": "2012–2016",
+      "type": "series",
+      "role": "Jeannie van der Hooven",
+      "network": "Showtime"
+    },
+    {
+      "title": "Hit and Run",
+      "year": "2012",
+      "type": "film",
+      "role": "Annie Bean",
+      "network": "Open Road Films"
+    },
+    {
+      "title": "Big Miracle",
+      "year": "2012",
+      "type": "film",
+      "role": "Jill Jerard",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Burlesque",
+      "year": "2010",
+      "type": "film",
+      "role": "Nicole Finnegan",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "You Again",
+      "year": "2010",
+      "type": "film",
+      "role": "Marni Olivia Olsen",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "When in Rome",
+      "year": "2010",
+      "type": "film",
+      "role": "Beth Martin",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Couples Retreat",
+      "year": "2009",
+      "type": "film",
+      "role": "Cynthia Smith",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Forgetting Sarah Marshall",
+      "year": "2008",
+      "type": "film",
+      "role": "Sarah Marshall",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Heroes",
+      "year": "2007–2008",
+      "type": "series",
+      "role": "Elle Bishop",
+      "network": "NBC"
+    },
+    {
+      "title": "Veronica Mars",
+      "year": "2004–2007, 2019",
+      "type": "series",
+      "role": "Veronica Mars",
+      "network": "UPN / The CW / Hulu"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/List_of_Kristen_Bell_performances",
+  "stylists": [
+    {
+      "name": "Nicole Chavez",
+      "source": "https://www.marieclaire.com/fashion/celebrity-style/kristen-bell-dress-emmys-2026-red-carpet-photos/"
+    }
+  ]
 }
