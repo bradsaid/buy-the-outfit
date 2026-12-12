@@ -497,6 +497,34 @@
       "h": 600,
       "source": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-charlie-top-handle-crossbody-angle.TB_182935_001_SLANG.pdp-1200x1200.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.givenchy.com/us/en-US/sliced-long-dress-in-crepe-cady/BW22SZ164K-105.html": {
+      "image": "products/givenchy-sliced-long-dress-in-crepe-cady-336b45.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://assets.givenchy.com/asset/e74a2d48-5fad-421e-a1da-4f849bd294a8/High-Resolution-JPG/BW22SZ164K105-02-02.jpg?imwidth=1500",
+      "fetched": "2026-12-12"
+    },
+    "https://www.givenchy.com/us/en-US/boudoir-heeled-mules-in-nappa-leather-with-bow/BE30B7E2H6-105.html": {
+      "image": "products/givenchy-boudoir-heeled-mules-in-nappa-leather-with-bow-bf5edb.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://assets.givenchy.com/asset/dd125d17-6ba0-435b-98f0-988d44f7aec3/High-Resolution-JPG/BE30B7E2H6105-03-02.jpg?imwidth=1500",
+      "fetched": "2026-12-12"
+    },
+    "https://www.prada.com/us/en/p/chocolate-brushed-leather-loafers/1D246M_ULS_F0002_F_G050": {
+      "image": "products/prada-chocolate-brushed-leather-loafers-517091.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://www.prada.com/content/dam/pradabkg_products/1/1D2/1D246M/ULSF0002/1D246M_ULS_F0002_F_G050_SLR.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.prada.com/us/en/p/metallic-leather-high-heeled-sandals/1X923M_3AU1_F0118_F_DD100": {
+      "image": "products/prada-metallic-leather-high-heeled-sandals-675efa.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://www.prada.com/content/dam/pradabkg_products/1/1X9/1X923M/3AU1F0118/1X923M_3AU1_F0118_F_DD100_SLR.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {

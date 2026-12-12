@@ -1,0 +1,138 @@
+{
+  "celeb": "sadie-sink",
+  "appearances": [
+    {
+      "date": "2026-07-29",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "White Givenchy Sliced long dress in crepe cady with Givenchy Boudoir bow mules",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Givenchy",
+          "name": "Sliced long dress in crepe cady",
+          "color": "Ivory",
+          "price": "$2,450 (Dec 2026)",
+          "product_url": "https://www.givenchy.com/us/en-US/sliced-long-dress-in-crepe-cady/BW22SZ164K-105.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sadie-sink-givenchy-boudoir-bow-sandals-fallon-1239087804/",
+          "source_note": "Footwear News (WWD), identified, Jul 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Givenchy",
+          "name": "Boudoir heeled mules in nappa leather with bow",
+          "color": "Ivory",
+          "price": "$1,390 (Dec 2026)",
+          "product_url": "https://www.givenchy.com/us/en-US/boudoir-heeled-mules-in-nappa-leather-with-bow/BE30B7E2H6-105.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sadie-sink-givenchy-boudoir-bow-sandals-fallon-1239087804/",
+          "source_note": "Footwear News (WWD), identified, Jul 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-04",
+      "event": "Romeo & Juliet, leaving the Harold Pinter Theatre",
+      "place": "London",
+      "kind": "street style",
+      "summary": "Brown Prada shirt jacket over a white tank with light-wash bootcut jeans, black Prada loafers and a burgundy Paloma Wool bag",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Prada",
+          "name": "Gabardine Shirt Jacket",
+          "color": "Brown",
+          "price": "$3,450 (Apr 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/light-wash-bootcut-jeans-trend-sadie-sink",
+          "source_note": "Who What Wear, identified, Apr 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Chocolate Brushed Leather Loafers",
+          "color": "Black",
+          "price": "$1,270 (Dec 2026)",
+          "product_url": "https://www.prada.com/us/en/p/chocolate-brushed-leather-loafers/1D246M_ULS_F0002_F_G050",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/light-wash-bootcut-jeans-trend-sadie-sink",
+          "source_note": "Who What Wear, identified, Apr 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "Paloma Wool",
+          "name": "Soft Caye Bag",
+          "color": "Burgundy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/light-wash-bootcut-jeans-trend-sadie-sink",
+          "source_note": "Who What Wear, identified, Apr 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-22",
+      "event": "BAFTA Film Awards 2026",
+      "place": "London",
+      "kind": "award show",
+      "summary": "Custom green strapless satin Prada dress with silver Prada sandals and Bvlgari diamonds",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Prada",
+          "name": "Strapless satin dress",
+          "color": "Green",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sadie-sink-prada-pointed-toe-shoes-2026-baftas-1238621275/",
+          "source_note": "Footwear News (WWD), Feb 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Metallic Leather High-heeled Sandals",
+          "color": "Silver",
+          "price": "$1,390 (Dec 2026)",
+          "product_url": "https://www.prada.com/us/en/p/metallic-leather-high-heeled-sandals/1X923M_3AU1_F0118_F_DD100",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sadie-sink-prada-pointed-toe-shoes-2026-baftas-1238621275/",
+          "source_note": "Footwear News (WWD), identified, Feb 2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-07",
+      "event": "Live with Kelly and Mark",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Dark gray sleeveless silk shift dress with red Prada patent leather slingback pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Patent Leather Slingback Pumps",
+          "color": "Red",
+          "price": "$1,200 (Jan 2026)",
+          "product_url": "https://www.prada.com/ca/en/p/patent-leather-slingback-pumps/1I901M_XUW_F0GCM_F_DD75",
+          "alt_urls": [],
+          "color_sold_out": true,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sadie-sink-prada-slingbacks-red-live-with-kelly-and-mark-1238440500/",
+          "source_note": "Footwear News (WWD), identified, Jan 2026"
+        }
+      ]
+    }
+  ]
+}
