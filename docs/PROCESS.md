@@ -17,7 +17,7 @@ We build one person at a time, all the way through, in roster order. Each step h
 | 5. Sources | | `reports/source-check.json` | `node scripts/verify-sources.js` |
 | 6. Build and review | | `dist/`, `reports/data-review.html` | Look at the person's page, render share cards, commit |
 
-Steps 2 and 3 run at the same time; both need step 1's map.
+Run one researcher at a time. Web searches are capped per round and shared by every researcher running at once, so two researchers in parallel each get half. Opening a page whose address is already known doesn't use up searches, which is why step 1's map of article links matters so much: the later steps open those pages directly.
 
 Steps 2 and 3 also carry **repairs**: the person's pieces already on the site that have no store page we could check (and so no photo). The researcher looks for the same piece at other stores, and the import adds those stores to the item.
 
@@ -53,3 +53,4 @@ We never get around a site's bot protection. Photos are the brand's or store's o
 What each person taught us about the process. Add a line after each one, and change the briefs when something keeps going wrong.
 
 - Sydney Sweeney, step 1: clean, but the on-screen map cited two fan blogs for Anyone but You. Removed them by hand; the profile brief now bans fan blogs and uncited listicles in the map.
+- Sydney Sweeney, step 2 (on screen): 5 looks, 10 pieces, all Euphoria. Ran out of web searches partway, because it ran alongside step 3 and Zendaya's step 1. Everything for her other titles traced back to fan sites, so it was rightly left out. Changes: one researcher at a time; step 1 collects more article links (up to 8 per title).

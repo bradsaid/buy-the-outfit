@@ -1,0 +1,191 @@
+{
+  "titles": [
+    {
+      "slug": "euphoria",
+      "title": "Euphoria",
+      "type": "series",
+      "years": "2019–2026",
+      "network": "HBO",
+      "costume_designers": ["Heidi Bivens (seasons 1–2)", "Natasha Newman-Thomas (season 3)"],
+      "costume_source": "https://www.thefader.com/2026/04/17/rosalia-neck-brace-euphoria-season-3-costumes-designer"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "sydney-sweeney",
+      "title": "euphoria",
+      "character": "Cassie Howard",
+      "season": 2,
+      "episode": 3,
+      "episode_title": "Ruminations: Big and Little Bullys",
+      "scene": "Poolside with Maddy",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": "437",
+          "name": "The Kenzie Top",
+          "color": "Rose",
+          "price": null,
+          "product_url": "https://shop437.com/products/the-kenzie-top-rose",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/sydney-sweeney-bikini-one-piece-swimsuits/amp",
+          "source_note": "The Zoe Report (Valerie Stepanova), Feb 9, 2022, identified the pastel pink tie-front top from the season 2, episode 3 poolside scene; Uproxx (Dane Rivera), Jan 24, 2022, also names the Kenzie Top by 437 for Cassie's pool scene in episode 3."
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "title": "euphoria",
+      "character": "Cassie Howard",
+      "season": 2,
+      "episode": 3,
+      "episode_title": "Ruminations: Big and Little Bullys",
+      "scene": "Cassie's country-inspired outfit for a school day (the school bathroom scene)",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Whistles",
+          "name": "Dahlia Lace Up Boot",
+          "color": "Stone",
+          "price": "£199 (Apr 2026)",
+          "product_url": "https://www.whistles.com/product/dahlia-lace-up-boot-30202.html",
+          "alt_urls": ["https://www.whistles.com/us/product/154208.html"],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/best-euphoria-outfits",
+          "source_note": "Who What Wear (Imani-Nia Francis-Tsolaki), Apr 13, 2026: 'Shop Cassie's exact boots' for the pastel-blue cropped shirt and floral minidress look. Nylon (India Roby), Jan 24, 2022, places 'Cassie's Oklahoma outfit' in episode 3."
+        },
+        {
+          "category": "top",
+          "brand": "For Love & Lemons",
+          "name": "Luella Bustier",
+          "color": "Periwinkle",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://graziamagazine.com/us/articles/cassies-obsessive-nature-takes-her-down-the-country-road-in-euphoria/",
+          "source_note": "Grazia USA (Hannah Militano), Jan 2022: the custom Seth Pratt look worn 'with For Love and Lemons Luella bustier peaking through' in the school bathroom scene."
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "title": "euphoria",
+      "character": "Cassie Howard",
+      "season": 2,
+      "episode": 7,
+      "episode_title": "The Theater and Its Double",
+      "scene": "Watching Lexi's play",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Danielle Guizio",
+          "name": "Scoop Neck Knit Top",
+          "color": "Baby blue with lime trim",
+          "price": null,
+          "product_url": "https://danielleguiziony.com/products/scoop-neck-knit-top",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-7-where-to-buy/",
+          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022: 'To her sister's big play Cassie wore a full outfit by Danielle Guizio', a baby blue and lime-trimmed knit scoop-neck top and matching mini skirt."
+        },
+        {
+          "category": "skirt",
+          "brand": "Danielle Guizio",
+          "name": "Knit Dual-Color Miniskirt",
+          "color": "Baby blue with lime trim",
+          "price": null,
+          "product_url": "https://danielleguiziony.com/products/knit-dual-color-miniskirt",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-7-where-to-buy/",
+          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022, episode 7 style watch; Uproxx's Feb 28, 2022 finale piece repeats the Knit Dual-Color top and skirt."
+        },
+        {
+          "category": "bag",
+          "brand": "Balenciaga",
+          "name": "Hourglass XS bag",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.russh.com/euphoria-season-2-outfits/",
+          "source_note": "RUSSH (Jasmine Pirovic), Feb 15, 2022: in episode 7 'Cassie is wearing Nodaleto pumps and a Balenciaga Hourglass in XS.'"
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "title": "euphoria",
+      "character": "Cassie Howard",
+      "season": 3,
+      "episode": 1,
+      "episode_title": "Ándale",
+      "scene": "The dog-costume scene with Nate",
+      "items": [
+        {
+          "category": "top",
+          "brand": "SYRN",
+          "name": "Date Night Satin Corset",
+          "color": "Bitter Sweet",
+          "price": "$269 (Apr 2026)",
+          "product_url": "https://syrn.com/products/date-night-corset-satin-bts",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.complex.com/style/a/tracewilliamcowen/sydney-sweeney-syrn-lingerie-euphoria",
+          "source_note": "Complex (Trace William Cowen), Apr 13, 2026: Cassie 'is seen wearing the brand's Date Night Satin Corset' in the season 3 premiere; shade Bitter Sweet per Page Six Style, Apr 13, 2026. SYRN is Sweeney's own lingerie brand."
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "title": "euphoria",
+      "character": "Cassie Howard",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Lounging in a bikini and vintage sunglasses, in season 3",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": "Frankies Bikinis",
+          "name": "Cola Bikini Top",
+          "color": "Rosewater Print",
+          "price": null,
+          "product_url": "https://www.revolveclothing.com.au/frankies-bikinis-cola-bikini-top-in-rosewater-print/dp/FRBI-WX1282/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
+          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: 'This time, it's a Frankie's Bikinis set, and vintage Dior sunglasses', listed as the Cola Bikini Top and Ghaia Bikini Bottom in Rosewater Print."
+        },
+        {
+          "category": "swimwear",
+          "brand": "Frankies Bikinis",
+          "name": "Ghaia Bikini Bottom",
+          "color": "Rosewater Print",
+          "price": null,
+          "product_url": "https://www.revolveclothing.com.au/frankies-bikinis-ghaia-bikini-bottom-in-rosewater-print/dp/FRBI-WX1283/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
+          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026, Cassie section."
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Dior",
+          "name": "Butterfly sunglasses",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
+          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: 'vintage Dior sunglasses', listed as Dior Butterfly Sunglasses (linked to a vintage resale listing)."
+        }
+      ]
+    }
+  ],
+  "repairs": []
+}
