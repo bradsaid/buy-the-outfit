@@ -293,6 +293,20 @@
       "date": "2026-10-09",
       "restrictions": "personality",
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:Jenna_Ortega_at_the_Premiere_of_%22The_Gallerist%22.jpg": {
+      "image": "people/jenna-ortega-at-the-premiere-of-the-gallerist-d6da14.jpg",
+      "w": 720,
+      "h": 480,
+      "title": "File:Jenna Ortega at the Premiere of \"The Gallerist\".jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega_at_the_Premiere_of_%22The_Gallerist%22.jpg",
+      "artist": "Colleen Sturtevant",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Jenna Ortega at the 2026 Sundance Film Festival",
+      "date": "2026-01-24",
+      "restrictions": "personality",
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -660,6 +674,20 @@
       "account": "reesewitherspoon",
       "caption": "Wrapping up the book tour with @harlancoben and feeling so grateful for this partnership. 🥹Can’t believe how much I learned from my co-author .. Thank you for the long days of brainstorming , longest text chain ever, and endless flow of ideas. I feel so lucky (and a little 🥲 ) about being in my author era! 💙 Thank you all so much for buying / listening/ reading our thriller GoneBeforeGoodbye ! ",
       "review": "reports/instagram/DQbtEx_jdjY.jpg"
+    },
+    "https://www.instagram.com/p/CkYhLi7MkOM/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "netflix",
+      "caption": "Happy Halloween from Wednesday Addams",
+      "review": "reports/instagram/CkYhLi7MkOM.jpg"
+    },
+    "https://www.instagram.com/p/DOnnzHjiMTE/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "givenchy",
+      "caption": "Jenna Ortega wears a broken chandelier jewellery top worn with black crepe cady skirt to the 77th Emmy Awards. Givenchy by Sarah Burton",
+      "review": "reports/instagram/DOnnzHjiMTE.jpg"
     }
   },
   "failed": {}
