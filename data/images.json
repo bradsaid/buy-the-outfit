@@ -553,6 +553,41 @@
       "h": 600,
       "source": "https://s7.toryburch.com/is/image/ToryBurch/style/pierced-pump-angle.TB_166571_006_SLANG.pdp-1200x1200.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.ssense.com/en-us/women/product/sandy-liang/white-ballet-pump-40-heels/19368041": {
+      "image": "products/sandy-liang-ballet-pump-40-4cd061.jpg",
+      "w": 600,
+      "h": 262,
+      "source": "https://img.ssensemedia.com/images/262677F122001_1/sandy-liang-white-ballet-pump-40-heels.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/miu-miu/accessories/glasses/rectangular-frame-tortoiseshell-acetate-optical-glasses/46376663162855579": {
+      "image": "products/miu-miu-miu-regard-glasses-126981.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.net-a-porter.com/variants/images/46376663162855579/in/w2000_q60.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.swarovski.com/en-US/p-M5709256/Matrix-hoop-earrings-Crystal-pearl-Round-cut-White-Rhodium-plated?variantID=5709256": {
+      "image": "products/swarovski-matrix-hoop-earrings-crystal-pearl-fed924.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://asset.swarovski.com/images/$size_1450/t_swa103/b_rgb:ffffff,c_scale,dpr_2.0,f_auto,w_675/5709256_png/matrix-hoop-earrings--crystal-pearl--round-cut--white--rhodium-plated-swarovski-5709256.png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.valentino.com/en-us/product-bowow-pump-in-kidskin-45mm-WS0LB5DDT_098": {
+      "image": "products/valentino-garavani-bowow-pump-in-kidskin-45mm-f2f7ad.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/ed08b0a8-fac4-4d5a-8f08-32eae8e72d1e/ihqstx/std/500x0/Bowow-Pump-In-Kidskin-45Mm?quality=80&size=35&format=auto",
+      "fetched": "2026-12-12"
+    },
+    "https://us.jimmychoo.com/en/women/shoes/romy-85/black-suede-pointed-pumps-ROMY85SUE010003.html": {
+      "image": "products/jimmy-choo-romy-85-suede-pumps-bcde2c.jpg",
+      "w": 460,
+      "h": 460,
+      "source": "https://media.jimmychoo.com/image/upload/q_auto:best,f_auto,dpr_2.0,w_230,h_230,c_fit/USPROD_PRODUCT/images/original/ROMY85SUE_010003_SIDE_vg350.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1154,6 +1189,24 @@
       "reason": "page HTTP 429",
       "label": "Proenza Schouler Fontana Jean in Black Rigid Denim",
       "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.sandyliang.info/products/ballet-pump-40-in-optic-white": {
+      "reason": "page HTTP 429",
+      "label": "Sandy Liang Ballet Pump 40",
+      "file": "data/appearances/ariana-grande.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.neimanmarcus.com/p/the-row-parker-prod291260528": {
+      "reason": "page HTTP 403",
+      "label": "The Row Parker Bag",
+      "file": "data/appearances/ariana-grande.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.therow.com/products/parker-black-ans-1": {
+      "reason": "page HTTP 429",
+      "label": "The Row Parker Bag",
+      "file": "data/appearances/ariana-grande.json",
       "tried": "2026-12-12"
     }
   }
