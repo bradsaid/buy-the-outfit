@@ -23,7 +23,7 @@ For each piece:
 
 Write JSON to {{OUT}}/photos.json in exactly this shape:
 {
-  "repairs": [{"brand": "Brand as listed above", "name": "Name as listed above", "alt_urls": ["https://..."], "note": "Revolve lists it in the same color, Dec 2026"}]
+  "repairs": [{"brand": "Brand as listed above", "name": "Name as listed above", "color": "Color as listed above", "alt_urls": ["https://..."], "note": "Revolve lists it in the same color, Dec 2026"}]
 }
 Also write {{OUT}}/photos_notes.md: for each piece you couldn't place, one line on where you looked.
 

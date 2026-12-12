@@ -4,8 +4,9 @@
 //   titles:      [{ slug, title, type, years, network, costume_designers, costume_source }]
 //   looks:       [{ celeb, title, character, season, episode, episode_title, scene, items }]
 //   appearances: [{ celeb, date, event, place, kind, summary, items }]
-//   repairs:     [{ brand, name, alt_urls }]  more stores for pieces already on file (matched by
-//                person, brand and name); the photo script then tries them
+//   repairs:     [{ brand, name, color, alt_urls }]  more stores for pieces already on file (matched
+//                by person, brand and name, and by color when one is given); the photo script then
+//                tries them
 //   posts:       [{ key, instagram, photo }]  a post or free photo of an outfit already on file;
 //                key is "A|date|event" or "L|title|season|episode|character|scene", as
 //                scripts/brief.js writes it. Never replaces a post or photo already set.
@@ -87,8 +88,12 @@ for (const file of process.argv.slice(2)) {
     const urls = (rep.alt_urls || []).filter((u) => /^https?:\/\//.test(u));
     if (!who || !urls.length) { counts.skipped++; continue; }
     let hit = 0;
+    const colors = new Set();
+    const byColor = rep.color && !/not given/i.test(rep.color);
     const fix = (it) => {
       if (norm(it.brand) !== norm(rep.brand) || norm(it.name) !== norm(rep.name)) return false;
+      if (byColor && norm(it.color || '') !== norm(rep.color)) return false;
+      colors.add(it.color || '');
       const all = [it.product_url, ...(it.alt_urls || []), ...urls].filter(Boolean);
       const uniq = [...new Set(all)];
       it.product_url = uniq[0];
@@ -110,6 +115,7 @@ for (const file of process.argv.slice(2)) {
       for (const a of cur.appearances || []) for (const it of a.items || []) if (fix(it)) { changed = true; hit++; }
       if (changed) write(ap, cur);
     }
+    if (colors.size > 1) console.warn(`Repair matched ${hit} pieces in different colors (give "color" to pick one): ${rep.brand} | ${rep.name}`);
     if (hit) counts.repaired++; else { console.warn(`Repair matched nothing: ${rep.brand} | ${rep.name}`); counts.skipped++; }
   }
 
