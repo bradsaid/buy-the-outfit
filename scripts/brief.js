@@ -7,6 +7,7 @@
 //   node scripts/brief.js off-screen <slug> [--since 2024-01]
 //   node scripts/brief.js photos <slug>        # other stores for pieces with no product photo
 //   node scripts/brief.js posts <slug>         # an Instagram post or free photo of each outfit
+//   node scripts/brief.js grok-off-screen <slug> [--since 2024-01]   # a prompt to paste into Grok
 //
 // The person's name and department come from data/roster.json (or data/celebs/<slug>.json).
 // on-screen and off-screen read the step 1 output, research/people/<slug>/profile.json.
@@ -16,7 +17,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const [kind, slug, ...rest] = process.argv.slice(2);
-const KINDS = ['profile', 'on-screen', 'off-screen', 'photos', 'posts'];
+const KINDS = ['profile', 'on-screen', 'off-screen', 'photos', 'posts', 'grok-off-screen'];
 if (!KINDS.includes(kind) || !slug) { console.error(`Usage: node scripts/brief.js <${KINDS.join('|')}> <slug> [--since YYYY-MM]`); process.exit(1); }
 const opt = (name, def) => { const i = rest.indexOf(`--${name}`); return i >= 0 ? rest[i + 1] : def; };
 
@@ -132,7 +133,7 @@ const fill = {
   RULES: () => fs.readFileSync(path.join(ROOT, 'docs/briefs/_rules.md'), 'utf8').trim(),
   TITLES: titles, APPEARANCES: apps, STYLISTS: stylists,
   SITE_TITLES: () => fs.readdirSync(path.join(ROOT, 'data/titles')).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, '')).join(', '),
-  EXISTING: () => (kind === 'off-screen' ? existingApps() : existingScreen()),
+  EXISTING: () => (/off-screen/.test(kind) ? existingApps() : existingScreen()),
   REPAIRS: () => repairs(kind === 'off-screen' ? 'off' : 'screen'),
   REPAIRS_ALL: () => [repairs('screen'), repairs('off')].filter((x) => x !== '- None.').join('\n') || '- None.',
   GOOD_STORES: () => storeList(true), BAD_STORES: () => storeList(false),
