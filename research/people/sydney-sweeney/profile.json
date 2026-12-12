@@ -1,0 +1,555 @@
+{
+  "celebs": [
+    {
+      "slug": "sydney-sweeney",
+      "name": "Sydney Sweeney",
+      "department": "women",
+      "bio": "Sydney Sweeney drew notice in 2018 with roles in Everything Sucks!, The Handmaid's Tale and Sharp Objects, then broke out as Cassie Howard in HBO's Euphoria (2019–2026). In 2022 she earned two Primetime Emmy nominations, for Euphoria and for playing Olivia Mossbacher in The White Lotus, and she went on to lead the HBO film Reality and the romantic comedy Anyone but You (both 2023). Her recent leading roles include the horror film Immaculate (2024), the boxing drama Christy and the thriller The Housemaid (both 2025).",
+      "bio_source": "https://en.wikipedia.org/wiki/Sydney_Sweeney",
+      "credits": [
+        {
+          "title": "Euphoria",
+          "year": "2019–2026",
+          "type": "series",
+          "role": "Cassie Howard",
+          "network": "HBO"
+        },
+        {
+          "title": "The Housemaid",
+          "year": "2025",
+          "type": "film",
+          "role": "Millie Calloway",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Christy",
+          "year": "2025",
+          "type": "film",
+          "role": "Christy Martin",
+          "network": "Black Bear"
+        },
+        {
+          "title": "Echo Valley",
+          "year": "2025",
+          "type": "film",
+          "role": "Claire Garrett",
+          "network": "Apple TV+"
+        },
+        {
+          "title": "Eden",
+          "year": "2024",
+          "type": "film",
+          "role": "Margret Wittmer",
+          "network": "Vertical"
+        },
+        {
+          "title": "Immaculate",
+          "year": "2024",
+          "type": "film",
+          "role": "Sister Cecilia",
+          "network": "Neon"
+        },
+        {
+          "title": "Madame Web",
+          "year": "2024",
+          "type": "film",
+          "role": "Julia Cornwall",
+          "network": "Sony Pictures"
+        },
+        {
+          "title": "Anyone but You",
+          "year": "2023",
+          "type": "film",
+          "role": "Bea Messina",
+          "network": "Sony Pictures"
+        },
+        {
+          "title": "Reality",
+          "year": "2023",
+          "type": "film",
+          "role": "Reality Winner",
+          "network": "HBO"
+        },
+        {
+          "title": "Americana",
+          "year": "2023",
+          "type": "film",
+          "role": "Penny Jo Poplin",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Night Teeth",
+          "year": "2021",
+          "type": "film",
+          "role": "Eva",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Voyeurs",
+          "year": "2021",
+          "type": "film",
+          "role": "Pippa Monroe",
+          "network": "Amazon Studios"
+        },
+        {
+          "title": "The White Lotus",
+          "year": "2021",
+          "type": "series",
+          "role": "Olivia Mossbacher",
+          "network": "HBO"
+        },
+        {
+          "title": "Nocturne",
+          "year": "2020",
+          "type": "film",
+          "role": "Juliet Lowe",
+          "network": "Amazon Studios"
+        },
+        {
+          "title": "Once Upon a Time in Hollywood",
+          "year": "2019",
+          "type": "film",
+          "role": "Dianne \"Snake\" Lake",
+          "network": "Sony Pictures"
+        },
+        {
+          "title": "Clementine",
+          "year": "2019",
+          "type": "film",
+          "role": "Lana",
+          "network": "Oscilloscope Laboratories"
+        },
+        {
+          "title": "Big Time Adolescence",
+          "year": "2019",
+          "type": "film",
+          "role": "Holly",
+          "network": "Hulu"
+        },
+        {
+          "title": "Sharp Objects",
+          "year": "2018",
+          "type": "series",
+          "role": "Alice",
+          "network": "HBO"
+        },
+        {
+          "title": "The Handmaid's Tale",
+          "year": "2018",
+          "type": "series",
+          "role": "Eden Spencer",
+          "network": "Hulu"
+        },
+        {
+          "title": "Everything Sucks!",
+          "year": "2018",
+          "type": "series",
+          "role": "Emaline Addario",
+          "network": "Netflix"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Sydney_Sweeney",
+      "stylists": [
+        {
+          "name": "Molly Dickson",
+          "source": "https://www.bustle.com/style/sydney-sweeney-2026-golden-globes-pre-party-minidresses"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Euphoria",
+      "slug": "euphoria",
+      "type": "series",
+      "years": "2019–2026",
+      "network": "HBO",
+      "costume_designers": [
+        "Heidi Bivens (seasons 1–2)",
+        "Natasha Newman-Thomas (season 3)"
+      ],
+      "costume_source": "https://www.thefader.com/2026/04/17/rosalia-neck-brace-euphoria-season-3-costumes-designer",
+      "coverage": "high",
+      "articles": [
+        "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
+        "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+        "https://www.bustle.com/style/euphoria-cassie-wedding-dress-maddy-gown-details",
+        "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/"
+      ]
+    },
+    {
+      "title": "Anyone but You",
+      "slug": "anyone-but-you",
+      "type": "film",
+      "years": "2023",
+      "network": "Sony Pictures",
+      "costume_designers": [
+        "Amelia Gebler"
+      ],
+      "costume_source": "https://www.yahoo.com/lifestyle/sydney-sweeney-anyone-blue-dress-151231250.html",
+      "coverage": "medium",
+      "articles": [
+        "https://www.yahoo.com/lifestyle/sydney-sweeney-anyone-blue-dress-151231250.html"
+      ]
+    },
+    {
+      "title": "The White Lotus",
+      "slug": "the-white-lotus",
+      "type": "series",
+      "years": "2021–",
+      "network": "HBO",
+      "costume_designers": [
+        "Alex Bovaird"
+      ],
+      "costume_source": "https://www.glossy.co/fashion/the-white-lotus-costume-designer-alex-bovaird-on-gen-z-style-vintage-and-traffic-jackets-being-cool/",
+      "coverage": "low",
+      "articles": [
+        "https://www.glossy.co/fashion/the-white-lotus-costume-designer-alex-bovaird-on-gen-z-style-vintage-and-traffic-jackets-being-cool/",
+        "https://www.thezoereport.com/culture/sydney-sweeney-bikini-one-piece-swimsuits/amp",
+        "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html"
+      ]
+    },
+    {
+      "title": "The Housemaid",
+      "slug": "the-housemaid",
+      "type": "film",
+      "years": "2025",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Renee Ehrlich Kalfus"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_housemaid_2025/cast-and-crew",
+      "coverage": "low",
+      "articles": [
+        "https://nz.homebodii.com/blogs/journal/sydney-sweeney-wore-homebodii-in-the-housemaid-the-sian-robe-from-that-bathroom-scene"
+      ]
+    },
+    {
+      "title": "Americana",
+      "slug": "americana",
+      "type": "film",
+      "years": "2023",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Jillian Bundrick"
+      ],
+      "costume_source": "https://www.awardsdaily.com/2023/05/23/americana-jillian-bundrick/",
+      "coverage": "low",
+      "articles": [
+        "https://www.awardsdaily.com/2023/05/23/americana-jillian-bundrick/"
+      ]
+    },
+    {
+      "title": "Echo Valley",
+      "slug": "echo-valley",
+      "type": "film",
+      "years": "2025",
+      "network": "Apple TV+",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Reality",
+      "slug": "reality",
+      "type": "film",
+      "years": "2023",
+      "network": "HBO",
+      "costume_designers": [
+        "Enver Chakartash"
+      ],
+      "costume_source": "https://www.rte.ie/entertainment/2023/0605/1387492-true-story-reality-felt-like-this-pre-made-thriller",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Night Teeth",
+      "slug": "night-teeth",
+      "type": "film",
+      "years": "2021",
+      "network": "Netflix",
+      "costume_designers": [
+        "Donna Maloney"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/night_teeth/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Voyeurs",
+      "slug": "the-voyeurs",
+      "type": "film",
+      "years": "2021",
+      "network": "Amazon Studios",
+      "costume_designers": [
+        "Romy Itzigsohn"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_voyeurs_2021/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Nocturne",
+      "slug": "nocturne",
+      "type": "film",
+      "years": "2020",
+      "network": "Amazon Studios",
+      "costume_designers": [
+        "Christopher Oroza"
+      ],
+      "costume_source": "https://watch.afi.com/movie/nocturne-4",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Clementine",
+      "slug": "clementine",
+      "type": "film",
+      "years": "2019",
+      "network": "Oscilloscope Laboratories",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Big Time Adolescence",
+      "slug": "big-time-adolescence",
+      "type": "film",
+      "years": "2019",
+      "network": "Hulu",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Sharp Objects",
+      "slug": "sharp-objects",
+      "type": "series",
+      "years": "2018",
+      "network": "HBO",
+      "costume_designers": [
+        "Alix Friedberg"
+      ],
+      "costume_source": "https://www.bustle.com/p/the-sharp-objects-costume-designer-on-hiding-camilles-scars-how-to-spot-the-perfect-caftan-10198561",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-09-03",
+      "event": "Armani Beauty dinner, 83rd Venice International Film Festival",
+      "place": "Venice",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/venice-film-festival-2026-red-carpet-best-looks-dresses-photos",
+        "https://www.thenationalnews.com/lifestyle/fashion-beauty/2026/09/08/kaouther-ben-hania-amal-clooney-and-sydney-sweeney-wear-arab-designers-at-venice-film-festival/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-07",
+      "event": "Euphoria season 3 Los Angeles premiere",
+      "place": "Los Angeles (TCL Chinese Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://lifestyle.si.com/fashion-beauty/sydney-sweeney-euphoria-red-carpet-premiere-los-angeles",
+        "https://www.aol.com/articles/sydney-sweeney-pierre-cardin-micro-043902833.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-08",
+      "event": "Santa Barbara International Film Festival Virtuosos Award",
+      "place": "Santa Barbara (Arlington Theatre)",
+      "kind": "award show",
+      "articles": [
+        "https://www.bustle.com/style/sydney-sweeney-marilyn-monroe-dress-2026-sbiff",
+        "https://www.marieclaire.com/fashion/celebrity-style/sydney-sweeney-vintage-marilyn-monroe-ceil-chapman-dress/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-09",
+      "event": "Variety and Golden Globes Pre-Golden Globes Party",
+      "place": "Beverly Hills (The Beverly Hills Hotel)",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/sydney-sweeney-2026-golden-globes-pre-party-minidresses"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-15",
+      "event": "The Housemaid Los Angeles premiere",
+      "place": "Los Angeles (TCL Chinese Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/873178/sydney-sweeney-is-marilyn-monroes-double-in-bridal-gown",
+        "https://www.cheatsheet.com/news/sydney-sweeney-channels-marilyn-monroe-the-housemaid-premiere.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12",
+      "event": "The Today Show (The Housemaid press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/culture/871111/sydney-sweeney-cinched-dress-the-housemaid"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-01",
+      "event": "The Tonight Show Starring Jimmy Fallon and New York press day (The Housemaid)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.aol.com/articles/sydney-sweeney-bloody-good-time-183200246.html",
+        "http://tomandlorenzo.com/2025/12/the-housemaid-star-sydney-sweeney-in-alex-perry-on-the-tonight-show-starring-jimmy-fallon/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-05",
+      "event": "The Late Show with Stephen Colbert and New York press day (Christy)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/866245/sydney-sweeney-five-designer-outfit-changes-in-24-hours",
+        "https://www.hellomagazine.com/hfm/culture/866012/sydney-sweeney-princess-diana-moment-mini-revenge-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-29",
+      "event": "Variety's 2025 Power of Women",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/sydney-sweeney-freed-nipple-variety-2025-power-of-women"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-27",
+      "event": "SCAD Savannah Film Festival (Spotlight Award)",
+      "place": "Savannah, Georgia",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/sydney-sweeney-strapless-minidress-2025-scad-festival",
+        "https://www.bustle.com/style/sydney-sweeney-christy-press-tour-nakedest-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-14",
+      "event": "77th Primetime Emmy Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/sydney-sweeney-oscar-de-la-renta-dress-emmys-red-carpet-2025",
+        "https://www.hellomagazine.com/fashion/celebrity-style/855962/sydney-sweeney-emmys-175-carats-diamonds-rivals-beyonce-lady-gaga-expert"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-06-12",
+      "event": "Miu Miu London store re-launch (Echo Valley press week)",
+      "place": "London",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sydney-sweeney-pink-mini-dress-socks-heels-miu-miu-london"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-05",
+      "event": "Echo Valley New York press day and The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/836537/sydney-sweeney-quadruple-outfit-change-press-day"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-05",
+      "event": "Met Gala 2025",
+      "place": "New York (Metropolitan Museum of Art)",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sydney-sweeney-black-fringe-dress-met-gala-2025",
+        "https://www.bustle.com/style/sydney-sweeney-2025-met-gala-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-04-01",
+      "event": "CinemaCon (The Housemaid presentation)",
+      "place": "Las Vegas",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/sydney-sweeney-belted-bustier-dress-wiederhoeft-cinemacon"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-11",
+      "event": "Miu Miu Fall/Winter 2025 show, Paris Fashion Week",
+      "place": "Paris (Palais d'Iéna)",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.bustle.com/style/sydney-sweeney-miu-miu-viral-miniskirt-paris-fashion-week",
+        "https://swimsuit.si.com/fashion/sydney-sweeney-preppy-edgy-stunning-leather-mini-skirt-look"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-20",
+      "event": "Immaculate press day, incl. 92NY In Conversation with Josh Horowitz",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sydney-sweeney-shushu-tong-black-lace-mini-dress",
+        "https://www.wmagazine.com/fashion/sydney-sweeney-drop-waist-dress-heel-boots-nyc"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-05",
+      "event": "Miu Miu Fall/Winter 2024-2025 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sydney-sweeney-sequin-underwear-miu-miu-paris",
+        "https://www.bustle.com/style/sydney-sweeney-sequin-underwear-miu-miu-paris-fashion-week"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-02",
+      "event": "Saturday Night Live hosting debut and after-party",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/sydney-sweeney-snl-debut"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-01",
+      "event": "Street style during Saturday Night Live hosting week",
+      "place": "New York (Gramercy)",
+      "kind": "street style",
+      "articles": [
+        "https://wmagazine.com/fashion/sydney-sweeney-supriya-lele-leather-romper-nyc"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}

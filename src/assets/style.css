@@ -208,8 +208,8 @@ h1 em, h2 em { font-style: italic; }
 
 /* film and TV credits */
 .credits { list-style: none; padding: 0; margin: .75rem 0 0; columns: 2 22rem; column-gap: 2.5rem; }
-.credits li { break-inside: avoid; display: grid; grid-template-columns: 4.5rem 1fr; column-gap: .75rem; padding: .6rem 0; border-top: 1px solid var(--line); }
-.cr-year { grid-row: span 2; font-size: .8rem; color: var(--ink-3); font-variant-numeric: tabular-nums; padding-top: .2rem; }
+.credits li { break-inside: avoid; display: grid; grid-template-columns: 5.6rem 1fr; column-gap: .75rem; padding: .6rem 0; border-top: 1px solid var(--line); }
+.cr-year { grid-row: span 2; white-space: nowrap; font-size: .8rem; color: var(--ink-3); font-variant-numeric: tabular-nums; padding-top: .2rem; }
 .cr-main { font: 500 1.05rem/1.3 var(--display); }
 .cr-role { font: 400 .85rem var(--sans); color: var(--ink-2); }
 .cr-meta { font-size: .75rem; color: var(--ink-3); }

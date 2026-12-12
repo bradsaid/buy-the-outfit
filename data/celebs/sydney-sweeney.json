@@ -2,5 +2,155 @@
   "slug": "sydney-sweeney",
   "name": "Sydney Sweeney",
   "bio": "Sydney Sweeney is an American actress and producer from Spokane, Washington, who began with supporting TV roles before breaking out in Sharp Objects, The Handmaid's Tale and HBO's Euphoria (2019-2026), where she plays Cassie Howard. She received two Primetime Emmy nominations in 2022, for Euphoria and The White Lotus. Her film work includes Reality and Anyone but You (both 2023) and Christy and The Housemaid (both 2025), and she founded the production company Fifty-Fifty Films in 2020.",
-  "bio_source": "https://en.wikipedia.org/wiki/Sydney_Sweeney"
+  "bio_source": "https://en.wikipedia.org/wiki/Sydney_Sweeney",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Euphoria",
+      "year": "2019–2026",
+      "type": "series",
+      "role": "Cassie Howard",
+      "network": "HBO"
+    },
+    {
+      "title": "The Housemaid",
+      "year": "2025",
+      "type": "film",
+      "role": "Millie Calloway",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Christy",
+      "year": "2025",
+      "type": "film",
+      "role": "Christy Martin",
+      "network": "Black Bear"
+    },
+    {
+      "title": "Echo Valley",
+      "year": "2025",
+      "type": "film",
+      "role": "Claire Garrett",
+      "network": "Apple TV+"
+    },
+    {
+      "title": "Eden",
+      "year": "2024",
+      "type": "film",
+      "role": "Margret Wittmer",
+      "network": "Vertical"
+    },
+    {
+      "title": "Immaculate",
+      "year": "2024",
+      "type": "film",
+      "role": "Sister Cecilia",
+      "network": "Neon"
+    },
+    {
+      "title": "Madame Web",
+      "year": "2024",
+      "type": "film",
+      "role": "Julia Cornwall",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "Anyone but You",
+      "year": "2023",
+      "type": "film",
+      "role": "Bea Messina",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "Reality",
+      "year": "2023",
+      "type": "film",
+      "role": "Reality Winner",
+      "network": "HBO"
+    },
+    {
+      "title": "Americana",
+      "year": "2023",
+      "type": "film",
+      "role": "Penny Jo Poplin",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Night Teeth",
+      "year": "2021",
+      "type": "film",
+      "role": "Eva",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Voyeurs",
+      "year": "2021",
+      "type": "film",
+      "role": "Pippa Monroe",
+      "network": "Amazon Studios"
+    },
+    {
+      "title": "The White Lotus",
+      "year": "2021",
+      "type": "series",
+      "role": "Olivia Mossbacher",
+      "network": "HBO"
+    },
+    {
+      "title": "Nocturne",
+      "year": "2020",
+      "type": "film",
+      "role": "Juliet Lowe",
+      "network": "Amazon Studios"
+    },
+    {
+      "title": "Once Upon a Time in Hollywood",
+      "year": "2019",
+      "type": "film",
+      "role": "Dianne \"Snake\" Lake",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "Clementine",
+      "year": "2019",
+      "type": "film",
+      "role": "Lana",
+      "network": "Oscilloscope Laboratories"
+    },
+    {
+      "title": "Big Time Adolescence",
+      "year": "2019",
+      "type": "film",
+      "role": "Holly",
+      "network": "Hulu"
+    },
+    {
+      "title": "Sharp Objects",
+      "year": "2018",
+      "type": "series",
+      "role": "Alice",
+      "network": "HBO"
+    },
+    {
+      "title": "The Handmaid's Tale",
+      "year": "2018",
+      "type": "series",
+      "role": "Eden Spencer",
+      "network": "Hulu"
+    },
+    {
+      "title": "Everything Sucks!",
+      "year": "2018",
+      "type": "series",
+      "role": "Emaline Addario",
+      "network": "Netflix"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Sydney_Sweeney",
+  "stylists": [
+    {
+      "name": "Molly Dickson",
+      "source": "https://www.bustle.com/style/sydney-sweeney-2026-golden-globes-pre-party-minidresses"
+    }
+  ]
 }
