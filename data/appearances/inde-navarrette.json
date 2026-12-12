@@ -122,20 +122,8 @@
       "event": "TIFF Road to the Golden Globes party",
       "place": "Toronto",
       "kind": "event",
-      "summary": "Custom Christian Dior gown with Tiffany & Co. jewelry: an Apollo pendant, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings",
+      "summary": "Tiffany & Co. jewelry: an Apollo pendant in gold and platinum, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings",
       "items": [
-        {
-          "category": "dress",
-          "brand": "Dior",
-          "name": "Custom gown",
-          "color": null,
-          "price": null,
-          "product_url": null,
-          "alt_urls": [],
-          "status": "custom",
-          "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
-          "source_note": "Complex, identified as custom Christian Dior, Sep 2026"
-        },
         {
           "category": "earrings",
           "brand": "Tiffany & Co.",

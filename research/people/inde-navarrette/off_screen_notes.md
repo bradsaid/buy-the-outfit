@@ -141,3 +141,5 @@ The warnings are correct, and I left them on purpose: the sources name these pie
 - **TIFF event.** Complex calls it the Road to the Golden Globes party on September 12, and says she walked the carpet with Curry Barker "before a TIFF Dialogues talk". Entertainment Now describes a champagne-gold Dior gown at "TIFF Dialogues: The Obsession". That may be the same Dior gown, but I didn't use it for the color.
 
 **Review (Dec 12, 2026):** the Adidas jacket now links adidas.com (LF3022), the page Marie Claire's text links; the Foot Locker "Signature Wind Jacket - Men's" page was dropped as not clearly the same product. The Scarlett 95 link is the Bloomingdale's page Marie Claire links for the pumps its text names. Both Tiffany pages were checked against Complex's names and the product photos.
+
+**Review, TIFF party (Dec 12, 2026):** removed the "custom Christian Dior gown". Complex's text says gown, but its own photo from the party (AFP) shows a grey houndstooth suit, so the garment can't be trusted; the Tiffany pieces, which Complex names one by one, stay.
