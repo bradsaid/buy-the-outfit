@@ -2,5 +2,167 @@
   "slug": "lily-collins",
   "name": "Lily Collins",
   "bio": "Lily Collins had her film breakthrough in The Blind Side (2009) and went on to play Snow White in Mirror Mirror (2012) and lead The Mortal Instruments: City of Bones (2013). Her role in Rules Don't Apply (2016) earned a Golden Globe nomination, and she played Fantine in the BBC's Les Misérables. Since 2020 she has starred as marketing executive Emily Cooper in Netflix's Emily in Paris, which brought another Golden Globe nomination; she is also a producer on the series.",
-  "bio_source": "https://en.wikipedia.org/wiki/Lily_Collins"
+  "bio_source": "https://en.wikipedia.org/wiki/Lily_Collins",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Emily in Paris",
+      "year": "2020–",
+      "type": "series",
+      "role": "Emily Cooper",
+      "network": "Netflix"
+    },
+    {
+      "title": "MaXXXine",
+      "year": "2024",
+      "type": "film",
+      "role": "Molly Bennett",
+      "network": "A24"
+    },
+    {
+      "title": "Windfall",
+      "year": "2022",
+      "type": "film",
+      "role": "Wife",
+      "network": "Netflix"
+    },
+    {
+      "title": "Mank",
+      "year": "2020",
+      "type": "film",
+      "role": "Rita Alexander",
+      "network": "Netflix"
+    },
+    {
+      "title": "Inheritance",
+      "year": "2020",
+      "type": "film",
+      "role": "Lauren Monroe",
+      "network": "Vertical Entertainment"
+    },
+    {
+      "title": "Tolkien",
+      "year": "2019",
+      "type": "film",
+      "role": "Edith Bratt",
+      "network": "Fox Searchlight Pictures"
+    },
+    {
+      "title": "Extremely Wicked, Shockingly Evil and Vile",
+      "year": "2019",
+      "type": "film",
+      "role": "Elizabeth \"Liz\" Kendall",
+      "network": "Netflix"
+    },
+    {
+      "title": "Les Misérables",
+      "year": "2018–2019",
+      "type": "series",
+      "role": "Fantine",
+      "network": "BBC"
+    },
+    {
+      "title": "To the Bone",
+      "year": "2017",
+      "type": "film",
+      "role": "Ellen (\"Eli\")",
+      "network": "Netflix"
+    },
+    {
+      "title": "Okja",
+      "year": "2017",
+      "type": "film",
+      "role": "Red",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Last Tycoon",
+      "year": "2016–2017",
+      "type": "series",
+      "role": "Cecelia Brady",
+      "network": "Amazon Prime Video"
+    },
+    {
+      "title": "Rules Don't Apply",
+      "year": "2016",
+      "type": "film",
+      "role": "Marla Mabrey",
+      "network": "20th Century Fox"
+    },
+    {
+      "title": "Love, Rosie",
+      "year": "2014",
+      "type": "film",
+      "role": "Rosie Dunne",
+      "network": "The Film Arcade"
+    },
+    {
+      "title": "The Mortal Instruments: City of Bones",
+      "year": "2013",
+      "type": "film",
+      "role": "Clary Fray",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "The English Teacher",
+      "year": "2013",
+      "type": "film",
+      "role": "Halle Anderson",
+      "network": "Cinedigm"
+    },
+    {
+      "title": "Stuck in Love",
+      "year": "2012",
+      "type": "film",
+      "role": "Samantha Borgens",
+      "network": "Millennium Entertainment"
+    },
+    {
+      "title": "Mirror Mirror",
+      "year": "2012",
+      "type": "film",
+      "role": "Snow White",
+      "network": "Relativity Media"
+    },
+    {
+      "title": "Abduction",
+      "year": "2011",
+      "type": "film",
+      "role": "Karen Murphy",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Priest",
+      "year": "2011",
+      "type": "film",
+      "role": "Lucy Pace",
+      "network": "Screen Gems"
+    },
+    {
+      "title": "The Blind Side",
+      "year": "2009",
+      "type": "film",
+      "role": "Collins Tuohy",
+      "network": "Warner Bros."
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/List_of_Lily_Collins_performances",
+  "stylists": [
+    {
+      "name": "Megan Bowman",
+      "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-6-new-york-premiere-black-elie-saab-ballgown/"
+    },
+    {
+      "name": "Andrew Mukamal",
+      "source": "https://www.marieclaire.com/fashion/celebrity-style/emily-in-paris-season-5-premiere-red-carpet-looks/"
+    },
+    {
+      "name": "Rob Zangardi",
+      "source": "https://www.marieclaire.com/fashion/lily-collins-emily-in-paris-press-tour-style/"
+    },
+    {
+      "name": "Mariel Haenn",
+      "source": "https://www.marieclaire.com/fashion/lily-collins-emily-in-paris-press-tour-style/"
+    }
+  ]
 }

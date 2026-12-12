@@ -1,0 +1,288 @@
+{
+  "celebs": [
+    {
+      "slug": "lily-collins",
+      "name": "Lily Collins",
+      "department": "women",
+      "bio": "Lily Collins had her film breakthrough in The Blind Side (2009) and went on to play Snow White in Mirror Mirror (2012) and lead The Mortal Instruments: City of Bones (2013). Her role in Rules Don't Apply (2016) earned a Golden Globe nomination, and she played Fantine in the BBC's Les Misérables. Since 2020 she has starred as marketing executive Emily Cooper in Netflix's Emily in Paris, which brought another Golden Globe nomination; she is also a producer on the series.",
+      "bio_source": "https://en.wikipedia.org/wiki/Lily_Collins",
+      "credits": [
+        {"title": "Emily in Paris", "year": "2020–", "type": "series", "role": "Emily Cooper", "network": "Netflix"},
+        {"title": "MaXXXine", "year": "2024", "type": "film", "role": "Molly Bennett", "network": "A24"},
+        {"title": "Windfall", "year": "2022", "type": "film", "role": "Wife", "network": "Netflix"},
+        {"title": "Mank", "year": "2020", "type": "film", "role": "Rita Alexander", "network": "Netflix"},
+        {"title": "Inheritance", "year": "2020", "type": "film", "role": "Lauren Monroe", "network": "Vertical Entertainment"},
+        {"title": "Tolkien", "year": "2019", "type": "film", "role": "Edith Bratt", "network": "Fox Searchlight Pictures"},
+        {"title": "Extremely Wicked, Shockingly Evil and Vile", "year": "2019", "type": "film", "role": "Elizabeth \"Liz\" Kendall", "network": "Netflix"},
+        {"title": "Les Misérables", "year": "2018–2019", "type": "series", "role": "Fantine", "network": "BBC"},
+        {"title": "To the Bone", "year": "2017", "type": "film", "role": "Ellen (\"Eli\")", "network": "Netflix"},
+        {"title": "Okja", "year": "2017", "type": "film", "role": "Red", "network": "Netflix"},
+        {"title": "The Last Tycoon", "year": "2016–2017", "type": "series", "role": "Cecelia Brady", "network": "Amazon Prime Video"},
+        {"title": "Rules Don't Apply", "year": "2016", "type": "film", "role": "Marla Mabrey", "network": "20th Century Fox"},
+        {"title": "Love, Rosie", "year": "2014", "type": "film", "role": "Rosie Dunne", "network": "The Film Arcade"},
+        {"title": "The Mortal Instruments: City of Bones", "year": "2013", "type": "film", "role": "Clary Fray", "network": "Sony Pictures"},
+        {"title": "The English Teacher", "year": "2013", "type": "film", "role": "Halle Anderson", "network": "Cinedigm"},
+        {"title": "Stuck in Love", "year": "2012", "type": "film", "role": "Samantha Borgens", "network": "Millennium Entertainment"},
+        {"title": "Mirror Mirror", "year": "2012", "type": "film", "role": "Snow White", "network": "Relativity Media"},
+        {"title": "Abduction", "year": "2011", "type": "film", "role": "Karen Murphy", "network": "Lionsgate"},
+        {"title": "Priest", "year": "2011", "type": "film", "role": "Lucy Pace", "network": "Screen Gems"},
+        {"title": "The Blind Side", "year": "2009", "type": "film", "role": "Collins Tuohy", "network": "Warner Bros."}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/List_of_Lily_Collins_performances",
+      "stylists": [
+        {"name": "Megan Bowman", "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-6-new-york-premiere-black-elie-saab-ballgown/"},
+        {"name": "Andrew Mukamal", "source": "https://www.marieclaire.com/fashion/celebrity-style/emily-in-paris-season-5-premiere-red-carpet-looks/"},
+        {"name": "Rob Zangardi", "source": "https://www.marieclaire.com/fashion/lily-collins-emily-in-paris-press-tour-style/"},
+        {"name": "Mariel Haenn", "source": "https://www.marieclaire.com/fashion/lily-collins-emily-in-paris-press-tour-style/"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Emily in Paris", "slug": "emily-in-paris", "type": "series", "years": "2020–", "network": "Netflix",
+      "costume_designers": ["Marylin Fitoussi", "Patricia Field (consulting costume designer, seasons 1–2)"],
+      "costume_source": "https://about.netflix.com/en/news/emily-in-paris-costume-designers-go-for-bolder-and-brighter-in-season-2",
+      "coverage": "high",
+      "articles": [
+        "https://www.wmagazine.com/culture/emily-in-paris-season-6-fashion-style-where-to-shop",
+        "https://www.marieclaire.com/fashion/celebrity-style/espadrille-sandals-lily-collins-emily-in-paris-season-6/",
+        "https://www.marieclaire.com/fashion/emily-in-paris-costumes-marylin-fitoussi-exhibition-scad-fash/",
+        "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+        "https://www.refinery29.com/en-us/emily-in-paris-fashion-season-4",
+        "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
+        "https://www.bustle.com/style/emily-in-paris-outfits-season-2",
+        "https://www.bustle.com/style/emily-in-paris-season-3-outfits"
+      ]
+    },
+    {
+      "title": "Windfall", "slug": "windfall", "type": "film", "years": "2022", "network": "Netflix",
+      "costume_designers": ["Megan Gray"],
+      "costume_source": "https://www.netflix.com/tudum/articles/lily-collins-windfall-outfit-designer-interview",
+      "coverage": "low",
+      "articles": [
+        "https://www.netflix.com/tudum/articles/lily-collins-windfall-outfit-designer-interview"
+      ]
+    },
+    {
+      "title": "Inheritance", "slug": "inheritance", "type": "film", "years": "2020", "network": "Vertical Entertainment",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "To the Bone", "slug": "to-the-bone", "type": "film", "years": "2017", "network": "Netflix",
+      "costume_designers": ["Maria Tortu"],
+      "costume_source": "https://www.rottentomatoes.com/m/to_the_bone_2017/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Okja", "slug": "okja", "type": "film", "years": "2017", "network": "Netflix",
+      "costume_designers": ["Catherine George", "Choi Se-yeon"],
+      "costume_source": "https://www.rottentomatoes.com/m/okja/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-12-08", "event": "Emily in Paris season 6 New York premiere", "place": "New York", "kind": "premiere",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-6-new-york-premiere-black-elie-saab-ballgown/"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-12-02", "event": "The King's Trust Carol Concert", "place": "Westminster Abbey, London", "kind": "event",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/lily-collins-valentino-red-evening-jacket-emily-in-paris/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-08", "event": "Balenciaga fall 2026 couture show", "place": "Paris", "kind": "fashion show",
+      "articles": ["https://www.wmagazine.com/fashion/hudson-williams-lily-collins-balenciaga-couture"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-05-11", "event": "The King's Trust 50th anniversary celebration", "place": "London", "kind": "red carpet",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/lily-collins-carolina-herrera-gold-gown-red-carpet-trend/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-10", "event": "PaleyFest LA 2026, Emily in Paris panel", "place": "Los Angeles", "kind": "event",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/lily-collins-high-vamp-heel-trend-balenciaga-cut-out-dress-emily-in-paris/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-13", "event": "Calvin Klein Collection fall 2026 show, New York Fashion Week", "place": "The Shed, New York", "kind": "fashion show",
+      "articles": [
+        "https://www.pvh.com/news/calvin-klein-collection-fall-2026-runway-show",
+        "https://www.hellomagazine.com/celebrities/883969/lily-collins-stuns-in-plunging-coral-crop-top-at-new-york-fashion-week/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-09", "event": "Maison Perrier party at the British Academy", "place": "London", "kind": "event",
+      "articles": ["https://www.hellomagazine.com/celebrities/883008/lily-collins-looks-stunning-sheer-black-gown-star-studded-london-party/"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12-15", "event": "Emily in Paris season 5 Paris premiere", "place": "Le Grand Rex, Paris", "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/emily-in-paris-season-5-premiere-red-carpet-looks/",
+        "https://www.wmagazine.com/fashion/lily-collins-best-red-carpet-moments",
+        "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-6-new-york-premiere-black-elie-saab-ballgown/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12", "event": "Emily in Paris season 5 Paris press days", "place": "Paris", "kind": "press tour",
+      "articles": ["https://www.hellomagazine.com/hfm/culture/873399/lily-collins-emily-in-paris-press-wardrobe/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-14", "event": "Emily in Paris season 5 press arrival by train, Gare d'Austerlitz", "place": "Paris", "kind": "press tour",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/lace-trim-romper-lily-collins",
+        "https://www.wmagazine.com/fashion/lily-collins-trench-coat-lace-romper-heels-paris"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-12", "event": "Emily in Paris season 5 Venice premiere", "place": "Venice", "kind": "premiere",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/emily-in-paris-season-5-premiere-red-carpet-looks/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-12", "event": "Emily in Paris season 5 photocall", "place": "Venice", "kind": "photo call",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/lily-collins-schiaparelli-haute-couture-emily-in-paris-season-5/"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12-10", "event": "Emily in Paris season 5 press tour, out in New York", "place": "New York", "kind": "street style",
+      "articles": [
+        "https://www.bustle.com/style/lily-collins-sheer-dress-carrie-bradshaw-accessory",
+        "https://www.wmagazine.com/fashion/lily-collins-trench-coat-lace-romper-heels-paris"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12-09", "event": "The Tonight Show Starring Jimmy Fallon", "place": "New York", "kind": "talk show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/culture/872053/lily-collins-archival-fendi-sheer-dress-tonight-show/",
+        "https://www.bustle.com/style/lily-collins-sheer-dress-carrie-bradshaw-accessory"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-12", "event": "Calvin Klein Collection show, New York Fashion Week", "place": "The Brant Foundation, New York", "kind": "fashion show",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/lily-collins-calvin-klein-new-york-fashion-week-front-row/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-07", "event": "Wimbledon, as a guest of Emirates", "place": "London", "kind": "event",
+      "articles": ["https://www.hellomagazine.com/celebrities/842619/lily-collins-daring-spin-wimbledon-dress/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-04", "event": "Breakthrough Prize ceremony 2025", "place": "Los Angeles", "kind": "red carpet",
+      "articles": ["https://www.wmagazine.com/fashion/lily-collins-best-red-carpet-moments"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-12-01", "event": "The Devil Wears Prada: The Musical world premiere", "place": "Dominion Theatre, London", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/lily-collins-sequined-corset-dress-leg-slit-devil-wears-prada-london",
+        "https://graziamagazine.com/us/articles/lily-collins-devil-wears-prada-the-muscial/",
+        "https://www.wmagazine.com/fashion/lily-collins-best-red-carpet-moments"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-09-17", "event": "Emily in Paris season 4 part 2 press tour, out in New York", "place": "New York", "kind": "street style",
+      "articles": ["https://www.bustle.com/style/lily-collins-naked-emily-in-paris-press-tour-outfits"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-17", "event": "The Tonight Show Starring Jimmy Fallon", "place": "New York", "kind": "talk show",
+      "articles": ["https://www.wmagazine.com/fashion/lily-collins-sheer-black-dress-exposed-bra-emily-in-paris-press"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-09-16", "event": "Good Morning America", "place": "New York", "kind": "talk show",
+      "articles": [
+        "https://www.bustle.com/style/lily-collins-naked-emily-in-paris-press-tour-outfits",
+        "https://www.thezoereport.com/culture/lily-collins-emily-in-paris-season-4-part-two-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-16", "event": "The View", "place": "New York", "kind": "talk show",
+      "articles": ["https://www.thezoereport.com/culture/lily-collins-emily-in-paris-season-4-part-two-press-tour"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-12", "event": "Emily in Paris season 4 part 2 photocall", "place": "Paris", "kind": "photo call",
+      "articles": [
+        "https://www.bustle.com/style/lily-collins-exposed-bra-undies-emily-in-paris-photocall",
+        "https://www.bustle.com/style/lily-collins-naked-emily-in-paris-press-tour-outfits",
+        "https://www.wmagazine.com/fashion/lily-collins-best-red-carpet-moments"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-09-10", "event": "Emily in Paris season 4 part 2 Rome premiere", "place": "Rome", "kind": "premiere",
+      "articles": [
+        "https://schiaparelli.com/en/blogs/news/lily-collins-wore-schiaparelli-to-the-rome-premiere-of-emily-in-paris-season-4",
+        "https://www.marieclaire.com/fashion/lily-collins-emily-in-paris-press-tour-style/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08-14", "event": "Emily in Paris season 4 Los Angeles premiere", "place": "Los Angeles", "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/lily-collins-peplum-trend-couture-emily-in-paris-premiere/",
+        "https://www.marieclaire.com/fashion/lily-collins-emily-in-paris-press-tour-style/",
+        "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-best-fashion-moments"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-08-13", "event": "Emily in Paris season 4 photocall", "place": "Los Angeles", "kind": "photo call",
+      "articles": [
+        "https://www.marieclaire.com/fashion/lily-collins-emily-in-paris-timeless-neutrals/",
+        "https://www.nylon.com/fashion/lily-collins-emily-in-paris-season-4-saint-laurent",
+        "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08-07", "event": "Emily in Paris dinner hosted by Netflix and Vogue Scandinavia, Copenhagen Fashion Week", "place": "Copenhagen", "kind": "event",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
+        "https://www.marieclaire.com/fashion/lily-collins-emily-in-paris-press-tour-style/",
+        "https://www.voguescandinavia.com/articles/emily-in-paris-lily-collins-copenhagen-fashion-week-netflix-dinner-party"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-24", "event": "MaXXXine Los Angeles premiere", "place": "TCL Chinese Theatre, Los Angeles", "kind": "premiere",
+      "articles": [
+        "https://schiaparelli.com/en/blogs/news/lily-collins-wore-schiaparelli-to-the-los-angeles-maxxxine-premiere",
+        "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-best-fashion-moments"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-03", "event": "Dior Cruise 2025 show", "place": "Drummond Castle, Scotland", "kind": "fashion show",
+      "articles": [
+        "https://www.bustle.com/style/lily-collins-anti-emily-in-paris-look",
+        "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-best-fashion-moments"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024", "event": "Saint Laurent fall 2024 show, Paris Fashion Week", "place": "Paris", "kind": "fashion show",
+      "articles": ["https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-best-fashion-moments"],
+      "buyable": "likely"
+    }
+  ]
+}
