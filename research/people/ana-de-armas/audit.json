@@ -1,0 +1,88 @@
+{
+  "verdicts": [
+    {
+      "id": "blonde#0.0",
+      "verdict": "fix",
+      "fix": { "name": "Re-creation of William Travilla's white pleated dress" },
+      "reason": "A.frame (Sep 28, 2022) has Jennifer Johnson on 'the white dress from The Seven Year Itch, originally designed by the legendary William Travilla', which her team made by hand ('how the dress was pleated'), so white, pleated, Travilla and custom all hold. The page never says 'halter'; Who What Wear's Johnson quote has the same words as the fixed name: 'The white pleated dress that William Travilla originally designed'.",
+      "evidence": "https://newsletter.oscars.org/features/blonde-costume-design-jennifer-johnson-interview"
+    },
+    {
+      "id": "blonde#1.0",
+      "verdict": "fix",
+      "fix": { "name": "Re-creation of Orry-Kelly's nude souffle and silk chiffon beaded dress" },
+      "reason": "Johnson tells Who What Wear (Erin Fitzpatrick, Oct 2022) about 're-creation for Some Like It Hot' and 'that nude souffle and silk chiffon beaded dress that Orry-Kelly originally designed', so scene, color and custom hold. The source says 'dress', not 'gown', and credits 'Rory and his team at Bill Hargate', not 'Bill Hargate Costumes'. The maker is a research detail for the note, not the name.",
+      "evidence": "https://www.whowhatwear.com/blonde-movie-costume-designer-interview"
+    },
+    {
+      "id": "blonde#2.0",
+      "verdict": "fix",
+      "fix": { "name": "Re-creation of the pink gown from Gentlemen Prefer Blondes" },
+      "reason": "A.frame says only that Johnson's team's 100-plus costume changes included 'the pink gown from Gentlemen Prefer Blondes'. Neither A.frame nor Who What Wear says 'strapless', and 'oversized bow' goes beyond Who What Wear's passing 'that formidable pink bow'. Pink and custom hold.",
+      "evidence": "https://newsletter.oscars.org/features/blonde-costume-design-jennifer-johnson-interview"
+    },
+    {
+      "id": "blonde#2.1",
+      "verdict": "fix",
+      "fix": { "name": "Fake jewelry", "color": null },
+      "reason": "Johnson tells Who What Wear that for the 'Diamonds Are a Girl's Best Friend' re-creation, her assistant went to 'David at House Fisher', who had 'a collection of bits and pieces some belonging to Catherine Denueve', which was 'most importantly fake'. So the piece and scene hold. The source never calls it 'diamond' jewelry, calls House Fisher a 'dealer' or gives a color, so 'Silver' is invented.",
+      "evidence": "https://www.whowhatwear.com/blonde-movie-costume-designer-interview"
+    },
+    {
+      "id": "blonde#3.0",
+      "verdict": "keep",
+      "reason": "Johnson tells A.frame that de Armas 'tried on the dress that Marilyn wears in Niagara, that pink dress', one of the costume re-creations her team made for the film. Name, pink and custom match what the page says. The page describes a fitting, not the scene as it appears on screen.",
+      "evidence": "https://newsletter.oscars.org/features/blonde-costume-design-jennifer-johnson-interview"
+    },
+    {
+      "id": "blonde#4.0",
+      "verdict": "keep",
+      "reason": "Johnson tells Who What Wear that cutter fitter Lydia Jakubowski 'made so many things including her wedding dress and the everyday uniforms of Capri pants'. 'Capri pants', no color and custom all match.",
+      "evidence": "https://www.whowhatwear.com/blonde-movie-costume-designer-interview"
+    },
+    {
+      "id": "no-time-to-die#0.0",
+      "verdict": "keep",
+      "reason": "Christie's lot 8 (sale 21364, sold by EON Productions) gives a 'Navy silk satin 'Alexandra' gown' and calls it 'one of four Michael Lo Sordo 'Alexandra' gowns, worn by Ana de Armas as Paloma'. Brand, name, color and confirmed hold. No store link could be added: the brand's own page returned 429 and Net-a-Porter returned 403, so I never read a live product page.",
+      "evidence": "https://www.christies.com.cn/en/lot/lot-6385181"
+    },
+    {
+      "id": "no-time-to-die#0.1",
+      "verdict": "keep",
+      "reason": "Christie's lot 8 lists a \"Jimmy Choo 'Vivien' blue liquid velvet clutch bag with 'deco' crystal detail\". The item uses the lot's own words, and blue and confirmed (EON consignment) hold. Search found no current retail page for it.",
+      "evidence": "https://www.christies.com.cn/en/lot/lot-6385181"
+    },
+    {
+      "id": "no-time-to-die#0.2",
+      "verdict": "keep",
+      "reason": "Christie's lot 8 lists 'Aquazzura silver strappy sandals' (EU 38). No style name is given, so 'Strappy sandals' and Silver are right.",
+      "evidence": "https://www.christies.com.cn/en/lot/lot-6385181"
+    },
+    {
+      "id": "no-time-to-die#0.3",
+      "verdict": "keep",
+      "reason": "Christie's lot 8 lists a 'blue velvet ammunition garter designed and made by the costume department', so the name, blue and custom all match.",
+      "evidence": "https://www.christies.com.cn/en/lot/lot-6385181"
+    },
+    {
+      "id": "no-time-to-die#0.4",
+      "verdict": "fix",
+      "fix": { "name": "Green Carpet Collection necklace, white gold and pear-shaped diamonds" },
+      "reason": "JCK (Karen Dybis, Oct 11, 2021) says de Armas wears 'three Haute Joaillerie models from Chopard's Green Carpet collection' and quotes co-president Caroline Scheufele, so confirmed holds. The page says 'pear-shape diamonds totaling 43 cts', not 'about 43 ct'. Drop the hedged carat weight from the name, as was done for the earrings.",
+      "evidence": "https://www.jckonline.com/editorial-article/maison-chopard-james-bond-hit/"
+    },
+    {
+      "id": "no-time-to-die#0.5",
+      "verdict": "fix",
+      "fix": { "name": "Green Carpet Collection bracelet, white gold and diamonds" },
+      "reason": "JCK describes 'A bracelet composed of an 82 ct. t.w. cascade of pear-shape and brilliant-cut diamonds', captioned '18 ct. Fairmined white gold'. The brand and white gold hold, but 'about 82 ct' is a hedge the source doesn't use. Drop it from the name, as was done for the earrings.",
+      "evidence": "https://www.jckonline.com/editorial-article/maison-chopard-james-bond-hit/"
+    },
+    {
+      "id": "no-time-to-die#0.6",
+      "verdict": "keep",
+      "reason": "JCK says 'earrings with 14 cts. t.w. pear-shape diamonds complete the look', while its caption reads '44 cts.' in '18 ct. Fairmined white gold'. The name, which leaves the carat weight out, the white gold and confirmed (Scheufele) all hold.",
+      "evidence": "https://www.jckonline.com/editorial-article/maison-chopard-james-bond-hit/"
+    }
+  ]
+}

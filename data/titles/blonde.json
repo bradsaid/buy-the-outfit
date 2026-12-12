@@ -20,7 +20,7 @@
         {
           "category": "dress",
           "brand": null,
-          "name": "Re-creation of William Travilla's white pleated halter dress",
+          "name": "Re-creation of William Travilla's white pleated dress",
           "color": "White",
           "price": null,
           "product_url": null,
@@ -41,7 +41,7 @@
         {
           "category": "dress",
           "brand": null,
-          "name": "Re-creation of Orry-Kelly's beaded nude gown, made by Bill Hargate Costumes",
+          "name": "Re-creation of Orry-Kelly's nude souffle and silk chiffon beaded dress",
           "color": "Nude",
           "price": null,
           "product_url": null,
@@ -62,7 +62,7 @@
         {
           "category": "dress",
           "brand": null,
-          "name": "Re-creation of the pink strapless gown with an oversized bow",
+          "name": "Re-creation of the pink gown from Gentlemen Prefer Blondes",
           "color": "Pink",
           "price": null,
           "product_url": null,
@@ -73,13 +73,13 @@
         {
           "category": "jewelry",
           "brand": null,
-          "name": "Imitation diamond jewelry from the dealer House Fisher",
-          "color": "Silver",
+          "name": "Fake jewelry",
+          "color": null,
           "price": null,
           "product_url": null,
           "status": "vintage",
           "source": "https://whowhatwear.com/blonde-movie-costume-designer-interview",
-          "source_note": "Jennifer Johnson to Who What Wear, Oct 2022: Chopard could not supply pieces, so fakes were sourced from David at House Fisher."
+          "source_note": "Jennifer Johnson to Who What Wear, Oct 2022: Chopard was \"extremely helpful and generous\", but \"the million-dollar value accompanied by an armed guard didn't work with our wild schedule\", so fake jewelry came from House Fisher's collection."
         }
       ]
     },
@@ -110,7 +110,7 @@
       "season": null,
       "episode": null,
       "episode_title": null,
-      "scene": "Everyday, off-set scenes",
+      "scene": "Norma Jeane's everyday wardrobe",
       "items": [
         {
           "category": "pants",
