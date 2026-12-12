@@ -1,0 +1,259 @@
+{
+  "verdicts": [
+    {
+      "id": "nobody-wants-this#0.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "vintage"
+      },
+      "reason": "Kline tells Marie Claire the team searched 'far and wide... even in costume houses or vintage' for a faux chinchilla coat, then had it cinched at the waist. It was found, not made for the role, and Netflix Tudum calls it 'a vintage chinchilla fur coat', so the status should be vintage, not custom.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/ ; https://www.netflix.com/tudum/articles/nobody-wants-this-costumes-season-1"
+    },
+    {
+      "id": "nobody-wants-this#0.1",
+      "verdict": "fix",
+      "fix": {
+        "price": null
+      },
+      "reason": "Marie Claire's own paragraph links 'off-the-shoulder black bodysuit' from Abercrombie & Fitch to this exact URL, so the piece and the link hold. The '$50 (Oct 2024)' price came from Marie Claire's product card. Abercrombie returned an error page (HTTP 501), so I couldn't check the brand's price and the link is unchecked.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#0.2",
+      "verdict": "fix",
+      "fix": {
+        "price": null
+      },
+      "reason": "Marie Claire's paragraph links 'Khaite Bambi belt', worn with black jeans in the pilot, to this Saks page, so the piece and the link hold. The price '$390 (Oct 2024, Saks Fifth Avenue)' is a retailer price from Marie Claire's product card. Saks returned 403, so the link is unchecked.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#1.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified"
+      },
+      "reason": "Marie Claire names 'The Reformation Layla Skirt in \"Poinsettia Red\"', worn in episodes 1 and 2, says that color is sold out, and links the Layla Skirt page in its text for other colors (color_sold_out is already set). The style is still made, and this is an outlet identification, so the status is identified, not vintage. Reformation returned 403, so the link is unchecked.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#1.1",
+      "verdict": "fix",
+      "fix": {
+        "name": "Cropped fuzzy cardigan",
+        "status": "vintage"
+      },
+      "reason": "Kline to The Contending: 'That cardigan was something vintage that we found, and we customized it for Joanne by cropping it and re-cutting it.' It is a found vintage piece that was altered, not made for the role, so the status is vintage. The name carries a research note in brackets.",
+      "evidence": "https://thecontending.com/negar-ali-kline-on-putting-all-the-characters-out-there-with-the-costumes-for-nobody-wants-this/"
+    },
+    {
+      "id": "nobody-wants-this#1.2",
+      "verdict": "keep",
+      "reason": "PureWow's text says 'the exact initial necklace she wears is Adina Reyter's Groovy Diamond initial charm necklace', links it to this Anthropologie page, and gives $1,598 and 14k gold. The Contending notes the J charm in the temple scene. Anthropologie returned 403, so the link is unchecked.",
+      "evidence": "https://www.purewow.com/fashion/kristen-bell-nobody-wants-this-necklace"
+    },
+    {
+      "id": "nobody-wants-this#2.0",
+      "verdict": "keep",
+      "reason": "Erin Foster, the show's creator and Favorite Daughter's co-owner, tells Marie Claire the episode-5 pinstripe suit is Favorite Daughter's, so the status is confirmed. Hello!'s text names 'The Favorite Vest, $188' in navy pinstripe and links this exact URL. The page is live in navy pinstripe at $188, with some sizes in stock.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/ ; https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#2.1",
+      "verdict": "fix",
+      "fix": {
+        "price": "$228 (Dec 2026)"
+      },
+      "reason": "Foster confirms the matching Favorite Daughter pants, and Hello!'s text names The Favorite Pant in navy pinstripe. The brand page is live in navy pinstripe, but it now sells for $228; the recorded $188 came from Marie Claire's product card.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/ ; https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#3.0",
+      "verdict": "keep",
+      "reason": "Hello!'s text: 'In the episode where she gets the short-lived ick about Noah, she's wearing blue jeans, Converse platform high-tops... and a striped Siedres Ole Rugby Polo Sweater.' There is no store link, which is right, because Hello! doesn't link the sweater.",
+      "evidence": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#4.0",
+      "verdict": "fix",
+      "fix": {
+        "color": "Brown"
+      },
+      "reason": "Marie Claire's text names 'a twisted cut-out top from Christopher Esber' worn to watch Noah's basketball game in episode seven. Its still (Netflix caption: episode 107) and its alt text show a brown top. Marie Claire's product card links a black version, which rightly isn't used.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#4.1",
+      "verdict": "keep",
+      "reason": "Marie Claire's text: 'the Aje x Outland light wash wide-leg jeans she pairs with a twisted cut-out top from Christopher Esber to watch Noah play basketball in episode seven'.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#5.0",
+      "verdict": "unlink",
+      "reason": "Marie Claire's text names 'the olive green Jesse Kamm sailor pants' worn for the huddle with her mom and sister, so the piece holds. The jessekamm.world page now returns 404 ('Page Not Found'), and the link came from Marie Claire's product card anyway. The '$395 (Oct 2024)' price also came from that card and should go too.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#5.1",
+      "verdict": "keep",
+      "reason": "Marie Claire's text names a 'striped A.L.C. sleeveless knit' worn with the sailor pants. Its still (Netflix caption: episode 108) shows a green-and-navy striped tank, which matches 'Green stripe'. There is rightly no store link, because the A.L.C. Iris Top is only a product-card pick.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#6.0",
+      "verdict": "unlink",
+      "reason": "Kline tells Marie Claire that Bell wore 'the strapless teal column dress' by Alex Perry, so the piece and its confirmed status hold. The Mytheresa 'strapless midi dress' in blue comes from Marie Claire's product card, not its text, and is a different color from the teal worn. Mytheresa served us a bot page, so I couldn't check it.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#6.1",
+      "verdict": "keep",
+      "reason": "Kline to Marie Claire: 'We had to add the Saint Laurent tuxedo jacket because it was so cold.' The text says 'cropped black tuxedo jacket'. There is rightly no store link, because the Saks blazer is a product-card pick.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#7.0",
+      "verdict": "keep",
+      "reason": "Marie Claire's text describes 'the demure navy polka dot dress with a ruffled collar' Joanne ditches before the Havdalah, and Kline calls it 'the discarded Reformation dress'. There is rightly no store link, because the Edalene dress is a product-card pick.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#8.0",
+      "verdict": "keep",
+      "reason": "Hello!'s text: 'Joanne wore a bright red Maje short tweed jacket while on a coffee date with Noah.' No style name is given, so there's no store link.",
+      "evidence": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#9.0",
+      "verdict": "unlink",
+      "reason": "The Gloss's text: a green & Daughter crewneck wool cardigan, altered for Bell, at Noah's basketball game; 'the original shade of green is now sold out, but a similar can be found below', followed by the Ada in pickle green. Who What Wear calls it the exact cardigan 'in a lighter shade'. The link is a different shade from the one worn, and and-daughter.com now returns 404 for it. The Zoe Report doesn't name & Daughter, though the source note says it does.",
+      "evidence": "https://thegloss.ie/nobody-wants-this-a-shopping-list-of-viral-buys-from-season-two-of-the-rom-com/ ; https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits"
+    },
+    {
+      "id": "nobody-wants-this#10.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": "https://www.farfetch.com/uk/shopping/women/khaite-davin-sweater-item-27382842.aspx",
+        "color": "Butter yellow",
+        "price": null
+      },
+      "reason": "Marie Claire's text gives a butter-yellow Khaite sweater in episode 3 but no style; the FWRD 'Zest' link and $1,280 come from its product card. Who What Wear's own text and caption link 'Bell's buttery... Khaite version' to this Farfetch Davin page ('Shop Kristen Bell's exact Khaite jumper'), so that is the article's own link. 'Zest' isn't confirmed by any text. Farfetch returned 403 and FWRD didn't respond, so neither link is checked.",
+      "evidence": "https://www.marieclaire.com/fashion/celebrity-style/nobody-wants-this-season-2-outfits/ ; https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits"
+    },
+    {
+      "id": "nobody-wants-this#11.0",
+      "verdict": "keep",
+      "reason": "The Zoe Report's text says that in the episode after episode 2, Joanne layers 'Reformation's Nell turtleneck under a baby blue button-down', and Marie Claire describes the same look with 'a navy turtleneck'. There is rightly no store link, because the Zoe Report's Nell Knit Top card is a black 'inspired by' pick.",
+      "evidence": "https://www.thezoereport.com/culture/nobody-wants-this-joanne-morgan-style ; https://www.marieclaire.com/fashion/celebrity-style/nobody-wants-this-season-2-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#12.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Ribbed striped polo",
+        "color": "Yellow and olive stripe"
+      },
+      "reason": "Marie Claire's text gives 'a ribbed Bally sweater' one episode after Morgan's episode-3 rugby dress, and its caption calls it 'a striped Bally polo'; the still is captioned episode 204. The name 'Striped knitted polo shirt' is the product card's product name, not the text's. The still shows a yellow polo with olive stripes and a red placket, not red-and-yellow stripes.",
+      "evidence": "https://www.marieclaire.com/fashion/celebrity-style/nobody-wants-this-season-2-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#13.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": "https://www.net-a-porter.com/en-us/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986",
+        "price": "$640 (Nov 2026)"
+      },
+      "reason": "Who What Wear's caption, The Gloss ('the viral Benny leather studded belt by... Khaite') and Hello! all name the black Khaite Benny belt. Hello!'s text links the same Net-a-Porter product on its US site ('Khaite studded belt, $640'). The £500 price came from Who What Wear's product card. Net-a-Porter returned 403, so the link is unchecked.",
+      "evidence": "https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits ; https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#14.0",
+      "verdict": "fix",
+      "fix": {
+        "price": null
+      },
+      "reason": "Who What Wear's caption links 'Toteme polo top' to this Mytheresa page and its card says 'The exact top worn by Bell on screen'; The Gloss's text names the same beige Toteme jersey polo sweater. The link holds. The '£370 (Oct 2025, Mytheresa)' price came from the product card at a retailer. Mytheresa served a bot page, so the link is unchecked.",
+      "evidence": "https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits ; https://thegloss.ie/nobody-wants-this-a-shopping-list-of-viral-buys-from-season-two-of-the-rom-com/"
+    },
+    {
+      "id": "nobody-wants-this#15.0",
+      "verdict": "unlink",
+      "reason": "Marie Claire's text: Joanne swaps her By Far bags 'for a $395 Gaia bag in the tomato red \"Flamma\" colorway' in the season 2 trailer, so the piece holds. The brand URL now redirects to the 'New Arrivals' collection page, so the product page is gone. Marie Claire places the bag in the trailer, while The Zoe Report has a 'cherry red Mansur Gavriel slim shoulder bag' at Abby Kaplan's home; see notes.",
+      "evidence": "https://www.marieclaire.com/fashion/celebrity-style/nobody-wants-this-joanne-mansur-gavriel-bag-leighton-meester/ ; https://www.thezoereport.com/culture/nobody-wants-this-joanne-morgan-style"
+    },
+    {
+      "id": "nobody-wants-this#16.0",
+      "verdict": "keep",
+      "reason": "PureWow's text links 'the Jennifer Meyer engravable nameplate she's gifted from beau Noah' to this page at $1,550. The page is live, 'Yellow Gold Engravable Nameplate Necklace', and in stock, though it now costs $1,950.",
+      "evidence": "https://www.purewow.com/fashion/kristen-bell-nobody-wants-this-necklace"
+    },
+    {
+      "id": "nobody-wants-this#17.0",
+      "verdict": "keep",
+      "reason": "Marie Claire's text: Joanne wears 'A halter-neck New Arrivals dress, to be exact' to Morgan's wedding shower, and Kline says 'She was scripted to wear a white dress'. There is rightly no store link, because the Leia maxi dress is a product-card pick.",
+      "evidence": "https://www.marieclaire.com/fashion/celebrity-style/nobody-wants-this-season-2-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#18.0",
+      "verdict": "keep",
+      "reason": "Marie Claire's text: she arrives at her first conversion class in a 'first day of school' outfit 'complete with a short-sleeved, navy blue sweater and a plaid Prada pencil skirt'. The text links to Marie Claire's runway story, not a product, so no store link is right.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-season-3-outfits-costume-designer-negar-ali-kline/"
+    },
+    {
+      "id": "nobody-wants-this#19.0",
+      "verdict": "keep",
+      "reason": "Marie Claire's paragraph names 'a leopard-print coat from the Amsterdam-based brand Arma' and links 'Arma' to this Farfetch Mietta coat; Kline calls it the 'hero coat'. Farfetch returned 403, so the link is unchecked.",
+      "evidence": "https://www.marieclaire.com/fashion/nobody-wants-this-season-3-outfits-costume-designer-negar-ali-kline/"
+    },
+    {
+      "id": "nobody-wants-this#20.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": "https://www.mytheresa.com/us/en/women/jil-sander-virgin-wool-polo-sweater-pink-p01127595",
+        "price": null,
+        "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+      },
+      "reason": "Marie Claire only captions 'a pale pink sweater with brown corduroy bottoms' and puts the Jil Sander Farfetch link in a product card, so its text doesn't identify the piece. Hello!'s text does ('the baby pink Jil Sander Virgin wool polo sweater') and links a Mytheresa page. Use that link and cite Hello! as the source; the $625 is a product-card retailer price. Mytheresa served a bot page and Farfetch returned 403, so both are unchecked.",
+      "evidence": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/ ; https://www.marieclaire.com/fashion/nobody-wants-this-season-3-outfits-costume-designer-negar-ali-kline/"
+    },
+    {
+      "id": "nobody-wants-this#21.0",
+      "verdict": "keep",
+      "reason": "Hello!'s text: 'She wears the Khaite Fritz Top in Dhalia', linked to this exact FWRD Dahlia page. FWRD didn't respond to us, so the link is unchecked.",
+      "evidence": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#22.0",
+      "verdict": "keep",
+      "reason": "Hello!'s text: 'A backyard party calls for plaid, and Joanne's Rosie Assoulin halterneck checked midi dress', linked to this Farfetch page. Farfetch returned 403, so the link is unchecked.",
+      "evidence": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#23.0",
+      "verdict": "keep",
+      "reason": "Hello!'s text links 'her Sezane Farrow Bag' to this exact sezane.com US glossy-chocolate page (through an affiliate redirect). Sézane returned 403, so the link is unchecked.",
+      "evidence": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#24.0",
+      "verdict": "fix",
+      "fix": {
+        "product_url": "https://spanx.com/products/spanx-boostup-medium-impact-sports-bra",
+        "name": "BoostUp Medium Impact Sports Bra",
+        "color_sold_out": true
+      },
+      "reason": "Hello!'s text: 'Joanne wears the SPANX Medium Impact Sports Bra and matching... Leggings in the brand's deep cove blue', and it links the bra in its text. The page is live as 'SPANX® BoostUp Medium Impact Sports Bra', but only in Vivid White, Very Black and SPANX Red, with no Deep Cove. Link it with color_sold_out (apply-audit.js won't set that; add it by hand).",
+      "evidence": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    },
+    {
+      "id": "nobody-wants-this#24.1",
+      "verdict": "fix",
+      "fix": {
+        "product_url": "https://www.bloomingdales.com/shop/product/spanx-spanxshape-booty-boost-7-8-legging?ID=5036955"
+      },
+      "reason": "Hello!'s text links the 'SPANX Booty Boost 7/8 Leggings' in deep cove to Bloomingdale's with '?ID=5036955'. Our URL drops that product ID, and Bloomingdale's product URLs need it. Bloomingdale's returned 403, so the link and the Deep Cove stock are unchecked.",
+      "evidence": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/"
+    }
+  ]
+}

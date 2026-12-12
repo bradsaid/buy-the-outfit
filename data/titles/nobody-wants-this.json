@@ -24,7 +24,7 @@
           "color": null,
           "price": null,
           "product_url": null,
-          "status": "custom",
+          "status": "vintage",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
           "source_note": "Costume designer Negar Ali Kline to Marie Claire (Oct 2024): the team 'searched far and wide' for a faux chinchilla coat, then had it taken in at the waist. Netflix Tudum calls it a vintage chinchilla coat. The maker isn't named."
         },
@@ -33,7 +33,7 @@
           "brand": "Abercrombie & Fitch",
           "name": "Long-Sleeve Mesh Foldover Bodysuit",
           "color": "Black",
-          "price": "$50 (Oct 2024)",
+          "price": null,
           "product_url": "https://www.abercrombie.com/shop/us/p/long-sleeve-mesh-foldover-bodysuit-56290361",
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
@@ -45,7 +45,7 @@
           "brand": "Khaite",
           "name": "The Bambi Leather Belt",
           "color": null,
-          "price": "$390 (Oct 2024, Saks Fifth Avenue)",
+          "price": null,
           "product_url": "https://www.saksfifthavenue.com/product/khaite-the-bambi-leather-belt-0400020080560.html",
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
@@ -69,7 +69,7 @@
           "color": "Poinsettia Red",
           "price": null,
           "product_url": "https://www.thereformation.com/products/layla-skirt/1312501NCX.html",
-          "status": "vintage",
+          "status": "identified",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
           "source_note": "Marie Claire, Oct 2024: Reformation Layla Skirt in 'Poinsettia Red', worn in episodes 1 and 2; that color was already sold out (other colors sold). Kline to Netflix Tudum (Apr 2025) and The Contending (Jun 2025) on why Joanne had to be in red.",
           "product_url_from": "source article",
@@ -78,11 +78,11 @@
         {
           "category": "cardigan",
           "brand": null,
-          "name": "Cropped fuzzy cardigan (vintage, re-cut for Joanne)",
+          "name": "Cropped fuzzy cardigan",
           "color": "Red",
           "price": null,
           "product_url": null,
-          "status": "custom",
+          "status": "vintage",
           "source": "https://thecontending.com/negar-ali-kline-on-putting-all-the-characters-out-there-with-the-costumes-for-nobody-wants-this/",
           "source_note": "Kline to The Contending (Jun 2025): 'That cardigan was something vintage that we found, and we customized it for Joanne by cropping it and re-cutting it.' Marie Claire (Oct 2024) had credited the cardigan to Reformation; we follow the designer."
         },
@@ -124,7 +124,7 @@
           "brand": "Favorite Daughter",
           "name": "The Favorite Pant",
           "color": "Navy pinstripe",
-          "price": "$188 (Oct 2024)",
+          "price": "$228 (Dec 2026)",
           "product_url": "https://shopfavoritedaughter.com/products/the-favorite-pant-navy-pinstripe",
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
@@ -165,7 +165,7 @@
           "category": "top",
           "brand": "Christopher Esber",
           "name": "Twisted cut-out top",
-          "color": null,
+          "color": "Brown",
           "price": null,
           "product_url": null,
           "status": "identified",
@@ -198,12 +198,13 @@
           "brand": "Jesse Kamm",
           "name": "Sailor Pants",
           "color": "Olive",
-          "price": "$395 (Oct 2024)",
-          "product_url": "https://jessekamm.world/products/sailor-pants-olive",
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
           "source_note": "Marie Claire, Oct 2024.",
-          "product_url_from": "source article"
+          "product_url_from": "source article",
+          "alt_urls": []
         },
         {
           "category": "top",
@@ -232,11 +233,12 @@
           "name": "Strapless column midi dress",
           "color": "Teal",
           "price": null,
-          "product_url": "https://www.mytheresa.com/us/en/women/alex-perry-strapless-midi-dress-blue-p00887956",
+          "product_url": null,
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
           "source_note": "Kline to Marie Claire (Oct 2024) on trying several Alex Perry options: 'she put that dress on and she shut it down.' Netflix Tudum (Apr 2025) also names Alex Perry. Hello! identifies the style as Alex Perry's strapless crepe midi dress (later sold in royal blue).",
-          "product_url_from": "source article"
+          "product_url_from": "source article",
+          "alt_urls": []
         },
         {
           "category": "blazer",
@@ -307,11 +309,12 @@
           "name": "Ada Crewneck Cardigan",
           "color": "Green",
           "price": "€522 (Oct 2025)",
-          "product_url": "https://www.and-daughter.com/collections/cardigans/products/ada-crewneck-cardigan-8024448827507",
+          "product_url": null,
           "status": "identified",
           "source": "https://thegloss.ie/nobody-wants-this-a-shopping-list-of-viral-buys-from-season-two-of-the-rom-com/",
           "source_note": "The Gloss (Oct 2025): green & Daughter crewneck wool cardigan, altered for Bell; the original green had sold out. Who What Wear UK and The Zoe Report also identify the green & Daughter cardigan in this episode.",
-          "product_url_from": "source article"
+          "product_url_from": "source article",
+          "alt_urls": []
         }
       ]
     },
@@ -327,9 +330,9 @@
           "category": "sweater",
           "brand": "Khaite",
           "name": "Davin Cashmere Sweater",
-          "color": "Butter yellow (Zest)",
-          "price": "$1,280 (Oct 2025, FWRD)",
-          "product_url": "https://www.fwrd.com/product-khaite-davin-cashmere-sweater-top-in-zest/KTAH-WK168/",
+          "color": "Butter yellow",
+          "price": null,
+          "product_url": "https://www.farfetch.com/shopping/women/khaite-davin-sweater-item-27382842.aspx",
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/nobody-wants-this-season-2-outfits/",
           "source_note": "Marie Claire (Oct 2025), interviewing Kline: a Khaite sweater worn in episode 3 'made Bell smile off-screen.' Who What Wear UK (Oct 2025) names it the Khaite Davin.",
@@ -369,8 +372,8 @@
         {
           "category": "top",
           "brand": "Bally",
-          "name": "Striped knitted polo shirt",
-          "color": "Red and yellow stripe",
+          "name": "Ribbed striped polo",
+          "color": "Yellow and olive stripe",
           "price": null,
           "product_url": null,
           "status": "identified",
@@ -392,8 +395,8 @@
           "brand": "Khaite",
           "name": "The Benny Studded Leather Belt",
           "color": "Black",
-          "price": "£500 (Oct 2025, Net-a-Porter UK)",
-          "product_url": "https://www.net-a-porter.com/en-gb/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986",
+          "price": "$640 (Nov 2026)",
+          "product_url": "https://www.net-a-porter.com/en-us/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986",
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits",
           "source_note": "Who What Wear UK (Oct 2025); also identified by The Gloss and Hello!. The tee in this look is credited differently by different outlets, so we left it out.",
@@ -414,8 +417,8 @@
           "brand": "Toteme",
           "name": "Jersey Polo Sweater",
           "color": "Beige",
-          "price": "£370 (Oct 2025, Mytheresa)",
-          "product_url": "https://www.mytheresa.com/gb/en/women/toteme-jersey-polo-sweater-beige-p01040496",
+          "price": null,
+          "product_url": "https://www.mytheresa.com/us/en/women/toteme-jersey-polo-sweater-beige-p01040496",
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits",
           "source_note": "Who What Wear UK (Oct 2025): 'The exact top worn by Bell on screen.' The Gloss (Oct 2025) also identifies the Toteme jersey polo sweater.",
@@ -437,11 +440,12 @@
           "name": "Gaia Shoulder Bag",
           "color": "Flamma (tomato red)",
           "price": "$395 (Sept 2025)",
-          "product_url": "https://www.mansurgavriel.com/products/gaia-shoulder-bag-flamma",
+          "product_url": null,
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/nobody-wants-this-joanne-mansur-gavriel-bag-leighton-meester/",
           "source_note": "Marie Claire (Sept 2025) identified the Gaia in 'Flamma' from the trailer; The Zoe Report places the red Mansur Gavriel bag at Abby Kaplan's home. The Gloss says the Gaia is now sold in claret.",
-          "product_url_from": "source article"
+          "product_url_from": "source article",
+          "alt_urls": []
         }
       ]
     },
@@ -543,11 +547,11 @@
           "brand": "Jil Sander",
           "name": "Virgin wool polo sweater",
           "color": "Pale pink",
-          "price": "$625 (Oct 2026, Farfetch)",
-          "product_url": "https://www.farfetch.com/shopping/women/jil-sander-wool-polo-sweater-item-32549311.aspx",
+          "price": null,
+          "product_url": "https://www.mytheresa.com/us/en/women/jil-sander-virgin-wool-polo-sweater-pink-p01127595",
           "status": "identified",
-          "source": "https://www.marieclaire.com/fashion/nobody-wants-this-season-3-outfits-costume-designer-negar-ali-kline/",
-          "source_note": "Marie Claire (Oct 2026) pairs this still with the Jil Sander Wool Polo Sweater; Hello! (Oct/Nov 2026) separately identifies the pink Jil Sander virgin wool polo sweater.",
+          "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
+          "source_note": "Hello! (Nov 2026): 'the baby pink Jil Sander Virgin wool polo sweater', linked in its text to Mytheresa. Marie Claire's season 3 piece shows the look but names the sweater only in a product card.",
           "product_url_from": "source article"
         }
       ]
@@ -629,13 +633,14 @@
         {
           "category": "top",
           "brand": "SPANX",
-          "name": "Medium Impact Sports Bra",
+          "name": "BoostUp Medium Impact Sports Bra",
           "color": "Deep Cove",
           "price": null,
-          "product_url": null,
+          "product_url": "https://spanx.com/products/spanx-boostup-medium-impact-sports-bra",
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
-          "source_note": "Hello! (Oct/Nov 2026)."
+          "source_note": "Hello! (Oct/Nov 2026).",
+          "color_sold_out": true
         },
         {
           "category": "pants",
@@ -643,7 +648,7 @@
           "name": "Booty Boost 7/8 Leggings",
           "color": "Deep Cove",
           "price": null,
-          "product_url": "https://www.bloomingdales.com/shop/product/spanx-spanxshape-booty-boost-7-8-legging",
+          "product_url": "https://www.bloomingdales.com/shop/product/spanx-spanxshape-booty-boost-7-8-legging?ID=5036955",
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
           "source_note": "Hello! (Oct/Nov 2026): matching leggings in the same deep cove blue.",

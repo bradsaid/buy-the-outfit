@@ -22,20 +22,6 @@
       "source": "https://cdn.shopify.com/s/files/1/0258/1672/7588/files/DRESSBOWERYBLACK-GREY_ca8d7c5b-0fa2-4c0e-bd89-f5dc2801d28e.jpg?v=1750778407",
       "fetched": "2026-12-12"
     },
-    "https://www.fwrd.com/product-khaite-davin-cashmere-sweater-top-in-zest/KTAH-WK168/": {
-      "image": "products/khaite-davin-cashmere-sweater-deb0d3.jpg",
-      "w": 387,
-      "h": 580,
-      "source": "https://is8.fwrdassets.com/images/p/fw/p/KTAH-WK168_V1.jpg",
-      "fetched": "2026-12-12"
-    },
-    "https://www.net-a-porter.com/en-gb/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986": {
-      "image": "products/khaite-the-benny-studded-leather-belt-3e68f4.jpg",
-      "w": 450,
-      "h": 600,
-      "source": "https://www.net-a-porter.com/variants/images/1647597331540986/in/w2000_q60.jpg",
-      "fetched": "2026-12-12"
-    },
     "https://www.fwrd.com/product-khaite-fritz-top-in-dahlia/KTAH-WS284/": {
       "image": "products/khaite-fritz-top-84d25b.jpg",
       "w": 387,
@@ -775,36 +761,6 @@
       "file": "data/titles/nobody-wants-this.json",
       "tried": "2026-12-12"
     },
-    "https://jessekamm.world/products/sailor-pants-olive": {
-      "reason": "page HTTP 429",
-      "label": "Jesse Kamm Sailor Pants",
-      "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.mytheresa.com/us/en/women/alex-perry-strapless-midi-dress-blue-p00887956": {
-      "reason": "no product photo named on the page",
-      "label": "Alex Perry Strapless column midi dress",
-      "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.and-daughter.com/collections/cardigans/products/ada-crewneck-cardigan-8024448827507": {
-      "reason": "page HTTP 429",
-      "label": "& Daughter Ada Crewneck Cardigan",
-      "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.mytheresa.com/gb/en/women/toteme-jersey-polo-sweater-beige-p01040496": {
-      "reason": "no product photo named on the page",
-      "label": "Toteme Jersey Polo Sweater",
-      "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.mansurgavriel.com/products/gaia-shoulder-bag-flamma": {
-      "reason": "page HTTP 429",
-      "label": "Mansur Gavriel Gaia Shoulder Bag",
-      "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-12"
-    },
     "https://jennifermeyer.com/collections/personalization/products/custom-yellow-gold-engravable-nameplate-necklace": {
       "reason": "page HTTP 429",
       "label": "Jennifer Meyer Engravable Nameplate Necklace",
@@ -814,12 +770,6 @@
     "https://www.farfetch.com/shopping/women/arma-mietta-buttoned-animal-print-coat-item-34417069.aspx": {
       "reason": "no product photo named on the page",
       "label": "Arma Mietta buttoned animal-print coat",
-      "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.farfetch.com/shopping/women/jil-sander-wool-polo-sweater-item-32549311.aspx": {
-      "reason": "no product photo named on the page",
-      "label": "Jil Sander Virgin wool polo sweater",
       "file": "data/titles/nobody-wants-this.json",
       "tried": "2026-12-12"
     },
@@ -835,21 +785,9 @@
       "file": "data/titles/nobody-wants-this.json",
       "tried": "2026-12-12"
     },
-    "https://www.bloomingdales.com/shop/product/spanx-spanxshape-booty-boost-7-8-legging": {
-      "reason": "page HTTP 400",
-      "label": "SPANX Booty Boost 7/8 Leggings",
-      "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-12"
-    },
     "https://rellery.com/products/dainty-marigold-necklace": {
       "reason": "page HTTP 429",
       "label": "Rellery Marigold necklace",
-      "file": "data/titles/only-murders-in-the-building.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.theoutnet.com/en-us/shop/product/jacquemus/jackets/casual-jackets/liamo-cropped-linen-jacket/1647597332521645": {
-      "reason": "page HTTP 404",
-      "label": "Jacquemus Liamo cropped linen jacket",
       "file": "data/titles/only-murders-in-the-building.json",
       "tried": "2026-12-12"
     },
@@ -1379,6 +1317,36 @@
       "reason": "page HTTP 429",
       "label": "Paris Texas Nadia Boot",
       "file": "data/appearances/florence-pugh.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.farfetch.com/shopping/women/khaite-davin-sweater-item-27382842.aspx": {
+      "reason": "page HTTP 403",
+      "label": "Khaite Davin Cashmere Sweater",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986": {
+      "reason": "page HTTP 403",
+      "label": "Khaite The Benny Studded Leather Belt",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.mytheresa.com/us/en/women/toteme-jersey-polo-sweater-beige-p01040496": {
+      "reason": "page title doesn't name the product: \"Women's Luxury Fashion & Designer Shopping | Mytheresa\"",
+      "label": "Toteme Jersey Polo Sweater",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.mytheresa.com/us/en/women/jil-sander-virgin-wool-polo-sweater-pink-p01127595": {
+      "reason": "page title doesn't name the product: \"Women's Luxury Fashion & Designer Shopping | Mytheresa\"",
+      "label": "Jil Sander Virgin wool polo sweater",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.bloomingdales.com/shop/product/spanx-spanxshape-booty-boost-7-8-legging?ID=5036955": {
+      "reason": "page HTTP 403",
+      "label": "SPANX Booty Boost 7/8 Leggings",
+      "file": "data/titles/nobody-wants-this.json",
       "tried": "2026-12-12"
     }
   }

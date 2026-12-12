@@ -20,7 +20,7 @@ const { verdicts = [] } = JSON.parse(fs.readFileSync(auditFile, 'utf8'));
 
 const titles = new Map();
 const titleFile = (s) => path.join(ROOT, 'data/titles', `${s}.json`);
-const FIELDS = ['color', 'name', 'status', 'product_url', 'alt_urls', 'brand', 'price'];
+const FIELDS = ['color', 'name', 'status', 'product_url', 'alt_urls', 'brand', 'price', 'source', 'source_note', 'color_sold_out', 'photo'];
 const counts = {};
 const drops = new Set();
 for (const v of verdicts) {
