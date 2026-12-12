@@ -1,0 +1,358 @@
+{
+  "appearances": [
+    {
+      "celeb": "margot-robbie",
+      "date": "2026-06-25",
+      "event": "RH London, The Gallery in Mayfair unveiling",
+      "place": "London (Mayfair)",
+      "kind": "event",
+      "summary": "All-black The Row look: a fitted Bastien jacket, cropped Kalyan shorts and the Elise bag, with pointed kitten heels",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "The Row",
+          "name": "Bastien cotton jacket",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/margot-robbie-culottes-the-row/",
+          "source_note": "Woman & Home, identified with a link to this jacket in an all-black The Row look, Jul 2026"
+        },
+        {
+          "category": "shorts",
+          "brand": "The Row",
+          "name": "Kalyan Short",
+          "color": "Black",
+          "price": "$1,200 (Dec 2026)",
+          "product_url": "https://www.therow.com/products/kalyan-short-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/margot-robbie-culottes-the-row/",
+          "source_note": "Woman & Home, identified with a link to the Kalyan Short in black, Jul 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "The Row",
+          "name": "Elise Bag",
+          "color": "Black",
+          "price": "$4,400 (Dec 2026)",
+          "product_url": "https://www.net-a-porter.com/en-us/shop/product/the-row/bags/shoulder-bags/elise-leather-shoulder-bag/46376663163049277",
+          "alt_urls": [
+            "https://www.therow.com/products/elise-black-new-ang"
+          ],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/margot-robbie-culottes-the-row/",
+          "source_note": "Woman & Home, identified by name with a link to this Net-a-Porter page, Jul 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "date": "2026-05-12",
+      "event": "1536 West End opening night",
+      "place": "London (Ambassadors Theatre)",
+      "kind": "premiere",
+      "summary": "Cropped black McQueen military jacket with gold frogging over a black tee, low-rise McQueen trousers and a black Manta clutch",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "McQueen",
+          "name": "Military jacket with embroidered frogging",
+          "color": "Black and gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/margot-robbie-military-jacket-bumsters",
+          "source_note": "W Magazine, identified as McQueen spring 2026, May 2026; Coveteur describes black wool with gold embroidered frogging"
+        },
+        {
+          "category": "pants",
+          "brand": "McQueen",
+          "name": "Low-rise bumster trousers",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/margot-robbie-military-jacket-bumsters",
+          "source_note": "W Magazine, identified (McQueen bumsters), May 2026; Woman & Home also says the trousers are McQueen"
+        },
+        {
+          "category": "bag",
+          "brand": "McQueen",
+          "name": "Manta Clutch",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.alexandermcqueen.com/en-us/pr/manta-clutch-8613741VDXA1000.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/fashion-news/margot-robbie-military-jacket-and-black-trousers/",
+          "source_note": "Woman & Home, identified with a link to this clutch (Manta black clutch bag), May 2026; Coveteur also names a McQueen Manta clutch"
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "date": "2026-03-16",
+      "event": "Ready or Not 2: Here I Come screening",
+      "place": "Los Angeles (AMC at The Grove)",
+      "kind": "event",
+      "summary": "Strapless black With Jéan mini with a grommet belt, Khaite pointed ankle boots and a chestnut Petar Petrov leather bomber",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "With Jéan",
+          "name": "Luca Dress",
+          "color": "Black",
+          "price": "$239 (Mar 2026)",
+          "product_url": "https://withjean.com/products/luca-dress-black",
+          "alt_urls": [
+            "https://www.revolve.com/with-jean-luca-dress-in-black/dp/WITR-WD20/"
+          ],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/margot-robbie-black-mini-dress-leather-jacket-boots-los-angeles",
+          "source_note": "W Magazine, identified (With Jéan's Luca dress), Mar 2026; Marie Claire also names the Luca Dress"
+        },
+        {
+          "category": "boots",
+          "brand": "Khaite",
+          "name": "Clive Ankle Boot",
+          "color": "Black",
+          "price": "$1,680 (Mar 2026)",
+          "product_url": "https://www.net-a-porter.com/en-us/shop/product/khaite/shoes/ankle/clive-leather-boots/46376663162859084",
+          "alt_urls": [
+            "https://khaite.com/products/clive-ankle-boot-35-in-black-leather"
+          ],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/margot-robbie-black-mini-dress-leather-jacket-boots-los-angeles",
+          "source_note": "W Magazine, identified (Khaite's Clive boots), Mar 2026; Marie Claire calls them Khaite's black leather ankle boots; Who What Wear links this Net-a-Porter page on her Mar 28 rewear of the outfit"
+        },
+        {
+          "category": "jacket",
+          "brand": "Petar Petrov",
+          "name": "The Sentinel Jacket",
+          "color": "Chestnut",
+          "price": "$4,300 (Mar 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/mini-dress-and-western-boots-outfit-margot-robbie",
+          "source_note": "Who What Wear, identified by name on her Mar 28 2026 rewear of this outfit; Marie Claire (Mar 2026) names a chestnut-brown Petar Petrov leather bomber at the screening and reports the Mar 28 look as the same outfit"
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "date": "2026-01-26",
+      "event": "Jimmy Kimmel Live!",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "summary": "Sheer black McQueen spring 2026 lace minidress with McQueen horn-heel sandals, a black Manta clutch and Jessica McCormack diamond hoops",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "McQueen",
+          "name": "Sheer lace minidress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+          "source_note": "The Zoe Report, identified as McQueen spring/summer 2026 ready-to-wear, Jan 2026; W Magazine and Footwear News (WWD) also name McQueen"
+        },
+        {
+          "category": "shoes",
+          "brand": "McQueen",
+          "name": "Horn-heel T-strap sandals",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/margot-robbie-mcqueen-rosary-sandals-jimmy-kimmel-1238526909/",
+          "source_note": "Footwear News (WWD), identified as McQueen spring 2026 horn-heel sandals, Jan 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "McQueen",
+          "name": "Manta Clutch",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.alexandermcqueen.com/en-us/pr/manta-clutch-8613741VDXA1000.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/margot-robbie-mcqueen-rosary-sandals-jimmy-kimmel-1238526909/",
+          "source_note": "Footwear News (WWD), identified as a black McQueen Manta clutch, Jan 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "Jessica McCormack",
+          "name": "7.50ct Pear-Shaped Diamond Gypset Hoop Earrings",
+          "color": "Diamond",
+          "price": null,
+          "product_url": "https://www.jessicamccormack.com/products/7-50ct-pear-shaped-diamond-gypset-hoop-earrings",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/margot-robbie-mcqueen-rosary-sandals-jimmy-kimmel-1238526909/",
+          "source_note": "Footwear News (WWD), identified by name (7.50-carat pear-shaped Diamond Gypset hoops), Jan 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "date": "2025-09-16",
+      "event": "A Big Bold Beautiful Journey press tour, New York",
+      "place": "New York (SoHo)",
+      "kind": "press tour",
+      "summary": "Tobacco Christopher Esber Resort 2026 set of a strapless bustier and low-rise suede midi skirt with Khaite Loulou sandals",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Christopher Esber",
+          "name": "Strapless bustier",
+          "color": "Tobacco",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+          "source_note": "Grazia, identified as Christopher Esber Resort 2026, Sep 2025; Marie Claire names it Look 6 of that collection"
+        },
+        {
+          "category": "skirt",
+          "brand": "Christopher Esber",
+          "name": "Low-rise suede midi skirt",
+          "color": "Tobacco",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+          "source_note": "Grazia, identified as Christopher Esber Resort 2026, Sep 2025"
+        },
+        {
+          "category": "shoes",
+          "brand": "Khaite",
+          "name": "Loulou Sandal",
+          "color": "Cigar",
+          "price": "$920 (Sep 2025)",
+          "product_url": "https://www.neimanmarcus.com/p/khaite-loulou-nappa-leather-sandals-prod280280409",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/suede-pencil-skirt-margot-robbie",
+          "source_note": "Who What Wear, identified as Khaite's brown Loulou sandals with a link to the Cigar colorway, Sep 2025; Footwear News (WWD) names Loulou sandals in Cigar Leather"
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "date": "2025-09-11",
+      "event": "A Big Bold Beautiful Journey UK premiere",
+      "place": "London (Odeon Luxe Leicester Square)",
+      "kind": "premiere",
+      "summary": "Sheer beaded Armani Privé spring 2025 couture slip gown with silver crystal Aquazzura Love Struck sandals",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Armani Privé",
+          "name": "Beaded tulle slip gown",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+          "source_note": "Grazia, identified as Armani Privé Spring 2025 Haute Couture, Sep 2025; Coveteur and Footwear News (WWD) agree"
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Love Struck Sandal 105",
+          "color": "Silver",
+          "price": null,
+          "product_url": "https://www.mytheresa.com/us/en/women/aquazzura-love-struck-embellished-leather-sandals-silver-p01077839",
+          "alt_urls": [
+            "https://www.farfetch.com/shopping/women/aquazzura-105mm-love-struck-crystal-embellished-sandals-item-31327288.aspx"
+          ],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/margot-robbie-armani-prive-dress-aquazzura-sandals-london-1238144533/",
+          "source_note": "Footwear News (WWD), identified by name with a link to this Mytheresa page (silver, 105mm), Sep 2025; Grazia also names silver Aquazzura sandals"
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "date": "2025-09-11",
+      "event": "A Big Bold Beautiful Journey London photocall",
+      "place": "London (The Corinthia)",
+      "kind": "photo call",
+      "summary": "Archival Mugler Fall 1998 cone bralette, high-slit pencil skirt and draped blush coat with blush Louboutin Iriza pumps",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Mugler",
+          "name": "Cone bralette",
+          "color": "Blush pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+          "source_note": "Grazia, identified as Thierry Mugler Fall 1998, Sep 2025; Coveteur describes a blush pink satin bra"
+        },
+        {
+          "category": "skirt",
+          "brand": "Mugler",
+          "name": "High-slit pencil skirt",
+          "color": "Beige",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+          "source_note": "Grazia, identified as Thierry Mugler Fall 1998, Sep 2025; Footwear News (WWD) describes a beige high-waist pencil skirt"
+        },
+        {
+          "category": "coat",
+          "brand": "Mugler",
+          "name": "Matching coat",
+          "color": "Blush",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://coveteur.com/margot-robbie-a-big-bold-beautiful-journey-press-tour-looks",
+          "source_note": "Coveteur, identified as part of the Mugler Fall/Winter 1998 look, Sep 2025; Footwear News (WWD) calls it a blush peacoat"
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Iriza 100 mm Pumps",
+          "color": "Blush",
+          "price": "$945 (Dec 2026)",
+          "product_url": "https://us.christianlouboutin.com/us_en/iriza-blush-3130524pk1a.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/margot-robbie-louboutin-big-bold-beautiful-journey-london-1238137019/",
+          "source_note": "Footwear News (WWD), identified as Iriza pumps in blush patent calf leather with a 100mm heel, Sep 2025"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Khaite x Oliver Peoples",
+          "name": "1969C",
+          "color": "Transparent",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/margot-robbie-louboutin-big-bold-beautiful-journey-london-1238137019/",
+          "source_note": "Footwear News (WWD), identified (Khaite x Oliver Peoples 1969C), Sep 2025; Bustle describes transparent oval sunglasses"
+        }
+      ]
+    }
+  ]
+}

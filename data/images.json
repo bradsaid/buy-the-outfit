@@ -588,6 +588,34 @@
       "h": 460,
       "source": "https://media.jimmychoo.com/image/upload/q_auto:best,f_auto,dpr_2.0,w_230,h_230,c_fit/USPROD_PRODUCT/images/original/ROMY85SUE_010003_SIDE_vg350.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/the-row/bags/shoulder-bags/elise-leather-shoulder-bag/46376663163049277": {
+      "image": "products/the-row-elise-bag-ff5aac.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.net-a-porter.com/variants/images/46376663163049277/in/w2000_q60.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.alexandermcqueen.com/en-us/pr/manta-clutch-8613741VDXA1000.html": {
+      "image": "products/mcqueen-manta-clutch-eeaf78.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://amq-mcq.dam.kering.com/asset/8677c6e7-36a3-453f-a963-12852b355de9/eCom/8613741VDXA1000_F.jpg?v=4",
+      "fetched": "2026-12-12"
+    },
+    "https://www.revolve.com/with-jean-luca-dress-in-black/dp/WITR-WD20/": {
+      "image": "products/with-jean-luca-dress-3e9f76.jpg",
+      "w": 350,
+      "h": 600,
+      "source": "https://is8.revolveassets.com/images/p4/n/d/WITR-WD20_V1.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/khaite/shoes/ankle/clive-leather-boots/46376663162859084": {
+      "image": "products/khaite-clive-ankle-boot-e89e75.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.net-a-porter.com/variants/images/46376663162859084/in/w2000_q60.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1207,6 +1235,48 @@
       "reason": "page HTTP 429",
       "label": "The Row Parker Bag",
       "file": "data/appearances/ariana-grande.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.therow.com/products/kalyan-short-black": {
+      "reason": "page HTTP 429",
+      "label": "The Row Kalyan Short",
+      "file": "data/appearances/margot-robbie.json",
+      "tried": "2026-12-12"
+    },
+    "https://withjean.com/products/luca-dress-black": {
+      "reason": "page HTTP 429",
+      "label": "With Jéan Luca Dress",
+      "file": "data/appearances/margot-robbie.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.jessicamccormack.com/products/7-50ct-pear-shaped-diamond-gypset-hoop-earrings": {
+      "reason": "page HTTP 429",
+      "label": "Jessica McCormack 7.50ct Pear-Shaped Diamond Gypset Hoop Earrings",
+      "file": "data/appearances/margot-robbie.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.neimanmarcus.com/p/khaite-loulou-nappa-leather-sandals-prod280280409": {
+      "reason": "page HTTP 403",
+      "label": "Khaite Loulou Sandal",
+      "file": "data/appearances/margot-robbie.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.mytheresa.com/us/en/women/aquazzura-love-struck-embellished-leather-sandals-silver-p01077839": {
+      "reason": "no product photo named on the page",
+      "label": "Aquazzura Love Struck Sandal 105",
+      "file": "data/appearances/margot-robbie.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.farfetch.com/shopping/women/aquazzura-105mm-love-struck-crystal-embellished-sandals-item-31327288.aspx": {
+      "reason": "no product photo named on the page",
+      "label": "Aquazzura Love Struck Sandal 105",
+      "file": "data/appearances/margot-robbie.json",
+      "tried": "2026-12-12"
+    },
+    "https://us.christianlouboutin.com/us_en/iriza-blush-3130524pk1a.html": {
+      "reason": "page HTTP 403",
+      "label": "Christian Louboutin Iriza 100 mm Pumps",
+      "file": "data/appearances/margot-robbie.json",
       "tried": "2026-12-12"
     }
   }
