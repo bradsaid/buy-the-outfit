@@ -26,7 +26,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.yahoo.com/lifestyle/only-murders-costume-designer-dana-194400185.html",
-          "source_note": "Costume designer Dana Covarrubias names 'that marigold Michael Kors cropped jacket' in a Q&A with Cosmopolitan (Emma Baty), Aug 22, 2022; also confirmed in CinemaBlend (Sept 2023) and ELLE.com (Sept 6, 2023). Season 1 piece; current availability unknown."
+          "source_note": "Costume designer Dana Covarrubias to Cosmopolitan (Emma Baty), Aug 22, 2022, on the scene 'where Selena Gomez is walking down the street wearing that marigold Michael Kors cropped jacket.' ELLE.com (Lauren Puckett-Pope, Sept 6, 2023) places the 'yellow faux fur jacket' in Mabel's first look in episode 1."
         },
         {
           "category": "boots",
@@ -94,7 +94,7 @@
         {
           "category": "dress",
           "brand": "Farm Rio",
-          "name": "Red mini dress",
+          "name": "Dress",
           "color": "Crimson",
           "price": null,
           "product_url": null,
@@ -118,11 +118,12 @@
           "brand": "Rellery",
           "name": "Marigold necklace",
           "color": "Gold",
-          "price": "$155 (ELLE.com shop card, Sept 6, 2023)",
-          "product_url": "https://rellery.com/products/dainty-marigold-necklace",
+          "price": null,
+          "product_url": null,
           "status": "confirmed",
           "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
-          "source_note": "Covarrubias told ELLE.com (Sept 6, 2023) she used Rellery marigold necklaces, which Gomez wears with multiple looks across seasons, including the season 1 premiere: 'Marigolds are very important in Mexican iconography and culture.' ELLE's card names it 'Marigold Initial Necklace'; the exact style per scene isn't specified. Also mentioned by E! News, Aug 2022."
+          "source_note": "Costume designer Dana Covarrubias to ELLE.com (Lauren Puckett-Pope), Sept 6, 2023: she used a pair of Rellery necklaces, worn with multiple looks across the first three seasons, that 'have two little tiny engraved marigolds on them.' E! News (Aug 2022) describes them as 'two gold chain necklaces from Rellery.'",
+          "alt_urls": []
         }
       ]
     },
@@ -158,9 +159,9 @@
         {
           "category": "dress",
           "brand": "Rotate Birger Christensen",
-          "name": "Sequin-Embellished Mini Dress",
+          "name": "Sequin-covered mini dress",
           "color": "Teal green",
-          "price": "$325 (W Magazine shop link, Sept 12, 2024)",
+          "price": null,
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
@@ -192,20 +193,21 @@
         {
           "category": "skirt",
           "brand": "Aritzia",
-          "name": "Olive Micro Skirt",
+          "name": "Pleated mini skirt",
           "color": null,
-          "price": "$88 (W Magazine, Sept 12, 2024)",
-          "product_url": "https://www.aritzia.com/us/en/product/olive-micro-skirt/116002.html",
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
-          "source_note": "W Magazine, Sept 12, 2024: 'pleated Aritiza [sic] mini-skirt'; product name from W's link."
+          "source_note": "W Magazine (Fawnia Soo Hoo), Sept 12, 2024: 'a khaki Jacquemus cropped linen jacket and pleated Aritiza [sic] mini-skirt.'",
+          "alt_urls": []
         },
         {
           "category": "sweater",
           "brand": "Helmut Lang",
           "name": "Turtleneck",
           "color": "Black",
-          "price": "$135 (W Magazine, Sept 12, 2024)",
+          "price": null,
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
@@ -225,12 +227,12 @@
           "category": "skirt",
           "brand": "Akris Punto",
           "name": "Buffalo Check Wrap Miniskirt",
-          "color": "Black and white",
+          "color": "Black and white buffalo plaid",
           "price": null,
           "product_url": null,
-          "status": "vintage",
-          "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
-          "source_note": "Identified by W Magazine (Sept 12, 2024) and ELLE.com (Erica Gonzales, Oct 29, 2024, via AOL). ELLE says the exact skirt is sold out."
+          "status": "identified",
+          "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
+          "source_note": "W Magazine (Fawnia Soo Hoo), Sept 12, 2024: at the murder board in episode 3, 'a black-and-white buffalo plaid Akris miniskirt' (linked in the text to Nordstrom's Akris Punto Buffalo Check Wrap Miniskirt). ELLE.com (Oct 29, 2024) says the skirt is sold out."
         },
         {
           "category": "jacket",
@@ -260,7 +262,7 @@
           "color": "Multicolor patchwork",
           "price": null,
           "product_url": null,
-          "status": "vintage",
+          "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
           "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024, via AOL: the coat 'only appears in the last scene of episode 4'; 'the exact match from Rixo is sold out.'"
         }
@@ -277,9 +279,9 @@
         {
           "category": "coat",
           "brand": "Sandro",
-          "name": "Vino Pleated Trench Coat",
+          "name": "Pleated trench coat",
           "color": null,
-          "price": "$790 (W Magazine shop link, Sept 12, 2024)",
+          "price": null,
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
@@ -330,13 +332,14 @@
         {
           "category": "boots",
           "brand": "Alohas",
-          "name": "Blair two-tone ankle boots",
-          "color": "Black/cream",
+          "name": "Two-tone boots",
+          "color": null,
           "price": null,
-          "product_url": "https://alohas.com/en-us/products/blair-black-cream",
+          "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
-          "source_note": "ELLE.com, Oct 29, 2024: 'She completes the fall-appropriate ensemble with a striped sweater, leather mini skirt, and Alohas two-tone boots.' Style name from ELLE's link."
+          "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024, via AOL: 'She completes the fall-appropriate ensemble with a striped sweater, leather mini skirt, and Alohas two-tone boots.'",
+          "alt_urls": []
         }
       ]
     },
@@ -351,13 +354,14 @@
         {
           "category": "skirt",
           "brand": "Cinq à Sept",
-          "name": "Ciara Skirt",
-          "color": "Navy/white",
+          "name": "Contrast-stitch skirt",
+          "color": null,
           "price": null,
-          "product_url": "https://cinqasept.nyc/products/ciara-skirt-in-navy-white",
+          "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
-          "source_note": "ELLE.com, Oct 29, 2024: 'Mabel continues her chic skirt streak with this contrast-stitch number from Cinq à Sept.' Style name from ELLE's link."
+          "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024, via AOL: 'Mabel continues her chic skirt streak with this contrast-stitch number from Cinq à Sept.'",
+          "alt_urls": []
         }
       ]
     },
@@ -376,7 +380,7 @@
           "color": "Two-tone",
           "price": null,
           "product_url": null,
-          "status": "vintage",
+          "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
           "source_note": "ELLE.com, Oct 29, 2024: 'Mabel wraps her vibrant top with a two-tone coat by Alice & Olivia'; ELLE says the exact version is sold out."
         }
@@ -397,7 +401,7 @@
           "color": "Barbie pink",
           "price": null,
           "product_url": null,
-          "status": "vintage",
+          "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
           "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024: 'She wore a Barbie-pink Rebecca Valance [sic] puff sleeve dress with side slits'; exact style sold out."
         }
@@ -414,13 +418,14 @@
         {
           "category": "coat",
           "brand": "Favorite Daughter",
-          "name": "The Charles Trench",
-          "color": "Warm sand pinstripe",
-          "price": "$428 (ELLE.com, Oct 28, 2025)",
-          "product_url": "https://shopfavoritedaughter.com/products/the-charles-trench-warm-sand-pinstripe",
+          "name": "Pinstriped coat",
+          "color": "Cream pinstripe",
+          "price": null,
+          "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
-          "source_note": "ELLE.com (Erica Gonzales), Oct 28, 2025, via Yahoo: 'This cream pinstriped number by Favorite Daughter'; photo captioned with the episode. Style name from ELLE's shop link."
+          "source_note": "ELLE.com (Erica Gonzales), Oct 28, 2025, via Yahoo: 'This cream pinstriped number by Favorite Daughter'; ELLE's still is captioned with the episode, 'Dirty Birds'.",
+          "alt_urls": []
         }
       ]
     },
@@ -435,7 +440,7 @@
         {
           "category": "set",
           "brand": "Veronica Beard",
-          "name": "Blue suit set",
+          "name": "Set",
           "color": "Blue",
           "price": null,
           "product_url": null,
@@ -457,8 +462,8 @@
           "category": "dress",
           "brand": "Retrofête",
           "name": "Aura Dress",
-          "color": "Gold metallic",
-          "price": "$1,998 (ELLE.com, Oct 28, 2025)",
+          "color": "Gold",
+          "price": "$2,198 (Dec 2026)",
           "product_url": "https://retrofete.com/products/aura-dress-gld",
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
@@ -502,7 +507,7 @@
           "color": "Rainbow ombré",
           "price": null,
           "product_url": null,
-          "status": "vintage",
+          "status": "identified",
           "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
           "source_note": "ELLE.com, Oct 28, 2025: 'The exact cardigan from Mother is sold out.'"
         }
@@ -519,11 +524,11 @@
         {
           "category": "dress",
           "brand": "Ramy Brook",
-          "name": "Sleeveless shift dress with leather and silver buttons",
+          "name": "Sleeveless shift dress",
           "color": "Black",
           "price": null,
           "product_url": null,
-          "status": "vintage",
+          "status": "identified",
           "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
           "source_note": "ELLE.com, Oct 28, 2025: 'The exact dress is sold out from Ramy Brook.'"
         }
@@ -540,7 +545,7 @@
         {
           "category": "tights",
           "brand": "Sheertex",
-          "name": "Sheer tights",
+          "name": "Tights",
           "color": null,
           "price": null,
           "product_url": null,
@@ -551,7 +556,7 @@
         {
           "category": "earrings",
           "brand": "Jennifer Fisher",
-          "name": "Hoop earrings (various styles)",
+          "name": "Hoop earrings",
           "color": null,
           "price": null,
           "product_url": null,

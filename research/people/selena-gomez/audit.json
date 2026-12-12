@@ -1,0 +1,271 @@
+{
+  "verdicts": [
+    {
+      "id": "only-murders-in-the-building#0.0",
+      "verdict": "fix",
+      "fix": {
+        "source_note": "Costume designer Dana Covarrubias to Cosmopolitan (Emma Baty), Aug 22, 2022, on the scene 'where Selena Gomez is walking down the street wearing that marigold Michael Kors cropped jacket.' ELLE.com (Lauren Puckett-Pope, Sept 6, 2023) places the 'yellow faux fur jacket' in Mabel's first look in episode 1."
+      },
+      "reason": "Covarrubias tells Cosmopolitan about the scene 'where Selena Gomez is walking down the street wearing that marigold Michael Kors cropped jacket', and ELLE (2023) puts the 'yellow faux fur jacket' in Mabel's first look in episode 1, so the piece, color and 'confirmed' hold. The note ends with a hedge the pages don't support ('Season 1 piece; current availability unknown'), and the site prints source_note.",
+      "evidence": "https://www.yahoo.com/lifestyle/only-murders-costume-designer-dana-194400185.html"
+    },
+    {
+      "id": "only-murders-in-the-building#0.1",
+      "verdict": "keep",
+      "reason": "ELLE, S1E1 first look: 'The sweater and pants were both thrifted, while the coat is Michael Kors and the boots Kurt Geiger.' The in-text Kurt Geiger link goes to a boots category page, not a product, so no store link is right.",
+      "evidence": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#1.0",
+      "verdict": "keep",
+      "reason": "ELLE, S1E4, the last look as she heads out of the Arconia: 'The luxurious teddy coat Mabel wears is by Sies Marjan', with Covarrubias on removing its noisy lining. The text links only the brand's home page; the label has closed, so 'vintage' (no longer made) is right.",
+      "evidence": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#2.0",
+      "verdict": "keep",
+      "reason": "ELLE, S2E3: 'this lime-green checkered cardigan look ... the eye-catching piece is undoubtedly the sweater from Lisa Says Gah.' Brand, piece and color match; the only card is another brand's lookalike, and no link is recorded.",
+      "evidence": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#3.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Dress"
+      },
+      "reason": "ELLE, S3E5: 'Mabel sports this rich crimson dress from Farm Rio.' The text never says mini; that word came from the card's 'Red Shiny Flowers Mini Dress', and ELLE's still is cropped at the waist.",
+      "evidence": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#3.1",
+      "verdict": "keep",
+      "reason": "ELLE, S3E5: the Farm Rio dress is 'paired with a simple Zara pearl bag.' Matches; no link recorded.",
+      "evidence": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#3.2",
+      "verdict": "fix",
+      "fix": {
+        "product_url": null,
+        "alt_urls": [],
+        "price": null,
+        "source_note": "Costume designer Dana Covarrubias to ELLE.com (Lauren Puckett-Pope), Sept 6, 2023: she used a pair of Rellery necklaces, worn with multiple looks across the first three seasons, that 'have two little tiny engraved marigolds on them.' E! News (Aug 2022) describes them as 'two gold chain necklaces from Rellery.'"
+      },
+      "reason": "In the S3E5 section Covarrubias names 'a pair of Rellery necklaces' with 'two little tiny engraved marigolds on them', so the piece holds. But the rellery.com link and the $155 price come from ELLE's 'Marigold Initial Necklace' product card, which no text names, and the note's 'including the season 1 premiere' isn't on the page.",
+      "evidence": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#4.0",
+      "verdict": "keep",
+      "reason": "CinemaBlend lists the brands Covarrubias named: 'Mabel wore lots of Oxfords this season for shoes, and many of the pairs were by Angela Scott' (season 3, published during its run). The source supports it, but there's no single pair, scene or link (see notes).",
+      "evidence": "https://www.cinemablend.com/interviews/how-to-dress-like-selena-gomez-in-only-murders-in-the-building-costume-designer"
+    },
+    {
+      "id": "only-murders-in-the-building#5.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Sequin-covered mini dress",
+        "price": null
+      },
+      "reason": "W's text: Mabel 'walks into a Hollywood Hills industry party in a glittering, sequin-covered teal green mini-dress by Rotate.' The name 'Sequin-Embellished Mini Dress' and the $325 come from W's Farfetch product card, not the text.",
+      "evidence": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4"
+    },
+    {
+      "id": "only-murders-in-the-building#6.0",
+      "verdict": "keep",
+      "reason": "W's text links 'a khaki Jacquemus cropped linen jacket' to The Outnet's Liamo cropped linen jacket, so name and color hold. The linked Canadian page and the US one both return 404 now, so product_url stays null.",
+      "evidence": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4"
+    },
+    {
+      "id": "only-murders-in-the-building#6.1",
+      "verdict": "fix",
+      "fix": {
+        "name": "Pleated mini skirt",
+        "price": null,
+        "product_url": null,
+        "alt_urls": [],
+        "source_note": "W Magazine (Fawnia Soo Hoo), Sept 12, 2024: 'a khaki Jacquemus cropped linen jacket and pleated Aritiza [sic] mini-skirt.'"
+      },
+      "reason": "W's text says only 'pleated Aritiza [sic] mini-skirt'. 'Olive Micro Skirt', the aritzia.com link and the $88 all come from W's product card. ELLE's card offers the same Aritzia skirt, but that's a card too.",
+      "evidence": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4"
+    },
+    {
+      "id": "only-murders-in-the-building#6.2",
+      "verdict": "fix",
+      "fix": {
+        "price": null
+      },
+      "reason": "W's text: 'a black Helmut Lang turtleneck sweater and thick Wolford tights', so the piece holds. The $135 came from W's Revolve product card.",
+      "evidence": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4"
+    },
+    {
+      "id": "only-murders-in-the-building#7.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified",
+        "color": "Black and white buffalo plaid",
+        "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
+        "source_note": "W Magazine (Fawnia Soo Hoo), Sept 12, 2024: at the murder board in episode 3, 'a black-and-white buffalo plaid Akris miniskirt' (linked in the text to Nordstrom's Akris Punto Buffalo Check Wrap Miniskirt). ELLE.com (Oct 29, 2024) says the skirt is sold out."
+      },
+      "reason": "W's text links the 'black-and-white buffalo plaid Akris miniskirt' to Nordstrom's Akris Punto Buffalo Check Wrap Miniskirt, worn at the murder board in episode 3. That's a firmer source than ELLE's 'a more exact match of her skirt (by Akris) is sold out'. Sold out isn't vintage, and the color needs its pattern word. Nordstrom served a bot-check page, so product_url stays null.",
+      "evidence": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4"
+    },
+    {
+      "id": "only-murders-in-the-building#7.1",
+      "verdict": "keep",
+      "reason": "W, episode 3 at the murder board: 'buttoned-up and collared Wilfred jacket.' ELLE's still shows a black collared button-up over the check skirt. Matches.",
+      "evidence": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4"
+    },
+    {
+      "id": "only-murders-in-the-building#8.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified"
+      },
+      "reason": "ELLE's text links the 'exact match from Rixo' (Browns, Milly Patchwork Suede Coat) and says it 'is sold out'. Sold out isn't vintage. The Browns page now returns 404, so product_url stays null.",
+      "evidence": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html"
+    },
+    {
+      "id": "only-murders-in-the-building#9.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Pleated trench coat",
+        "price": null
+      },
+      "reason": "W: 'Mabel's chic Sandro trench, with delicate pleating and statement epaulets'; ELLE: 'This pleated version is by the French brand Sandro.' 'Vino Pleated Trench Coat' and the $790 come from product cards in both articles (Neiman Marcus at W, Bloomingdale's at ELLE), not from either text.",
+      "evidence": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4"
+    },
+    {
+      "id": "only-murders-in-the-building#9.1",
+      "verdict": "keep",
+      "reason": "ELLE, same pleated-trench look: 'which pairs nicely with her Ganni argyle sweater.' The card under it is a different Ganni piece (Harlequin Cardigan), and no link is recorded.",
+      "evidence": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html"
+    },
+    {
+      "id": "only-murders-in-the-building#10.0",
+      "verdict": "keep",
+      "reason": "ELLE: 'In episode 8, she pops in a two-tone geometric print top by Simon Miller.' The Wendel card isn't called the exact piece, and no link is recorded.",
+      "evidence": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html"
+    },
+    {
+      "id": "only-murders-in-the-building#11.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Two-tone boots",
+        "color": null,
+        "product_url": null,
+        "alt_urls": [],
+        "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024, via AOL: 'She completes the fall-appropriate ensemble with a striped sweater, leather mini skirt, and Alohas two-tone boots.'"
+      },
+      "reason": "ELLE's text, S4E9, says only 'Alohas two-tone boots'. 'Blair', 'Black/cream' and the alohas.com link come from a product card ('Blair two-tone block-heel leather ankle boots', with Selfridges and Alohas as options). It sits under a paragraph that says 'We shopped out designer and budget options below.'",
+      "evidence": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html"
+    },
+    {
+      "id": "only-murders-in-the-building#12.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Contrast-stitch skirt",
+        "color": null,
+        "product_url": null,
+        "alt_urls": [],
+        "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024, via AOL: 'Mabel continues her chic skirt streak with this contrast-stitch number from Cinq à Sept.'"
+      },
+      "reason": "ELLE's text: 'this contrast-stitch number from Cinq à Sept.' 'Ciara Skirt', 'Navy/white' and the cinqasept.nyc link come from the product card under the paragraph, not from the text.",
+      "evidence": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html"
+    },
+    {
+      "id": "only-murders-in-the-building#13.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified"
+      },
+      "reason": "ELLE's text links 'Alice & Olivia' to the brand's Nevada Trench Coat page and says 'the exact version is sold out online'. Sold out isn't vintage. That page now redirects to a 404, so product_url stays null.",
+      "evidence": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html"
+    },
+    {
+      "id": "only-murders-in-the-building#14.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified"
+      },
+      "reason": "ELLE: 'a Barbie-pink Rebecca Valance [sic] puff sleeve dress with side slits' for Oliver's wedding in the S4 finale; 'The exact style is sold out online.' Sold out isn't vintage. The card is a 'similar' Niarah gown, so there's no link.",
+      "evidence": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html"
+    },
+    {
+      "id": "only-murders-in-the-building#15.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Pinstriped coat",
+        "color": "Cream pinstripe",
+        "price": null,
+        "product_url": null,
+        "alt_urls": [],
+        "source_note": "ELLE.com (Erica Gonzales), Oct 28, 2025, via Yahoo: 'This cream pinstriped number by Favorite Daughter'; ELLE's still is captioned with the episode, 'Dirty Birds'."
+      },
+      "reason": "ELLE's text: 'This cream pinstriped number by Favorite Daughter.' The name 'The Charles Trench', the 'Warm sand pinstripe' color, the link and the $428 come from the product card under it, and the text never says it's the exact coat. The still (captioned 'Dirty Birds') shows a cream pinstripe trench.",
+      "evidence": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#16.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Set"
+      },
+      "reason": "ELLE: 'she wears a blue Veronica beard set over a crisp, white button-down top.' 'Suit' isn't in the text, and ELLE's still shows a sleeveless buttoned top with matching trousers, not a jacket. The color is already Blue, so it doesn't belong in the name.",
+      "evidence": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#17.0",
+      "verdict": "fix",
+      "fix": {
+        "color": "Gold",
+        "price": "$2,198 (Dec 2026)"
+      },
+      "reason": "Under ELLE's heading 'A Gold Party Dress' the text says: 'She wears a strapless metallic minidress by Retrofête, which you can shop below.' That points to its only card, the Aura Dress, so the link holds. The brand page is live ('Gold Rhinestone Strapless Mini Dress | Aura Dress', Gold only, $2,198, some sizes in stock). The recorded $1,998 isn't from the text or the brand page.",
+      "evidence": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#18.0",
+      "verdict": "keep",
+      "reason": "ELLE: 'In season 5, episode 9, she wears a denim trench by L'Agence, layered over a darker wash jean set.' The Bradley card isn't called the exact piece, and no link is recorded.",
+      "evidence": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#19.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified"
+      },
+      "reason": "ELLE: 'Mabel wears an ombre rainbow knit cardigan ... The exact cardigan from Mother is sold out.' Sold out isn't vintage. The still with Richard Kind is captioned 'LESTR'.",
+      "evidence": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#20.0",
+      "verdict": "fix",
+      "fix": {
+        "status": "identified",
+        "name": "Sleeveless shift dress"
+      },
+      "reason": "ELLE: 'a black sleeveless shift dress with subtle leather lining and round silver buttons ... The exact dress is sold out from Ramy Brook.' Sold out isn't vintage, and the current name reads as if the buttons were leather.",
+      "evidence": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html"
+    },
+    {
+      "id": "only-murders-in-the-building#21.0",
+      "verdict": "fix",
+      "fix": {
+        "name": "Tights"
+      },
+      "reason": "Covarrubias to CinemaBlend: 'We always use Sheertex tights because she's running around and wearing them over and over.' Brand and status hold. The source never says the tights are sheer, so 'Sheer' is an added detail.",
+      "evidence": "https://www.cinemablend.com/interviews/how-to-dress-like-selena-gomez-in-only-murders-in-the-building-costume-designer"
+    },
+    {
+      "id": "only-murders-in-the-building#21.1",
+      "verdict": "fix",
+      "fix": {
+        "name": "Hoop earrings"
+      },
+      "reason": "E!: \"'We wear them in different sizes and styles, but there's always an earring,' including a variety of Jennifer Fisher hoops, Covarrubias said.\" 'Confirmed' holds, but the '(various styles)' aside doesn't belong in the name.",
+      "evidence": "https://www.eonline.com/news/1341205/decoding-selena-gomezs-coats-and-more-only-murders-in-the-building-style-secrets"
+    }
+  ]
+}
