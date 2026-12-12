@@ -8,6 +8,7 @@
 //   node scripts/brief.js photos <slug>        # other stores for pieces with no product photo
 //   node scripts/brief.js posts <slug>         # an Instagram post or free photo of each outfit
 //   node scripts/brief.js grok-off-screen <slug> [--since 2024-01]   # a prompt to paste into Grok
+//   node scripts/brief.js audit <slug>         # re-check on-screen pieces made before the current rules
 //
 // The person's name and department come from data/roster.json (or data/celebs/<slug>.json).
 // on-screen and off-screen read the step 1 output, research/people/<slug>/profile.json.
@@ -17,7 +18,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const [kind, slug, ...rest] = process.argv.slice(2);
-const KINDS = ['profile', 'on-screen', 'off-screen', 'photos', 'posts', 'grok-off-screen'];
+const KINDS = ['profile', 'on-screen', 'off-screen', 'photos', 'posts', 'grok-off-screen', 'audit'];
 if (!KINDS.includes(kind) || !slug) { console.error(`Usage: node scripts/brief.js <${KINDS.join('|')}> <slug> [--since YYYY-MM]`); process.exit(1); }
 const opt = (name, def) => { const i = rest.indexOf(`--${name}`); return i >= 0 ? rest[i + 1] : def; };
 
@@ -103,6 +104,24 @@ function outfits() {
   return lines.length ? lines.join('\n') : '- None: every outfit already has one.';
 }
 
+// Every on-screen piece of this person's, with an id "<title slug>#<look>.<item>" (both counted from 0
+// in the title file) that scripts/apply-audit.js uses to find it again.
+function auditItems() {
+  const lines = [];
+  for (const f of fs.readdirSync(path.join(ROOT, 'data/titles')).filter((x) => x.endsWith('.json')).sort()) {
+    const t = read(path.join(ROOT, 'data/titles', f));
+    (t.looks || []).forEach((l, li) => {
+      if (l.celeb !== slug) return;
+      const ep = l.season != null ? ` S${l.season}${l.episode != null ? `E${l.episode}` : ''}` : '';
+      lines.push(`\n${t.title}${ep}, as ${l.character}${l.scene ? `: ${l.scene}` : ''}`);
+      (l.items || []).forEach((it, ii) => {
+        lines.push(`- id "${t.slug}#${li}.${ii}": ${it.brand} | ${it.name} | color ${it.color || 'not given'} | status ${it.status} | store ${it.product_url || 'none'}${(it.alt_urls || []).length ? ` | also ${it.alt_urls.join(' , ')}` : ''}\n  source ${it.source}${it.source_note ? `\n  note: ${it.source_note}` : ''}`);
+      });
+    });
+  }
+  return lines.join('\n').trim() || '- None.';
+}
+
 // Stores by whether our photo script could read their product pages (data/images.json).
 function storeList(good) {
   const images = fs.existsSync(path.join(ROOT, 'data/images.json')) ? read(path.join(ROOT, 'data/images.json')) : { images: {}, failed: {} };
@@ -137,7 +156,7 @@ const fill = {
   REPAIRS: () => repairs(kind === 'off-screen' ? 'off' : 'screen'),
   REPAIRS_ALL: () => [repairs('screen'), repairs('off')].filter((x) => x !== '- None.').join('\n') || '- None.',
   GOOD_STORES: () => storeList(true), BAD_STORES: () => storeList(false),
-  OUTFITS: outfits, COMMONS_NAME: () => name.replace(/ /g, '_'),
+  OUTFITS: outfits, COMMONS_NAME: () => name.replace(/ /g, '_'), AUDIT_ITEMS: auditItems,
 };
 text = text.replace(/\{\{([A-Z_]+)\}\}/g, (m, k) => {
   if (!(k in fill)) throw new Error(`Unknown placeholder ${m} in docs/briefs/${kind}.md`);
