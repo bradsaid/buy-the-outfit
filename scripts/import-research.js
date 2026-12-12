@@ -6,6 +6,9 @@
 //   appearances: [{ celeb, date, event, place, kind, summary, items }]
 //   repairs:     [{ brand, name, alt_urls }]  more stores for pieces already on file (matched by
 //                person, brand and name); the photo script then tries them
+//   posts:       [{ key, instagram, photo }]  a post or free photo of an outfit already on file;
+//                key is "A|date|event" or "L|title|season|episode|character|scene", as
+//                scripts/brief.js writes it. Never replaces a post or photo already set.
 //
 // New people and titles get new files. For a person already on file, empty fields are filled in
 // (bio, credits, stylists...) but nothing written by hand is overwritten. Looks and appearances are
@@ -16,7 +19,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const write = (p, obj) => fs.writeFileSync(p, JSON.stringify(obj, null, 2) + '\n');
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
-const counts = { celebs: 0, updated: 0, titles: 0, looks: 0, appearances: 0, items: 0, skipped: 0, repaired: 0 };
+const counts = { celebs: 0, updated: 0, titles: 0, looks: 0, appearances: 0, items: 0, skipped: 0, repaired: 0, posts: 0 };
 const empty = (v) => v == null || v === '' || (Array.isArray(v) && !v.length);
 const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
@@ -109,5 +112,35 @@ for (const file of process.argv.slice(2)) {
     }
     if (hit) counts.repaired++; else { console.warn(`Repair matched nothing: ${rep.brand} | ${rep.name}`); counts.skipped++; }
   }
+
+  // Posts: a photo of the person in an outfit already on file, matched by the brief's key.
+  for (const post of r.posts || []) {
+    const who = post.celeb || folderSlug;
+    const media = {};
+    if (/^https:\/\/www\.instagram\.com\/(p|reel)\/[A-Za-z0-9_-]+\/?$/.test(post.instagram || '')) media.instagram = post.instagram.replace('/reel/', '/p/').replace(/\/?$/, '/');
+    else if (/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(post.photo || '')) media.photo = post.photo;
+    if (!who || !post.key || !Object.keys(media).length) { counts.skipped++; continue; }
+    const [kind, ...parts] = String(post.key).split('|');
+    let done = false;
+    const apply = (o) => { if (o.instagram || o.photo) return 'already has one'; Object.assign(o, media); return 'ok'; };
+    if (kind === 'A') {
+      const [date, ...ev] = parts;
+      const ap = path.join(ROOT, 'data/appearances', `${who}.json`);
+      if (fs.existsSync(ap)) {
+        const cur = read(ap);
+        const a = (cur.appearances || []).find((x) => x.date === date && norm(x.event) === norm(ev.join('|')));
+        if (a) { const res = apply(a); if (res === 'ok') { write(ap, cur); counts.posts++; } else console.warn(`Post skipped, ${res}: ${post.key}`); done = true; }
+      }
+    } else if (kind === 'L') {
+      const [titleSlug, season, episode, character, ...scene] = parts;
+      const tp = path.join(ROOT, 'data/titles', `${titleSlug}.json`);
+      if (fs.existsSync(tp)) {
+        const t = read(tp);
+        const l = (t.looks || []).find((x) => x.celeb === who && String(x.season ?? '-') === season && String(x.episode ?? '-') === episode && norm(x.character) === norm(character) && norm(x.scene) === norm(scene.join('|')));
+        if (l) { const res = apply(l); if (res === 'ok') { write(tp, t); counts.posts++; } else console.warn(`Post skipped, ${res}: ${post.key}`); done = true; }
+      }
+    }
+    if (!done) { console.warn(`Post matched no outfit: ${post.key}`); counts.skipped++; }
+  }
 }
-console.log(`Imported ${counts.celebs} new people (${counts.updated} updated), ${counts.titles} titles, ${counts.looks} looks, ${counts.appearances} appearances (${counts.items} items), ${counts.repaired} repairs; ${counts.skipped} skipped as duplicates or unmatched.`);
+console.log(`Imported ${counts.celebs} new people (${counts.updated} updated), ${counts.titles} titles, ${counts.looks} looks, ${counts.appearances} appearances (${counts.items} items), ${counts.repaired} repairs, ${counts.posts} posts; ${counts.skipped} skipped as duplicates or unmatched.`);

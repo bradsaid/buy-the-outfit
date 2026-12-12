@@ -92,6 +92,21 @@ for (const file of process.argv.slice(2)) {
     if (!(rep.alt_urls || []).length) add('WARN', w, 'repair without store URLs');
     for (const a of rep.alt_urls || []) if (!isHttp(a) || BANNED.test(a)) add('ERROR', w, `bad store URL: ${a}`);
   }
+
+  // Posts: a photo of the person in an outfit (Instagram embed or a Wikimedia Commons file).
+  const keys = new Set();
+  for (const p of r.posts || []) {
+    const w = `${f} › post ${String(p.key || '?').slice(0, 70)}`;
+    if (!/^(A\|\d{4}-\d{2}(-\d{2})?\||L\|[a-z0-9-]+\|[^|]+\|[^|]+\|[^|]+\|)/.test(p.key || '')) add('ERROR', w, 'key not copied from the brief ("A|date|event" or "L|title|season|episode|character|scene")');
+    if (keys.has(p.key)) add('ERROR', w, 'same outfit twice'); keys.add(p.key);
+    const ig = p.instagram, ph = p.photo;
+    if (ig && ph) add('ERROR', w, 'give instagram or photo, not both');
+    if (!ig && !ph) add('ERROR', w, 'neither instagram nor photo');
+    if (ig && !/^https:\/\/www\.instagram\.com\/(p|reel)\/[A-Za-z0-9_-]+\/?$/.test(ig)) add('ERROR', w, `not an Instagram post URL (https://www.instagram.com/p/CODE/): ${ig}`);
+    if (ph && !/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(ph)) add('ERROR', w, `not a Wikimedia Commons file page: ${ph}`);
+    if (!p.account) add('WARN', w, 'no account or photographer named');
+    if (p.account && /(fan|fashion_?id|outfits?of|style(file|watch)|closet|wardrobe|paparazzi|getty|backgrid|splash|shutterstock)/i.test(p.account)) add('WARN', w, `account looks like a fan, outfit-ID or agency account: ${p.account}`);
+  }
 }
 
 const errors = issues.filter((x) => x.startsWith('ERROR')).length;

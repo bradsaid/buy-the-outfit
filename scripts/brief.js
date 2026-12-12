@@ -6,6 +6,7 @@
 //   node scripts/brief.js on-screen <slug>
 //   node scripts/brief.js off-screen <slug> [--since 2024-01]
 //   node scripts/brief.js photos <slug>        # other stores for pieces with no product photo
+//   node scripts/brief.js posts <slug>         # an Instagram post or free photo of each outfit
 //
 // The person's name and department come from data/roster.json (or data/celebs/<slug>.json).
 // on-screen and off-screen read the step 1 output, research/people/<slug>/profile.json.
@@ -15,7 +16,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const [kind, slug, ...rest] = process.argv.slice(2);
-const KINDS = ['profile', 'on-screen', 'off-screen', 'photos'];
+const KINDS = ['profile', 'on-screen', 'off-screen', 'photos', 'posts'];
 if (!KINDS.includes(kind) || !slug) { console.error(`Usage: node scripts/brief.js <${KINDS.join('|')}> <slug> [--since YYYY-MM]`); process.exit(1); }
 const opt = (name, def) => { const i = rest.indexOf(`--${name}`); return i >= 0 ? rest[i + 1] : def; };
 
@@ -79,6 +80,28 @@ function repairs(kindWanted) {
   return lines.length ? lines.join('\n') : '- None.';
 }
 
+// Each outfit of this person's with no post or photo yet, keyed so the import can find it again.
+// The key format is shared with scripts/import-research.js (postKey).
+function outfits() {
+  const lines = [];
+  const pieces = (items) => (items || []).map((it) => [it.brand, it.name, it.color && `(${it.color})`].filter(Boolean).join(' ')).join('; ');
+  const sources = (items) => [...new Set((items || []).map((it) => it.source).filter(Boolean))].join(' , ');
+  const p = path.join(ROOT, 'data/appearances', `${slug}.json`);
+  if (fs.existsSync(p)) for (const a of read(p).appearances || []) {
+    if (a.instagram || a.photo) continue;
+    lines.push(`- key "A|${a.date}|${a.event}": ${a.event}${a.place ? `, ${a.place}` : ''}, ${a.date} (${a.kind || 'appearance'}). ${a.summary ? `${a.summary.replace(/[.\s]*$/, '')}. ` : ''}Pieces: ${pieces(a.items)}. Sources: ${sources(a.items)}`);
+  }
+  for (const f of fs.readdirSync(path.join(ROOT, 'data/titles')).filter((x) => x.endsWith('.json'))) {
+    const t = read(path.join(ROOT, 'data/titles', f));
+    for (const l of t.looks || []) {
+      if (l.celeb !== slug || l.instagram || l.photo) continue;
+      const ep = l.season != null ? ` S${l.season}${l.episode != null ? `E${l.episode}` : ''}` : '';
+      lines.push(`- key "L|${t.slug}|${l.season ?? '-'}|${l.episode ?? '-'}|${l.character}|${l.scene || ''}": ${t.title}${ep}, as ${l.character}: ${l.scene || ''}. Pieces: ${pieces(l.items)}. Sources: ${sources(l.items)}`);
+    }
+  }
+  return lines.length ? lines.join('\n') : '- None: every outfit already has one.';
+}
+
 // Stores by whether our photo script could read their product pages (data/images.json).
 function storeList(good) {
   const images = fs.existsSync(path.join(ROOT, 'data/images.json')) ? read(path.join(ROOT, 'data/images.json')) : { images: {}, failed: {} };
@@ -113,6 +136,7 @@ const fill = {
   REPAIRS: () => repairs(kind === 'off-screen' ? 'off' : 'screen'),
   REPAIRS_ALL: () => [repairs('screen'), repairs('off')].filter((x) => x !== '- None.').join('\n') || '- None.',
   GOOD_STORES: () => storeList(true), BAD_STORES: () => storeList(false),
+  OUTFITS: outfits, COMMONS_NAME: () => name.replace(/ /g, '_'),
 };
 text = text.replace(/\{\{([A-Z_]+)\}\}/g, (m, k) => {
   if (!(k in fill)) throw new Error(`Unknown placeholder ${m} in docs/briefs/${kind}.md`);

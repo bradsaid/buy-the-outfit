@@ -15,6 +15,7 @@ We build one person at a time, all the way through, in roster order. Each step h
 | 3. Off screen | `node scripts/brief.js off-screen <slug>` | `off_screen.json`: public appearances, piece by piece | Check, fix, import |
 | 4. Stores and photos | `node scripts/brief.js photos <slug>` (after a first fetch) | `photos.json`: other stores for pieces with no photo; then `data/images.json`, `src/assets/products/` | `node scripts/fetch-product-images.js`, run the photos brief, check, import, fetch again |
 | 5. Sources | | `reports/source-check-<slug>.json` | `node scripts/verify-sources.js <slug>` |
+| 5b. The person in the outfit | `node scripts/brief.js posts <slug>` | `posts.json`: an Instagram post or free-licensed photo for each outfit | Check, import, `node scripts/fetch-people-photos.js`, look at every picture in `reports/instagram/` |
 | 6. Build and review | | `dist/`, `reports/data-review.html` | Look at the person's page, render share cards, commit |
 
 Run one researcher at a time. Web searches are capped per round and shared by every researcher running at once, so two researchers in parallel each get half. Opening a page whose address is already known doesn't use up searches, which is why step 1's map of article links matters so much: the later steps open those pages directly.
@@ -40,6 +41,17 @@ Then look at every new photo in `reports/data-review.html`: it must show the pie
 
 We never get around a site's bot protection. Photos are the brand's or store's own product shots. We never use photos of the person: no red-carpet, paparazzi, agency or Instagram photos. Agencies sue fashion sites over those.
 
+### Step 5b: the person in the outfit
+
+Each outfit shows the person wearing it, from two sources only, because agencies (Getty, Backgrid and others) pursue sites that copy their red-carpet and paparazzi photos:
+
+- **Instagram posts**, shown with Instagram's own embed, so nothing is copied and a deleted post disappears. Accounts: the person, their stylist or glam team, the brand, the costume designer, the show or studio, the event, or an established publication. Never fan, repost, outfit-ID or agency accounts. Stylists post nearly every look ("Sydney x Mimchik"), and the source articles usually embed those posts, so the researcher opens the articles first and searches last.
+- **Wikimedia Commons** photos with a free license (CC BY, CC BY-SA, CC0, public domain), credited on the page. Commons has whole sets from film festivals (TIFF, Berlinale, the BFI London Film Festival), so an appearance at one of those often has a free photo.
+
+`node scripts/fetch-people-photos.js` checks every post through its public embed page (account, caption, still live) and saves its first picture to `reports/instagram/` for review only; it never goes on the site. Look at each one: it must show this person in this outfit. It also fetches the Commons photos and each person's portrait (the lead photo of their Wikipedia article, which is always free-licensed for living people). Portraits carry a personality-rights notice: they identify the person and never suggest an endorsement, so they stay off share images and ads.
+
+`--check <post URL>` looks at candidate posts without adding them.
+
 ### Step 6: review
 
 - `reports/data-review.html` lists every piece with its source, store and photo.
@@ -62,3 +74,4 @@ What each person taught us about the process. Add a line after each one, and cha
 - Sydney Sweeney, step 3 (off screen): 12 appearances, 38 pieces, sourced mostly to Footwear News, Bustle, InStyle, Harper's Bazaar and stylist credits. The researcher matched two descriptive pieces (an Ermanno Scervino coat, a Coperni vest) to store pages by itself, with no source naming that product; those links were removed. The brief already says never to substitute; keep checking that every product_url traces to a source.
 - Sydney Sweeney, photos: the first fetch got 12 of 27 buyable pieces. Two Miu Miu pages gave the store logo instead of a photo, and two more were dead links landing on the homepage, which left two appearances with nothing to buy. Changes: placeholder, logo, duplicate and homepage-title checks in the fetch script; appearances with nothing to buy stay off the site; a separate photos brief, since steps 2 and 3 run out of searches before they reach their repairs.
 - Sydney Sweeney, sources: 61 of 62 source pages name the brand (one store refused the check). The check now ignores punctuation in brand names ("Shushu/Tong" is written "Shushu Tong"). One piece name added detail the source never gave ("leather shoulder bag" for "a cream Jimmy Choo purse"); names now stay with the source's words.
+- Sydney Sweeney, photos of her: 2 of 12 appearances matched from posts embedded in their source articles (both her stylist's), at no search cost. Portraits for everyone came from Wikipedia. The source articles also embedded unrelated posts (a 2022 campaign, a runway shot, other outfits from the same tour), so every post is checked by its picture, not its caption or the article it was in.
