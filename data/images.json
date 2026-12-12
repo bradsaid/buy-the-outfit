@@ -651,6 +651,41 @@
       "h": 600,
       "source": "https://www.messika.com/media-cms/bague-diamant-or-blanc-glamazone-2-rangs-pavee-05671_1-1200x1200.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10165.95RIC.GMETRAR.html": {
+      "image": "products/gianvito-rossi-sofia-mule-95-cd7890.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/dw/image/v2/BFQL_PRD/on/demandware.static/-/Sites-ggr-master-catalog/default/dwe7a0910b/images/large/G10165.95RIC.GMETRAR_1.jpg?sw=710&q=85",
+      "fetched": "2026-12-12"
+    },
+    "https://www.valentino.com/en-us/product-valentino-wool-crepe-jacket-BCE6H09Q0_2NT": {
+      "image": "products/valentino-wool-crepe-jacket-cdd8b6.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/a4e6a837-552c-4e0b-a7ba-47d89a0684d8/ihqstx/std/500x0/Valentino-Wool-Crepe-Jacket?quality=80&size=35&format=auto",
+      "fetched": "2026-12-12"
+    },
+    "https://www.valentino.com/en-us/product-hypergoutte-brooch-in-metal-and-resin-WJ0CI9HJY_1T6": {
+      "image": "products/valentino-garavani-hypergoutte-brooch-in-metal-and-resin-13d515.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/e5dfb139-64e3-40ac-b802-00355761f135/ihqstx/std/500x0/Hypergoutte-Brooch-In-Metal-And-Resin?quality=80&size=35&format=auto",
+      "fetched": "2026-12-12"
+    },
+    "https://www.modaoperandi.com/women/p/alaia/ballet-flats/665140": {
+      "image": "products/alaia-ballet-flats-in-laminated-fishnet-fd58b7.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1020820/665140/medium_alaia-gold-ballet-flats.jpg?_v=1773670658",
+      "fetched": "2026-12-12"
+    },
+    "https://www.modaoperandi.com/women/p/alaia/ballerina-strap/599068": {
+      "image": "products/alaia-mesh-mary-jane-flats-da6322.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/959768/599068/medium_alaia-black-ballerina-strap.jpg?_v=0",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1348,6 +1383,42 @@
       "reason": "page HTTP 429",
       "label": "Ottoman Hands Tesoro Chain Drop Earrings",
       "file": "data/titles/emily-in-paris.json",
+      "tried": "2026-12-12"
+    },
+    "https://ilkyazozel.com/products/antoinette-mini-dress-in-hocus-pocus": {
+      "reason": "page HTTP 429",
+      "label": "Ilkyaz Ozel Antoinette Mini Dress",
+      "file": "data/appearances/lily-collins.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.mytheresa.com/us/en/women/balenciaga-duchesse-leather-pumps-black-p01159695": {
+      "reason": "page title doesn't name the product: \"Women's Luxury Fashion & Designer Shopping | Mytheresa\"",
+      "label": "Balenciaga Duchesse Leather Pumps",
+      "file": "data/appearances/lily-collins.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.ysl.com/en-us/pr/laced-romper-in-silk-crepe-muslin-851199Y720W5697.html": {
+      "reason": "page HTTP 403",
+      "label": "Saint Laurent Laced Romper in Silk Crepe Muslin",
+      "file": "data/appearances/lily-collins.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.alexandermcqueen.com/en-us/pr/country-check-waistcoat-857873QJAFR9101.html": {
+      "reason": "page HTTP 404",
+      "label": "McQueen Country Check Waistcoat",
+      "file": "data/appearances/lily-collins.json",
+      "tried": "2026-12-12"
+    },
+    "https://souliers-martinez.com/products/flamenca-white-leather-ballerina": {
+      "reason": "page HTTP 429",
+      "label": "Souliers Martinez Flamenca",
+      "file": "data/appearances/lily-collins.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.ysl.com/en-us/pr/gio-belt-in-box-leather-788067BOO0J1000.html": {
+      "reason": "page HTTP 403",
+      "label": "Saint Laurent Gio Belt in Box Leather",
+      "file": "data/appearances/lily-collins.json",
       "tried": "2026-12-12"
     }
   }

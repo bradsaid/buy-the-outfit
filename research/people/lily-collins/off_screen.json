@@ -1,0 +1,404 @@
+{
+  "appearances": [
+    {
+      "celeb": "lily-collins",
+      "date": "2026-12-10",
+      "event": "Emily in Paris final season screening and Q&A, Paley Museum",
+      "place": "New York",
+      "kind": "event",
+      "summary": "Cream-and-black polka-dot İlkyaz Özel bubble mini dress with sheer black tights and silver Gianvito Rossi Sofia mules",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Ilkyaz Ozel",
+          "name": "Antoinette Mini Dress",
+          "color": "Hocus Pocus polka dot",
+          "price": "€1,180 (Dec 2026)",
+          "product_url": "https://ilkyazozel.com/products/antoinette-mini-dress-in-hocus-pocus",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/lily-collins-polka-dot-dress",
+          "source_note": "The Zoe Report (Gabriella Onessimo), named as the Antoinette Mini Dress in the Hocus Pocus print, Dec 2026; WWD (Julia Teti, Dec 2026) also names an Ilkyaz Ozel polka-dot dress"
+        },
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Sofia Mule 95",
+          "color": "Silver",
+          "price": "$945 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10165.95RIC.GMETRAR.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/lily-collins-polka-dot-dress",
+          "source_note": "The Zoe Report, named and linked in the article text as Gianvito Rossi Sofia mules, Dec 2026; WWD also credits Gianvito Rossi mules"
+        },
+        {
+          "category": "tights",
+          "brand": "Wolford",
+          "name": "Sheer tights",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/pop-culture/celebrity-news/lily-collins-ilkya-ozel-dress-emily-in-paris-paley-museum-1239492023/",
+          "source_note": "WWD (Julia Teti), identified as Wolford sheer black tights, Dec 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "date": "2026-12-02",
+      "event": "The King's Trust Carol Concert, Westminster Abbey",
+      "place": "London",
+      "kind": "event",
+      "summary": "Carmine Valentino wool crepe jacket with black trim and bow worn as a top, a Valentino Hypergoutte brooch, charcoal pleated trousers and black Rockstud pumps",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Valentino",
+          "name": "Wool Crepe Jacket",
+          "color": "Carmine Red/black",
+          "price": "$4,200 (Dec 2026)",
+          "product_url": "https://www.valentino.com/en-us/product-valentino-wool-crepe-jacket-BCE6H09Q0_2NT",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-valentino-red-evening-jacket-emily-in-paris/",
+          "source_note": "Marie Claire (Meguire Hennes), named in the text as the carmine Valentino Wool Crepe Jacket at $4,200, Dec 2026; Grazia USA (Anna Maria Giano, Dec 2026) describes its black trim and black bow. Marie Claire's text link goes to Saks, which refuses our requests; this is Valentino's own page for the carmine Wool Crepe Jacket at the $4,200 Marie Claire gives"
+        },
+        {
+          "category": "jewelry",
+          "brand": "Valentino Garavani",
+          "name": "Hypergoutte Brooch In Metal And Resin",
+          "color": "Gold/multicolor",
+          "price": "$2,750 (Dec 2026)",
+          "product_url": "https://www.valentino.com/en-us/product-hypergoutte-brooch-in-metal-and-resin-WJ0CI9HJY_1T6",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-valentino-red-evening-jacket-emily-in-paris/",
+          "source_note": "Marie Claire (Meguire Hennes), named in the text as the Valentino Hypergoutte Brooch, Dec 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Valentino Garavani",
+          "name": "Rockstud pumps",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://graziamagazine.com/us/articles/lily-collins-red-valentino-jacket-carol-concert/",
+          "source_note": "Grazia USA (Anna Maria Giano), identified as black Rockstud pumps, Dec 2026; Marie Claire also names Valentino Rockstud stilettos"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "date": "2026-05-11",
+      "event": "The King's Trust 50th anniversary celebration",
+      "place": "London",
+      "kind": "red carpet",
+      "summary": "Strapless rhinestone Carolina Herrera Fall 2026 gown with pale gold Jimmy Choo Jenn 100 sandals",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Carolina Herrera",
+          "name": "Strapless rhinestone gown, Fall 2026 Look 47",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-carolina-herrera-gold-gown-red-carpet-trend/",
+          "source_note": "Marie Claire, identified as Look 47 from Carolina Herrera's Fall 2026 show, loaned by Wes Gordon, May 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Jenn 100",
+          "color": "Gold Metallic Nappa",
+          "price": "$925 (May 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/lily-collins-gold-heels-kings-trust-celebration-1238950323/",
+          "source_note": "Footwear News (Maggie Clancy), identified by name and price, May 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "date": "2026-04-10",
+      "event": "PaleyFest LA 2026, Emily in Paris panel",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Deep red velvet cut-out Balenciaga Winter 2026 dress with black Balenciaga Duchesse pumps",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Balenciaga",
+          "name": "Velvet cut-out dress, Winter 2026 runway",
+          "color": "Deep red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-high-vamp-heel-trend-balenciaga-cut-out-dress-emily-in-paris/",
+          "source_note": "Marie Claire, identified as Balenciaga's Winter '26 deep red velvet cut-out dress, Apr 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Balenciaga",
+          "name": "Duchesse Leather Pumps",
+          "color": "Black",
+          "price": "$1,190 (Apr 2026)",
+          "product_url": "https://www.mytheresa.com/us/en/women/balenciaga-duchesse-leather-pumps-black-p01159695",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-high-vamp-heel-trend-balenciaga-cut-out-dress-emily-in-paris/",
+          "source_note": "Marie Claire, named in the text as Balenciaga's $1,190 Duchesse Leather Pumps in Black, Apr 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "date": "2025-12-14",
+      "event": "Emily in Paris season 5 press event, Gare d'Austerlitz",
+      "place": "Paris",
+      "kind": "press tour",
+      "summary": "Blush-pink lace-trimmed Saint Laurent romper under a brown Saint Laurent trench, with sheer tights, pointed slingbacks and a patent clutch",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": "Saint Laurent",
+          "name": "Laced Romper in Silk Crepe Muslin",
+          "color": "Pink",
+          "price": "$6,500 (Dec 2025)",
+          "product_url": "https://www.ysl.com/en-us/pr/laced-romper-in-silk-crepe-muslin-851199Y720W5697.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/lace-trim-romper-lily-collins",
+          "source_note": "Who What Wear, named and linked in its 'On Lily Collins' credit, Dec 2025; W Magazine (Dec 2025) also names a light pink Saint Laurent romper"
+        },
+        {
+          "category": "coat",
+          "brand": "Saint Laurent",
+          "name": "Trench Coat in Water-Repellent Cotton",
+          "color": "Brown",
+          "price": "$4,100 (Dec 2025)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/lace-trim-romper-lily-collins",
+          "source_note": "Who What Wear, named and linked in its 'On Lily Collins' credit, Dec 2025; W Magazine names the brown trench"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "date": "2025-12-14",
+      "event": "Emily in Paris season 5 press days, Paris",
+      "place": "Paris",
+      "kind": "street style",
+      "summary": "Three-piece McQueen Country Check suit in brown prince of Wales check with glossy black pointed-toe pumps",
+      "items": [
+        {
+          "category": "vest",
+          "brand": "McQueen",
+          "name": "Country Check Waistcoat",
+          "color": "Brown Country Check plaid",
+          "price": null,
+          "product_url": "https://www.alexandermcqueen.com/en-us/pr/country-check-waistcoat-857873QJAFR9101.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/pop-culture/celebrity-news/lily-collins-mcqueen-plaid-suit-paris-1238425378/",
+          "source_note": "WWD, identified as the McQueen Country Check waistcoat, Dec 2025; HELLO! (Dec 2025) also credits the three-piece McQueen suit"
+        },
+        {
+          "category": "pants",
+          "brand": "McQueen",
+          "name": "Country Check high-rise wool straight pants",
+          "color": "Brown Country Check plaid",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/culture/872925/lily-collins-mcqueen-three-piece-suit-new-york/",
+          "source_note": "HELLO!, identified by name, Dec 2025; WWD also names McQueen's high-rise wool straight pants"
+        },
+        {
+          "category": "jacket",
+          "brand": "McQueen",
+          "name": "Country Check single-breasted jacket",
+          "color": "Brown Country Check plaid",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/pop-culture/celebrity-news/lily-collins-mcqueen-plaid-suit-paris-1238425378/",
+          "source_note": "WWD, identified as the matching McQueen single-breasted jacket, Dec 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "date": "2025-07-13",
+      "event": "Wimbledon 2025, guest of Champagne Lanson",
+      "place": "London",
+      "kind": "event",
+      "summary": "Off-white Calvin Klein shirt dress with white leather Souliers Martinez Flamenca Mary Jane flats",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Souliers Martinez",
+          "name": "Flamenca",
+          "color": "White leather",
+          "price": "€395 (Dec 2026)",
+          "product_url": "https://souliers-martinez.com/products/flamenca-white-leather-ballerina",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/lily-collins-souliers-martinez-ballet-flats-wimbledon-1237979310/",
+          "source_note": "Footwear News, identified as the white leather Souliers Martinez Flamenca Mary Janes, Jul 2025; Marie Claire (Jun 2026) links the white Flamenca flats in its text"
+        },
+        {
+          "category": "dress",
+          "brand": "Calvin Klein",
+          "name": "Shirt dress, Fall 2025",
+          "color": "Off-white",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-2026-french-open-hermes-birkin-bag/",
+          "source_note": "Marie Claire (Meguire Hennes), identified as a Calvin Klein Fall 2025 shirt dress worn at Wimbledon 2025 with Souliers Martinez Mary Janes, Jun 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "date": "2025-07-06",
+      "event": "Wimbledon 2025, guest of Emirates",
+      "place": "London",
+      "kind": "event",
+      "summary": "Blue-and-white striped Stella Jean Colibrì dress with bird embroidery and gold Alaïa fishnet ballet flats",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Alaïa",
+          "name": "Ballet Flats in Laminated Fishnet",
+          "color": "Gold",
+          "price": null,
+          "product_url": "https://www.modaoperandi.com/women/p/alaia/ballet-flats/665140",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/lily-collins-alaia-gold-fishnet-ballet-flats-wimbledon-1237968124/",
+          "source_note": "Footwear News, named and linked in the text as Alaïa's Ballet Flats in Laminated Fishnet in metallic gold, Jul 2025"
+        },
+        {
+          "category": "dress",
+          "brand": "Stella Jean",
+          "name": "Colibrì Dress",
+          "color": "Light blue and white striped",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/lily-collins-alaia-gold-fishnet-ballet-flats-wimbledon-1237968124/",
+          "source_note": "Footwear News, identified by name, Jul 2025"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "date": "2024-09-16",
+      "event": "Emily in Paris season 4 press tour, New York",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Black blazer over a V-neck crop top with light-wash jeans, black Alaïa mesh flats and a black Cartier top-handle bag",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Alaïa",
+          "name": "Mesh Mary Jane Flats",
+          "color": "Black",
+          "price": "$890 (Sep 2024)",
+          "product_url": "https://www.modaoperandi.com/women/p/alaia/ballerina-strap/599068",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/lily-collins-emily-in-paris-season-4-part-two-press-tour",
+          "source_note": "The Zoe Report, identified as Alaïa's mesh ballet flats in black, Sep 2024; Who What Wear (Sep 2024) links this pair in its 'On Lily Collins' credit"
+        },
+        {
+          "category": "bag",
+          "brand": "Cartier",
+          "name": "Top Handle Bag Small Model, Panthère de Cartier",
+          "color": "Black",
+          "price": "$3,600 (Sep 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/lily-collins-exposed-bra-naked-shoe-emily-in-paris-season-4-promo",
+          "source_note": "Bustle, identified and linked in the text as the Cartier top-handle bag, Sep 2024"
+        }
+      ]
+    },
+    {
+      "celeb": "lily-collins",
+      "date": "2024-08-13",
+      "event": "Emily in Paris season 4 photo call",
+      "place": "Los Angeles",
+      "kind": "photo call",
+      "summary": "Head-to-toe Saint Laurent: caramel plunging bodysuit, chocolate knit pencil skirt, black Gio belt and black patent slingbacks",
+      "items": [
+        {
+          "category": "belt",
+          "brand": "Saint Laurent",
+          "name": "Gio Belt in Box Leather",
+          "color": "Black",
+          "price": "$675 (Aug 2024)",
+          "product_url": "https://www.ysl.com/en-us/pr/gio-belt-in-box-leather-788067BOO0J1000.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
+          "source_note": "Who What Wear (Eliza Huber), named and linked in its 'On Lily Collins' credit, Aug 2024; Marie Claire (Aug 2024) dates the photo call"
+        },
+        {
+          "category": "skirt",
+          "brand": "Saint Laurent",
+          "name": "Pencil Skirt in Knit",
+          "color": "Chocolate brown",
+          "price": "$1,050 (Aug 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
+          "source_note": "Who What Wear (Eliza Huber), named and linked in its 'On Lily Collins' credit, Aug 2024"
+        },
+        {
+          "category": "top",
+          "brand": "Saint Laurent",
+          "name": "Cross-Back Bodysuit in Silk Muslin",
+          "color": "Caramel",
+          "price": "$2,200 (Aug 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
+          "source_note": "Who What Wear (Eliza Huber), named and linked in its 'On Lily Collins' credit, Aug 2024"
+        },
+        {
+          "category": "shoes",
+          "brand": "Saint Laurent",
+          "name": "Lee Slingback Pumps in Patent Leather",
+          "color": "Black",
+          "price": "$1,190 (Aug 2024)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
+          "source_note": "Who What Wear (Eliza Huber), named and linked in its 'On Lily Collins' credit, Aug 2024"
+        }
+      ]
+    }
+  ]
+}
