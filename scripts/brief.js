@@ -74,9 +74,10 @@ const fill = {
   TODAY: today, NAME: name, SLUG: slug, DEPT: dept, OUT: outDir, SINCE: since,
   RULES: () => fs.readFileSync(path.join(ROOT, 'docs/briefs/_rules.md'), 'utf8').trim(),
   TITLES: titles, APPEARANCES: apps, STYLISTS: stylists,
+  SITE_TITLES: () => fs.readdirSync(path.join(ROOT, 'data/titles')).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, '')).join(', '),
   EXISTING: () => (kind === 'off-screen' ? existingApps() : existingScreen()),
 };
-text = text.replace(/\{\{([A-Z]+)\}\}/g, (m, k) => {
+text = text.replace(/\{\{([A-Z_]+)\}\}/g, (m, k) => {
   if (!(k in fill)) throw new Error(`Unknown placeholder ${m} in docs/briefs/${kind}.md`);
   return typeof fill[k] === 'function' ? fill[k]() : fill[k];
 });

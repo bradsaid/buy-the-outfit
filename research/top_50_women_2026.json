@@ -1,0 +1,1266 @@
+{
+  "method": "Ranked mainly by 2026 popularity, combining person-level search data (Ahrefs US search volume, Action Network's worldwide Google volume, IMDb's Top 10 Stars of 2026) with how big their 2025-26 titles were (Google Year in Search 2026 movie/TV lists, 2026 worldwide box office, Netflix and streamer viewership releases) and 2026 awards and power lists (Oscars, Emmys, 2027 Golden Globe nominations, TIME100, THR Women in Entertainment, Forbes). Where women had similar signal strength, fashion fit broke the tie (high over medium over low); fashion fit rates whether a 2024-26 contemporary on-screen wardrobe was covered by fashion press, with period, fantasy and superhero looks counted as low. Instagram following was not collected, so it was not used as a tiebreaker.",
+  "as_of": "2026-12-11",
+  "people": [
+    {
+      "rank": 1,
+      "name": "Sydney Sweeney",
+      "slug": "sydney-sweeney",
+      "on_site": true,
+      "why": "The most-searched actress of 2026 in both the US and worldwide studies, IMDb's #5 star of the year, a THR power-list pick, and the lead in Euphoria's record season 3.",
+      "signals": [
+        {
+          "what": "Ahrefs 100 Most Searched People (US, updated Nov 2026): #1 overall, 4.05M monthly searches",
+          "url": "https://ahrefs.com/blog/most-searched-people/"
+        },
+        {
+          "what": "Action Network most-Googled actors worldwide: #1, ~13.6M average monthly searches",
+          "url": "https://www.yahoo.com/entertainment/music/articles/data-analysis-most-googled-singers-145450149.html"
+        },
+        {
+          "what": "IMDb Top 10 Stars of 2026: #5 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        },
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        },
+        {
+          "what": "Euphoria season 3 premiere: 8.5M US viewers in 3 days, up 44% on season 2 (HBO press release)",
+          "url": "https://press.wbd.com/us/media-release/hbo-0/euphoria-makes-its-highly-anticipated-season-3-return-85-million-us-viewers-44-lift"
+        }
+      ],
+      "recent_titles": [
+        "Euphoria season 3 (2026, HBO series)",
+        "The Housemaid (2025 film)",
+        "Christy (2025 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Euphoria S3 (contemporary): Bustle and Coveteur covered Cassie's wardrobe and wedding dress with costume designer Natasha Newman-Thomas. The Housemaid adds a modern wardrobe with lighter coverage."
+    },
+    {
+      "rank": 2,
+      "name": "Zendaya",
+      "slug": "zendaya",
+      "on_site": true,
+      "why": "She leads 2026's #1 and #2 films worldwide (Spider-Man: Brand New Day, The Odyssey), has an Emmy nomination and two Golden Globe nominations, and ties for #3 most-Googled actor worldwide.",
+      "signals": [
+        {
+          "what": "Spider-Man: Brand New Day #1 (~$2.53B) and The Odyssey #2 (~$1.81B) at the 2026 worldwide box office (The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        },
+        {
+          "what": "Action Network most-Googled actors worldwide: tied #3, ~7.48M average monthly searches",
+          "url": "https://www.yahoo.com/entertainment/music/articles/data-analysis-most-googled-singers-145450149.html"
+        },
+        {
+          "what": "2026 Emmy nominee, Lead Actress in a Drama Series (Euphoria)",
+          "url": "https://abc7ny.com/story/emmys-2026-full-list-winners-nominees-78th-primetime-emmy-awards/19831393/"
+        },
+        {
+          "what": "2027 Golden Globe nominations: Actress, Musical/Comedy Film (The Drama) and Actress, TV Drama (Euphoria)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        },
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        }
+      ],
+      "recent_titles": [
+        "Euphoria season 3 (2026, HBO series)",
+        "The Drama (2026 film)",
+        "Spider-Man: Brand New Day (2026 film)",
+        "The Odyssey (2026 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "The Drama: W Magazine's Costume Confessional with Katina Danabassis includes shopping. Euphoria S3: Mr Porter and Coveteur covered Rue's designer wardrobe."
+    },
+    {
+      "rank": 3,
+      "name": "Anne Hathaway",
+      "slug": "anne-hathaway",
+      "on_site": false,
+      "why": "She has four 2026 releases, including the #6 (The Devil Wears Prada 2) and #2 (The Odyssey, Golden Globe nomination) films worldwide, ties for #3 most-Googled actor worldwide, and made THR's power list.",
+      "signals": [
+        {
+          "what": "The Devil Wears Prada 2: #6 film of 2026 worldwide (~$693M, The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        },
+        {
+          "what": "Action Network most-Googled actors worldwide: tied #3, ~7.48M average monthly searches",
+          "url": "https://www.yahoo.com/entertainment/music/articles/data-analysis-most-googled-singers-145450149.html"
+        },
+        {
+          "what": "Ahrefs 100 Most Searched People (US): #50, 1.05M monthly searches",
+          "url": "https://ahrefs.com/blog/most-searched-people/"
+        },
+        {
+          "what": "2027 Golden Globe nomination: Supporting Actress, Film (The Odyssey)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        },
+        {
+          "what": "Verity: #10 trending movie worldwide, Google Year in Search 2026",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/"
+        },
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        }
+      ],
+      "recent_titles": [
+        "The Devil Wears Prada 2 (2026 film)",
+        "The Odyssey (2026 film)",
+        "Verity (2026 film)",
+        "Mother Mary (2026 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "The Devil Wears Prada 2 is the year's fashion film: Who What Wear and W broke down every Andy look, and Molly Rogers gave many interviews. Who What Wear also shopped Verity's outfits, and Marie Claire interviewed Mother Mary's costume designer."
+    },
+    {
+      "rank": 4,
+      "name": "Inde Navarrette",
+      "slug": "inde-navarrette",
+      "on_site": false,
+      "why": "IMDb's #1 star of 2026. Obsession was IMDb's most popular movie of the year and a top-10 worldwide hit, and it earned her a Golden Globe nomination and an AP breakthrough nod.",
+      "signals": [
+        {
+          "what": "IMDb Top 10 Stars of 2026: #1 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        },
+        {
+          "what": "IMDb most popular celeb of 2026: #1 (Daily Jagran report)",
+          "url": "https://www.thedailyjagran.com/entertainment/news/inde-navarrette-secures-top-spot-in-imdb-most-popular-celeb-of-the-year-list-robert-pattinson-not-in-top-10-10339276"
+        },
+        {
+          "what": "Obsession: #10 film of 2026 worldwide (~$521M, The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        },
+        {
+          "what": "Obsession: #4 trending movie, Google Year in Search 2026 (global and US)",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/"
+        },
+        {
+          "what": "2027 Golden Globe nomination: Actress, Musical/Comedy Film (Obsession)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        },
+        {
+          "what": "AP Breakthrough Entertainers of 2026",
+          "url": "https://www.ajc.com/news/2026/12/meet-the-associated-press-breakthrough-entertainers-of-2026/"
+        }
+      ],
+      "recent_titles": [
+        "Obsession (2026 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Obsession has a contemporary wardrobe: Dread Central interviewed costume designer Blair James, and Just Jared ran a where-to-buy for Nikki's red zebra top. The coverage is from genre and celebrity outlets so far, not fashion magazines."
+    },
+    {
+      "rank": 5,
+      "name": "Millie Bobby Brown",
+      "slug": "millie-bobby-brown",
+      "on_site": false,
+      "why": "The #2 most-Googled actor worldwide and #15 most-searched person in the US, one of Forbes' top-earning actresses, and star of Stranger Things' finale and Enola Holmes 3.",
+      "signals": [
+        {
+          "what": "Action Network most-Googled actors worldwide: #2, ~9.14M average monthly searches",
+          "url": "https://www.yahoo.com/entertainment/music/articles/data-analysis-most-googled-singers-145450149.html"
+        },
+        {
+          "what": "Ahrefs 100 Most Searched People (US): #15, 1.92M monthly searches",
+          "url": "https://ahrefs.com/blog/most-searched-people/"
+        },
+        {
+          "what": "Forbes highest-paid actors (2025 earnings, published Mar 2026): #10, $26M",
+          "url": "https://www.forbes.com.au/news/lifestyle/the-highest-paid-actors-of-2025/"
+        },
+        {
+          "what": "Stranger Things: #4 on IMDb's most popular TV shows of 2026 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        }
+      ],
+      "recent_titles": [
+        "Stranger Things 5 (2025, Netflix series)",
+        "Enola Holmes 3 (2026, Netflix film)",
+        "The Electric State (2025, Netflix film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "Only period looks were covered: Stranger Things 5 (1980s; InStyle, Netflix Tudum) and Victorian Enola Holmes 3. Her first contemporary rom-com, Just Picture It, is dated January 2027."
+    },
+    {
+      "rank": 6,
+      "name": "Ella Bright",
+      "slug": "ella-bright",
+      "on_site": false,
+      "why": "IMDb's #7 star of 2026, and Off Campus was Google's #1 trending TV show worldwide and one of Prime Video's biggest debuts ever.",
+      "signals": [
+        {
+          "what": "IMDb Top 10 Stars of 2026: #7 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        },
+        {
+          "what": "Off Campus: #1 trending TV show worldwide and #2 in the US, Google Year in Search 2026",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/"
+        },
+        {
+          "what": "Off Campus: 36M viewers in 12 days, Prime Video's #3 series debut ever (Variety Australia)",
+          "url": "https://au.variety.com/2026/tv/news/off-campus-ratings-amazon-prime-video-36975/"
+        }
+      ],
+      "recent_titles": [
+        "Off Campus (2026, Prime Video series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Off Campus has a contemporary college wardrobe: Marie Claire UK covered Hannah's outfits, and Bustle interviewed costume designer Charlene Akuamoah."
+    },
+    {
+      "rank": 7,
+      "name": "Sadie Sink",
+      "slug": "sadie-sink",
+      "on_site": false,
+      "why": "She ties for #6 most-Googled actor worldwide, is #31 most-searched person in the US, and is in 2026's biggest film (Spider-Man: Brand New Day) as well as Stranger Things.",
+      "signals": [
+        {
+          "what": "Action Network most-Googled actors worldwide: tied #6, ~6.12M average monthly searches",
+          "url": "https://www.yahoo.com/entertainment/music/articles/data-analysis-most-googled-singers-145450149.html"
+        },
+        {
+          "what": "Ahrefs 100 Most Searched People (US): #31, 1.31M monthly searches",
+          "url": "https://ahrefs.com/blog/most-searched-people/"
+        },
+        {
+          "what": "Spider-Man: Brand New Day: #1 film of 2026 worldwide (The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        }
+      ],
+      "recent_titles": [
+        "Stranger Things 5 (2025, Netflix series)",
+        "Spider-Man: Brand New Day (2026 film)",
+        "O'Dessa (2025, Hulu film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "Every recent role is period, superhero or dystopian (Stranger Things 5, Spider-Man: Brand New Day, O'Dessa). The only coverage is of Max's 1980s costume (Yahoo)."
+    },
+    {
+      "rank": 8,
+      "name": "Emily Blunt",
+      "slug": "emily-blunt",
+      "on_site": false,
+      "why": "She has two 2026 hits, The Devil Wears Prada 2 (#6 worldwide) and Disclosure Day (a top-10 Google movie), plus a Golden Globe drama nomination.",
+      "signals": [
+        {
+          "what": "The Devil Wears Prada 2: #6 film of 2026 worldwide (~$693M, The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        },
+        {
+          "what": "Disclosure Day: #21 film of 2026 worldwide (~$248M, The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        },
+        {
+          "what": "Disclosure Day: #8 trending movie in the US and #9 worldwide, Google Year in Search 2026",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/us/"
+        },
+        {
+          "what": "2027 Golden Globe nomination: Actress, Drama Film (Disclosure Day)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        }
+      ],
+      "recent_titles": [
+        "The Devil Wears Prada 2 (2026 film)",
+        "Disclosure Day (2026 film)",
+        "The Smashing Machine (2025 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "The Devil Wears Prada 2: Vogue Scandinavia, Harper's Bazaar and W covered Emily Charlton's archival Gaultier and Thom Browne looks."
+    },
+    {
+      "rank": 9,
+      "name": "Tessa Thompson",
+      "slug": "tessa-thompson",
+      "on_site": false,
+      "why": "Her His & Hers was Netflix's most-watched show of the first half of 2026 (104M views) and Google's #3 trending US TV show.",
+      "signals": [
+        {
+          "what": "His & Hers: #1 most-watched Netflix show of H1 2026, 104M views (Netflix)",
+          "url": "https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026"
+        },
+        {
+          "what": "His & Hers: #3 trending TV show, Google Year in Search 2026 (US)",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/us/"
+        },
+        {
+          "what": "His & Hers debuted at #1 on Netflix with 19.9M views (TheWrap)",
+          "url": "https://www.thewrap.com/media-platforms/streaming/his-and-hers-netflix-most-watched/"
+        }
+      ],
+      "recent_titles": [
+        "His & Hers (2026, Netflix series)",
+        "Hedda (2025, Prime Video film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "His & Hers: PureWow and syndicated features covered Anna's monochrome news-anchor wardrobe, with costume designer Mirren Gordon-Crozier."
+    },
+    {
+      "rank": 10,
+      "name": "Jessie Buckley",
+      "slug": "jessie-buckley",
+      "on_site": false,
+      "why": "IMDb's #10 star of 2026 and the year's Best Actress Oscar winner (Hamnet), followed by The Bride!.",
+      "signals": [
+        {
+          "what": "IMDb Top 10 Stars of 2026: #10 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        },
+        {
+          "what": "Won Best Actress at the 2026 Oscars for Hamnet (Irish Times winners list)",
+          "url": "https://www.irishtimes.com/culture/film/2026/03/16/oscars-2026-full-list-of-winners-including-jessie-buckley-and-richard-baneham/"
+        }
+      ],
+      "recent_titles": [
+        "Hamnet (2025 film)",
+        "The Bride! (2026 film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "Both roles are period or stylized: Hamnet is Elizabethan, and The Bride! has 1930s-inspired Sandy Powell costumes (Little White Lies). No contemporary looks."
+    },
+    {
+      "rank": 11,
+      "name": "Ariana Grande",
+      "slug": "ariana-grande",
+      "on_site": false,
+      "why": "#30 most-searched person in the US and Google's #2 trending song worldwide. She acted in Wicked: For Good (Nov 2025) and Focker-In-Law (Nov 2026).",
+      "signals": [
+        {
+          "what": "Ahrefs 100 Most Searched People (US): #30, 1.31M monthly searches",
+          "url": "https://ahrefs.com/blog/most-searched-people/"
+        },
+        {
+          "what": "'hate that i made you love me': #2 trending song worldwide, Google Year in Search 2026",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/"
+        },
+        {
+          "what": "Focker-In-Law opened Nov 25, 2026 with $25.6M domestic (Koimoi)",
+          "url": "https://www.koimoi.com/box-office/focker-in-law-north-america-box-office-can-it-escape-the-franchises-lowest-grossing-spot-heres-the-target"
+        }
+      ],
+      "recent_titles": [
+        "Wicked: For Good (2025 film)",
+        "Focker-In-Law (2026 film)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "Wicked: For Good is fantasy (Paul Tazewell on Who What Wear's podcast, Vogue Singapore). Focker-In-Law is contemporary, but no coverage of her on-screen wardrobe yet."
+    },
+    {
+      "rank": 12,
+      "name": "Margot Robbie",
+      "slug": "margot-robbie",
+      "on_site": false,
+      "why": "Wuthering Heights was a top-5 trending movie on Google worldwide and #12 on IMDb's most popular films of 2026; she also made THR's power list.",
+      "signals": [
+        {
+          "what": "Wuthering Heights: #5 trending movie worldwide and #7 in the US, Google Year in Search 2026",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/"
+        },
+        {
+          "what": "Wuthering Heights: #12 on IMDb's most popular movies of 2026 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        },
+        {
+          "what": "Wuthering Heights: #22 film of 2026 worldwide (~$242M, The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        },
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        }
+      ],
+      "recent_titles": [
+        "Wuthering Heights (2026 film)",
+        "A Big Bold Beautiful Journey (2025 film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "Vogue Philippines and others covered Jacqueline Durran's Wuthering Heights costumes heavily, but they are period. A Big Bold Beautiful Journey only got press-tour coverage."
+    },
+    {
+      "rank": 13,
+      "name": "Meryl Streep",
+      "slug": "meryl-streep",
+      "on_site": false,
+      "why": "Returned as Miranda in The Devil Wears Prada 2 (#6 worldwide, a #1 opening), made THR's power list, and guests in Only Murders' final season.",
+      "signals": [
+        {
+          "what": "The Devil Wears Prada 2: #6 film of 2026 worldwide (~$693M, The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        },
+        {
+          "what": "The Devil Wears Prada 2: #15 on IMDb's most popular movies of 2026 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        },
+        {
+          "what": "The Devil Wears Prada 2 opened #1 with $77M domestic (The Hollywood Reporter)",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/box-office-devil-wears-prada-2-opening-1236582365/"
+        },
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        }
+      ],
+      "recent_titles": [
+        "The Devil Wears Prada 2 (2026 film)",
+        "Only Murders in the Building season 6 (2026, Hulu series, guest)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "The Devil Wears Prada 2: Molly Rogers interviews on Miranda's new looks (Backstage, Dazed) and W's 'Every Look (and Label)' shopping piece."
+    },
+    {
+      "rank": 14,
+      "name": "Florence Pugh",
+      "slug": "florence-pugh",
+      "on_site": false,
+      "why": "East of Eden was a top-5 Google TV show worldwide and #1 on Netflix, earning a Golden Globe nomination; she also made THR's power list.",
+      "signals": [
+        {
+          "what": "East of Eden: #4 trending TV show worldwide and #5 in the US, Google Year in Search 2026",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/"
+        },
+        {
+          "what": "East of Eden opened #1 on Netflix's English TV list, 6.5M views (What's on Netflix)",
+          "url": "https://www.whats-on-netflix.com/news/east-of-eden-netflix-opening-weekend-views-analysis/"
+        },
+        {
+          "what": "2027 Golden Globe nomination: Actress, Limited Series (East of Eden)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        },
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        }
+      ],
+      "recent_titles": [
+        "East of Eden (2026, Netflix limited series)",
+        "Thunderbolts* (2025 film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "East of Eden is period: The Zoe Report and Hello! covered Cathy's wardrobe, but as period inspiration. Thunderbolts* is superhero."
+    },
+    {
+      "rank": 15,
+      "name": "Mckenna Grace",
+      "slug": "mckenna-grace",
+      "on_site": false,
+      "why": "#41 most-searched person in the US and an AP breakthrough of 2026, with roles in two 2026 hits (Sunrise on the Reaping, Scream 7).",
+      "signals": [
+        {
+          "what": "Ahrefs 100 Most Searched People (US): #41, 1.13M monthly searches",
+          "url": "https://ahrefs.com/blog/most-searched-people/"
+        },
+        {
+          "what": "AP Breakthrough Entertainers of 2026",
+          "url": "https://www.ajc.com/news/2026/12/meet-the-associated-press-breakthrough-entertainers-of-2026/"
+        },
+        {
+          "what": "The Hunger Games: Sunrise on the Reaping #11 and Scream 7 #24 at the 2026 worldwide box office (The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        }
+      ],
+      "recent_titles": [
+        "Scream 7 (2026 film)",
+        "The Hunger Games: Sunrise on the Reaping (2026 film)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "Scream 7 is contemporary, but coverage is light (a Hollywood Reporter interview touches on her outfit). Sunrise on the Reaping is dystopian."
+    },
+    {
+      "rank": 16,
+      "name": "Zoey Deutch",
+      "slug": "zoey-deutch",
+      "on_site": false,
+      "why": "IMDb's #8 star of 2026, after leading the Netflix rom-com Voicemails for Isabelle.",
+      "signals": [
+        {
+          "what": "IMDb Top 10 Stars of 2026: #8 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        }
+      ],
+      "recent_titles": [
+        "Voicemails for Isabelle (2026, Netflix film)",
+        "Nouvelle Vague (2025 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Voicemails for Isabelle: WWD interviewed costume designer Carla Hetland (30 changes), and Harper's Bazaar ran a recreate-the-outfits guide (e.g. a STAUD print dress)."
+    },
+    {
+      "rank": 17,
+      "name": "Ella Beatty",
+      "slug": "ella-beatty",
+      "on_site": false,
+      "why": "IMDb's #6 star of 2026, after Monster: The Lizzie Borden Story debuted at #1 on Netflix.",
+      "signals": [
+        {
+          "what": "IMDb Top 10 Stars of 2026: #6 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        },
+        {
+          "what": "Monster: The Lizzie Borden Story debuted #1 on Netflix with 12.1M views (TheWrap)",
+          "url": "https://www.thewrap.com/media-platforms/tv/monster-the-lizzie-borden-story-netflix-ratings-viewership/"
+        }
+      ],
+      "recent_titles": [
+        "Monster: The Lizzie Borden Story (2026, Netflix series)",
+        "If I Had Legs I'd Kick You (2025 film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "Monster is set in the 1890s, and its costumes got only review mentions. She has no contemporary lead role yet."
+    },
+    {
+      "rank": 18,
+      "name": "Sarah Pidgeon",
+      "slug": "sarah-pidgeon",
+      "on_site": false,
+      "why": "Love Story was FX's most-watched limited series on streaming. It earned her Emmy and Golden Globe nominations and an AP breakthrough nod.",
+      "signals": [
+        {
+          "what": "2026 Emmy nominee, Lead Actress, Limited Series (Love Story)",
+          "url": "https://abc7ny.com/story/emmys-2026-full-list-winners-nominees-78th-primetime-emmy-awards/19831393/"
+        },
+        {
+          "what": "2027 Golden Globe nomination: Actress, Limited Series (Love Story)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        },
+        {
+          "what": "AP Breakthrough Entertainers of 2026",
+          "url": "https://www.ajc.com/news/2026/12/meet-the-associated-press-breakthrough-entertainers-of-2026/"
+        },
+        {
+          "what": "Love Story: FX's most-watched limited series on streaming (TheWrap)",
+          "url": "https://www.thewrap.com/creative-content/tv-shows/love-story-fx-viewership-ratings-hulu/"
+        }
+      ],
+      "recent_titles": [
+        "Love Story: John F. Kennedy Jr. & Carolyn Bessette (2026, FX/Hulu series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Love Story is set in the 1990s, but outlets covered Carolyn Bessette's minimalism as shoppable modern wear: Marie Claire UK's recreate guide, ELLE on the J.Crew rollneck, and Who What Wear with costume designer Rudy Mance."
+    },
+    {
+      "rank": 19,
+      "name": "Selena Gomez",
+      "slug": "selena-gomez",
+      "on_site": true,
+      "why": "She leads the final season of Only Murders (premiered Dec 8, 2026), a Golden Globe-nominated series. Her rank is held back by thin 2026 data; Instagram was not checked.",
+      "signals": [
+        {
+          "what": "Only Murders in the Building season 6 ('Only Murders in London') premiered Dec 8, 2026 (TVLine)",
+          "url": "https://www.tvline.com/2243637/only-murders-in-the-building-season-6-release-date-hulu/"
+        },
+        {
+          "what": "2027 Golden Globe nomination: Best TV Series, Musical/Comedy (Only Murders in the Building)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        }
+      ],
+      "recent_titles": [
+        "Only Murders in the Building season 6 (2026, Hulu series)",
+        "Only Murders in the Building season 5 (2025, Hulu series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Mabel's wardrobe is covered every season: Marie Claire (S5 outfits), W (S4), and interviews with costume designer Dana Covarrubias."
+    },
+    {
+      "rank": 20,
+      "name": "Michelle Pfeiffer",
+      "slug": "michelle-pfeiffer",
+      "on_site": false,
+      "why": "She has two 2026 series (The Madison, a Google top-10 US show, and Margo's Got Money Troubles), two Golden Globe nominations and an Emmy nomination.",
+      "signals": [
+        {
+          "what": "The Madison: #8 trending TV show, Google Year in Search 2026 (US)",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/us/"
+        },
+        {
+          "what": "2027 Golden Globe nominations: Actress, TV Drama (The Madison) and Supporting Actress, TV (Margo's Got Money Troubles)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        },
+        {
+          "what": "2026 Emmy nominee, Supporting Actress, Comedy (Margo's Got Money Troubles)",
+          "url": "https://abc7ny.com/story/emmys-2026-full-list-winners-nominees-78th-primetime-emmy-awards/19831393/"
+        }
+      ],
+      "recent_titles": [
+        "The Madison (2026, Paramount+ series)",
+        "Margo's Got Money Troubles (2026, Apple TV series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "The Madison: The Ankler interviewed costume designer Emma Potter. Margo's Got Money Troubles: TheWrap ran a costume feature."
+    },
+    {
+      "rank": 21,
+      "name": "Dakota Johnson",
+      "slug": "dakota-johnson",
+      "on_site": false,
+      "why": "On the TIME100 for 2026. Verity opened at #1 and was a Google top-10 movie worldwide.",
+      "signals": [
+        {
+          "what": "TIME100 2026 (Artists)",
+          "url": "https://wjla.com/news/entertainment/times-100-most-influential-people-of-2026-who-made-the-cut-noah-wyle-hilary-duff-alysa-liu-rhea-seehorn-victoria-beckham-hilary-knight-nikki-glaser"
+        },
+        {
+          "what": "Verity opened #1 at the US box office (TheWrap)",
+          "url": "https://www.thewrap.com/industry-news/business/verity-digger-box-office-saturday/"
+        },
+        {
+          "what": "Verity: #10 trending movie worldwide, Google Year in Search 2026",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/"
+        }
+      ],
+      "recent_titles": [
+        "Verity (2026 film)",
+        "Materialists (2025 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Materialists: Marie Claire, W and Who What Wear covered Katina Danabassis's costumes. Verity: Who What Wear shopped the exact outfits, and Marie Claire interviewed the costume designer."
+    },
+    {
+      "rank": 22,
+      "name": "Kim Kardashian",
+      "slug": "kim-kardashian",
+      "on_site": false,
+      "why": "On THR's 2026 power list, and leads All's Fair, whose season 2 premiered in Nov 2026. That lead role is what qualifies her under the screen-role rule.",
+      "signals": [
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        },
+        {
+          "what": "All's Fair season 1 was Hulu's biggest scripted premiere in three years (2025 signal; Express Tribune)",
+          "url": "https://tribune.com.pk/story/2576488/kim-kardashian-drama-renewed-for-season-2-as-alls-fair-scores-hulus-biggest-premiere"
+        }
+      ],
+      "recent_titles": [
+        "All's Fair season 2 (2026, Hulu series)",
+        "All's Fair (2025, Hulu series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "All's Fair is built on designer wardrobe: The Zoe Report covered S1 and S2 with costume designer Paula Bradley, and Coveteur interviewed stylist Soki Mak. Many pieces are archival."
+    },
+    {
+      "rank": 23,
+      "name": "Nicole Kidman",
+      "slug": "nicole-kidman",
+      "on_site": false,
+      "why": "On THR's 2026 power list. Practical Magic 2 opened at #1, and she also led Prime Video's Scarpetta.",
+      "signals": [
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        },
+        {
+          "what": "Practical Magic 2 opened #1 with ~$30M domestic (AP via ABC News)",
+          "url": "https://abcnews.com/Entertainment/wireStory/practical-magic-2-conjures-1-box-office-debut-136406662"
+        }
+      ],
+      "recent_titles": [
+        "Scarpetta (2026, Prime Video series)",
+        "Practical Magic 2 (2026 film)",
+        "Babygirl (2024 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Babygirl (Dec 2024): Refinery29 talked to the costume designers, and Marie Claire UK ran a shoppable guide. Scarpetta: motionpictures.org interviewed costume designer Ane Crabtree."
+    },
+    {
+      "rank": 24,
+      "name": "Kelly Reilly",
+      "slug": "kelly-reilly",
+      "on_site": false,
+      "why": "Dutton Ranch was Paramount+'s biggest original series launch ever and a Google top-10 TV show in both the US and worldwide.",
+      "signals": [
+        {
+          "what": "Dutton Ranch: #6 trending TV show in the US and #7 worldwide, Google Year in Search 2026",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/us/"
+        },
+        {
+          "what": "Dutton Ranch: biggest Paramount+ original series launch ever, 12.9M views (Variety Australia)",
+          "url": "https://au.variety.com/2026/tv/news/dutton-ranch-ratings-12-9-million-views-paramount-36972/"
+        }
+      ],
+      "recent_titles": [
+        "Dutton Ranch (2026, Paramount+ series)",
+        "Yellowstone season 5 part 2 (2024, Paramount Network series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Beth Dutton's wardrobe was covered through Yellowstone's late-2024 finale (costume designer interview on motionpictures.org, Hello! shop-the-look). Dutton Ranch's looks aren't covered yet."
+    },
+    {
+      "rank": 25,
+      "name": "Ella Rubin",
+      "slug": "ella-rubin",
+      "on_site": false,
+      "why": "Sterling Point was Google's #3 trending TV show worldwide and a #1 global debut for Prime Video.",
+      "signals": [
+        {
+          "what": "Sterling Point: #3 trending TV show worldwide and #4 in the US, Google Year in Search 2026",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/"
+        },
+        {
+          "what": "Sterling Point: Amazon reports a #1 global debut and a season 2 renewal",
+          "url": "https://www.aboutamazon.com/news/entertainment/sterling-point-series-prime-video"
+        }
+      ],
+      "recent_titles": [
+        "Sterling Point (2026, Prime Video series)",
+        "Until Dawn (2025 film)",
+        "Fear Street: Prom Queen (2025, Netflix film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Sterling Point: The Zoe Report and Bustle covered Annie's Chanel-heavy wardrobe, with costume designer Marissa Schwartz."
+    },
+    {
+      "rank": 26,
+      "name": "Elle Fanning",
+      "slug": "elle-fanning",
+      "on_site": false,
+      "why": "2026 brought her an Oscar nomination (Sentimental Value) plus Emmy and Golden Globe nominations for Margo's Got Money Troubles.",
+      "signals": [
+        {
+          "what": "2026 Oscar nominee, Supporting Actress (Sentimental Value) (Backstage)",
+          "url": "https://www.backstage.com/magazine/article/oscar-winners-2026-80020/"
+        },
+        {
+          "what": "2026 Emmy nominee, Lead Actress, Comedy (Margo's Got Money Troubles)",
+          "url": "https://abc7ny.com/story/emmys-2026-full-list-winners-nominees-78th-primetime-emmy-awards/19831393/"
+        },
+        {
+          "what": "2027 Golden Globe nomination: Actress, TV Musical/Comedy (Margo's Got Money Troubles)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        }
+      ],
+      "recent_titles": [
+        "Margo's Got Money Troubles (2026, Apple TV series)",
+        "Sentimental Value (2025 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Margo's Got Money Troubles: W Magazine interviewed costume designer Mirren Gordon-Crozier, and TheWrap covered the two-persona wardrobe."
+    },
+    {
+      "rank": 27,
+      "name": "Ana de Armas",
+      "slug": "ana-de-armas",
+      "on_site": true,
+      "why": "Still the #29 most-searched person in the US, even with no 2026 release.",
+      "signals": [
+        {
+          "what": "Ahrefs 100 Most Searched People (US): #29, 1.31M monthly searches",
+          "url": "https://ahrefs.com/blog/most-searched-people/"
+        }
+      ],
+      "recent_titles": [
+        "Ballerina (2025 film)",
+        "Eden (2025 film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "Ballerina (action) and Eden (1930s) have no wardrobe coverage, and I found no 2026 release."
+    },
+    {
+      "rank": 28,
+      "name": "Teyana Taylor",
+      "slug": "teyana-taylor",
+      "on_site": false,
+      "why": "A 2026 Oscar nominee and Google top-10 trending musician (US and worldwide), who co-starred in The Rip, Netflix's #2 film of the first half of 2026.",
+      "signals": [
+        {
+          "what": "Google Year in Search 2026 trending musicians: #8 US, #6 worldwide",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/us/"
+        },
+        {
+          "what": "2026 Oscar nominee, Supporting Actress (One Battle After Another) (Backstage)",
+          "url": "https://www.backstage.com/magazine/article/oscar-winners-2026-80020/"
+        },
+        {
+          "what": "The Rip: 136M views, one of Netflix's most-watched films of H1 2026 (Netflix)",
+          "url": "https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026"
+        }
+      ],
+      "recent_titles": [
+        "One Battle After Another (2025 film)",
+        "The Rip (2026, Netflix film)",
+        "Straw (2025, Netflix film)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "One Battle After Another is contemporary, but its costume press centers on DiCaprio. In Straw and The Rip she plays detectives. Coverage is light."
+    },
+    {
+      "rank": 29,
+      "name": "Maya Hawke",
+      "slug": "maya-hawke",
+      "on_site": false,
+      "why": "#52 most-searched person in the US, with Stranger Things' finale and The Hunger Games: Sunrise on the Reaping (#1 opening).",
+      "signals": [
+        {
+          "what": "Ahrefs 100 Most Searched People (US): #52, 1.0M monthly searches",
+          "url": "https://ahrefs.com/blog/most-searched-people/"
+        },
+        {
+          "what": "Sunrise on the Reaping opened #1 with ~$120M in the US (Screen Daily)",
+          "url": "https://www.screendaily.com/news/sunrise-on-the-reaping-fires-up-hunger-games-franchise-on-120m-at-us-box-office/5222667.article"
+        }
+      ],
+      "recent_titles": [
+        "Stranger Things 5 (2025, Netflix series)",
+        "The Hunger Games: Sunrise on the Reaping (2026 film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "Stranger Things 5 is 1980s period (Netflix Tudum costume coverage) and Sunrise on the Reaping is dystopian. Her contemporary film Wishful Thinking is dated Feb 2027."
+    },
+    {
+      "rank": 30,
+      "name": "Jenna Ortega",
+      "slug": "jenna-ortega",
+      "on_site": true,
+      "why": "#60 most-searched person in the US. In 2026 she had Klara and the Sun and The Gallerist, after Wednesday season 2 in 2025.",
+      "signals": [
+        {
+          "what": "Ahrefs 100 Most Searched People (US): #60, 920K monthly searches",
+          "url": "https://ahrefs.com/blog/most-searched-people/"
+        }
+      ],
+      "recent_titles": [
+        "Wednesday season 2 (2025, Netflix series)",
+        "Klara and the Sun (2026 film)",
+        "The Gallerist (2026 film)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "Netflix Tudum and Coveteur covered Wednesday S2's stylized goth wardrobe. There's no on-screen wardrobe coverage yet for The Gallerist or Klara and the Sun."
+    },
+    {
+      "rank": 31,
+      "name": "Kristen Bell",
+      "slug": "kristen-bell",
+      "on_site": true,
+      "why": "Nobody Wants This season 3 (Oct 2026) was Netflix's biggest returning-comedy opening of the year, though views fell from season 2.",
+      "signals": [
+        {
+          "what": "Nobody Wants This S3: 6.2M views in 4 days, Netflix's best returning-comedy debut of 2026, down 28% on S2 (TheWrap)",
+          "url": "https://thewrap.com/creative-content/tv-shows/nobody-wants-this-season-3-viewership-netflix/"
+        }
+      ],
+      "recent_titles": [
+        "Nobody Wants This season 3 (2026, Netflix series)",
+        "Nobody Wants This season 2 (2025, Netflix series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Nobody Wants This: Marie Claire interviewed S3 costume designer Negar Ali Kline, and Hello! and Who What Wear shopped Joanne's outfits."
+    },
+    {
+      "rank": 32,
+      "name": "Lily Collins",
+      "slug": "lily-collins",
+      "on_site": true,
+      "why": "Emily in Paris season 5 drew 13.5M views in its debut week (Dec 2025) and stayed in the top 10 into early 2026. The final season arrives Dec 24, 2026.",
+      "signals": [
+        {
+          "what": "Emily in Paris S5: #2 on Netflix's English TV list, 13.5M views, week of Dec 15, 2025 (Netflix Tudum)",
+          "url": "https://www.netflix.com/tudum/articles/top-10-december-15-2025"
+        }
+      ],
+      "recent_titles": [
+        "Emily in Paris season 5 (2025, Netflix series)",
+        "Emily in Paris season 6 (Netflix series, premieres 2026-12-24)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Emily in Paris S5: Netflix Tudum and Marie Claire interviewed costume designer Marylin Fitoussi about Emily's Rome wardrobe."
+    },
+    {
+      "rank": 33,
+      "name": "Reese Witherspoon",
+      "slug": "reese-witherspoon",
+      "on_site": true,
+      "why": "A Forbes top earner (published 2026) and on THR's 2026 power list, but she had no 2026 acting release.",
+      "signals": [
+        {
+          "what": "Forbes highest-paid actors (2025 earnings, published Mar 2026): #12, $26M",
+          "url": "https://www.forbes.com.au/news/lifestyle/the-highest-paid-actors-of-2025/"
+        },
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        }
+      ],
+      "recent_titles": [
+        "The Morning Show season 4 (2025, Apple TV+ series)",
+        "You're Cordially Invited (2025, Prime Video film)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "The Morning Show is contemporary, but the substantial coverage (W Costume Confessional, Backstage) is of S3 in 2023. I found nothing for S4 or You're Cordially Invited."
+    },
+    {
+      "rank": 34,
+      "name": "Charlize Theron",
+      "slug": "charlize-theron",
+      "on_site": false,
+      "why": "Apex was one of Netflix's biggest films of the first half of 2026 (129M views), and she is in The Odyssey (#2 worldwide).",
+      "signals": [
+        {
+          "what": "Apex: 129M views, one of Netflix's most-watched films of H1 2026 (Netflix)",
+          "url": "https://about.netflix.com/en/news/what-we-watched-the-first-half-of-2026"
+        },
+        {
+          "what": "The Odyssey: #2 film of 2026 worldwide (The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        }
+      ],
+      "recent_titles": [
+        "Apex (2026, Netflix film)",
+        "The Odyssey (2026 film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "Apex (survival thriller) and The Odyssey (myth) have no contemporary wardrobe coverage."
+    },
+    {
+      "rank": 35,
+      "name": "Scarlett Johansson",
+      "slug": "scarlett-johansson",
+      "on_site": false,
+      "why": "Forbes' highest-paid actress (list published Mar 2026). Her 2026 releases (Paper Tiger, Ray Gunn) were smaller.",
+      "signals": [
+        {
+          "what": "Forbes highest-paid actors (2025 earnings, published Mar 2026): top-earning actress, #4 overall, $43M",
+          "url": "https://www.forbes.com.au/news/lifestyle/the-highest-paid-actors-of-2025/"
+        }
+      ],
+      "recent_titles": [
+        "Jurassic World Rebirth (2025 film)",
+        "Eleanor the Great (2025 film, director)",
+        "Paper Tiger (2026 film)"
+      ],
+      "fashion_fit": "low",
+      "fashion_fit_why": "Her recent roles are a tactical outfit in Jurassic World Rebirth, the late-1980s Paper Tiger and a voice role. None have covered contemporary looks."
+    },
+    {
+      "rank": 36,
+      "name": "Jennifer Aniston",
+      "slug": "jennifer-aniston",
+      "on_site": true,
+      "why": "A Forbes top-20 earner (published 2026), but she had no 2026 screen release; The Morning Show season 5 arrives March 2027.",
+      "signals": [
+        {
+          "what": "Forbes highest-paid actors (2025 earnings, published Mar 2026): #18, $20M",
+          "url": "https://www.forbes.com.au/news/lifestyle/the-highest-paid-actors-of-2025/"
+        }
+      ],
+      "recent_titles": [
+        "The Morning Show season 4 (2025, Apple TV+ series)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "The Morning Show is contemporary, but the best coverage (W Costume Confessional, The Zoe Report) is from the 2023 season. I found no S4 shop pieces."
+    },
+    {
+      "rank": 37,
+      "name": "Anya Taylor-Joy",
+      "slug": "anya-taylor-joy",
+      "on_site": false,
+      "why": "Golden Globe nominee for Apple's Lucky, and the voice of Peach in The Super Mario Galaxy Movie (#5 worldwide).",
+      "signals": [
+        {
+          "what": "2027 Golden Globe nomination: Actress, Limited Series (Lucky)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        },
+        {
+          "what": "The Super Mario Galaxy Movie: #5 film of 2026 worldwide (The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        }
+      ],
+      "recent_titles": [
+        "Lucky (2026, Apple TV limited series)",
+        "The Super Mario Galaxy Movie (2026 film, voice)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "Lucky has a contemporary con-artist wardrobe that W Magazine and Vogue Singapore mention, but there's no costume-designer interview yet."
+    },
+    {
+      "rank": 38,
+      "name": "Hunter Schafer",
+      "slug": "hunter-schafer",
+      "on_site": false,
+      "why": "Euphoria season 3 was a Google top-10 US show with record HBO viewing.",
+      "signals": [
+        {
+          "what": "Euphoria season 3: #7 trending TV show, Google Year in Search 2026 (US)",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/us/"
+        },
+        {
+          "what": "Euphoria season 3 premiere: 8.5M US viewers in 3 days, up 44% on season 2 (HBO press release)",
+          "url": "https://press.wbd.com/us/media-release/hbo-0/euphoria-makes-its-highly-anticipated-season-3-return-85-million-us-viewers-44-lift"
+        }
+      ],
+      "recent_titles": [
+        "Euphoria season 3 (2026, HBO series)",
+        "Mother Mary (2026 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Euphoria S3: Vogue Singapore, Coveteur and Mr Porter covered Jules's designer pieces."
+    },
+    {
+      "rank": 39,
+      "name": "Simone Ashley",
+      "slug": "simone-ashley",
+      "on_site": false,
+      "why": "Played Miranda's new assistant Amari in The Devil Wears Prada 2, the #6 film of 2026 worldwide.",
+      "signals": [
+        {
+          "what": "The Devil Wears Prada 2: #6 film of 2026 worldwide (~$693M, The Numbers)",
+          "url": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026"
+        },
+        {
+          "what": "The Devil Wears Prada 2 opened to $77M in North America and $233M worldwide (Good Morning America)",
+          "url": "https://www.goodmorningamerica.com/culture/story/devil-wears-prada-2-opens-77m-tops-box-132620060"
+        }
+      ],
+      "recent_titles": [
+        "The Devil Wears Prada 2 (2026 film)",
+        "Picture This (2025, Prime Video film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "The Devil Wears Prada 2: Bustle covered Amari's Carolyn Bessette-inspired wardrobe, and Marie Claire identified her Monse 'UFO' dress."
+    },
+    {
+      "rank": 40,
+      "name": "Kate Hudson",
+      "slug": "kate-hudson",
+      "on_site": false,
+      "why": "Named a TIME100 2026 Icon and a 2026 Best Actress Oscar nominee (Song Sung Blue), with Running Point season 2 on Netflix.",
+      "signals": [
+        {
+          "what": "TIME100 2026 (Icons)",
+          "url": "https://wjla.com/news/entertainment/times-100-most-influential-people-of-2026-who-made-the-cut-noah-wyle-hilary-duff-alysa-liu-rhea-seehorn-victoria-beckham-hilary-knight-nikki-glaser"
+        },
+        {
+          "what": "2026 Oscar nominee, Best Actress (Song Sung Blue) (ABC7 winners and nominees list)",
+          "url": "https://abc7.com/post/oscars-2026-winners-list-see-won-best-picture-director-actor-actress-more/18711211/"
+        }
+      ],
+      "recent_titles": [
+        "Running Point season 2 (2026, Netflix series)",
+        "Song Sung Blue (2025 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Running Point: Netflix Tudum, Marie Claire and a Hello! shop-the-look covered Isla Gordon's power suits (costume designer Salvador Pérez)."
+    },
+    {
+      "rank": 41,
+      "name": "Jean Smart",
+      "slug": "jean-smart",
+      "on_site": false,
+      "why": "Won the 2026 Emmy for Hacks' final season and has a 2027 Golden Globe nomination.",
+      "signals": [
+        {
+          "what": "2026 Emmy winner, Lead Actress, Comedy (Hacks)",
+          "url": "https://abc7ny.com/story/emmys-2026-full-list-winners-nominees-78th-primetime-emmy-awards/19831393/"
+        },
+        {
+          "what": "2027 Golden Globe nomination: Actress, TV Musical/Comedy (Hacks)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        }
+      ],
+      "recent_titles": [
+        "Hacks season 5 (2026, HBO Max series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Deborah Vance's wardrobe was covered through the 2026 finale in Kathleen Felix-Hager interviews (AV Club, Forbes, IndieWire)."
+    },
+    {
+      "rank": 42,
+      "name": "Alexa Demie",
+      "slug": "alexa-demie",
+      "on_site": false,
+      "why": "Maddy in Euphoria season 3, a Google top-10 US show with record HBO viewing.",
+      "signals": [
+        {
+          "what": "Euphoria season 3: #7 trending TV show, Google Year in Search 2026 (US)",
+          "url": "https://trends.withgoogle.com/year-in-search/2026/us/"
+        },
+        {
+          "what": "Euphoria season 3 premiere: 8.5M US viewers in 3 days, up 44% on season 2 (HBO press release)",
+          "url": "https://press.wbd.com/us/media-release/hbo-0/euphoria-makes-its-highly-anticipated-season-3-return-85-million-us-viewers-44-lift"
+        }
+      ],
+      "recent_titles": [
+        "Euphoria season 3 (2026, HBO series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Euphoria S3: Bustle and Elle Brasil (with Natasha Newman-Thomas) covered Maddy's vintage Galliano wedding look, and Coveteur covered the season's wardrobe."
+    },
+    {
+      "rank": 43,
+      "name": "Keri Russell",
+      "slug": "keri-russell",
+      "on_site": false,
+      "why": "Emmy and Golden Globe nominee for The Diplomat, whose season 4 arrived in Oct 2026; the show also has a Best Drama Series nomination.",
+      "signals": [
+        {
+          "what": "2026 Emmy nominee, Lead Actress, Drama (The Diplomat)",
+          "url": "https://abc7ny.com/story/emmys-2026-full-list-winners-nominees-78th-primetime-emmy-awards/19831393/"
+        },
+        {
+          "what": "2027 Golden Globe nominations: Actress, TV Drama and Best Drama Series (The Diplomat)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        }
+      ],
+      "recent_titles": [
+        "The Diplomat season 4 (2026, Netflix series)",
+        "The Diplomat season 3 (2025, Netflix series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "The Diplomat: Netflix Tudum (S3 costumes) and What's on Netflix (S4 costume designer interview) covered Kate Wyler's suits."
+    },
+    {
+      "rank": 44,
+      "name": "Kaya Scodelario",
+      "slug": "kaya-scodelario",
+      "on_site": false,
+      "why": "Leads The Gentlemen, #7 on IMDb's most popular TV shows of 2026; season 2 arrived in Sept 2026.",
+      "signals": [
+        {
+          "what": "The Gentlemen: #7 on IMDb's most popular TV shows of 2026 (via SlashFilm)",
+          "url": "https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/"
+        }
+      ],
+      "recent_titles": [
+        "The Gentlemen season 2 (2026, Netflix series)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "The Gentlemen S2: Netflix Tudum's style feature and Hello!'s where-to-shop covered Susie Glass's wardrobe (costume designer Loulou Bontemps)."
+    },
+    {
+      "rank": 45,
+      "name": "Olivia Wilde",
+      "slug": "olivia-wilde",
+      "on_site": false,
+      "why": "Starred in and directed The Invite, which has Golden Globe nominations (including hers) and became an HBO Max streaming hit.",
+      "signals": [
+        {
+          "what": "2027 Golden Globe nominations: Actress, Musical/Comedy Film, and Best Musical/Comedy Picture (The Invite)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        },
+        {
+          "what": "The Invite became HBO Max's biggest streaming hit (SlashFilm, Oct 2026)",
+          "url": "https://www.slashfilm.com/2296245/olivia-wilde-comedy-the-invite-streaming-hbo-max-october-2026/"
+        }
+      ],
+      "recent_titles": [
+        "The Invite (2026 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "The Invite: W Magazine's Costume Confessional with Arianne Phillips covers dressing Angela."
+    },
+    {
+      "rank": 46,
+      "name": "Emma Stone",
+      "slug": "emma-stone",
+      "on_site": false,
+      "why": "A 2026 Best Actress Oscar nominee (Bugonia) and on THR's 2026 power list. She had no 2026 release.",
+      "signals": [
+        {
+          "what": "2026 Oscar nominee, Best Actress (Bugonia) (ABC7 winners and nominees list)",
+          "url": "https://abc7.com/post/oscars-2026-winners-list-see-won-best-picture-director-actor-actress-more/18711211/"
+        },
+        {
+          "what": "Named to The Hollywood Reporter's 2026 Women in Entertainment Power 100 (as reported by Diario Panorama)",
+          "url": "https://diariopanorama.com/noticia/575085/sydney-sweeney-fue-elegida-entre-100-mujeres-mas-poderosas-hollywood"
+        }
+      ],
+      "recent_titles": [
+        "Bugonia (2025 film)",
+        "Eddington (2025 film)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "Bugonia's CEO wardrobe (Louboutins, Cartier Tank, power suit) was covered in a syndicated costume feature and an Awards Buzz interview, but the film has few looks. No 2026 title."
+    },
+    {
+      "rank": 47,
+      "name": "Zoe Saldaña",
+      "slug": "zoe-saldana",
+      "on_site": false,
+      "why": "A TIME100 2026 'Titan' and one of the issue's four cover stars, with Lioness season 3 and The Bluff in 2026.",
+      "signals": [
+        {
+          "what": "TIME100 2026: Titans category; one of four cover stars",
+          "url": "https://wjla.com/news/entertainment/times-100-most-influential-people-of-2026-who-made-the-cut-noah-wyle-hilary-duff-alysa-liu-rhea-seehorn-victoria-beckham-hilary-knight-nikki-glaser"
+        },
+        {
+          "what": "Lioness season 3 premiere beat season 2 (Paramount)",
+          "url": "https://www.paramount.com/news/lioness-season-3-premiere-reaches-71-million-viewers"
+        }
+      ],
+      "recent_titles": [
+        "Avatar: Fire and Ash (2025 film)",
+        "The Bluff (2026, Prime Video film)",
+        "Lioness season 3 (2026, Paramount+ series)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "Only Emilia Pérez (Nov 2024) has wardrobe coverage (costume designer Virginie Montel, via AOL). Her 2025–26 roles are CGI, swashbuckler and tactical."
+    },
+    {
+      "rank": 48,
+      "name": "Rhea Seehorn",
+      "slug": "rhea-seehorn",
+      "on_site": false,
+      "why": "Won the 2026 Emmy for Lead Actress in a Drama (Pluribus) and is on the TIME100 2026.",
+      "signals": [
+        {
+          "what": "2026 Emmy winner, Lead Actress, Drama (Pluribus)",
+          "url": "https://abc7ny.com/story/emmys-2026-full-list-winners-nominees-78th-primetime-emmy-awards/19831393/"
+        },
+        {
+          "what": "TIME100 2026 (Artists)",
+          "url": "https://wjla.com/news/entertainment/times-100-most-influential-people-of-2026-who-made-the-cut-noah-wyle-hilary-duff-alysa-liu-rhea-seehorn-victoria-beckham-hilary-knight-nikki-glaser"
+        }
+      ],
+      "recent_titles": [
+        "Pluribus (2025, Apple TV series)"
+      ],
+      "fashion_fit": "medium",
+      "fashion_fit_why": "Pluribus has contemporary everyday clothes with light coverage (a Screen Speck interview with costume designer Jennifer L. Bryan) and no shop-the-look pieces."
+    },
+    {
+      "rank": 49,
+      "name": "Hannah Einbinder",
+      "slug": "hannah-einbinder",
+      "on_site": false,
+      "why": "Two 2027 Golden Globe nominations (Camp Miasma, Hacks) and a 2026 Emmy nomination, around Hacks' final season.",
+      "signals": [
+        {
+          "what": "2027 Golden Globe nominations: Actress, Musical/Comedy Film (Teenage Sex and Death at Camp Miasma) and Supporting Actress, TV (Hacks)",
+          "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
+        },
+        {
+          "what": "2026 Emmy nominee, Supporting Actress, Comedy (Hacks)",
+          "url": "https://abc7ny.com/story/emmys-2026-full-list-winners-nominees-78th-primetime-emmy-awards/19831393/"
+        }
+      ],
+      "recent_titles": [
+        "Hacks season 5 (2026, HBO Max series)",
+        "Teenage Sex and Death at Camp Miasma (2026 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "Kathleen Felix-Hager interviews (AV Club, Backstage) covered Ava's Hacks wardrobe of ties, blazers and leather."
+    },
+    {
+      "rank": 50,
+      "name": "Keke Palmer",
+      "slug": "keke-palmer",
+      "on_site": false,
+      "why": "On the TIME100 2026, with two 2026 titles (The 'Burbs, I Love Boosters).",
+      "signals": [
+        {
+          "what": "TIME100 2026 (Artists)",
+          "url": "https://wjla.com/news/entertainment/times-100-most-influential-people-of-2026-who-made-the-cut-noah-wyle-hilary-duff-alysa-liu-rhea-seehorn-victoria-beckham-hilary-knight-nikki-glaser"
+        }
+      ],
+      "recent_titles": [
+        "The 'Burbs (2026, Peacock series)",
+        "I Love Boosters (2026 film)",
+        "One of Them Days (2025 film)"
+      ],
+      "fashion_fit": "high",
+      "fashion_fit_why": "I Love Boosters: W Magazine interviewed costume designer Shirley Kurata, and TheWrap called it the year's best fashion film."
+    }
+  ]
+}

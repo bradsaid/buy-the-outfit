@@ -1,0 +1,611 @@
+{
+  "_note": "Build order: the 50 most popular women on screen in 2026 (research/top_50_women_2026.json, as of 2026-12-11). node scripts/status.js shows progress. Add people at the end; men later with department 'men'.",
+  "people": [
+    {
+      "rank": 1,
+      "slug": "sydney-sweeney",
+      "name": "Sydney Sweeney",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "The most-searched actress of 2026 in both the US and worldwide studies, IMDb's #5 star of the year, a THR power-list pick, and the lead in Euphoria's record season 3.",
+      "recent_titles": [
+        "Euphoria season 3 (2026, HBO series)",
+        "The Housemaid (2025 film)",
+        "Christy (2025 film)"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "zendaya",
+      "name": "Zendaya",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "She leads 2026's #1 and #2 films worldwide (Spider-Man: Brand New Day, The Odyssey), has an Emmy nomination and two Golden Globe nominations, and ties for #3 most-Googled actor worldwide.",
+      "recent_titles": [
+        "Euphoria season 3 (2026, HBO series)",
+        "The Drama (2026 film)",
+        "Spider-Man: Brand New Day (2026 film)",
+        "The Odyssey (2026 film)"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "anne-hathaway",
+      "name": "Anne Hathaway",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "She has four 2026 releases, including the #6 (The Devil Wears Prada 2) and #2 (The Odyssey, Golden Globe nomination) films worldwide, ties for #3 most-Googled actor worldwide, and made THR's power list.",
+      "recent_titles": [
+        "The Devil Wears Prada 2 (2026 film)",
+        "The Odyssey (2026 film)",
+        "Verity (2026 film)",
+        "Mother Mary (2026 film)"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "inde-navarrette",
+      "name": "Inde Navarrette",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "IMDb's #1 star of 2026. Obsession was IMDb's most popular movie of the year and a top-10 worldwide hit, and it earned her a Golden Globe nomination and an AP breakthrough nod.",
+      "recent_titles": [
+        "Obsession (2026 film)"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "millie-bobby-brown",
+      "name": "Millie Bobby Brown",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "The #2 most-Googled actor worldwide and #15 most-searched person in the US, one of Forbes' top-earning actresses, and star of Stranger Things' finale and Enola Holmes 3.",
+      "recent_titles": [
+        "Stranger Things 5 (2025, Netflix series)",
+        "Enola Holmes 3 (2026, Netflix film)",
+        "The Electric State (2025, Netflix film)"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "ella-bright",
+      "name": "Ella Bright",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "IMDb's #7 star of 2026, and Off Campus was Google's #1 trending TV show worldwide and one of Prime Video's biggest debuts ever.",
+      "recent_titles": [
+        "Off Campus (2026, Prime Video series)"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "sadie-sink",
+      "name": "Sadie Sink",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "She ties for #6 most-Googled actor worldwide, is #31 most-searched person in the US, and is in 2026's biggest film (Spider-Man: Brand New Day) as well as Stranger Things.",
+      "recent_titles": [
+        "Stranger Things 5 (2025, Netflix series)",
+        "Spider-Man: Brand New Day (2026 film)",
+        "O'Dessa (2025, Hulu film)"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "emily-blunt",
+      "name": "Emily Blunt",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "She has two 2026 hits, The Devil Wears Prada 2 (#6 worldwide) and Disclosure Day (a top-10 Google movie), plus a Golden Globe drama nomination.",
+      "recent_titles": [
+        "The Devil Wears Prada 2 (2026 film)",
+        "Disclosure Day (2026 film)",
+        "The Smashing Machine (2025 film)"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "tessa-thompson",
+      "name": "Tessa Thompson",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Her His & Hers was Netflix's most-watched show of the first half of 2026 (104M views) and Google's #3 trending US TV show.",
+      "recent_titles": [
+        "His & Hers (2026, Netflix series)",
+        "Hedda (2025, Prime Video film)"
+      ]
+    },
+    {
+      "rank": 10,
+      "slug": "jessie-buckley",
+      "name": "Jessie Buckley",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "IMDb's #10 star of 2026 and the year's Best Actress Oscar winner (Hamnet), followed by The Bride!.",
+      "recent_titles": [
+        "Hamnet (2025 film)",
+        "The Bride! (2026 film)"
+      ]
+    },
+    {
+      "rank": 11,
+      "slug": "ariana-grande",
+      "name": "Ariana Grande",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "#30 most-searched person in the US and Google's #2 trending song worldwide. She acted in Wicked: For Good (Nov 2025) and Focker-In-Law (Nov 2026).",
+      "recent_titles": [
+        "Wicked: For Good (2025 film)",
+        "Focker-In-Law (2026 film)"
+      ]
+    },
+    {
+      "rank": 12,
+      "slug": "margot-robbie",
+      "name": "Margot Robbie",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "Wuthering Heights was a top-5 trending movie on Google worldwide and #12 on IMDb's most popular films of 2026; she also made THR's power list.",
+      "recent_titles": [
+        "Wuthering Heights (2026 film)",
+        "A Big Bold Beautiful Journey (2025 film)"
+      ]
+    },
+    {
+      "rank": 13,
+      "slug": "meryl-streep",
+      "name": "Meryl Streep",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Returned as Miranda in The Devil Wears Prada 2 (#6 worldwide, a #1 opening), made THR's power list, and guests in Only Murders' final season.",
+      "recent_titles": [
+        "The Devil Wears Prada 2 (2026 film)",
+        "Only Murders in the Building season 6 (2026, Hulu series, guest)"
+      ]
+    },
+    {
+      "rank": 14,
+      "slug": "florence-pugh",
+      "name": "Florence Pugh",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "East of Eden was a top-5 Google TV show worldwide and #1 on Netflix, earning a Golden Globe nomination; she also made THR's power list.",
+      "recent_titles": [
+        "East of Eden (2026, Netflix limited series)",
+        "Thunderbolts* (2025 film)"
+      ]
+    },
+    {
+      "rank": 15,
+      "slug": "mckenna-grace",
+      "name": "Mckenna Grace",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "#41 most-searched person in the US and an AP breakthrough of 2026, with roles in two 2026 hits (Sunrise on the Reaping, Scream 7).",
+      "recent_titles": [
+        "Scream 7 (2026 film)",
+        "The Hunger Games: Sunrise on the Reaping (2026 film)"
+      ]
+    },
+    {
+      "rank": 16,
+      "slug": "zoey-deutch",
+      "name": "Zoey Deutch",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "IMDb's #8 star of 2026, after leading the Netflix rom-com Voicemails for Isabelle.",
+      "recent_titles": [
+        "Voicemails for Isabelle (2026, Netflix film)",
+        "Nouvelle Vague (2025 film)"
+      ]
+    },
+    {
+      "rank": 17,
+      "slug": "ella-beatty",
+      "name": "Ella Beatty",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "IMDb's #6 star of 2026, after Monster: The Lizzie Borden Story debuted at #1 on Netflix.",
+      "recent_titles": [
+        "Monster: The Lizzie Borden Story (2026, Netflix series)",
+        "If I Had Legs I'd Kick You (2025 film)"
+      ]
+    },
+    {
+      "rank": 18,
+      "slug": "sarah-pidgeon",
+      "name": "Sarah Pidgeon",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Love Story was FX's most-watched limited series on streaming. It earned her Emmy and Golden Globe nominations and an AP breakthrough nod.",
+      "recent_titles": [
+        "Love Story: John F. Kennedy Jr. & Carolyn Bessette (2026, FX/Hulu series)"
+      ]
+    },
+    {
+      "rank": 19,
+      "slug": "selena-gomez",
+      "name": "Selena Gomez",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "She leads the final season of Only Murders (premiered Dec 8, 2026), a Golden Globe-nominated series. Her rank is held back by thin 2026 data; Instagram was not checked.",
+      "recent_titles": [
+        "Only Murders in the Building season 6 (2026, Hulu series)",
+        "Only Murders in the Building season 5 (2025, Hulu series)"
+      ]
+    },
+    {
+      "rank": 20,
+      "slug": "michelle-pfeiffer",
+      "name": "Michelle Pfeiffer",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "She has two 2026 series (The Madison, a Google top-10 US show, and Margo's Got Money Troubles), two Golden Globe nominations and an Emmy nomination.",
+      "recent_titles": [
+        "The Madison (2026, Paramount+ series)",
+        "Margo's Got Money Troubles (2026, Apple TV series)"
+      ]
+    },
+    {
+      "rank": 21,
+      "slug": "dakota-johnson",
+      "name": "Dakota Johnson",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "On the TIME100 for 2026. Verity opened at #1 and was a Google top-10 movie worldwide.",
+      "recent_titles": [
+        "Verity (2026 film)",
+        "Materialists (2025 film)"
+      ]
+    },
+    {
+      "rank": 22,
+      "slug": "kim-kardashian",
+      "name": "Kim Kardashian",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "On THR's 2026 power list, and leads All's Fair, whose season 2 premiered in Nov 2026. That lead role is what qualifies her under the screen-role rule.",
+      "recent_titles": [
+        "All's Fair season 2 (2026, Hulu series)",
+        "All's Fair (2025, Hulu series)"
+      ]
+    },
+    {
+      "rank": 23,
+      "slug": "nicole-kidman",
+      "name": "Nicole Kidman",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "On THR's 2026 power list. Practical Magic 2 opened at #1, and she also led Prime Video's Scarpetta.",
+      "recent_titles": [
+        "Scarpetta (2026, Prime Video series)",
+        "Practical Magic 2 (2026 film)",
+        "Babygirl (2024 film)"
+      ]
+    },
+    {
+      "rank": 24,
+      "slug": "kelly-reilly",
+      "name": "Kelly Reilly",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Dutton Ranch was Paramount+'s biggest original series launch ever and a Google top-10 TV show in both the US and worldwide.",
+      "recent_titles": [
+        "Dutton Ranch (2026, Paramount+ series)",
+        "Yellowstone season 5 part 2 (2024, Paramount Network series)"
+      ]
+    },
+    {
+      "rank": 25,
+      "slug": "ella-rubin",
+      "name": "Ella Rubin",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Sterling Point was Google's #3 trending TV show worldwide and a #1 global debut for Prime Video.",
+      "recent_titles": [
+        "Sterling Point (2026, Prime Video series)",
+        "Until Dawn (2025 film)",
+        "Fear Street: Prom Queen (2025, Netflix film)"
+      ]
+    },
+    {
+      "rank": 26,
+      "slug": "elle-fanning",
+      "name": "Elle Fanning",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "2026 brought her an Oscar nomination (Sentimental Value) plus Emmy and Golden Globe nominations for Margo's Got Money Troubles.",
+      "recent_titles": [
+        "Margo's Got Money Troubles (2026, Apple TV series)",
+        "Sentimental Value (2025 film)"
+      ]
+    },
+    {
+      "rank": 27,
+      "slug": "ana-de-armas",
+      "name": "Ana de Armas",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "Still the #29 most-searched person in the US, even with no 2026 release.",
+      "recent_titles": [
+        "Ballerina (2025 film)",
+        "Eden (2025 film)"
+      ]
+    },
+    {
+      "rank": 28,
+      "slug": "teyana-taylor",
+      "name": "Teyana Taylor",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "A 2026 Oscar nominee and Google top-10 trending musician (US and worldwide), who co-starred in The Rip, Netflix's #2 film of the first half of 2026.",
+      "recent_titles": [
+        "One Battle After Another (2025 film)",
+        "The Rip (2026, Netflix film)",
+        "Straw (2025, Netflix film)"
+      ]
+    },
+    {
+      "rank": 29,
+      "slug": "maya-hawke",
+      "name": "Maya Hawke",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "#52 most-searched person in the US, with Stranger Things' finale and The Hunger Games: Sunrise on the Reaping (#1 opening).",
+      "recent_titles": [
+        "Stranger Things 5 (2025, Netflix series)",
+        "The Hunger Games: Sunrise on the Reaping (2026 film)"
+      ]
+    },
+    {
+      "rank": 30,
+      "slug": "jenna-ortega",
+      "name": "Jenna Ortega",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "#60 most-searched person in the US. In 2026 she had Klara and the Sun and The Gallerist, after Wednesday season 2 in 2025.",
+      "recent_titles": [
+        "Wednesday season 2 (2025, Netflix series)",
+        "Klara and the Sun (2026 film)",
+        "The Gallerist (2026 film)"
+      ]
+    },
+    {
+      "rank": 31,
+      "slug": "kristen-bell",
+      "name": "Kristen Bell",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Nobody Wants This season 3 (Oct 2026) was Netflix's biggest returning-comedy opening of the year, though views fell from season 2.",
+      "recent_titles": [
+        "Nobody Wants This season 3 (2026, Netflix series)",
+        "Nobody Wants This season 2 (2025, Netflix series)"
+      ]
+    },
+    {
+      "rank": 32,
+      "slug": "lily-collins",
+      "name": "Lily Collins",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Emily in Paris season 5 drew 13.5M views in its debut week (Dec 2025) and stayed in the top 10 into early 2026. The final season arrives Dec 24, 2026.",
+      "recent_titles": [
+        "Emily in Paris season 5 (2025, Netflix series)",
+        "Emily in Paris season 6 (Netflix series, premieres 2026-12-24)"
+      ]
+    },
+    {
+      "rank": 33,
+      "slug": "reese-witherspoon",
+      "name": "Reese Witherspoon",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "A Forbes top earner (published 2026) and on THR's 2026 power list, but she had no 2026 acting release.",
+      "recent_titles": [
+        "The Morning Show season 4 (2025, Apple TV+ series)",
+        "You're Cordially Invited (2025, Prime Video film)"
+      ]
+    },
+    {
+      "rank": 34,
+      "slug": "charlize-theron",
+      "name": "Charlize Theron",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "Apex was one of Netflix's biggest films of the first half of 2026 (129M views), and she is in The Odyssey (#2 worldwide).",
+      "recent_titles": [
+        "Apex (2026, Netflix film)",
+        "The Odyssey (2026 film)"
+      ]
+    },
+    {
+      "rank": 35,
+      "slug": "scarlett-johansson",
+      "name": "Scarlett Johansson",
+      "department": "women",
+      "fashion_fit": "low",
+      "why": "Forbes' highest-paid actress (list published Mar 2026). Her 2026 releases (Paper Tiger, Ray Gunn) were smaller.",
+      "recent_titles": [
+        "Jurassic World Rebirth (2025 film)",
+        "Eleanor the Great (2025 film, director)",
+        "Paper Tiger (2026 film)"
+      ]
+    },
+    {
+      "rank": 36,
+      "slug": "jennifer-aniston",
+      "name": "Jennifer Aniston",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "A Forbes top-20 earner (published 2026), but she had no 2026 screen release; The Morning Show season 5 arrives March 2027.",
+      "recent_titles": [
+        "The Morning Show season 4 (2025, Apple TV+ series)"
+      ]
+    },
+    {
+      "rank": 37,
+      "slug": "anya-taylor-joy",
+      "name": "Anya Taylor-Joy",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "Golden Globe nominee for Apple's Lucky, and the voice of Peach in The Super Mario Galaxy Movie (#5 worldwide).",
+      "recent_titles": [
+        "Lucky (2026, Apple TV limited series)",
+        "The Super Mario Galaxy Movie (2026 film, voice)"
+      ]
+    },
+    {
+      "rank": 38,
+      "slug": "hunter-schafer",
+      "name": "Hunter Schafer",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Euphoria season 3 was a Google top-10 US show with record HBO viewing.",
+      "recent_titles": [
+        "Euphoria season 3 (2026, HBO series)",
+        "Mother Mary (2026 film)"
+      ]
+    },
+    {
+      "rank": 39,
+      "slug": "simone-ashley",
+      "name": "Simone Ashley",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Played Miranda's new assistant Amari in The Devil Wears Prada 2, the #6 film of 2026 worldwide.",
+      "recent_titles": [
+        "The Devil Wears Prada 2 (2026 film)",
+        "Picture This (2025, Prime Video film)"
+      ]
+    },
+    {
+      "rank": 40,
+      "slug": "kate-hudson",
+      "name": "Kate Hudson",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Named a TIME100 2026 Icon and a 2026 Best Actress Oscar nominee (Song Sung Blue), with Running Point season 2 on Netflix.",
+      "recent_titles": [
+        "Running Point season 2 (2026, Netflix series)",
+        "Song Sung Blue (2025 film)"
+      ]
+    },
+    {
+      "rank": 41,
+      "slug": "jean-smart",
+      "name": "Jean Smart",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Won the 2026 Emmy for Hacks' final season and has a 2027 Golden Globe nomination.",
+      "recent_titles": [
+        "Hacks season 5 (2026, HBO Max series)"
+      ]
+    },
+    {
+      "rank": 42,
+      "slug": "alexa-demie",
+      "name": "Alexa Demie",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Maddy in Euphoria season 3, a Google top-10 US show with record HBO viewing.",
+      "recent_titles": [
+        "Euphoria season 3 (2026, HBO series)"
+      ]
+    },
+    {
+      "rank": 43,
+      "slug": "keri-russell",
+      "name": "Keri Russell",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Emmy and Golden Globe nominee for The Diplomat, whose season 4 arrived in Oct 2026; the show also has a Best Drama Series nomination.",
+      "recent_titles": [
+        "The Diplomat season 4 (2026, Netflix series)",
+        "The Diplomat season 3 (2025, Netflix series)"
+      ]
+    },
+    {
+      "rank": 44,
+      "slug": "kaya-scodelario",
+      "name": "Kaya Scodelario",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Leads The Gentlemen, #7 on IMDb's most popular TV shows of 2026; season 2 arrived in Sept 2026.",
+      "recent_titles": [
+        "The Gentlemen season 2 (2026, Netflix series)"
+      ]
+    },
+    {
+      "rank": 45,
+      "slug": "olivia-wilde",
+      "name": "Olivia Wilde",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Starred in and directed The Invite, which has Golden Globe nominations (including hers) and became an HBO Max streaming hit.",
+      "recent_titles": [
+        "The Invite (2026 film)"
+      ]
+    },
+    {
+      "rank": 46,
+      "slug": "emma-stone",
+      "name": "Emma Stone",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "A 2026 Best Actress Oscar nominee (Bugonia) and on THR's 2026 power list. She had no 2026 release.",
+      "recent_titles": [
+        "Bugonia (2025 film)",
+        "Eddington (2025 film)"
+      ]
+    },
+    {
+      "rank": 47,
+      "slug": "zoe-saldana",
+      "name": "Zoe Saldaña",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "A TIME100 2026 'Titan' and one of the issue's four cover stars, with Lioness season 3 and The Bluff in 2026.",
+      "recent_titles": [
+        "Avatar: Fire and Ash (2025 film)",
+        "The Bluff (2026, Prime Video film)",
+        "Lioness season 3 (2026, Paramount+ series)"
+      ]
+    },
+    {
+      "rank": 48,
+      "slug": "rhea-seehorn",
+      "name": "Rhea Seehorn",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "Won the 2026 Emmy for Lead Actress in a Drama (Pluribus) and is on the TIME100 2026.",
+      "recent_titles": [
+        "Pluribus (2025, Apple TV series)"
+      ]
+    },
+    {
+      "rank": 49,
+      "slug": "hannah-einbinder",
+      "name": "Hannah Einbinder",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Two 2027 Golden Globe nominations (Camp Miasma, Hacks) and a 2026 Emmy nomination, around Hacks' final season.",
+      "recent_titles": [
+        "Hacks season 5 (2026, HBO Max series)",
+        "Teenage Sex and Death at Camp Miasma (2026 film)"
+      ]
+    },
+    {
+      "rank": 50,
+      "slug": "keke-palmer",
+      "name": "Keke Palmer",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "On the TIME100 2026, with two 2026 titles (The 'Burbs, I Love Boosters).",
+      "recent_titles": [
+        "The 'Burbs (2026, Peacock series)",
+        "I Love Boosters (2026 film)",
+        "One of Them Days (2025 film)"
+      ]
+    }
+  ]
+}

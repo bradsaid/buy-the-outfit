@@ -5,6 +5,8 @@ Person: {{NAME}} (slug "{{SLUG}}"). This is step 2 of 3: the outfits worn ON SCR
 Titles to cover, best documented first (from step 1; the articles listed are a starting point, not the limit):
 {{TITLES}}
 
+Slugs of titles already on the site (reuse them exactly): {{SITE_TITLES}}
+
 Already on the site for this person (don't repeat these pieces; adding new pieces to these episodes is fine):
 {{EXISTING}}
 
