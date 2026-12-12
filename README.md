@@ -1,6 +1,8 @@
 # Find the Look (working name)
 
-A static site listing what actors wore in their TV shows and films. Every piece links its source, carries a label for how sure the identification is, and links to a store (or a "similar on Amazon" search).
+A static site listing what actors wore in their TV shows, films and public appearances. Every piece links its source, carries a label for how sure the identification is, and links to a store (or a "similar on Amazon" search), with the store's own product photo.
+
+People are built out one at a time, from the roster in `data/roster.json`. The steps, briefs and lessons so far are in [docs/PROCESS.md](docs/PROCESS.md).
 
 `node build.js` writes the site to `dist/`. It needs no dependencies.
 
@@ -10,7 +12,10 @@ A static site listing what actors wore in their TV shows and films. Every piece 
 |---|---|
 | `data/celebs/<slug>.json` | One actor: `name`, a 2–3 sentence career `bio` and its `bio_source`. No personal life. |
 | `data/titles/<slug>.json` | One show or film: `title`, `type` (`series` or `film`), `years`, `network`, `costume_designers`, `costume_source`, and `looks`. |
-| `data/colors.json` | Color and pattern words used to draw the swatch beside each item. |
+| `data/appearances/<celeb>.json` | One person's public appearances: `{celeb, appearances: [{date, event, place, kind, summary, items}]}`. An appearance with 2 or more pieces gets its own page; one with nothing buyable is left off the site. |
+| `data/images.json` | Product photos fetched from store pages (`images`, keyed by product URL) and the pages that gave none (`failed`). The photos are in `src/assets/products/`. |
+| `data/roster.json` | The people to build out, in order. |
+| `data/colors.json` | Color and pattern words used to draw swatches, plus the color families used by search. |
 
 A look is one outfit in one scene:
 
@@ -38,10 +43,13 @@ Rules:
   - `vintage`: vintage or no longer made.
 - **Don't use fan ID sites** (WornOnTV, Spotern, ShopYourTV, TheTake, Reddit, Pinterest) as sources, and don't copy their data.
 - **`product_url`** is optional. Only use a URL you have opened. Run `node scripts/check-links.js` now and then to catch dead ones.
+- **`alt_urls`** lists the same piece at other stores. The photo script tries them when the main store refuses, and the first that works becomes the shop link.
+- **`color_sold_out: true`** means the store still sells the piece, but not in the color worn: the link stays, the photo is hidden and the card says so.
+- **`image_source`** (rare) is a product photo address copied from the store page by hand, for stores that refuse scripts.
 - **`similar`** (optional) overrides the Amazon search text. Otherwise the build makes one from the color, style words in the name and the category.
-- **No photos of actors**: no stills, screenshots, paparazzi or red-carpet shots. Swatches stand in for photos.
+- **No photos of actors**: no stills, screenshots, paparazzi, agency, Instagram or red-carpet shots. Photos are the brand's or store's own product shots; a color swatch stands in when there is none.
 
-`node scripts/import-research.js file.json` merges a research file shaped `{celebs, titles, looks}` into `data/`. Each look in that file names its title with a `title` slug.
+`node scripts/import-research.js file.json` merges a research file shaped `{celebs, titles, looks, appearances, repairs}` into `data/`. Each look in that file names its title with a `title` slug. It never overwrites what's already on file.
 
 ## Pages
 
@@ -120,8 +128,12 @@ The script uses headless Chrome and `sips` (macOS), re-renders only pages whose 
 | `node scripts/render-share-cards.js` | Draws the share images (see above). `FORCE=1` redraws all of them. |
 | `scripts/render-og.sh` | Draws the default share image from `scripts/og/default.html`. |
 | `node scripts/check-links.js [--stores-only]` | Fetches store and source links and writes `reports/link-check.json`. 404 or 410 means gone. 403 or 429 means the site blocks scripts, so check it in a browser. |
-| `node scripts/verify-sources.js` | Checks that each source page names the item's brand. Writes `reports/source-check.json`. |
-| `node scripts/import-research.js file.json` | Merges a research file into `data/`, skipping looks already there. |
+| `node scripts/verify-sources.js [slug]` | Checks that each source page names the item's brand, for everyone or one person. Writes `reports/source-check.json`. |
+| `node scripts/fetch-product-images.js` | Fetches the product photo from each store page (politely), checks the page is the product, and saves it to `src/assets/products/`. `RETRY=1` retries earlier failures, `FORCE=1` refetches all. |
+| `node scripts/brief.js <profile\|on-screen\|off-screen\|photos> <slug>` | Fills in a research brief from `docs/briefs/` for one person. |
+| `node scripts/check-research.js file.json` | Checks a research file before import: sources, banned sites, fields, hedges. |
+| `node scripts/import-research.js file.json` | Merges a research file into `data/`, skipping what's already there. |
+| `node scripts/status.js [slug]` | Progress on the roster, or one person in detail. |
 
 `reports/` is not committed.
 
