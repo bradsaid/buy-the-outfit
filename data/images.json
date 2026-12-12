@@ -385,11 +385,95 @@
       "h": 525,
       "source": "https://img.ssensemedia.com/images/251483F048001_1/alaia-red-le-coeur-bag.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.davidyurman.com/womens/rings/starburst-bypass-ring-in-sterling-silver-with-18k-yellow-gold-and-diamonds-24.6mm-R19016DS8ADI.html": {
+      "image": "products/david-yurman-starburst-bypass-ring-in-sterling-silver-with-1-7fda9f.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://media.davidyurman.com/productsv2/R19016D/R19016DS8/R19016DS8ADI.jpg?width=1800&version=14",
+      "fetched": "2026-12-12"
+    },
+    "https://www.davidyurman.com/womens/earrings/starburst-drop-earrings-in-sterling-silver-with-diamonds-25mm-E16434DSSADI.html": {
+      "image": "products/david-yurman-starburst-drop-earrings-in-sterling-silver-with-5a3b22.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://media.davidyurman.com/productsv3/E16434DSSADI/starburst-drop-earrings-in-sterling-silver-with-diamonds-E16434DSSADI.jpg?width=1800&version=14",
+      "fetched": "2026-12-12"
+    },
+    "https://www.adidas.com/us/adisignature-vista-wind-track-jacket/LF3022.html": {
+      "image": "products/adidas-adisignature-vista-wind-track-jacket-6cf49e.jpg",
+      "w": 500,
+      "h": 263,
+      "source": "https://assets.adidas.com/images/c_fill,g_auto,w_1200,h_630,f_auto,q_auto/w_500,f_auto,q_auto/475da41254604a06a40145954e399e4d_9366/adiSignature_Vista_Wind_Track_Jacket_Black_LF3022_21_model.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.tiffany.com/jewelry/earrings/elsa-peretti-high-tide-earrings-GRP11439/": {
+      "image": "products/tiffany-and-co-elsa-peretti-high-tide-earrings-ad89d0.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://media.tiffany.com/is/image/tco/67740319_ER_MAIN1X1",
+      "fetched": "2026-12-12"
+    },
+    "https://www.tiffany.com/jewelry/rings/schlumberger-bird-on-a-rock-platinum-diamond-rings-75366337.html": {
+      "image": "products/tiffany-and-co-bird-on-a-rock-by-tiffany-wings-wide-ring-e01081.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://media.tiffany.com/is/image/tco/75366337_RG_MAIN1X1",
+      "fetched": "2026-12-12"
+    },
+    "https://overthemoon.com/products/squash-blossom-bead-choker": {
+      "image": "products/marlo-laz-squash-blossom-bead-choker-5c119f.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://overthemoon.com/cdn/shop/products/DR_NEK_SQUASH_BEAD_600x600.jpg?v=1752079268",
+      "fetched": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/bags-and-accessories/womens/handbags/shoulder-bags/serpenti-baia-shoulder-bag-calf-leather-silver-293349": {
+      "image": "products/bulgari-serpenti-baia-shoulder-bag-39d4d1.jpg",
+      "w": 440,
+      "h": 440,
+      "source": "https://media.bulgari.com/image/upload/c_pad,h_440,w_440/1465958.png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/357277.html": {
+      "image": "products/bulgari-serpenti-viper-bracelet-e36498.jpg",
+      "w": 440,
+      "h": 440,
+      "source": "https://media.bulgari.com/image/upload/c_pad,h_440,w_440/1337176.png",
+      "fetched": "2026-12-12"
+    },
+    "https://www.bloomingdales.com/shop/product/jimmy-choo-womens-scarlett-95-pumps?ID=5532674": {
+      "image": "products/jimmy-choo-scarlett-95-pumps-814142.jpg",
+      "w": 320,
+      "h": 400,
+      "source": "https://images.bloomingdalesassets.com/is/image/BLM/products/0/optimized/14786340_fpx.tif",
+      "fetched": "2026-12-12"
+    },
+    "https://www.marcjacobs.com/us-en/scene-small-shoulder-bag/2P6HSH013H01-935.html": {
+      "image": "products/marc-jacobs-scene-small-shoulder-bag-a64c4a.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://media.marcjacobs.com/match/Product_Style_Code/2P6HSH013H01/NRF/935/Sequence/MAIN/?preset=PDP_CAROUSEL_450",
+      "fetched": "2026-12-12"
+    },
+    "https://www.anitako.com/collections/rings/products/diamond-twist-ring?variant=42436859134195": {
+      "image": "products/anita-ko-diamond-twist-ring-8a3851.jpg",
+      "w": 600,
+      "h": 599,
+      "source": "https://www.anitako.com/cdn/shop/products/37TWISTRINGYGcopy_1024x1024.jpg?v=1691536643",
+      "fetched": "2026-12-12"
+    },
+    "https://www.bulgari.com/en-us/BR857492.html": {
+      "image": "products/bulgari-serpenti-viper-18k-white-gold-and-3-04-tcw-diamond-b-23c6bc.jpg",
+      "w": 440,
+      "h": 440,
+      "source": "https://media.bulgari.com/image/upload/c_pad,h_440,w_440/459669.png",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
     "https://www.adidas.com/us/superstar-shoes/EG4958.html": {
-      "reason": "no product photo named on the page",
+      "reason": "page HTTP 403",
       "label": "Adidas Superstar",
       "file": "data/titles/challengers.json",
       "tried": "2026-12-12"
@@ -473,7 +557,7 @@
       "tried": "2026-12-12"
     },
     "https://www.abercrombie.com/shop/us/p/long-sleeve-mesh-foldover-bodysuit-56290361": {
-      "reason": "no product photo named on the page",
+      "reason": "page title doesn't name the product: \"Client Challenge\"",
       "label": "Abercrombie & Fitch Long-Sleeve Mesh Foldover Bodysuit",
       "file": "data/titles/nobody-wants-this.json",
       "tried": "2026-12-12"
@@ -682,12 +766,6 @@
       "file": "data/appearances/sydney-sweeney.json",
       "tried": "2026-12-12"
     },
-    "https://www.anitako.com/collections/rings/products/diamond-twist-ring?variant=42436859134195": {
-      "reason": "page HTTP 429",
-      "label": "Anita Ko Diamond Twist Ring",
-      "file": "data/appearances/sydney-sweeney.json",
-      "tried": "2026-12-12"
-    },
     "https://www.anitako.com/collections/rings/products/oval-diamond-twist-ring?variant=42928209494259": {
       "reason": "page HTTP 429",
       "label": "Anita Ko Oval Diamond Twist Ring",
@@ -707,7 +785,7 @@
       "tried": "2026-12-12"
     },
     "https://www.calzedonia.com/us/product/sheer_essential_20_denier_tights-LIC034.html": {
-      "reason": "no product photo named on the page",
+      "reason": "page title doesn't name the product: \"Calzedonia\"",
       "label": "Calzedonia Sheer Essential 20 Denier Tights",
       "file": "data/appearances/sydney-sweeney.json",
       "tried": "2026-12-12"
@@ -760,12 +838,6 @@
       "file": "data/appearances/zendaya.json",
       "tried": "2026-12-12"
     },
-    "https://www.bulgari.com/en-us/BR857492.html": {
-      "reason": "page HTTP 403",
-      "label": "Bulgari Serpenti Viper 18K White Gold & 3.04 TCW Diamond Bracelet",
-      "file": "data/appearances/zendaya.json",
-      "tried": "2026-12-12"
-    },
     "https://www.coach.com/products/empire-carryall-bag-34/CCM57-B4%2FBK.html": {
       "reason": "no product photo named on the page",
       "label": "Coach Empire Carryall Bag 34",
@@ -790,12 +862,6 @@
       "file": "data/titles/the-devil-wears-prada-2.json",
       "tried": "2026-12-12"
     },
-    "https://overthemoon.com/products/squash-blossom-bead-choker": {
-      "reason": "page HTTP 429",
-      "label": "Marlo Laz Squash Blossom Bead Choker",
-      "file": "data/titles/the-devil-wears-prada-2.json",
-      "tried": "2026-12-12"
-    },
     "https://gabrielahearst.com/products/coleridge-vest-bordeaux-wool-silk": {
       "reason": "page HTTP 429",
       "label": "Gabriela Hearst Coleridge Vest",
@@ -815,13 +881,13 @@
       "tried": "2026-12-12"
     },
     "https://shop.brunellocucinelli.com/en-gb/netknitblazer-261MDV762116C422403.html": {
-      "reason": "page HTTP 502",
+      "reason": "page title doesn't name the product: \"New arrivals for men, women and children | Brunello Cucinelli\"",
       "label": "Brunello Cucinelli Net knit blazer",
       "file": "data/appearances/anne-hathaway.json",
       "tried": "2026-12-12"
     },
     "https://schiaparelli.com/en/products/ch00522824999": {
-      "reason": "page title doesn't name the product: \"Maison Schiaparelli - Haute Couture &amp; Ready-to-Wear\"",
+      "reason": "page HTTP 429",
       "label": "Schiaparelli Fringed Cowboy Shirt",
       "file": "data/appearances/anne-hathaway.json",
       "tried": "2026-12-12"
@@ -839,7 +905,7 @@
       "tried": "2026-12-12"
     },
     "https://www.bulgari.com/en-int/356916.html": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 404",
       "label": "Bulgari Fiorever Ring",
       "file": "data/appearances/anne-hathaway.json",
       "tried": "2026-12-12"
@@ -851,27 +917,21 @@
       "tried": "2026-12-12"
     },
     "https://www.bulgari.com/en-us/jewelry/rings/fiorever-ring-white-gold-356916": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 404",
       "label": "Bulgari Fiorever Ring",
       "file": "data/appearances/anne-hathaway.json",
       "tried": "2026-12-12"
     },
     "https://www.bulgari.com/en-us/jewelry/earrings/fiorever-earrings-white-gold-356911": {
-      "reason": "page HTTP 403",
+      "reason": "no product photo named on the page",
       "label": "Bulgari Fiorever Earrings",
       "file": "data/appearances/anne-hathaway.json",
       "tried": "2026-12-12"
     },
-    "https://www.bulgari.com/en-us/bags-and-accessories/womens/handbags/shoulder-bags/serpenti-baia-shoulder-bag-calf-leather-silver-293349": {
-      "reason": "page HTTP 403",
-      "label": "Bulgari Serpenti Baia Shoulder Bag",
-      "file": "data/appearances/anne-hathaway.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.bulgari.com/en-us/357277.html": {
-      "reason": "page HTTP 403",
-      "label": "Bulgari Serpenti Viper Bracelet",
-      "file": "data/appearances/anne-hathaway.json",
+    "https://us.princesspolly.com/products/cielo-mesh-halter-top-red-zebra": {
+      "reason": "page HTTP 429",
+      "label": "Princess Polly Cielo Mesh Halter Top",
+      "file": "data/titles/obsession.json",
       "tried": "2026-12-12"
     }
   }

@@ -79,8 +79,10 @@ function namesProduct(title, brand, name) {
   return (n.length ? n : b).some((w) => t.includes(` ${w} `));
 }
 const pageTitle = (html) => {
-  const m = html.match(/<meta[^>]+property=["']og:title["'][^>]*content=["']([^"']+)["']/i) || html.match(/<title[^>]*>([^<]+)<\/title>/i);
-  return m ? m[1].replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").trim() : '';
+  // The content attribute ends at its own closing quote: "Women's" must not cut the title short.
+  const m = html.match(/<meta[^>]+property=["']og:title["'][^>]*content=(?:"([^"]*)"|'([^']*)')/i) || html.match(/<title[^>]*>([^<]+)<\/title>/i);
+  const t = m ? (m[1] || m[2] || '') : '';
+  return t.replace(/&amp;/g, '&').replace(/&#39;|&#x27;|&apos;/g, "'").trim();
 };
 
 // The product photo named on the page: JSON-LD Product image first, then og:image / twitter:image.
@@ -172,8 +174,10 @@ async function main() {
     if (!res.ok) throw new Error(`photo HTTP ${res.status}`);
     const buf = Buffer.from(await res.arrayBuffer());
     if (buf.length > 15 * 1024 * 1024) throw new Error('photo over 15 MB');
-    const kind = sniff(buf);
-    if (!kind) throw new Error(buf.subarray(4, 12).toString('latin1').startsWith('ftypavi') ? 'server sent AVIF' : 'not a JPEG, PNG or WebP image');
+    const avif = buf.subarray(4, 12).toString('latin1').startsWith('ftypavi');
+    // macOS's sips reads AVIF, so convert it like any other photo.
+    const kind = sniff(buf) || (avif && hasSips ? 'avif' : null);
+    if (!kind) throw new Error(avif ? 'server sent AVIF' : 'not a JPEG, PNG or WebP image');
     const id = `${slugify(label).slice(0, 60) || 'product'}-${crypto.createHash('sha1').update(key).digest('hex').slice(0, 6)}`;
     const src = path.join(tmp, `${id}.${kind}`);
     fs.writeFileSync(src, buf);

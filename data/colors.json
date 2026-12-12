@@ -154,7 +154,8 @@
     "bianco": "#fbfaf7",
     "rouge noir": "#4a1420",
     "light amethyst": "#c9a7d8",
-    "maple": "#7a4a26"
+    "maple": "#7a4a26",
+    "platinum": "#d9d9d6"
   },
   "patterns": {
     "stripe": "stripe",
@@ -426,7 +427,8 @@
       "words": [
         "silver",
         "white gold",
-        "metallic"
+        "metallic",
+        "platinum"
       ]
     },
     "multi": {

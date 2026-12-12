@@ -1,0 +1,228 @@
+{
+  "appearances": [
+    {
+      "celeb": "inde-navarrette",
+      "date": "2026-11-30",
+      "event": "Gotham Awards 2026",
+      "place": "New York",
+      "kind": "award show",
+      "summary": "Butter-yellow Alaïa gown with two thigh-high slits, David Yurman Starburst ring and drop earrings, and Stuart Weitzman shoes",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Alaïa",
+          "name": "Double-slit gown",
+          "color": "Butter yellow",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/gotham-film-awards-2026-best-looks-red-carpet-dresses",
+          "source_note": "W Magazine, identified, Dec 2026; ¡HOLA! (Spanish edition) adds that it is from Alaïa's Spring 2027 collection, Dec 2026"
+        },
+        {
+          "category": "ring",
+          "brand": "David Yurman",
+          "name": "Starburst Bypass Ring in Sterling Silver with 18K Yellow Gold and Diamonds, 24.6mm",
+          "color": "Sterling silver and 18K yellow gold",
+          "price": "$2,100 (Dec 2026)",
+          "product_url": "https://www.davidyurman.com/womens/rings/starburst-bypass-ring-in-sterling-silver-with-18k-yellow-gold-and-diamonds-24.6mm-R19016DS8ADI.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thefashionspot.com/fashion-news/989089-inde-navarrette-plain-high-slit-dress-david-yurman-jewelry",
+          "source_note": "theFashionSpot, identified with a link to this product, Dec 2026; W Magazine also credits David Yurman jewelry, Dec 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "David Yurman",
+          "name": "Starburst Drop Earrings in Sterling Silver with Diamonds, 25mm",
+          "color": "Sterling silver",
+          "price": "$1,450 (Dec 2026)",
+          "product_url": "https://www.davidyurman.com/womens/earrings/starburst-drop-earrings-in-sterling-silver-with-diamonds-25mm-E16434DSSADI.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thefashionspot.com/fashion-news/989089-inde-navarrette-plain-high-slit-dress-david-yurman-jewelry",
+          "source_note": "theFashionSpot, identified with a link to this product, Dec 2026; W Magazine also credits David Yurman jewelry, Dec 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Stuart Weitzman",
+          "name": "Shoes",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hola.com/us-es/moda/20261201938437/de-zoe-saldana-a-inde-navarrette-las-mejor-vestidas-de-los-premios-gotham-2026/",
+          "source_note": "¡HOLA! (Spanish edition), identified, Dec 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "inde-navarrette",
+      "date": "2026-11-02",
+      "event": "Street style after hosting Saturday Night Live",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Black-and-white Adidas Adisignature windbreaker kept zipped under a charcoal coat, black track shorts, Jimmy Choo Scarlett 95 pumps and a Dior Cigale bag",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Adidas",
+          "name": "adiSignature Vista Wind Track Jacket",
+          "color": "Black and white",
+          "price": "$120 (Nov 2026)",
+          "product_url": "https://www.adidas.com/us/adisignature-vista-wind-track-jacket/LF3022.html",
+          "alt_urls": [
+            "https://www.unisportstore.com/jackets/adidas-originals-adisignature-vista-wind-track-jacket/486060/"
+          ],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/inde-navarrette-adidas-tracksuit-windbreaker-shorts-heels/",
+          "source_note": "Marie Claire, identified with a link to this product (styled by Enrique Melendez), Nov 2026"
+        },
+        {
+          "category": "shorts",
+          "brand": "Adidas",
+          "name": "Track shorts with white trim",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/inde-navarrette-adidas-tracksuit-windbreaker-shorts-heels/",
+          "source_note": "Marie Claire, identified as part of her Adidas tracksuit, Nov 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Scarlett 95 Pumps",
+          "color": "Black patent",
+          "price": null,
+          "product_url": "https://www.bloomingdales.com/shop/product/jimmy-choo-womens-scarlett-95-pumps?ID=5532674",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/inde-navarrette-adidas-tracksuit-windbreaker-shorts-heels/",
+          "source_note": "Marie Claire, identified by name with a link to this product, Nov 2026"
+        },
+        {
+          "category": "bag",
+          "brand": "Dior",
+          "name": "Cigale Bag",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/inde-navarrette-adidas-tracksuit-windbreaker-shorts-heels/",
+          "source_note": "Marie Claire, identified, Nov 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "inde-navarrette",
+      "date": "2026-09-12",
+      "event": "TIFF Road to the Golden Globes party",
+      "place": "Toronto",
+      "kind": "event",
+      "summary": "Custom Christian Dior gown with Tiffany & Co. jewelry: an Apollo pendant, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Dior",
+          "name": "Custom gown",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
+          "source_note": "Complex, identified as custom Christian Dior, Sep 2026"
+        },
+        {
+          "category": "earrings",
+          "brand": "Tiffany & Co.",
+          "name": "Elsa Peretti High Tide Earrings",
+          "color": "Gold",
+          "price": null,
+          "product_url": "https://www.tiffany.com/jewelry/earrings/elsa-peretti-high-tide-earrings-GRP11439/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
+          "source_note": "Complex, identified, Sep 2026"
+        },
+        {
+          "category": "ring",
+          "brand": "Tiffany & Co.",
+          "name": "Bird on a Rock by Tiffany Wings Wide Ring",
+          "color": "Platinum",
+          "price": null,
+          "product_url": "https://www.tiffany.com/jewelry/rings/schlumberger-bird-on-a-rock-platinum-diamond-rings-75366337.html",
+          "alt_urls": [
+            "https://www.international.tiffany.com/jewelry/rings/bird-on-a-rock-by-tiffany-wings-wide-ring-GRP13133/"
+          ],
+          "status": "identified",
+          "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
+          "source_note": "Complex, identified, Sep 2026"
+        },
+        {
+          "category": "necklace",
+          "brand": "Tiffany & Co.",
+          "name": "Apollo by Tiffany Pendant",
+          "color": "Gold and platinum",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
+          "source_note": "Complex, identified, Sep 2026"
+        }
+      ]
+    },
+    {
+      "celeb": "inde-navarrette",
+      "date": "2026-06-29",
+      "event": "Marc Jacobs Spring 2027 show",
+      "place": "New York",
+      "kind": "fashion show",
+      "summary": "Marc Jacobs Spring 2026 cherry-print denim jacket and wide-leg jeans over a black bandeau top, with a wine-red Marc Jacobs Scene bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Marc Jacobs",
+          "name": "Scene Small Shoulder Bag",
+          "color": "Wine red",
+          "price": null,
+          "product_url": "https://www.marcjacobs.com/us-en/scene-small-shoulder-bag/2P6HSH013H01-935.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/inde-navarette-marc-jacobs-fashion-show-cherry",
+          "source_note": "W Magazine, identified with a link to this product, Jun 2026; Tatler Asia also names the wine-red Scene bag, Aug 2026"
+        },
+        {
+          "category": "jacket",
+          "brand": "Marc Jacobs",
+          "name": "Denim jacket",
+          "color": "Cherry print",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/inde-navarette-marc-jacobs-fashion-show-cherry",
+          "source_note": "W Magazine, identified as Marc Jacobs Spring 2026, Jun 2026"
+        },
+        {
+          "category": "jeans",
+          "brand": "Marc Jacobs",
+          "name": "Wide-leg jeans",
+          "color": "Cherry print",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/inde-navarette-marc-jacobs-fashion-show-cherry",
+          "source_note": "W Magazine, identified as Marc Jacobs Spring 2026, Jun 2026"
+        }
+      ]
+    }
+  ]
+}
