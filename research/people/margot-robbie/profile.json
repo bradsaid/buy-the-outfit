@@ -1,0 +1,630 @@
+{
+  "celebs": [
+    {
+      "slug": "margot-robbie",
+      "name": "Margot Robbie",
+      "department": "women",
+      "bio": "Margot Robbie started out on the Australian soap Neighbours and broke through internationally as Naomi Lapaglia in Martin Scorsese's The Wolf of Wall Street (2013). She has since starred in Focus, the Harley Quinn films Suicide Squad and Birds of Prey, Mary Queen of Scots, Once Upon a Time in Hollywood, Barbie (2023), which she also produced through her company LuckyChap Entertainment, and Wuthering Heights (2026), playing Catherine Earnshaw. She has been nominated for the Academy Award for Best Actress for I, Tonya and Best Supporting Actress for Bombshell, and for Best Picture as a producer of Barbie.",
+      "bio_source": "https://en.wikipedia.org/wiki/Margot_Robbie",
+      "credits": [
+        {
+          "title": "Wuthering Heights",
+          "year": "2026",
+          "type": "film",
+          "role": "Catherine Earnshaw",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "A Big Bold Beautiful Journey",
+          "year": "2025",
+          "type": "film",
+          "role": "Sarah",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Barbie",
+          "year": "2023",
+          "type": "film",
+          "role": "Barbie",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Asteroid City",
+          "year": "2023",
+          "type": "film",
+          "role": "Actress / Wife",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Babylon",
+          "year": "2022",
+          "type": "film",
+          "role": "Nellie LaRoy",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Amsterdam",
+          "year": "2022",
+          "type": "film",
+          "role": "Valerie Voze",
+          "network": "20th Century Studios"
+        },
+        {
+          "title": "The Suicide Squad",
+          "year": "2021",
+          "type": "film",
+          "role": "Harley Quinn",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Birds of Prey",
+          "year": "2020",
+          "type": "film",
+          "role": "Harley Quinn",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Bombshell",
+          "year": "2019",
+          "type": "film",
+          "role": "Kayla Pospisil",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Once Upon a Time in Hollywood",
+          "year": "2019",
+          "type": "film",
+          "role": "Sharon Tate",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Dreamland",
+          "year": "2019",
+          "type": "film",
+          "role": "Allison Wells",
+          "network": "Vertical Entertainment"
+        },
+        {
+          "title": "Mary Queen of Scots",
+          "year": "2018",
+          "type": "film",
+          "role": "Elizabeth I",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Terminal",
+          "year": "2018",
+          "type": "film",
+          "role": "Annie / Bonnie",
+          "network": "RLJE Films"
+        },
+        {
+          "title": "Goodbye Christopher Robin",
+          "year": "2017",
+          "type": "film",
+          "role": "Daphne Milne",
+          "network": "Fox Searchlight Pictures"
+        },
+        {
+          "title": "I, Tonya",
+          "year": "2017",
+          "type": "film",
+          "role": "Tonya Harding",
+          "network": "Neon"
+        },
+        {
+          "title": "Suicide Squad",
+          "year": "2016",
+          "type": "film",
+          "role": "Harley Quinn",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "The Legend of Tarzan",
+          "year": "2016",
+          "type": "film",
+          "role": "Jane Clayton",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Whiskey Tango Foxtrot",
+          "year": "2016",
+          "type": "film",
+          "role": "Tanya Vanderpoel",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Suite Française",
+          "year": "2015",
+          "type": "film",
+          "role": "Celine Joseph",
+          "network": "Entertainment One"
+        },
+        {
+          "title": "Focus",
+          "year": "2015",
+          "type": "film",
+          "role": "Jess Barrett",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Z for Zachariah",
+          "year": "2015",
+          "type": "film",
+          "role": "Ann Burden",
+          "network": "Lionsgate / Roadside Attractions"
+        },
+        {
+          "title": "The Wolf of Wall Street",
+          "year": "2013",
+          "type": "film",
+          "role": "Naomi Lapaglia",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "About Time",
+          "year": "2013",
+          "type": "film",
+          "role": "Charlotte",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Pan Am",
+          "year": "2011–2012",
+          "type": "series",
+          "role": "Laura Cameron",
+          "network": "ABC"
+        },
+        {
+          "title": "Neighbours",
+          "year": "2008–2011",
+          "type": "series",
+          "role": "Donna Freedman",
+          "network": "Network 10 / Eleven"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Margot_Robbie_filmography",
+      "stylists": [
+        {
+          "name": "Andrew Mukamal",
+          "source": "https://www.wmagazine.com/fashion/margot-robbie-wuthering-heights-press-tour-fashion-photos"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "A Big Bold Beautiful Journey",
+      "slug": "a-big-bold-beautiful-journey",
+      "type": "film",
+      "years": "2025",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [
+        "Arjun Bhasin"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/a_big_bold_beautiful_journey/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Barbie",
+      "slug": "barbie",
+      "type": "film",
+      "years": "2023",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Jacqueline Durran"
+      ],
+      "costume_source": "https://www.motionpictures.org/2023/12/barbie-costume-designer-jacqueline-durran-unpacks-that-eye-popping-wardrobe/",
+      "coverage": "low",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/498404/there-was-plenty-of-chanel-in-the-barbie-movie-heres-why",
+        "https://marieclaire.co.uk/fashion/barbie-movie-chanel-collaboration",
+        "https://www.nylon.com/life/chanel-barbie-movie-partnership",
+        "https://theimpression.com/chanel-hits-the-big-screen-in-new-barbie-movie/",
+        "https://vogue.ph/?p=52318",
+        "https://uk.news.yahoo.com/hidden-details-sylvester-stallone-faux-201559059.html"
+      ]
+    },
+    {
+      "title": "Bombshell",
+      "slug": "bombshell",
+      "type": "film",
+      "years": "2019",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Colleen Atwood"
+      ],
+      "costume_source": "https://www.awardsdaily.com/2019/11/26/oscar-winning-costume-designer-colleen-atwood-on-transitioning-from-a-world-of-fantasy-to-the-sobering-reality-of-fox-news",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Terminal",
+      "slug": "terminal",
+      "type": "film",
+      "years": "2018",
+      "network": "RLJE Films",
+      "costume_designers": [
+        "Julian Day"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/terminal_2018/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Whiskey Tango Foxtrot",
+      "slug": "whiskey-tango-foxtrot",
+      "type": "film",
+      "years": "2016",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Lisa Lovaas"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/whiskey_tango_foxtrot/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Focus",
+      "slug": "focus",
+      "type": "film",
+      "years": "2015",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Dayna Pink"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/focus_2015/cast-and-crew",
+      "coverage": "low",
+      "articles": [
+        "https://www.thefashionspot.com/?p=549341"
+      ]
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-05",
+      "event": "Chanel Cruise 2026/27 show",
+      "place": "Sydney",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/margot-robbie-chanel-cruise-show-sheer"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06",
+      "event": "Gallery event in London",
+      "place": "London",
+      "kind": "event",
+      "articles": [
+        "https://www.womanandhome.com/us/fashion/fashion-news/margot-robbie-culottes-the-row/",
+        "https://www.womanandhome.com/fashion/fashion-news/margot-robbie-culottes-the-row/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Saint Laurent Met Gala after-party",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/margot-robbie-jeans-met-gala-2026-after-party"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York (Metropolitan Museum of Art)",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/margot-robbie-chanel-met-gala-2026",
+        "https://www.bustle.com/style/margot-robbie-jeans-met-gala-2026-after-party",
+        "https://www.marieclaire.com.au/fashion/red-carpet/margot-robbie-met-gala-2026-chanel/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-16",
+      "event": "Ready or Not 2: Here I Come screening",
+      "place": "Los Angeles (AMC The Grove 14)",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/margot-robbie-black-mini-dress-leather-jacket-boots-los-angeles",
+        "https://www.marieclaire.com/fashion/celebrity-style/margot-robbie-black-and-brown-color-combination-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-09",
+      "event": "Chanel Fall/Winter 2026 show, Paris Fashion Week",
+      "place": "Paris (Grand Palais)",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/margot-robbie-sheer-jeans-tank-top-bangs-bob-chanel-show-paris",
+        "https://www.hellomagazine.com/us/888410/margot-robbie-paris-hair-transformation-sheer-style/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02",
+      "event": "Tropfest 2026",
+      "place": "Australia",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/margot-robbie-naked-dress-bag-tropfest-2026",
+        "https://www.marieclaire.com/fashion/celebrity-style/margot-robbie-chanel-couture-sheer-naked-dress-jewelry/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-12",
+      "event": "Wuthering Heights Australian premiere",
+      "place": "Sydney",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/margot-robbie-corset-dress-wuthering-heights-australia-premiere",
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-06",
+      "event": "Wuthering Heights global content creator Q&A",
+      "place": "London (Claridge's)",
+      "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.wmagazine.com/fashion/margot-robbie-wuthering-heights-press-tour-fashion-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-05",
+      "event": "Wuthering Heights UK premiere",
+      "place": "London (Odeon Luxe Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.wmagazine.com/fashion/margot-robbie-wuthering-heights-press-tour-fashion-photos",
+        "https://www.hellomagazine.com/hfm/fashion-trends/880755/margot-robbie-wuthering-heights-press-tour-wardrobe/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-04",
+      "event": "Wuthering Heights cast photocall",
+      "place": "London (Spencer House)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.wmagazine.com/fashion/margot-robbie-wuthering-heights-press-tour-fashion-photos",
+        "https://www.hellomagazine.com/hfm/fashion-trends/880755/margot-robbie-wuthering-heights-press-tour-wardrobe/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-04",
+      "event": "Wuthering Heights press: arrival at BBC Radio studios",
+      "place": "London",
+      "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.hellomagazine.com/hfm/fashion-trends/880755/margot-robbie-wuthering-heights-press-tour-wardrobe/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-02",
+      "event": "Wuthering Heights Paris premiere",
+      "place": "Paris (Le Grand Rex)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/margot-robbie-wuthering-heights-paris-premiere-look",
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.hellomagazine.com/hfm/fashion-trends/880755/margot-robbie-wuthering-heights-press-tour-wardrobe/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-28",
+      "event": "Wuthering Heights world premiere",
+      "place": "Los Angeles (TCL Chinese Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://schiaparelli.com/en/blogs/news/margot-robbie-wears-custom-schiaparelli-haute-couture-to-the-wuthering-heights-world-premiere",
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.hellomagazine.com/hfm/fashion-trends/880755/margot-robbie-wuthering-heights-press-tour-wardrobe/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-28",
+      "event": "Wuthering Heights global junket photocall",
+      "place": "Beverly Hills (Greystone Mansion)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.hellomagazine.com/hfm/fashion-trends/880755/margot-robbie-wuthering-heights-press-tour-wardrobe/",
+        "https://www.wmagazine.com/fashion/margot-robbie-wuthering-heights-press-tour-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-27",
+      "event": "Wuthering Heights press day",
+      "place": "Los Angeles",
+      "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.dazeddigital.com/fashion/article/69516/1/margot-robbie-wuthering-heights-press-tour-fashion-red-carpet-looks-jacob-elordi",
+        "https://www.wmagazine.com/fashion/margot-robbie-wuthering-heights-press-tour-fashion-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-26",
+      "event": "Jimmy Kimmel Live! (Wuthering Heights press)",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.rte.ie/lifestyle/fashion/2026/0127/1555282-margot-robbie-wears-irish-design-to-promote-wuthering-heights",
+        "https://www.hellomagazine.com/hfm/fashion-trends/880755/margot-robbie-wuthering-heights-press-tour-wardrobe/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-26",
+      "event": "Wuthering Heights press tour opening look",
+      "place": "Los Angeles",
+      "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/margot-robbie-wuthering-heights-press-tour-looks",
+        "https://www.dazeddigital.com/fashion/article/69516/1/margot-robbie-wuthering-heights-press-tour-fashion-red-carpet-looks-jacob-elordi",
+        "https://www.hellomagazine.com/hfm/fashion-trends/880755/margot-robbie-wuthering-heights-press-tour-wardrobe/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-06",
+      "event": "Chanel Spring/Summer 2026 show, Paris Fashion Week",
+      "place": "Paris (Grand Palais)",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/860158/margot-robbie-proves-an-itsy-bitsy-bikini-top-can-be-autumn-approved",
+        "https://www.bustle.com/style/margot-robbie-bra-paris-fashion-week"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-16",
+      "event": "A Big Bold Beautiful Journey press day (Christopher Esber set)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+        "https://coveteur.com/margot-robbie-a-big-bold-beautiful-journey-press-tour-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-16",
+      "event": "A Big Bold Beautiful Journey press day (Phoebe Philo suit)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+        "https://coveteur.com/margot-robbie-a-big-bold-beautiful-journey-press-tour-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-16",
+      "event": "A Big Bold Beautiful Journey press tour (Saint Laurent blazer and jeans)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+        "https://coveteur.com/margot-robbie-a-big-bold-beautiful-journey-press-tour-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-15",
+      "event": "A Big Bold Beautiful Journey New York premiere",
+      "place": "New York (AMC Lincoln Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+        "https://coveteur.com/margot-robbie-a-big-bold-beautiful-journey-press-tour-looks",
+        "https://www.bustle.com/style/margot-robbie-vintage-mugler-bodysuit-dress-big-bold-beautiful-journey-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-12",
+      "event": "A Big Bold Beautiful Journey press: BBC Radio 1",
+      "place": "London",
+      "kind": "press tour",
+      "articles": [
+        "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+        "https://coveteur.com/margot-robbie-a-big-bold-beautiful-journey-press-tour-looks",
+        "https://www.marieclaire.com/fashion/celebrity-style/margot-robbie-flared-jeans-trend"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-11",
+      "event": "A Big Bold Beautiful Journey UK premiere",
+      "place": "London (Odeon Luxe Leicester Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+        "https://coveteur.com/margot-robbie-a-big-bold-beautiful-journey-press-tour-looks",
+        "https://www.goodmorningamerica.com/style/story/margot-robbie-stuns-sheer-beaded-gown-big-bold-125510642"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-11",
+      "event": "A Big Bold Beautiful Journey London photocall",
+      "place": "London (The Corinthia)",
+      "kind": "photo call",
+      "articles": [
+        "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+        "https://coveteur.com/margot-robbie-a-big-bold-beautiful-journey-press-tour-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-08-20",
+      "event": "A Big Bold Beautiful Journey photocall",
+      "place": "Los Angeles (Four Seasons Hotel Los Angeles at Beverly Hills)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/margot-robbie-black-mini-dress-a-big-bold-beautiful-journey-premiere",
+        "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
+        "https://www.marieclaire.com/fashion/celebrity-style/margot-robbie-corseted-little-black-dress-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-10",
+      "event": "Academy Awards 2024",
+      "place": "Los Angeles (Dolby Theatre)",
+      "kind": "award show",
+      "articles": [
+        "https://sg.news.yahoo.com/margot-robbie-retires-barbie-pink-234536011.html",
+        "https://ca.style.yahoo.com/margot-robbie-mourns-end-her-232952984.html",
+        "https://www.wmagazine.com/fashion/margot-robbie-best-red-carpet-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-24",
+      "event": "Screen Actors Guild Awards 2024",
+      "place": "Los Angeles (Shrine Auditorium and Expo Hall)",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/margot-robbie-schiaparelli-dress-sag-awards-2024",
+        "https://www.marieclaire.com/celebrity/margot-robbie-2024-sag-awards",
+        "https://fashionmagazine.com/?p=483097"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-01-07",
+      "event": "Golden Globe Awards 2024",
+      "place": "Beverly Hills (The Beverly Hilton)",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/margot-robbie-barbiecore-golden-globes-2024",
+        "https://www.irishtimes.com/life-style/fashion/2024/01/08/golden-globes-2024-what-margot-robbie-barry-keoghan-taylor-swift-and-more-wore-on-the-red-carpet",
+        "https://www.nylon.com/fashion/margot-robbie-superstar-barbie-golden-globes"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}

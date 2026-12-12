@@ -251,6 +251,20 @@
       "date": "2026-11-12",
       "restrictions": null,
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg": {
+      "image": "people/margot-robbie-wuthering-heights-premiere-cropped-4dab44.jpg",
+      "w": 400,
+      "h": 600,
+      "title": "File:Margot Robbie Wuthering Heights premiere (cropped).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+      "artist": "Ondine Goat",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "description": "Margot Robbie at the Paris premiere of \"Wuthering Heights\" at Le Grand Rex",
+      "date": "2026-02-02",
+      "restrictions": null,
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -270,7 +284,8 @@
     "emily-blunt": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg",
     "tessa-thompson": "https://commons.wikimedia.org/wiki/File:TessaThompson-byPhilipRomano.jpg",
     "jessie-buckley": "https://commons.wikimedia.org/wiki/File:Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_(Cropped_&_Centered).jpg",
-    "ariana-grande": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg"
+    "ariana-grande": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg",
+    "margot-robbie": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
