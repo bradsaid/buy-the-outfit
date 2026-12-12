@@ -17,7 +17,7 @@ Where to look, best first:
   (try each year, and subcategories). A photo dated the same day at the same event is a match only if the outfit matches.
 - Web searches last, for outfits with nothing above.
 
-Which accounts are fine: the person, their stylist or glam team, the brand, the costume designer, the show, film, network or studio, the event's organizer, or an established publication (Vogue, W, Harper's Bazaar, Elle and the like). Never fan, repost or "outfit ID" accounts, and never a paparazzi or photo agency account.
+Which accounts are fine: the person, their stylist or glam team, the brand, the costume designer, the show, film, network or studio, the event's organizer, or an established publication (Vogue, W, Harper's Bazaar, Elle and the like). Never fan, repost or "outfit ID" accounts, and never a paparazzi or photo agency account. A publication's post is fine only when the picture is its own or the studio's: if the caption credits a photo agency (Getty, Backgrid, GC Images, Splash and the like), don't use it; our check prints a WARN for those. Skip posts whose caption is about the person's private life, even if the outfit matches.
 
 Check every post before you give it. Run
   node scripts/fetch-people-photos.js --check <post URL> [<post URL> ...]

@@ -139,6 +139,20 @@
       "date": "2026-07-14",
       "restrictions": null,
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:Anne_Hathaway_pregnant_at_NYFW_2026_01.png": {
+      "image": "people/anne-hathaway-at-nyfw-2026-01-fede56.jpg",
+      "w": 506,
+      "h": 720,
+      "title": "File:Anne Hathaway pregnant at NYFW 2026 01.png",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Anne_Hathaway_pregnant_at_NYFW_2026_01.png",
+      "artist": "Marie Calire Korea",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "description": "Anne Hathaway pregnant at the Serpenti Infinite event in NYFW 2026",
+      "date": "2026-09-09",
+      "restrictions": "personality",
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -265,6 +279,69 @@
       "account": "toryburch",
       "caption": "#Zendaya wears the #TorySport Tech Piqué Chevron Polo and Side-Stripe Tennis Skirt while promoting her new film, ‘Challengers’, in New York City. Styled by @luxurylaw . #ToryBurch #TashiMadeMeWearIt #ChallengersMovie",
       "review": "reports/instagram/C6JiSo5AztA.jpg"
+    },
+    "https://www.instagram.com/p/DOtZGSTAgtX/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "rabanne",
+      "caption": "@annehathaway dazzles in a pleated blue mesh and metal dress by @juliendossena for Rabanne, completed with the Iconic 1969 Nano Bag, while filming The Devil Wears Prada 2 in Brooklyn.​ _​ #AnneHathaway ​ #DevilWearsPrada2 ​ #Rabanne",
+      "review": "reports/instagram/DOtZGSTAgtX.jpg"
+    },
+    "https://www.instagram.com/p/DMYRV53pNPn/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "annehathaway",
+      "caption": "👠👠 #dwp2",
+      "review": "reports/instagram/DMYRV53pNPn.jpg"
+    },
+    "https://www.instagram.com/p/Db11D6qjMdP/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "prabalgurung",
+      "caption": "Alluring Anne @annehathaway wears a custom Atelier Prabal Gurung sculptural high-low halter top with a cascading train, crafted in celestial-blue and vivid-crimson silk Mikado to the premiere of “The End of Oak Street” in Los Angeles Stylist @erinwalshstyle Video @hollywoodreporter Photos via Getty",
+      "review": "reports/instagram/Db11D6qjMdP.jpg"
+    },
+    "https://www.instagram.com/p/DaQhQr6RvQW/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "erinwalshstyle",
+      "caption": "ANNIE ❤️✨ Day 1, look 2 @theodysseymovie in theaters July 17 Top @ashlynnewyork Pants @lalignenyc Shoes @vivaia_official Jewels @bvlgari Glasses @krewe Hair @hairbyorlandopita Makeup @sooparkmakeup",
+      "review": "reports/instagram/DaQhQr6RvQW.jpg"
+    },
+    "https://www.instagram.com/p/DaQFY10Krg7/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "annehathaway",
+      "caption": "😮😃🫠",
+      "review": "reports/instagram/DaQFY10Krg7.jpg"
+    },
+    "https://www.instagram.com/p/DXMDHPODUMH/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "donatella_versace",
+      "caption": "@annehathaway is that the…. ‘91 Versace…. Yes. Yes, it is. 🖤",
+      "review": "reports/instagram/DXMDHPODUMH.jpg"
+    },
+    "https://www.instagram.com/p/DWiBGn0lJAH/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "whowhatwear",
+      "caption": "Gird your loins! The press tour for #TheDevilWearsPrada2 has officially commenced in Mexico City. @annehathaway , wearing @schiaparelli , made an appearance with Meryl Streep, in custom @dolcegabbana , at La Casa Azul today. photos: @20thcenturystudiosla",
+      "review": "reports/instagram/DWiBGn0lJAH.jpg"
+    },
+    "https://www.instagram.com/p/C6WddHcOkDP/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "livekellyandmark",
+      "caption": "#LiveFashionFinder : @AnneHathaway #TheIdeaofYou @thestevepatterson #AnneHathaway",
+      "review": "reports/instagram/C6WddHcOkDP.jpg"
+    },
+    "https://www.instagram.com/p/C4oXBqkRuIC/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "erinwalshstyle",
+      "caption": "THE IDEA OF YOU 🥰✨💞 this movie had me and the entire audience totally floored and smitten. I can’t wait for you all to see it! @annehathaway is absolutely spectacular in this role!! It’s an iconic, captivating, empowering and totally timeless and fun film. Watch for yourself on @primevideo May 2! DRESS @patou SHOES @aquazzura TOP @maisonvalentino JEANS @chloe JEWELRY @bulgari HAIR @andylecompte ",
+      "review": "reports/instagram/C4oXBqkRuIC.jpg"
     }
   },
   "failed": {}

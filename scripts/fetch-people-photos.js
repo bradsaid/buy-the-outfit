@@ -32,6 +32,8 @@ const STORE = path.join(ROOT, 'data/people-photos.json');
 const OUT_DIR = path.join(ROOT, 'src/assets/people');
 const REVIEW_DIR = path.join(ROOT, 'reports/instagram');
 const FORCE = process.env.FORCE === '1';
+// Captions that credit a photo agency: the picture is the agency's, not the posting account's.
+const AGENCY = /\b(getty|backgrid|splash news|shutterstock|gc images|mega agency|bauer-griffin|the image direct|xny\/star max|star max|aeon|wireimage|filmmagic|rex features|ap photo|reuters|afp|pa images|abaca|sipa)\b/i;
 const RECHECK = FORCE || process.env.RECHECK === '1';
 const WIKI_UA = 'FindTheLook-static-build/1.0 (static site build script; low volume)';
 const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
@@ -115,7 +117,8 @@ async function fetchCommons(title, width) {
   const img = await get(ii.thumburl || ii.url, WIKI_UA, 'image/jpeg,image/png,image/*');
   if (!img.ok) throw new Error(`photo HTTP ${img.status}`);
   const buf = Buffer.from(await img.arrayBuffer());
-  const id = `${slugify(title.replace(/^File:/, '').replace(/\.\w+$/, '')).slice(0, 60)}-${crypto.createHash('sha1').update(title).digest('hex').slice(0, 6)}`;
+  // Our copy's file name leaves out personal-life words a Commons title may carry.
+  const id = `${slugify(title.replace(/^File:/, '').replace(/\.\w+$/, '').replace(/\b(pregnant|pregnancy|baby bump|maternity)\b/gi, '')).slice(0, 60)}-${crypto.createHash('sha1').update(title).digest('hex').slice(0, 6)}`;
   const tmp = path.join(os.tmpdir(), `${id}.img`);
   fs.writeFileSync(tmp, buf);
   const file = `${id}.jpg`;
@@ -178,6 +181,7 @@ async function checkPost(url, label) {
       const u = normPost(/^https?:/.test(arg) ? arg : `https://www.instagram.com/p/${arg}/`);
       const p = await checkPost(u, arg);
       console.log(`${u}\n  ${p.ok ? `@${p.account}: ${p.caption}` : `FAIL ${p.reason}`}${p.review ? `\n  picture: ${p.review}` : ''}`);
+      if (p.ok && AGENCY.test(p.caption)) console.log('  WARN  the caption credits a photo agency: an agency picture, not the account\'s own; don\'t use it');
     }
     return;
   }
