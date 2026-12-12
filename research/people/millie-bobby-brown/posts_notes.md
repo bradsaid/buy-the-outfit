@@ -1,0 +1,3 @@
+- A|2026-06-25|Enola Holmes 3 world premiere after-party: no usable post found. Checked the Marie Claire and E! source articles (only the Galia Lahav premiere-gown post and private-life posts), Comic Basics, Bored Panda, Que.es, TSN, HELLO!, Reality Tea's WordPress API for 24 June to 20 July 2026, Comic Basics' and TVovermind's WordPress APIs, and web searches for Summer Lahti, Mirror Palais, Epona Valley and her own account. The only after-party post found was @justjared's (DaD-kLAH2-O), whose caption credits Backgrid and Getty. Commons has no 2026 category.
+
+**Review (Dec 12, 2026):** the Play-Doh post was not used: its picture is a face close-up that shows almost none of the outfit.
