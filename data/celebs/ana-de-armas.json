@@ -2,5 +2,176 @@
   "slug": "ana-de-armas",
   "name": "Ana de Armas",
   "bio": "Ana de Armas is a Cuban-born actress who started her career in Cuban film and became known in Spain through the TV series El Internado (2007-2010). After moving into English-language work with Knock Knock (2015) and War Dogs (2016), she drew wider attention in Blade Runner 2049 (2017) and earned a Golden Globe nomination for Knives Out (2019). Playing Marilyn Monroe in Blonde (2022) brought her an Academy Award nomination for Best Actress, and she leads the John Wick spin-off Ballerina (2025).",
-  "bio_source": "https://en.wikipedia.org/wiki/Ana_de_Armas"
+  "bio_source": "https://en.wikipedia.org/wiki/Ana_de_Armas",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Ballerina",
+      "year": "2025",
+      "type": "film",
+      "role": "Eve Macarro",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Eden",
+      "year": "2024",
+      "type": "film",
+      "role": "The Baroness",
+      "network": "Vertical"
+    },
+    {
+      "title": "Ghosted",
+      "year": "2023",
+      "type": "film",
+      "role": "Sadie Rhodes",
+      "network": "Apple TV+"
+    },
+    {
+      "title": "Blonde",
+      "year": "2022",
+      "type": "film",
+      "role": "Norma Jeane",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Gray Man",
+      "year": "2022",
+      "type": "film",
+      "role": "Dani Miranda",
+      "network": "Netflix"
+    },
+    {
+      "title": "Deep Water",
+      "year": "2022",
+      "type": "film",
+      "role": "Melinda Van Allen",
+      "network": "Hulu"
+    },
+    {
+      "title": "No Time to Die",
+      "year": "2021",
+      "type": "film",
+      "role": "Paloma",
+      "network": "United Artists Releasing"
+    },
+    {
+      "title": "The Night Clerk",
+      "year": "2020",
+      "type": "film",
+      "role": "Andrea Rivera",
+      "network": "Saban Films"
+    },
+    {
+      "title": "Sergio",
+      "year": "2020",
+      "type": "film",
+      "role": "Carolina Larriera",
+      "network": "Netflix"
+    },
+    {
+      "title": "Knives Out",
+      "year": "2019",
+      "type": "film",
+      "role": "Marta Cabrera",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Wasp Network",
+      "year": "2019",
+      "type": "film",
+      "role": "Ana Margarita Martinez",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Informer",
+      "year": "2019",
+      "type": "film",
+      "role": "Sofia Koslow",
+      "network": "Vertical Entertainment"
+    },
+    {
+      "title": "Blade Runner 2049",
+      "year": "2017",
+      "type": "film",
+      "role": "Joi",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Overdrive",
+      "year": "2017",
+      "type": "film",
+      "role": "Stephanie",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "War Dogs",
+      "year": "2016",
+      "type": "film",
+      "role": "Iz",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Hands of Stone",
+      "year": "2016",
+      "type": "film",
+      "role": "Felicidad Iglesias",
+      "network": "The Weinstein Company"
+    },
+    {
+      "title": "Exposed",
+      "year": "2016",
+      "type": "film",
+      "role": "Isabel de la Cruz",
+      "network": "Lionsgate Premiere"
+    },
+    {
+      "title": "Knock Knock",
+      "year": "2015",
+      "type": "film",
+      "role": "Bel",
+      "network": "Lionsgate Premiere"
+    },
+    {
+      "title": "Por un puñado de besos",
+      "year": "2014",
+      "type": "film",
+      "role": "Sol",
+      "network": "eOne Films Spain"
+    },
+    {
+      "title": "Hispania, la leyenda",
+      "year": "2010–2011",
+      "type": "series",
+      "role": "Nerea",
+      "network": "Antena 3"
+    },
+    {
+      "title": "Sex, Party and Lies",
+      "year": "2009",
+      "type": "film",
+      "role": "Carola",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "El Internado",
+      "year": "2007–2010",
+      "type": "series",
+      "role": "Carolina Leal Solís",
+      "network": "Antena 3"
+    },
+    {
+      "title": "Virgin Rose",
+      "year": "2006",
+      "type": "film",
+      "role": "Marie",
+      "network": "Alta Classics"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Ana_de_Armas#Filmography",
+  "stylists": [
+    {
+      "name": "Samantha McMillen",
+      "source": "https://www.marieclaire.com/fashion/ana-de-armas-paris-fashion-week-sheer-lace-dress/"
+    }
+  ]
 }
