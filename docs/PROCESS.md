@@ -27,7 +27,7 @@ Steps 2 and 3 run at the same time; both need step 1's map.
 
 Every piece we promote needs a store link and a product photo. The script opens each store page (politely: one request per store every two seconds), checks that the page names the product, and saves the main product photo. If a store refuses scripts, it tries the item's `alt_urls`. The first store that works becomes the shop link. Pieces still without a photo are listed under `failed` in `data/images.json`. Fix those by:
 
-- finding the same piece at a store whose pages load (FWRD, Net-a-Porter, Mytheresa, and brand sites built on Salesforce Commerce usually do; most small Shopify stores refuse scripts), and adding it to `alt_urls`; or
+- finding the same piece at another store and adding it to `alt_urls` (in the first run, FWRD, Net-a-Porter, Reformation, Cartier and Claudie Pierlot pages worked; most small Shopify stores refused, and Farfetch and Mytheresa pages had no photo the script could read); or
 - opening the product page in a browser, copying the photo's address, and adding it as `image_source`.
 
 Then look at every new photo in `reports/data-review.html`: it must show the piece in the color worn. If the store only sells other colors now, set `"color_sold_out": true` on the item: the link stays, the photo goes, and the card says the color is sold out.

@@ -14,7 +14,7 @@ Status
 Where to buy (this matters most)
 - The site promotes pieces people can buy, each shown with a product photo. A look is worth recording only if at least one of its pieces can be bought now; other pieces in that look can be recorded with product_url null.
 - product_url: a live product page for the exact piece (same product name and color), on the brand's site or a major store. Only URLs you opened or saw in search results for that exact product. Never a search page, a category page or a "similar" pick.
-- alt_urls: up to 2 more stores selling the same exact piece. Large multi-brand stores are best because their pages can be checked: Nordstrom, Net-a-Porter, Mr Porter, Mytheresa, FWRD, Revolve, Shopbop, Saks, Bergdorf Goodman, Neiman Marcus, Ssense, Farfetch, Bloomingdale's.
+- alt_urls: up to 2 more stores selling the same exact piece, so we can link to whichever store's page we can check. Large stores are best: Nordstrom, Net-a-Porter, Mr Porter, FWRD, Revolve, Shopbop, Saks, Bergdorf Goodman, Neiman Marcus, Ssense, Bloomingdale's, Mytheresa, Farfetch.
 - Don't load amazon.com pages, and never use Amazon as product_url.
 - Sold out everywhere? Record product_url null and say "sold out" in your notes file, not in the item.
 
