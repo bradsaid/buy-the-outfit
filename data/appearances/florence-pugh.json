@@ -1,0 +1,115 @@
+{
+  "celeb": "florence-pugh",
+  "appearances": [
+    {
+      "date": "2026-11-15",
+      "event": "Governors Awards 2026",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "summary": "Custom blush-pink Valentino gown with a crystal bodice and silver Aquazzura Love Struck sandals",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Valentino",
+          "name": "Custom gown with crystal-embellished bodice",
+          "color": "Blush pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/florence-pugh-shimmers-head-toe-222242567.html",
+          "source_note": "Footwear News (via Yahoo), identified as custom Valentino, Nov 2026"
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Love Struck Sandal 105",
+          "color": "Silver",
+          "price": null,
+          "product_url": "https://www.fwrd.com/product-aquazzura-love-struck-105-sandal-in-silver/AAZZ-WZ444/",
+          "alt_urls": [
+            "https://www.mytheresa.com/gb/en/women/aquazzura-love-struck-embellished-leather-sandals-silver-p01077839"
+          ],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/florence-pugh-shimmers-head-toe-222242567.html",
+          "source_note": "Footwear News (via Yahoo), identified by name in metallic silver with a 105 mm heel, Nov 2026; FN repeated it in its Avengers: Doomsday fan-event shoe roundup, Dec 2026"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-30",
+      "event": "Late Night with Seth Meyers (Thunderbolts* press tour)",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Black mirror-disc minidress with Marc Jacobs Kiki knee-high platform boots",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Marc Jacobs",
+          "name": "The Kiki Knee-High Boot",
+          "color": "Black",
+          "price": "$595 (Dec 2026)",
+          "product_url": "https://www.marcjacobs.com/us-en/the-kiki-knee-high-boot/3F3FBO001F02-001.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/articles/florence-pugh-struck-nyc-quintet-165300677.html",
+          "source_note": "Harper's Bazaar (via Yahoo), identified with a link to this boot at marcjacobs.com, May 2025; Bustle also names black leather Marc Jacobs Kiki boots for this appearance"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-30",
+      "event": "Live with Kelly and Mark (Thunderbolts* press tour)",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Black Altuzarra Polly maxi dress with a tiered skirt and scalloped hems",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Altuzarra",
+          "name": "Polly Dress",
+          "color": "Black",
+          "price": "$995 (Dec 2026)",
+          "product_url": "https://www.saksfifthavenue.com/product/altuzarra-polly-shimmery-knit-maxi-dress-0400022287425.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/articles/florence-pugh-struck-nyc-quintet-165300677.html",
+          "source_note": "Harper's Bazaar (via Yahoo), identified as the Altuzarra Polly maxi dress in black with a link to it at Farfetch, May 2025"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-03",
+      "event": "CinemaCon 2025, Walt Disney Studios presentation",
+      "place": "Las Vegas",
+      "kind": "event",
+      "summary": "All-white look: Stella McCartney Fall 2025 lace-paneled minidress with Paris Texas Nadia boots",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Stella McCartney",
+          "name": "Long-sleeve minidress with sheer lace panels",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/florence-pugh-lacy-see-through-minidress-cinemacon",
+          "source_note": "Bustle, identified as Stella McCartney from the Fall 2025 runway, Apr 2025; Footwear News also credits Stella McCartney"
+        },
+        {
+          "category": "boots",
+          "brand": "Paris Texas",
+          "name": "Nadia Boot",
+          "color": "White",
+          "price": "$1,295 (Apr 2025)",
+          "product_url": "https://us.paristexasbrand.com/products/white-leather-bootpxnl01wvtnpbiancoottico",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/florence-pugh-dons-white-leather-225914707.html",
+          "source_note": "Footwear News (via Yahoo), identified by name with price and a link to the brand's US page, Apr 2025; Bustle also names white leather Paris Texas boots"
+        }
+      ]
+    }
+  ]
+}

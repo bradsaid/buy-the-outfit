@@ -644,6 +644,20 @@
       "h": 600,
       "source": "https://img.lilysilk.com/cdn-cgi/image/width=600,quality=90/media/catalog/product/9879/203FL/1.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.fwrd.com/product-aquazzura-love-struck-105-sandal-in-silver/AAZZ-WZ444/": {
+      "image": "products/aquazzura-love-struck-sandal-105-0d83a7.jpg",
+      "w": 387,
+      "h": 580,
+      "source": "https://is8.fwrdassets.com/images/p/fw/p/AAZZ-WZ444_V1.jpg",
+      "fetched": "2026-12-12"
+    },
+    "https://www.marcjacobs.com/us-en/the-kiki-knee-high-boot/3F3FBO001F02-001.html": {
+      "image": "products/marc-jacobs-the-kiki-knee-high-boot-ecdccd.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://media.marcjacobs.com/match/Product_Style_Code/3F3FBO001F02/NRF/001/Sequence/MAIN/?preset=PDP_CAROUSEL_450",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1353,6 +1367,18 @@
       "reason": "page HTTP 429",
       "label": "ALDO Amilie",
       "file": "data/appearances/meryl-streep.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.saksfifthavenue.com/product/altuzarra-polly-shimmery-knit-maxi-dress-0400022287425.html": {
+      "reason": "page HTTP 403",
+      "label": "Altuzarra Polly Dress",
+      "file": "data/appearances/florence-pugh.json",
+      "tried": "2026-12-12"
+    },
+    "https://us.paristexasbrand.com/products/white-leather-bootpxnl01wvtnpbiancoottico": {
+      "reason": "page HTTP 429",
+      "label": "Paris Texas Nadia Boot",
+      "file": "data/appearances/florence-pugh.json",
       "tried": "2026-12-12"
     }
   }
