@@ -158,7 +158,8 @@
     "platinum": "#d9d9d6",
     "caramelo": "#a86b3c",
     "natural": "#d8c8a8",
-    "persimmon": "#e4572e"
+    "persimmon": "#e4572e",
+    "obsidian": "#1b1b1e"
   },
   "patterns": {
     "stripe": "stripe",
@@ -193,7 +194,8 @@
       "words": [
         "black",
         "jet",
-        "onyx"
+        "onyx",
+        "obsidian"
       ]
     },
     "grey": {
