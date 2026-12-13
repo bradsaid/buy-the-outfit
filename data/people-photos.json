@@ -363,6 +363,20 @@
       "date": "2018-06-30",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Dakota_Johnson_at_the_2025_Cannes_Film_Festival_(cropped).jpg": {
+      "image": "people/dakota-johnson-at-the-2025-cannes-film-festival-cropped-07c590.jpg",
+      "w": 428,
+      "h": 600,
+      "title": "File:Dakota Johnson at the 2025 Cannes Film Festival (cropped).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Dakota_Johnson_at_the_2025_Cannes_Film_Festival_(cropped).jpg",
+      "artist": "Gabriel Hutchinson",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Dakota Johnson on the red carpet during the premiere of \"Highest 2 Lowest\" at the 2025 Cannes Film Festival",
+      "date": "2025-05-19",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -390,7 +404,8 @@
     "zoey-deutch": "https://commons.wikimedia.org/wiki/File:Zoey_Deutch_at_the_Sundance_Film_Festival_(cropped).jpg",
     "ella-beatty": "https://commons.wikimedia.org/wiki/File:EllaBeatty-byPhilipRomano.jpg",
     "sarah-pidgeon": "https://commons.wikimedia.org/wiki/File:SarahPidgeon-byPhilipRomano.jpg",
-    "michelle-pfeiffer": "https://commons.wikimedia.org/wiki/File:Michelle_Pfeiffer_Ant-Man_&_The_Wasp_premiere.jpg"
+    "michelle-pfeiffer": "https://commons.wikimedia.org/wiki/File:Michelle_Pfeiffer_Ant-Man_&_The_Wasp_premiere.jpg",
+    "dakota-johnson": "https://commons.wikimedia.org/wiki/File:Dakota_Johnson_at_the_2025_Cannes_Film_Festival_(cropped).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -905,6 +920,42 @@
       "caption": "Absolutely stunning show! 🔥 Thank you for having me, @ysl @anthonyvaccarello 🤍 Styled by: @samanthamcmillen_stylist Look: @ysl Hair: @richardmarin Makeup: @valli.oreilly",
       "review": "reports/instagram/DVdQvfSDQdK.jpg",
       "account_kind": "person",
+      "tie": "note"
+    },
+    "https://www.instagram.com/p/DeD_UvLFleB/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "nbcsnl",
+      "caption": "@dakotajohnson @taylorswift 🫶",
+      "review": "reports/instagram/DeD_UvLFleB.jpg",
+      "account_kind": "show",
+      "tie": "note"
+    },
+    "https://www.instagram.com/p/DdrnXmlSkXP/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "sonypicturesuk",
+      "caption": "She was only meant to finish the book… #VerityFilm only in cinemas October 2. Ticket link in bio!",
+      "review": "reports/instagram/DdrnXmlSkXP.jpg",
+      "account_kind": "show",
+      "tie": "caption"
+    },
+    "https://www.instagram.com/p/DNj35SENQvB/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "roberto_coin",
+      "caption": "@dakotajohnson wows on the red carpet at the Splitsville premiere this evening in Los Angeles. She is stunning in Venetian Princess earrings, Cento bangle, and Love in Verona rings and bangles. Styled by @kateyoung #RobertoCoin #VenetianPrincess #LoveinVerona #Cento #hautejoillerie #jewelryinspiration",
+      "review": "reports/instagram/DNj35SENQvB.jpg",
+      "account_kind": "brand",
+      "tie": "caption"
+    },
+    "https://www.instagram.com/p/C8FM4jqOky7/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "kateyoung",
+      "caption": "#dakotajohnson in #gucci & #tiffany",
+      "review": "reports/instagram/C8FM4jqOky7.jpg",
+      "account_kind": "stylist",
       "tie": "note"
     }
   },

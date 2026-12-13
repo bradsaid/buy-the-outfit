@@ -170,7 +170,13 @@
     "jaune": "#e8c33a",
     "fig": "#5b2a3c",
     "bluebell": "#8fa8d8",
-    "mid-blue": "#4f7cb3"
+    "mid-blue": "#4f7cb3",
+    "geranium": "#d9434e",
+    "raspberry": "#b3245a",
+    "reddish-brown": "#7a3b28",
+    "crystal": "#e6ecef",
+    "oro": "#c9a44c",
+    "chocolat": "#4a2c1e"
   },
   "patterns": {
     "stripe": "stripe",
