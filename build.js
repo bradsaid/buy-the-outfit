@@ -946,6 +946,9 @@ ${appearances.length ? `<section class="wrap block">
       `${c.name} at ${ev}${q}`,
       `${c.name}, ${ev}${q}`,
     ];
+    // Still too long: try the event without a trailing year or a leading "The".
+    const evTrim = ev.replace(/\s+(19|20)\d\d$/, '').replace(/^The /, '');
+    if (evTrim !== ev) candidates.push(`${possessive(c.name)} Outfit at ${evTrim}${q}`, `${c.name} at ${evTrim}${q}`, `${c.name}, ${evTrim}${q}`);
     const title = candidates.find((x) => x.length <= 60) || candidates[candidates.length - 1];
     const pieces = a.items.slice(0, 3).map((it) => [it.brandName, CATS[it.category].toLowerCase()].filter(Boolean).join(' '));
     const more = c.appearances.filter((x) => x !== a).slice(0, 6);
