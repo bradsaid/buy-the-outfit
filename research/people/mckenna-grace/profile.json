@@ -1,0 +1,280 @@
+{
+  "celebs": [
+    {
+      "slug": "mckenna-grace",
+      "name": "Mckenna Grace",
+      "department": "women",
+      "bio": "Mckenna Grace started out in TV roles such as Crash & Bernstein and The Young and the Restless, then broke out as math prodigy Mary Adler opposite Chris Evans in Gifted (2017), which earned her a Critics' Choice nomination for best young performer. She became known for playing younger versions of famous characters in I, Tonya, Captain Marvel and The Haunting of Hill House, earned a 2021 Emmy nomination for her guest role as Esther Keyes in The Handmaid's Tale, and led Ghostbusters: Afterlife and Ghostbusters: Frozen Empire as Phoebe Spengler. Her recent films include Regretting You, Five Nights at Freddy's 2 and Scream 7, and she plays Maysilee Donner in The Hunger Games: Sunrise on the Reaping (2026).",
+      "bio_source": "https://en.wikipedia.org/wiki/Mckenna_Grace",
+      "credits": [
+        {"title": "The Hunger Games: Sunrise on the Reaping", "year": "2026", "type": "film", "role": "Maysilee Donner / Merrilee Donner", "network": "Lionsgate"},
+        {"title": "Scream 7", "year": "2026", "type": "film", "role": "Hannah Thurman", "network": "Paramount Pictures"},
+        {"title": "Five Nights at Freddy's 2", "year": "2025", "type": "film", "role": "Lisa", "network": "Universal Pictures"},
+        {"title": "Anniversary", "year": "2025", "type": "film", "role": "Birdie Taylor", "network": "Lionsgate / Roadside Attractions"},
+        {"title": "Regretting You", "year": "2025", "type": "film", "role": "Clara Grant", "network": "Paramount Pictures"},
+        {"title": "Nimrods", "year": "2025", "type": "film", "role": "Olivia", "network": "Inaugural Entertainment"},
+        {"title": "Slanted", "year": "2025", "type": "film", "role": "Jo Hunt", "network": "Bleecker Street"},
+        {"title": "What We Hide", "year": "2025", "type": "film", "role": "Sadie \"Spider\" Zweydorf", "network": "Gravitas Ventures"},
+        {"title": "Ghostbusters: Frozen Empire", "year": "2024", "type": "film", "role": "Phoebe Spengler", "network": "Sony Pictures Releasing"},
+        {"title": "Crater", "year": "2023", "type": "film", "role": "Addison", "network": "Disney+"},
+        {"title": "A Friend of the Family", "year": "2022", "type": "series", "role": "Jan Broberg", "network": "Peacock"},
+        {"title": "The Bad Seed Returns", "year": "2022", "type": "film", "role": "Emma Grossman", "network": "Lifetime"},
+        {"title": "The Handmaid's Tale", "year": "2021–2022", "type": "series", "role": "Esther Keyes", "network": "Hulu"},
+        {"title": "Ghostbusters: Afterlife", "year": "2021", "type": "film", "role": "Phoebe Spengler", "network": "Sony Pictures Releasing"},
+        {"title": "Malignant", "year": "2021", "type": "film", "role": "Young Madison Lake / Young Emily May", "network": "Warner Bros. Pictures"},
+        {"title": "Annabelle Comes Home", "year": "2019", "type": "film", "role": "Judy Warren", "network": "Warner Bros. Pictures"},
+        {"title": "Troop Zero", "year": "2019", "type": "film", "role": "Christmas Flint", "network": "Amazon Studios"},
+        {"title": "Captain Marvel", "year": "2019", "type": "film", "role": "Young Carol Danvers", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "Young Sheldon", "year": "2018–2023", "type": "series", "role": "Paige Swanson", "network": "CBS"},
+        {"title": "The Haunting of Hill House", "year": "2018", "type": "series", "role": "Young Theodora \"Theo\" Crain", "network": "Netflix"},
+        {"title": "The Bad Seed", "year": "2018", "type": "film", "role": "Emma Grossman", "network": "Lifetime"},
+        {"title": "I, Tonya", "year": "2017", "type": "film", "role": "Young Tonya Harding", "network": "Neon"},
+        {"title": "Gifted", "year": "2017", "type": "film", "role": "Mary Adler", "network": "Fox Searchlight Pictures"},
+        {"title": "Designated Survivor", "year": "2016–2019", "type": "series", "role": "Penny Kirkman", "network": "ABC / Netflix"},
+        {"title": "Fuller House", "year": "2016–2020", "type": "series", "role": "Rose Harbenberger", "network": "Netflix"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/List_of_Mckenna_Grace_performances",
+      "stylists": [
+        {"name": "Molly Dickson", "source": "https://www.bustle.com/style/mckenna-grace-hunger-games-press-tour-stylist-interview"},
+        {"name": "Sarah Slutsky", "source": "https://whowhatwear.com/fashion/celebrity/mckenna-grace-ghostbusters-premiere"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Scream 7", "slug": "scream-7", "type": "film", "years": "2026", "network": "Paramount Pictures",
+      "costume_designers": ["Leigh Leverett"], "costume_source": "https://www.rottentomatoes.com/m/scream_7/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Regretting You", "slug": "regretting-you", "type": "film", "years": "2025", "network": "Paramount Pictures",
+      "costume_designers": ["Erinn Knight"], "costume_source": "https://www.rottentomatoes.com/m/regretting_you/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Anniversary", "slug": "anniversary", "type": "film", "years": "2025", "network": "Lionsgate / Roadside Attractions",
+      "costume_designers": ["Lorna Marie Mugan"], "costume_source": "https://www.rottentomatoes.com/m/anniversary_2025/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Nimrods", "slug": "nimrods", "type": "film", "years": "2025", "network": "Inaugural Entertainment",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Slanted", "slug": "slanted", "type": "film", "years": "2025", "network": "Bleecker Street",
+      "costume_designers": ["Michelle J. Li"], "costume_source": "https://www.rottentomatoes.com/m/slanted/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "What We Hide", "slug": "what-we-hide", "type": "film", "years": "2025", "network": "Gravitas Ventures",
+      "costume_designers": ["Elizabeth Bourgeois"], "costume_source": "https://www.rottentomatoes.com/m/what_we_hide/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Ghostbusters: Frozen Empire", "slug": "ghostbusters-frozen-empire", "type": "film", "years": "2024", "network": "Sony Pictures Releasing",
+      "costume_designers": ["Alexis Forte", "Ruth Myers"], "costume_source": "https://bluescreenreveals.com/alexis-forte-the-costumes-of-ghostbusters-frozen-empire/",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "The Bad Seed Returns", "slug": "the-bad-seed-returns", "type": "film", "years": "2022", "network": "Lifetime",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Ghostbusters: Afterlife", "slug": "ghostbusters-afterlife", "type": "film", "years": "2021", "network": "Sony Pictures Releasing",
+      "costume_designers": ["Danny Glicker"], "costume_source": "https://www.slashfilm.com/884214/ghostbusters-afterlife-costume-designer-recreated-the-iconic-ghostbusters-patch-with-painstaking-detail",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "The Bad Seed", "slug": "the-bad-seed", "type": "film", "years": "2018", "network": "Lifetime",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Gifted", "slug": "gifted", "type": "film", "years": "2017", "network": "Fox Searchlight Pictures",
+      "costume_designers": ["Abby O'Sullivan"], "costume_source": "https://www.rottentomatoes.com/m/gifted_2017/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Designated Survivor", "slug": "designated-survivor", "type": "series", "years": "2016–2019", "network": "ABC / Netflix",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Fuller House", "slug": "fuller-house", "type": "series", "years": "2016–2020", "network": "Netflix",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none", "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11", "event": "Raising Cane's party, Formula 1 Las Vegas Grand Prix weekend", "place": "Las Vegas", "kind": "event",
+      "articles": [
+        "https://wwd.com/footwear-news/shoe-trends/mckenna-grace-socks-heels-aldo-platforms-las-vegas-1239463486/",
+        "https://www.marieclaire.com/fashion/celebrity-style/formula-1-las-vegas-grand-prix-best-dressed-celebrities-2026/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-16", "event": "The Hunger Games: Sunrise on the Reaping New York premiere", "place": "New York", "kind": "premiere",
+      "articles": [
+        "https://www.bustle.com/style/mckenna-grace-hunger-games-mockingjay-dress-stylist",
+        "https://wwd.com/pop-culture/celebrity-news/sunrise-on-the-reaping-method-dressing-reunion-nyc-1239420379/",
+        "https://www.cinemablend.com/movies/designer-mckenna-grace-hunger-games-wing-dress-reveals-high-cost"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11", "event": "SiriusXM \"Front Row\" visit, Sunrise on the Reaping press", "place": "New York", "kind": "press tour",
+      "articles": [
+        "https://wwd.com/footwear-news/shoe-trends/mckenna-grace-danielle-frankel-bridal-pumps-hunger-games-1239419757/",
+        "https://www.bustle.com/style/mckenna-grace-hunger-games-press-tour-stylist-interview"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11", "event": "CULTURED Magazine dinner", "place": "Los Angeles", "kind": "event",
+      "articles": [
+        "https://www.cinemablend.com/movies/mckenna-grace-proved-sheer-little-black-dress-trends-go-together-hunger-games-sunrise-on-the-reaping"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-09", "event": "The Hunger Games: Sunrise on the Reaping Los Angeles fan event", "place": "Los Angeles", "kind": "premiere",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/mckenna-grace-dress-elisabetta-franchi-sunrise-reaping-1239409071/",
+        "https://wwd.com/footwear-news/shoe-trends/mckenna-grace-hunger-games-aldo-heels-elisabetta-franchi-1239409032/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11-05", "event": "The Hunger Games: Sunrise on the Reaping Madrid premiere", "place": "Madrid", "kind": "premiere",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/mckenna-grace-dress-jennifer-lawrence-golden-globes-1239404566/",
+        "https://www.cinemablend.com/movies/mckenna-grace-just-recreated-jennifer-lawrence-iconic-sheer-floral-look-hunger-games"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11-02", "event": "The Hunger Games: Sunrise on the Reaping Berlin premiere", "place": "Berlin", "kind": "premiere",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/mckenna-grace-cong-tri-dress-sunrise-on-the-reaping-berlin-1239396416/",
+        "https://www.marieclaire.com/fashion/celebrity-style/mckenna-grace-hunger-games-sunrise-on-the-reaping-press-tour-stylist-molly-dickson/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-28", "event": "The Hunger Games: Sunrise on the Reaping UK premiere screening, Westfield London", "place": "London", "kind": "premiere",
+      "articles": [
+        "https://www.eonline.com/news/1437592/mckenna-grace-more-fire-hunger-games-sunrise-on-the-reaping-premiere-fits",
+        "https://wwd.com/pop-culture/celebrity-news/mckenna-grace-almee-couture-dress-hunger-games-london-1239390935/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-26", "event": "Today show appearance", "place": "New York", "kind": "talk show",
+      "articles": [
+        "https://wwd.com/footwear-news/shoe-trends/mckenna-grace-betsey-johnson-floral-slingbacks-hunger-games-1239386244/",
+        "https://www.cinemablend.com/movies/deep-cut-hunger-games-reference-mckenna-grace-blue-dress-rue"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-23", "event": "Sunrise on the Reaping press day", "place": "New York", "kind": "press tour",
+      "articles": [
+        "https://wwd.com/footwear-news/shoe-trends/mckenna-grace-hunger-games-archival-gucci-dress-1239385620/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-18", "event": "Newport Beach Film Festival Honors and Variety's 10 Actors to Watch", "place": "Newport Beach", "kind": "red carpet",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/mckenna-grace-hunger-games-method-dressing-style-press-tour-1239386361/",
+        "https://wwd.com/pop-culture/celebrity-news/gallery/mckenna-grace-hunger-games-press-tour-photos-references-1239386682/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-17", "event": "Academy Museum Gala 2026", "place": "Los Angeles", "kind": "red carpet",
+      "articles": [
+        "https://wwd.com/fashion-news/fashion-scoops/academy-museum-gala-2026-best-dressed-1239371868/",
+        "https://www.cinemablend.com/movies/why-mckenna-grace-dressing-jennifer-lawrence-hunger-games-sunrise-on-the-reaping"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-14", "event": "The Hunger Games: Sunrise on the Reaping Sydney photocall", "place": "Sydney", "kind": "photo call",
+      "articles": [
+        "https://www.cinemablend.com/movies/mckenna-grace-pink-gown-gorgeous-paid-homage-hunger-games-katniss-sunrise-on-the-reaping",
+        "https://www.tatlerasia.com/style/fashion/mckenna-grace-the-hunger-games-fashion"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-09", "event": "Out in New York during the Sunrise on the Reaping press tour", "place": "New York", "kind": "street style",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/mckenna-grace-the-hunger-games-fashion",
+        "https://wwd.com/footwear-news/shoe-trends/mckenna-grace-miu-miu-platform-leather-sandals-nyc-1239341919/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-06", "event": "\"Elegance Is Authority: The Story, Style, and Power of Panem\" exhibition event", "place": "Paris", "kind": "event",
+      "articles": [
+        "https://www.eonline.com/news/1436820/hunger-games-mckenna-grace-wears-jennifer-lawrence-wedding-dress-look",
+        "https://wwd.com/pop-culture/celebrity-news/mckenna-grace-catching-fire-dress-monique-lhuillier-1239318571/",
+        "https://www.bustle.com/entertainment/mckenna-grace-catching-fire-wedding-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-04", "event": "Miu Miu Spring/Summer 2027 show, Paris Fashion Week", "place": "Paris", "kind": "fashion show",
+      "articles": [
+        "https://wwd.com/footwear-news/shoe-trends/gallery/miu-miu-spring-2027-front-row-shoes-photos-1239313485/",
+        "https://wwd.com/eye/people/gallery/celebrities-front-row-at-miu-miu-spring-2027-ready-to-wear-show-1239309645/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-02", "event": "Formula 1 Miami Grand Prix weekend", "place": "Miami", "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/formula-1-miami-grand-prix-best-dressed-2026/",
+        "https://www.thefashionspot.com/?p=946253"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-25", "event": "Atlanta Film Festival (Phoenix Award, Gifted screening)", "place": "Atlanta", "kind": "red carpet",
+      "articles": [
+        "https://www.thefashionspot.com/?p=945194"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-15", "event": "98th Academy Awards", "place": "Los Angeles", "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/vintage-fashion-references-red-carpet-2026-oscars",
+        "https://www.eonline.com/news/1429784/oscars-2026-mckenna-graces-pokemon-cards-accessory",
+        "https://www.hellomagazine.com/fashion/celebrity-style/889640/former-child-star-mckenna-grace-looks-unrecognizable-in-fairytale-dress-at-oscars-2026/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-12", "event": "Regretting You Berlin premiere, Zoo Palast", "place": "Berlin", "kind": "premiere",
+      "articles": [
+        "https://www.popbela.com/fashion/style-trends/gaya-terkini-mckenna-grace-selama-promosi-film-baru-regretting-you-00-qdl9k-y6dj51",
+        "https://www.aol.com/articles/former-young-sheldon-star-19-172720074.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-14", "event": "Ghostbusters: Frozen Empire world premiere, AMC Lincoln Square", "place": "New York", "kind": "premiere",
+      "articles": [
+        "https://whowhatwear.com/fashion/celebrity/mckenna-grace-ghostbusters-premiere",
+        "https://cinemablend.com/movies/photos-ghostbusters-dan-aykroyd-giant-red-parka-posing-younger-cast-gorgeous-ballgowns"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}

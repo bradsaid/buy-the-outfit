@@ -1,0 +1,195 @@
+{
+  "slug": "mckenna-grace",
+  "name": "Mckenna Grace",
+  "bio": "Mckenna Grace started out in TV roles such as Crash & Bernstein and The Young and the Restless, then broke out as math prodigy Mary Adler opposite Chris Evans in Gifted (2017), which earned her a Critics' Choice nomination for best young performer. She became known for playing younger versions of famous characters in I, Tonya, Captain Marvel and The Haunting of Hill House, earned a 2021 Emmy nomination for her guest role as Esther Keyes in The Handmaid's Tale, and led Ghostbusters: Afterlife and Ghostbusters: Frozen Empire as Phoebe Spengler. Her recent films include Regretting You, Five Nights at Freddy's 2 and Scream 7, and she plays Maysilee Donner in The Hunger Games: Sunrise on the Reaping (2026).",
+  "bio_source": "https://en.wikipedia.org/wiki/Mckenna_Grace",
+  "department": "women",
+  "credits": [
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "type": "film",
+      "role": "Maysilee Donner / Merrilee Donner",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Scream 7",
+      "year": "2026",
+      "type": "film",
+      "role": "Hannah Thurman",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "Five Nights at Freddy's 2",
+      "year": "2025",
+      "type": "film",
+      "role": "Lisa",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Anniversary",
+      "year": "2025",
+      "type": "film",
+      "role": "Birdie Taylor",
+      "network": "Lionsgate / Roadside Attractions"
+    },
+    {
+      "title": "Regretting You",
+      "year": "2025",
+      "type": "film",
+      "role": "Clara Grant",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "Nimrods",
+      "year": "2025",
+      "type": "film",
+      "role": "Olivia",
+      "network": "Inaugural Entertainment"
+    },
+    {
+      "title": "Slanted",
+      "year": "2025",
+      "type": "film",
+      "role": "Jo Hunt",
+      "network": "Bleecker Street"
+    },
+    {
+      "title": "What We Hide",
+      "year": "2025",
+      "type": "film",
+      "role": "Sadie \"Spider\" Zweydorf",
+      "network": "Gravitas Ventures"
+    },
+    {
+      "title": "Ghostbusters: Frozen Empire",
+      "year": "2024",
+      "type": "film",
+      "role": "Phoebe Spengler",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Crater",
+      "year": "2023",
+      "type": "film",
+      "role": "Addison",
+      "network": "Disney+"
+    },
+    {
+      "title": "A Friend of the Family",
+      "year": "2022",
+      "type": "series",
+      "role": "Jan Broberg",
+      "network": "Peacock"
+    },
+    {
+      "title": "The Bad Seed Returns",
+      "year": "2022",
+      "type": "film",
+      "role": "Emma Grossman",
+      "network": "Lifetime"
+    },
+    {
+      "title": "The Handmaid's Tale",
+      "year": "2021–2022",
+      "type": "series",
+      "role": "Esther Keyes",
+      "network": "Hulu"
+    },
+    {
+      "title": "Ghostbusters: Afterlife",
+      "year": "2021",
+      "type": "film",
+      "role": "Phoebe Spengler",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Malignant",
+      "year": "2021",
+      "type": "film",
+      "role": "Young Madison Lake / Young Emily May",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Annabelle Comes Home",
+      "year": "2019",
+      "type": "film",
+      "role": "Judy Warren",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Troop Zero",
+      "year": "2019",
+      "type": "film",
+      "role": "Christmas Flint",
+      "network": "Amazon Studios"
+    },
+    {
+      "title": "Captain Marvel",
+      "year": "2019",
+      "type": "film",
+      "role": "Young Carol Danvers",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Young Sheldon",
+      "year": "2018–2023",
+      "type": "series",
+      "role": "Paige Swanson",
+      "network": "CBS"
+    },
+    {
+      "title": "The Haunting of Hill House",
+      "year": "2018",
+      "type": "series",
+      "role": "Young Theodora \"Theo\" Crain",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Bad Seed",
+      "year": "2018",
+      "type": "film",
+      "role": "Emma Grossman",
+      "network": "Lifetime"
+    },
+    {
+      "title": "I, Tonya",
+      "year": "2017",
+      "type": "film",
+      "role": "Young Tonya Harding",
+      "network": "Neon"
+    },
+    {
+      "title": "Gifted",
+      "year": "2017",
+      "type": "film",
+      "role": "Mary Adler",
+      "network": "Fox Searchlight Pictures"
+    },
+    {
+      "title": "Designated Survivor",
+      "year": "2016–2019",
+      "type": "series",
+      "role": "Penny Kirkman",
+      "network": "ABC / Netflix"
+    },
+    {
+      "title": "Fuller House",
+      "year": "2016–2020",
+      "type": "series",
+      "role": "Rose Harbenberger",
+      "network": "Netflix"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/List_of_Mckenna_Grace_performances",
+  "stylists": [
+    {
+      "name": "Molly Dickson",
+      "source": "https://www.bustle.com/style/mckenna-grace-hunger-games-press-tour-stylist-interview"
+    },
+    {
+      "name": "Sarah Slutsky",
+      "source": "https://whowhatwear.com/fashion/celebrity/mckenna-grace-ghostbusters-premiere"
+    }
+  ]
+}
