@@ -833,6 +833,13 @@
       "h": 600,
       "source": "https://image-proxy.baredfootwear.com/s/files/1/0322/6841/9208/files/Cacique_BlackBoxedLeather_250113_01_3000x3273_0-14_3000x3273_b4a22551-7627-49ac-8ee2-575dcce6c503_1200x.png?v=1742876807",
       "fetched": "2026-12-13"
+    },
+    "https://www.barbour.com/us/delilah-tartan-showerproof-jacket-LSP0361BE52.html": {
+      "image": "products/barbour-delilah-tartan-showerproof-jacket-b6731c.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://www.barbour.com/dw/image/v2/blcl_prd/on/demandware.static/-/Sites-master-catalog/default/dwba732845/images/LSP0361BE52/LSP0361BE52_01front.jpg?sw=1500&q=70&strip=false",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
