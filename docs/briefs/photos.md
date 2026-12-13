@@ -2,7 +2,7 @@ Context: I'm building a static site, Celeb Outfit List (celeboutfitlist.com), th
 
 Person: {{NAME}} (slug "{{SLUG}}"). This is the photo step: the pieces below are on the site already, sourced, but have no product photo, because the store page we have either refuses scripts or doesn't exist. Your job is to find the same exact piece for sale at a store whose pages our script can read.
 
-Stores whose product pages our script has read (prefer these, in any country):
+Stores whose product pages our script has read (prefer these; use only their US pages, priced in US dollars):
 {{GOOD_STORES}}
 
 Stores that refused our script (a link there gives no photo; don't offer them as the only option):
@@ -14,6 +14,7 @@ Pieces (format: brand | name | color | where worn | problem):
 For each piece:
 - Find the same product (same style name, same color) at up to 3 stores, best first. Large stores carry many small labels: Revolve and FWRD, Net-a-Porter, Mytheresa, Selfridges, Bloomingdale's, Nordstrom, Shopbop, Harrods, Matches, Ssense, Moda Operandi.
 - Give the product page itself, never a search, category or brand page. Open each page to check it is the right piece and color; if a store lists the color as sold out, say so and still give the link only if other colors are for sale.
+- US store pages only, priced in US dollars: a store's US edition (selfridges.com/US/en/, harrods.com/en-us/, net-a-porter.com/en-us/) is fine; /en-gb/, /en-au/, .co.uk, .com.au and other-country pages are not.
 - Never substitute a different or "similar" piece. If you can't find the exact piece anywhere but its own store, leave it out and say so in the notes.
 - Don't use Amazon, eBay, Poshmark, The RealReal or other resale or marketplace listings.
 - Don't try to get around a site that blocks you; note it and move on.

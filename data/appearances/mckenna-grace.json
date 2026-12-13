@@ -1,0 +1,343 @@
+{
+  "celeb": "mckenna-grace",
+  "appearances": [
+    {
+      "date": "2026-11-10",
+      "event": "Sunrise on the Reaping press tour, Los Angeles dinner",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Sheer black Annie's Ibiza mini dress with embellishments and a matching choker",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Annie's Ibiza",
+          "name": "Romantic mini dress",
+          "color": "Black",
+          "price": "$1,990 (Nov 2026)",
+          "product_url": null,
+          "candidate_url": "https://anniesibiza.com/products/spirtus-dress",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.cinemablend.com/movies/mckenna-grace-proved-sheer-little-black-dress-trends-go-together-hunger-games-sunrise-on-the-reaping",
+          "source_note": "CinemaBlend (Sarah El-Mahmoud), identified, Nov 2026; the article's own text links the brand name to Annie's Ibiza's Spiritus Dress page",
+          "source_quote": "She's wearing a romantic mini dress from Annie's Ibiza, which you can own too if you have $1,990 worth of sheer dress money laying around.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2026-11",
+      "event": "Formula 1 Las Vegas Grand Prix 2026",
+      "place": "Las Vegas",
+      "kind": "event",
+      "summary": "Helsa Little Teacup Dress with a structured corset and back cut-outs, semi-sheer socks and peep-toe platform pumps",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Helsa",
+          "name": "The Little Teacup Dress",
+          "color": "Black",
+          "price": null,
+          "product_url": "https://www.revolve.com/helsa-the-little-teacup-dress-in-black/dp/HLSA-WD249/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/formula-1-las-vegas-grand-prix-best-dressed-celebrities-2026/",
+          "source_note": "Marie Claire (Meguire Hennes), identified, Nov 2026",
+          "source_quote": "Signaling the end of her method dressing era for The Hunger Games: Sunrise on the Reaping, McKenna Grace accessorized Helsa's Little Teacup Dress, complete with a structured corset and back cut-outs, with semi-sheer socks and peep-toe platform pumps.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "event": "Today",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Aqua vintage Betsey Johnson puff-sleeve minidress with Betsey Johnson Briar floral slingback pumps",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Betsey Johnson",
+          "name": "Minidress",
+          "color": "Aqua",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.aol.com/articles/mckenna-grace-sunrise-reaping-press-143755000.html",
+          "source_note": "Page Six, identified, Oct 2026 (read on AOL); CinemaBlend calls it vintage Betsey Johnson and Footwear News dates it to Betsey Johnson's 2015 runway",
+          "source_quote": "On the “Today” show, Grace appeared in an aqua Betsey Johnson minidress, a grown-up version of the puff-sleeve number Amandla Stenberg wore as Rue in 2012’s “The Hunger Games.”",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "Page Six"
+        },
+        {
+          "category": "shoes",
+          "brand": "Betsey Johnson",
+          "name": "Briar slingback pumps",
+          "color": "Pink Multi",
+          "price": "$129 (Dec 2026)",
+          "product_url": "https://betseyjohnson.com/products/bria01s5-pink-multi",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/mckenna-grace-continues-her-hunger-180456043.html",
+          "source_note": "Footwear News (Jaden Thompson), identified, Oct 2026 (read on Yahoo)",
+          "source_quote": "The archival dress was well-coordinated with Grace's Betsey Johnson shoes, which are currently available for preorder from the brand. … She wore the Briar Pink Multi slingback pumps featuring a dainty floral embellishment across the upper in vibrant hues including pink, orange and green.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "event": "Sunrise on the Reaping press tour, Madison Square Park",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "White Betsey Johnson spring 2011 high-low dress with black Aldo Carah heels, an Aldo Silvaax bag and a red scarf",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Betsey Johnson",
+          "name": "Spring 2011 dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/mckenna-grace-adds-120-aldo-150116475.html",
+          "source_note": "Footwear News (Karla Rodriguez), identified, Oct 2026 (read on Yahoo)",
+          "source_quote": "Styled by Molly Dickson, the actress paired the sleek black accessories with a stylish Betsey Johnson spring 2011 dress.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "Footwear News"
+        },
+        {
+          "category": "shoes",
+          "brand": "Aldo",
+          "name": "Carah heels",
+          "color": "Black",
+          "price": "$140 (Oct 2026)",
+          "product_url": "https://www.aldoshoes.com/products/carah-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/mckenna-grace-adds-120-aldo-150116475.html",
+          "source_note": "Footwear News (Karla Rodriguez), identified, Oct 2026 (read on Yahoo)",
+          "source_quote": "Mckenna Grace, who is set to star in the upcoming \"The Hunger Games: Sunrise on the Reaping,\" was spotted out in New York City's Madison Square Park on Monday, accessorizing her dressy daytime look with Aldo Carah Heels.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        },
+        {
+          "category": "bag",
+          "brand": "Aldo",
+          "name": "Silvaax bag",
+          "color": "Black",
+          "price": "$70 (Oct 2026)",
+          "product_url": "https://www.aldoshoes.com/products/silvaax-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/mckenna-grace-adds-120-aldo-150116475.html",
+          "source_note": "Footwear News (Karla Rodriguez), identified, Oct 2026 (read on Yahoo)",
+          "source_quote": "The actress also carried the Aldo Silvaax Bag, which retails for $70, which she accessorized with a bright red scarf for a pop of color.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "event": "Sunrise on the Reaping press tour, Midtown Manhattan",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Archival Gucci sheer sequin midi dress in red, blue and gold geometric patterns with gold Larroudé x Nicolò B. Nana sandals",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Gucci",
+          "name": "Sequin midi dress",
+          "color": "Red, blue and gold geometric",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/mckenna-grace-coordinates-gold-pairing-230124850.html",
+          "source_note": "Footwear News (Erin Wisti), identified as archival Gucci, Oct 2026 (read on Yahoo)",
+          "source_quote": "The actress sported quite the striking look, dressed in an eye-catching Gucci midi-dress along with a pair of gold heeled sandals. … The star wore a see-through, long-sleeved A-line sequin dress that sported bold geometrical patterns in shades of red, blue, and gold with a bit of gray-black paneling near the hemline.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "Footwear News"
+        },
+        {
+          "category": "shoes",
+          "brand": "Larroudé",
+          "name": "Larroudé x Nicolò B. Nana Sandal",
+          "color": "Gold Specchio",
+          "price": "$450 (Dec 2026)",
+          "product_url": "https://larroude.com/products/b-larroude-x-nicolo-nana-sandal-gold-specchio",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/mckenna-grace-coordinates-gold-pairing-230124850.html",
+          "source_note": "Footwear News (Erin Wisti), identified, Oct 2026 (read on Yahoo)",
+          "source_quote": "She wore Larroude x Nicolo B. Nana Sandal in Gold Specchio.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-09",
+      "event": "Sunrise on the Reaping press tour, New York street style",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Butter-yellow Asta Resort micro minidress with white Miu Miu platform sandals and a mini yellow Oscar de la Renta tote",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Asta Resort",
+          "name": "Micro minidress",
+          "color": "Butter yellow",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://astaresort.com/products/maya-long-sleeve-belted-dress-butter-sequin",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.tatlerasia.com/style/fashion/mckenna-grace-the-hunger-games-fashion",
+          "source_note": "Tatler Asia (Chonx Tibajia), identified, Oct 2026",
+          "source_quote": "A retro-inspired butter-yellow micro minidress by Asta Resort",
+          "source_where": "caption",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        },
+        {
+          "category": "shoes",
+          "brand": "Miu Miu",
+          "name": "Platform Leather Sandals",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/mckenna-grace-struts-nyc-miu-210926518.html",
+          "source_note": "Footwear News (Erin Wisti), identified, Oct 2026 (read on Yahoo)",
+          "source_quote": "Actress Mckenna Grace stepped out in New York City on Friday night sporting a cute pair of crisp, white Miu Miu Platform Leather Sandals.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "Footwear News"
+        },
+        {
+          "category": "bag",
+          "brand": "Oscar de la Renta",
+          "name": "Mini tote",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/mckenna-grace-struts-nyc-miu-210926518.html",
+          "source_note": "Footwear News (Erin Wisti), identified, Oct 2026 (read on Yahoo)",
+          "source_quote": "Grace accessorized with a mini Oscar de la Renta tote in the same shade of yellow.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "Footwear News"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-03",
+      "event": "Formula 1 Miami Grand Prix 2026",
+      "place": "Miami",
+      "kind": "event",
+      "summary": "Muted green Cult Gaia mini dress with floral cut-outs and a lavender Kate Spade New York Loop Glazed Crossbody bag",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Cult Gaia",
+          "name": "Mini dress",
+          "color": "Muted green",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://cultgaia.com/products/yudi-dress-pasture",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/formula-1-miami-grand-prix-best-dressed-2026/",
+          "source_note": "Marie Claire (Meguire Hennes), identified, May 2026",
+          "source_quote": "She took method dressing for a spin on May 3, dressed in a muted green mini dress from Cult Gaia.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        },
+        {
+          "category": "bag",
+          "brand": "Kate Spade New York",
+          "name": "Loop Glazed Crossbody Bag",
+          "color": "Lavender",
+          "price": null,
+          "product_url": "https://www.katespade.com/products/loop-glazed-crossbody/KN333.html",
+          "alt_urls": [],
+          "photo": false,
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/formula-1-miami-grand-prix-best-dressed-2026/",
+          "source_note": "Marie Claire (Meguire Hennes), identified, May 2026",
+          "source_quote": "Between the mini's floral cut-outs and her lavender accessories—including her Kate Spade New York Loop Glazed Crossbody Bag—you'd think Grace was filming a Scooby Doo scene right then and there.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "date": "2026-05",
+      "event": "Celebrity Friends for F1 Miami Grand Prix Qualifying Race, hosted by Raising Cane's",
+      "place": "Miami",
+      "kind": "event",
+      "summary": "White vest crop top with a matching asymmetrical skirt, chunky heeled sandals and a light purple Kate Spade New York Loop Glazed Crossbody bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Kate Spade New York",
+          "name": "Loop Glazed Crossbody Bag",
+          "color": "Light purple",
+          "price": null,
+          "product_url": "https://www.katespade.com/products/loop-glazed-crossbody/KN333.html",
+          "alt_urls": [],
+          "photo": false,
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/formula-1-miami-grand-prix-best-dressed-2026/",
+          "source_note": "Marie Claire (Meguire Hennes), identified, May 2026",
+          "source_quote": "The Scooby Doo star added a pop of Daphne-inspired color to her outfit with a light purple Kate Spade New York Loop Glazed Crossbody Bag.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    }
+  ]
+}

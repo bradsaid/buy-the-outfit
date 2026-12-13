@@ -93,6 +93,8 @@ for (const file of process.argv.slice(2)) {
     const fix = (it) => {
       if (norm(it.brand) !== norm(rep.brand) || norm(it.name) !== norm(rep.name)) return false;
       if (byColor && norm(it.color || '') !== norm(rep.color)) return false;
+      // A repair adds stores for a piece that already has one; it never links an unlinked piece.
+      if (!it.product_url) return false;
       colors.add(it.color || '');
       const all = [it.product_url, ...(it.alt_urls || []), ...urls].filter(Boolean);
       const uniq = [...new Set(all)];

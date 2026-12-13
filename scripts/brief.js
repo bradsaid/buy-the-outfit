@@ -65,9 +65,12 @@ function repairs(kindWanted) {
   const images = fs.existsSync(path.join(ROOT, 'data/images.json')) ? read(path.join(ROOT, 'data/images.json')) : { images: {}, failed: {} };
   const lines = [];
   const consider = (it, where) => {
-    if (['custom', 'vintage'].includes(it.status) || it.color_sold_out || !it.brand) return;
-    if (it.product_url && images.images && images.images[it.product_url]) return;
-    const why = !it.product_url ? 'no store link yet' : `store link refused our check (${(images.failed[it.product_url] || {}).reason || 'not checked yet'}): ${it.product_url}`;
+    if (['custom', 'vintage'].includes(it.status) || it.color_sold_out || it.photo === false || !it.brand) return;
+    // Only pieces that already have a store page the source names: finding a store for a piece
+    // described only in general words would be matching it ourselves (the name rule).
+    if (!it.product_url || /^(sold_out|dead)$/.test(it.link_status || '')) return;
+    if (images.images && images.images[it.product_url]) return;
+    const why = `store link refused our check (${(images.failed[it.product_url] || {}).reason || 'not checked yet'}): ${it.product_url}`;
     lines.push(`- ${it.brand} | ${it.name} | ${it.color || 'color not given'} | worn in ${where} | ${why}`);
   };
   if (kindWanted === 'screen') {
