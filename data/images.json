@@ -1752,6 +1752,12 @@
       "label": "Patou Halter-style satin minidress",
       "file": "data/appearances/scarlett-johansson.json",
       "tried": "2026-12-13"
+    },
+    "https://www.jacquemus.com/en_us/la-robe-longue-bocciolo-longue/241DR149-1609-100.html": {
+      "reason": "page HTTP 403",
+      "label": "Jacquemus Strapless bustier gown",
+      "file": "data/appearances/anya-taylor-joy.json",
+      "tried": "2026-12-13"
     }
   }
 }
