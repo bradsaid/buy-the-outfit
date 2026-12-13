@@ -475,6 +475,20 @@
       "date": "2023-04-07",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Maya_Hawke_@_Sid_The_Cat_Auditorium.jpg": {
+      "image": "people/maya-hawke-sid-the-cat-auditorium-af6825.jpg",
+      "w": 480,
+      "h": 600,
+      "title": "File:Maya Hawke @ Sid The Cat Auditorium.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Maya_Hawke_@_Sid_The_Cat_Auditorium.jpg",
+      "artist": "Justin Higuchi",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Maya Hawke in 2026",
+      "date": "2026-04-20",
+      "restrictions": null,
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -509,7 +523,8 @@
     "kelly-reilly": "https://commons.wikimedia.org/wiki/File:Kelly_Reilly_2013.jpg",
     "ella-rubin": "https://commons.wikimedia.org/wiki/File:Ella_Rubin_by_Gage_Skidmore.jpg",
     "elle-fanning": "https://commons.wikimedia.org/wiki/File:Elle_Fanning_by_Gage_Skidmore_2.jpg",
-    "teyana-taylor": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(cropped).jpg"
+    "teyana-taylor": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(cropped).jpg",
+    "maya-hawke": "https://commons.wikimedia.org/wiki/File:Maya_Hawke_@_Sid_The_Cat_Auditorium.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
