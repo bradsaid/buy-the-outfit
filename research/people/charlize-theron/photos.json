@@ -1,0 +1,13 @@
+{
+  "repairs": [
+    {
+      "brand": "Chloé",
+      "name": "Wide-Leg Jeans",
+      "color": "Dusty Cobalt",
+      "alt_urls": [
+        "https://www.modaoperandi.com/women/p/chloe/dp46-trouser/730814"
+      ],
+      "note": "Moda Operandi US sells Chloé model DP46 (the DP46 in item CH26ADP4690140C; the URL and photo file say dp46-trouser) as \"Rigid High-Rise Palazzo Jeans\": designer color Dusty Cobalt (spelled \"Dusty Colbalt\"), Pre-Fall '26, $2,190, the same price as Chloé US, 1 left (size 27), Dec 2026. Its product photo shows the same drop-waist, gathered wide-leg jean as Chloé's page. Our script reads the page and finds the photo, but it FAILs the name check: the title (\"Rigid High-Rise Palazzo Jeans By Chloé | Moda Operandi\") lacks \"leg\", the only word the check uses from \"Wide-Leg Jeans\"."
+    }
+  ]
+}

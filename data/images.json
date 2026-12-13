@@ -763,6 +763,13 @@
       "h": 512,
       "source": "https://cdn.modaoperandi.com/assets/images/products/1085978/736321/medium_saint-laurent-1-brown-brigitte-110-pump.jpg?_v=1781615465",
       "fetched": "2026-12-13"
+    },
+    "https://www.chloe.com/en-us/p/ready-to-wear-denim/trousers/CH26ADP4690140C.html": {
+      "image": "products/chloe-wide-leg-jeans-6783af.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.chloe.com/dw/image/v2/BLMX_PRD/on/demandware.static/-/Sites-chloe-master/default/dwc0423825/images/all-images/CH26ADP4690140C/yQCCHpQ_S6GXtv2js3PdNw_66ca40e7.jpeg?sw=1440&sfrm=png&q=90",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1694,12 +1701,6 @@
       "reason": "fetch failed",
       "label": "Prada Suede slingback pumps",
       "file": "data/appearances/maya-hawke.json",
-      "tried": "2026-12-13"
-    },
-    "https://www.chloe.com/en-us/p/ready-to-wear-denim/trousers/CH26ADP4690140C.html": {
-      "reason": "page title doesn't name the product: \"High-rise balloon jeans in denim Blue - Chloé\"",
-      "label": "Chloé Wide-Leg Jeans",
-      "file": "data/appearances/charlize-theron.json",
       "tried": "2026-12-13"
     },
     "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/shoes/brogues/leather-brogues/46376663163199086": {
