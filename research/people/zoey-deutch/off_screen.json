@@ -1,0 +1,132 @@
+{
+  "appearances": [
+    {
+      "celeb": "zoey-deutch",
+      "date": "2026-10-05",
+      "event": "Zimmermann Spring/Summer 2027 show, Paris Fashion Week",
+      "place": "Le Carreau du Temple, Paris",
+      "kind": "fashion show",
+      "summary": "White long-sleeved silk maxi dress with black diamond panels, tan boots and Zimmermann's patchwork Cloud 91 clutch",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Zimmermann",
+          "name": "Cloud 91 Medium Clutch",
+          "color": "Black patchwork",
+          "price": "$850 (Dec 2026)",
+          "product_url": "https://www.zimmermann.com/us/bags/cloud-91/cloud-91-medium-clutch-black.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.nylon.com/fashion/zoey-deutch-zimmermann-paris-fashion-week-ss27-pregame-diary",
+          "source_note": "NYLON, identified, Oct 2026 (the article's text links the clutch to Zimmermann's US product page)",
+          "source_quote": "It was easy, breezy, and required only a tan boot and a patchwork-patterned Cloud 91 clutch to make the look complete.",
+          "source_where": "text",
+          "brand_in_link": "https://www.zimmermann.com/us/bags/cloud-91/cloud-91-medium-clutch-black.html",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "zoey-deutch",
+      "date": "2026-06-10",
+      "event": "Gail Daughtry and the Celebrity Sex Pass premiere, Tribeca Festival",
+      "place": "New York",
+      "kind": "premiere",
+      "summary": "Long black Dries Van Noten Drazero dress with a Tiffany & Co. Elsa Peretti Bean rock crystal necklace and a satin Hunting Season Opera clutch",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Dries Van Noten",
+          "name": "Drazero Dress",
+          "color": "Black",
+          "price": "$2,390 (Jun 2026)",
+          "product_url": "https://www.fwrd.com/product-dries-van-noten-drazero-dress-in-black/DRNF-WD28/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/long-pendant-necklace-trend-zoey-deutch",
+          "source_note": "Who What Wear, identified in the photo credit line, Jun 2026",
+          "source_quote": "On Zoey Deutch: Dries Van Noten Drazero Dress ($2390); Hunting Season Opera Clutch in Satin ($795); Tiffany & Co. Elsa Peretti Bean Design Necklace of Rock Crystal ($7500)",
+          "source_where": "credit_line",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        },
+        {
+          "category": "bag",
+          "brand": "Hunting Season",
+          "name": "Opera Clutch in Satin",
+          "color": "Black",
+          "price": "$795 (Jun 2026)",
+          "product_url": "https://hunting-season.com/products/the-opera-clutch-in-satin?variant=47059952042238",
+          "alt_urls": [
+            "https://www.shopbop.com/opera-clutch-satin-hunting-season/vp/v=1/1554387419.htm"
+          ],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/long-pendant-necklace-trend-zoey-deutch",
+          "source_note": "Who What Wear, identified in the photo credit line, Jun 2026",
+          "source_quote": "On Zoey Deutch: Dries Van Noten Drazero Dress ($2390); Hunting Season Opera Clutch in Satin ($795); Tiffany & Co. Elsa Peretti Bean Design Necklace of Rock Crystal ($7500)",
+          "source_where": "credit_line",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        },
+        {
+          "category": "necklace",
+          "brand": "Tiffany & Co.",
+          "name": "Elsa Peretti Bean Design Necklace of Rock Crystal",
+          "color": "Rock crystal and sterling silver",
+          "price": "$7,500 (Jun 2026)",
+          "product_url": "https://www.tiffany.com/jewelry/necklaces-pendants/ep-bean-sterling-silver-rock-crystal-quartz-necklaces-pendants-70881012.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/long-pendant-necklace-trend-zoey-deutch",
+          "source_note": "Who What Wear, identified in the photo credit line, Jun 2026",
+          "source_quote": "On Zoey Deutch: Dries Van Noten Drazero Dress ($2390); Hunting Season Opera Clutch in Satin ($795); Tiffany & Co. Elsa Peretti Bean Design Necklace of Rock Crystal ($7500)",
+          "source_where": "credit_line",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "zoey-deutch",
+      "date": "2026-02-26",
+      "event": "Prada Fall 2026 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "summary": "Prada Bonnie medium bag in Aviation Blue with yellow gold hardware and pointy strawberry-red pumps",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Prada",
+          "name": "Bonnie Medium Leather Handbag",
+          "color": "Aviation Blue",
+          "price": null,
+          "product_url": "https://www.prada.com/us/en/p/prada-bonnie-medium-leather-handbag/1BA426_2CYR_F05GU_V_MOO",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/prada-bonnie-bag-2026/",
+          "source_note": "Marie Claire, identified, Apr 2026",
+          "source_quote": "Prada's Bonnie Bag Blends Two It Girl-Beloved Trends Into One Must-Have … Pidgeon wasn't alone in her pro-Bonnie stance at the Prada Fall 2026 show. Zoey Deutch carried the same medium silhouette, except in cool-toned blue with yellow gold hardware. The \"Aviation Blue\" shade didn't clash with her pointy, strawberry-red pumps",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    }
+  ]
+}

@@ -14,7 +14,7 @@
 // With --write each linked piece gets link_status, checked_on and checked_by "script"; once its
 // product_url has failed two checks in a row (dead_checks), a working alt_url takes its place.
 // A piece a person checked in a browser (checked_by "human") in the last 30 days keeps its status
-// when our script is refused.
+// when our script is refused, and so does any piece already found sold out or dead.
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -112,6 +112,9 @@ function record() {
     if (v === 'unchecked') continue;
     if (v === 'blocked') {
       if (it.checked_by === 'human' && it.checked_on && daysSince(it.checked_on) <= 30) continue;
+      // A refused check learns nothing: a sold-out or dead finding (by a person, a researcher
+      // reading the store page, or an earlier check) stays until a check that gets through.
+      if (/^(sold_out|sold_out_color|dead)$/.test(it.link_status || '')) continue;
       it.link_status = 'unchecked_blocked';
     } else if (v === 'dead') {
       // Two failed checks on different days.

@@ -574,6 +574,27 @@
       "h": 600,
       "source": "https://www.aldoshoes.com/cdn/shop/files/product_14540144_silvaax_black_001-002-029_main_sq_gy.jpg?v=1779077346",
       "fetched": "2026-12-12"
+    },
+    "https://retrofete.com/products/corralee-dress-gernm": {
+      "image": "products/retrofete-corralee-dress-7d9516.jpg",
+      "w": 422,
+      "h": 600,
+      "source": "https://retrofete.com/cdn/shop/files/Ecommerce_Crop-25-04-09_Corralee_Dress_Geranium__0011_ECOMM.jpg?v=1744666548&width=1920",
+      "fetched": "2026-12-12"
+    },
+    "https://www.zimmermann.com/us/bags/cloud-91/cloud-91-medium-clutch-black.html": {
+      "image": "products/zimmermann-cloud-91-medium-clutch-4e2652.jpg",
+      "w": 265,
+      "h": 265,
+      "source": "https://www.zimmermann.com/media/catalog/product/1/_/1.9382xf26a1.blk.black_1.jpg?quality=100&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "fetched": "2026-12-12"
+    },
+    "https://www.shopbop.com/opera-clutch-satin-hunting-season/vp/v=1/1554387419.htm": {
+      "image": "products/hunting-season-opera-clutch-in-satin-662356.jpg",
+      "w": 338,
+      "h": 600,
+      "source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/hseas/hseas300991071b/hseas300991071b_1764774822280_2-0.jpg",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1145,6 +1166,36 @@
       "reason": "page HTTP 429",
       "label": "Aldo Carah heels",
       "file": "data/appearances/mckenna-grace.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.fwrd.com/product-staud-lucca-mini-dress-in-on-the-vine-black/STAD-WD307/": {
+      "reason": "fetch failed",
+      "label": "STAUD Lucca Mini Dress",
+      "file": "data/titles/voicemails-for-isabelle.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.fwrd.com/product-dries-van-noten-drazero-dress-in-black/DRNF-WD28/": {
+      "reason": "fetch failed",
+      "label": "Dries Van Noten Drazero Dress",
+      "file": "data/appearances/zoey-deutch.json",
+      "tried": "2026-12-12"
+    },
+    "https://hunting-season.com/products/the-opera-clutch-in-satin?variant=47059952042238": {
+      "reason": "page HTTP 429",
+      "label": "Hunting Season Opera Clutch in Satin",
+      "file": "data/appearances/zoey-deutch.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.tiffany.com/jewelry/necklaces-pendants/ep-bean-sterling-silver-rock-crystal-quartz-necklaces-pendants-70881012.html": {
+      "reason": "page HTTP 403",
+      "label": "Tiffany & Co. Elsa Peretti Bean Design Necklace of Rock Crystal",
+      "file": "data/appearances/zoey-deutch.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.prada.com/us/en/p/prada-bonnie-medium-leather-handbag/1BA426_2CYR_F05GU_V_MOO": {
+      "reason": "fetch failed",
+      "label": "Prada Bonnie Medium Leather Handbag",
+      "file": "data/appearances/zoey-deutch.json",
       "tried": "2026-12-12"
     }
   }
