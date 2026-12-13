@@ -1,0 +1,227 @@
+{
+  "celebs": [
+    {
+      "slug": "zoey-deutch",
+      "name": "Zoey Deutch",
+      "department": "women",
+      "bio": "Zoey Deutch started out on Disney Channel's The Suite Life on Deck, had her big-screen breakthrough in Beautiful Creatures (2013) and played her first lead in Vampire Academy (2014). She went on to star in Everybody Wants Some!!, Before I Fall, Netflix's Set It Up and The Politician, and Zombieland: Double Tap, and made her Broadway debut in Our Town in 2024. Her performance as Jean Seberg in Richard Linklater's Nouvelle Vague (2025) earned an Independent Spirit Award nomination, and in 2026 she led the Netflix rom-com Voicemails for Isabelle.",
+      "bio_source": "https://en.wikipedia.org/wiki/Zoey_Deutch",
+      "credits": [
+        {"title": "Voicemails for Isabelle", "year": "2026", "type": "film", "role": "Jill Shaw", "network": "Netflix"},
+        {"title": "Gail Daughtry and the Celebrity Sex Pass", "year": "2026", "type": "film", "role": "Gail Daughtry", "network": "Sony Pictures Classics"},
+        {"title": "Nouvelle Vague", "year": "2025", "type": "film", "role": "Jean Seberg", "network": "Netflix"},
+        {"title": "Anniversary", "year": "2025", "type": "film", "role": "Cynthia", "network": "Lionsgate"},
+        {"title": "The Threesome", "year": "2025", "type": "film", "role": "Olivia", "network": "Vertical"},
+        {"title": "Juror #2", "year": "2024", "type": "film", "role": "Allison \"Ally\" Crewson", "network": "Warner Bros. Pictures"},
+        {"title": "Something from Tiffany's", "year": "2022", "type": "film", "role": "Rachel Meyer", "network": "Amazon Studios (Prime Video)"},
+        {"title": "Not Okay", "year": "2022", "type": "film", "role": "Danni Sanders", "network": "Searchlight Pictures (Hulu)"},
+        {"title": "The Outfit", "year": "2022", "type": "film", "role": "Mable Shaun", "network": "Focus Features"},
+        {"title": "The Politician", "year": "2019–2020", "type": "series", "role": "Infinity Jackson", "network": "Netflix"},
+        {"title": "Zombieland: Double Tap", "year": "2019", "type": "film", "role": "Madison", "network": "Sony Pictures Releasing"},
+        {"title": "Buffaloed", "year": "2019", "type": "film", "role": "Peg Dahl", "network": "Magnolia Pictures"},
+        {"title": "The Professor", "year": "2018", "type": "film", "role": "Claire", "network": "Saban Films"},
+        {"title": "Set It Up", "year": "2018", "type": "film", "role": "Harper Moore", "network": "Netflix"},
+        {"title": "Flower", "year": "2017", "type": "film", "role": "Erica Vandross", "network": "The Orchard"},
+        {"title": "The Disaster Artist", "year": "2017", "type": "film", "role": "Bobbi", "network": "A24"},
+        {"title": "Rebel in the Rye", "year": "2017", "type": "film", "role": "Oona O'Neill", "network": "IFC Films"},
+        {"title": "Before I Fall", "year": "2017", "type": "film", "role": "Samantha Kingston", "network": "Open Road Films"},
+        {"title": "Why Him?", "year": "2016", "type": "film", "role": "Stephanie Fleming", "network": "20th Century Fox"},
+        {"title": "Everybody Wants Some!!", "year": "2016", "type": "film", "role": "Beverly", "network": "Paramount Pictures"},
+        {"title": "Dirty Grandpa", "year": "2016", "type": "film", "role": "Shadia", "network": "Lionsgate"},
+        {"title": "Vampire Academy", "year": "2014", "type": "film", "role": "Rosemarie \"Rose\" Hathaway", "network": "The Weinstein Company"},
+        {"title": "Beautiful Creatures", "year": "2013", "type": "film", "role": "Emily Asher", "network": "Warner Bros. Pictures"},
+        {"title": "Ringer", "year": "2011–2012", "type": "series", "role": "Juliet Martin", "network": "The CW"},
+        {"title": "The Suite Life on Deck", "year": "2010–2011", "type": "series", "role": "Maya Bennett", "network": "Disney Channel"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Zoey_Deutch",
+      "stylists": [
+        {"name": "Emma Jade Morrison", "source": "https://www.whowhatwear.com/fashion/red-carpet/film-independent-spirit-awards-red-carpet-2026"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Voicemails for Isabelle", "slug": "voicemails-for-isabelle", "type": "film", "years": "2026", "network": "Netflix",
+      "costume_designers": ["Carla Hetland"], "costume_source": "https://innovative-production.com/production/production-headlines/carla-hetland-wwd-vfi/",
+      "coverage": "medium",
+      "articles": ["https://harpersbazaar.my/fashion/heres-how-you-can-recreate-voicemails-for-isabelle-outfits/"]
+    },
+    {
+      "title": "Gail Daughtry and the Celebrity Sex Pass", "slug": "gail-daughtry-and-the-celebrity-sex-pass", "type": "film", "years": "2026", "network": "Sony Pictures Classics",
+      "costume_designers": ["Bryn Carter"], "costume_source": "https://s3.amazonaws.com/cdn.filmtrackonline.com/mongrelmedia/starcm_vault_root/media%2Fpublicwebassets%2FMongrel+Press+kit_GailDaughtryandtheCelebritySexPass_%7B7c98e05a-a345-f111-ba5f-0efdbb9167fd%7D.pdf",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Anniversary", "slug": "anniversary", "type": "film", "years": "2025", "network": "Lionsgate",
+      "costume_designers": ["Lorna Marie Mugan"], "costume_source": "https://www.rottentomatoes.com/m/anniversary_2025/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Threesome", "slug": "the-threesome", "type": "film", "years": "2025", "network": "Vertical",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Juror #2", "slug": "juror-2", "type": "film", "years": "2024", "network": "Warner Bros. Pictures",
+      "costume_designers": ["Deborah Hopper"], "costume_source": "https://en.wikipedia.org/wiki/Deborah_Hopper",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Something from Tiffany's", "slug": "something-from-tiffanys", "type": "film", "years": "2022", "network": "Amazon Studios (Prime Video)",
+      "costume_designers": ["Alana Morshead"], "costume_source": "https://www.altpress.com/?p=193642",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Not Okay", "slug": "not-okay", "type": "film", "years": "2022", "network": "Searchlight Pictures (Hulu)",
+      "costume_designers": ["Sarah Laux"], "costume_source": "https://www.rottentomatoes.com/m/not_okay/cast-and-crew",
+      "coverage": "low",
+      "articles": [
+        "https://costumedesignersguild.com/press_news/reimagining-influencer-fashion/",
+        "https://fashionista.com/2022/07/not-okay-boo-bitch-influencers-fashion-style-outfits"
+      ]
+    },
+    {
+      "title": "The Politician", "slug": "the-politician", "type": "series", "years": "2019–2020", "network": "Netflix",
+      "costume_designers": ["Claire Parkinson"], "costume_source": "https://www.wmagazine.com/story/the-politician-costume-designers-fashion-interview",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Zombieland: Double Tap", "slug": "zombieland-double-tap", "type": "film", "years": "2019", "network": "Sony Pictures Releasing",
+      "costume_designers": ["Christine Wada"], "costume_source": "https://www.rottentomatoes.com/m/zombieland_double_tap/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Buffaloed", "slug": "buffaloed", "type": "film", "years": "2019", "network": "Magnolia Pictures",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Professor", "slug": "the-professor", "type": "film", "years": "2018", "network": "Saban Films",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Set It Up", "slug": "set-it-up", "type": "film", "years": "2018", "network": "Netflix",
+      "costume_designers": ["Rebecca Hofherr"], "costume_source": "https://www.rottentomatoes.com/m/set_it_up/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Flower", "slug": "flower", "type": "film", "years": "2017", "network": "The Orchard",
+      "costume_designers": ["Michelle Thompson"], "costume_source": "https://www.yahoo.com/entertainment/bunch-guys-made-movie-teenage-210242209.html",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Before I Fall", "slug": "before-i-fall", "type": "film", "years": "2017", "network": "Open Road Films",
+      "costume_designers": ["Eilidh McAllister"], "costume_source": "https://www.rottentomatoes.com/m/before_i_fall/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Why Him?", "slug": "why-him", "type": "film", "years": "2016", "network": "20th Century Fox",
+      "costume_designers": ["Leesa Evans"], "costume_source": "https://www.rottentomatoes.com/m/why_him/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Dirty Grandpa", "slug": "dirty-grandpa", "type": "film", "years": "2016", "network": "Lionsgate",
+      "costume_designers": ["Christie Wittenborn"], "costume_source": "https://www.rottentomatoes.com/m/dirty_grandpa/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-17", "event": "2026 Academy Museum Gala", "place": "Los Angeles", "kind": "red carpet",
+      "articles": ["https://www.thezoereport.com/culture/2026-academy-museum-gala-best-celebrity-looks"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-05", "event": "Zimmermann Spring/Summer 2027 show, Paris Fashion Week", "place": "Paris", "kind": "fashion show",
+      "articles": [
+        "https://www.nylon.com/fashion/zoey-deutch-zimmermann-paris-fashion-week-ss27-pregame-diary",
+        "https://www.thezoereport.com/culture/zimmermann-spring-summer-2027-front-row",
+        "https://www.marieclaire.com/fashion/celebrity-style/best-celebrity-looks-paris-fashion-week-2026/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-28", "event": "Minions & Monsters Los Angeles premiere", "place": "Los Angeles", "kind": "premiere",
+      "articles": ["https://www.cinemablend.com/movies/zoey-deutch-method-dressing-minions-and-monsters-delightful-yellow"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-06-11", "event": "Voicemails for Isabelle press tour", "place": "New York", "kind": "press tour",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/summer-2026-red-purple-color-combination/",
+        "https://www.marieclaire.com/fashion/celebrity-style/red-purple-color-combination-trend-2026-styling/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-10", "event": "Gail Daughtry and the Celebrity Sex Pass premiere, Tribeca Festival", "place": "New York", "kind": "premiere",
+      "articles": ["https://www.whowhatwear.com/fashion/celebrity-style/long-pendant-necklace-trend-zoey-deutch"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-15", "event": "2026 Film Independent Spirit Awards", "place": "Los Angeles", "kind": "award show",
+      "articles": ["https://www.whowhatwear.com/fashion/red-carpet/film-independent-spirit-awards-red-carpet-2026"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01", "event": "Sundance Film Festival 2026", "place": "Park City, Utah", "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/the-best-2026-sundance-celebrity-fashion",
+        "https://www.harpersbazaararabia.com/?p=329551"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-11", "event": "83rd Golden Globe Awards", "place": "Beverly Hills", "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/golden-globes-2026-red-carpet-fashion-dresses-photos",
+        "https://www.thewrap.com/culture-lifestyle/culture/wrapstyle-golden-globes-fashion-recap/",
+        "https://www.hellomagazine.com/fashion/celebrity-style/877051/golden-globes-2026-best-dressed-red-carpet/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10", "event": "2025 Academy Museum Gala", "place": "Los Angeles", "kind": "red carpet",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/best-dressed-academy-museum-gala-red-carpet-2025/"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05", "event": "Nouvelle Vague photocall, Cannes Film Festival 2025", "place": "Cannes", "kind": "photo call",
+      "articles": [
+        "https://www.marieclaire.com/fashion/2025-cannes-film-festival-best-dressed/",
+        "https://www.thezoereport.com/culture/celebrities-2025-cannes-film-festival"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-03", "event": "Vanity Fair Oscar Party 2025", "place": "Los Angeles", "kind": "event",
+      "articles": ["https://nylon.com/fashion/best-oscars-2025-afterparty-looks"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-03", "event": "Le Grand Dîner du Louvre 2025", "place": "Paris", "kind": "event",
+      "articles": ["https://www.marieclaire.com/fashion/best-looks-grand-diner-du-louvre-2025-french-met-gala/"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025", "event": "Longchamp Le Roseau spring garden-party dinner (co-host)", "place": "New York (The Foundry, Long Island City)", "kind": "event",
+      "articles": ["https://www.hollywoodreporter.com/lifestyle/shopping/zoey-deutch-longchamp-bag-movies-the-threesome-1236129816/"],
+      "buyable": "likely"
+    }
+  ]
+}
