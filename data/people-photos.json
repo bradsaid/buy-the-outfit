@@ -1296,6 +1296,22 @@
       "review": "reports/instagram/C7bakzCIiSf.jpg",
       "account_kind": "person",
       "tie": "caption"
+    },
+    "https://www.instagram.com/p/CY0TL5HLiyg/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "falizerome",
+      "caption": "Maddy in S2 EP2 of @euphoria wearing my first ever collection I released for Romé🥲💚✨🧚🏼",
+      "review": "reports/instagram/CY0TL5HLiyg.jpg",
+      "account_kind": "brand"
+    },
+    "https://www.instagram.com/p/DWhbKV6idPz/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "edhardy",
+      "caption": "@alexademie as Maddy Perez wearing Ed Hardy for @euphoria Season 3 🤍",
+      "review": "reports/instagram/DWhbKV6idPz.jpg",
+      "account_kind": "brand"
     }
   },
   "failed": {}
