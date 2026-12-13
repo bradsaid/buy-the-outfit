@@ -1,0 +1,674 @@
+{
+  "celebs": [
+    {
+      "slug": "elle-fanning",
+      "name": "Elle Fanning",
+      "department": "women",
+      "bio": "Elle Fanning started acting as a small child in films such as I Am Sam and Babel, then drew notice as a young lead in Somewhere and Super 8 and played Princess Aurora in Disney's Maleficent films. Her adult work runs from independent films like The Neon Demon, 20th Century Women and The Beguiled to the Hulu series The Great and The Girl from Plainville and larger releases including A Complete Unknown, Predator: Badlands and The Hunger Games: Sunrise on the Reaping. Playing an American movie star in Joachim Trier's Sentimental Value brought her first Academy Award nomination, and she has several Emmy and Golden Globe nominations, including Emmy nods for starring in and producing Apple TV's Margo's Got Money Troubles.",
+      "bio_source": "https://en.wikipedia.org/wiki/Elle_Fanning",
+      "credits": [
+        {
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "year": "2026",
+          "type": "film",
+          "role": "Effie Trinket",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Margo's Got Money Troubles",
+          "year": "2026–",
+          "type": "series",
+          "role": "Margo Millet",
+          "network": "Apple TV"
+        },
+        {
+          "title": "Rosebush Pruning",
+          "year": "2026",
+          "type": "film",
+          "role": "Martha",
+          "network": "Mubi"
+        },
+        {
+          "title": "Predator: Badlands",
+          "year": "2025",
+          "type": "film",
+          "role": "Thia / Tessa",
+          "network": "20th Century Studios"
+        },
+        {
+          "title": "Sentimental Value",
+          "year": "2025",
+          "type": "film",
+          "role": "Rachel Kemp",
+          "network": "Neon"
+        },
+        {
+          "title": "A Complete Unknown",
+          "year": "2024",
+          "type": "film",
+          "role": "Sylvie Russo",
+          "network": "Searchlight Pictures"
+        },
+        {
+          "title": "The Girl from Plainville",
+          "year": "2022",
+          "type": "series",
+          "role": "Michelle Carter",
+          "network": "Hulu"
+        },
+        {
+          "title": "The Great",
+          "year": "2020–2023",
+          "type": "series",
+          "role": "Catherine the Great",
+          "network": "Hulu"
+        },
+        {
+          "title": "All the Bright Places",
+          "year": "2020",
+          "type": "film",
+          "role": "Violet Markey",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Roads Not Taken",
+          "year": "2020",
+          "type": "film",
+          "role": "Molly",
+          "network": "Bleecker Street"
+        },
+        {
+          "title": "Maleficent: Mistress of Evil",
+          "year": "2019",
+          "type": "film",
+          "role": "Princess Aurora",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "A Rainy Day in New York",
+          "year": "2019",
+          "type": "film",
+          "role": "Ashleigh Enright",
+          "network": "MPI Media Group / Signature Entertainment"
+        },
+        {
+          "title": "Teen Spirit",
+          "year": "2018",
+          "type": "film",
+          "role": "Violet Valenski",
+          "network": "LD Entertainment / Bleecker Street"
+        },
+        {
+          "title": "Galveston",
+          "year": "2018",
+          "type": "film",
+          "role": "Rocky",
+          "network": "RLJE Films"
+        },
+        {
+          "title": "I Think We're Alone Now",
+          "year": "2018",
+          "type": "film",
+          "role": "Grace",
+          "network": "Momentum Pictures"
+        },
+        {
+          "title": "Mary Shelley",
+          "year": "2017",
+          "type": "film",
+          "role": "Mary Shelley",
+          "network": "IFC Films / Curzon Artificial Eye"
+        },
+        {
+          "title": "The Beguiled",
+          "year": "2017",
+          "type": "film",
+          "role": "Alicia",
+          "network": "Focus Features"
+        },
+        {
+          "title": "How to Talk to Girls at Parties",
+          "year": "2017",
+          "type": "film",
+          "role": "Zan",
+          "network": "A24 / StudioCanal"
+        },
+        {
+          "title": "The Vanishing of Sidney Hall",
+          "year": "2017",
+          "type": "film",
+          "role": "Melody Jameson",
+          "network": "A24 / DirecTV Cinema"
+        },
+        {
+          "title": "Live by Night",
+          "year": "2016",
+          "type": "film",
+          "role": "Loretta Figgis",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "20th Century Women",
+          "year": "2016",
+          "type": "film",
+          "role": "Julie Hamlin",
+          "network": "A24"
+        },
+        {
+          "title": "The Neon Demon",
+          "year": "2016",
+          "type": "film",
+          "role": "Jesse",
+          "network": "Amazon Studios / Broad Green Pictures"
+        },
+        {
+          "title": "Trumbo",
+          "year": "2015",
+          "type": "film",
+          "role": "Nikola Trumbo",
+          "network": "Bleecker Street"
+        },
+        {
+          "title": "3 Generations",
+          "year": "2015",
+          "type": "film",
+          "role": "Ray",
+          "network": "RADiUS-TWC"
+        },
+        {
+          "title": "Maleficent",
+          "year": "2014",
+          "type": "film",
+          "role": "Princess Aurora",
+          "network": "Walt Disney Studios Motion Pictures"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/List_of_Elle_Fanning_performances",
+      "stylists": [
+        {
+          "name": "Samantha McMillen",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-givenchy-dress-oscars-red-carpet-2026"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Margo's Got Money Troubles",
+      "slug": "margos-got-money-troubles",
+      "type": "series",
+      "years": "2026–",
+      "network": "Apple TV",
+      "costume_designers": [
+        "Mirren Gordon-Crozier"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/margos-got-money-troubles-elle-fanning-costumes-photos",
+      "coverage": "medium",
+      "articles": [
+        "https://www.wmagazine.com/culture/margos-got-money-troubles-elle-fanning-costumes-photos",
+        "https://www.thewrap.com/industry-news/awards/margos-got-money-troubles-season-1-costumes/"
+      ]
+    },
+    {
+      "title": "Rosebush Pruning",
+      "slug": "rosebush-pruning",
+      "type": "film",
+      "years": "2026",
+      "network": "Mubi",
+      "costume_designers": [
+        "Bina Daigeler"
+      ],
+      "costume_source": "https://abc17news.com/entertainment/cnn-style/2026/07/17/how-do-you-costume-an-uber-rich-dysfunctional-family-make-it-a-dress-up-party/",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Sentimental Value",
+      "slug": "sentimental-value",
+      "type": "film",
+      "years": "2025",
+      "network": "Neon",
+      "costume_designers": [
+        "Ellen Ystehede"
+      ],
+      "costume_source": "https://www.polyesterzine.com/features/ellen-ystehede-on-sentimental-value-channelling-scandi-style-and-collaborating-with-joachim-trier",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "The Girl from Plainville",
+      "slug": "the-girl-from-plainville",
+      "type": "series",
+      "years": "2022",
+      "network": "Hulu",
+      "costume_designers": [
+        "Mirren Gordon-Crozier"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/girl-from-plainville-elle-fanning-michelle-carter-costumes",
+      "coverage": "low",
+      "articles": [
+        "https://www.wmagazine.com/culture/girl-from-plainville-elle-fanning-michelle-carter-costumes"
+      ]
+    },
+    {
+      "title": "All the Bright Places",
+      "slug": "all-the-bright-places",
+      "type": "film",
+      "years": "2020",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Roads Not Taken",
+      "slug": "the-roads-not-taken",
+      "type": "film",
+      "years": "2020",
+      "network": "Bleecker Street",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "A Rainy Day in New York",
+      "slug": "a-rainy-day-in-new-york",
+      "type": "film",
+      "years": "2019",
+      "network": "MPI Media Group / Signature Entertainment",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Teen Spirit",
+      "slug": "teen-spirit",
+      "type": "film",
+      "years": "2018",
+      "network": "LD Entertainment / Bleecker Street",
+      "costume_designers": [
+        "Mirren Gordon-Crozier"
+      ],
+      "costume_source": "https://fashionista.com/2019/04/teen-spirit-movie-elle-fanning-costumes-outfits-makeup",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "I Think We're Alone Now",
+      "slug": "i-think-were-alone-now",
+      "type": "film",
+      "years": "2018",
+      "network": "Momentum Pictures",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Vanishing of Sidney Hall",
+      "slug": "the-vanishing-of-sidney-hall",
+      "type": "film",
+      "years": "2017",
+      "network": "A24 / DirecTV Cinema",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Neon Demon",
+      "slug": "the-neon-demon",
+      "type": "film",
+      "years": "2016",
+      "network": "Amazon Studios / Broad Green Pictures",
+      "costume_designers": [
+        "Erin Benach"
+      ],
+      "costume_source": "https://www.luxuo.com/fashion/giorgio-armani-designs-for-neon-demon.html",
+      "coverage": "low",
+      "articles": [
+        "https://www.luxuo.com/fashion/giorgio-armani-designs-for-neon-demon.html"
+      ]
+    },
+    {
+      "title": "3 Generations",
+      "slug": "3-generations",
+      "type": "film",
+      "years": "2015",
+      "network": "RADiUS-TWC",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-16",
+      "event": "The Hunger Games: Sunrise on the Reaping New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.thezoereport.com/culture/elle-fannings-hunger-games-press-looks",
+        "https://www.tatlerasia.com/style/fashion/elle-fanning-hunger-games-looks",
+        "https://www.wmagazine.com/fashion/elle-fanning-hunger-games-press-tour-fashion"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11",
+      "event": "Today show (The Hunger Games: Sunrise on the Reaping press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/elle-fanning-hunger-games-looks",
+        "https://www.wmagazine.com/fashion/elle-fanning-hunger-games-press-tour-fashion"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-28",
+      "event": "The Hunger Games: Sunrise on the Reaping London photocall",
+      "place": "London (London Eye)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/elle-fanning-hunger-games-looks",
+        "https://www.thezoereport.com/culture/elle-fannings-hunger-games-press-looks",
+        "https://www.wmagazine.com/fashion/elle-fanning-hunger-games-press-tour-fashion"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-28",
+      "event": "The Hunger Games: Sunrise on the Reaping UK fan screening and premiere",
+      "place": "London (Westfield London)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/elle-fanning-hunger-games-looks",
+        "https://www.thezoereport.com/culture/elle-fannings-hunger-games-press-looks",
+        "https://www.wmagazine.com/fashion/elle-fanning-hunger-games-press-tour-fashion"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-28",
+      "event": "The Hunger Games: Sunrise on the Reaping London premiere after-party",
+      "place": "London",
+      "kind": "event",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/elle-fanning-hunger-games-looks",
+        "https://www.wmagazine.com/fashion/elle-fanning-hunger-games-press-tour-fashion"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-14",
+      "event": "78th Primetime Emmy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-ralph-lauren-dress-emmys-2026-red-carpet-photos/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-09",
+      "event": "Coach Spring 2027 show, New York Fashion Week",
+      "place": "New York",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/elle-fanning-cheetah-print-coat-lingerie"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06",
+      "event": "SAG-AFTRA Foundation panel for Margo's Got Money Troubles",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/elle-fanning-pinstripe-suit-saint-laurent"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-08",
+      "event": "Margo's Got Money Troubles New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.aol.com/articles/elle-fanning-officially-board-leather-142704956.html",
+        "https://www.wmagazine.com/fashion/elle-fanning-pinstripe-suit-saint-laurent",
+        "https://www.nylon.com/fashion/fashion-news-apr-9"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-08",
+      "event": "Margo's Got Money Troubles press at ABC Studios",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/culture/elle-fanning-prep-polo-princess-skirt",
+        "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-margos-got-money-troubles-press-tour-polo-shirt-tutu-trends",
+        "https://www.nylon.com/fashion/fashion-news-apr-9"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-06",
+      "event": "Margo's Got Money Troubles cast appearance at SiriusXM",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.harpersbazaar.com/celebrity/latest/a70952098/elle-fanning-pink-slouchy-silk-set-alberta-ferretti-fall-2026/",
+        "https://www.wmagazine.com/fashion/elle-fanning-margots-got-money-troubles-pink-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04",
+      "event": "Leaving a screening during the Margo's Got Money Troubles press tour",
+      "place": "",
+      "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/elle-fanning-polka-dot-skirt-trend"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-15",
+      "event": "98th Academy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-givenchy-dress-oscars-red-carpet-2026"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-03",
+      "event": "Apple TV press day (Margo's Got Money Troubles)",
+      "place": "Los Angeles",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/elle-fanning-white-corset-cardigan-pants-los-angeles"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-27",
+      "event": "Predator: Badlands UK premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-coach-custom-red-carpet-leather-jacket",
+        "https://www.wmagazine.com/fashion/elle-fanning-white-bra-skirt-leather-jacket-vintage-pins-predator-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10",
+      "event": "Comic Con London (Predator: Badlands press)",
+      "place": "London",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/elle-fanning-white-bra-skirt-leather-jacket-vintage-pins-predator-premiere"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-11",
+      "event": "Sentimental Value screening, BFI London Film Festival",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/elle-fanning-sequin-maxi-dress-over-pants-sentimental-value-premiere-london",
+        "https://www.wmagazine.com/fashion/elle-fanning-white-bra-skirt-leather-jacket-vintage-pins-predator-premiere"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-15",
+      "event": "Coach Spring 2026 show, New York Fashion Week",
+      "place": "New York",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-double-denim-coach-fashion-show",
+        "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-coach-2025-bags-interview"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09",
+      "event": "Sentimental Value premiere, Toronto International Film Festival",
+      "place": "Toronto",
+      "kind": "premiere",
+      "articles": [
+        "https://coveteur.com/toronto-international-film-festival-red-carpet",
+        "https://graziamagazine.com/articles/tiff-2025-red-carpet/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05",
+      "event": "Cannes Film Festival red carpet (Givenchy skirt suit)",
+      "place": "Cannes",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.marieclaire.com/fashion/elle-fanning-givenchy-skirt-suit-back-detail-cannes"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-22",
+      "event": "Sentimental Value photocall, Cannes Film Festival",
+      "place": "Cannes",
+      "kind": "photo call",
+      "articles": [
+        "https://www.voguescandinavia.com/articles/elle-fanning-joachim-trier-sentimental-value-cannes-2025",
+        "https://www.aol.com/elle-fanning-nods-charli-xcx-175400322.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05",
+      "event": "Cannes Film Festival day look in custom Coach",
+      "place": "Cannes",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-coach-custom-red-carpet-leather-jacket",
+        "https://www.aol.com/elle-fanning-nods-charli-xcx-175400322.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-21",
+      "event": "Sentimental Value premiere, Cannes Film Festival",
+      "place": "Cannes",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/833938/elle-fanning-armani-sequin-gown-cannes"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-01-07",
+      "event": "National Board of Review Awards Gala",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/elle-fanning-purple-nude-bow-dress-national-board-of-review-gala",
+        "https://www.wmagazine.com/fashion/elle-fanning-black-suit-yellow-shirt-directors-guild-awards-2025"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-12-16",
+      "event": "A Complete Unknown UK photocall",
+      "place": "London (Curzon Mayfair)",
+      "kind": "photo call",
+      "articles": [
+        "https://www.goodmorningamerica.com/style/story/elle-fanning-stuns-tailored-suit-complete-unknown-photo-116863209",
+        "https://www.marieclaire.com/fashion/elle-fanning-a-complete-unknown-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-11-26",
+      "event": "A Complete Unknown press day",
+      "place": "London",
+      "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/elle-fanning-press-tour-looks-a-complete-unknown"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-11-25",
+      "event": "A Complete Unknown London photocall",
+      "place": "London",
+      "kind": "photo call",
+      "articles": [
+        "https://www.thezoereport.com/culture/elle-fanning-press-tour-looks-a-complete-unknown"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-11-23",
+      "event": "A Complete Unknown private screening",
+      "place": "New York (Tribeca)",
+      "kind": "street style",
+      "articles": [
+        "https://www.thezoereport.com/culture/elle-fanning-leather-trench-coat-khaite",
+        "https://www.thezoereport.com/culture/elle-fanning-press-tour-looks-a-complete-unknown"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-11",
+      "event": "Governors Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/elle-fanning-purple-nude-bow-dress-national-board-of-review-gala",
+        "https://www.wmagazine.com/fashion/elle-fanning-black-suit-yellow-shirt-directors-guild-awards-2025",
+        "https://www.marieclaire.com/fashion/elle-fanning-a-complete-unknown-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-06",
+      "event": "Met Gala 2024",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.wmagazine.com/fashion/elle-fanning-sleeping-beauty-aurora-balmain-met-gala"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}
