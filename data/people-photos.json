@@ -461,6 +461,20 @@
       "date": "2025-07-25",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(cropped).jpg": {
+      "image": "people/teyana-taylor-cropped-6d3abd.jpg",
+      "w": 450,
+      "h": 600,
+      "title": "File:Teyana Taylor (cropped).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(cropped).jpg",
+      "artist": "VOA",
+      "license": "Public domain",
+      "license_url": null,
+      "description": "(Cropped from original). Actress Teyana Taylor promotes her film \"A Thousand and One\" alongside filmmaker A.V. Rockwell in an interview with Voice of America.",
+      "date": "2023-04-07",
+      "restrictions": null,
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -494,7 +508,8 @@
     "nicole-kidman": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg",
     "kelly-reilly": "https://commons.wikimedia.org/wiki/File:Kelly_Reilly_2013.jpg",
     "ella-rubin": "https://commons.wikimedia.org/wiki/File:Ella_Rubin_by_Gage_Skidmore.jpg",
-    "elle-fanning": "https://commons.wikimedia.org/wiki/File:Elle_Fanning_by_Gage_Skidmore_2.jpg"
+    "elle-fanning": "https://commons.wikimedia.org/wiki/File:Elle_Fanning_by_Gage_Skidmore_2.jpg",
+    "teyana-taylor": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(cropped).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -1088,6 +1103,33 @@
       "review": "reports/instagram/DdG9Ql5TqGU.jpg",
       "account_kind": "brand",
       "tie": "caption"
+    },
+    "https://www.instagram.com/p/DbEebqRgfD2/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "teyanataylor",
+      "caption": "72 HOURSSSSSSSSSSSS 😆🌴 07.24.26 @netflix 💕 📸: @kvnhrtlss @therealnicoleeeeee @mickmicknyc @girlfromjerseycity",
+      "review": "reports/instagram/DbEebqRgfD2.jpg",
+      "account_kind": "person",
+      "tie": "caption"
+    },
+    "https://www.instagram.com/p/DURpWlhjIs9/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "teyanataylor",
+      "caption": "Grammy’s 2026 🤎✨ Me & @nikkiglaser the duo nobody asked for but everybody absolutely needed 😩😂😍 Solána’s reaction &gt;&gt;&gt; I’m STILL not over it 😍 @tiffanyandco really said protect the ROSE and dipped her in gold 😍🌟 THE DRESS… THE CUSTOM @tomford DRESS 😩… @h.a the gem you are, my dear 😮‍💨 I hugged @ladygaga 🤯 Yes. THEE Lady Gaga. Life is made. 😌 The lil scoot-walk because this dres",
+      "review": "reports/instagram/DURpWlhjIs9.jpg",
+      "account_kind": "person",
+      "tie": "caption"
+    },
+    "https://www.instagram.com/p/DTfld5dDcve/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "teyanataylor",
+      "caption": "I ain’t lettin’ up. Who’s next? #THERIP • 1.16.26 💰💸💵❤️‍🔥 @netflix",
+      "review": "reports/instagram/DTfld5dDcve.jpg",
+      "account_kind": "person",
+      "tie": "note"
     }
   },
   "failed": {}

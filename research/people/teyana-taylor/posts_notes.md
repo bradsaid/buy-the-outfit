@@ -1,0 +1,6 @@
+# Teyana Taylor posts step notes (2026-12-13)
+
+- A|2026-02-01|Saint Laurent Grammys after-party, Bar Marmont: the Marie Claire source has no Instagram embed. Reality Tea's article embeds DUR50Ggjqvv, but the embed page fails (deleted, private or embedding off) and the account can't be seen. Other roundups (Zoe Report, W x2, Bustle, Who What Wear, Nylon, Elite Daily, Hola, Fashion Week Daily) use Getty, Backgrid or W's own gallery photos, with no post from her, Saint Laurent, Tiffany or W. Web searches found none. No Commons photo.
+- A|2024-05-02|The King's Trust Global Gala 2024: the Footwear News source (via Yahoo) has no embed. Lainey Gossip, Black America Web, Style Rave, Tom & Lorenzo and Hello cover it with agency photos; Lainey's embeds are from the 2025 gala. Searches found no post from her, Marc Jacobs or King's Trust. No Commons photo.
+- Commons: Category:Teyana Taylor and its subcategories (Essence Festival 2026, 2026 Met Gala) and a file search have nothing from any of these five events; no year categories exist for 2024-2026.
+- Rejected: fashionbombdaily (DUPONERiWPm), justjared (DUPOQj8EZW-) and fashionbombmusic (DbDRcUUFZOn) all credit Getty; lamodemag (DUPQyJjiAvv) is a publication's own account outside the allowed list.
