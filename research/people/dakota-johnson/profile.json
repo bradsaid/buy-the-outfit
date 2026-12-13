@@ -1,0 +1,385 @@
+{
+  "celebs": [{
+    "slug": "dakota-johnson",
+    "name": "Dakota Johnson",
+    "department": "women",
+    "bio": "Dakota Johnson broke through as Anastasia Steele in Universal's Fifty Shades trilogy (2015–2018), after supporting turns in The Social Network and the Fox sitcom Ben and Kate. She went on to work with auteur directors in A Bigger Splash, Suspiria and Bad Times at the El Royale, won praise for The Peanut Butter Falcon and Cha Cha Real Smooth, and led Celine Song's Materialists (2025) and the Colleen Hoover thriller Verity (2026), which she also executive produced. She was nominated for the BAFTA Rising Star Award and shared the Independent Spirit Robert Altman Award with the Suspiria ensemble.",
+    "bio_source": "https://en.wikipedia.org/wiki/Dakota_Johnson",
+    "credits": [
+      {"title": "Verity", "year": "2026", "type": "film", "role": "Lowen Ashleigh", "network": "Amazon MGM Studios"},
+      {"title": "Materialists", "year": "2025", "type": "film", "role": "Lucy Mason", "network": "A24"},
+      {"title": "Splitsville", "year": "2025", "type": "film", "role": "Julie", "network": "Neon"},
+      {"title": "Madame Web", "year": "2024", "type": "film", "role": "Cassandra \"Cassie\" Webb / Madame Web", "network": "Sony Pictures Releasing"},
+      {"title": "Daddio", "year": "2023", "type": "film", "role": "Girlie", "network": "Sony Pictures Classics"},
+      {"title": "Persuasion", "year": "2022", "type": "film", "role": "Anne Elliot", "network": "Netflix"},
+      {"title": "Am I OK?", "year": "2022", "type": "film", "role": "Lucy", "network": "Max"},
+      {"title": "Cha Cha Real Smooth", "year": "2022", "type": "film", "role": "Domino", "network": "Apple TV+"},
+      {"title": "The Lost Daughter", "year": "2021", "type": "film", "role": "Nina", "network": "Netflix"},
+      {"title": "The High Note", "year": "2020", "type": "film", "role": "Maggie Sherwoode", "network": "Focus Features"},
+      {"title": "Our Friend", "year": "2019", "type": "film", "role": "Nicole Teague", "network": "Gravitas Ventures"},
+      {"title": "The Peanut Butter Falcon", "year": "2019", "type": "film", "role": "Eleanor", "network": "Roadside Attractions"},
+      {"title": "Wounds", "year": "2019", "type": "film", "role": "Carrie", "network": "Hulu"},
+      {"title": "Suspiria", "year": "2018", "type": "film", "role": "Susanna \"Susie\" Bannion", "network": "Amazon Studios"},
+      {"title": "Bad Times at the El Royale", "year": "2018", "type": "film", "role": "Emily Summerspring", "network": "20th Century Fox"},
+      {"title": "Fifty Shades Freed", "year": "2018", "type": "film", "role": "Anastasia \"Ana\" Steele", "network": "Universal Pictures"},
+      {"title": "Fifty Shades Darker", "year": "2017", "type": "film", "role": "Anastasia \"Ana\" Steele", "network": "Universal Pictures"},
+      {"title": "How to Be Single", "year": "2016", "type": "film", "role": "Alice Kepley", "network": "Warner Bros. Pictures"},
+      {"title": "A Bigger Splash", "year": "2015", "type": "film", "role": "Penelope Lannier", "network": "Fox Searchlight Pictures"},
+      {"title": "Black Mass", "year": "2015", "type": "film", "role": "Lindsay Cyr", "network": "Warner Bros. Pictures"},
+      {"title": "Fifty Shades of Grey", "year": "2015", "type": "film", "role": "Anastasia \"Ana\" Steele", "network": "Universal Pictures"},
+      {"title": "Need for Speed", "year": "2014", "type": "film", "role": "Anita Coleman", "network": "Walt Disney Studios Motion Pictures"},
+      {"title": "Ben and Kate", "year": "2012–2013", "type": "series", "role": "Kate Fox", "network": "Fox"},
+      {"title": "The Five-Year Engagement", "year": "2012", "type": "film", "role": "Audrey", "network": "Universal Pictures"},
+      {"title": "The Social Network", "year": "2010", "type": "film", "role": "Amelia \"Amy\" Ritter", "network": "Sony Pictures Releasing"}
+    ],
+    "credits_source": "https://en.wikipedia.org/wiki/Dakota_Johnson_filmography",
+    "stylists": [
+      {"name": "Kate Young", "source": "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-verity-premiere-london-naked-dress-lingerie/"}
+    ]
+  }],
+  "on_screen_map": [
+    {
+      "title": "Verity", "slug": "verity", "type": "film", "years": "2026", "network": "Amazon MGM Studios",
+      "costume_designers": ["Jacqueline Demeterio"],
+      "costume_source": "https://www.marieclaire.com/fashion/verity-dakota-johnson-anne-hathaway-outfits-costume-designer-interview/",
+      "coverage": "medium",
+      "articles": [
+        "https://www.marieclaire.com/fashion/verity-dakota-johnson-anne-hathaway-outfits-costume-designer-interview/",
+        "https://thenodmag.com/content/verity-costume-design-anne-hathaway-dakota-johnson-oufits-versace-red-dress",
+        "https://www.whowhatwear.com/fashion/celebrity-style/verity-movie-anne-hathaway-dakota-johnson-outfits"
+      ]
+    },
+    {
+      "title": "Materialists", "slug": "materialists", "type": "film", "years": "2025", "network": "A24",
+      "costume_designers": ["Katina Danabassis"],
+      "costume_source": "https://www.marieclaire.com/fashion/dakota-johnson-materialists-outfits-interview/",
+      "coverage": "high",
+      "articles": [
+        "https://www.thezoereport.com/culture/materialists-film-costume-designer",
+        "https://www.marieclaire.com/fashion/dakota-johnson-materialists-outfits-interview/",
+        "https://www.refinery29.com/en-us/materialists-dakota-johnson-outfits-costumes",
+        "https://www.whowhatwear.com/fashion/celebrity/dakota-johnson-materialists-outfits",
+        "https://fizzymag.com/articles/materialists-movie-costume-design-dakota-johnson",
+        "https://www.harpersbazaar.in/fashion/story/the-story-of-materialists-told-through-dakota-johnsons-outfits-1230832-2025-06-18",
+        "https://www.wmagazine.com/fashion/dakota-johnson-materialists-costumes-wardrobe-explained",
+        "https://graziadaily.co.uk/fashion/shopping/dakota-johnson-the-materialist-outfits"
+      ]
+    },
+    {
+      "title": "Splitsville", "slug": "splitsville", "type": "film", "years": "2025", "network": "Neon",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Daddio", "slug": "daddio", "type": "film", "years": "2023", "network": "Sony Pictures Classics",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Am I OK?", "slug": "am-i-ok", "type": "film", "years": "2022", "network": "Max",
+      "costume_designers": ["April Napier"],
+      "costume_source": "https://www.rottentomatoes.com/m/am_i_ok/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Cha Cha Real Smooth", "slug": "cha-cha-real-smooth", "type": "film", "years": "2022", "network": "Apple TV+",
+      "costume_designers": ["Michelle Thompson"],
+      "costume_source": "https://www.rottentomatoes.com/m/cha_cha_real_smooth/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "The Lost Daughter", "slug": "the-lost-daughter", "type": "film", "years": "2021", "network": "Netflix",
+      "costume_designers": ["Edward K. Gibbon"],
+      "costume_source": "https://www.netflix.com/tudum/articles/where-to-find-the-caftans-and-bathing-suits-in-the-lost-daughter",
+      "coverage": "medium",
+      "articles": [
+        "https://www.netflix.com/tudum/articles/where-to-find-the-caftans-and-bathing-suits-in-the-lost-daughter",
+        "https://www.awardsdaily.com/2022/01/17/edward-k-gibbon-interview",
+        "https://theartofcostume.com/2022/01/03/costuming-olivia-colman-and-dakota-johnson-for-netflixs-the-lost-daughter-an-interview-with-costume-designer-edward-k-gibbon"
+      ]
+    },
+    {
+      "title": "The High Note", "slug": "the-high-note", "type": "film", "years": "2020", "network": "Focus Features",
+      "costume_designers": ["Jenny Eagan"],
+      "costume_source": "https://www.thestar.com.my/lifestyle/style/2020/05/29/how-costume-designer-jenny-eagan-fashioned-a-music-biz-look-for-039the-high-note039",
+      "coverage": "low",
+      "articles": [
+        "https://www.thestar.com.my/lifestyle/style/2020/05/29/how-costume-designer-jenny-eagan-fashioned-a-music-biz-look-for-039the-high-note039"
+      ]
+    },
+    {
+      "title": "Our Friend", "slug": "our-friend", "type": "film", "years": "2019", "network": "Gravitas Ventures",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "The Peanut Butter Falcon", "slug": "the-peanut-butter-falcon", "type": "film", "years": "2019", "network": "Roadside Attractions",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Fifty Shades Freed", "slug": "fifty-shades-freed", "type": "film", "years": "2018", "network": "Universal Pictures",
+      "costume_designers": ["Shay Cunliffe"],
+      "costume_source": "https://cinemablend.com/news/2421102/how-fifty-shades-freed-figured-out-which-underwear-worked-best-for-ana-steele",
+      "coverage": "low",
+      "articles": [
+        "https://cinemablend.com/news/2421102/how-fifty-shades-freed-figured-out-which-underwear-worked-best-for-ana-steele",
+        "https://cinemablend.com/news/2416202/the-story-behind-how-fifty-shades-freeds-wedding-dress-came-together",
+        "https://www.cinemablend.com/news/2415972/why-fifty-shades-freeds-dakota-johnson-wears-a-corset-in-that-important-red-room-scene",
+        "https://marieclaire.co.uk/news/fashion-news/designer-behind-anastasias-wedding-dress-fifty-shades-freed-571491",
+        "https://www.theknot.com/content/fifty-shades-wedding"
+      ]
+    },
+    {
+      "title": "Fifty Shades Darker", "slug": "fifty-shades-darker", "type": "film", "years": "2017", "network": "Universal Pictures",
+      "costume_designers": ["Shay Cunliffe"],
+      "costume_source": "https://www.gmanetwork.com/news/lifestyle/content/598756/ana-steele-s-stunning-monique-lhuillier-sheath-gown-in-fifty-shades-darker/story/?amp",
+      "coverage": "low",
+      "articles": [
+        "https://www.brit.co/fifty-shades-darker-anastasia-steele-wardrobe-gray-dress",
+        "https://www.gmanetwork.com/news/lifestyle/content/598756/ana-steele-s-stunning-monique-lhuillier-sheath-gown-in-fifty-shades-darker/story/?amp"
+      ]
+    },
+    {
+      "title": "How to Be Single", "slug": "how-to-be-single", "type": "film", "years": "2016", "network": "Warner Bros. Pictures",
+      "costume_designers": ["Leah Katznelson"],
+      "costume_source": "https://www.rottentomatoes.com/m/how_to_be_single_2016/cast-and-crew",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "A Bigger Splash", "slug": "a-bigger-splash", "type": "film", "years": "2015", "network": "Fox Searchlight Pictures",
+      "costume_designers": ["Giulia Piersanti"],
+      "costume_source": "https://graziamagazine.com/articles/tilda-swinton-costumes-dior-a-bigger-splash-luca-guadagnino-raf-simons/",
+      "coverage": "none", "articles": []
+    },
+    {
+      "title": "Fifty Shades of Grey", "slug": "fifty-shades-of-grey", "type": "film", "years": "2015", "network": "Universal Pictures",
+      "costume_designers": ["Mark Bridges"],
+      "costume_source": "https://time.com/3849154/fifty-shades-of-grey-costumes-dakota-johnson-style/",
+      "coverage": "low",
+      "articles": [
+        "https://time.com/3849154/fifty-shades-of-grey-costumes-dakota-johnson-style/"
+      ]
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-03", "event": "Saturday Night Live hosting (monologue and after-party)", "place": "New York (Studio 8H, 30 Rockefeller Plaza)", "kind": "talk show",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-birthday-flame-red-versace-pvc-dress-dries-van-noten-robe-snl/"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-29", "event": "Verity New York premiere", "place": "New York (AMC Lincoln Square 13)", "kind": "premiere",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/dakota-johnsons-style-verity",
+        "https://www.wmagazine.com/fashion/anne-hathaway-dakota-johnson-verity-new-york-premiere-red-carpet",
+        "https://www.hellomagazine.com/us/926218/dakota-johnson-sizzles-in-ab-baring-embellished-gown-with-bold-red-lip/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-27", "event": "2026 MTV Video Music Awards", "place": "Los Angeles (Peacock Theater)", "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/dakota-johnson-vmas-calvin-klein-collection",
+        "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-calvin-klein-dress-mtv-vmas-2026-red-carpet/",
+        "https://www.thezoereport.com/culture/2026-mtv-vmas-best-looks"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-24", "event": "Valentino Beauty Vendetta launch and Verity UK after-party", "place": "London", "kind": "event",
+      "articles": ["https://www.wmagazine.com/fashion/dakota-johnson-valentino-dress-verity"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-24", "event": "Verity UK gala screening", "place": "London (Curzon Mayfair)", "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-verity-premiere-london-naked-dress-lingerie/",
+        "https://www.whowhatwear.com/fashion/celebrity-style/dakota-johnson-verity-premiere-colleen-allen-sheer-dress",
+        "https://www.wmagazine.com/fashion/dakota-johnson-verity-premiere-lingerie-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-22", "event": "Vogue World: Milano 2026", "place": "Milan (Galleria Vittorio Emanuele II)", "kind": "event",
+      "articles": [
+        "https://www.nylon.com/fashion/dakota-johnson-valentino-spike-bag-milan-2026",
+        "https://coveteur.com/best-celebrity-style-milan-fashion-week-ss27"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09", "event": "Verity press junket", "place": "New York (Manhattan)", "kind": "press tour",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-toteme-everyday-dress-verity/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-23", "event": "2026 TIME100 Gala", "place": "New York (Jazz at Lincoln Center)", "kind": "red carpet",
+      "articles": ["https://www.wmagazine.com/fashion/dakota-johnson-celebrity-style-time-100-gala"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-28", "event": "Valentino Haute Couture Spring/Summer 2026 show", "place": "Paris", "kind": "fashion show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-valentino-haute-couture-show-outfit/",
+        "https://www.wmagazine.com/fashion/dakota-johnson-no-pants-rockstud-heels-tights-valentino-show",
+        "https://www.thezoereport.com/culture/dakota-johnson-valentino-rockstud-heels"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-13", "event": "Saturday Night Live cameo during Lily Allen's performance", "place": "New York (Studio 8H, 30 Rockefeller Plaza)", "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-surprise-saturday-night-live-cameo-lingerie-inspired-outfits/",
+        "https://www.thezoereport.com/culture/dakota-johnson-lingerie-bode-look-snl"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-05", "event": "Red Sea International Film Festival (day look and evening red carpet)", "place": "Jeddah", "kind": "red carpet",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-boho-naked-chloe-dress-pendant-necklace-trend/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-16", "event": "16th Governors Awards", "place": "Los Angeles (Ray Dolby Ballroom, Ovation Hollywood)", "kind": "award show",
+      "articles": ["https://www.bustle.com/style/dakota-johnson-governors-awards-valentino-gown"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-26", "event": "Vogue World: Hollywood 2025", "place": "Los Angeles (Paramount Studios)", "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-valentino-dress-vogue-world-2025-hollywood-photos/",
+        "https://www.bustle.com/style/dakota-johnson-governors-awards-valentino-gown"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-26", "event": "2025 Zurich Film Festival", "place": "Zurich", "kind": "red carpet",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/dakota-johnson-blue-drop-waist-gucci-gown-zurich",
+        "https://www.bustle.com/style/dakota-johnson-freed-the-nipple-zurich-film-festival"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09", "event": "Kering Foundation Caring for Women Dinner 2025", "place": "New York", "kind": "event",
+      "articles": [
+        "https://www.hola.com/us/celebrities/20250917856394/dakota-johnson-sheer-gala-look-nyc-see-through/",
+        "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-verity-premiere-london-naked-dress-lingerie/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-08-19", "event": "Splitsville Los Angeles premiere after-party", "place": "Los Angeles", "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-gucci-gowns-splitsville-premiere/",
+        "https://www.bustle.com/style/dakota-johnson-gucci-dresses-splitsville-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-08-19", "event": "Splitsville Los Angeles premiere", "place": "Los Angeles", "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-gucci-gowns-splitsville-premiere/",
+        "https://www.bustle.com/style/dakota-johnson-gucci-dresses-splitsville-press-tour",
+        "https://www.wmagazine.com/fashion/dakota-johnson-silver-dress-splitsville-premiere-los-angeles"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-07-06", "event": "Karlovy Vary International Film Festival, President's Award and Materialists screening", "place": "Karlovy Vary", "kind": "red carpet",
+      "articles": ["https://www.marieclaire.com/fashion/dakota-johnson-black-dress-mugler/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-07", "event": "Materialists New York premiere", "place": "New York (DGA Theater)", "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/dakota-johnson-gucci-dress-mini-horsebit-bag-messika-jewelry-materialists/",
+        "https://www.wmagazine.com/fashion/dakota-johnson-black-backless-dress-materialists-premiere-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-05", "event": "Materialists press tour outing", "place": "New York (Tribeca)", "kind": "press tour",
+      "articles": ["https://coveteur.com/dakota-johnson-materialists-press-tour"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-02", "event": "The Tonight Show Starring Jimmy Fallon", "place": "New York", "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/dakota-johnson-ferragamo-eva-pump/",
+        "https://www.bustle.com/style/dakota-johnson-plunging-miniskirt-suit-tonight-show-jimmy-fallon",
+        "https://coveteur.com/dakota-johnson-materialists-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-30", "event": "Materialists press tour outing", "place": "New York (Midtown)", "kind": "press tour",
+      "articles": [
+        "https://www.marieclaire.com/fashion/dakota-johnson-suede-khaite-jacket-trend-sheer-bodysuit-jewelry/",
+        "https://coveteur.com/dakota-johnson-materialists-press-tour"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-29", "event": "Roberto Coin ambassador celebration", "place": "New York", "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/dakota-johnson-ferragamo-eva-pump/",
+        "https://www.marieclaire.com/fashion/dakota-johnson-black-dress-mugler/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-19", "event": "Splitsville after-party, Cannes Film Festival", "place": "Cannes", "kind": "event",
+      "articles": ["https://www.wmagazine.com/fashion/dakota-johnson-floral-slip-dress-cannes-after-party"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-18", "event": "Kering Women in Motion Awards and Cannes Presidential Dinner", "place": "Cannes", "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/dakota-johnson-cannes-film-festival-2025-boucheron-earrings-gucci-dress/",
+        "https://www.wmagazine.com/fashion/dakota-johnson-sheer-sequin-dress-cannes-kering-awards-2025"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-09-20", "event": "Gucci Spring/Summer 2025 show, Milan Fashion Week", "place": "Milan (Triennale di Milano)", "kind": "fashion show",
+      "articles": [
+        "https://wmagazine.com/fashion/dakota-johnson-sheer-dress-black-jacket-gucci-show-milan",
+        "https://www.bustle.com/style/dakota-johnson-sheer-dress-milan-fashion-week-spring-summer-2025"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-10", "event": "Daddio New York premiere, Tribeca Festival", "place": "New York", "kind": "premiere",
+      "articles": [
+        "https://nylon.com/fashion/dakota-johnson-sheer-gucci-dress-daddio",
+        "https://www.wmagazine.com/fashion/dakota-johnson-sheer-blue-slip-dress-tribeca-film-festival",
+        "https://thezoereport.com/culture/dakota-johnson-sheer-blue-slip-dress-gucci"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-12", "event": "Madame Web Los Angeles premiere", "place": "Los Angeles (Regency Village Theatre)", "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/dakota-johnson-naked-dress-madame-web-premiere/",
+        "https://www.thezoereport.com/culture/madame-web-premiere-outfits",
+        "https://www.goodmorningamerica.com/style/story/see-what-dakota-johnson-sydney-sweeney-and-more-wore-for-the-madame-web-premiere-107186690"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-05", "event": "Madame Web press day (three looks)", "place": "New York", "kind": "press tour",
+      "articles": [
+        "https://www.marieclaire.com/Dakota-Johnson-Madame-Web-outfits-suit-heels-dress-boots-red-trend/",
+        "https://www.wmagazine.com/fashion/dakota-johnson-red-carolina-hererra-pants-top-madame-web"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-01-27", "event": "Saturday Night Live hosting (monologue and after-party)", "place": "New York (Studio 8H, 30 Rockefeller Plaza)", "kind": "talk show",
+      "articles": ["https://www.wmagazine.com/fashion/dakota-johnson-snl-after-party-monologue-outfits-mob-wife-aesthetic"],
+      "buyable": "likely"
+    }
+  ]
+}
