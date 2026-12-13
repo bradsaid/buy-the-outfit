@@ -1,0 +1,79 @@
+{
+  "celeb": "jean-smart",
+  "appearances": [
+    {
+      "date": "2024-09-15",
+      "event": "76th Primetime Emmy Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "summary": "Navy Laura Basci couture gown with a sheer cape overlay, Rahaminov Diamonds jewelry, silver pointed-toe shoes and a Tyler Ellis Suzannah clutch in Sapphire Satin",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Tyler Ellis",
+          "name": "Suzannah Clutch",
+          "color": "Sapphire Satin",
+          "price": "$2,100 (Dec 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://tylerellis.com/pages/red-carpet-collection",
+          "source_note": "Tyler Ellis's own Celebrity Sightings page, Suzannah Clutch section, 'As Seen On' card for Jean Smart in Sapphire Satin (photo © Gilbert Flores via Getty Images, taken at the 76th Emmys); People, Sep 2024, also notes her navy clutch; review (Dec 13): the sightings blurb says \"push-lock closure\" while the current Sapphire Satin page describes a magnetic closure and Torpedo trim, so the bag she carried may be an earlier version; candidate only",
+          "source_quote": "My journey from LA to Florence is woven into every Tyler Ellis bag. … The Suzannah Clutch is a statement of craftsmanship and modern luxury. … Jean Smart Sapphire Satin",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "candidate_url": "https://tylerellis.com/products/suzannah-clutch-8"
+        },
+        {
+          "category": "dress",
+          "brand": "Laura Basci",
+          "name": "Couture gown",
+          "color": "Navy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.aol.com/articles/jean-smart-brings-timeless-elegance-012213556.html",
+          "source_note": "People (Sabienna Bowman, Catherine Santino), identified, Sep 2024, via AOL",
+          "source_quote": "On the 76th annual Primetime Emmy Awards red carpet, the Hacks star, 72, looked elegant in a custom couture gown by Laura Basci.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "People"
+        },
+        {
+          "category": "jewelry",
+          "brand": "Rahaminov Diamonds",
+          "name": "Jewelry",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/jean-smart-brings-timeless-elegance-012213556.html",
+          "source_note": "People (Sabienna Bowman, Catherine Santino), identified, Sep 2024, via AOL",
+          "source_quote": "The actress accessorized her look with jewelry by Rahaminov Diamonds, silver pointed-toe shoes and a navy clutch purse.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "People"
+        },
+        {
+          "category": "shoes",
+          "brand": null,
+          "name": "Pointed-toe shoes",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/jean-smart-brings-timeless-elegance-012213556.html",
+          "source_note": "People (Sabienna Bowman, Catherine Santino), identified, Sep 2024, via AOL",
+          "source_quote": "The actress accessorized her look with jewelry by Rahaminov Diamonds, silver pointed-toe shoes and a navy clutch purse.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "People"
+        }
+      ]
+    }
+  ]
+}
