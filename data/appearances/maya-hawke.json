@@ -1,0 +1,75 @@
+{
+  "celeb": "maya-hawke",
+  "appearances": [
+    {
+      "date": "2026-09-22",
+      "event": "Prada Spring/Summer 2027 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "summary": "Navy crewneck sweater and sky-blue Bermuda shorts with violet Prada suede slingback pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Suede slingback pumps",
+          "color": "Violet",
+          "price": null,
+          "product_url": "https://www.prada.com/us/en/p/suede-slingback-pumps/1I675O_008_F0030_F_075",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/best-celebrity-shoes-front-row-182204894.html",
+          "source_note": "Footwear News (Karla Rodriguez), identified, Sep 2026, via Yahoo; The Zoe Report (Sep 2026) also names Prada's violet slingback pumps and its text links this Prada US page (1I675O_008_F0030_F_075)",
+          "source_quote": "She wore the Prada Suede slingback pumps in violet.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Footwear News",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-10",
+      "event": "Inside Out 2 world premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "summary": "Emerald crushed velvet Prada dress with floral embroidery and black satin Prada sandals with a floral toe band",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Satin sandals",
+          "color": "Black floral",
+          "price": "$1,220 (Jun 2024)",
+          "product_url": null,
+          "candidate_url": "https://www.saksfifthavenue.com/product/Prada-Satin-Sandals-0400021244490.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/maya-hawke-blooms-floral-prada-173248922.html",
+          "source_note": "Footwear News (Jaden Thompson), identified, Jun 2024, via Yahoo; FN's product card under its photo caption \"A closer look at Hawke's shoes\" links Saks's Prada Satin Sandals at $1,220",
+          "source_quote": "The black satin Prada sandals included a relatively low 1.3-inch heel in a unique triangular shape bearing the Prada insignia.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Footwear News"
+        },
+        {
+          "category": "dress",
+          "brand": "Prada",
+          "name": "Crushed velvet floral dress",
+          "color": "Emerald",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/maya-hawke-blooms-floral-prada-173248922.html",
+          "source_note": "Footwear News (Jaden Thompson), identified, Jun 2024, via Yahoo",
+          "source_quote": "Maya Hawke was a vision in Prada at the world premiere of Disney and Pixar’s \"Inside Out 2\" in Los Angeles on June 10. … The \"Stranger Things\" star wore a floral dress made of crushed velvet in a vibrant shade of emerald.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Footwear News"
+        }
+      ]
+    }
+  ]
+}

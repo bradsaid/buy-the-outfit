@@ -32,7 +32,7 @@
           "source_where": "brand",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-13",
           "checked_by": "script"
         },

@@ -1689,6 +1689,12 @@
       "label": "Miracle Eye Jane Overall",
       "file": "data/titles/do-revenge.json",
       "tried": "2026-12-13"
+    },
+    "https://www.prada.com/us/en/p/suede-slingback-pumps/1I675O_008_F0030_F_075": {
+      "reason": "fetch failed",
+      "label": "Prada Suede slingback pumps",
+      "file": "data/appearances/maya-hawke.json",
+      "tried": "2026-12-13"
     }
   }
 }
