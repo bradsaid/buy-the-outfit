@@ -1,0 +1,47 @@
+{
+  "celeb": "alexa-demie",
+  "appearances": [
+    {
+      "date": "2026-04-07",
+      "event": "Euphoria season 3 Los Angeles premiere",
+      "place": "TCL Chinese Theatre, Los Angeles",
+      "kind": "premiere",
+      "summary": "Archival silver, gold and black chevron-striped strapless Bob Mackie gown with Christian Louboutin Erozee shoes",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Erozee",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://us.christianlouboutin.com/us_en/erozee-black-lin-black-1260293b439.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hola.com/us-es/moda/20260408894445/zendaya-sydney-sweeney-jacob-elordi-looks-premiere-euphoria/",
+          "source_note": "Hola! (US Spanish edition), identified in a photo caption, Apr 2026; the caption names the model but no colour or material, and the Erozee is sold in black patent, laminated calf, metallic leather and satin, so the black patent page is a candidate only",
+          "source_quote": "Alexa Demie viste 'vintage' Bob Mackie y zapatos Erozee de Christian Louboutin.",
+          "source_where": "caption",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "dress",
+          "brand": "Bob Mackie",
+          "name": "Chevron-striped gown",
+          "color": "Silver, gold and black striped",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/894291/alexa-demie-bob-mackie-gown-euphoria-premiere/",
+          "source_note": "Hello! Fashion, identified, Apr 2026 (Tania Leslau); the caption calls it archival Bob Mackie, once worn by Bette Midler for Vanity Fair in 1991. The Zoe Report and Hola! also call it vintage Bob Mackie",
+          "source_quote": "For the hotly anticipated affair, the 35-year-old actress delved into the sequinned Bob Mackie vault, slipping into a silver, gold and black chevron-striped gown featuring a strapless silhouette (a Mackie signature) and a plunging bust.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
