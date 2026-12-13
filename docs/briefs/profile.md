@@ -35,7 +35,7 @@ Also write {{OUT}}/profile_notes.md: sources used, sites that blocked you, anyth
 Rules:
 - Only cite pages you actually opened or saw in search results. Never invent a title, year, role, date or URL.
 - Don't load amazon.com pages, and don't try to get around any site's bot protection, paywall, 403 or 429. If a site blocks you, move on and note it.
-- A Yahoo, AOL or MSN copy of another outlet's story is fine if it turns up directly in a search (record the original outlet in your notes). Don't go looking for a copy of a story whose own site refused you, and don't use one you come across afterwards.
+- A Yahoo, AOL or MSN copy of another outlet's story is fine if it turns up directly in a search (record the original outlet in your notes). A copy found directly in a search is fine even if the outlet's own site blocks us. What's not allowed is going looking for a copy of a specific story after that story's own page refused you, or using one you come across afterwards.
 - Known blocks (don't try them): wwd.com and Footwear News (402), instyle.com (402), parade.com (403), the Hollywood Reporter (bot paywall), Fashionista (403).
 - No personal-life content, and nothing from private moments.
 - Don't put any personal information about the operator in any request.
