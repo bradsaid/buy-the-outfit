@@ -26,7 +26,7 @@
           "product_url": "https://selimaoptique.com/products/aldo",
           "alt_urls": [],
           "photo": false,
-          "link_status": "unchecked_blocked",
+          "link_status": "live",
           "checked_on": "2026-12-12",
           "checked_by": "script",
           "status": "identified",

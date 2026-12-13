@@ -595,6 +595,27 @@
       "h": 600,
       "source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/hseas/hseas300991071b/hseas300991071b_1764774822280_2-0.jpg",
       "fetched": "2026-12-12"
+    },
+    "https://www.jcrew.com/p/womens/categories/clothing/sweaters/pullovers/1988-rollnecktrade-sweater-in-cotton/BW186?color_name=mountain-white": {
+      "image": "products/j-crew-1988-rollneck-sweater-in-cotton-df256a.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.jcrew.com/s7-img-facade/BW186_NA7095",
+      "fetched": "2026-12-12"
+    },
+    "https://www.balenciaga.com/en-us/le-city-bag-medium-black-8657602ACJX1629.html": {
+      "image": "products/balenciaga-le-city-bag-medium-2933b0.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://balenciaga.dam.kering.com/asset/7c40fee1-04cd-4a6e-afc5-17ee7f492e36/eCom/8657602ACJX1629_F.jpg?v=4",
+      "fetched": "2026-12-12"
+    },
+    "https://www.balenciaga.com/en-us/rodeo-handbag-medium-tan-cowboy-813850859.html": {
+      "image": "products/balenciaga-rodeo-handbag-medium-646e17.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://balenciaga.dam.kering.com/asset/22f04cb6-8285-43b2-a385-cdaa79fcc657/eCom/7897722ABP72753_F.jpg?v=5",
+      "fetched": "2026-12-12"
     }
   },
   "failed": {
@@ -1196,6 +1217,66 @@
       "reason": "fetch failed",
       "label": "Prada Bonnie Medium Leather Handbag",
       "file": "data/appearances/zoey-deutch.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.chanel.com/us/fashion/p/G47606B26420UE414/mules-patent-calfskin/": {
+      "reason": "page HTTP 403",
+      "label": "Chanel Patent Calfskin Mules",
+      "file": "data/appearances/ella-beatty.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.shopcarelli.com/products/dolly-maxi": {
+      "reason": "page HTTP 429",
+      "label": "Carelli Dolly Maxi Coat",
+      "file": "data/appearances/sarah-pidgeon.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.chanel.com/us/fashion/p/AS6234B24979UA692/maxi-flapbag-tweed-mixed-fibers-gold-tone-metal/": {
+      "reason": "page HTTP 403",
+      "label": "Chanel Maxi Flap Bag",
+      "file": "data/appearances/sarah-pidgeon.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.chanel.com/us/eyewear/p/A71780X02016S501155NOCCI/rectangle-sunglasses-black/": {
+      "reason": "page HTTP 403",
+      "label": "Chanel Rectangle Sunglasses",
+      "file": "data/appearances/sarah-pidgeon.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.chanel.com/us/fashion/p/AS6014B23051U5763/evening-bag-strass-imitation-pearls-gold-tone-metal/": {
+      "reason": "page HTTP 403",
+      "label": "Chanel Evening Bag",
+      "file": "data/appearances/sarah-pidgeon.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.chanel.com/us/fine-jewelry/p/J13039/bouton-de-camelia-ring/": {
+      "reason": "page HTTP 403",
+      "label": "Chanel Bouton de Camélia Ring",
+      "file": "data/appearances/sarah-pidgeon.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.loewe.com/usa/en/women/bags/amazona/small-amazona-180-bag-in-suede/A039AS0X02-0090.html": {
+      "reason": "photo HTTP 403",
+      "label": "Loewe Small Amazona 180 Bag",
+      "file": "data/appearances/sarah-pidgeon.json",
+      "tried": "2026-12-12"
+    },
+    "https://khaite.com/products/1961c-in-black-grey": {
+      "reason": "page HTTP 429",
+      "label": "Khaite x Oliver Peoples 1961C Sunglasses",
+      "file": "data/appearances/sarah-pidgeon.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.farfetch.com/shopping/women/aquazzura-70mm-francoise-pointed-toe-ankle-boots-item-31968215.aspx": {
+      "reason": "page HTTP 403",
+      "label": "Aquazzura Francoise Boots",
+      "file": "data/appearances/sarah-pidgeon.json",
+      "tried": "2026-12-12"
+    },
+    "https://www.chanel.com/us/watches/p/H9857/premiere-ribbon-red-watch/": {
+      "reason": "page HTTP 403",
+      "label": "Chanel Première Ribbon Red Watch",
+      "file": "data/appearances/sarah-pidgeon.json",
       "tried": "2026-12-12"
     }
   }
