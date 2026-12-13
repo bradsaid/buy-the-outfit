@@ -1695,6 +1695,18 @@
       "label": "Prada Suede slingback pumps",
       "file": "data/appearances/maya-hawke.json",
       "tried": "2026-12-13"
+    },
+    "https://www.chloe.com/en-us/p/ready-to-wear-denim/trousers/CH26ADP4690140C.html": {
+      "reason": "page title doesn't name the product: \"High-rise balloon jeans in denim Blue - Chloé\"",
+      "label": "Chloé Wide-Leg Jeans",
+      "file": "data/appearances/charlize-theron.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/shoes/brogues/leather-brogues/46376663163199086": {
+      "reason": "page HTTP 403",
+      "label": "Bottega Veneta Leather Brogues",
+      "file": "data/appearances/charlize-theron.json",
+      "tried": "2026-12-13"
     }
   }
 }
