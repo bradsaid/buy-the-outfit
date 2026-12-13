@@ -13,8 +13,8 @@ Sourcing rules every researcher followed: [briefs/_rules.md](briefs/_rules.md)
 |---|---|
 | People | 21: Sydney Sweeney, Zendaya, Anne Hathaway, Inde Navarrette, Millie Bobby Brown, Ella Bright, Sadie Sink, Emily Blunt, Tessa Thompson, Jessie Buckley, Ariana Grande, Margot Robbie, Meryl Streep, Florence Pugh, Kristen Bell, Lily Collins, Selena Gomez, Jennifer Aniston, Reese Witherspoon, Jenna Ortega, Ana de Armas |
 | Pages | 246 |
-| Pieces | 608, of which 238 link to a store |
-| Product photos | 108 of the 238 links |
+| Pieces | 608, of which 235 link to a store |
+| Product photos | 106 of the 235 links |
 | Outfit images | 52 Instagram embeds from credible accounts, 2 free-licensed Commons photos |
 | Portraits | 20 Commons photos with credit; Ella Bright has none |
 
