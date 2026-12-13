@@ -1,0 +1,66 @@
+{
+  "slug": "alexa-demie",
+  "name": "Alexa Demie",
+  "bio": "Alexa Demie is an American actress best known for playing Maddy Perez on HBO's Euphoria across all three seasons (2019–2026), a performance widely cited as one of the show's breakouts. Before Euphoria she had small film roles in Brigsby Bear and Jonah Hill's Mid90s, and she went on to play Alexis in A24's Waves (2019) and to appear in Gia Coppola's Mainstream (2020). She shared the 2022 MTV Movie & TV Award for Best Fight with Sydney Sweeney and won the 2026 Gold Derby TV Award for best drama supporting actress.",
+  "bio_source": "https://en.wikipedia.org/wiki/Alexa_Demie",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Euphoria",
+      "year": "2019–2026",
+      "type": "series",
+      "role": "Maddy Perez",
+      "network": "HBO"
+    },
+    {
+      "title": "Fantasmas",
+      "year": "2024",
+      "type": "series",
+      "role": "Becca",
+      "network": "HBO"
+    },
+    {
+      "title": "Mainstream",
+      "year": "2020",
+      "type": "film",
+      "role": "Isabelle Roberts",
+      "network": "IFC Films"
+    },
+    {
+      "title": "Waves",
+      "year": "2019",
+      "type": "film",
+      "role": "Alexis Lopez",
+      "network": "A24"
+    },
+    {
+      "title": "Mid90s",
+      "year": "2018",
+      "type": "film",
+      "role": "Estee",
+      "network": "A24"
+    },
+    {
+      "title": "Love",
+      "year": "2018",
+      "type": "series",
+      "role": "Marina",
+      "network": "Netflix"
+    },
+    {
+      "title": "Brigsby Bear",
+      "year": "2017",
+      "type": "film",
+      "role": "Merideth",
+      "network": "Sony Pictures Classics"
+    },
+    {
+      "title": "Ray Donovan",
+      "year": "2016",
+      "type": "series",
+      "role": "Shairee",
+      "network": "Showtime"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Alexa_Demie"
+}

@@ -1,0 +1,169 @@
+{
+  "celebs": [
+    {
+      "slug": "alexa-demie",
+      "name": "Alexa Demie",
+      "department": "women",
+      "bio": "Alexa Demie is an American actress best known for playing Maddy Perez on HBO's Euphoria across all three seasons (2019–2026), a performance widely cited as one of the show's breakouts. Before Euphoria she had small film roles in Brigsby Bear and Jonah Hill's Mid90s, and she went on to play Alexis in A24's Waves (2019) and to appear in Gia Coppola's Mainstream (2020). She shared the 2022 MTV Movie & TV Award for Best Fight with Sydney Sweeney and won the 2026 Gold Derby TV Award for best drama supporting actress.",
+      "bio_source": "https://en.wikipedia.org/wiki/Alexa_Demie",
+      "credits": [
+        {"title": "Euphoria", "year": "2019–2026", "type": "series", "role": "Maddy Perez", "network": "HBO"},
+        {"title": "Fantasmas", "year": "2024", "type": "series", "role": "Becca", "network": "HBO"},
+        {"title": "Mainstream", "year": "2020", "type": "film", "role": "Isabelle Roberts", "network": "IFC Films"},
+        {"title": "Waves", "year": "2019", "type": "film", "role": "Alexis Lopez", "network": "A24"},
+        {"title": "Mid90s", "year": "2018", "type": "film", "role": "Estee", "network": "A24"},
+        {"title": "Love", "year": "2018", "type": "series", "role": "Marina", "network": "Netflix"},
+        {"title": "Brigsby Bear", "year": "2017", "type": "film", "role": "Merideth", "network": "Sony Pictures Classics"},
+        {"title": "Ray Donovan", "year": "2016", "type": "series", "role": "Shairee", "network": "Showtime"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Alexa_Demie",
+      "stylists": []
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Euphoria",
+      "slug": "euphoria",
+      "type": "series",
+      "years": "2019–2026",
+      "network": "HBO",
+      "costume_designers": ["Heidi Bivens (seasons 1–2)", "Natasha Newman-Thomas (season 3)"],
+      "costume_source": "https://www.thefader.com/2026/04/17/rosalia-neck-brace-euphoria-season-3-costumes-designer",
+      "coverage": "high",
+      "articles": [
+        "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
+        "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+        "https://graziamagazine.com/us/articles/euphoria-maddy-perez-shop-best-looks/",
+        "https://graziamagazine.com/us/articles/euphoria-maddys-birthday-fashion-drama/",
+        "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-4-where-to-buy/",
+        "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-2-where-to-buy/",
+        "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-7-where-to-buy/",
+        "https://www.nylon.com/fashion/euphoria-season-2-outfits-episode-1"
+      ]
+    },
+    {
+      "title": "Fantasmas",
+      "slug": "fantasmas",
+      "type": "series",
+      "years": "2024",
+      "network": "HBO",
+      "costume_designers": ["Chloe Karmin"],
+      "costume_source": "https://www.wmagazine.com/culture/fantasmas-costume-designer-interview",
+      "coverage": "low",
+      "articles": [
+        "https://www.wmagazine.com/culture/fantasmas-costume-designer-interview"
+      ]
+    },
+    {
+      "title": "Mainstream",
+      "slug": "mainstream",
+      "type": "film",
+      "years": "2020",
+      "network": "IFC Films",
+      "costume_designers": ["Jacqui Getty"],
+      "costume_source": "https://www.labiennale.org/en/cinema/2020/orizzonti/mainstream",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Waves",
+      "slug": "waves",
+      "type": "film",
+      "years": "2019",
+      "network": "A24",
+      "costume_designers": ["Rachel Dainer-Best"],
+      "costume_source": "https://www.rottentomatoes.com/m/waves_2019/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Love",
+      "slug": "love",
+      "type": "series",
+      "years": "2018",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Brigsby Bear",
+      "slug": "brigsby-bear",
+      "type": "film",
+      "years": "2017",
+      "network": "Sony Pictures Classics",
+      "costume_designers": ["Sarah Mae Burton"],
+      "costume_source": "https://www.rottentomatoes.com/m/brigsby_bear/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Ray Donovan",
+      "slug": "ray-donovan",
+      "type": "series",
+      "years": "2016",
+      "network": "Showtime",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-17",
+      "event": "6th Annual Academy Museum Gala",
+      "place": "Academy Museum of Motion Pictures, Los Angeles",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.thezoereport.com/culture/2026-academy-museum-gala-best-celebrity-looks",
+        "https://www.wmagazine.com/fashion/academy-museum-gala-2026-red-carpet-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-05",
+      "event": "Chanel Spring/Summer 2027 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/alexa-demie-chanel-spring-2027-paris-fashion-week"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-07",
+      "event": "Chanel Haute Couture Fall/Winter 2026/2027 show, Paris Couture Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/alexa-demie-chanel-couture-low-cut-black-dress",
+        "https://www.cinemablend.com/television/alexa-demie-euphoria-follow-up-paris-fashion-week-appearance-black-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-07",
+      "event": "Euphoria season 3 premiere after-party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.russh.com/alexa-demie-style/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-07",
+      "event": "Euphoria season 3 Los Angeles premiere",
+      "place": "TCL Chinese Theatre, Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/894291/alexa-demie-bob-mackie-gown-euphoria-premiere/",
+        "https://www.thezoereport.com/culture/euphoria-season-3-premiere",
+        "https://www.russh.com/alexa-demie-style/"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}
