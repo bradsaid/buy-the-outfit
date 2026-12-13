@@ -65,7 +65,9 @@ function colorOf(url) {
 // Whether the page is a single product: schema.org Product, og:type product, or a product price tag.
 const isProductPage = (html) => /"@type"\s*:\s*"Product"|"@type"\s*:\s*\[[^\]]*"Product"|property=["']og:type["'][^>]*content=["']product|<meta[^>]+(product:price|itemprop=["']price)/i.test(html);
 function availability(html) {
-  const found = [...html.matchAll(/"availability"\s*:\s*"(?:https?:\/\/schema\.org\/)?(\w+)"/gi)].map((m) => m[1].toLowerCase());
+  // Only schema.org's words count; some stores also use "availability" for their own codes ("1", "5").
+  const found = [...html.matchAll(/"availability"\s*:\s*"(?:https?:\/\/schema\.org\/)?([A-Za-z]+)"/gi)].map((m) => m[1].toLowerCase())
+    .filter((a) => /^(instock|outofstock|soldout|discontinued|limitedavailability|preorder|presale|backorder|onlineonly|instoreonly)$/.test(a));
   if (!found.length) return null;
   if (found.some((a) => /instock|limitedavailability|preorder|backorder|onlineonly/.test(a))) return 'in_stock';
   return found.every((a) => /outofstock|soldout|discontinued/.test(a)) ? 'out_of_stock' : null;

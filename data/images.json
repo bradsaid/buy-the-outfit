@@ -616,6 +616,20 @@
       "h": 600,
       "source": "https://balenciaga.dam.kering.com/asset/22f04cb6-8285-43b2-a385-cdaa79fcc657/eCom/7897722ABP72753_F.jpg?v=5",
       "fetched": "2026-12-12"
+    },
+    "https://www.modaoperandi.com/women/p/proenza-schouler/odette-strapless-silk-blend-maxi-dress/617016": {
+      "image": "products/proenza-schouler-odette-strapless-maxi-dress-47f15a.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/976578/617016/medium_proenza-schouler-blue-odette-strapless-silk-blend-maxi-dress.jpg?_v=0",
+      "fetched": "2026-12-13"
+    },
+    "https://www.aquazzura.com/us_en/sellier-boot-105-black-selhigb0-cfi-000": {
+      "image": "products/aquazzura-sellier-boot-105-5f2513.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://admin.aquazzura.com/media/catalog/product/S/E/SELHIGB0-CFI-000_01.jpg",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1301,6 +1315,138 @@
       "reason": "page HTTP 403",
       "label": "Saint Laurent A-line skirt",
       "file": "data/appearances/michelle-pfeiffer.json",
+      "tried": "2026-12-13"
+    },
+    "https://khaite.com/products/ryden-pant-in-black-velvet": {
+      "reason": "page HTTP 429",
+      "label": "Khaite Ryden Pant",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.giuseppezanotti.com/en-us/products/intriigo-mule-90-i400007009": {
+      "reason": "page HTTP 429",
+      "label": "Giuseppe Zanotti Intriigo Mule 90",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.therow.com/products/fay-flat-black": {
+      "reason": "page HTTP 429",
+      "label": "The Row Fay Flat",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://colleenallen.com/products/draped-lace-dress-antique-ivory": {
+      "reason": "page HTTP 429",
+      "label": "Colleen Allen Draped Lace Dress",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://fleurdumal.com/products/luxe-triangle-bra-black": {
+      "reason": "page HTTP 429",
+      "label": "Fleur du Mal Luxe Triangle Bra",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://fleurdumal.com/products/luxe-cheeky-black": {
+      "reason": "page HTTP 429",
+      "label": "Fleur du Mal Luxe Cheeky",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://toteme.com/en-us/products/everyday-dress-black": {
+      "reason": "page HTTP 429",
+      "label": "Toteme Everyday Dress",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/midi-dresses/lotte-wool-and-silk-blend-midi-dress/46376663162958264": {
+      "reason": "page HTTP 403",
+      "label": "Khaite Lotte Dress",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/metier/bags/cross-body/stowaway-leather-trimmed-satin-shoulder-bag/1647597352792283": {
+      "reason": "page HTTP 403",
+      "label": "Métier Stowaway Crossbody",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.sophiebuhai.com/products/lou-lou-drop-earrings-in-onyx?variant=23612889862": {
+      "reason": "page HTTP 429",
+      "label": "Sophie Buhai Lou Lou Drop Earrings",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.sophiebuhai.com/products/onyx-division-ring": {
+      "reason": "page HTTP 429",
+      "label": "Sophie Buhai Onyx Division Ring",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://us.jessicamccormack.com/products/moonshine-diamond-necklace": {
+      "reason": "page HTTP 429",
+      "label": "Jessica McCormack Moonshine Diamond Necklace",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://fleurdumal.com/products/top-stitch-convertible-bra-black": {
+      "reason": "page HTTP 429",
+      "label": "Fleur du Mal Top Stitch Convertible Bra",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.oliverpeoples.com/en-us/products/0ov5573su-149287": {
+      "reason": "page HTTP 429",
+      "label": "Oliver Peoples x Khaite 1951C Sunglasses",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.ferragamo.com/shop/us/en/women/ready-to-wear-women/g-782706": {
+      "reason": "page HTTP 403",
+      "label": "Ferragamo Single Breasted Blazer",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.ferragamo.com/shop/us/en/women/ready-to-wear-women/s-782793": {
+      "reason": "page HTTP 403",
+      "label": "Ferragamo Bouclé Mini Skirt",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/eva-x5-762434": {
+      "reason": "page HTTP 403",
+      "label": "Ferragamo Eva Pumps",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.wearcommando.com/products/classic-control-bodysuit-1": {
+      "reason": "page HTTP 429",
+      "label": "Commando Classic Control Bodysuit",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://khaite.com/products/colt-wedge-mule-75-in-black": {
+      "reason": "page HTTP 429",
+      "label": "Khaite Colt Wedge",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.tiffany.com/jewelry/necklaces-pendants/elsa-peretti-bean-design-necklace-70881047/": {
+      "reason": "page HTTP 403",
+      "label": "Tiffany & Co. Pendant necklace",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/jimmy-choo/bags/tote-bags/bon-bon-velvet-bucket-bag/17428787258948701": {
+      "reason": "page HTTP 403",
+      "label": "Jimmy Choo Bon Bon Velvet Bucket Bag",
+      "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://verdura.com/products/night-band-ring": {
+      "reason": "page HTTP 429",
+      "label": "Verdura Night Band Ring",
+      "file": "data/appearances/dakota-johnson.json",
       "tried": "2026-12-13"
     }
   }

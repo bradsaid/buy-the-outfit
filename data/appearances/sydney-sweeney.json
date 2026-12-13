@@ -21,7 +21,7 @@
           "source_note": "IBTimes UK, identified with a link to this product (styled by Molly Dickson), Jan 2026; Bustle also credits Cong Tri, Jan 2026",
           "source_quote": "The organza striped sheer mesh mini dress is from Cong Tri's 2025 Resort Collection, celebrated for merging fluidity with structural precision.",
           "link_status": "live",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -74,9 +74,9 @@
           "source_note": "Harper's Bazaar (via AOL), identified, Dec 2025",
           "original_publisher": "Harper's Bazaar",
           "source_quote": "It was layered over a cream minidress and paired with white leather boots, while Sweeney carried a caramel-colored Arcadie bag from Miu Miu to match.",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "sourced_on": "2026-12-12"
         },
         {
@@ -131,7 +131,7 @@
           "source_note": "Hello! Fashion, identified by name, Nov 2025; Harper's Bazaar also names a Miu Miu corduroy backpack",
           "source_quote": "The mini was teamed with some matching knee-high boots with a point-toe finish, a pair of brown-lensed cat-eye shades with thin gold frames and Miu Miu's Ebony Corduroy Backpack.",
           "link_status": "sold_out",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -224,8 +224,8 @@
           "source": "https://lifestyle.si.com/fashion-beauty/sydney-sweeney-y2k-inspired-plaid-mini-closer-look-dramatic-haircut",
           "source_note": "SI Lifestyle, identified with a link to this product (styled by Molly Dickson), Oct 2025; InStyle also credits Mimchik, Oct 2025",
           "source_quote": "The Euphoria actress donned the Mimchik “ Gumdrop Dress ,” a plaid wool mini that gave off serious preppy energy with a twist.",
-          "link_status": "live",
-          "checked_on": "2026-12-12",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -256,9 +256,9 @@
           "source": "https://www.bustle.com/style/sydney-sweeney-strapless-minidress-2025-scad-festival",
           "source_note": "Bustle, identified with a link to this product, Oct 2025",
           "source_quote": "The Anyone But You star also carried a second belted item: her Miu Miu Aventure ($3,900). (She’s previously carried a darker version of the same bag, adorned with charms, more proof that she collects what she loves.)",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "sourced_on": "2026-12-12"
         },
         {
@@ -273,9 +273,9 @@
           "source": "https://lifestyle.si.com/fashion-beauty/sydney-sweeney-y2k-inspired-plaid-mini-closer-look-dramatic-haircut",
           "source_note": "SI Lifestyle, identified with a link to this product, Oct 2025",
           "source_quote": "She paired it with sheer black tights, knee-high brown suede boots, Miu Miu’s Logo sunglasses ($550) and the Mini Aventure Tote.",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "sourced_on": "2026-12-12"
         }
       ],
@@ -303,9 +303,9 @@
           "source": "https://www.bustle.com/style/sydney-sweeney-exposed-bra-trend-miu-miu-event",
           "source_note": "Bustle, identified, June 2025",
           "source_quote": "She completed her look by carrying Miu Miu's viral Arcadie bag in a black leather finish with gold hardware, which retails for $3,200.",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "sourced_on": "2026-12-12"
         },
         {
@@ -344,7 +344,7 @@
           "source_note": "Bustle, identified, June 2025",
           "source_quote": "She frosted herself with Anita Ko jewels, including Claw Earrings ($5,900) , a Diamond Twist ring ($10,625) , and an Oval Diamond Twist ring ($30,875).",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -361,7 +361,7 @@
           "source_note": "Bustle, identified, June 2025",
           "source_quote": "She frosted herself with Anita Ko jewels, including Claw Earrings ($5,900) , a Diamond Twist ring ($10,625) , and an Oval Diamond Twist ring ($30,875).",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -378,7 +378,7 @@
           "source_note": "Bustle, identified, June 2025",
           "source_quote": "She frosted herself with Anita Ko jewels, including Claw Earrings ($5,900) , a Diamond Twist ring ($10,625) , and an Oval Diamond Twist ring ($30,875).",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         }
@@ -434,9 +434,10 @@
           "source": "https://www.bustle.com/style/sydney-sweeney-miniskirt-nautical-miu-miu-arcadie-bag",
           "source_note": "Bustle, identified, June 2025",
           "source_quote": "She completed the ‘fit with knee-high boots, sunglasses, and a Miu Miu Arcadie bag. ... For her latest outing, she chose the Arcadie in smooth black leather. It could be yours — for the small, small price of $3,050.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "sourced_on": "2026-12-12",
+          "link_status": "live"
         }
       ],
       "instagram": "https://www.instagram.com/p/DKeuYM7RI_E/",
@@ -575,7 +576,7 @@
           "source_note": "Who What Wear, identified, March 2024",
           "source_quote": "On Sydney Sweeney: Miu Miu top, blazer, briefs, Wander Quilted Velvet Shoulder Bag ($2650), and Miu Regard Sunglasses ($505); Calzedonia Invisible 20 Denier Sheer Tights ($25)",
           "link_status": "live",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -604,10 +605,10 @@
           "status": "identified",
           "source": "https://whowhatwear.com/fashion/celebrity/celebrity-style/sydney-sweeney-pantsless-outfit",
           "source_note": "Who What Wear, identified (Miu Miu F/W 23 eyewear), March 2024",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "source_quote": "On Sydney Sweeney: Miu Miu top, blazer, briefs, Wander Quilted Velvet Shoulder Bag ($2650), and Miu Regard Sunglasses ($505); Calzedonia Invisible 20 Denier Sheer Tights ($25)",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "sourced_on": "2026-12-12"
         }
       ]
@@ -662,7 +663,7 @@
           "source_note": "The Zoe Report, identified; Hello! also names the Medusa '95 tote, March 2024",
           "source_quote": "While en route to a star-studded after-party (perhaps with the evening’s musical guest, Kacey Musgraves ), Sweeney swapped her TV-ready getup for a head-to-toe Versace all-black outfit, starting with a chic long-sleeve mini dress adorned with the atelier’s trademark Medusa ‘95 emblem. The Euphoria star rounded out her after-party attire with the label’s Black Medusa '95 Corset Slingback Pumps and the must-have Medusa ‘95 Tote Bag.",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         }

@@ -37,7 +37,7 @@
           "source_note": "theFashionSpot, identified with a link to this product, Dec 2026; W Magazine also credits David Yurman jewelry, Dec 2026",
           "source_quote": "Navarrette paired the simple gown with several standout David Yurman pieces. She wore the Starburst Bypass Ring in sterling silver with 18-karat yellow gold and pavé diamonds.",
           "link_status": "live",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -54,7 +54,7 @@
           "source_note": "theFashionSpot, identified with a link to this product, Dec 2026; W Magazine also credits David Yurman jewelry, Dec 2026",
           "source_quote": "Navarrette paired the simple gown with several standout David Yurman pieces. She wore the Starburst Bypass Ring in sterling silver with 18-karat yellow gold and pavé diamonds.",
           "link_status": "live",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -124,7 +124,7 @@
           "source_note": "Marie Claire, identified by name with a link to this product, Nov 2026",
           "source_quote": "Twisting her Adidas tracksuit into a more elevated, sporty-chic serve, Navarrette slipped her socks into Jimmy Choo's patent leather Scarlett 95 Pumps.",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -164,8 +164,8 @@
           "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
           "source_note": "Complex, identified, Sep 2026",
           "source_quote": "The Obsession actress sported the Apollo by Tiffany & Co. pendant in gold and platinum, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings.",
-          "link_status": "live",
-          "checked_on": "2026-12-12",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "sourced_on": "2026-12-12"
         },
@@ -180,10 +180,10 @@
           "status": "identified",
           "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
           "source_note": "Complex, identified, Sep 2026",
-          "checked_on": "2026-12-12",
+          "checked_on": "2026-12-13",
           "checked_by": "script",
           "source_quote": "The Obsession actress sported the Apollo by Tiffany & Co. pendant in gold and platinum, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings.",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "sourced_on": "2026-12-12"
         },
         {
