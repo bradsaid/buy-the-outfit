@@ -153,8 +153,10 @@
           "color": "White",
           "price": null,
           "product_url": "https://www.nordstrom.com/s/cha-cha-slide-sandal-women/7710862?color=WHITE",
-          "alt_urls": [],
-          "link_status": "unchecked_blocked",
+          "alt_urls": [
+            "https://www.modaoperandi.com/women/p/bottega-veneta/cha-cha-mule-sandal-bounty-vinyl-2/624797"
+          ],
+          "link_status": "live",
           "checked_on": "2026-12-13",
           "checked_by": "script",
           "status": "identified",
@@ -171,9 +173,11 @@
           "name": "Diamond earrings",
           "color": "Rose gold",
           "price": "$5,640 (Aug 2024)",
-          "product_url": "https://www.bloomingdales.com/shop/product/roberto-coin-18k-rose-gold-venetian-princess-black-white-diamond-drop-earrings?ID=3484201",
-          "alt_urls": [],
-          "link_status": "unchecked_blocked",
+          "product_url": "https://us.robertocoin.com/products/petite-venetian-princess-black-amp-white-diamond-flower-drop-earrings",
+          "alt_urls": [
+            "https://www.bloomingdales.com/shop/product/roberto-coin-18k-rose-gold-venetian-princess-black-white-diamond-drop-earrings?ID=3484201"
+          ],
+          "link_status": "live",
           "checked_on": "2026-12-13",
           "checked_by": "script",
           "status": "identified",

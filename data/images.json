@@ -714,6 +714,13 @@
       "h": 600,
       "source": "https://shop.us.robertocoin.com/cdn/shop/files/ROBERTO-COIN-LOVE-IN-VERONA-18K-GOLD-DIAMOND-RING-8883248AY65X.jpg?v=1755009316",
       "fetched": "2026-12-13"
+    },
+    "https://us.robertocoin.com/products/petite-venetian-princess-black-amp-white-diamond-flower-drop-earrings": {
+      "image": "products/roberto-coin-diamond-earrings-fe3733.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://shop.us.robertocoin.com/cdn/shop/files/7772929AXERX.png?v=1752522997",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1548,6 +1555,12 @@
     "https://www.bloomingdales.com/shop/product/roberto-coin-18k-rose-gold-venetian-princess-black-white-diamond-drop-earrings?ID=3484201": {
       "reason": "page HTTP 403",
       "label": "Roberto Coin Diamond earrings",
+      "file": "data/appearances/nicole-kidman.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.modaoperandi.com/women/p/bottega-veneta/cha-cha-mule-sandal-bounty-vinyl-2/624797": {
+      "reason": "page title doesn't name the product: \"Cha-Cha Vinyl Sandals By Bottega Veneta | Moda Operandi\"",
+      "label": "Bottega Veneta Heeled mules",
       "file": "data/appearances/nicole-kidman.json",
       "tried": "2026-12-13"
     }

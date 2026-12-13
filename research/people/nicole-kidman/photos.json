@@ -1,0 +1,22 @@
+{
+  "repairs": [
+    {
+      "brand": "Bottega Veneta",
+      "name": "Heeled mules",
+      "color": "White",
+      "alt_urls": [
+        "https://www.modaoperandi.com/women/p/bottega-veneta/cha-cha-mule-sandal-bounty-vinyl-2/624797"
+      ],
+      "note": "Opened, Dec 2026: Moda Operandi lists the Bottega Veneta 'Cha-Cha Vinyl Sandals' (slug cha-cha-mule-sandal-bounty-vinyl-2) in white only, sculptural block heel about 100mm, $950 (the price on the Nordstrom card in Marie Claire), product code 983634. Stock is low: only IT 39.5 is left (1 pair); every other size is sold out. Our script read it (ok), and I viewed its photos: the white open-toe mule with the flared sculptural heel, the same shoe as the Nordstrom 'Cha-Cha Slide Sandal' card image in Marie Claire. Nordstrom's page names no material, and stores describe the white Cha-Cha upper differently: Moda says Bounty vinyl, Level Shoes says lambskin (SKU 787038V4BO09013), and a search snippet for FWRD says patent leather. Both Level Shoes and Moda date from spring-summer 2024, like the Nordstrom listing. Level Shoes US read ok with our script, but every size is sold out, so I left it out. FWRD (BOTT-WZ551, $950) didn't answer our script or my browser (connection reset)."
+    },
+    {
+      "brand": "Roberto Coin",
+      "name": "Diamond earrings",
+      "color": "Rose gold",
+      "alt_urls": [
+        "https://us.robertocoin.com/products/petite-venetian-princess-black-amp-white-diamond-flower-drop-earrings"
+      ],
+      "note": "Opened, Dec 2026: Roberto Coin US sells the 'Petite Venetian Princess Black and White Diamond Flower Drop Earrings', SKU 7772929AXERX, 18K rose gold, with about 0.60 ct black diamonds and 0.23 ct white diamonds and a total length of about 30mm, $7,700, InStock. Our script read it (ok). Bloomingdale's ID 3484201 ('18K Rose Gold Venetian Princess Black & White Diamond Drop Earrings') lists the same weights in search results: 0.23 ct t.w. diamonds, 0.60 ct t.w. black diamonds, 18K rose gold, 1.25in long, leverback. I didn't open Bloomingdale's. Its product photo on Marie Claire's card matches Roberto Coin's photo: a rose gold huggie set with white pavé, holding an open four-petal flower in black pavé with four white diamonds. No page names Bloomingdale's ID and the SKU together. Two pages tie the names: Borsheims ('Venetian Princess Petite Black & White Diamond Drop Earrings in Rose Gold | 7772929AXERX', 0.83 ct total, out of stock) and Zadok (7772929AXERX, 'Petite Venetian Princess Black & White Diamond Drop Earrings', rose gold, $7,700). J.R. Dunn also lists 7772929AXERX ($7,700, in stock), but it and Zadok returned HTTP 429 to our script."
+    }
+  ]
+}

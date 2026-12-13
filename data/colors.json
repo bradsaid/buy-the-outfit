@@ -176,7 +176,8 @@
     "reddish-brown": "#7a3b28",
     "crystal": "#e6ecef",
     "oro": "#c9a44c",
-    "chocolat": "#4a2c1e"
+    "chocolat": "#4a2c1e",
+    "chalk": "#ece8dc"
   },
   "patterns": {
     "stripe": "stripe",
@@ -262,7 +263,8 @@
         "stone",
         "nude",
         "khaki",
-        "natural"
+        "natural",
+        "chalk"
       ]
     },
     "brown": {
