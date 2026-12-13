@@ -1,0 +1,263 @@
+{
+  "celebs": [
+    {
+      "slug": "kim-kardashian",
+      "name": "Kim Kardashian",
+      "department": "women",
+      "bio": "Kim Kardashian rose to fame on the E! reality series Keeping Up with the Kardashians (2007–2021), has starred in its Hulu successor The Kardashians since 2022, and founded the shapewear brand Skims in 2019. She made her scripted-television debut as publicist Siobhan Corbyn in FX's American Horror Story: Delicate (2023–2024), and since 2025 has led and co-executive produced Ryan Murphy's Hulu legal drama All's Fair as attorney Allura Grant. Her earlier screen credits include the films Disaster Movie (2008) and Temptation: Confessions of a Marriage Counselor (2013), and Time named her one of its 100 most influential people in 2015.",
+      "bio_source": "https://en.wikipedia.org/wiki/Kim_Kardashian",
+      "credits": [
+        {"title": "All's Fair", "year": "2025–", "type": "series", "role": "Allura Grant", "network": "Hulu"},
+        {"title": "American Horror Story: Delicate", "year": "2023–2024", "type": "series", "role": "Siobhan Corbyn", "network": "FX"},
+        {"title": "The Kardashians", "year": "2022–", "type": "series", "role": "Herself", "network": "Hulu"},
+        {"title": "Temptation: Confessions of a Marriage Counselor", "year": "2013", "type": "film", "role": "Ava", "network": "Lionsgate"},
+        {"title": "Drop Dead Diva", "year": "2012", "type": "series", "role": "Nikki LePree", "network": "Lifetime"},
+        {"title": "Kourtney and Kim Take New York", "year": "2011–2012", "type": "series", "role": "Herself", "network": "E!"},
+        {"title": "Kourtney and Kim Take Miami", "year": "2009–2013", "type": "series", "role": "Herself", "network": "E!"},
+        {"title": "Beyond the Break", "year": "2009", "type": "series", "role": "Elle", "network": "The N"},
+        {"title": "Deep in the Valley", "year": "2009", "type": "film", "role": "Summa Eve", "network": "Persistent Entertainment"},
+        {"title": "Disaster Movie", "year": "2008", "type": "film", "role": "Lisa Taylor", "network": "Lionsgate"},
+        {"title": "Keeping Up with the Kardashians", "year": "2007–2021", "type": "series", "role": "Herself", "network": "E!"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/List_of_Kim_Kardashian_performances",
+      "stylists": [
+        {"name": "Law Roach", "source": "https://www.wmagazine.com/fashion/kim-kardashian-law-roach-yves-saint-laurent"},
+        {"name": "Soki Mak", "source": "https://coveteur.com/soki-mak-interview"},
+        {"name": "Danielle Levi", "source": "https://www.complex.com/sneakers/a/aria-hughes/kim-kardashian-interview-cover-story-skims-nike"},
+        {"name": "David Friend", "source": "https://www.complex.com/sneakers/a/aria-hughes/kim-kardashian-interview-cover-story-skims-nike"},
+        {"name": "Jahleel Weaver", "source": "https://www.bustle.com/style/kim-kardashian-2025-met-gala-outfit"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "All's Fair", "slug": "alls-fair", "type": "series", "years": "2025–", "network": "Hulu",
+      "costume_designers": ["Paula Bradley", "Soki Mak"],
+      "costume_source": "https://www.thezoereport.com/culture/alls-fair-season-2-looks",
+      "coverage": "high",
+      "articles": [
+        "https://coveteur.com/soki-mak-interview",
+        "https://www.thezoereport.com/culture/alls-fair-season-2-looks",
+        "https://www.hellomagazine.com/hfm/culture/865833/kim-kardashians-alls-fair-wardrobe-deep-dive",
+        "https://lifestyle.si.com/fashion-beauty/kim-kardashian-office-fashion-archival-designer-pieces-alls-fair-wardrobe",
+        "https://www.aol.com/articles/kim-kardashian-rocks-super-short-002209977.html",
+        "https://www.thestar.com.my/lifestyle/style/2025/11/10/exposure-is-power-kim-kardashians-sexy-dressing-for-039all039s-fair039-sparks-debate",
+        "https://www.thezoereport.com/culture/alls-fair-costume-design",
+        "https://hypebae.com/2025/11/soki-mak-interview-alls-fair-kim-kardashian-nadia-lee-cohen"
+      ]
+    },
+    {
+      "title": "American Horror Story: Delicate", "slug": "american-horror-story-delicate", "type": "series", "years": "2023–2024", "network": "FX",
+      "costume_designers": ["Jacqueline Demeterio"],
+      "costume_source": "https://www.televisionacademy.com/shows/american-horror-story-delicate",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Kardashians", "slug": "the-kardashians", "type": "series", "years": "2022–", "network": "Hulu",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Keeping Up with the Kardashians", "slug": "keeping-up-with-the-kardashians", "type": "series", "years": "2007–2021", "network": "E!",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-04", "event": "Good Morning America (All's Fair season 2 press)", "place": "New York", "kind": "talk show",
+      "articles": ["https://www.wmagazine.com/fashion/kim-kardashian-dolce-gabbana-sheer-underwear-dress"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11", "event": "All's Fair season 2 press day (heading to promotional appearances)", "place": "New York", "kind": "street style",
+      "articles": ["https://www.wmagazine.com/fashion/kim-kardashian-dolce-gabbana-sheer-underwear-dress"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11-02", "event": "All's Fair season 2 New York premiere", "place": "New York", "kind": "premiere",
+      "articles": ["https://www.wmagazine.com/fashion/kim-kardashian-alls-fair-ashi-studio-corset-dress"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-27", "event": "All's Fair season 2 Mexico City premiere", "place": "Mexico City", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/kim-kardashian-alls-fair-season-2-schiaparelli-dress",
+        "https://www.hellomagazine.com/us/931727/kim-kardashian-just-wore-the-most-waist-cinching-dress/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10", "event": "All's Fair season 2 photocall", "place": "Rome", "kind": "photo call",
+      "articles": [
+        "https://www.hellomagazine.com/us/931727/kim-kardashian-just-wore-the-most-waist-cinching-dress/",
+        "https://www.wmagazine.com/fashion/kim-kardashian-alls-fair-season-2-schiaparelli-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-24", "event": "All's Fair season 2 world premiere, Rome Film Festival", "place": "Rome", "kind": "premiere",
+      "articles": [
+        "https://www.thezoereport.com/culture/alls-fair-looks-rome-film-festival",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kim-kardashian-models-christian-louboutin-170836316.html",
+        "https://www.aol.com/articles/kim-kardashian-wows-figure-hugging-214923000.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10", "event": "Academy Museum Gala 2026", "place": "Los Angeles", "kind": "red carpet",
+      "articles": ["https://hypebae.com/2026/10/best-dressed-celebrities-academy-museum-gala-inde-navarrette-kim-kardashian-kendall-jenner-rose-saint-laurent-alexa-demie"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-19", "event": "Lucas Museum of Narrative Art opening night", "place": "Los Angeles", "kind": "red carpet",
+      "articles": [
+        "https://www.wmagazine.com/fashion/kim-kardashian-law-roach-yves-saint-laurent",
+        "https://www.hola.com/us/fashion/20261023930955/kim-kardashian-hires-zendaya-stylist-law-roach/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-18", "event": "SKIMS London flagship store party (London Fashion Week)", "place": "London", "kind": "event",
+      "articles": ["https://www.hellomagazine.com/us/924332/kim-kardashian-sizzles-in-skin-tight-nude-dress-in-london/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-16", "event": "Gucci Cruise 2027 show", "place": "Times Square, New York", "kind": "fashion show",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/gucci-times-square-cruise-2027-runway-celebrity-cameos/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04", "event": "Met Gala 2026", "place": "New York", "kind": "red carpet",
+      "articles": ["https://www.wmagazine.com/fashion/kim-kardashian-met-gala-armor-celebrity-style"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-15", "event": "Vanity Fair Oscar Party 2026", "place": "Los Angeles", "kind": "red carpet",
+      "articles": [
+        "https://www.aol.com/articles/kim-kardashian-wears-icy-blue-043304593.html",
+        "https://coveteur.com/2026-vanity-fair-oscar-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-10", "event": "All's Fair Rio de Janeiro premiere", "place": "Copacabana Palace, Rio de Janeiro", "kind": "premiere",
+      "articles": ["https://www.bustle.com/style/kim-kardashian-cutout-gown-alls-fair-premiere-rio"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-28", "event": "All's Fair New York premiere", "place": "New York", "kind": "premiere",
+      "articles": ["https://www.bustle.com/style/kim-kardashian-cutout-gown-alls-fair-premiere-rio"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-22", "event": "All's Fair London premiere", "place": "London", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/kim-kardashian-black-corset-dress-alls-fair-premiere",
+        "https://www.aol.com/lifestyle/kim-kardashian-just-wore-3-185900907.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-21", "event": "All's Fair Paris premiere", "place": "Paris", "kind": "premiere",
+      "articles": [
+        "https://www.aol.com/articles/kim-kardashian-goes-glam-vintage-204632761.html",
+        "https://www.wmagazine.com/fashion/kim-kardashian-black-corset-dress-alls-fair-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-18", "event": "Academy Museum Gala 2025", "place": "Los Angeles", "kind": "red carpet",
+      "articles": [
+        "https://www.aol.com/articles/kim-kardashian-covers-her-face-152452733.html",
+        "https://www.aol.com/lifestyle/kim-kardashian-literally-unrecognizable-academy-201700251.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-16", "event": "All's Fair Los Angeles premiere", "place": "DGA Theater, Los Angeles", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/kim-kardashian-sheer-mermaid-dress-alls-fair-premiere-los-angeles",
+        "https://www.marieclaire.com/fashion/alls-fair-premiere-red-carpet-fashion-kim-kardashian-teyana-taylor/",
+        "https://www.thezoereport.com/culture/alls-fair-los-angeles-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-15", "event": "Call Her Daddy podcast interview", "place": null, "kind": "talk show",
+      "articles": ["https://www.marieclaire.com/fashion/celebrity-style/kim-kardashian-call-her-daddy-podcast-interview-skims/"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-24", "event": "The Tonight Show Starring Jimmy Fallon", "place": "New York", "kind": "talk show",
+      "articles": ["https://www.aol.com/articles/kim-kardashian-revives-millennial-night-162940358.html"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-24", "event": "NikeSKIMS launch performance at the New York Public Library", "place": "New York", "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/kim-kardashian-pantaboots-nikeskims-launch-event/",
+        "https://www.bustle.com/style/kim-kardashian-pantaboots-sheer-catsuit-nikeskims"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-24", "event": "NikeSKIMS launch dinner", "place": "New York", "kind": "event",
+      "articles": ["https://www.bustle.com/style/kim-kardashian-pantaboots-sheer-catsuit-nikeskims"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-07-09", "event": "Balenciaga Fall/Winter 2025 Couture show (walked the runway)", "place": "Paris", "kind": "fashion show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/kim-kardashian-balenciaga-runway-couture-elizabeth-taylor-diamonds/",
+        "https://www.aol.com/articles/kim-kardashian-naomi-campbell-runway-155800589.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-05", "event": "Met Gala 2025", "place": "New York", "kind": "red carpet",
+      "articles": ["https://www.bustle.com/style/kim-kardashian-2025-met-gala-outfit"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-04-01", "event": "SKIMS Los Angeles pop-up at Mel's Drive-In", "place": "Los Angeles", "kind": "event",
+      "articles": ["https://www.bustle.com/style/kim-kardashian-panties-bra-bodysuit-skims-popup"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-12-12", "event": "SKIMS Fifth Avenue flagship opening", "place": "New York", "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/kim-kardashian-skims-nyc-launch-party-look",
+        "https://www.wmagazine.com/fashion/kim-kardashian-skims-flagship-store-opening-new-york",
+        "https://www.bustle.com/style/kim-kardashian-skims-flagship-opening-bustier-naked-shoes"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-02", "event": "LACMA Art+Film Gala 2024", "place": "Los Angeles", "kind": "red carpet",
+      "articles": ["https://www.bustle.com/style/kim-kardashian-princess-diana-necklace-plunging-dress"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-08-14", "event": "The Tonight Show Starring Jimmy Fallon (Beats x Kim launch)", "place": "New York", "kind": "talk show",
+      "articles": [
+        "https://au.lifestyle.yahoo.com/kim-kardashian-melds-minimalism-cutouts-134404888.html",
+        "https://www.bustle.com/style/kim-kardashian-bra-top-exposed-toe-shoes"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-06", "event": "Met Gala 2024", "place": "New York", "kind": "red carpet",
+      "articles": ["https://www.marieclaire.com/fashion/kim-kardashian-met-gala-2024/"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-03-03", "event": "Balenciaga Fall/Winter 2024 show", "place": "Paris", "kind": "fashion show",
+      "articles": ["https://www.aol.com/articles/kim-kardashian-embodies-romance-transparent-154300948.html"],
+      "buyable": "unlikely"
+    }
+  ]
+}

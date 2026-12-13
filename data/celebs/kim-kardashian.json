@@ -1,0 +1,109 @@
+{
+  "slug": "kim-kardashian",
+  "name": "Kim Kardashian",
+  "bio": "Kim Kardashian rose to fame on the E! reality series Keeping Up with the Kardashians (2007–2021), has starred in its Hulu successor The Kardashians since 2022, and founded the shapewear brand Skims in 2019. She made her scripted-television debut as publicist Siobhan Corbyn in FX's American Horror Story: Delicate (2023–2024), and since 2025 has led and co-executive produced Ryan Murphy's Hulu legal drama All's Fair as attorney Allura Grant. Her earlier screen credits include the films Disaster Movie (2008) and Temptation: Confessions of a Marriage Counselor (2013), and Time named her one of its 100 most influential people in 2015.",
+  "bio_source": "https://en.wikipedia.org/wiki/Kim_Kardashian",
+  "department": "women",
+  "credits": [
+    {
+      "title": "All's Fair",
+      "year": "2025–",
+      "type": "series",
+      "role": "Allura Grant",
+      "network": "Hulu"
+    },
+    {
+      "title": "American Horror Story: Delicate",
+      "year": "2023–2024",
+      "type": "series",
+      "role": "Siobhan Corbyn",
+      "network": "FX"
+    },
+    {
+      "title": "The Kardashians",
+      "year": "2022–",
+      "type": "series",
+      "role": "Herself",
+      "network": "Hulu"
+    },
+    {
+      "title": "Temptation: Confessions of a Marriage Counselor",
+      "year": "2013",
+      "type": "film",
+      "role": "Ava",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Drop Dead Diva",
+      "year": "2012",
+      "type": "series",
+      "role": "Nikki LePree",
+      "network": "Lifetime"
+    },
+    {
+      "title": "Kourtney and Kim Take New York",
+      "year": "2011–2012",
+      "type": "series",
+      "role": "Herself",
+      "network": "E!"
+    },
+    {
+      "title": "Kourtney and Kim Take Miami",
+      "year": "2009–2013",
+      "type": "series",
+      "role": "Herself",
+      "network": "E!"
+    },
+    {
+      "title": "Beyond the Break",
+      "year": "2009",
+      "type": "series",
+      "role": "Elle",
+      "network": "The N"
+    },
+    {
+      "title": "Deep in the Valley",
+      "year": "2009",
+      "type": "film",
+      "role": "Summa Eve",
+      "network": "Persistent Entertainment"
+    },
+    {
+      "title": "Disaster Movie",
+      "year": "2008",
+      "type": "film",
+      "role": "Lisa Taylor",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Keeping Up with the Kardashians",
+      "year": "2007–2021",
+      "type": "series",
+      "role": "Herself",
+      "network": "E!"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/List_of_Kim_Kardashian_performances",
+  "stylists": [
+    {
+      "name": "Law Roach",
+      "source": "https://www.wmagazine.com/fashion/kim-kardashian-law-roach-yves-saint-laurent"
+    },
+    {
+      "name": "Soki Mak",
+      "source": "https://coveteur.com/soki-mak-interview"
+    },
+    {
+      "name": "Danielle Levi",
+      "source": "https://www.complex.com/sneakers/a/aria-hughes/kim-kardashian-interview-cover-story-skims-nike"
+    },
+    {
+      "name": "David Friend",
+      "source": "https://www.complex.com/sneakers/a/aria-hughes/kim-kardashian-interview-cover-story-skims-nike"
+    },
+    {
+      "name": "Jahleel Weaver",
+      "source": "https://www.bustle.com/style/kim-kardashian-2025-met-gala-outfit"
+    }
+  ]
+}
