@@ -242,7 +242,8 @@
         "off white",
         "clear",
         "bianco",
-        "transparent"
+        "transparent",
+        "crystal"
       ]
     },
     "cream": {
@@ -290,7 +291,9 @@
         "caramelo",
         "chestnut",
         "tobacco",
-        "cigar"
+        "cigar",
+        "reddish-brown",
+        "chocolat"
       ]
     },
     "red": {
@@ -304,7 +307,8 @@
         "tomato",
         "poinsettia",
         "ruby",
-        "vermilion"
+        "vermilion",
+        "geranium"
       ]
     },
     "burgundy": {
@@ -336,7 +340,8 @@
         "hibiscus",
         "dahlia",
         "berry",
-        "mauve"
+        "mauve",
+        "raspberry"
       ]
     },
     "orange": {
@@ -455,7 +460,8 @@
         "yellow gold",
         "rose gold",
         "bronze",
-        "copper"
+        "copper",
+        "oro"
       ]
     },
     "silver": {
