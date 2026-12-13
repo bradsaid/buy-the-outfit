@@ -100,9 +100,12 @@ Every item Grok raised was rechecked against its source page before anything cha
 ### Still needs a person
 - **Unreadable sources, quoted from the page's own data instead:** Christie's lot 6385181 (No Time to Die), the Refinery29 pages (Malcolm & Marie, Challengers, Wednesday, Beetlejuice Beetlejuice, Emily in Paris S4) and Gabriel & Co.'s press page. The quotes match, but nobody has read these pages in a browser.
 - **The 34 candidate links:** confirm by eye that each is the piece worn, then move it back to `product_url` and add a quote that names it, or leave it unlinked.
+- **Store links the script can't check (69, `unchecked_blocked`):** the store refuses our User-Agent. A person opening each in a browser and setting `link_status`, `checked_on` and `checked_by: "human"` keeps it current for 30 days. 23 more links have never been checked; the next `node scripts/check-links.js --write` covers them.
+- **One strike so far (the second check on another day decides):** Loewe Scarf sweater (404), McQueen Country Check Waistcoat (404), Vivaia Rita boots (redirects to the home page).
+- **Obsession (2025 film):** no Wikipedia article matched, so its page has no sameAs or production companies.
 
 ## Decisions for the operator
 - **UK store links:** removed on Dec 12 at the operator's request (4 main links and 6 backups). The Chloé cardigan now links Mytheresa US. Sydney Sweeney's Nov 4, 2025 Good Morning America look and Zendaya's Shanghai press-day look have nothing left to buy, so they're off the site. Source articles from UK outlets are unaffected.
 - **Amazon Associates tag:** not set yet, so Amazon links carry no tracking ID.
 - **Affiliate networks:** none joined yet. Product feeds would also fill in most of the missing photos.
-- **Domain:** the site still runs on github.io.
+- **Domain:** celeboutfitlist.com, bought Dec 12 and connected to Pages by Grok Bot (GA4 G-M4JM9X5XJV set in site.config.json). The site is named Celeb Outfit List to match (`site_name` in site.config.json).
