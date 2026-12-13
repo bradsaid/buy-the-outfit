@@ -1,4 +1,4 @@
-Context: I'm building a static site, working name "Find the Look", that lists what actors wore in their shows, films and public appearances, with a source for every identification and a link to buy each piece. We build one person at a time. Accuracy is the whole point: nothing is published without a source. Today is {{TODAY}}.
+Context: I'm building a static site, Celeb Outfit List (celeboutfitlist.com), that lists what actors wore in their shows, films and public appearances, with a source for every identification and a link to buy each piece. We build one person at a time. Accuracy is the whole point: nothing is published without a source. Today is {{TODAY}}.
 
 Person: {{NAME}} (slug "{{SLUG}}"). This is step 3 of 3: outfits worn OFF SCREEN at public appearances. (On-screen outfits are a separate step; don't do those.)
 

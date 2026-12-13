@@ -22,7 +22,8 @@
           "link_status": "sold_out",
           "source_quote": "Reese stunned in the Eve midi dress by Victoria Beckham for her final day on tour. Opting for the rich, fig colourway of this woollen midi",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         }
       ],
       "instagram": "https://www.instagram.com/p/DQbtEx_jdjY/"
@@ -49,7 +50,8 @@
           "source_quote": "clutching a $595 DeMellier London tote bag ... The label's Midi New York bag was designed with triangular folds on each side",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "original_publisher": "AOL"
+          "original_publisher": "AOL",
+          "sourced_on": "2026-12-12"
         }
       ],
       "tour": "The Morning Show"
@@ -75,7 +77,8 @@
           "source_quote": "She also added a bit of visual interest to her outfit by pairing it with a camel-colored overcoat, a chestnut handbag, purple sunnies, oval hoop earrings and a pair of white pointed-toe shoes, showing us a more wearable way to rock monochrome. The suit itself hails from Victoria Beckham's brand , but I was able to find one that looks nearly identical from Ann Taylor—for a fraction of the price, I might add.",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "pants",
@@ -88,7 +91,8 @@
           "status": "identified",
           "source": "https://www.purewow.com/fashion/reese-witherspoon-sky-blue-monochrome",
           "source_note": "PureWow, identified as part of the Victoria Beckham suit, Feb 2025",
-          "source_quote": "Witherspoon opted for a slightly oversized-fitting suit, complete with wide-leg trousers and a longer blazer. She also added a bit of visual interest to her outfit by pairing it with a camel-colored overcoat, a chestnut handbag, purple sunnies, oval hoop earrings and a pair of white pointed-toe shoes, showing us a more wearable way to rock monochrome. The suit itself hails from Victoria Beckham's brand , but I was able to find one that looks nearly identical from Ann Taylor—for a fraction of the price, I might add."
+          "source_quote": "Witherspoon opted for a slightly oversized-fitting suit, complete with wide-leg trousers and a longer blazer. She also added a bit of visual interest to her outfit by pairing it with a camel-colored overcoat, a chestnut handbag, purple sunnies, oval hoop earrings and a pair of white pointed-toe shoes, showing us a more wearable way to rock monochrome. The suit itself hails from Victoria Beckham's brand , but I was able to find one that looks nearly identical from Ann Taylor—for a fraction of the price, I might add.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "bag",
@@ -104,7 +108,8 @@
           "source_quote": "The actress and entrepreneur was spotted leaving the set of Good Morning America in New York City wearing a sky-blue ensemble paired with neutral accessories, including the coveted, brand-new Celine Small Camille 16 Soft Bag.",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         }
       ]
     }

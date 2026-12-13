@@ -135,7 +135,7 @@ function publisherOf(html) {
     if (b && b.brandOk && !b.miss.length && !b.kind && !short) {
       const q = b.quote.length > 600 ? `${b.quote.slice(0, 597)}…` : b.quote;
       (hedgedQuote(q, it.brand, it.name) && !it.hedge_ok ? rep.hedged : rep.filled).push(`${label}\n      "${q}"`);
-      if (WRITE) it.source_quote = q;
+      if (WRITE) { it.source_quote = q; it.sourced_on = new Date().toLocaleDateString('en-CA'); }
     } else {
       rep.partial.push(`${label}\n      ${b ? `${b.brandOk ? '' : it.brand ? 'brand not in any sentence; ' : 'name not in any sentence; '}${b.kind ? 'doesn\'t say the kind of garment; ' : ''}${short ? 'only a short caption or product title; ' : ''}missing: ${b.miss.join(', ') || '-'}\n      closest: "${b.quote.slice(0, 300)}"` : 'no article text found'}`);
     }

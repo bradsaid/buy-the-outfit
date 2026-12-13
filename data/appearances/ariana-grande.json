@@ -19,7 +19,8 @@
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/fur-trimmed-jacket-jeans-ballet-pumps-outfit-ariana-grande",
           "source_note": "Who What Wear, identified, Nov 2026; Footwear News also names it, Nov 2026",
-          "source_quote": "On Ariana Grande : Nour Hammour Sofie Shearling Jacket ($2290); The Row Parker Bag ($3100): Sandy Liang White Ballet Pump 40 Heels ($495); Miu Miu Miu Regard Glasses ($520); Swarovski Matrix Hoop Earrings ($179)"
+          "source_quote": "On Ariana Grande : Nour Hammour Sofie Shearling Jacket ($2290); The Row Parker Bag ($3100): Sandy Liang White Ballet Pump 40 Heels ($495); Miu Miu Miu Regard Glasses ($520); Swarovski Matrix Hoop Earrings ($179)",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -37,7 +38,8 @@
           "source_quote": "The “Wicked” star opted for the Sandy Liang Ballet Pump 40 in optic white.",
           "checked_on": "2026-12-12",
           "checked_by": "script",
-          "link_status": "live"
+          "link_status": "live",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "bag",
@@ -55,7 +57,8 @@
           "source_quote": "On Ariana Grande : Nour Hammour Sofie Shearling Jacket ($2290); The Row Parker Bag ($3100): Sandy Liang White Ballet Pump 40 Heels ($495); Miu Miu Miu Regard Glasses ($520); Swarovski Matrix Hoop Earrings ($179)",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "glasses",
@@ -71,7 +74,8 @@
           "source_quote": "On Ariana Grande : Nour Hammour Sofie Shearling Jacket ($2290); The Row Parker Bag ($3100): Sandy Liang White Ballet Pump 40 Heels ($495); Miu Miu Miu Regard Glasses ($520); Swarovski Matrix Hoop Earrings ($179)",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "earrings",
@@ -87,7 +91,8 @@
           "source_quote": "On Ariana Grande : Nour Hammour Sofie Shearling Jacket ($2290); The Row Parker Bag ($3100): Sandy Liang White Ballet Pump 40 Heels ($495); Miu Miu Miu Regard Glasses ($520); Swarovski Matrix Hoop Earrings ($179)",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         }
       ],
       "tour": "Focker In-Law"
@@ -114,7 +119,8 @@
           "source_quote": "On Ariana Grande: Valentino Bowow Pumps ($1050)",
           "checked_on": "2026-12-12",
           "checked_by": "script",
-          "link_status": "live"
+          "link_status": "live",
+          "sourced_on": "2026-12-12"
         }
       ],
       "tour": "Wicked"
@@ -137,7 +143,8 @@
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/luxury/collarless-coats",
           "source_note": "Who What Wear, identified, Jan 2025; Harper's Bazaar also names the Leset coat, Nov 2024",
-          "source_quote": "On Ariana Grande : Leset Bobbi Coat ($1200); S/S 98 Chanel dress; Jimmy Choo Romy 85 Suede Pumps ($720)"
+          "source_quote": "On Ariana Grande : Leset Bobbi Coat ($1200); S/S 98 Chanel dress; Jimmy Choo Romy 85 Suede Pumps ($720)",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -156,7 +163,8 @@
           "source_quote": "On Ariana Grande : Leset Bobbi Coat ($1200); S/S 98 Chanel dress; Jimmy Choo Romy 85 Suede Pumps ($720)",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         }
       ],
       "tour": "Wicked"

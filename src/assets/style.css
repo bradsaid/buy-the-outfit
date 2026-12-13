@@ -282,3 +282,8 @@ h2.item-name { font-size: inherit; margin: 0; }
 .item-also { font-size: .8rem; margin: .25rem 0 0; }
 .worn-list { list-style: none; padding: 0; }
 .worn-list li { margin: 0 0 1rem; }
+.how { font-size: .82rem; color: var(--ink-2); margin: .35rem 0 0; line-height: 1.45; }
+.how .how-k { font-weight: 600; color: var(--ink-3); }
+.how q { font-style: italic; }
+.how .how-w { color: var(--ink-3); }
+.item-dates { font-size: .74rem; color: var(--ink-3); margin: .25rem 0 0; }

@@ -31,7 +31,8 @@
           "source_quote": "Adding to Anna’s sartorial arsenal, Gordon-Crozier custom-dyed a neutral-hued Isabel Marant snakeskin trenchcoat into the same green as a Los Angeles Apparel leather mini-skirt .",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "coat",
@@ -44,7 +45,8 @@
           "status": "custom",
           "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
           "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: a neutral-hued Isabel Marant snakeskin trenchcoat custom-dyed green for the show",
-          "source_quote": "Adding to Anna’s sartorial arsenal, Gordon-Crozier custom-dyed a neutral-hued Isabel Marant snakeskin trenchcoat into the same green as a Los Angeles Apparel leather mini-skirt ."
+          "source_quote": "Adding to Anna’s sartorial arsenal, Gordon-Crozier custom-dyed a neutral-hued Isabel Marant snakeskin trenchcoat into the same green as a Los Angeles Apparel leather mini-skirt .",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "top",
@@ -57,7 +59,8 @@
           "status": "confirmed",
           "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
           "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: 'a coordinating silky blouse by Vince'; ELLE (Jan 2026) also names Anna's silk Vince blouse",
-          "source_quote": "With a coordinating silky blouse by Vince , Anna’s tonal outfit conveys a deeper emotion."
+          "source_quote": "With a coordinating silky blouse by Vince , Anna’s tonal outfit conveys a deeper emotion.",
+          "sourced_on": "2026-12-12"
         }
       ]
     },
@@ -83,7 +86,8 @@
           "candidate_url": "https://khaite.com/products/axel-belt-antique-gold-20mm-in-natural",
           "source_quote": "Anna also cinches the waist of her Cos trenchcoat—nodding toward her detective skills—with a Khaite python belt .",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "coat",
@@ -96,7 +100,8 @@
           "status": "confirmed",
           "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
           "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026; PureWow (Courtney Mason, Jan 2026) also names the COS trench with the &Daughter argyle and Khaite snakeskin belt",
-          "source_quote": "Anna also cinches the waist of her Cos trenchcoat—nodding toward her detective skills—with a Khaite python belt ."
+          "source_quote": "Anna also cinches the waist of her Cos trenchcoat—nodding toward her detective skills—with a Khaite python belt .",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "sweater",
@@ -113,7 +118,8 @@
           "link_status": "sold_out",
           "source_quote": "Anna stays elevated in vibrant knits, like a vintage red-and-blue striped Ralph Lauren Polo sweater and a multicolor argyle crewneck by &Daughter",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "bag",
@@ -126,7 +132,8 @@
           "status": "vintage",
           "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
           "source_note": "Costume designer Mirren Gordon-Crozier to The Setup, Jan 2026 (her own Chanel Cerf tote, 'my prized possession'); her Substack (Jan 2026) says it is worn throughout the show",
-          "source_quote": "Anna stays elevated in vibrant knits, like a vintage red-and-blue striped Ralph Lauren Polo sweater and a multicolor argyle crewneck by &Daughter , and carries a luxurious, but refined Chanel Cerf tote."
+          "source_quote": "Anna stays elevated in vibrant knits, like a vintage red-and-blue striped Ralph Lauren Polo sweater and a multicolor argyle crewneck by &Daughter , and carries a luxurious, but refined Chanel Cerf tote.",
+          "sourced_on": "2026-12-12"
         }
       ]
     },
@@ -152,7 +159,8 @@
           "candidate_url": "https://www.mytheresa.com/us/en/women/khaite-benson-high-rise-wide-leg-jeans-blue-p01077546",
           "source_quote": "Anna’s dressed for battle in dark-wash Khaite jeans and foreboding reds: a wine-hued, ‘80s-referential, and belted and cinched leather jacket and persimmon Sandy Liang sweater.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "sweater",
@@ -165,7 +173,8 @@
           "status": "confirmed",
           "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
           "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: 'persimmon Sandy Liang sweater'",
-          "source_quote": "Anna’s dressed for battle in dark-wash Khaite jeans and foreboding reds: a wine-hued, ‘80s-referential, and belted and cinched leather jacket and persimmon Sandy Liang sweater."
+          "source_quote": "Anna’s dressed for battle in dark-wash Khaite jeans and foreboding reds: a wine-hued, ‘80s-referential, and belted and cinched leather jacket and persimmon Sandy Liang sweater.",
+          "sourced_on": "2026-12-12"
         }
       ]
     }

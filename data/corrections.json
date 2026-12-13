@@ -1,0 +1,18 @@
+{
+  "_about": "Public corrections log, newest first. Rendered at /corrections/. One entry per batch of fixes; say what changed and why, in plain words.",
+  "entries": [
+    {
+      "date": "2026-12-12",
+      "title": "Every piece rechecked against its source",
+      "items": [
+        "Each piece now shows the sentence from its source that names it (\"How we know\").",
+        "34 store links were removed where the source named the kind of piece but not the exact model we had linked. Those pieces now use the source's own words, such as \"python belt\" rather than a model name.",
+        "Store pages for other countries, and prices in other currencies, were removed. All store links are now to US pages.",
+        "8 pieces were removed: 6 named only in a shopping box or a store's listing rather than in any article's text, 1 that the source describes as part of a set (now listed as the set), and 1 whose source only said she \"appeared to be wearing\" it.",
+        "Colors were corrected where the source states a different color than the one we listed: Jessie Buckley's jeans, Lily Collins's Gianvito Rossi mules and a pair of Khaite sandals. Where sources disagree or don't give a color, it is now left blank.",
+        "Sold-out pieces now stay listed, marked sold out, with links to search resale sites.",
+        "One Wikimedia Commons photo was removed because it showed the person's private life. 12 Instagram embeds were removed because the picture belonged to a magazine or photo agency, or because nothing tied the post to the event."
+      ]
+    }
+  ]
+}

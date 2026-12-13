@@ -500,7 +500,9 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
   // paste it into config.affiliate.script_html. Links are still rewritten at build time either way.
   const affScript = ((config.affiliate || {}).script_html || '').trim();
   const OG_IMAGE = { path: '/assets/og-default.png', w: 1200, h: 630, alt: `${SITE}: what they wore on screen and off, and where to buy it` };
-  const DISCLOSURE = `<p class="disclosure">Some links here are affiliate links: we may earn a commission if you buy, at no cost to you. As an Amazon Associate we earn from qualifying purchases. <a href="${u('/about/#disclosure')}">How this works</a></p>`;
+  // The Amazon Associates line appears only once a tracking ID is set.
+  const AMAZON_LINE = TAG ? ' As an Amazon Associate we earn from qualifying purchases.' : '';
+  const DISCLOSURE = `<p class="disclosure">Some links here are affiliate links: we may earn a commission if you buy, at no cost to you.${AMAZON_LINE} <a href="${u('/about/#disclosure')}">How this works</a></p>`;
 
   // Share cards: build lists them in reports/share-cards.json; scripts/render-share-cards.js draws them.
   const shareCards = [];
@@ -541,8 +543,8 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
       ? { path: `/assets/og/${card.key}.jpg`, w: 1200, h: 630, alt: card.alt } : OG_IMAGE;
     if (card) body = body.replace('<!--pin-->', pinBlock(card, p));
     let full = title === SITE ? `${SITE}: Celebrity Outfits and Where to Buy Them` : `${title} | ${SITE}`;
-    if (full.length > 62) full = title;
-    if (full.length > 65) warnings.push(`title over 65 chars (${full.length}): ${full}`);
+    if (full.length > 60) full = title;
+    if (full.length > 60) warnings.push(`title over 60 chars (${full.length}): ${full}`);
     const cr = crumbsHtml(crumbs);
     const ld = [...jsonld, cr.ld].filter(Boolean);
     const nav = [['/celebrities/', 'Celebrities'], ['/shows/', 'Shows'], ['/movies/', 'Movies'], ['/brands/', 'Brands']];
@@ -601,11 +603,13 @@ ${body}
       <a href="${u('/brands/')}">Brands</a>
       ${tourPages.length ? `<a href="${u('/press-tours/')}">Press tours</a>` : ''}
       <a href="${u('/about/')}">How we source</a>
+      <a href="${u('/methods/')}">Methods</a>
+      <a href="${u('/corrections/')}">Corrections</a>
       <a href="${u('/about/#disclosure')}">Disclosure</a>
       <a href="${u('/privacy/')}">Privacy</a>
     </nav>
     <div class="fine">
-      <p>As an Amazon Associate we earn from qualifying purchases. Other retailer links may also earn us a commission.</p>
+      <p>${TAG ? 'As an Amazon Associate we earn from qualifying purchases. Other retailer links may also earn us a commission.' : 'Retailer links may earn us a commission.'}</p>
       <p>An independent site. Not affiliated with, endorsed or sponsored by any actor, studio, network, costume designer, stylist or brand named here. Names are used only to identify the people, the shows, the events and the clothes.</p>
       <p>© ${YEAR} ${esc(SITE)}</p>
     </div>
@@ -652,7 +656,16 @@ ${body}
   const lookWhoHtml = (l) => l.kind === 'appearance'
     ? `${esc(l.celeb.name)} at ${esc(l.event)}${l.date ? `, ${esc(fmtDate(l.date, 'short'))}` : ''}`
     : `${esc(l.celeb ? l.celeb.name : '')} as ${esc(l.character)}, <em>${esc(l.title.title)}</em>${epShort(l)}`;
-  const itemPhoto = (it) => `<a class="item-img" href="${esc(it.shopLink.url)}" ${AFF} tabindex="-1" aria-hidden="true"><img src="${u('/assets/' + it.img.image)}" alt="" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async"></a>`;
+  const itemPhoto = (it) => `<a class="item-img" href="${esc(it.shopLink.url)}" ${AFF} tabindex="-1" aria-hidden="true"><img src="${u('/assets/' + it.img.image)}" alt="${esc(`${[it.brandName, it.name].filter(Boolean).join(' ')}${it.color ? ` in ${it.color}` : ''}, product photo`)}" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async"></a>`;
+  const WHERE_LABEL = { caption: 'photo caption', credit_line: 'credit line', heading: 'headline', brand: "the brand's own page", costume_designer: 'the costume designer' };
+  // "Sourced Dec 12, 2026 · Link checked Dec 12, 2026": when the quote was taken, and the store link's last check.
+  const datesLine = (it) => {
+    const parts = [];
+    if (it.sourced_on) parts.push(`Sourced ${esc(fmtDate(it.sourced_on, 'short'))}`);
+    const linked = it.shop || it.soldOut;
+    if (linked && it.checked_on && (it.link_status !== 'unchecked_blocked' || it.checked_by === 'human')) parts.push(`Link checked ${esc(fmtDate(it.checked_on, 'short'))}`);
+    return parts.length ? `<p class="item-dates">${parts.join(' · ')}</p>` : '';
+  };
   function itemCard(it, { showLook = false, heading = 'h4', id = it.anchor } = {}) {
     const st = STATUS[it.status];
     const look = it.look;
@@ -663,9 +676,11 @@ ${body}
     <${heading} class="item-name">${brandLink(it) ? `<span class="item-brand">${brandLink(it)}</span> ` : ''}${esc(it.name || CATS[it.category])}${id ? ` <a class="anchor" href="#${esc(id)}" aria-label="Link to this piece">#</a>` : ''}</${heading}>
     ${showLook ? `<p class="item-look"><a href="${u(look.url)}">${lookWhoHtml(look)}</a></p>` : ''}
     <p class="item-meta"><span class="badge b-${it.status}" title="${esc(st.long)}">${st.label}</span>${it.price ? ` <span class="price">${esc(it.price)}</span>` : ''}${it.shop && it.color_sold_out ? ' <span class="note">This color is sold out; the store has others.</span>' : ''}</p>
+    ${it.source_quote ? `<p class="how"><span class="how-k">How we know:</span> <q>${esc(clip(it.source_quote, 240))}</q>${WHERE_LABEL[it.source_where] ? ` <span class="how-w">(${WHERE_LABEL[it.source_where]})</span>` : ''}</p>` : ''}
     <p class="item-source">${sourceLine(it)}</p>
+    ${datesLine(it)}
     ${it.piece && it.piece.items.length > 1 ? `<p class="item-also"><a href="${u(it.piece.url)}">Worn in ${it.piece.looks.length} looks</a></p>` : ''}
-    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}>${shopLabel(it)}</a>` : it.soldOut ? `<span class="btn btn-off" aria-disabled="true">Sold out</span>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : 'No current listing found'}</span>`}${it.resale.map((r) => `<a class="btn ghost" href="${esc(r.url)}" ${EXT}>Resale: ${esc(r.label)}</a>`).join('')}${it.soldOut && brandHome(it) ? `<a class="btn ghost" href="${esc(brandHome(it))}" ${EXT}>Shop ${esc(it.brandName)}</a>` : ''}${it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}>Similar at ${esc(s.label)}</a>`).join('')}</p>
+    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}>${shopLabel(it)}</a>` : it.soldOut ? `<span class="btn btn-off" aria-disabled="true">Sold out</span>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : 'No current listing found'}</span>`}${it.resale.map((r) => `<a class="btn ghost" href="${esc(r.url)}" ${EXT}>Resale: ${esc(r.label)}</a>`).join('')}${it.soldOut && brandHome(it) ? `<a class="btn ghost" href="${esc(brandHome(it))}" ${EXT}>Shop ${esc(it.brandName)}</a>` : ''}${it.shop ? '' : it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}>Similar at ${esc(s.label)}</a>`).join('')}</p>
   </div>
 </li>`;
   }
@@ -687,7 +702,8 @@ ${body}
   function lookBlock(l, { heading = 'h3', idPrefix = '', bare = false, withName = false } = {}) {
     const app = l.kind === 'appearance';
     const ep = app ? appearanceMeta(l) : epLabel(l);
-    const paid = l.items.some((it) => it.shop) ? 'Store and Amazon links' : 'Amazon links';
+    const paidKinds = [l.items.some((it) => it.shop) && 'Store', TAG && l.items.some((it) => !it.shop) && 'Amazon'].filter(Boolean);
+    const paid = paidKinds.length ? `${paidKinds.join(' and ')} links` : '';
     const who = app
       ? `${withName ? `${esc(l.celeb.name)} at ` : ''}${l.page && !bare ? `<a href="${u(l.url)}">${esc(l.event)}</a>` : esc(l.event)}`
       : `${esc(l.character)}${l.celeb ? ` <span>${esc(l.celeb.name)}</span>` : ''}`;
@@ -702,7 +718,7 @@ ${body}
     const media = lookMedia(l);
     return media ? `<div class="look-body has-media">${media}${items}</div>` : items;
   })()}
-  <p class="look-disc">${paid} here may earn us a commission. <a href="${u('/about/#disclosure')}">Disclosure</a></p>
+  ${paid ? `<p class="look-disc">${paid} here may earn us a commission. <a href="${u('/about/#disclosure')}">Disclosure</a></p>` : ''}
 </article>`;
   }
   const swatchRow = (items, max = 12) => {
@@ -911,20 +927,40 @@ ${appearances.length ? `<section class="wrap block">
   // ---------- appearance pages ----------
   for (const a of appearances.filter((x) => x.page)) {
     const c = a.celeb;
-    // Titles use the event without its bracketed detail or anything after the first comma;
-    // the page heading keeps the full name. Two pages left alike get their dates.
-    const short = (e) => e.replace(/\s*\([^)]*\)/g, '').split(', ')[0].trim();
+    // Titles use the event without its bracketed detail or anything after the first comma (outside
+    // quotes); the page heading keeps the full name. Pages left alike are told apart by month and
+    // year, or on the same day by the event's own detail ("arrival", "departure").
+    const short = (e) => e.replace(/\s*\([^)]*\)/g, '').replace(/^("[^"]*"|[^,"])*?(?=, )/, (m) => m).split(/, (?=(?:[^"]*"[^"]*")*[^"]*$)/)[0].trim();
     const ev = a.short_event || short(a.event); // short_event: a shorter name for page titles
-    const twin = a.date && c.appearances.some((x) => x !== a && x.page && (x.short_event || short(x.event)) === ev);
-    let title = twin ? `${possessive(c.name)} ${ev} Outfit, ${fmtDate(a.date, 'short')}` : `${possessive(c.name)} ${ev} Outfit: Where to Buy It`;
-    if (title.length > 62) title = `${possessive(c.name)} ${ev} Outfit`;
-    if (title.length > 62) title = `${c.name} at ${ev}`;
+    const twins = c.appearances.filter((x) => x !== a && x.page && (x.short_event || short(x.event)) === ev);
+    let qual = '';
+    if (twins.length) {
+      const sameDay = twins.some((x) => x.date === a.date);
+      const detail = (a.event.match(/\(([^)]+)\)/) || [])[1] || a.event.split(', ').slice(1).join(', ');
+      qual = sameDay ? cap(detail || fmtDate(a.date, 'short')) : (/^\d{4}-\d{2}/.test(a.date || '') ? new Date(`${a.date.slice(0, 7)}-15T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' }) : a.date || '');
+    }
+    const q = qual ? `, ${qual}` : '';
+    const candidates = [
+      ...(a.buyable && !qual ? [`${possessive(c.name)} Outfit at ${ev}: Where to Buy`] : []),
+      `${possessive(c.name)} Outfit at ${ev}${q}`,
+      `${c.name} at ${ev}${q}`,
+      `${c.name}, ${ev}${q}`,
+    ];
+    const title = candidates.find((x) => x.length <= 60) || candidates[candidates.length - 1];
     const pieces = a.items.slice(0, 3).map((it) => [it.brandName, CATS[it.category].toLowerCase()].filter(Boolean).join(' '));
     const more = c.appearances.filter((x) => x !== a).slice(0, 6);
     page({
       path: a.url,
       title,
-      description: `What ${c.name} wore to ${a.event}${a.date ? ` (${fmtDate(a.date)})` : ''}: ${listify(pieces)}${a.items.length > 3 ? ' and more' : ''}, with sources and where to buy each piece.`,
+      description: (() => {
+        // Up to 3 pieces, fewer if the description would run past 160 characters.
+        const tail = a.buyable ? 'with sources and where to buy each piece' : 'with the source for each piece';
+        const when = a.date ? ` (${fmtDate(a.date)})` : '';
+        for (let n = Math.min(3, pieces.length); n >= 1; n--) {
+          const d = `What ${c.name} wore to ${a.event}${when}: ${listify(pieces.slice(0, n))}${a.items.length > n ? ' and more' : ''}, ${tail}.`;
+          if (d.length <= 160 || n === 1) return d;
+        }
+      })(),
       crumbs: [{ name: 'Celebrities', path: '/celebrities/' }, { name: c.name, path: c.url }, { name: a.event, path: a.url }],
       shopping: true,
       noindex: !a.indexable,
@@ -1187,13 +1223,14 @@ ${epNav}</div>`,
   <dl class="legend-list">${Object.entries(STATUS).map(([k, s]) => `<div><dt><span class="badge b-${k}">${s.label}</span></dt><dd>${esc(s.long)}</dd></div>`).join('')}</dl>
   <p>Prices are what the source quoted at the time. Stock changes quickly, so the store's own page has the current price.</p>
   <h2>“Similar on Amazon”</h2>
-  <p>Those buttons run an Amazon search for the piece's color and style. They are not the exact item, and we don't claim they are. They're there for pieces that sold out, cost a fortune or were made for the show.</p>
+  <p>Those buttons run an Amazon search for the piece's color and style. They are not the exact item, and we don't claim they are. They appear only on pieces we have no exact store link for: ones that sold out, were made for the show, or that the source didn't name closely enough to link.</p>
+  <p>The full rules are on our <a href="${u('/methods/')}">methods page</a>; fixes are listed on the <a href="${u('/corrections/')}">corrections page</a>.</p>
   <h2 id="photos">Photos</h2>
   <p>Product photos are the brand's or store's own photo of the piece we link to, and they belong to their owners. Where we don't have one, a color chip drawn from the color the source describes stands in.</p>
   <p>Photos of the people come from two places only. Portraits and some outfit photos are free-licensed photos from Wikimedia Commons, credited to the photographer with their license; they don't mean the person endorses this site or anything on it. Other outfits are shown with the original Instagram post (usually the person's, their stylist's, or the brand's), using Instagram's own embed: the post stays on Instagram and disappears here if it's taken down there. We don't copy screenshots, stills, red-carpet, agency or paparazzi photos.</p>
   <p>If you own a photo shown here and want it removed, tell us and we'll take it down.</p>
   <h2 id="disclosure">How the site makes money</h2>
-  <p>Some links are affiliate links. If you buy something after clicking one, we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Commissions never decide what we list: a piece is listed because a source identified it, whether or not it can be bought.</p>
+  <p>Some links are affiliate links. If you buy something after clicking one, we may earn a commission at no extra cost to you.${AMAZON_LINE} Commissions never decide what we list: a piece is listed because a source identified it, whether or not it can be bought.</p>
   <h2>Independence</h2>
   <p>${esc(SITE)} is independent. It isn't affiliated with, endorsed or sponsored by any actor, studio, network, costume designer or brand named here. Names are used only to identify the shows, the characters and the clothes.</p>
   <p>Our <a href="${u('/privacy/')}">privacy page</a> covers analytics, ads and the cookies retailers set.</p>
@@ -1201,6 +1238,55 @@ ${epNav}</div>`,
   <p>Spotted a wrong identification, or know the costume designer's own word on a piece?${config.contact_email ? ` Email <a href="mailto:${esc(config.contact_email)}">${esc(config.contact_email)}</a>.` : ' Corrections are always welcome.'}</p>
 </section>`,
   });
+
+  // ---------- methods ----------
+  page({
+    path: '/methods/',
+    title: 'Methods: How Each Piece Is Checked',
+    ads: false,
+    description: `The rules ${SITE} follows before a piece goes on the site: which sources count, the quote behind every piece, exact store links only, and how links and photos are checked.`,
+    crumbs: [{ name: 'Methods', path: '/methods/' }],
+    body: `<section class="wrap page-head prose">
+  <h1>Methods</h1>
+  <p class="lede">The rules every piece passes before it's listed. A script checks most of them on every update, and a piece that fails is fixed or taken down.</p>
+  <h2>Which sources count</h2>
+  <p>Costume designers and stylists in interviews; the brand's own posts, product pages and press releases; studio and network press material; and established fashion and entertainment outlets. We don't use outfit-ID sites, gossip sites or fan blogs, and we don't identify clothes from photos ourselves. When a story we cite was republished by Yahoo, AOL or MSN, we name the outlet that wrote it.</p>
+  <h2>The quote behind every piece</h2>
+  <p>Each piece shows the sentence from its source that names it, under “How we know”, with a link to the source. That sentence has to name the brand, the model and the kind of garment we list. Wording that hedges (“appeared to be wearing”, “a similar style”) doesn't count, and neither does a name that appears only in a shopping box or product carousel, because outlets fill those with lookalikes.</p>
+  <h2>Exact links only</h2>
+  <p>We link a store only when the source names the exact piece. If a source says “a Khaite python belt” without naming the model, we list a python belt by Khaite, with no store link. Store links go to US pages, and prices are in US dollars, as quoted by the source or the brand, with the month.</p>
+  <h2>What the labels mean</h2>
+  <dl class="legend-list">${Object.entries(STATUS).map(([k, st]) => `<div><dt><span class="badge b-${k}">${st.label}</span></dt><dd>${esc(st.long)}</dd></div>`).join('')}</dl>
+  <h2>Dates and link checks</h2>
+  <p>“Sourced” is the day we took the quote from the source. “Link checked” is the day a script, or a person in a browser, last opened the store page. We check whether the page still sells the piece, and in the right color. Some stores block automated checks, and we don't try to get around that; those links show a check date only once a person has opened them.</p>
+  <p>When a piece sells out, it stays on the page marked “Sold out”, with searches on resale sites and a link to the brand's store. When a store page disappears, a second store selling the same piece takes its place.</p>
+  <h2>Photos</h2>
+  <p>Product photos are the store's or brand's own photo of the piece we link to. Photos of people are free-licensed photos from Wikimedia Commons, credited to the photographer, or Instagram posts shown with Instagram's own embed. We don't embed posts whose picture belongs to a magazine or a photo agency. For a public appearance, the post has to name the event, or a source has to tie it to the event. Nothing here shows anyone's private life: no family, children, pregnancy, vacations or homes.</p>
+  <h2>“Similar at Amazon”</h2>
+  <p>These are Amazon searches for the piece's color and style, shown only on pieces we have no exact store link for. They are not the piece worn.</p>
+  <h2>Mistakes</h2>
+  <p>Fixes are listed on the <a href="${u('/corrections/')}">corrections page</a>.${config.contact_email ? ` To report one, email <a href="mailto:${esc(config.contact_email)}">${esc(config.contact_email)}</a>.` : ''}</p>
+</section>`,
+  });
+
+  // ---------- corrections ----------
+  {
+    const log = fs.existsSync(path.join(ROOT, 'data/corrections.json')) ? readJSON('data/corrections.json').entries || [] : [];
+    page({
+      path: '/corrections/',
+      title: 'Corrections',
+      ads: false,
+      description: `Every correction ${SITE} has made to its outfit identifications, store links and photos, with the date and what changed.`,
+      crumbs: [{ name: 'Corrections', path: '/corrections/' }],
+      lastmod: log.length ? log[0].date : null,
+      body: `<section class="wrap page-head prose">
+  <h1>Corrections</h1>
+  <p class="lede">When we get something wrong, we fix it and say so here.${config.contact_email ? ` Spotted a mistake? Email <a href="mailto:${esc(config.contact_email)}">${esc(config.contact_email)}</a>.` : ''} Our rules are on the <a href="${u('/methods/')}">methods page</a>.</p>
+  ${log.map((e) => `<h2 id="c-${esc(e.date)}">${esc(fmtDate(e.date))}: ${esc(e.title)}</h2>
+  <ul>${(e.items || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('\n') || '<p>No corrections yet.</p>'}
+</section>`,
+    });
+  }
 
   // ---------- privacy ----------
   {

@@ -31,7 +31,8 @@
           "source_quote": "The \"Zee Dress\" comes in a size range from 2 to 16 and retails for $1,200. It is now available to pre-order at Aliétte's website and is expected to be shipped by Thursday, May 20.",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "tights",
@@ -47,7 +48,8 @@
           "candidate_url": "https://www.shopbop.com/individual-back-seam-tights-wolford/vp/v=1/1599447435.htm",
           "source_quote": "Halfway through the film, Zendaya trades her red carpet look — which delightfully includes a pair of Wolford tights with a back seam that get their own scene — for white underwear and a sheer tank top",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -60,7 +62,8 @@
           "status": "custom",
           "source": "https://www.thecut.com/2021/02/law-roach-on-zendayas-timeless-malcolm-and-marie-costumes.html",
           "source_note": "Costume designer Law Roach to The Cut (Sangeeta Singh-Kurtz), Feb 5, 2021: a custom pair Christian Louboutin made for Zendaya.",
-          "source_quote": "They’re a custom pair of Louboutins that Christian made as a gift for her last year. So Kate’s covered in black crystals."
+          "source_quote": "They’re a custom pair of Louboutins that Christian made as a gift for her last year. So Kate’s covered in black crystals.",
+          "sourced_on": "2026-12-12"
         }
       ],
       "instagram": "https://www.instagram.com/p/CK6fXuslfS1/"
@@ -87,7 +90,8 @@
           "candidate_url": "https://www.ae.com/us/en/p/aerie/tops/tank-tops/aerie-no-bs-tank-top/0441_2469_100",
           "source_quote": "The style that they landed on is refreshingly attainable, a ribbed tank from Aerie .",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         }
       ]
     }

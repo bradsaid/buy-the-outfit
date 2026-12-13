@@ -19,7 +19,8 @@
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/831927/ana-de-armas-bralette-lace-bolero/",
           "source_note": "Hello!, identified, May 2025; Marie Claire also calls it an ivory lace jacket from Celine, May 2025",
-          "source_quote": "For the wholesome outing, the 37-year-old wore CELINE, slipping into a classic pair of vintage-style jeans with a mid-blue wash and high-rise fit by the fashion house. The straight-leg jeans were paired with a ivory-hued floral lace bolero also from the luxury brand - which tied up at the neckline and was layered over a white satin bralette, making for a ghostly yet glamorous casual look."
+          "source_quote": "For the wholesome outing, the 37-year-old wore CELINE, slipping into a classic pair of vintage-style jeans with a mid-blue wash and high-rise fit by the fashion house. The straight-leg jeans were paired with a ivory-hued floral lace bolero also from the luxury brand - which tied up at the neckline and was layered over a white satin bralette, making for a ghostly yet glamorous casual look.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "top",
@@ -35,7 +36,8 @@
           "photo": false,
           "source_quote": "She wore an ivory lace jacket from Celine, layered over a $98 satin bra from Fleur du Mal.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "jeans",
@@ -48,7 +50,8 @@
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/831927/ana-de-armas-bralette-lace-bolero/",
           "source_note": "Hello!, identified, May 2025",
-          "source_quote": "For the wholesome outing, the 37-year-old wore CELINE, slipping into a classic pair of vintage-style jeans with a mid-blue wash and high-rise fit by the fashion house."
+          "source_quote": "For the wholesome outing, the 37-year-old wore CELINE, slipping into a classic pair of vintage-style jeans with a mid-blue wash and high-rise fit by the fashion house.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "bag",
@@ -64,7 +67,8 @@
           "source_quote": "The actor carried Louis Vuitton's Speedy Cargo Vibe in New York City.",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         }
       ],
       "short_event": "Ballerina workout class at Barry's NoHo",

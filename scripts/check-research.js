@@ -100,6 +100,8 @@ function checkItem(it, where, seen) {
   if (it.candidate_url && it.candidate_url === it.product_url) add('WARN', w, 'candidate_url is the same as product_url (drop candidate_url once the link is confirmed)');
   if (it.link_status && !LINK_STATUS.has(it.link_status)) add('ERROR', w, `link_status "${it.link_status}" is not one of ${[...LINK_STATUS].join(', ')}`);
   if (it.checked_by && !CHECKED_BY.has(it.checked_by)) add('ERROR', w, `checked_by "${it.checked_by}" is not script, feed or human`);
+  if (it.source_quote && !it.sourced_on) add('WARN', w, 'no sourced_on (the day the quote was taken from the source)');
+  if (it.sourced_on && !/^\d{4}-\d{2}-\d{2}$/.test(it.sourced_on)) add('ERROR', w, `sourced_on "${it.sourced_on}" isn't YYYY-MM-DD`);
   if (it.checked_on && !/^\d{4}-\d{2}-\d{2}$/.test(it.checked_on)) add('ERROR', w, `checked_on "${it.checked_on}" isn't YYYY-MM-DD`);
   if (!it.color) add('WARN', w, 'no color');
   const key = `${String(it.brand).toLowerCase()}|${String(it.name).toLowerCase()}|${String(it.color).toLowerCase()}`;

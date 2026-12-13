@@ -1,4 +1,4 @@
-Context: I'm building a static site, working name "Find the Look", that lists what actors wore in their shows, films and public appearances, with a source for every identification and a link to buy each piece. Each outfit should show the person wearing it. We can't copy red-carpet, agency or paparazzi photos (agencies sue), so a photo of the person comes from one of two places only:
+Context: I'm building a static site, Celeb Outfit List (celeboutfitlist.com), that lists what actors wore in their shows, films and public appearances, with a source for every identification and a link to buy each piece. Each outfit should show the person wearing it. We can't copy red-carpet, agency or paparazzi photos (agencies sue), so a photo of the person comes from one of two places only:
 
 1. An Instagram post that shows the outfit, embedded with Instagram's own embed (nothing is copied).
 2. A free-licensed photo on Wikimedia Commons (CC BY, CC BY-SA, CC0 or public domain).

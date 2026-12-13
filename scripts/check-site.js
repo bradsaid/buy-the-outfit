@@ -19,6 +19,7 @@ const fail = (file, msg) => fails.push(`${path.relative(DIST, file)}: ${msg}`);
 const FORBIDDEN_TYPES = /^(Offer|AggregateOffer|Review|AggregateRating|Rating)$/;
 const FORBIDDEN_KEYS = new Set(['offers', 'price', 'priceCurrency', 'lowPrice', 'highPrice', 'aggregateRating', 'review', 'reviewRating']);
 const titles = new Map();
+const descs = new Map();
 let blocks = 0, products = 0, indexed = 0, noindexed = 0;
 const sitemap = fs.existsSync(path.join(DIST, 'sitemap.xml')) ? fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8') : '';
 const inSitemap = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname));
@@ -40,7 +41,12 @@ for (const file of files) {
     if (t.length > 60) fail(file, `title over 60 characters (${t.length}): ${t}`);
     if (!noindex) { if (titles.has(t)) fail(file, `same title as ${titles.get(t)}: ${t}`); else titles.set(t, rel); }
   }
-  if (!/<meta name="description" content="[^"]{20,}">/.test(html)) fail(file, 'no meta description');
+  const desc = (html.match(/<meta name="description" content="([^"]*)">/) || [])[1];
+  if (is404) { /* the 404 page needs no description */ }
+  else if (!desc || desc.length < 50) fail(file, 'no meta description (or under 50 characters)');
+  else if (desc.length > 160) fail(file, `meta description over 160 characters (${desc.length})`);
+  else if (!noindex) { if (descs.has(desc)) fail(file, `same meta description as ${descs.get(desc)}`); else descs.set(desc, rel); }
+  for (const m of html.matchAll(/<a class="item-img"[^>]*>\s*<img [^>]*>/g)) if (!/alt="[^"]{10,}"/.test(m[0])) fail(file, 'product photo without alt text');
   if (!is404) {
     if (noindex) { noindexed++; if (inSitemap.has(BASE + rel)) fail(file, 'noindex page is in the sitemap'); }
     else { indexed++; if (!inSitemap.has(BASE + rel)) fail(file, 'indexed page missing from the sitemap'); }

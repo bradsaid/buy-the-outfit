@@ -21,7 +21,8 @@
           "source_note": "W Magazine, identified, Dec 2026; ¡HOLA! (Spanish edition) adds that it is from Alaïa's Spring 2027 collection, Dec 2026",
           "source_quote": "Ayo Edebiri put a polished spin on the going-out top in Chanel, pairing tweed with sleek black trousers, while Navarrette opted for a sculptural, butter-yellow Alaïa look.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "ring",
@@ -37,7 +38,8 @@
           "source_quote": "Navarrette paired the simple gown with several standout David Yurman pieces. She wore the Starburst Bypass Ring in sterling silver with 18-karat yellow gold and pavé diamonds.",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "earrings",
@@ -53,7 +55,8 @@
           "source_quote": "Navarrette paired the simple gown with several standout David Yurman pieces. She wore the Starburst Bypass Ring in sterling silver with 18-karat yellow gold and pavé diamonds.",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -66,7 +69,8 @@
           "status": "identified",
           "source": "https://www.hola.com/us-es/moda/20261201938437/de-zoe-saldana-a-inde-navarrette-las-mejor-vestidas-de-los-premios-gotham-2026/",
           "source_note": "¡HOLA! (Spanish edition), identified, Dec 2026",
-          "source_quote": "Para complementar el look, llevó joyería de David Yurman y zapatos de Stuart Weitzman."
+          "source_quote": "Para complementar el look, llevó joyería de David Yurman y zapatos de Stuart Weitzman.",
+          "sourced_on": "2026-12-12"
         }
       ]
     },
@@ -90,7 +94,8 @@
           "source_note": "Marie Claire, identified with a link to this product (styled by Enrique Melendez), Nov 2026",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "source_quote": "The $120 Vista Wind Track Jacket from Adidas's week-old Adisignature collection with creative advisor Willy Chavarria ."
+          "source_quote": "The $120 Vista Wind Track Jacket from Adidas's week-old Adisignature collection with creative advisor Willy Chavarria .",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shorts",
@@ -103,7 +108,8 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/inde-navarrette-adidas-tracksuit-windbreaker-shorts-heels/",
           "source_note": "Marie Claire, identified as part of her Adidas tracksuit, Nov 2026",
-          "source_quote": "From there, Navarrette traded the matching baggy bottoms for black track shorts with white trim, which showcased her Adidas-branded socks."
+          "source_quote": "From there, Navarrette traded the matching baggy bottoms for black track shorts with white trim, which showcased her Adidas-branded socks.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -119,7 +125,8 @@
           "source_quote": "Twisting her Adidas tracksuit into a more elevated, sporty-chic serve, Navarrette slipped her socks into Jimmy Choo's patent leather Scarlett 95 Pumps.",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "bag",
@@ -132,9 +139,11 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/inde-navarrette-adidas-tracksuit-windbreaker-shorts-heels/",
           "source_note": "Marie Claire, identified, Nov 2026",
-          "source_quote": "For her finishing touches, she accessorized with wired headphones, sunglasses, and Dior's celebrity-beloved Cigale Bag ."
+          "source_quote": "For her finishing touches, she accessorized with wired headphones, sunglasses, and Dior's celebrity-beloved Cigale Bag .",
+          "sourced_on": "2026-12-12"
         }
-      ]
+      ],
+      "short_event": "SNL street style"
     },
     {
       "date": "2026-09-12",
@@ -157,7 +166,8 @@
           "source_quote": "The Obsession actress sported the Apollo by Tiffany & Co. pendant in gold and platinum, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings.",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "ring",
@@ -173,7 +183,8 @@
           "checked_on": "2026-12-12",
           "checked_by": "script",
           "source_quote": "The Obsession actress sported the Apollo by Tiffany & Co. pendant in gold and platinum, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings.",
-          "link_status": "live"
+          "link_status": "live",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "necklace",
@@ -186,7 +197,8 @@
           "status": "identified",
           "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
           "source_note": "Complex, identified, Sep 2026",
-          "source_quote": "The Obsession actress sported the Apollo by Tiffany & Co. pendant in gold and platinum, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings."
+          "source_quote": "The Obsession actress sported the Apollo by Tiffany & Co. pendant in gold and platinum, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings.",
+          "sourced_on": "2026-12-12"
         }
       ]
     },
@@ -210,7 +222,8 @@
           "source_note": "W Magazine, identified with a link to this product, Jun 2026; Tatler Asia also names the wine-red Scene bag, Aug 2026",
           "source_quote": "Of course, like other guests including Julia Fox and Jemima Kirke, Navarrette toted Jacobs’ newly released Scene bag . The actor’s shoulder bag iteration was crafted in wine-red leather with curved gold hardware, smoothly complementing her outfit’s red tones.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "jacket",
@@ -223,7 +236,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/inde-navarette-marc-jacobs-fashion-show-cherry",
           "source_note": "W Magazine, identified as Marc Jacobs Spring 2026, Jun 2026",
-          "source_quote": "The young actor made her front row debut at the New York Public Library for Marc Jacobs ’ spring 2027 runway show with an overwhelmingly cheerful vibe, far from her menacing breakout role in Curry Barker’s Obsession. While arriving to the show in midtown, Navarrette stepped out in a matching denim jacket and wide-leg jeans from Jacobs’ spring 2026 collection."
+          "source_quote": "The young actor made her front row debut at the New York Public Library for Marc Jacobs ’ spring 2027 runway show with an overwhelmingly cheerful vibe, far from her menacing breakout role in Curry Barker’s Obsession. While arriving to the show in midtown, Navarrette stepped out in a matching denim jacket and wide-leg jeans from Jacobs’ spring 2026 collection.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "jeans",
@@ -236,7 +250,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/inde-navarette-marc-jacobs-fashion-show-cherry",
           "source_note": "W Magazine, identified as Marc Jacobs Spring 2026, Jun 2026",
-          "source_quote": "The young actor made her front row debut at the New York Public Library for Marc Jacobs ’ spring 2027 runway show with an overwhelmingly cheerful vibe, far from her menacing breakout role in Curry Barker’s Obsession. While arriving to the show in midtown, Navarrette stepped out in a matching denim jacket and wide-leg jeans from Jacobs’ spring 2026 collection."
+          "source_quote": "The young actor made her front row debut at the New York Public Library for Marc Jacobs ’ spring 2027 runway show with an overwhelmingly cheerful vibe, far from her menacing breakout role in Curry Barker’s Obsession. While arriving to the show in midtown, Navarrette stepped out in a matching denim jacket and wide-leg jeans from Jacobs’ spring 2026 collection.",
+          "sourced_on": "2026-12-12"
         }
       ]
     }

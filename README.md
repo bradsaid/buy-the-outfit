@@ -1,4 +1,4 @@
-# Find the Look (working name)
+# Celeb Outfit List (celeboutfitlist.com)
 
 A static site listing what actors wore in their TV shows, films and public appearances. Every piece links its source, carries a label for how sure the identification is, and links to a store (or a "similar on Amazon" search), with the store's own product photo.
 

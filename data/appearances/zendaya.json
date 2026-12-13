@@ -22,7 +22,8 @@
           "source_quote": "Since the python-printed pieces from the On x Zendaya collaboration sold out weeks ago (including the long-sleeve shirt she wore to the 2026 WNBA Finals ), her loyal stylist, Law Roach , sourced the Italian label for the Lizy Blazer and Pants, both of which are still available to shop (if you have $1,110, that is). Zendaya posed for Law Roach in a snakeskin suit from Aniye Records.",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "pants",
@@ -38,7 +39,8 @@
           "source_quote": "Since the python-printed pieces from the On x Zendaya collaboration sold out weeks ago (including the long-sleeve shirt she wore to the 2026 WNBA Finals ), her loyal stylist, Law Roach , sourced the Italian label for the Lizy Blazer and Pants, both of which are still available to shop (if you have $1,110, that is). Zendaya posed for Law Roach in a snakeskin suit from Aniye Records.",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -51,7 +53,8 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-press-tour-snakeskin-suit-aniye-records/",
           "source_note": "Marie Claire, identified, Dec 2026; W Magazine also names Le Silla pumps, Dec 2026",
-          "source_quote": "While the elongated legs featured billowy, ruffled hems, they didn't camouflage the razor-sharp Le Silla stilettos."
+          "source_quote": "While the elongated legs featured billowy, ruffled hems, they didn't camouflage the razor-sharp Le Silla stilettos.",
+          "sourced_on": "2026-12-12"
         }
       ],
       "tour": "Dune: Part Three"
@@ -74,7 +77,8 @@
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
           "source_note": "The Zoe Report, identified as Coach Fall 2026 (styled by Law Roach), Jul 2026; Tatler Asia also credits a Coach red button-down, Aug 2026",
-          "source_quote": "Later on, the actress was sharply suited in a red collared shirt and black trousers from Coach’s Fall 2026 collection while in Shanghai."
+          "source_quote": "Later on, the actress was sharply suited in a red collared shirt and black trousers from Coach’s Fall 2026 collection while in Shanghai.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "pants",
@@ -87,7 +91,8 @@
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
           "source_note": "The Zoe Report, identified as Coach Fall 2026, Jul 2026",
-          "source_quote": "Later on, the actress was sharply suited in a red collared shirt and black trousers from Coach’s Fall 2026 collection while in Shanghai."
+          "source_quote": "Later on, the actress was sharply suited in a red collared shirt and black trousers from Coach’s Fall 2026 collection while in Shanghai.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "tie",
@@ -100,7 +105,8 @@
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
           "source_note": "The Zoe Report, identified as part of the Coach Fall 2026 runway look, Jul 2026",
-          "source_quote": "The runway look’s beige leather tie brought a modern edge to the sartorial set, which Roach paired with Christian Louboutin’s white Miss Z pumps and diamond stud earrings. Courtesy of Coach"
+          "source_quote": "The runway look’s beige leather tie brought a modern edge to the sartorial set, which Roach paired with Christian Louboutin’s white Miss Z pumps and diamond stud earrings. Courtesy of Coach",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -116,11 +122,13 @@
           "source_quote": "The runway look’s beige leather tie brought a modern edge to the sartorial set, which Roach paired with Christian Louboutin’s white Miss Z pumps and diamond stud earrings.",
           "checked_on": "2026-12-12",
           "checked_by": "script",
-          "link_status": "live"
+          "link_status": "live",
+          "sourced_on": "2026-12-12"
         }
       ],
       "instagram": "https://www.instagram.com/p/DbMzWOUhLYx/",
-      "tour": "Spider-Man: Brand New Day"
+      "tour": "Spider-Man: Brand New Day",
+      "short_event": "Brand New Day Shanghai press day"
     },
     {
       "date": "2026-07",
@@ -140,7 +148,8 @@
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
           "source_note": "The Zoe Report, identified from Law Roach's Instagram Story, Jul 2026",
-          "source_quote": "While doing press in Shanghai, Roach shared an Instagram Story video of the actress before she stepped out in a black Conner Ives suit. The look included a structured blazer with collared silk trim, creating the illusion of an untucked shirt."
+          "source_quote": "While doing press in Shanghai, Roach shared an Instagram Story video of the actress before she stepped out in a black Conner Ives suit. The look included a structured blazer with collared silk trim, creating the illusion of an untucked shirt.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -155,10 +164,12 @@
           "source_note": "The Zoe Report, identified with a link to Khaite's Miles Loafer 35 in black leather, Jul 2026",
           "source_quote": "Khaite’s rounded Miles loafers gave the look an easygoing finish, and also marked a departure from Zendaya’s back-to-back stilettos.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         }
       ],
-      "tour": "Spider-Man: Brand New Day"
+      "tour": "Spider-Man: Brand New Day",
+      "short_event": "Brand New Day Shanghai press day"
     },
     {
       "date": "2026-06-17",
@@ -178,7 +189,8 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-spider-man-brand-new-day-amsterdam-louis-vuitton-cruise-2027/",
           "source_note": "Marie Claire, identified as Look 3 from the Louis Vuitton Cruise 2027 show (styled by Law Roach), Jun 2026; The Zoe Report also credits Louis Vuitton",
-          "source_quote": "A model wore Zendaya's tailcoat on the Louis Vuitton Cruise 2027 runway."
+          "source_quote": "A model wore Zendaya's tailcoat on the Louis Vuitton Cruise 2027 runway.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "skirt",
@@ -191,7 +203,8 @@
           "status": "custom",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-spider-man-brand-new-day-amsterdam-louis-vuitton-cruise-2027/",
           "source_note": "Marie Claire, identified as a Cruise 2027 skirt cropped and altered for her, Jun 2026; The Zoe Report calls it a customized red leather miniskirt",
-          "source_quote": "On June 17, Z's Louis Vuitton tailcoat and Spider-Man red skirt brought superhero shades to Amsterdam."
+          "source_quote": "On June 17, Z's Louis Vuitton tailcoat and Spider-Man red skirt brought superhero shades to Amsterdam.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -204,7 +217,8 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-spider-man-brand-new-day-amsterdam-louis-vuitton-cruise-2027/",
           "source_note": "Marie Claire, identified, Jun 2026",
-          "source_quote": "The Louis Vuitton look initially came with chunky two-tone sneakers, but they traded places with stark white pumps in Zendaya's outfit. Pointy toe boxes and ultra-slim, red-bottom stilettos belonged to her beloved Christian Louboutin So Kates."
+          "source_quote": "The Louis Vuitton look initially came with chunky two-tone sneakers, but they traded places with stark white pumps in Zendaya's outfit. Pointy toe boxes and ultra-slim, red-bottom stilettos belonged to her beloved Christian Louboutin So Kates.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "earrings",
@@ -220,7 +234,8 @@
           "candidate_url": "https://www.tiffany.com/jewelry/earrings/tiffany-hardwear-18k-white-gold-round-brilliant-diamonds-earrings-70353148.html",
           "source_quote": "Instead, $22,800 pavé diamond earrings from Tiffany & Co. met the sparkle quota and then some.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         }
       ],
       "tour": "Spider-Man: Brand New Day"
@@ -243,7 +258,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/zendaya-tom-holland-spider-man-little-black-dress",
           "source_note": "W Magazine, identified as Christian Cowan Fall 2026 (styled by Law Roach), Jun 2026; Marie Claire and The Zoe Report also credit Christian Cowan",
-          "source_quote": "For her first tour stop in Madrid, Zendaya hit the red carpet in a swishing black Christian Cowan dress. Hailing from the designer’s fall 2026 collection, the strapless piece featured a corseted bodice with a subtly pointed neckline and asymmetric skirt."
+          "source_quote": "For her first tour stop in Madrid, Zendaya hit the red carpet in a swishing black Christian Cowan dress. Hailing from the designer’s fall 2026 collection, the strapless piece featured a corseted bodice with a subtly pointed neckline and asymmetric skirt.",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -258,7 +274,8 @@
           "source_quote": "A coordinating pair of Christian Louboutin’s black leather So Kate pumps—a longtime staple of Zendaya’s on the red carpet, including her first Spider-Man premiere in 2017— completed her ensemble.",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "earrings",
@@ -274,7 +291,8 @@
           "candidate_url": "https://marissacollections.com/products/stefere-diamond-sapphire-long-line-earrings",
           "source_quote": "Even her accessories felt decidedly method, especially $19,510 diamond and sapphire earrings from Stefere .",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         }
       ],
       "instagram": "https://www.instagram.com/p/DZmiXODpM5X/",
@@ -298,7 +316,8 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
           "source_note": "Marie Claire, identified as a Louis Vuitton Spring 2026 two-piece (styled by Law Roach), Mar 2026",
-          "source_quote": "March 10's Louis Vuitton runway show revived her bridal era at Paris Fashion Week instead: Zendaya arrived in a white, bubble-hem skirt set, which looked fresh from a courthouse wedding ."
+          "source_quote": "March 10's Louis Vuitton runway show revived her bridal era at Paris Fashion Week instead: Zendaya arrived in a white, bubble-hem skirt set, which looked fresh from a courthouse wedding .",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "ring",
@@ -314,7 +333,8 @@
           "checked_on": "2026-12-12",
           "checked_by": "script",
           "source_quote": "Zendaya layered Cartier's $4,200 Clash de Cartier Ring on top, instead of the estimated $120,000 trendsetter.",
-          "link_status": "live"
+          "link_status": "live",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "earrings",
@@ -330,7 +350,8 @@
           "source_quote": "Zendaya layered Cartier's $4,200 Clash de Cartier Ring on top, instead of the estimated $120,000 trendsetter.",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "bracelet",
@@ -346,7 +367,8 @@
           "source_quote": "Zendaya layered Cartier's $4,200 Clash de Cartier Ring on top, instead of the estimated $120,000 trendsetter.",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "bracelet",
@@ -361,7 +383,8 @@
           "source_quote": "To complement the mixed-metal nature of her ring stack, Zendaya styled Cartier's Love Unlimited Bracelet—the $9,400 bangle she wore for a The Drama photoshoot last week—in 18k yellow gold.",
           "link_status": "live",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         }
       ]
     },
@@ -385,7 +408,8 @@
           "source_quote": "On Zendaya: Tory Sport Tech Pique Chevron Polo ($138) and Side-Stripe Tennis Skirt ($148); Christian Louboutin Kate 100 Leather Pumps ($795); Bulgari Serpenti Viper 18k White Gold & 3.04 TCW Diamond Bracelet ($39400)",
           "checked_on": "2026-12-12",
           "checked_by": "script",
-          "link_status": "live"
+          "link_status": "live",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "skirt",
@@ -400,7 +424,8 @@
           "source_quote": "On Zendaya: Tory Sport Tech Pique Chevron Polo ($138) and Side-Stripe Tennis Skirt ($148); Christian Louboutin Kate 100 Leather Pumps ($795); Bulgari Serpenti Viper 18k White Gold & 3.04 TCW Diamond Bracelet ($39400)",
           "checked_on": "2026-12-12",
           "checked_by": "script",
-          "link_status": "live"
+          "link_status": "live",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -418,7 +443,8 @@
           "source_quote": "On Zendaya: Tory Sport Tech Pique Chevron Polo ($138) and Side-Stripe Tennis Skirt ($148); Christian Louboutin Kate 100 Leather Pumps ($795); Bulgari Serpenti Viper 18k White Gold & 3.04 TCW Diamond Bracelet ($39400)",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "bracelet",
@@ -433,7 +459,8 @@
           "source_quote": "On Zendaya: Tory Sport Tech Pique Chevron Polo ($138) and Side-Stripe Tennis Skirt ($148); Christian Louboutin Kate 100 Leather Pumps ($795); Bulgari Serpenti Viper 18k White Gold & 3.04 TCW Diamond Bracelet ($39400)",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         }
       ],
       "instagram": "https://www.instagram.com/p/C6JiSo5AztA/",

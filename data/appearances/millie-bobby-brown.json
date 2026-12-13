@@ -19,7 +19,8 @@
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/millie-bobby-brown-thong-wedge-sandals-1239062674/",
           "source_note": "Footwear News (WWD), identified, Jul 2026; ¡HOLA! USA also credits Donde Esteban, Jul 2026",
-          "source_quote": "Brown’s sandals were a minimalist complement to a dress from Donde Esteban. The Flores silk chiffon long dress features hand-painted blooms in a variety of dreamy shades."
+          "source_quote": "Brown’s sandals were a minimalist complement to a dress from Donde Esteban. The Flores silk chiffon long dress features hand-painted blooms in a variety of dreamy shades.",
+          "sourced_on": "2026-12-12"
         }
       ]
     },
@@ -43,7 +44,8 @@
           "source_note": "Marie Claire, identified, Jun 2026; E! Online also credits Mirror Palais, Jun 2026",
           "source_quote": "She looked ready for a romantic, end-of-vacation dinner with her husband, Jake Bongiovi, in the matching Amantes set from Mirror Palais. Both separates were almost completely sheer, starting with an almost sold-out long-sleeve.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "skirt",
@@ -58,7 +60,8 @@
           "source_note": "Marie Claire, identified, Jun 2026",
           "source_quote": "She looked ready for a romantic, end-of-vacation dinner with her husband, Jake Bongiovi, in the matching Amantes set from Mirror Palais. … Brown coupled her top with the knee-length skirt, which featured the same mesh-and-lace combination.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "shoes",
@@ -74,7 +77,8 @@
           "source_quote": "The 22-year-old completed her outfit with Studio Amelia's Wishbone 90 Heel in beige and a floral head scarf.",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
-          "checked_by": "script"
+          "checked_by": "script",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "scarf",
@@ -87,10 +91,12 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/millie-bobby-brown-enola-holmes-3-after-party-naked-skirt-set/",
           "source_note": "Marie Claire, identified, Jun 2026; E! Online describes a floral head scarf, Jun 2026",
-          "source_quote": "To finish, she upped the Euro summer-ready energy with NYC-based brand Epona Valley 's take on the head scarf trend tied around her beachy waves."
+          "source_quote": "To finish, she upped the Euro summer-ready energy with NYC-based brand Epona Valley 's take on the head scarf trend tied around her beachy waves.",
+          "sourced_on": "2026-12-12"
         }
       ],
-      "tour": "Enola Holmes 3"
+      "tour": "Enola Holmes 3",
+      "short_event": "Enola Holmes 3 premiere after-party"
     },
     {
       "date": "2025-12-07",
@@ -113,7 +119,8 @@
           "link_status": "live",
           "checked_by": "script",
           "source_quote": "For her talk show visit, Brown chose a black pointelle catsuit from Manière De Voir, which featured a chunky leather belt",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-12",
+          "sourced_on": "2026-12-12"
         }
       ],
       "instagram": "https://www.instagram.com/p/DR_PWOgDlvU/"
@@ -139,7 +146,8 @@
           "checked_on": "2026-12-12",
           "checked_by": "script",
           "source_quote": "For the exclusive beauty event, the mother-of-one slipped into Tiger Mist’s Octavia Mini Dress, featuring a crimson colourway, 90s-inspired strap detailing, a romantic, sprawling floral design and a body-sculpting cut.",
-          "link_status": "live"
+          "link_status": "live",
+          "sourced_on": "2026-12-12"
         }
       ],
       "instagram": "https://www.instagram.com/p/DQ7ItATDoQK/"

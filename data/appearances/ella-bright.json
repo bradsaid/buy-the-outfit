@@ -22,7 +22,8 @@
           "photo": false,
           "source_quote": "Bright declared herself a style star to watch in a little lemon yellow dress on May 21. ... Croysdill sourced Emilia Wickstead (perhaps an homage to her client’s London girl roots) for a fitted, four-figure style sculpted from silky-smooth moiré fabric.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "sourced_on": "2026-12-12"
         },
         {
           "category": "bag",
@@ -38,7 +39,8 @@
           "source_quote": "To finish, she accessorized with patent leather, block-heel pumps, the matching Mini Charlie Crossbody Bag from Tory Burch , oversize hoop earrings, and slim sunglasses.",
           "checked_on": "2026-12-12",
           "checked_by": "script",
-          "link_status": "live"
+          "link_status": "live",
+          "sourced_on": "2026-12-12"
         }
       ]
     }
