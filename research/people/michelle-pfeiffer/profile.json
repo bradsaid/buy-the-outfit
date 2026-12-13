@@ -1,0 +1,176 @@
+{
+  "celebs": [
+    {
+      "slug": "michelle-pfeiffer",
+      "name": "Michelle Pfeiffer",
+      "department": "women",
+      "bio": "Michelle Pfeiffer broke through as Elvira Hancock in Scarface (1983) and became one of Hollywood's leading stars of the late 1980s and 1990s in The Witches of Eastwick, Dangerous Liaisons, The Fabulous Baker Boys, Batman Returns and The Age of Innocence. She won a BAFTA for Dangerous Liaisons and a Golden Globe for The Fabulous Baker Boys, and has earned three Academy Award nominations (Dangerous Liaisons, The Fabulous Baker Boys and Love Field) and three Primetime Emmy nominations. Since returning to the screen in 2017 she has played Janet van Dyne in Marvel's Ant-Man films and Betty Ford in The First Lady, and in 2026 she leads Paramount+'s The Madison and plays Shyanne in Apple TV's Margo's Got Money Troubles.",
+      "bio_source": "https://en.wikipedia.org/wiki/Michelle_Pfeiffer",
+      "credits": [
+        {"title": "The Madison", "year": "2026–", "type": "series", "role": "Stacy Clyburn", "network": "Paramount+"},
+        {"title": "Margo's Got Money Troubles", "year": "2026–", "type": "series", "role": "Shyanne Millet", "network": "Apple TV"},
+        {"title": "Oh. What. Fun.", "year": "2025", "type": "film", "role": "Claire Clauster", "network": "Amazon MGM Studios / Prime Video"},
+        {"title": "Ant-Man and the Wasp: Quantumania", "year": "2023", "type": "film", "role": "Janet Van Dyne / Wasp", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "The First Lady", "year": "2022", "type": "series", "role": "Betty Ford", "network": "Showtime"},
+        {"title": "French Exit", "year": "2020", "type": "film", "role": "Frances Price", "network": "Sony Pictures Classics"},
+        {"title": "Maleficent: Mistress of Evil", "year": "2019", "type": "film", "role": "Queen Ingrith", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "Ant-Man and the Wasp", "year": "2018", "type": "film", "role": "Janet Van Dyne / Wasp", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "Murder on the Orient Express", "year": "2017", "type": "film", "role": "Caroline Hubbard", "network": "20th Century Fox"},
+        {"title": "Mother!", "year": "2017", "type": "film", "role": "Woman", "network": "Paramount Pictures"},
+        {"title": "The Wizard of Lies", "year": "2017", "type": "film", "role": "Ruth Madoff", "network": "HBO"},
+        {"title": "The Family", "year": "2013", "type": "film", "role": "Maggie Blake", "network": "Relativity Media"},
+        {"title": "Dark Shadows", "year": "2012", "type": "film", "role": "Elizabeth Collins Stoddard", "network": "Warner Bros. Pictures"},
+        {"title": "Stardust", "year": "2007", "type": "film", "role": "Lamia", "network": "Paramount Pictures"},
+        {"title": "Hairspray", "year": "2007", "type": "film", "role": "Velma Von Tussle", "network": "New Line Cinema"},
+        {"title": "White Oleander", "year": "2002", "type": "film", "role": "Ingrid Magnussen", "network": "Warner Bros. Pictures"},
+        {"title": "What Lies Beneath", "year": "2000", "type": "film", "role": "Claire Spencer", "network": "DreamWorks Pictures"},
+        {"title": "Dangerous Minds", "year": "1995", "type": "film", "role": "LouAnne Johnson", "network": "Buena Vista Pictures Distribution"},
+        {"title": "The Age of Innocence", "year": "1993", "type": "film", "role": "Countess Ellen Olenska", "network": "Columbia Pictures"},
+        {"title": "Love Field", "year": "1992", "type": "film", "role": "Lurene Hallett", "network": "Orion Pictures"},
+        {"title": "Batman Returns", "year": "1992", "type": "film", "role": "Selina Kyle / Catwoman", "network": "Warner Bros."},
+        {"title": "The Fabulous Baker Boys", "year": "1989", "type": "film", "role": "Susie Diamond", "network": "20th Century Fox"},
+        {"title": "Dangerous Liaisons", "year": "1988", "type": "film", "role": "Madame Marie de Tourvel", "network": "Warner Bros."},
+        {"title": "The Witches of Eastwick", "year": "1987", "type": "film", "role": "Sukie Ridgemont", "network": "Warner Bros."},
+        {"title": "Scarface", "year": "1983", "type": "film", "role": "Elvira Hancock", "network": "Universal Pictures"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Michelle_Pfeiffer_filmography",
+      "stylists": [
+        {"name": "Samantha McMillen", "source": "https://www.wmagazine.com/fashion/michelle-pfeiffer-velvet-fforme-margots-got-money-troubles"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "The Madison", "slug": "the-madison", "type": "series", "years": "2026–", "network": "Paramount+",
+      "costume_designers": ["Emma Potter"], "costume_source": "https://theankler.com/?p=37515",
+      "coverage": "low",
+      "articles": ["https://theankler.com/?p=37515"]
+    },
+    {
+      "title": "Margo's Got Money Troubles", "slug": "margos-got-money-troubles", "type": "series", "years": "2026–", "network": "Apple TV",
+      "costume_designers": ["Mirren Gordon-Crozier"], "costume_source": "https://www.wmagazine.com/culture/margos-got-money-troubles-elle-fanning-costumes-photos",
+      "coverage": "low",
+      "articles": ["https://www.wmagazine.com/culture/margos-got-money-troubles-elle-fanning-costumes-photos"]
+    },
+    {
+      "title": "Oh. What. Fun.", "slug": "oh-what-fun", "type": "film", "years": "2025", "network": "Amazon MGM Studios / Prime Video",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "French Exit", "slug": "french-exit", "type": "film", "years": "2020", "network": "Sony Pictures Classics",
+      "costume_designers": ["Jane Petrie"], "costume_source": "https://www.rogerebert.com/reviews/french-exit-movie-review-2021",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Mother!", "slug": "mother", "type": "film", "years": "2017", "network": "Paramount Pictures",
+      "costume_designers": ["Danny Glicker"], "costume_source": "https://latenighter.com/?p=28039",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Wizard of Lies", "slug": "the-wizard-of-lies", "type": "film", "years": "2017", "network": "HBO",
+      "costume_designers": [], "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-12", "event": "18th annual Film Benefit presented by Chanel", "place": "Museum of Modern Art, New York", "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/chanel-2026-moma-film-benefit-celebrity-outfits",
+        "https://www.hellomagazine.com/us/934764/michelle-pfeiffer-68-stuns-in-plunging-black-outfit-as-hollywood-stars-turn-out-for-glamorous-chanel-gala/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-14", "event": "78th Primetime Emmy Awards", "place": "Peacock Theater, Los Angeles", "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/us/923937/michelle-pfeiffer-stuns-in-slinky-gown-and-larger-than-life-hoops/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-08-20", "event": "The Tonight Show Starring Jimmy Fallon", "place": "New York", "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/michelle-pfeiffer-velvet-fforme-margots-got-money-troubles",
+        "https://www.womanandhome.com/fashion/fashion-news/michelle-pfeiffer-velvet-co-ord/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-01", "event": "Gotham Television Awards", "place": "New York", "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/us/904917/michelle-pfeiffer-68-looks-incredible-at-star-studded-awards/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04", "event": "SiriusXM Front Row with the cast of Margo's Got Money Troubles", "place": "New York", "kind": "press tour",
+      "articles": [
+        "https://www.aol.com/articles/elle-fanning-slouchy-straight-off-153930673.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-12", "event": "Margo's Got Money Troubles premiere at SXSW", "place": "Paramount Theater, Austin", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/michelle-pfeiffer-best-red-carpet-style-dresses-photos",
+        "https://www.hellomagazine.com/fashion/celebrity-style/889249/demi-moore-and-michelle-pfeiffer-lead-best-dressed-at-sxsw-festival-2026/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-09", "event": "The Madison New York premiere", "place": "Jazz at Lincoln Center, New York", "kind": "premiere",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/michelle-pfeiffer-double-leather-outfit/",
+        "https://www.wmagazine.com/fashion/michelle-pfeiffer-best-red-carpet-style-dresses-photos",
+        "https://www.hellomagazine.com/fashion/celebrity-style/888455/michelle-pfeiffer-makes-rare-appearance-with-famous-husband-david-e-kelley/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-04", "event": "The Madison UK premiere", "place": "London", "kind": "premiere",
+      "articles": [
+        "https://www.foxnews.com/entertainment/michelle-pfeiffer-67-has-social-media-buzzing-about-how-shes-still-incredibly-beautiful"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-03", "event": "Saint Laurent Fall/Winter 2026 show, Paris Fashion Week", "place": "Paris", "kind": "fashion show",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/best-celebrity-shoes-paris-fashion-215244543.html",
+        "https://www.hellomagazine.com/us/887398/michelle-pfeiffer-stuns-in-silky-ensemble-as-she-approaches-birthday/",
+        "https://www.foxnews.com/entertainment/michelle-pfeiffer-67-has-social-media-buzzing-about-how-shes-still-incredibly-beautiful"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-02", "event": "Oh. What. Fun. New York premiere", "place": "New York", "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/michelle-pfeiffer-best-red-carpet-style-dresses-photos",
+        "https://www.womanandhome.com/fashion/fashion-news/michelle-pfeiffer-tailoring-trend-blazer-and-suit-trousers/",
+        "https://www.hellomagazine.com/celebrities/870861/80s-movie-star-67-who-starred-opposite-al-pacino-looks-ageless-in-latest-appearance"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-04-25", "event": "TCM hand and footprint ceremony, TCM Classic Film Festival", "place": "TCL Chinese Theatre, Los Angeles", "kind": "event",
+      "articles": [
+        "https://www.women.com/2079659/michelle-pfeiffer-stunning-suiting-moments/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-01-27", "event": "33rd EMA Awards Gala", "place": "Sunset Las Palmas Studios, Los Angeles", "kind": "award show",
+      "articles": [
+        "https://www.green4ema.org/impact-network-blog/the-33rd-ema-awards-sustainable-fashion-roundup",
+        "https://www.women.com/2079659/michelle-pfeiffer-stunning-suiting-moments/"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}
