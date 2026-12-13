@@ -1,0 +1,6 @@
+# Ella Beatty: posts notes (2026-12-12)
+
+Matched 0 of 1 outfits.
+
+## Not matched
+- **Through Her Lens luncheon, Locanda Verde, 2026-09-22 (Chanel black leather jacket, mules):** The Marie Claire source article has no Instagram embed; its photo of her (black collarless leather jacket, white tank, faded black jeans, black-and-white square-toe mules, hedge wall) is credited to Chanel. I curl'd both W Magazine 2026 event pages, WWD (Sep 23), Bustle, L'Officiel, tribecafilm.com/through-her-lens, The Tab, Entertainment Now's red-carpet roundup, Glam and Marie Claire's "Who is Ella Beatty". None embeds a post from the luncheon. WWD and Haute Living credit their photos to Getty/WireImage. Haute Living returned 403, so I left it alone. Her account is @ellabeattyy (public, confirmed by Marie Claire), but its profile page lists no posts without a login, and web searches limited to instagram.com never return her posts. No stylist is known, and searches found no Chanel or Tribeca post from this event. Commons: Category:Ella_Beatty holds only EllaBeatty-byPhilipRomano.jpg (The Balusters opening, 2026-04-21), and Ella_Beatty_in_2025/2026 are empty. Untried: someone checking @ellabeattyy's grid for Sep 22-25, 2026 in a browser.

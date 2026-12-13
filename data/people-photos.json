@@ -321,6 +321,20 @@
       "date": "2026-01-25",
       "restrictions": "personality",
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:EllaBeatty-byPhilipRomano.jpg": {
+      "image": "people/ellabeatty-byphilipromano-ba136f.jpg",
+      "w": 399,
+      "h": 600,
+      "title": "File:EllaBeatty-byPhilipRomano.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:EllaBeatty-byPhilipRomano.jpg",
+      "artist": "PhilipRomanoPhoto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Ella Beatty at the Opening Night of \"The Balusters\" on Broadway - April 21, 2026",
+      "date": "2026-04-21",
+      "restrictions": "personality",
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -345,7 +359,8 @@
     "meryl-streep": "https://commons.wikimedia.org/wiki/File:The_Laundromat_09_(48816216163).jpg",
     "florence-pugh": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg",
     "mckenna-grace": "https://commons.wikimedia.org/wiki/File:McKenna_Grace_at_WWD_Style_Awards_2026.jpg",
-    "zoey-deutch": "https://commons.wikimedia.org/wiki/File:Zoey_Deutch_at_the_Sundance_Film_Festival_(cropped).jpg"
+    "zoey-deutch": "https://commons.wikimedia.org/wiki/File:Zoey_Deutch_at_the_Sundance_Film_Festival_(cropped).jpg",
+    "ella-beatty": "https://commons.wikimedia.org/wiki/File:EllaBeatty-byPhilipRomano.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
