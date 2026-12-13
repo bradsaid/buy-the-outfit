@@ -1,0 +1,112 @@
+{
+  "titles": [
+    {
+      "slug": "voicemails-for-isabelle",
+      "title": "Voicemails for Isabelle",
+      "type": "film",
+      "years": "2026",
+      "network": "Netflix",
+      "costume_designers": [
+        "Carla Hetland"
+      ],
+      "costume_source": "https://innovative-production.com/production/production-headlines/carla-hetland-wwd-vfi/"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "zoey-deutch",
+      "title": "voicemails-for-isabelle",
+      "character": "Jill Shaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Dinner date with Wes, in a red tomato-print halter mini dress",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "STAUD",
+          "name": "Lucca Mini Dress",
+          "color": "On The Vine Black",
+          "price": null,
+          "product_url": "https://www.fwrd.com/product-staud-lucca-mini-dress-in-on-the-vine-black/STAD-WD307/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://harpersbazaar.my/fashion/heres-how-you-can-recreate-voicemails-for-isabelle-outfits/",
+          "source_note": "Harper's Bazaar Malaysia (Syameen Salehaldin), identified, June 2026",
+          "source_quote": "During her dinner date with Wes, Jill was seen wearing the STAUD Red Lucca mini dress adorned with tomato prints and a halter neckline.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "zoey-deutch",
+      "title": "voicemails-for-isabelle",
+      "character": "Jill Shaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "On a phone call outdoors, in a color-blocked puffer and a gray beanie",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "The North Face",
+          "name": "1996 Retro Nuptse Jacket",
+          "color": "Green and black",
+          "price": null,
+          "product_url": "https://www.thenorthface.com/en-us/p/womens/womens-jackets-and-vests/womens-puffer-jackets-829825/womens-1996-retro-nuptse-jacket-NF0A3XEO",
+          "alt_urls": [
+            "https://www.dickssportinggoods.com/p/the-north-face-womens-1996-retro-nuptse-down-jacket-19tnoww1996rtrnptapo/19tnoww1996rtrnptapo"
+          ],
+          "color_sold_out": true,
+          "status": "identified",
+          "source": "https://harpersbazaar.my/fashion/heres-how-you-can-recreate-voicemails-for-isabelle-outfits/",
+          "source_note": "Harper's Bazaar Malaysia (Syameen Salehaldin), identified, June 2026; costume designer Carla Hetland's WWD interview (June 2026) also describes a throwback color-blocked North Face puffer",
+          "source_quote": "Jill is seen wearing The North Face’s 1996 Retro Nuptse Jacket—the brand’s iconic, oversized silhouette built from shiny ripstop fabric and filled with plush 700-fill down for serious warmth without sacrificing street style.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "zoey-deutch",
+      "title": "voicemails-for-isabelle",
+      "character": "Jill Shaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "At a wedding",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Retrofête",
+          "name": "Corralee Dress",
+          "color": "Geranium",
+          "price": "$598 (Dec 2026)",
+          "product_url": "https://retrofete.com/products/corralee-dress-gernm",
+          "alt_urls": [
+            "https://www.fwrd.com/product-retrofete-corralee-dress-in-geranium/RTFF-WD663/"
+          ],
+          "status": "identified",
+          "source": "https://innovative-production.com/production/production-headlines/carla-hetland-wwd-vfi/",
+          "source_note": "WWD (Rosemary Feitelberg), identified, June 2026, in a story on costume designer Carla Hetland, reposted in full by her agency Innovative Artists",
+          "source_quote": "The Retrofete‘s “Corralee” dress that Deutch’s character wears at a wedding scene is nearly sold out on the company’s site.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": "WWD",
+          "link_status": "sold_out",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        }
+      ]
+    }
+  ]
+}
