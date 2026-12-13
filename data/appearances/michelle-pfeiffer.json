@@ -1,0 +1,202 @@
+{
+  "celeb": "michelle-pfeiffer",
+  "appearances": [
+    {
+      "date": "2026-08-20",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Raspberry Fforme Lola top and Cori skirt from the pre-spring 2027 collection, with reddish-brown Jimmy Choo heels",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Fforme",
+          "name": "Lola Top",
+          "color": "Raspberry",
+          "price": "$1,595 (Dec 2026)",
+          "product_url": "https://fforme.com/products/lola-top-in-raspberry",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/michelle-pfeiffer-velvet-fforme-margots-got-money-troubles",
+          "source_note": "W Magazine, identified, Aug 2026; Woman & Home (Aug 2026) also credits Fforme's pre-spring 2027 collection",
+          "source_quote": "The matching set—from Fforme’s pre-spring 2027 collection—comprised the brand’s Lola top and Cori skirt, both colored in a rich raspberry hue.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "skirt",
+          "brand": "Fforme",
+          "name": "Cori Skirt",
+          "color": "Raspberry",
+          "price": "$995 (Dec 2026)",
+          "product_url": "https://fforme.com/products/cori-skirt-in-raspberry",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/michelle-pfeiffer-velvet-fforme-margots-got-money-troubles",
+          "source_note": "W Magazine, identified, Aug 2026; Woman & Home (Aug 2026) also credits Fforme's pre-spring 2027 collection",
+          "source_quote": "The matching set—from Fforme’s pre-spring 2027 collection—comprised the brand’s Lola top and Cori skirt, both colored in a rich raspberry hue.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "sold_out",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Heels",
+          "color": "Reddish-brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/michelle-pfeiffer-velvet-fforme-margots-got-money-troubles",
+          "source_note": "W Magazine, identified, Aug 2026; no model named",
+          "source_quote": "To complete the vintage vibe, Pfeiffer accessorized with dangling gold earrings featuring burgundy gemstones and reddish-brown Jimmy Choo heels.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2026-04",
+      "event": "SiriusXM's Front Row with the cast of Margo's Got Money Troubles",
+      "place": null,
+      "kind": "press tour",
+      "summary": "Silk Saint Laurent lavallière-collar blouse tucked into high-waisted navy trousers, with nude Manolo Blahnik pumps",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Saint Laurent",
+          "name": "Lavallière Blouse",
+          "color": null,
+          "price": null,
+          "product_url": "https://www.ysl.com/en-us/pr/lavalliere-blouse-in-square-settings-silk-crepe-back-satin-867750Y6K124013.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/celebrity/latest/a70952098/elle-fanning-pink-slouchy-silk-set-alberta-ferretti-fall-2026/",
+          "source_note": "Harper's Bazaar, identified and text-linked to Saint Laurent's US product page, Apr 2026; styled by Samantha McMillen",
+          "source_quote": "Next to her, Michelle Pfeiffer—who stars opposite Fanning as her character Margo’s mother—went with a Saint Laurent top that offered a similar silhouette. The silk number featured a lavallière collar and was tucked into high-waisted navy-blue trousers.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "hedge_ok": "'offered a similar silhouette' compares the top's shape with Elle Fanning's dress; it doesn't hedge the identification, and the words 'Saint Laurent top' link this product page",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "photo": false
+        },
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "Pumps",
+          "color": "Nude",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/celebrity/latest/a70952098/elle-fanning-pink-slouchy-silk-set-alberta-ferretti-fall-2026/",
+          "source_note": "Harper's Bazaar, identified, Apr 2026; no model named",
+          "source_quote": "Also styled by McMillen, the actor slipped into nude Manolo Blahnik pumps.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2026-03-09",
+      "event": "The Madison New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "summary": "Tan belted Saint Laurent leather jacket over an olive A-line leather skirt by the same designer",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Saint Laurent",
+          "name": "Belted leather jacket",
+          "color": "Tan",
+          "price": null,
+          "product_url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/biker-jackets/belted-leather-jacket/1647597357891029",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/fashion/fashion-news/michelle-pfeiffer-double-leather-outfit/",
+          "source_note": "Woman & Home, identified and text-linked to Net-a-Porter, Mar 2026; W Magazine (Mar 2026) calls it Saint Laurent's Saharienne jacket, a belted leather coat",
+          "source_quote": "The actress looked incredible in a Saint Laurent belted jacket in a tan colour, and an olive-hued, A-line skirt by the same designer. The warmed-up neutrals worked together beautifully, and doubling up on supple leather gave her outfit plenty of wow-factor.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "skirt",
+          "brand": "Saint Laurent",
+          "name": "A-line skirt",
+          "color": "Olive",
+          "price": null,
+          "product_url": "https://www.harrods.com/en-us/p/000000000007721037",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/fashion/fashion-news/michelle-pfeiffer-double-leather-outfit/",
+          "source_note": "Woman & Home, identified and text-linked to Harrods (Saint Laurent Lambskin Maxi Skirt), Mar 2026; W Magazine (Mar 2026) calls it an olive green flare skirt",
+          "source_quote": "The actress looked incredible in a Saint Laurent belted jacket in a tan colour, and an olive-hued, A-line skirt by the same designer. The warmed-up neutrals worked together beautifully, and doubling up on supple leather gave her outfit plenty of wow-factor.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-03",
+      "event": "Saint Laurent Fall/Winter 2026 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "summary": "Head-to-toe Saint Laurent: a black silk tailored suit with a slouchy blazer over a lace bra, and oil-green Guermantes patent slingback pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Saint Laurent",
+          "name": "Guermantes Slingback Pumps",
+          "color": "Oil green",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/best-celebrity-shoes-paris-fashion-215244543.html",
+          "source_note": "Footwear News (via Yahoo), identified, Mar 2026; Hello! (Mar 2026) describes 'olive-hued pointed-toe heels'",
+          "source_quote": "She wore the Saint Laurent Guermantes slingback pumps in oil green patent leather.",
+          "source_where": "caption",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Footwear News",
+          "candidate_url": "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/shoes/high-heel/guermantes-95-patent-leather-slingback-pumps/46376663163102485"
+        },
+        {
+          "category": "suit",
+          "brand": "Saint Laurent",
+          "name": "Silk tailored suit",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/us/887398/michelle-pfeiffer-stuns-in-silky-ensemble-as-she-approaches-birthday/",
+          "source_note": "Hello!, identified, Mar 2026; styled by Samantha McMillen",
+          "source_quote": "The actress attended the Saint Laurent's Fall/Winter 2026 show in Paris to support Anthony Vaccarello's collection from the front row. … For the event, Michelle was dressed head-to-toe by the French maison. Styled by Samantha McMillen, the blonde beauty donned a silk black tailored suit that featured a slouchy blazer and fitted pants.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

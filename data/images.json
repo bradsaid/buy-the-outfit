@@ -1278,6 +1278,30 @@
       "label": "Chanel Première Ribbon Red Watch",
       "file": "data/appearances/sarah-pidgeon.json",
       "tried": "2026-12-12"
+    },
+    "https://fforme.com/products/lola-top-in-raspberry": {
+      "reason": "page HTTP 429",
+      "label": "Fforme Lola Top",
+      "file": "data/appearances/michelle-pfeiffer.json",
+      "tried": "2026-12-13"
+    },
+    "https://fforme.com/products/cori-skirt-in-raspberry": {
+      "reason": "page HTTP 429",
+      "label": "Fforme Cori Skirt",
+      "file": "data/appearances/michelle-pfeiffer.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/biker-jackets/belted-leather-jacket/1647597357891029": {
+      "reason": "page HTTP 403",
+      "label": "Saint Laurent Belted leather jacket",
+      "file": "data/appearances/michelle-pfeiffer.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.harrods.com/en-us/p/000000000007721037": {
+      "reason": "page HTTP 403",
+      "label": "Saint Laurent A-line skirt",
+      "file": "data/appearances/michelle-pfeiffer.json",
+      "tried": "2026-12-13"
     }
   }
 }
