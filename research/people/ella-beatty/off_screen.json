@@ -1,0 +1,49 @@
+{
+  "appearances": [
+    {
+      "celeb": "ella-beatty",
+      "date": "2026-09-22",
+      "event": "Through Her Lens: The Tribeca Chanel Women's Filmmaker Program luncheon, September 2026",
+      "place": "Locanda Verde, New York",
+      "kind": "event",
+      "summary": "Chanel collarless black leather jacket with Chanel's graphic square-toe heeled mules from the Fall 2026 collection",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Chanel",
+          "name": "Patent Calfskin Mules",
+          "color": "Black & White",
+          "price": null,
+          "product_url": "https://www.chanel.com/us/fashion/p/G47606B26420UE414/mules-patent-calfskin/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/best-chanel-outfits-through-her-lens-luncheon-2026/",
+          "source_note": "Marie Claire (Irina Grechko), identified, Sep 2026; the article's own text links \"square-toe heeled mules\" to Chanel's US product page for reference G47606B26420UE414",
+          "source_quote": "Fresh off playing Lizzie Borden in Ryan Murphy’s Monster, Ella Beatty continued her Chanel streak after wearing the house to the 2025 Tony Awards. This time, she chose a collarless black leather jacket and the graphic square-toe heeled mules from the Fall 2026 collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script"
+        },
+        {
+          "category": "jacket",
+          "brand": "Chanel",
+          "name": "Collarless leather jacket",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/best-chanel-outfits-through-her-lens-luncheon-2026/",
+          "source_note": "Marie Claire (Irina Grechko), identified, Sep 2026",
+          "source_quote": "Fresh off playing Lizzie Borden in Ryan Murphy’s Monster, Ella Beatty continued her Chanel streak after wearing the house to the 2025 Tony Awards. This time, she chose a collarless black leather jacket and the graphic square-toe heeled mules from the Fall 2026 collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
