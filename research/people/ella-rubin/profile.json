@@ -1,0 +1,305 @@
+{
+  "celebs": [
+    {
+      "slug": "ella-rubin",
+      "name": "Ella Rubin",
+      "department": "women",
+      "bio": "New York-raised actress Ella Rubin began on screen as a child in The Rewrite (2014) and made her Broadway debut in the 2019 revival of The Rose Tattoo, then built her résumé with recurring roles in Netflix's The Chair, HBO Max's Gossip Girl and Hulu's The Girl from Plainville. She played Izzy, the teenage child of Anne Hathaway's character, in The Idea of You and Vera in Sean Baker's Anora (both 2024), and led the horror film Until Dawn (2025). Her breakout came as Annie Jacobson in Megan Park's Prime Video series Sterling Point (2026), her first lead role in a television series.",
+      "bio_source": "https://en.wikipedia.org/wiki/Ella_Rubin",
+      "credits": [
+        {
+          "title": "Sterling Point",
+          "year": "2026–",
+          "type": "series",
+          "role": "Annie Jacobson",
+          "network": "Amazon Prime Video"
+        },
+        {
+          "title": "Adult Children",
+          "year": "2025",
+          "type": "film",
+          "role": "Morgan",
+          "network": null
+        },
+        {
+          "title": "Fear Street: Prom Queen",
+          "year": "2025",
+          "type": "film",
+          "role": "Melissa McKendrick",
+          "network": "Netflix"
+        },
+        {
+          "title": "Until Dawn",
+          "year": "2025",
+          "type": "film",
+          "role": "Clover Paul",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Anora",
+          "year": "2024",
+          "type": "film",
+          "role": "Vera",
+          "network": "Neon"
+        },
+        {
+          "title": "The Idea of You",
+          "year": "2024",
+          "type": "film",
+          "role": "Izzy Marchand",
+          "network": "Amazon MGM Studios"
+        },
+        {
+          "title": "The Sweet East",
+          "year": "2023",
+          "type": "film",
+          "role": "Annabel",
+          "network": "Utopia"
+        },
+        {
+          "title": "The Girl from Plainville",
+          "year": "2022",
+          "type": "series",
+          "role": "Natalie Gibson",
+          "network": "Hulu"
+        },
+        {
+          "title": "Gossip Girl",
+          "year": "2021–2023",
+          "type": "series",
+          "role": "Bianca Breer",
+          "network": "HBO Max"
+        },
+        {
+          "title": "The Chair",
+          "year": "2021",
+          "type": "series",
+          "role": "Dafna",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Rewrite",
+          "year": "2014",
+          "type": "film",
+          "role": "Etta Carpenter",
+          "network": "RLJ Entertainment"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Ella_Rubin",
+      "stylists": [
+        {
+          "name": "Emma Jade Morrison",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/sterling-point-little-black-dresses-ella-rubin-amelie-hoeferle-chanel/"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Sterling Point",
+      "slug": "sterling-point",
+      "type": "series",
+      "years": "2026–",
+      "network": "Amazon Prime Video",
+      "costume_designers": [
+        "Marissa Schwartz"
+      ],
+      "costume_source": "https://thenodmag.com/content/sterling-point-fashion-teen-drama-costume-design-prime-video",
+      "coverage": "high",
+      "articles": [
+        "https://thenodmag.com/content/sterling-point-fashion-teen-drama-costume-design-prime-video",
+        "https://www.thezoereport.com/fashion/chanel-moments-in-sterling-point",
+        "https://www.bustle.com/style/sterling-point-annie-chanel-dress-interview",
+        "https://www.elitedaily.com/fashion/sterling-point-the-oc-costume-easter-eggs",
+        "https://www.elitedaily.com/fashion/sterling-point-costume-designer-lakecore-aesthetic",
+        "https://www.marieclaire.com/fashion/celebrity-style/sterling-point-little-black-dresses-ella-rubin-amelie-hoeferle-chanel/",
+        "https://www.whowhatwear.com/living/who-what-wear-podcast-marissa-schwartz"
+      ]
+    },
+    {
+      "title": "Adult Children",
+      "slug": "adult-children",
+      "type": "film",
+      "years": "2025",
+      "network": null,
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Until Dawn",
+      "slug": "until-dawn",
+      "type": "film",
+      "years": "2025",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Anora",
+      "slug": "anora",
+      "type": "film",
+      "years": "2024",
+      "network": "Neon",
+      "costume_designers": [
+        "Jocelyn Pierce"
+      ],
+      "costume_source": "https://culturedmag.com/article/2024/10/15/anora-costume-designer-film/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Idea of You",
+      "slug": "the-idea-of-you",
+      "type": "film",
+      "years": "2024",
+      "network": "Amazon MGM Studios",
+      "costume_designers": [
+        "Jacqueline Demeterio"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/idea-of-you-fashion-inspiration-anne-hathaway-nicholas-galitzine",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Sweet East",
+      "slug": "the-sweet-east",
+      "type": "film",
+      "years": "2023",
+      "network": "Utopia",
+      "costume_designers": [
+        "Jocelyn Pierce"
+      ],
+      "costume_source": "https://culturedmag.com/article/2024/10/15/anora-costume-designer-film/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Girl from Plainville",
+      "slug": "the-girl-from-plainville",
+      "type": "series",
+      "years": "2022",
+      "network": "Hulu",
+      "costume_designers": [
+        "Mirren Gordon-Crozier"
+      ],
+      "costume_source": "https://wmagazine.com/culture/girl-from-plainville-elle-fanning-michelle-carter-costumes",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Gossip Girl",
+      "slug": "gossip-girl",
+      "type": "series",
+      "years": "2021–2023",
+      "network": "HBO Max",
+      "costume_designers": [
+        "Eric Daman"
+      ],
+      "costume_source": "https://thewrap.com/gossip-girl-costume-designer-eric-daman-gen-z-fashion-evolution",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Chair",
+      "slug": "the-chair",
+      "type": "series",
+      "years": "2021",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-12-08",
+      "event": "Academy Women's Luncheon presented by Chanel",
+      "place": "Los Angeles (Academy Museum of Motion Pictures)",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/best-looks-2026-chanel-academy-womens-luncheon",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-maggie-gyllenhaal-more-024933544.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-17",
+      "event": "Chanel Watches and Fine Jewelry holiday dinner",
+      "place": "New York (Humm)",
+      "kind": "event",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sarah-pidgeon-ella-rubin-more-140100353.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-17",
+      "event": "Academy Museum Gala 2026",
+      "place": "Los Angeles (Academy Museum of Motion Pictures)",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/best-looks-at-the-6th-academy-museum-gala",
+        "https://wmagazine.com/fashion/academy-museum-gala-2026-red-carpet-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-05",
+      "event": "Chanel Spring/Summer 2027 show, Paris Fashion Week",
+      "place": "Paris (Grand Palais)",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/runway/chanel-paris-fashion-week-spring-summer-2027",
+        "https://www.yahoo.com/lifestyle/videos/ella-rubins-chic-arrival-chanel-130100515.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-10",
+      "event": "Chanel Coco Mademoiselle Crush Absolu launch party (New York Fashion Week)",
+      "place": "New York (Balthazar, SoHo)",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/sterling-point-little-black-dresses-ella-rubin-amelie-hoeferle-chanel/",
+        "https://www.nylon.com/beauty/night-out-with-ella-rubin",
+        "https://www.bustle.com/style/chanel-party-fall-2026-cap-toe-shoes"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-08",
+      "event": "The Tonight Show Starring Jimmy Fallon (Sterling Point press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/sterling-point-little-black-dresses-ella-rubin-amelie-hoeferle-chanel/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-08",
+      "event": "Sterling Point press day, outside NBC Studios",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/high-vamp-heels-minidress-outfit-trend-ella-rubin-2026"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-08-03",
+      "event": "Sterling Point world premiere",
+      "place": "New York (Regal Union Square)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.russh.com/who-is-ella-rubin/"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}

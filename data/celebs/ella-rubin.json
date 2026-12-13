@@ -1,0 +1,93 @@
+{
+  "slug": "ella-rubin",
+  "name": "Ella Rubin",
+  "bio": "New York-raised actress Ella Rubin began on screen as a child in The Rewrite (2014) and made her Broadway debut in the 2019 revival of The Rose Tattoo, then built her résumé with recurring roles in Netflix's The Chair, HBO Max's Gossip Girl and Hulu's The Girl from Plainville. She played Izzy, the teenage child of Anne Hathaway's character, in The Idea of You and Vera in Sean Baker's Anora (both 2024), and led the horror film Until Dawn (2025). Her breakout came as Annie Jacobson in Megan Park's Prime Video series Sterling Point (2026), her first lead role in a television series.",
+  "bio_source": "https://en.wikipedia.org/wiki/Ella_Rubin",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Sterling Point",
+      "year": "2026–",
+      "type": "series",
+      "role": "Annie Jacobson",
+      "network": "Amazon Prime Video"
+    },
+    {
+      "title": "Adult Children",
+      "year": "2025",
+      "type": "film",
+      "role": "Morgan",
+      "network": null
+    },
+    {
+      "title": "Fear Street: Prom Queen",
+      "year": "2025",
+      "type": "film",
+      "role": "Melissa McKendrick",
+      "network": "Netflix"
+    },
+    {
+      "title": "Until Dawn",
+      "year": "2025",
+      "type": "film",
+      "role": "Clover Paul",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Anora",
+      "year": "2024",
+      "type": "film",
+      "role": "Vera",
+      "network": "Neon"
+    },
+    {
+      "title": "The Idea of You",
+      "year": "2024",
+      "type": "film",
+      "role": "Izzy Marchand",
+      "network": "Amazon MGM Studios"
+    },
+    {
+      "title": "The Sweet East",
+      "year": "2023",
+      "type": "film",
+      "role": "Annabel",
+      "network": "Utopia"
+    },
+    {
+      "title": "The Girl from Plainville",
+      "year": "2022",
+      "type": "series",
+      "role": "Natalie Gibson",
+      "network": "Hulu"
+    },
+    {
+      "title": "Gossip Girl",
+      "year": "2021–2023",
+      "type": "series",
+      "role": "Bianca Breer",
+      "network": "HBO Max"
+    },
+    {
+      "title": "The Chair",
+      "year": "2021",
+      "type": "series",
+      "role": "Dafna",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Rewrite",
+      "year": "2014",
+      "type": "film",
+      "role": "Etta Carpenter",
+      "network": "RLJ Entertainment"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Ella_Rubin",
+  "stylists": [
+    {
+      "name": "Emma Jade Morrison",
+      "source": "https://www.marieclaire.com/fashion/celebrity-style/sterling-point-little-black-dresses-ella-rubin-amelie-hoeferle-chanel/"
+    }
+  ]
+}

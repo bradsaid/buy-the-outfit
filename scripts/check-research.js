@@ -78,7 +78,15 @@ function checkItem(it, where, seen) {
   const host = hostOf(it.source);
   if (isHttp(it.source)) {
     if (inList(host, ALLOW.banned)) add('ERROR', w, `source_domain_not_allowlisted: ${host} is banned`);
-    else if (inList(host, ALLOW.syndicators)) { if (!it.original_publisher) add('ERROR', w, `syndicated_without_publisher: ${host} copy; record original_publisher`); }
+    else if (inList(host, ALLOW.syndicators)) {
+      if (!it.original_publisher) add('ERROR', w, `syndicated_without_publisher: ${host} copy; record original_publisher`);
+      // A copy of a banned outlet is still that outlet: compare the publisher's name with the banned domains.
+      else {
+        const pub = String(it.original_publisher).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '');
+        const hit = ALLOW.banned.find((d) => pub && d.split('.')[0].replace(/[^a-z0-9]/g, '') === pub);
+        if (hit) add('ERROR', w, `source_domain_not_allowlisted: ${host} copy of ${it.original_publisher} (${hit} is banned)`);
+      }
+    }
     else if (!inList(host, ALLOW.publications) && !inList(host, ALLOW.official) && !brandSite(host, it.brand)) add('ERROR', w, `source_domain_not_allowlisted: ${host} (add it to data/source-allowlist.json if it writes its own identifications)`);
   }
   const q = it.source_quote;

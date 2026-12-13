@@ -2,7 +2,7 @@ Rules for every outfit item:
 
 Sources
 - Good sources: costume designer or stylist interviews, the brand's own post or press release, studio or network press (Netflix Tudum, HBO, Apple TV), the person themself, and established fashion or entertainment outlets (Vogue, ELLE, Harper's Bazaar, InStyle, Who What Wear, Glamour, Marie Claire, People, Us Weekly, E! News, WWD, Hollywood Reporter, Variety, PopSugar, Today, Page Six Style, Footwear News).
-- Never use fan outfit-ID sites, gossip sites or fan blogs as a source, and don't copy their data: WornOnTV, Spotern, ShopYourTV, TheTake, CelebMafia, Just Jared, Daily Mail, Tom & Lorenzo, Pinterest, Reddit, Instagram fan accounts. If an item is only identified there, skip it.
+- Never use fan outfit-ID sites, gossip sites or fan blogs as a source, and don't copy their data: WornOnTV, Spotern, ShopYourTV, TheTake, CelebMafia, Just Jared, Daily Mail, Tom & Lorenzo, Red Carpet Fashion Awards (also through Yahoo copies), Pinterest, Reddit, Instagram fan accounts. If an item is only identified there, skip it.
 - The source's domain must be in data/source-allowlist.json (publications and official sites), or be the brand's own site. To use a new publication, add it there first; only add outlets that write their own identifications.
 - Yahoo, AOL and MSN copies of another outlet's story are fine if you found them directly: record the outlet in original_publisher ("Elle", "People"). Don't go looking for a copy of a story whose own site refused you.
 - Record who made the identification in source_note, e.g. "Stylist Law Roach to Vogue, May 2026" or "People, identified, March 2026".
