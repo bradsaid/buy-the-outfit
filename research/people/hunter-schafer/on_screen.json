@@ -1,0 +1,97 @@
+{
+  "titles": [
+    {
+      "slug": "euphoria",
+      "title": "Euphoria",
+      "type": "series",
+      "years": "2019–2026",
+      "network": "HBO",
+      "costume_designers": [
+        "Heidi Bivens (seasons 1–2)",
+        "Natasha Newman-Thomas (season 3)"
+      ],
+      "costume_source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "hunter-schafer",
+      "title": "euphoria",
+      "character": "Jules Vaughn",
+      "season": 2,
+      "episode": 4,
+      "episode_title": "You Who Cannot See, Think of Those Who Can",
+      "scene": "At the gas station picking up drinks, in an oversized hand-painted Utopia shirt and a beaded necklace",
+      "items": [
+        {
+          "category": "tee",
+          "brand": "Polite Worldwide",
+          "name": "Utopia Hand-painted Shirt",
+          "color": "Cream with hand-painted mountain sunset print",
+          "price": "$1,000 (Dec 2026)",
+          "product_url": "https://www.politeworldwide.com/products/utopia-hand-painted-shirt",
+          "alt_urls": [],
+          "link_status": "sold_out",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://www.politeworldwide.com/products/utopia-hand-painted-shirt",
+          "source_note": "Polite Worldwide (the maker), its own product page, Dec 2026: \"Seen on HBO EUPHORIA SEASON 2, EPISODE 4.\" Also identified by Uproxx (Dane Rivera, Jan 31, 2022, \"Utopia Hand Painted Shirt\"), NYLON (India Roby, Jan 31, 2022), Complex (Feb 7, 2022) and RUSSH (Feb 15, 2022)",
+          "source_quote": "Utopia Hand Painted Long sleeve shirt is hand painted with the custom artwork UTOPIA hand screen printed. The neck features a Polite embroidery in brown color or blue depending on the piece. … Seen on HBO EUPHORIA SEASON 2, EPISODE 4.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "necklace",
+          "brand": "Marland Backus",
+          "name": "Beaded necklace",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.nylon.com/fashion/euphoria-season-2-outfits-episode-4",
+          "source_note": "NYLON (India Roby), identified, Jan 31, 2022",
+          "source_quote": "While at the gas station to “pick up” some drinks, Jules wore an oversized hand-painted “Utopia” top from Polite Worldwide with black and pink sweatpants and a beaded necklace by Tokyo-based designer Marland Backus.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "hunter-schafer",
+      "title": "euphoria",
+      "character": "Jules Vaughn",
+      "season": 2,
+      "episode": 3,
+      "episode_title": "Ruminations: Big and Little Bullys",
+      "scene": "Jules in baggy pants and a graphic sweatshirt with chunky black and pink skate shoes",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "DC Shoes",
+          "name": "Court Graffik Shoes",
+          "color": "Black and pink",
+          "price": "$70 (Dec 2026)",
+          "product_url": "https://www.dcshoes.com/products/dc-shoes-womens-court-graffik-shoes-blackhot-pink-bhp",
+          "alt_urls": [
+            "https://www.journeys.com/product/womens-dc-court-graffik-skate-shoe-black-hot-pink-352278"
+          ],
+          "photo": false,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.thepinknews.com/2022/01/31/euphoria-hunter-schafer-outfits/",
+          "source_note": "PinkNews (Jonny Yates), identified, Jan 31, 2022; assistant costume designer Angelina Vitto told Sneaker Freaker (Feb 2022) that Jules wears \"a pair of black DCs with hot pink stitching\"",
+          "source_quote": "The latest Y2K moment in the show is the staple, chunky black and pink trainers from DC Shoes. … The Court Graffiks trainers are priced at $60 and feature the brand’s iconic star logo, and they’re available from the official website.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

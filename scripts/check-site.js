@@ -41,7 +41,8 @@ for (const file of files) {
     if (t.length > 60) fail(file, `title over 60 characters (${t.length}): ${t}`);
     if (!noindex) { if (titles.has(t)) fail(file, `same title as ${titles.get(t)}: ${t}`); else titles.set(t, rel); }
   }
-  const desc = (html.match(/<meta name="description" content="([^"]*)">/) || [])[1];
+  // Measure the text a reader sees, as the title check does: &quot; is one character, not six.
+  const desc = ((html.match(/<meta name="description" content="([^"]*)">/) || [])[1] || '').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"') || undefined;
   if (is404) { /* the 404 page needs no description */ }
   else if (!desc || desc.length < 50) fail(file, 'no meta description (or under 50 characters)');
   else if (desc.length > 160) fail(file, `meta description over 160 characters (${desc.length})`);

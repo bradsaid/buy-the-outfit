@@ -1758,6 +1758,12 @@
       "label": "Jacquemus Strapless bustier gown",
       "file": "data/appearances/anya-taylor-joy.json",
       "tried": "2026-12-13"
+    },
+    "https://www.politeworldwide.com/products/utopia-hand-painted-shirt": {
+      "reason": "page HTTP 429",
+      "label": "Polite Worldwide Utopia Hand-painted Shirt",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-13"
     }
   }
 }
