@@ -61,7 +61,7 @@ A person with a browser can check them; `node scripts/check-links.js --stores-on
 - **Selena Gomez, Fast Company festival look:** the event has only a month, and the look is hidden because nothing in it can be linked.
 
 ## Decisions for the operator
-- **Four UK store links:** two on Anne Hathaway's page, one on Sydney Sweeney's and one on Zendaya's. Their US pages refuse us or show a bot challenge. Keep them or remove them?
+- **UK store links:** removed on Dec 12 at the operator's request (4 main links and 6 backups). The Chloé cardigan now links Mytheresa US. Sydney Sweeney's Nov 4, 2025 Good Morning America look and Zendaya's Shanghai press-day look have nothing left to buy, so they're off the site. Source articles from UK outlets are unaffected.
 - **Amazon Associates tag:** not set yet, so Amazon links carry no tracking ID.
 - **Affiliate networks:** none joined yet. Product feeds would also fill in most of the missing photos.
 - **Domain:** the site still runs on github.io.

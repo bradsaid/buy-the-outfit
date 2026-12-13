@@ -129,7 +129,7 @@
           "name": "Miles Loafer 35",
           "color": "Black",
           "price": null,
-          "product_url": "https://www.luisaviaroma.com/en-gb/p/khaite/women/82I-40H016",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
@@ -266,8 +266,7 @@
           "price": "$4,200 (Mar 2026)",
           "product_url": "https://www.cartier.com/en-us/jewelry/rings/clash-de-cartier/clash-de-cartier-ring-medium-model-CRB4233000.html",
           "alt_urls": [
-            "https://www.cartier.com/en-lu/clash-de-cartier-ring-medium-model_cod25372685655710152.html",
-            "https://www.selfridges.com/GB/en/product/cartier-clash-de-cartier-medium-18ct-white-gold-ring_R02074511"
+            "https://www.cartier.com/en-lu/clash-de-cartier-ring-medium-model_cod25372685655710152.html"
           ],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
@@ -280,9 +279,7 @@
           "color": "White gold",
           "price": "$5,550 (Mar 2026)",
           "product_url": "https://www.cartier.com/en-us/jewelry/earrings/clash-de-cartier/clash-de-cartier-hoop-earrings-small-model--CRB8301534.html",
-          "alt_urls": [
-            "https://www.harrods.com/en-gb/p/cartier-small-white-gold-clash-de-cartier-hoop-earrings-000000000007962723"
-          ],
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
           "source_note": "Marie Claire, identified with a link to reference CRB8301534, Mar 2026; theFashionSpot also names silver Clash de Cartier hoops, Mar 2026"
