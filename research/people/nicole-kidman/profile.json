@@ -1,0 +1,750 @@
+{
+  "celebs": [
+    {
+      "slug": "nicole-kidman",
+      "name": "Nicole Kidman",
+      "department": "women",
+      "bio": "Nicole Kidman broke through in 1989 with the Australian thriller Dead Calm and the miniseries Bangkok Hilton, then became an international star in Days of Thunder, To Die For, Eyes Wide Shut and The Others. She won the Academy Award for Best Actress for playing Virginia Woolf in The Hours (2002), earned further Oscar nominations for Moulin Rouge!, Rabbit Hole, Lion and Being the Ricardos, and won the Volpi Cup for Best Actress at the 2024 Venice Film Festival. On television she produced and starred in HBO's Big Little Lies, which won her Primetime Emmys for lead actress and for Outstanding Limited Series, and she has since led The Undoing, Nine Perfect Strangers, Lioness, Expats, The Perfect Couple and Scarpetta.",
+      "bio_source": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+      "credits": [
+        {
+          "title": "Practical Magic 2",
+          "year": "2026",
+          "type": "film",
+          "role": "Gillian Owens",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Margo's Got Money Troubles",
+          "year": "2026–",
+          "type": "series",
+          "role": "Linda \"Lace\" Sawkins",
+          "network": "Apple TV"
+        },
+        {
+          "title": "Scarpetta",
+          "year": "2026–",
+          "type": "series",
+          "role": "Kay Scarpetta",
+          "network": "Amazon Prime Video"
+        },
+        {
+          "title": "Holland",
+          "year": "2025",
+          "type": "film",
+          "role": "Nancy Vandergroot",
+          "network": "Amazon Prime Video"
+        },
+        {
+          "title": "Babygirl",
+          "year": "2024",
+          "type": "film",
+          "role": "Romy Mathis",
+          "network": "A24"
+        },
+        {
+          "title": "The Perfect Couple",
+          "year": "2024",
+          "type": "series",
+          "role": "Greer Garrison Winbury",
+          "network": "Netflix"
+        },
+        {
+          "title": "A Family Affair",
+          "year": "2024",
+          "type": "film",
+          "role": "Brooke Harwood",
+          "network": "Netflix"
+        },
+        {
+          "title": "Expats",
+          "year": "2024",
+          "type": "series",
+          "role": "Margaret Woo",
+          "network": "Amazon Prime Video"
+        },
+        {
+          "title": "Lioness",
+          "year": "2023–",
+          "type": "series",
+          "role": "Kaitlyn Meade",
+          "network": "Paramount+"
+        },
+        {
+          "title": "The Northman",
+          "year": "2022",
+          "type": "film",
+          "role": "Queen Gudrún",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Being the Ricardos",
+          "year": "2021",
+          "type": "film",
+          "role": "Lucille Ball",
+          "network": "Amazon Studios"
+        },
+        {
+          "title": "Nine Perfect Strangers",
+          "year": "2021–2025",
+          "type": "series",
+          "role": "Masha Dmitrichenko",
+          "network": "Hulu"
+        },
+        {
+          "title": "The Prom",
+          "year": "2020",
+          "type": "film",
+          "role": "Angie Dickinson",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Undoing",
+          "year": "2020",
+          "type": "series",
+          "role": "Grace Fraser",
+          "network": "HBO"
+        },
+        {
+          "title": "Bombshell",
+          "year": "2019",
+          "type": "film",
+          "role": "Gretchen Carlson",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Destroyer",
+          "year": "2018",
+          "type": "film",
+          "role": "Erin Bell",
+          "network": "Annapurna Pictures"
+        },
+        {
+          "title": "Aquaman",
+          "year": "2018",
+          "type": "film",
+          "role": "Queen Atlanna",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Big Little Lies",
+          "year": "2017–2019",
+          "type": "series",
+          "role": "Celeste Wright",
+          "network": "HBO"
+        },
+        {
+          "title": "Lion",
+          "year": "2016",
+          "type": "film",
+          "role": "Sue Brierley",
+          "network": "The Weinstein Company"
+        },
+        {
+          "title": "The Hours",
+          "year": "2002",
+          "type": "film",
+          "role": "Virginia Woolf",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "The Others",
+          "year": "2001",
+          "type": "film",
+          "role": "Grace Stewart",
+          "network": "Dimension Films"
+        },
+        {
+          "title": "Moulin Rouge!",
+          "year": "2001",
+          "type": "film",
+          "role": "Satine",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Practical Magic",
+          "year": "1998",
+          "type": "film",
+          "role": "Gillian Owens",
+          "network": "Warner Bros."
+        },
+        {
+          "title": "To Die For",
+          "year": "1995",
+          "type": "film",
+          "role": "Suzanne Stone Maretto",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Dead Calm",
+          "year": "1989",
+          "type": "film",
+          "role": "Rae Ingram",
+          "network": "Roadshow Films"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Nicole_Kidman_on_screen_and_stage",
+      "stylists": [
+        {
+          "name": "Jason Bolden",
+          "source": "https://www.wmagazine.com/fashion/nicole-kidman-black-blazer-skirt-scarpetta-fashion-new-york"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "The Undoing",
+      "slug": "the-undoing",
+      "type": "series",
+      "years": "2020",
+      "network": "HBO",
+      "costume_designers": [
+        "Signe Sejlund"
+      ],
+      "costume_source": "https://thezoereport.com/p/nicole-kidmans-outfits-in-the-undoing-are-so-symbolic-41905423",
+      "coverage": "high",
+      "articles": [
+        "https://thezoereport.com/p/nicole-kidmans-outfits-in-the-undoing-are-so-symbolic-41905423",
+        "https://eonline.com/photos/32258/a-tribute-to-nicole-kidmans-undoing-coats",
+        "https://www.jckonline.com/?p=118556",
+        "https://www.nzherald.co.nz/viva/fashion/the-story-behind-nicole-kidmans-boho-chic-costumes-in-the-undoing/7DRXYXXJ5EU3OBO76YGUIA52V4",
+        "https://www.bustle.com/style/nicole-kidman-the-undoing-coats"
+      ]
+    },
+    {
+      "title": "Babygirl",
+      "slug": "babygirl",
+      "type": "film",
+      "years": "2024",
+      "network": "A24",
+      "costume_designers": [
+        "Kurt Swanson",
+        "Bart Mueller"
+      ],
+      "costume_source": "https://www.refinery29.com/en-us/2024/12/11831749/babygirl-movie-nicole-kidman-costumes",
+      "coverage": "medium",
+      "articles": [
+        "https://www.refinery29.com/en-us/2024/12/11831749/babygirl-movie-nicole-kidman-costumes",
+        "https://instoremag.com/nicole-kidman-wears-a-monica-rich-kosann-necklace-in-babygirl/",
+        "https://thediamondcollective.world/culture-and-style/nicole-kidman-necklace-babygirl",
+        "https://graziamagazine.com/articles/nicole-kidman-babygirl-outfits/"
+      ]
+    },
+    {
+      "title": "Expats",
+      "slug": "expats",
+      "type": "series",
+      "years": "2024",
+      "network": "Amazon Prime Video",
+      "costume_designers": [
+        "Malgosia Turzanska"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/expats-costumes",
+      "coverage": "medium",
+      "articles": [
+        "https://www.wmagazine.com/culture/expats-costumes"
+      ]
+    },
+    {
+      "title": "Scarpetta",
+      "slug": "scarpetta",
+      "type": "series",
+      "years": "2026–",
+      "network": "Amazon Prime Video",
+      "costume_designers": [
+        "Ane Crabtree"
+      ],
+      "costume_source": "https://www.motionpictures.org/2026/04/from-handmaids-tale-to-scarpetta-costume-designer-ane-crabtrees-visceral-approach-to-character/",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Margo's Got Money Troubles",
+      "slug": "margos-got-money-troubles",
+      "type": "series",
+      "years": "2026–",
+      "network": "Apple TV",
+      "costume_designers": [
+        "Mirren Gordon-Crozier"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/margos-got-money-troubles-elle-fanning-costumes-photos",
+      "coverage": "low",
+      "articles": [
+        "https://www.thewrap.com/industry-news/awards/margos-got-money-troubles-season-1-costumes/",
+        "https://www.wmagazine.com/culture/margos-got-money-troubles-elle-fanning-costumes-photos"
+      ]
+    },
+    {
+      "title": "The Perfect Couple",
+      "slug": "the-perfect-couple",
+      "type": "series",
+      "years": "2024",
+      "network": "Netflix",
+      "costume_designers": [
+        "Signe Sejlund"
+      ],
+      "costume_source": "https://www.thestar.com.my/lifestyle/style/2024/10/07/is-039the-perfect-couple039-yet-another-tv-series-focusing-on-quiet-luxury-fashion",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "A Family Affair",
+      "slug": "a-family-affair",
+      "type": "film",
+      "years": "2024",
+      "network": "Netflix",
+      "costume_designers": [
+        "Luis Sequeira"
+      ],
+      "costume_source": "https://ca.news.yahoo.com/family-affair-had-much-fun-170000845.html",
+      "coverage": "low",
+      "articles": [
+        "https://ca.news.yahoo.com/family-affair-had-much-fun-170000845.html"
+      ]
+    },
+    {
+      "title": "The Prom",
+      "slug": "the-prom",
+      "type": "film",
+      "years": "2020",
+      "network": "Netflix",
+      "costume_designers": [
+        "Lou Eyrich"
+      ],
+      "costume_source": "https://www.refinery29.com/en-us/2020/12/10217850/the-prom-costumes-bright-colors-sequins-fashion-broadway",
+      "coverage": "low",
+      "articles": [
+        "https://www.refinery29.com/en-us/2020/12/10217850/the-prom-costumes-bright-colors-sequins-fashion-broadway"
+      ]
+    },
+    {
+      "title": "Big Little Lies",
+      "slug": "big-little-lies",
+      "type": "series",
+      "years": "2017–2019",
+      "network": "HBO",
+      "costume_designers": [
+        "Alix Friedberg"
+      ],
+      "costume_source": "https://www.wmagazine.com/story/big-little-lies-mommy-style-costume-designer-alix-friedberg",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Practical Magic 2",
+      "slug": "practical-magic-2",
+      "type": "film",
+      "years": "2026",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Alexandra Byrne"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/practical_magic_2/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Holland",
+      "slug": "holland",
+      "type": "film",
+      "years": "2025",
+      "network": "Amazon Prime Video",
+      "costume_designers": [
+        "Susan Lyall"
+      ],
+      "costume_source": "https://www.aol.com/nicole-kidman-stuns-premiere-twisty-120621344.html",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Lioness",
+      "slug": "lioness",
+      "type": "series",
+      "years": "2023–",
+      "network": "Paramount+",
+      "costume_designers": [
+        "Kimberly Adams"
+      ],
+      "costume_source": "https://bleedingcool.com/tv/special-ops-lioness-costume-designer-on-bringing-shows-look-to-life",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Nine Perfect Strangers",
+      "slug": "nine-perfect-strangers",
+      "type": "series",
+      "years": "2021–2025",
+      "network": "Hulu",
+      "costume_designers": [
+        "Lizzy Gardiner"
+      ],
+      "costume_source": "https://theaterkunst.de/en/nice-perfect-strangers-season-2/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Bombshell",
+      "slug": "bombshell",
+      "type": "film",
+      "years": "2019",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Colleen Atwood"
+      ],
+      "costume_source": "https://www.yahoo.com/entertainment/bombshell-costume-designer-recreated-hectic-234702468.html",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Destroyer",
+      "slug": "destroyer",
+      "type": "film",
+      "years": "2018",
+      "network": "Annapurna Pictures",
+      "costume_designers": [
+        "Audrey Fisher"
+      ],
+      "costume_source": "https://refinery29.com/en-us/2019/01/220595/nicole-kidman-destroyer-makeup-costume-transformation",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-05",
+      "event": "Chanel spring/summer 2027 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://graziamagazine.com/us/articles/nicole-kidman-chanel-blazer-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-14",
+      "event": "78th Primetime Emmy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com.au/fashion/red-carpet/nicole-kidman-emmy-awards-2026/",
+        "https://www.hellomagazine.com/us/923397/nicole-kidman-makes-dramatic-return-to-emmys-after-9-years-in-sizzling-thigh-split-gown/",
+        "https://www.tatlerasia.com/style/fashion/emmys-2026-red-carpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-04",
+      "event": "Practical Magic 2 Sydney screening",
+      "place": "Sydney",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/921832/age-defying-nicole-kidman-plunging-lace-red-heels/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-08-31",
+      "event": "Practical Magic 2 Los Angeles premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/nicole-kidman-lace-dress-versace-pieter-mulier-practical-magic-2",
+        "https://graziamagazine.com/us/articles/nicole-kidman-versace-pieter-mulier-debut/",
+        "https://coveteur.com/nicole-kidman-versace-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-08-27",
+      "event": "Practical Magic 2 photocall at Claridge's",
+      "place": "London",
+      "kind": "photo call",
+      "articles": [
+        "https://www.thezoereport.com/culture/practical-magic-2-celebrity-style-red-carpet",
+        "https://www.tatlerasia.com/style/fashion/practical-magic-2-sandra-bullock-nicole-kidman-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-08-26",
+      "event": "Practical Magic 2 European premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/nicole-kidman-sandra-bullock-practical-magic-2-leg-slit-gowns",
+        "https://www.marieclaire.com/fashion/celebrity-style/practical-magic-2-premiere-london-red-carpet-looks-sandra-bullock-nicole-kidman/",
+        "https://www.cinemablend.com/movies/never-seen-dress-nicole-kidman-practical-magic-london-chain-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07-29",
+      "event": "Lioness season 3 New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://us.robertocoin.com/blogs/stories/nicole-kidman-commands-the-red-carpet-in-roberto-coin-at-the-lioness-premiere-in-new-york",
+        "https://www.wmagazine.com/fashion/nicole-kidman-fendi-couture-chain-mail-lioness",
+        "https://www.hellomagazine.com/us/915507/nicole-kidman-turns-heads-in-daring-sheer-top-at-star-studded-lioness-premiere/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://elle.com.sg/fashion/nicole-kidman-chanel-omega-met-gala-2026/",
+        "https://www.womanandhome.com/us/fashion/fashion-news/nicole-kidman-met-gala-2026/",
+        "https://www.whowhatwear.com/fashion/celebrity-style/nicole-kidman-chanel-dress-met-gala-red-carpet-2026-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-28",
+      "event": "Chanel Cruise 2026/27 show",
+      "place": "Biarritz, France",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/nicole-kidman-backless-dress-chanel-90s-sunglasses",
+        "https://www.womanandhome.com/us/fashion/fashion-news/nicole-kidman-chanel-black-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-08",
+      "event": "Margo's Got Money Troubles New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/nicole-kidman-sheer-second-skin-schiaparelli-set",
+        "https://www.purewow.com/news/nicole-kidman-margos-got-money-troubles-premiere-dress",
+        "https://www.marieclaire.com/fashion/celebrity-style/nicole-kidman-margos-got-money-troubles-premiere-nearly-naked-schiaparelli"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-03",
+      "event": "Scarpetta New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/nicole-kidman-black-blazer-skirt-scarpetta-fashion-new-york",
+        "https://www.purewow.com/news/nicole-kidman-scarpetta-premiere-outfit"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-02",
+      "event": "The Tonight Show Starring Jimmy Fallon (Scarpetta press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/nicole-kidmans-all-black-late-night-look",
+        "https://www.wmagazine.com/fashion/nicole-kidman-black-blazer-skirt-scarpetta-fashion-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-02",
+      "event": "Scarpetta press day",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.thezoereport.com/culture/nicole-kidmans-all-black-late-night-look",
+        "https://www.wmagazine.com/fashion/nicole-kidman-black-blazer-skirt-scarpetta-fashion-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-26",
+      "event": "Peninsula Classics Best of the Best Award, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "event",
+      "articles": [
+        "https://www.hellomagazine.com/celebrities/880707/nicole-kidman-stuns-in-head-turning-orange-chanel-amid-dazzling-paris-fashion-week-appearance"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-18",
+      "event": "Kering Women in Motion Talk, Cannes Film Festival",
+      "place": "Cannes",
+      "kind": "event",
+      "articles": [
+        "https://coveteur.com/nicole-kidman-balenciaga-jeans-cannes",
+        "https://www.hellomagazine.com/hfm/fashion-trends/832695/nicole-kidman-y2k-leather-low-rise-jeans-cannes"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-15",
+      "event": "Nine Perfect Strangers season 2 Los Angeles premiere",
+      "place": "Beverly Hills",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/832546/nicole-kidman-adds-sultry-twist-to-tailored-look-for-star-studded-event"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-05",
+      "event": "Met Gala 2025",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/832546/nicole-kidman-adds-sultry-twist-to-tailored-look-for-star-studded-event"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-03-25",
+      "event": "Holland special screening",
+      "place": "Nashville",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/nicole-kidman-red-gingham-shirt-black-skirt-holland-screening"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03",
+      "event": "Holland promotion at SXSW",
+      "place": "Austin, Texas",
+      "kind": "press tour",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/nicole-kidman-jacquemus-trumpet-skirt",
+        "https://www.womanandhome.com/us/fashion/fashion-news/nicole-kidman-trumpet-skirt-white-shirt/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-07",
+      "event": "Critics Choice Awards 2025",
+      "place": "Barker Hangar, Santa Monica",
+      "kind": "award show",
+      "articles": [
+        "https://www.womanandhome.com/us/fashion/fashion-news/nicole-kidman-critics-choice-awards-suit-julia-roberts-90s/",
+        "https://www.hola.com/us/celebrities/20250208812819/nicole-kidman-power-look-2025/",
+        "https://www.hellomagazine.com/fashion/celebrity-style/812808/nicole-kidman-power-suit-critics-choice-awards"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-05",
+      "event": "Golden Globe Awards 2025",
+      "place": "The Beverly Hilton, Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://marieclaire.com/fashion/nicole-kidman-golden-globes-2025-red-carpet",
+        "https://www.whowhatwear.com/fashion/celebrity-style/nicole-kidman-golden-globes-red-carpet-2025"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-12-11",
+      "event": "Babygirl Los Angeles premiere",
+      "place": "DGA Theater Complex, Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/nicole-kidman-pink-flower-dress-babygirl-premiere-los-angeles",
+        "https://graziamagazine.com/us/articles/nicole-kidman-balenciaga-babygirl-premiere/",
+        "https://www.thezoereport.com/culture/nicole-kidman-balenciaga-babygirl-gown"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-10-23",
+      "event": "Lioness season 2 Los Angeles premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/nicole-kidman-yellow-skirt-white-halter-top-lioness-premiere",
+        "https://www.goodmorningamerica.com/style/story/nicole-kidman-stuns-bottega-veneta-special-ops-lioness-115103020",
+        "https://www.hellomagazine.com/fashion/celebrity-style/726037/nicole-kidman-lioness-backless-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-02",
+      "event": "The Perfect Couple UK premiere",
+      "place": "BFI IMAX Waterloo, London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/nicole-kidman-black-tube-dress-the-perfect-couple-premiere-london",
+        "https://goodmorningamerica.com/style/story/nicole-kidman-poses-pointed-long-black-dress-perfect-113347542"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08-30",
+      "event": "Babygirl photocall, 81st Venice International Film Festival",
+      "place": "Venice",
+      "kind": "photo call",
+      "articles": [
+        "https://www.marieclaire.com/fashion/nicole-kidman-black-dress-2024-venice-film-festival",
+        "https://www.startribune.com/nicole-kidman-brings-erotic-drama-babygirl-to-venice-film-festival/601134565"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-08-30",
+      "event": "Babygirl premiere, 81st Venice International Film Festival",
+      "place": "Venice",
+      "kind": "premiere",
+      "articles": [
+        "https://schiaparelli.com/blogs/news/nicole-kidman-wore-schiaparelli-haute-couture-to-the-81st-venice-international-film-festival",
+        "https://hellomagazine.com/fashion/715665/nicole-kidman-looks-gorgeous-schiaperelli-venice-film-festival-boat",
+        "https://graziamagazine.com/articles/nicole-kidman-venice-international-film-festival-schiaparelli/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-07-29",
+      "event": "Omega \"Her Time\" event at Omega House Paris",
+      "place": "Paris",
+      "kind": "event",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/nicole-kidman-a-line-skirt",
+        "https://www.marieclaire.com/fashion/nicole-kidman-matching-set-trend-under-75-heels",
+        "https://en.worldtempus.com/article/events/celebrating-her-time-omega-house-paris-nicole-kidman-omega-78780.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-06",
+      "event": "Met Gala 2024",
+      "place": "Metropolitan Museum of Art, New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://graziamagazine.com/articles/nicole-kidman-met-gala-2024/",
+        "https://eonline.com/news/1400693/nicole-kidman-unveils-her-most-dramatic-dress-yet-at-2024-met-gala-with-keith-urban"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-04-27",
+      "event": "AFI Life Achievement Award Gala",
+      "place": "Dolby Theatre, Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/532947/nicole-kidman-looks-incredible-in-gold-balenciaga-gown-with-husband-keith-urban-as-shes-honored-at-afi-life-achievement-award-gala/",
+        "https://omegawatches.com/stories/celebrating-nicole-kidman-s-achievements"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-01-21",
+      "event": "Expats New York premiere",
+      "place": "Museum of Modern Art, New York",
+      "kind": "premiere",
+      "articles": [
+        "https://wmagazine.com/fashion/nicole-kidman-versace-dress-expats",
+        "https://www.thezoereport.com/culture/nicole-kidman-expats-press-tour-looks"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}
