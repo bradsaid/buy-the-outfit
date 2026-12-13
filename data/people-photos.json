@@ -335,6 +335,20 @@
       "date": "2026-04-21",
       "restrictions": "personality",
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:SarahPidgeon-byPhilipRomano.jpg": {
+      "image": "people/sarahpidgeon-byphilipromano-b132f2.jpg",
+      "w": 399,
+      "h": 600,
+      "title": "File:SarahPidgeon-byPhilipRomano.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:SarahPidgeon-byPhilipRomano.jpg",
+      "artist": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Sarah Pidgeon at the National Theatre gala performance of \"Inter Alia\" on Broadway - Dec 8, 2026",
+      "date": "2026-12-08",
+      "restrictions": null,
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -360,7 +374,8 @@
     "florence-pugh": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg",
     "mckenna-grace": "https://commons.wikimedia.org/wiki/File:McKenna_Grace_at_WWD_Style_Awards_2026.jpg",
     "zoey-deutch": "https://commons.wikimedia.org/wiki/File:Zoey_Deutch_at_the_Sundance_Film_Festival_(cropped).jpg",
-    "ella-beatty": "https://commons.wikimedia.org/wiki/File:EllaBeatty-byPhilipRomano.jpg"
+    "ella-beatty": "https://commons.wikimedia.org/wiki/File:EllaBeatty-byPhilipRomano.jpg",
+    "sarah-pidgeon": "https://commons.wikimedia.org/wiki/File:SarahPidgeon-byPhilipRomano.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -848,6 +863,15 @@
       "caption": "McKenna x Annie’s Ibiza 🖤 For the @cultured_mag event last night in LA Photogrpaher: @stevensimione Hair: @glencocoforhair Makeup: @patrickta Styling team: @lilyannesh @aviauncee cc: @mckennagraceful @anniesibiza",
       "review": "reports/instagram/Dfm-8NAGuHh.jpg",
       "account_kind": "stylist",
+      "tie": "caption"
+    },
+    "https://www.instagram.com/p/DV7m5WEjgcd/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "calvinklein",
+      "caption": "@sarah__pidgeon wore custom Calvin Klein Collection to the Vanity Fair Oscar Party. Seen in a platinum crystal and sequin encrusted floor-length gown with micro spaghetti straps and a brushed silver CK One Clutch.",
+      "review": "reports/instagram/DV7m5WEjgcd.jpg",
+      "account_kind": "brand",
       "tie": "caption"
     }
   },
