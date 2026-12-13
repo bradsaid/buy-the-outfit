@@ -559,6 +559,20 @@
       "date": "2024-02-16",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Simone_Ashley_at_the_2025_Cannes_Film_Festival.jpg": {
+      "image": "people/simone-ashley-at-the-2025-cannes-film-festival-325d09.jpg",
+      "w": 400,
+      "h": 600,
+      "title": "File:Simone Ashley at the 2025 Cannes Film Festival.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Simone_Ashley_at_the_2025_Cannes_Film_Festival.jpg",
+      "artist": "Gabriel Hutchinson",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Simone Ashley at the 2025 Cannes Film Festival",
+      "date": "2025-05-24",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -598,7 +612,8 @@
     "charlize-theron": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg",
     "scarlett-johansson": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
     "anya-taylor-joy": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg",
-    "hunter-schafer": "https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64144_(cropped_portrait_2).jpg"
+    "hunter-schafer": "https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64144_(cropped_portrait_2).jpg",
+    "simone-ashley": "https://commons.wikimedia.org/wiki/File:Simone_Ashley_at_the_2025_Cannes_Film_Festival.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -1219,6 +1234,24 @@
       "review": "reports/instagram/DTfld5dDcve.jpg",
       "account_kind": "person",
       "tie": "note"
+    },
+    "https://www.instagram.com/p/C8KoWFNovrJ/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "simoneashley",
+      "caption": "@delcoreofficial 🐝🌼 📸 @mashamel @shonju",
+      "review": "reports/instagram/C8KoWFNovrJ.jpg",
+      "account_kind": "person",
+      "tie": "note"
+    },
+    "https://www.instagram.com/p/C7bakzCIiSf/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "simoneashley",
+      "caption": "Some wonderful memories I’d love to share from Cannes…✨ Seeing ‘All we imagine as light’ win the Grand Prix prize. Watching 4 incredible Indian women beam and hug eachother on the stage. My beautiful @stellamccartney dress that I didn’t want to take off - it was perhaps the comfiest and coolest gown I’ve ever worn. Thank you Stella 🥰 Being surrounded by all the empowering women with @lorealparis ",
+      "review": "reports/instagram/C7bakzCIiSf.jpg",
+      "account_kind": "person",
+      "tie": "caption"
     }
   },
   "failed": {}

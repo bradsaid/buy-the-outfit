@@ -2,7 +2,7 @@
   "_about": "Who runs each Instagram account we embed: person (the celebrity), stylist (stylist or costume designer), glam (hair, makeup, nails), brand (designer, label or maker), show (the show, film, studio, network or talk show), publication (a magazine or outlet). Publication posts aren't embedded: the picture belongs to the outlet. scripts/fetch-people-photos.js warns about any account not listed here.",
   "kinds": {
     "annehathaway": "person", "milliebobbybrown": "person", "sadiesink_": "person", "kristenanniebell": "person",
-    "lilyjcollins": "person", "reesewitherspoon": "person", "mckennagraceful": "person", "teyanataylor": "person", "michellepfeifferofficial": "person", "ana_d_armas": "person", "zendaya": "person",
+    "lilyjcollins": "person", "reesewitherspoon": "person", "mckennagraceful": "person", "teyanataylor": "person", "simoneashley": "person", "michellepfeifferofficial": "person", "ana_d_armas": "person", "zendaya": "person",
     "sydney_sweeney": "person", "florencepugh": "person", "margotrobbie": "person", "jennaortega": "person",
     "selenagomez": "person", "emilyblunt": "person", "tessamaethompson": "person",
     "mollyddickson": "stylist", "kateyoung": "stylist", "erinwalshstyle": "stylist", "micaela": "stylist", "luxurylaw": "stylist",
