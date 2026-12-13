@@ -1764,6 +1764,18 @@
       "label": "Polite Worldwide Utopia Hand-painted Shirt",
       "file": "data/titles/euphoria.json",
       "tried": "2026-12-13"
+    },
+    "https://toteme.com/en-us/products/slingback-satin-mary-janes-black": {
+      "reason": "page HTTP 429",
+      "label": "Toteme Slingback Satin Mary Janes",
+      "file": "data/appearances/simone-ashley.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.net-a-porter.com/product/36856120585577434": {
+      "reason": "page HTTP 403",
+      "label": "Christian Louboutin Rosalie sandals",
+      "file": "data/appearances/simone-ashley.json",
+      "tried": "2026-12-13"
     }
   }
 }
