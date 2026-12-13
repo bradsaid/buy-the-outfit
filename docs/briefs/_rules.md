@@ -8,6 +8,7 @@ Sources
 - Record who made the identification in source_note, e.g. "Stylist Law Roach to Vogue, May 2026" or "People, identified, March 2026".
 - source_quote (required): the source's own sentence that names the piece, copied exactly. Join two sentences from the same page with " … " if the brand and the piece are in different sentences. It must contain the brand (or, for unbranded pieces, the name's words), every model word of the name, and the kind of garment. node scripts/check-research.js rejects the piece otherwise.
 - source_where: where on the page the quote is: text (default), caption, credit_line ("On Lily Collins: Saint Laurent ..."), heading, brand (the brand's own page) or costume_designer. Shop boxes, product cards and "Get the look" lines are not sources (only_in_shop_widget).
+- An outlet repeating a fan or outfit-ID account's identification ("via @celebstyleid", "per fan account X") is not its own identification: skip the piece unless another allowed source names it.
 - Hedged wording is not an identification: "appeared to be wearing", "seems to be", "what looks like", "a similar", "a dupe", "inspired by". If the wording only looks like a hedge (for example "the exact match is sold out, a similar one is on sale"), set hedge_ok to the reason.
 
 Status
@@ -20,6 +21,7 @@ Where to buy (this matters most)
 - The site promotes pieces people can buy, each shown with a product photo. A look is worth recording only if at least one of its pieces can be bought now; other pieces in that look can be recorded with product_url null.
 - product_url: a live product page for the exact piece (same product name and color), on the brand's site or a major store. A product_url is only for a piece a source names, or links to, as that product; never match a described piece to a product yourself. Only URLs you opened or saw in search results for that exact product. Never a search page, a category page or a "similar" pick. A page for the exact color variant (?color=..., /black/) is fine.
 - The name rule: the source text must name the model we link to. "A Khaite python belt" doesn't name the Axel belt: the piece is "Python belt", with no link. Keep the link you found in candidate_url (the site doesn't show it) so a person can confirm it later. If the article text says "this dress" and its own link goes to the brand's product page, record that link in brand_in_link.
+- Never pick a variant the source doesn't state: a size, heel height, metal, stone or color. If the store has several and the source names none, the link goes in candidate_url (or, for color only, keep the link with "photo": false when the source names the exact product).
 - US store pages only, prices in US dollars. No /en-gb/, /ca/en/, en-int, .com.au, .co.uk or other-country pages; stores that only sell in pounds or euros go in data/source-allowlist.json under stores_not_usd and can't be linked.
 - Links in "Shop the Look", "Get the look" or product-carousel boxes are not identifications: magazines fill them with lookalikes. Use a link only when the article's own text names that product as the one worn. If the text says "an Alaïa set" and the box links an Alaïa bodysuit, the bodysuit is not the piece.
 - alt_urls: up to 2 more stores selling the same exact piece, so we can link to whichever store's page we can check. Large stores are best: Nordstrom, Net-a-Porter, Mr Porter, FWRD, Revolve, Shopbop, Saks, Bergdorf Goodman, Neiman Marcus, Ssense, Bloomingdale's, Mytheresa, Farfetch.
@@ -38,7 +40,7 @@ Fields
 - Keep name, color, scene and summary clean: no research notes or hedges like "(episode not specified)" or "possibly". Put doubts in the notes file.
 
 Never invent anything: no brand, product name, price, date, episode or URL you didn't see. If unsure, leave it out or null.
-Don't try to get around any site's bot protection, paywall, 403 or 429. If a site blocks you, move on and note it. A block applies to every tool you have: don't open the same site through a second fetch tool, a different User-Agent or a cached copy after it has refused you.
+Don't try to get around any site's bot protection, paywall, 403 or 429. If a site blocks you, move on and note it. A block applies to every tool you have: don't open the same site through a second fetch tool, a different User-Agent or a cached copy after it has refused you. Known blocks (don't try them): wwd.com and Footwear News (402), instyle.com (402), parade.com (403), the Hollywood Reporter (bot paywall), Fashionista (403), thefashionspot.com (403).
 If you fetch a page yourself (curl or a script) because your fetch tool cut it short, send our own User-Agent, never a browser's:
   curl -sL -A "$(node -p "require('/Users/bradsaid/Desktop/projects/buy-the-outfit/scripts/ua.js')")" <url>
 If a site refuses that, the site has refused us: note it and move on.
