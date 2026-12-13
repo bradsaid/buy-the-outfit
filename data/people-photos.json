@@ -545,6 +545,20 @@
       "date": "2025-09-06",
       "restrictions": "personality",
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64144_(cropped_portrait_2).jpg": {
+      "image": "people/hunter-schafer-64144-cropped-portrait-2-9f401b.jpg",
+      "w": 527,
+      "h": 600,
+      "title": "File:Hunter Schafer-64144 (cropped portrait 2).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64144_(cropped_portrait_2).jpg",
+      "artist": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Actress Hunter Schafer at the 74th Berlin International Film Festival",
+      "date": "2024-02-16",
+      "restrictions": null,
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -583,7 +597,8 @@
     "maya-hawke": "https://commons.wikimedia.org/wiki/File:Maya_Hawke_@_Sid_The_Cat_Auditorium.jpg",
     "charlize-theron": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg",
     "scarlett-johansson": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
-    "anya-taylor-joy": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg"
+    "anya-taylor-joy": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg",
+    "hunter-schafer": "https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64144_(cropped_portrait_2).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
