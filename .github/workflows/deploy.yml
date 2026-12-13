@@ -28,11 +28,12 @@ jobs:
           node-version: 22
       - id: pages
         uses: actions/configure-pages@v5
-      # configure-pages reports the live address: https://<user>.github.io/<repo> with base path
-      # /<repo> today, or your custom domain with an empty base path once you add one.
+      # configure-pages reports the live base path: /<repo> on a project site, or empty
+      # once a custom domain is set. The public origin comes from site.config.json.
+      # Pages' html_url stays http:// until Enforce HTTPS is on, so it must not
+      # override site_url (canonicals, sitemap, robots.txt, and the GA4 host check).
       - run: node build.js
         env:
-          SITE_URL: ${{ steps.pages.outputs.base_url }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
         with:
