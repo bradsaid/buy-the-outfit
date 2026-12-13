@@ -784,6 +784,13 @@
       "h": 600,
       "source": "https://shop.us.robertocoin.com/cdn/shop/files/8883596AYERX.jpg?v=1783010551",
       "fetched": "2026-12-13"
+    },
+    "https://www.modaoperandi.com/women/p/toteme/slingback-mary-janes/708776": {
+      "image": "products/toteme-slingback-satin-mary-janes-3c6d93.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1060732/708776/medium_toteme-black-slingback-mary-janes.jpg?_v=1785520716",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {

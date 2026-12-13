@@ -14,8 +14,10 @@
           "name": "Slingback Satin Mary Janes",
           "color": "Black",
           "price": "$620 (May 2026)",
-          "product_url": "https://toteme.com/en-us/products/slingback-satin-mary-janes-black",
-          "alt_urls": [],
+          "product_url": "https://www.modaoperandi.com/women/p/toteme/slingback-mary-janes/708776",
+          "alt_urls": [
+            "https://toteme.com/en-us/products/slingback-satin-mary-janes-black"
+          ],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/slingback-mary-janes-trend-simone-ashley-cannes-film-festival-2026/",
           "source_note": "Marie Claire (Meguire Hennes), identified, May 2026; Hello! (May 2026) also describes black shoes",
