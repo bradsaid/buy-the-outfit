@@ -367,10 +367,9 @@ function build() {
       const look = { ...a, kind: 'appearance', id, celeb, character: null, title: null, scene: a.summary || '', file: f.file };
       look.items = makeItems(a.items, look, `${f.file}: ${a.event}`);
       if (!look.items.length) continue;
-      // An appearance is on the site only while at least one piece can be bought. The data stays,
-      // so the page comes back if a store link is found again.
       // Every sourced appearance is on the site; search engines get only the ones worth a visit:
-      // 3+ sourced pieces with at least one to buy, or 2+ to buy.
+      // 3+ sourced pieces with at least one to buy, or 2+ to buy. One with a single piece is shown
+      // on the person's page and gets no page of its own.
       look.buyable = look.items.filter((it) => it.shop).length;
       look.indexable = (look.items.length >= 3 && look.buyable >= 1) || look.buyable >= 2;
       look.page = look.items.length >= MIN_APPEARANCE_ITEMS;
