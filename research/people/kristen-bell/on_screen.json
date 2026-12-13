@@ -1,0 +1,121 @@
+{
+  "titles": [
+    {
+      "slug": "nobody-wants-this",
+      "title": "Nobody Wants This",
+      "type": "series",
+      "years": "2024–",
+      "network": "Netflix",
+      "costume_designers": [
+        "Negar Ali Kline"
+      ],
+      "costume_source": "https://www.marieclaire.com/fashion/nobody-wants-this-season-3-outfits-costume-designer-negar-ali-kline/"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "kristen-bell",
+      "title": "nobody-wants-this",
+      "character": "Joanne",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Navy scarf-neck sweater worn with stonewash jeans",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "Loewe",
+          "name": "Scarf sweater in wool",
+          "color": "Navy",
+          "price": null,
+          "product_url": "https://www.loewe.com/usa/en/women/womenswear/knitwear/scarf-sweater-in-wool/S359Y14KI6-5114.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
+          "source_note": "Hello! (Carla Challis), updated Nov 6, 2026: 'The navy Loewe Scarf Jumper that Joanne wears is a dream', in its season 3 section. Grazia (Nov 4, 2026) agrees: 'this navy wool jumper from Loewe that comes with a cosy scarf detail at the neckline.'"
+        }
+      ]
+    },
+    {
+      "celeb": "kristen-bell",
+      "title": "nobody-wants-this",
+      "character": "Joanne",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Carrying a chocolate suede tote",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Sézane",
+          "name": "Gabin Bag",
+          "color": "Chocolate",
+          "price": null,
+          "product_url": "https://www.sezane.com/us-en/product/gabin-bag/chocolate",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
+          "source_note": "Hello! (Carla Challis), updated Nov 6, 2026, season 3 section: 'In another episode, she uses the Sezane Gabin Tote in chocolate brown suede', linking this Sézane US page in the text."
+        }
+      ]
+    },
+    {
+      "celeb": "kristen-bell",
+      "title": "nobody-wants-this",
+      "character": "Joanne",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Brown top and maxi skirt co-ord",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Violante Nessi",
+          "name": "Eiza Crop Top",
+          "color": "Brown",
+          "price": "£470 (Dec 2026)",
+          "product_url": "https://violantenessi.com/products/eiza-top-brown",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://graziadaily.co.uk/fashion/shopping/kristen-bell-nobody-wants-this-outfits/",
+          "source_note": "Grazia (Hitanshi Kamdar and Marina Avraam), updated Nov 4, 2026, season 2 section 'The brown top and maxi skirt': 'her co-ord from Violante Nessi is still available to shop in two different colours, brown and black', followed by the Eiza Top and Rebecca Skirt in brown."
+        },
+        {
+          "category": "skirt",
+          "brand": "Violante Nessi",
+          "name": "Rebecca Skirt",
+          "color": "Brown",
+          "price": "£540 (Dec 2026)",
+          "product_url": "https://violantenessi.com/products/rebecca-skirt-brown",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://graziadaily.co.uk/fashion/shopping/kristen-bell-nobody-wants-this-outfits/",
+          "source_note": "Grazia (Hitanshi Kamdar and Marina Avraam), updated Nov 4, 2026: the maxi skirt of Joanne's Violante Nessi co-ord in season 2."
+        }
+      ]
+    },
+    {
+      "celeb": "kristen-bell",
+      "title": "nobody-wants-this",
+      "character": "Joanne",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Black-and-gold statement belt worn with jeans",
+      "items": [
+        {
+          "category": "belt",
+          "brand": "Déhanche",
+          "name": "Hollyhock Belt",
+          "color": "Black leather / Gold",
+          "price": "$260 (Dec 2026)",
+          "product_url": "https://dehanche.com/products/hollyhock-gold-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://thesetset.com/articles/nobody-wants-this-shopping-guide",
+          "source_note": "The Set Set (April Hollamby), Oct 28, 2025, on Joanne in season 2: 'a trusty statement belt elevates ensembles, whether it's a classic Dehanche Hollyhock leather belt or the Khaite studded belt', linking this Déhanche page in the text."
+        }
+      ]
+    }
+  ]
+}

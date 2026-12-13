@@ -106,13 +106,6 @@
       "source": "https://is8.revolveassets.com/images/p4/n/d/DGUI-WS51_V1.jpg",
       "fetched": "2026-12-12"
     },
-    "https://www.net-a-porter.com/en-us/shop/product/paris-texas/shoes/high-heel/lidia-105-patent-leather-slingback-pumps/1647597315079715": {
-      "image": "products/paris-texas-lidia-slingback-pumps-65e92a.jpg",
-      "w": 450,
-      "h": 600,
-      "source": "https://www.net-a-porter.com/variants/images/1647597315079715/in/w2000_q60.jpg",
-      "fetched": "2026-12-12"
-    },
     "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB142_AN88_F098L_V_OON": {
       "image": "products/miu-miu-arcadie-matelasse-nappa-leather-bag-dc3549.jpg",
       "w": 600,
@@ -895,12 +888,6 @@
       "file": "data/titles/euphoria.json",
       "tried": "2026-12-12"
     },
-    "https://www.alexperry.com.au/products/long-sleeve-draped-dress-in-satin-crepe-red": {
-      "reason": "page HTTP 429",
-      "label": "Alex Perry Long Sleeve Draped Dress in Satin Crepe",
-      "file": "data/appearances/sydney-sweeney.json",
-      "tried": "2026-12-12"
-    },
     "https://www.anitako.com/products/tear-drop-earrings?variant=31305558786181": {
       "reason": "page HTTP 429",
       "label": "Anita Ko Claw Earrings",
@@ -1548,6 +1535,42 @@
       "label": "Louis Vuitton Speedy Cargo Vibe",
       "file": "data/appearances/ana-de-armas.json",
       "tried": "2026-12-12"
+    },
+    "https://adinareyter.com/products/rolo-chain-bracelet": {
+      "reason": "page HTTP 429",
+      "label": "Adina Reyter Chunky Rolo Chain Bracelet",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.loewe.com/usa/en/women/womenswear/knitwear/scarf-sweater-in-wool/S359Y14KI6-5114.html": {
+      "reason": "page HTTP 404",
+      "label": "Loewe Scarf sweater in wool",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.sezane.com/us-en/product/gabin-bag/chocolate": {
+      "reason": "page HTTP 403",
+      "label": "Sézane Gabin Bag",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-13"
+    },
+    "https://violantenessi.com/products/eiza-top-brown": {
+      "reason": "page HTTP 429",
+      "label": "Violante Nessi Eiza Crop Top",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-13"
+    },
+    "https://violantenessi.com/products/rebecca-skirt-brown": {
+      "reason": "page HTTP 429",
+      "label": "Violante Nessi Rebecca Skirt",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-13"
+    },
+    "https://dehanche.com/products/hollyhock-gold-black": {
+      "reason": "page HTTP 429",
+      "label": "Déhanche Hollyhock Belt",
+      "file": "data/titles/nobody-wants-this.json",
+      "tried": "2026-12-13"
     }
   }
 }
