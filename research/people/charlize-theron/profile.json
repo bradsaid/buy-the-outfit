@@ -1,0 +1,758 @@
+{
+  "celebs": [
+    {
+      "slug": "charlize-theron",
+      "name": "Charlize Theron",
+      "department": "women",
+      "bio": "Charlize Theron rose to international prominence in the late 1990s with The Devil's Advocate, Mighty Joe Young and The Cider House Rules, then became the first South African to win the Academy Award for Best Actress for playing Aileen Wuornos in Monster (2003). She earned further Oscar nominations for North Country and Bombshell, drew praise for Young Adult and Tully, and has headlined action films including The Italian Job, Mad Max: Fury Road, Atomic Blonde, The Old Guard and The Old Guard 2, along with three Fast & Furious installments. Through her company Denver and Delilah Productions she has also produced films such as Dark Places and Long Shot.",
+      "bio_source": "https://en.wikipedia.org/wiki/Charlize_Theron",
+      "credits": [
+        {
+          "title": "Apex",
+          "year": "2026",
+          "type": "film",
+          "role": "Sasha",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Odyssey",
+          "year": "2026",
+          "type": "film",
+          "role": "Calypso",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Old Guard 2",
+          "year": "2025",
+          "type": "film",
+          "role": "Andromache \"Andy\" of Scythia",
+          "network": "Netflix"
+        },
+        {
+          "title": "Fast X",
+          "year": "2023",
+          "type": "film",
+          "role": "Cipher",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The School for Good and Evil",
+          "year": "2022",
+          "type": "film",
+          "role": "Lady Lesso",
+          "network": "Netflix"
+        },
+        {
+          "title": "F9",
+          "year": "2021",
+          "type": "film",
+          "role": "Cipher",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Old Guard",
+          "year": "2020",
+          "type": "film",
+          "role": "Andromache \"Andy\" of Scythia",
+          "network": "Netflix"
+        },
+        {
+          "title": "Bombshell",
+          "year": "2019",
+          "type": "film",
+          "role": "Megyn Kelly",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Long Shot",
+          "year": "2019",
+          "type": "film",
+          "role": "Charlotte Field",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Tully",
+          "year": "2018",
+          "type": "film",
+          "role": "Marlo",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Gringo",
+          "year": "2018",
+          "type": "film",
+          "role": "Elaine Markinson",
+          "network": "Amazon Studios / STX Entertainment"
+        },
+        {
+          "title": "Atomic Blonde",
+          "year": "2017",
+          "type": "film",
+          "role": "Lorraine Broughton",
+          "network": "Focus Features"
+        },
+        {
+          "title": "The Fate of the Furious",
+          "year": "2017",
+          "type": "film",
+          "role": "Cipher",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Last Face",
+          "year": "2016",
+          "type": "film",
+          "role": "Wren Petersen",
+          "network": "Saban Films"
+        },
+        {
+          "title": "The Huntsman: Winter's War",
+          "year": "2016",
+          "type": "film",
+          "role": "Queen Ravenna",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Mad Max: Fury Road",
+          "year": "2015",
+          "type": "film",
+          "role": "Imperator Furiosa",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Dark Places",
+          "year": "2015",
+          "type": "film",
+          "role": "Libby Day",
+          "network": "A24"
+        },
+        {
+          "title": "Prometheus",
+          "year": "2012",
+          "type": "film",
+          "role": "Meredith Vickers",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Snow White and the Huntsman",
+          "year": "2012",
+          "type": "film",
+          "role": "Queen Ravenna",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Young Adult",
+          "year": "2011",
+          "type": "film",
+          "role": "Mavis Gary",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Hancock",
+          "year": "2008",
+          "type": "film",
+          "role": "Mary Embrey",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "North Country",
+          "year": "2005",
+          "type": "film",
+          "role": "Josey Aimes",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Monster",
+          "year": "2003",
+          "type": "film",
+          "role": "Aileen Wuornos",
+          "network": "Newmarket Films"
+        },
+        {
+          "title": "The Italian Job",
+          "year": "2003",
+          "type": "film",
+          "role": "Stella Bridger",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "The Devil's Advocate",
+          "year": "1997",
+          "type": "film",
+          "role": "Mary Ann Lomax",
+          "network": "Warner Bros."
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Charlize_Theron_filmography",
+      "stylists": [
+        {
+          "name": "Leslie Fremar",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/charlize-theron-apex-black-and-white-outfits/"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Apex",
+      "slug": "apex",
+      "type": "film",
+      "years": "2026",
+      "network": "Netflix",
+      "costume_designers": [
+        "Margot Wilson"
+      ],
+      "costume_source": "https://www.cameronsmanagement.com.au/margot-wilson",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Odyssey",
+      "slug": "the-odyssey",
+      "type": "film",
+      "years": "2026",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Ellen Mirojnick"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_odyssey_2026/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Old Guard 2",
+      "slug": "the-old-guard-2",
+      "type": "film",
+      "years": "2025",
+      "network": "Netflix",
+      "costume_designers": [
+        "Mary E. Vogt"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_old_guard_2/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Fast X",
+      "slug": "fast-x",
+      "type": "film",
+      "years": "2023",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Sanja Milkovic Hays"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/fast_x/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The School for Good and Evil",
+      "slug": "the-school-for-good-and-evil",
+      "type": "film",
+      "years": "2022",
+      "network": "Netflix",
+      "costume_designers": [
+        "Renée Ehrlich Kalfus"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/articles/school-for-good-and-evil-costumes-renee-ehrlich-kalfus",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "F9",
+      "slug": "f9",
+      "type": "film",
+      "years": "2021",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Sanja Milkovic Hays"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/f9/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Old Guard",
+      "slug": "the-old-guard",
+      "type": "film",
+      "years": "2020",
+      "network": "Netflix",
+      "costume_designers": [
+        "Mary E. Vogt"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_old_guard/cast-and-crew",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Bombshell",
+      "slug": "bombshell",
+      "type": "film",
+      "years": "2019",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Colleen Atwood"
+      ],
+      "costume_source": "https://www.yahoo.com/entertainment/bombshell-costume-designer-recreated-hectic-234702468.html",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Long Shot",
+      "slug": "long-shot",
+      "type": "film",
+      "years": "2019",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Mary E. Vogt"
+      ],
+      "costume_source": "https://www.synconset.com/home/tips-for-researching-costume-design-with-costume-designer-mary-vogt/",
+      "coverage": "low",
+      "articles": [
+        "https://www.thewrap.com/long-shot-film-review-charlize-theron-seth-rogen/"
+      ]
+    },
+    {
+      "title": "Tully",
+      "slug": "tully",
+      "type": "film",
+      "years": "2018",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Aieisha Li"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/tully_2018/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Gringo",
+      "slug": "gringo",
+      "type": "film",
+      "years": "2018",
+      "network": "Amazon Studios / STX Entertainment",
+      "costume_designers": [
+        "Donna Zakowska"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/gringo_2018/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Atomic Blonde",
+      "slug": "atomic-blonde",
+      "type": "film",
+      "years": "2017",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Cindy Evans"
+      ],
+      "costume_source": "https://www.refinery29.com/en-us/2017/07/165769/helmut-newton-atomic-blonde-costumes",
+      "coverage": "low",
+      "articles": [
+        "https://www.refinery29.com/en-us/2017/07/165769/helmut-newton-atomic-blonde-costumes"
+      ]
+    },
+    {
+      "title": "The Fate of the Furious",
+      "slug": "the-fate-of-the-furious",
+      "type": "film",
+      "years": "2017",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Marlene Stewart"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_fate_of_the_furious/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Last Face",
+      "slug": "the-last-face",
+      "type": "film",
+      "years": "2016",
+      "network": "Saban Films",
+      "costume_designers": [
+        "Diana Cilliers"
+      ],
+      "costume_source": "https://www.moviemeter.com/movies/drama/the-last-face/cast",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Huntsman: Winter's War",
+      "slug": "the-huntsman-winters-war",
+      "type": "film",
+      "years": "2016",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Colleen Atwood"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_huntsman_winters_war/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Mad Max: Fury Road",
+      "slug": "mad-max-fury-road",
+      "type": "film",
+      "years": "2015",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Jenny Beavan"
+      ],
+      "costume_source": "https://interviewmagazine.com/film/jenny-beavan-mad-max-fury-road",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Dark Places",
+      "slug": "dark-places",
+      "type": "film",
+      "years": "2015",
+      "network": "A24",
+      "costume_designers": [
+        "April Napier"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/dark_places_2015/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2024-03-10",
+      "event": "96th Academy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://malaysia.news.yahoo.com/charlize-theron-dripping-silver-jewels-001003008.html",
+        "https://www.thezoereport.com/culture/2024-oscars-statement-collar-necklaces",
+        "https://www.wmagazine.com/fashion/oscars-2024-jewelry-watches-red-carpet-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-06-07",
+      "event": "Critics Choice Celebration of LGBTQ+ Cinema & Television",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.bustle.com/style/charlize-theron-exposed-bra"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-07-13",
+      "event": "Charlize Theron Africa Outreach Project Block Party 2024",
+      "place": "Universal City, Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-black-bra-blazer-sheer-sparkle-skirt-los-angeles",
+        "https://au.lifestyle.yahoo.com/charlize-theron-embraces-peekaboo-bralette-125501876.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-09",
+      "event": "Netflix 'Into the Fire: The Lost Daughter' screening",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-denim-shirt-pants-white-heels-into-the-fire-screening",
+        "https://au.lifestyle.yahoo.com/charlize-theron-does-denim-denim-194024033.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-11-09",
+      "event": "2024 Baby2Baby Gala",
+      "place": "West Hollywood",
+      "kind": "red carpet",
+      "articles": [
+        "https://schiaparelli.com/en/blogs/news/charlize-theron-wore-schiaparelli-to-the-2024-baby2baby-gala",
+        "https://www.wmagazine.com/fashion/charlize-theron-white-corset-dress-baby-2-baby-gala-los-angeles"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-08",
+      "event": "Jimmy Kimmel Live! (The Old Guard 2 promo)",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "articles": [
+        "https://www.aol.com/lifestyle/charlize-theron-pairs-plunging-blazer-120420154.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-23",
+      "event": "TODAY show (The Old Guard 2 press day)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/charlize-theron-new-york-outfits",
+        "https://www.womanandhome.com/fashion/fashion-news/charlize-theron-pink-shirt/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-23",
+      "event": "Watch What Happens Live with Andy Cohen (The Old Guard 2 press day)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/charlize-theron-new-york-outfits",
+        "https://www.wmagazine.com/fashion/charlize-theron-khaki-top-white-pants-woven-bag-new-york",
+        "https://www.aol.com/charlize-theron-steps-nyc-wearing-215536724.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-23",
+      "event": "The Tonight Show Starring Jimmy Fallon (The Old Guard 2 press day)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/charlize-theron-new-york-outfits",
+        "https://www.aol.com/charlize-theron-goes-backless-silk-215722671.html",
+        "https://www.aol.com/charlize-therons-style-streak-masterclass-163400963.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-24",
+      "event": "The View (The Old Guard 2 press day)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-khaki-top-white-pants-woven-bag-new-york",
+        "https://www.thezoereport.com/culture/charlize-theron-new-york-outfits",
+        "https://www.aol.com/charlize-therons-style-streak-masterclass-163400963.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-24",
+      "event": "Late Night with Seth Meyers (The Old Guard 2 press day)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/charlize-theron-new-york-outfits",
+        "https://www.aol.com/charlize-therons-style-streak-masterclass-163400963.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-25",
+      "event": "The Old Guard 2 Los Angeles premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-fishnet-bodysuit-blazer-the-old-guard-2-premiere",
+        "https://www.purewow.com/news/charlize-theron-fishnet",
+        "https://www.thezoereport.com/culture/charlize-theron-new-york-outfits"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-03",
+      "event": "Givenchy Spring/Summer 2026 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.aol.com/charlize-theron-wears-glittering-top-001028808.html",
+        "https://www.wmagazine.com/fashion/charlize-theron-white-suit-no-shirt-bra-paris-fashion-week",
+        "https://www.aol.com/articles/charlize-therons-bejeweled-top-hangs-205625082.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-15",
+      "event": "Palm Royale season 2 finale event",
+      "place": "Los Angeles",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-graphic-tshirt-pants-sneakers-palm-royale-event"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "Apex New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-apex-red-carpet-celebrity-style",
+        "https://www.marieclaire.com/fashion/celebrity-style/charlize-theron-apex-black-and-white-outfits/",
+        "https://www.cinemablend.com/streaming-news/apex-charlize-theron-skipped-shirt-wild-collar-blazer-only-look"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "The Tonight Show Starring Jimmy Fallon (Apex press day)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-apex-red-carpet-celebrity-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "The View (Apex press day)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/charlize-theron-style",
+        "https://www.wmagazine.com/fashion/charlize-theron-apex-red-carpet-celebrity-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "Apex press day (daytime appearances and subway promo)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-apex-red-carpet-celebrity-style",
+        "https://www.marieclaire.com/fashion/celebrity-style/charlize-theron-apex-black-and-white-outfits/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04",
+      "event": "The Drew Barrymore Show (Apex press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/charlize-theron-style",
+        "https://www.whowhatwear.com/uk/fashion/celebrity-style/charlize-theron-minimalist-outfits-spring-2026"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-06",
+      "event": "The Odyssey world premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-givenchy-gloves-the-odyssey",
+        "https://www.cinemablend.com/movies/charlize-theron-dress-high-slit-stunning-but-over-the-top-gloves-i-cant-stop-looking",
+        "https://www.tatlerasia.com/style/fashion/charlize-theron-style"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07-07",
+      "event": "The Odyssey photo call",
+      "place": "Paris",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-no-pants-trend-baggy-jeans-the-odyssey",
+        "https://www.tatlerasia.com/style/fashion/charlize-theron-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-08",
+      "event": "The Odyssey Paris press day (leaving her hotel)",
+      "place": "Paris",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-no-pants-trend-baggy-jeans-the-odyssey"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-08",
+      "event": "The Odyssey Paris premiere",
+      "place": "Paris",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/us/912273/charlize-theron-steals-the-show-in-daring-plunging-dior-gown/",
+        "https://www.tatlerasia.com/style/fashion/charlize-theron-style",
+        "https://cinemablend.com/movies/charlize-theron-stunning-the-odyssey-press-tour-fashion-zendaya"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07",
+      "event": "Good Morning America (The Odyssey press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.tatlerasia.com/style/fashion/charlize-theron-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-30",
+      "event": "The Odyssey Beijing red carpet meet & greet",
+      "place": "Beijing",
+      "kind": "photo call",
+      "articles": [
+        "https://www.hellomagazine.com/us/915736/charlize-theron-50-steals-the-show-in-plunging-lace-gown-and-50k-jewels/",
+        "https://www.tatlerasia.com/style/fashion/charlize-theron-style",
+        "https://www.hola.com/us/celebrities/20260731915890/charlize-theron-dramatic-baby-bangs-sheer-gown/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-08-03",
+      "event": "The Odyssey press conference",
+      "place": "Seoul",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-tom-ford-plastic-skirt-the-odyssey",
+        "https://www.hellomagazine.com/us/916254/charlize-theron-wows-in-daring-sheer-skirt-during-head-turning-appearance/",
+        "https://www.cinemablend.com/movies/charlize-theron-sheer-plastic-skirt-dress-shirt-gloves-the-odyssey-fashion"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-17",
+      "event": "Academy Museum Gala 2026",
+      "place": "Los Angeles",
+      "kind": "red carpet",
+      "articles": [
+        "https://wmagazine.com/fashion/academy-museum-gala-2026-red-carpet-dresses-photos",
+        "https://cinemablend.com/movies/charlize-theron-barely-there-dress-academy-standout-sabrina-carpenter-wore-tassels",
+        "https://www.wmagazine.com/fashion/charlize-theron-givenchy-big-pants-amfar"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-24",
+      "event": "amfAR Gala Dallas",
+      "place": "Dallas",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-givenchy-big-pants-amfar"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-28",
+      "event": "Airbnb.org Gala",
+      "place": "Los Angeles",
+      "kind": "red carpet",
+      "articles": [
+        "https://hellomagazine.com/us/932020/charlize-theron-wows-never-ending-legs-fringe-dress-photos/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-15",
+      "event": "17th Governors Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/charlize-theron-tom-ford-bra-dress-governors-awards",
+        "https://www.hellomagazine.com/fashion/celebrity-style/935219/governors-awards-2026-best-dressed/"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
