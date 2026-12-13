@@ -1,0 +1,173 @@
+{
+  "titles": [
+    {
+      "slug": "the-gentlemen",
+      "title": "The Gentlemen",
+      "type": "series",
+      "years": "2024–",
+      "network": "Netflix",
+      "costume_designers": [
+        "Loulou Bontemps"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/features/the-gentlemen-season-2-style"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "kaya-scodelario",
+      "title": "the-gentlemen",
+      "character": "Susie Glass",
+      "season": 2,
+      "episode": 2,
+      "episode_title": "There's a Rat in the Kitchen",
+      "scene": "Susie in a red velvet suit: smoking jacket, matching trousers and cummerbund",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Planet Loving Company",
+          "name": "Velvet Smoking Jacket",
+          "color": "Red Black",
+          "price": "$917 (Dec 2026)",
+          "product_url": "https://planetlovingcompany.com/products/velvet-smoking-jacket?country=US",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/the-gentlemen-season-2-womens-wardrobes-susie",
+          "source_note": "The Set Set (Eve Hagen Crosbie), interview with costume designer Loulou Bontemps, Sep 2026; the brand's own product page also says \"As seen on Susie Glass (Kaya Scodelario) in The Gentlemen, season 2\"",
+          "source_quote": "For Bontemps, that translated into combining designer with vintage or smaller British brands such as Planet Loving Company, which is behind the sumptuous oxblood velvet smoking jacket Susie wears in episode two.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "pants",
+          "brand": "Planet Loving Company",
+          "name": "Velvet Trousers",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://planetlovingcompany.com/products/velvet-all-day-suit-trousers?country=US",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://planetlovingcompany.com/collections/as-seen-on-the-gentlemen",
+          "source_note": "Planet Loving Company (the maker), its own \"As seen on The Gentlemen\" collection page, Dec 2026",
+          "source_quote": "Kaya Scodelario wears our Red Velvet Suit, including the Smoking jacket, Velvet Trousers and Cummerbund, while Joely Richardson wears our Navy Corduroy Winston Jumpsuit and Emerald Green Velvet Reversible Robe with silk lining.",
+          "source_where": "brand",
+          "brand_in_link": "https://planetlovingcompany.com/collections/as-seen-on-the-gentlemen",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "belt",
+          "brand": "Planet Loving Company",
+          "name": "Reversible Velvet Cummerbund",
+          "color": "Red Black",
+          "price": "$165 (Dec 2026)",
+          "product_url": "https://planetlovingcompany.com/products/reversible-velvet-cummerbund?country=US",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://planetlovingcompany.com/products/reversible-velvet-cummerbund",
+          "source_note": "Planet Loving Company (the maker), its own product page, Dec 2026; its \"As seen on The Gentlemen\" collection page also lists the cummerbund in the suit Kaya Scodelario wears",
+          "source_quote": "As seen on Susie Glass (Kaya Scodelario) in The Gentlemen, season 2. … Our Reversible Cummerbund flips from smooth silk to lustrous velvet with a simple silk tie fastening, one piece, two entirely different moods.",
+          "source_where": "brand",
+          "brand_in_link": "https://planetlovingcompany.com/products/reversible-velvet-cummerbund",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kaya-scodelario",
+      "title": "the-gentlemen",
+      "character": "Susie Glass",
+      "season": 2,
+      "episode": 1,
+      "episode_title": "The Road to Kingdom",
+      "scene": "The group's shooting party at Halstead",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Ralph Lauren",
+          "name": "Single-Breasted Herringbone Blazer",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.ralphlauren.com/women-clothing-blazers/single-breasted-herringbone-blazer/638589.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/the-gentlemen-season-2-style/",
+          "source_note": "Woman & Home (Caroline Parr), identified, Sep 2026; Hello! (Carla Challis, Sep 2026) also names a Ralph Lauren blazer for the episode one shooting party and links style 638589; Hello! and Woman & Home link different item numbers (638589, a linen-blend style, and 100099579), and Hello! calls it tweed, so the link is a candidate only",
+          "source_quote": "Kaya's herringbone blazer is a £685 Ralph Lauren style, but this Joules alternative will do the trick perfectly for a fraction of the price.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "vest",
+          "brand": "Ralph Lauren",
+          "name": "Fair Isle vest",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.womanandhome.com/us/fashion/the-gentlemen-season-2-style/",
+          "source_note": "Woman & Home (Caroline Parr), identified, Sep 2026; sold out per the article",
+          "source_quote": "Kaya's Fair Isle vest is a sold out Ralph Lauren knit, but if you ask me, Brora is the only place to go for this kind of piece.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kaya-scodelario",
+      "title": "the-gentlemen",
+      "character": "Susie Glass",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Susie in Italy in a leopard print suit",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Dolce & Gabbana",
+          "name": "Leopard print suit",
+          "color": "Leopard",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/922244/the-gentlemen-susie-glass-outfits/",
+          "source_note": "Hello! (Carla Challis), identified, Sep 2026; Kaya Scodelario to Netflix Tudum on Susie in Italy: \"She's gone full Dolce & Gabbana\"",
+          "source_quote": "Italy calls for Dolce & Gabbana and things don't get much more glam than this leopard print suit.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "earrings",
+          "brand": "Dolce & Gabbana",
+          "name": "Heart and Pearl Stud Earrings",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.saksfifthavenue.com/product/dolce-gabbana-goldtone--amp--imitation-pearl-heart-clip-on-earrings-0400021386649.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/922244/the-gentlemen-susie-glass-outfits/",
+          "source_note": "Hello! (Carla Challis), identified, Sep 2026; the article's own text link goes to this Saks page; Hello! calls them studs but the Saks page it links sells clip-ons, so the link is a candidate only",
+          "source_quote": "She added a pair of D&G Heart and Pearl Stud Earrings, and I like these Arms of Eve versions for a lot less spend.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

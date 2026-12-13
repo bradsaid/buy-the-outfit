@@ -1922,6 +1922,18 @@
       "label": "Romé Bikini Bottoms",
       "file": "data/titles/euphoria.json",
       "tried": "2026-12-13"
+    },
+    "https://planetlovingcompany.com/products/velvet-smoking-jacket?country=US": {
+      "reason": "page HTTP 429",
+      "label": "Planet Loving Company Velvet Smoking Jacket",
+      "file": "data/titles/the-gentlemen.json",
+      "tried": "2026-12-13"
+    },
+    "https://planetlovingcompany.com/products/reversible-velvet-cummerbund?country=US": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Planet Loving Company Reversible Velvet Cummerbund",
+      "file": "data/titles/the-gentlemen.json",
+      "tried": "2026-12-13"
     }
   }
 }
