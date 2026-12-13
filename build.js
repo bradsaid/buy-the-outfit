@@ -182,6 +182,16 @@ function build() {
   // photos from Wikimedia Commons, credited, and Instagram posts shown with Instagram's own embed.
   // A post is shown only if the script found it live; a Commons file only if it was saved.
   const peoplePhotos = fs.existsSync(path.join(ROOT, 'data/people-photos.json')) ? readJSON('data/people-photos.json') : {};
+  // Every photo the data lists must be on disk. On the deploy server a file that was never
+  // committed is missing, and the page would quietly lose its photo, so stop the build instead.
+  {
+    const listed = [...Object.values(imageData), ...Object.values(peoplePhotos.commons || {})].map((x) => x && x.image).filter(Boolean);
+    const missing = listed.filter((f) => !fs.existsSync(path.join(ROOT, 'src/assets', f)));
+    if (missing.length) {
+      console.error(`Build stopped: ${missing.length} photo file(s) listed in data/images.json or data/people-photos.json are missing from src/assets/ (commit them, or remove the entries):\n  ${missing.join('\n  ')}`);
+      process.exit(1);
+    }
+  }
   const commonsKey = (u) => { const m = decodeURIComponent(String(u || '')).match(/File:(.+)$/); return m ? `https://commons.wikimedia.org/wiki/${encodeURI(`File:${m[1]}`.replace(/ /g, '_'))}` : null; };
   const commonsFor = (key) => {
     const c = key && (peoplePhotos.commons || {})[key];
