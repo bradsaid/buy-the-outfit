@@ -47,7 +47,8 @@
           "source_note": "WWD, identified by name with retail price, Apr 2026; Your Next Shoes and Hola also name red Valentino Rockstud sandals",
           "source_quote": "At the U.K. photocall for “The Devil Wears Prada 2” at the V&A South Kensington, Blunt wore Valentino Garavani’s Rockstud Kidskin Sandal, a 100 mm red leather style with an open toe, a narrow stiletto heel and an adjustable ankle strap."
         }
-      ]
+      ],
+      "tour": "The Devil Wears Prada 2"
     },
     {
       "date": "2026-04-16",
@@ -69,7 +70,7 @@
           "source_note": "Who What Wear, identified with a link to this tote at Nordstrom, Apr 2026",
           "source_quote": "On Emily Blunt: Dior sunglasses; Axel Arigato Dice T-Toe Sneakers ($255); Donna Karan Satin Oversized Tote ($498)",
           "link_status": "live",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script"
         },
         {
@@ -85,7 +86,8 @@
           "source_note": "Who What Wear, identified by name and price, Apr 2026",
           "source_quote": "On Emily Blunt: Dior sunglasses; Axel Arigato Dice T-Toe Sneakers ($255); Donna Karan Satin Oversized Tote ($498)"
         }
-      ]
+      ],
+      "tour": "The Devil Wears Prada 2"
     },
     {
       "date": "2024-04-29",
@@ -133,7 +135,7 @@
           "source_note": "Marie Claire, identified with a link to this tote, Apr 2024",
           "source_quote": "She accessorized with Cuyana’s Mini System Tote in the mini croc-printed variation, black-and-white Nike sneakers, and a pair of slender black sunglasses from Celine.",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script"
         },
         {
@@ -184,7 +186,7 @@
           "source_note": "Footwear News (via Yahoo), identified with a link to this sandal (styled by Jessica Paster), Apr 2024",
           "original_publisher": "Footwear News",
           "source_quote": "Styled by Jessica Paster, the actress donned a pair of Jimmy Choo's Azia sandals .",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script",
           "link_status": "live"
         }

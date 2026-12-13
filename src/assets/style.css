@@ -271,3 +271,14 @@ h1 em, h2 em { font-style: italic; }
   .look-media { max-width: 400px; margin: 0 auto 1rem; width: 100%; }
   .ig-frame { max-width: none; }
 }
+
+/* Episode pages, piece anchors, repeat pieces */
+.ep-nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: 1rem 0; font-size: .9rem; }
+.ep-nav a { text-decoration: none; border-bottom: 1px solid currentColor; }
+.item-name .anchor { opacity: 0; margin-left: .25em; color: var(--ink-3); text-decoration: none; font-size: .8em; }
+.item:hover .anchor, .item-name .anchor:focus { opacity: 1; }
+h2.item-name { font-size: inherit; margin: 0; }
+.ep-look .look-who { font-weight: 600; }
+.item-also { font-size: .8rem; margin: .25rem 0 0; }
+.worn-list { list-style: none; padding: 0; }
+.worn-list li { margin: 0 0 1rem; }

@@ -24,7 +24,7 @@ const args = process.argv.slice(2);
 const storesOnly = args.includes('--stores-only');
 const WRITE = args.includes('--write');
 const only = args.find((a) => !a.startsWith('--'));
-const TODAY = new Date().toISOString().slice(0, 10);
+const TODAY = new Date().toLocaleDateString('en-CA');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const files = ['titles', 'appearances'].flatMap((d) => fs.readdirSync(path.join(ROOT, 'data', d)).filter((x) => x.endsWith('.json')).map((f) => {
   const file = path.join(ROOT, 'data', d, f);

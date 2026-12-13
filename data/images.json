@@ -1540,37 +1540,37 @@
       "reason": "page HTTP 429",
       "label": "Adina Reyter Chunky Rolo Chain Bracelet",
       "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-12"
     },
     "https://www.loewe.com/usa/en/women/womenswear/knitwear/scarf-sweater-in-wool/S359Y14KI6-5114.html": {
       "reason": "page HTTP 404",
       "label": "Loewe Scarf sweater in wool",
       "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-12"
     },
     "https://www.sezane.com/us-en/product/gabin-bag/chocolate": {
       "reason": "page HTTP 403",
       "label": "Sézane Gabin Bag",
       "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-12"
     },
     "https://violantenessi.com/products/eiza-top-brown": {
       "reason": "page HTTP 429",
       "label": "Violante Nessi Eiza Crop Top",
       "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-12"
     },
     "https://violantenessi.com/products/rebecca-skirt-brown": {
       "reason": "page HTTP 429",
       "label": "Violante Nessi Rebecca Skirt",
       "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-12"
     },
     "https://dehanche.com/products/hollyhock-gold-black": {
       "reason": "page HTTP 429",
       "label": "Déhanche Hollyhock Belt",
       "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-12"
     }
   }
 }

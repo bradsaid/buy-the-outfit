@@ -48,7 +48,7 @@ const FORCE = process.env.FORCE === '1';
 const AGENCY = /\b(getty|backgrid|splash news|shutterstock|gc images|mega agency|bauer-griffin|the image direct|xny\/star max|star max|aeon|wireimage|filmmagic|rex features|ap photo|reuters|afp|pa images|abaca|sipa)\b/i;
 const RECHECK = FORCE || process.env.RECHECK === '1';
 const UA = require('./ua');
-const today = new Date().toISOString().slice(0, 10);
+const today = new Date().toLocaleDateString('en-CA');
 const PRIVATE = /\b(pregnant|pregnancy|baby bump|maternity|newborn|her (son|daughter|kids|children|husband|baby)|his (son|daughter|kids|children|wife|baby)|children|family (trip|vacation|holiday|day)|wedding (day|ceremony|reception)|hospital|beach|vacation|honeymoon)\b/i;
 const OUTLET = /\b(vogue|elle|harper'?s bazaar|instyle|glamour|marie claire|w magazine|vanity fair|gq|esquire|people magazine|variety|hollywood reporter|who what wear|cosmopolitan|town & country|tatler|grazia|hola!?|e! news|entertainment tonight|access hollywood|extra tv)\b/i;
 const PUB_CREDIT = /\b(photos?|ph|images?|📸)\s*(via|by|:)?\s*@?(vogue\w*|elle\w*|harpersbazaar\w*|instyle\w*|wmag\w*|vanityfair\w*|glamour\w*|whowhatwear|people|variety|hollywoodreporter)\b/i;

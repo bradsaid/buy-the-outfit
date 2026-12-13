@@ -34,7 +34,7 @@ fs.mkdirSync(outDir, { recursive: true });
 const profilePath = path.join(outDir, 'profile.json');
 const profile = fs.existsSync(profilePath) ? read(profilePath) : null;
 if (['on-screen', 'off-screen'].includes(kind) && !profile) { console.error(`Run step 1 first: research/people/${slug}/profile.json is missing.`); process.exit(1); }
-const today = new Date().toISOString().slice(0, 10);
+const today = new Date().toLocaleDateString('en-CA');
 const since = opt('since', `${new Date().getFullYear() - 2}-01`);
 
 // What's already on the site for this person, so research doesn't repeat it.

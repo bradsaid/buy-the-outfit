@@ -34,11 +34,12 @@
           "source_note": "PureWow, identified, Jan 2026",
           "source_quote": "The 23-year-old accessorized with an earthy green belted bag from JW Pei—and it's under $120. Ortega was photographed carrying the Carmen Top Handle Bag ($119) in a mossy green.",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script"
         }
       ],
-      "photo": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega_at_the_Premiere_of_%22The_Gallerist%22.jpg"
+      "photo": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega_at_the_Premiere_of_%22The_Gallerist%22.jpg",
+      "tour": "The Gallerist"
     },
     {
       "date": "2026-01-11",
@@ -148,7 +149,7 @@
           "source_note": "Gabriel & Co. celebrity press page, Sep 2025",
           "source_where": "brand",
           "source_quote": "Actress Jenna Ortega had a press day for Wednesday Season 2 wearing Gabriel & Co. diamond earrings and a signet ring in 14K White Gold. (Style#: EG13653W45JJ, LR51795W45JJ)",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script",
           "link_status": "live"
         },
@@ -165,11 +166,12 @@
           "source_note": "Gabriel & Co. celebrity press page, Sep 2025",
           "source_where": "brand",
           "source_quote": "Actress Jenna Ortega had a press day for Wednesday Season 2 wearing Gabriel & Co. diamond earrings and a signet ring in 14K White Gold. (Style#: EG13653W45JJ, LR51795W45JJ)",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script",
           "link_status": "live"
         }
-      ]
+      ],
+      "tour": "Wednesday"
     },
     {
       "date": "2025-08-14",
@@ -204,7 +206,7 @@
           "source_note": "Marie Claire, identified, Aug 2025",
           "source_quote": "Next, Ortega followed the brand's directive, coupling the statement topper with the black Valentino Panthea. The nappa leather bag is defined by a chevron pattern, studded straps, and the metal \"V\" emblem.",
           "link_status": "live",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script"
         },
         {
@@ -220,7 +222,8 @@
           "source_note": "Marie Claire, identified, Aug 2025",
           "source_quote": "To finish, the 22-year-old re-wore lace-up boots from Miista, days after she paired them with a satin Ann Demeulemeester slip ."
         }
-      ]
+      ],
+      "tour": "Wednesday"
     },
     {
       "date": "2024-08-30",
@@ -270,7 +273,8 @@
           "checked_on": "2026-12-12",
           "checked_by": "human"
         }
-      ]
+      ],
+      "tour": "Beetlejuice Beetlejuice"
     }
   ]
 }

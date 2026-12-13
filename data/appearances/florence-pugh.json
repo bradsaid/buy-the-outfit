@@ -36,7 +36,7 @@
           "original_publisher": "Footwear News",
           "source_quote": "The style is elevated by a 105 mm stiletto heel, providing a significant boost in height. Pugh wore the barely-there Love Struck sandal in a metallic silver colorway, which added extra shine to the look alongside its light-catching crystals. Aquazzura Love Struck sandal.",
           "link_status": "live",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script"
         }
       ]
@@ -62,10 +62,11 @@
           "original_publisher": "Harper's Bazaar",
           "source_quote": "First, she stepped out in a mirror-disc minidress that featured a jutting, heart-shaped neckline, like something straight out of Betty Boop's closet—and she paired the look with towering black platform Kiki boots from Marc Jacobs.",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script"
         }
-      ]
+      ],
+      "tour": "Thunderbolts*"
     },
     {
       "date": "2025-04-30",
@@ -91,7 +92,8 @@
           "checked_on": "2026-12-12",
           "checked_by": "human"
         }
-      ]
+      ],
+      "tour": "Thunderbolts*"
     },
     {
       "date": "2025-04-03",
@@ -127,7 +129,7 @@
           "original_publisher": "Footwear News",
           "source_quote": "Pugh created a white monochrome ensemble with a pair of boots hailing from Paris Texas, specifically the brand's Nadia Boot.",
           "link_status": "live",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-12",
           "checked_by": "script"
         }
       ]
