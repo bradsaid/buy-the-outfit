@@ -1,0 +1,760 @@
+{
+  "celebs": [
+    {
+      "slug": "anya-taylor-joy",
+      "name": "Anya Taylor-Joy",
+      "department": "women",
+      "bio": "Anya Taylor-Joy broke out as Thomasin in Robert Eggers's 2015 horror film The Witch, then starred in M. Night Shyamalan's Split and Glass, Emma, Last Night in Soho, The Menu and Furiosa: A Mad Max Saga, and plays Alia Atreides in Denis Villeneuve's Dune films. Her performance as chess prodigy Beth Harmon in Netflix's The Queen's Gambit (2020) won her a Golden Globe and a Screen Actors Guild Award and a Primetime Emmy nomination, and she was also Golden Globe-nominated for Emma and The Menu. In 2026 she starred in and executive-produced the Apple TV miniseries Lucky.",
+      "bio_source": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
+      "credits": [
+        {
+          "title": "Dune: Part Three",
+          "year": "2026",
+          "type": "film",
+          "role": "Alia Atreides",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Lucky",
+          "year": "2026",
+          "type": "series",
+          "role": "Lucky Armstrong",
+          "network": "Apple TV"
+        },
+        {
+          "title": "Sacrifice",
+          "year": "2025",
+          "type": "film",
+          "role": "Joan",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Gorge",
+          "year": "2025",
+          "type": "film",
+          "role": "Drasa",
+          "network": "Apple TV+"
+        },
+        {
+          "title": "Furiosa: A Mad Max Saga",
+          "year": "2024",
+          "type": "film",
+          "role": "Furiosa",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Dune: Part Two",
+          "year": "2024",
+          "type": "film",
+          "role": "Alia Atreides",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "The Menu",
+          "year": "2022",
+          "type": "film",
+          "role": "Margot Mills / Erin",
+          "network": "Searchlight Pictures"
+        },
+        {
+          "title": "Amsterdam",
+          "year": "2022",
+          "type": "film",
+          "role": "Libby Voze",
+          "network": "20th Century Studios"
+        },
+        {
+          "title": "The Northman",
+          "year": "2022",
+          "type": "film",
+          "role": "Olga of the Birch Forest",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Peaky Blinders",
+          "year": "2019–2022",
+          "type": "series",
+          "role": "Gina Gray",
+          "network": "BBC One"
+        },
+        {
+          "title": "Last Night in Soho",
+          "year": "2021",
+          "type": "film",
+          "role": "Sandie Collins",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Queen's Gambit",
+          "year": "2020",
+          "type": "series",
+          "role": "Beth Harmon",
+          "network": "Netflix"
+        },
+        {
+          "title": "The New Mutants",
+          "year": "2020",
+          "type": "film",
+          "role": "Illyana Rasputin / Magik",
+          "network": "20th Century Studios"
+        },
+        {
+          "title": "Here Are the Young Men",
+          "year": "2020",
+          "type": "film",
+          "role": "Jen",
+          "network": "Well Go USA Entertainment"
+        },
+        {
+          "title": "Emma",
+          "year": "2020",
+          "type": "film",
+          "role": "Emma Woodhouse",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Radioactive",
+          "year": "2019",
+          "type": "film",
+          "role": "Irene Curie",
+          "network": "StudioCanal / Amazon Studios"
+        },
+        {
+          "title": "Glass",
+          "year": "2019",
+          "type": "film",
+          "role": "Casey Cooke",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Miniaturist",
+          "year": "2017",
+          "type": "series",
+          "role": "Petronella \"Nella\" Brandt",
+          "network": "BBC One"
+        },
+        {
+          "title": "Thoroughbreds",
+          "year": "2017",
+          "type": "film",
+          "role": "Lily Reynolds",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Marrowbone",
+          "year": "2017",
+          "type": "film",
+          "role": "Allie",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Split",
+          "year": "2016",
+          "type": "film",
+          "role": "Casey Cooke",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Barry",
+          "year": "2016",
+          "type": "film",
+          "role": "Charlotte Baughman",
+          "network": "Netflix"
+        },
+        {
+          "title": "Morgan",
+          "year": "2016",
+          "type": "film",
+          "role": "Morgan",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "The Witch",
+          "year": "2015",
+          "type": "film",
+          "role": "Thomasin",
+          "network": "A24"
+        },
+        {
+          "title": "Atlantis",
+          "year": "2015",
+          "type": "series",
+          "role": "Cassandra",
+          "network": "BBC One"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
+      "stylists": [
+        {
+          "name": "Law Roach",
+          "source": "https://www.thedailybeast.com/anya-taylor-joy-shocks-dune-premiere-in-fully-sheer-dress"
+        },
+        {
+          "name": "Ryan Hastings",
+          "source": "https://www.wmagazine.com/fashion/anya-taylor-joy-white-floral-mini-dress-the-super-mario-galaxy-movie-tokyo"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Dune: Part Three",
+      "slug": "dune-part-three",
+      "type": "film",
+      "years": "2026",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Jacqueline West"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Lucky",
+      "slug": "lucky",
+      "type": "series",
+      "years": "2026",
+      "network": "Apple TV",
+      "costume_designers": [
+        "Christine Wada"
+      ],
+      "costume_source": "https://thesetset.com/articles/lucky-costume-designer-christine-wada-interview",
+      "coverage": "medium",
+      "articles": [
+        "https://thesetset.com/articles/lucky-costume-designer-christine-wada-interview"
+      ]
+    },
+    {
+      "title": "Sacrifice",
+      "slug": "sacrifice",
+      "type": "film",
+      "years": "2025",
+      "network": "Netflix",
+      "costume_designers": [
+        "Hannah Edwards"
+      ],
+      "costume_source": "https://www.nrmagazine.com/cinema/titles/14498/sacrifice/full-credits",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Gorge",
+      "slug": "the-gorge",
+      "type": "film",
+      "years": "2025",
+      "network": "Apple TV+",
+      "costume_designers": [
+        "Ellen Mirojnick"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Ellen_Mirojnick",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Furiosa: A Mad Max Saga",
+      "slug": "furiosa-a-mad-max-saga",
+      "type": "film",
+      "years": "2024",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Jenny Beavan"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Furiosa:_A_Mad_Max_Saga",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Dune: Part Two",
+      "slug": "dune-part-two",
+      "type": "film",
+      "years": "2024",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Jacqueline West"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Menu",
+      "slug": "the-menu",
+      "type": "film",
+      "years": "2022",
+      "network": "Searchlight Pictures",
+      "costume_designers": [
+        "Amy Westcott"
+      ],
+      "costume_source": "https://www.surfacemag.com/articles/menu-film-high-end-restaurants-inspiration/",
+      "coverage": "low",
+      "articles": [
+        "https://www.yahoo.com/lifestyle/anya-taylor-joy-no-reservations-213921418.html",
+        "https://www.surfacemag.com/articles/menu-film-high-end-restaurants-inspiration/"
+      ]
+    },
+    {
+      "title": "Amsterdam",
+      "slug": "amsterdam",
+      "type": "film",
+      "years": "2022",
+      "network": "20th Century Studios",
+      "costume_designers": [
+        "J.R. Hawbaker"
+      ],
+      "costume_source": "https://www.thezoereport.com/culture/taylor-swift-margot-robbie-anya-taylor-joy-amsterdam",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "The Northman",
+      "slug": "the-northman",
+      "type": "film",
+      "years": "2022",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Linda Muir"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/The_Northman",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Last Night in Soho",
+      "slug": "last-night-in-soho",
+      "type": "film",
+      "years": "2021",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Odile Dicks-Mireaux"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Last_Night_in_Soho",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "The Queen's Gambit",
+      "slug": "the-queens-gambit",
+      "type": "series",
+      "years": "2020",
+      "network": "Netflix",
+      "costume_designers": [
+        "Gabriele Binder"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/The_Queen%27s_Gambit_(miniseries)",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Emma",
+      "slug": "emma",
+      "type": "film",
+      "years": "2020",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Alexandra Byrne"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Emma_(2020_film)",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Here Are the Young Men",
+      "slug": "here-are-the-young-men",
+      "type": "film",
+      "years": "2020",
+      "network": "Well Go USA Entertainment",
+      "costume_designers": [
+        "Aisling Wallace Byrne"
+      ],
+      "costume_source": "https://cineuropa.org/en/film/390044",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Glass",
+      "slug": "glass",
+      "type": "film",
+      "years": "2019",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Paco Delgado"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/glass_2019/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Thoroughbreds",
+      "slug": "thoroughbreds",
+      "type": "film",
+      "years": "2017",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Alex Bovaird"
+      ],
+      "costume_source": "https://liftoff.network/costume-designer-alex-bovaird/",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Split",
+      "slug": "split",
+      "type": "film",
+      "years": "2016",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Paco Delgado"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/split_2017/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Witch",
+      "slug": "the-witch",
+      "type": "film",
+      "years": "2015",
+      "network": "A24",
+      "costume_designers": [
+        "Linda Muir"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/The_Witch_(2015_film)",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-12-07",
+      "event": "Dune: Part Three Paris photocall",
+      "place": "Le Grand Rex, Paris",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-dune-part-3-press-tour-looks-photos",
+        "https://www.cinemablend.com/movies/anya-taylor-joy-latest-dune-look-half-angel-half-greek-goddess-perfection-fashion",
+        "https://www.nylon.com/fashion/fashion-news-roundup-dec-10-2026"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-16",
+      "event": "Lucky press tour, SoHo",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-balmain-bra-top-lucky",
+        "https://www.thezoereport.com/culture/anya-taylor-joy-bra-outfit-balmain"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-16",
+      "event": "The View (Lucky press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-lucky-ferragamo"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-15",
+      "event": "Good Morning America (Lucky press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-lucky-tom-ford-cutout-pants"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-13",
+      "event": "Lucky Los Angeles premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-lucky-dior-champagne-dressing"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-13",
+      "event": "Lucky premiere after-party",
+      "place": "Sunset Tower, Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-lucky-dior-champagne-dressing"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-09",
+      "event": "Lucky press day",
+      "place": "London",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-pleated-lingerie-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07-08",
+      "event": "Lucky photocall",
+      "place": "Raffles London at The OWO, London",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-lingerie-slip-dress-lucky",
+        "https://www.hellomagazine.com/fashion/celebrity-style/911761/anya-taylor-joy-plunging-lace-naked-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-13",
+      "event": "Dior Cruise 2027 show",
+      "place": "LACMA, Los Angeles",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-dior-crop-top"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03",
+      "event": "The Super Mario Galaxy Movie press, Tokyo",
+      "place": "Tokyo",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-white-floral-mini-dress-the-super-mario-galaxy-movie-tokyo",
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-pink-hat-crop-top-skirt-super-mario-galaxy-tokyo"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-18",
+      "event": "Late Night with Seth Meyers (The Super Mario Galaxy Movie press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/890836/anya-taylor-princess-peach-victoria-beckham-dress/",
+        "https://www.nylon.com/fashion/fashion-news-mar-19-2026",
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-black-coat-jeans-white-dress-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-18",
+      "event": "The Super Mario Galaxy Movie press day",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-leopard-skirt-black-top-new-york",
+        "https://www.bustle.com/style/anya-taylor-joy-leopard-print-skirt"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-04",
+      "event": "LVMH Prize cocktail, Paris Fashion Week",
+      "place": "Voyage Samaritaine, Paris",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-jacket-jeans-dior-runway-paris-fashion-week"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-03",
+      "event": "Apple TV press day (Lucky)",
+      "place": "Barker Hangar, Los Angeles",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-black-leather-skirt-zipper-los-angeles"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12",
+      "event": "Marrakech International Film Festival closing ceremony",
+      "place": "Marrakech, Morocco",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-black-sheer-dress-exposed-bra-marrakech-film-festival",
+        "https://www.aol.com/articles/anya-taylor-joys-plunging-black-183022195.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-12",
+      "event": "Tiffany & Co. holiday event, The Landmark",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-white-jacket-mini-dress-tiffany-event-new-york",
+        "https://www.aol.com/articles/anya-taylor-joy-wore-corset-173700581.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-04",
+      "event": "The Gorge press day (McQueen shearling coat look)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/811893/anya-taylor-joy-mcqueen-shearling-coat/",
+        "https://au.lifestyle.yahoo.com/anya-taylor-joy-gorge-promo-144535578.html",
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-white-faux-fur-coat-no-pants-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-04",
+      "event": "The Gorge press day (Celine skirt sets)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://au.lifestyle.yahoo.com/anya-taylor-joy-gorge-promo-144535578.html",
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-brown-cape-coat-biker-shorts-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-04",
+      "event": "The Gorge press day (Celine cape look)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.bustle.com/style/anya-taylor-joy-no-pants-the-gorge",
+        "https://www.marieclaire.com/fashion/anya-taylor-joy-no-pants-trend-celine-cape/",
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-brown-cape-coat-biker-shorts-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-04",
+      "event": "The Gorge press day (Loewe trapeze jacket look)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/812063/anya-taylor-joys-white-kitten-heel-mules/",
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-brown-cape-coat-biker-shorts-new-york",
+        "https://www.bustle.com/style/anya-taylor-joy-no-pants-the-gorge"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-24",
+      "event": "Dior spring-summer 2025 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.bustle.com/style/anya-taylor-joy-paris-fashion-week-sheer-maxi-skirt",
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-crochet-top-sheer-skirt-dior-show-paris",
+        "https://www.marieclaire.com/fashion/anya-taylor-joy-naked-crochet-set-dior-paris-fashion-week/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-22",
+      "event": "The Late Show with Stephen Colbert (Furiosa press)",
+      "place": "Ed Sullivan Theater, New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/553759/anya-taylor-joy-strappy-red-leather-dress/",
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-red-mini-dress-butt-cleavage-nyc",
+        "https://www.bustle.com/style/anya-taylor-joy-furiosa-a-mad-max-saga-red-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-22",
+      "event": "Furiosa press day",
+      "place": "Tribeca, New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-white-dress",
+        "https://www.thezoereport.com/culture/anya-taylor-joy-nyc-press-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-21",
+      "event": "Good Morning America (Furiosa press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.thezoereport.com/culture/anya-taylor-joy-nyc-press-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-16",
+      "event": "Furiosa photocall, Cannes Film Festival",
+      "place": "Cannes",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-matching-set",
+        "https://www.nylon.com/fashion/behold-anya-taylor-joy-cannes-hats-headpieces"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-14",
+      "event": "Cannes Film Festival press day (Furiosa)",
+      "place": "Cannes",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-sheer-white-dress-cannes",
+        "https://www.bustle.com/style/anya-taylor-joy-cannes-film-festival-outfits-eurocore",
+        "https://www.nylon.com/fashion/behold-anya-taylor-joy-cannes-hats-headpieces"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-13",
+      "event": "Cannes Film Festival arrival (Furiosa)",
+      "place": "Cannes",
+      "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/anya-taylor-joy-cannes",
+        "https://www.nylon.com/fashion/behold-anya-taylor-joy-cannes-hats-headpieces",
+        "https://www.marieclaire.com/fashion/anya-taylor-joy-cannes-sunhat-jacquemus-outfits/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-08",
+      "event": "Furiosa screening, Hollywood Boulevard",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-leather-zip-up-mini-dress-furiosa-screening",
+        "https://www.voguescandinavia.com/articles/anya-taylor-joy-acne-studios-furiosa",
+        "https://www.hellomagazine.com/hfm/fashion-trends/552626/anya-taylor-joys-mad-max-press-tour-looks-decoded/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-01",
+      "event": "Furiosa photocall",
+      "place": "Overseas Passenger Terminal, Sydney",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-ruched-top-leather-skirt-furiosa-photocall",
+        "https://www.hellomagazine.com/hfm/fashion-trends/552626/anya-taylor-joys-mad-max-press-tour-looks-decoded/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-09",
+      "event": "CinemaCon, Warner Bros. presentation (Furiosa)",
+      "place": "Caesars Palace, Las Vegas",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/anya-taylor-joy-ludovic-de-saint-sernin-belt-dress",
+        "https://www.hellomagazine.com/hfm/fashion-trends/552626/anya-taylor-joys-mad-max-press-tour-looks-decoded/"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
