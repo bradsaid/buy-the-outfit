@@ -1,0 +1,13 @@
+{
+  "repairs": [
+    {
+      "brand": "Coach",
+      "name": "Tabby bag",
+      "color": "Pastel blue",
+      "alt_urls": [
+        "https://www.belk.com/p/coach-chain-tabby-shoulder-bag-/2600368CY919.html"
+      ],
+      "note": "Belk lists the Coach style in the colour worn, but that colour is sold out. Read with our script's User-Agent, Dec 2026: Belk lists the 'COACH Chain Tabby Shoulder Bag' (page code 2600368CY919, Coach style CY919), soft grain leather, $550, in B4/BLACK, B4/Bluebell, B4/CHALK, B4/Honey Brown, B4/OLIVE, B4/SAGE and LH/Black. B4/Bluebell is sold out (inventory 0); black (31) and chalk (13) are in stock, so set color_sold_out. Coach's B4/PUB is Brass/Bluebell: search results show Coach's own Austrian and Canadian pages naming B4PUB as Brass/Bluebell on two other Tabby styles (CP150, CP149). I didn't open coach.com. Belk's Bluebell photo (2600368_CY919_A_404) is a pastel-blue Chain Tabby with a brass chain, and I viewed it. Our script read the page (ok), but the photo it finds (og:image 2600368_CY919_A_001) is the black bag, even with the Bluebell colour set in the URL. Don't show that photo as the worn colour. The Bluebell photo on the page is https://belk.scene7.com/is/image/Belk?layer=0&src=2600368_CY919_A_404& if you want an image_source. No other store our script can read sells CY919 in Bluebell: Nordstrom, Zappos and 6pm list it only in black or chalk, and Macy's refused us (403)."
+    }
+  ]
+}

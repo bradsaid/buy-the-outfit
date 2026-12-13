@@ -249,7 +249,7 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-13",
           "checked_by": "script"
         },
@@ -285,7 +285,9 @@
           "color": "Pastel blue",
           "price": null,
           "product_url": "https://www.coach.com/products/chain-tabby-shoulder-bag/CY919-B4PUB.html",
-          "alt_urls": [],
+          "alt_urls": [
+            "https://www.belk.com/p/coach-chain-tabby-shoulder-bag-/2600368CY919.html"
+          ],
           "status": "identified",
           "source": "https://www.harpersbazaar.com/celebrity/latest/a64850343/elle-fanning-aqua-looks-2025-cannes-film-festival-red-carpet-photos/",
           "source_note": "Harper's Bazaar, identified, May 2025; the text links Coach's Chain Tabby Shoulder Bag (CY919, B4/PUB)",
@@ -296,7 +298,8 @@
           "hedge_ok": "'similar' compares the bag's color with the dress; the text names and links the bag itself",
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-13",
-          "checked_by": "script"
+          "checked_by": "script",
+          "color_sold_out": true
         },
         {
           "category": "dress",
