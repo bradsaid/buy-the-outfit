@@ -1,0 +1,223 @@
+{
+  "celebs": [
+    {
+      "slug": "hunter-schafer",
+      "name": "Hunter Schafer",
+      "department": "women",
+      "bio": "Hunter Schafer broke out in her first acting role as Jules Vaughn on HBO's Euphoria (2019–2026), where she was also an executive producer and co-wrote a 2021 special episode centered on Jules. She went on to play Tigris Snow in The Hunger Games: The Ballad of Songbirds & Snakes (2023), earned an Independent Spirit Award nomination for Best Lead Performance for her first film lead in the horror film Cuckoo (2024), appeared in Kinds of Kindness (2024) and Mother Mary (2026), and co-starred with Michelle Yeoh in Prime Video's Blade Runner 2099 (2026). A model who walked for houses including Marc Jacobs and Miu Miu early in her career, she has been a Prada house ambassador since 2021 and has fronted Shiseido Makeup and Mugler's Angel fragrance.",
+      "bio_source": "https://en.wikipedia.org/wiki/Hunter_Schafer",
+      "credits": [
+        {"title": "Blade Runner 2099", "year": "2026", "type": "series", "role": "Cora", "network": "Amazon Prime Video"},
+        {"title": "Mother Mary", "year": "2026", "type": "film", "role": "Hilda", "network": "A24"},
+        {"title": "Euphoria", "year": "2019–2026", "type": "series", "role": "Jules Vaughn", "network": "HBO"},
+        {"title": "Cuckoo", "year": "2024", "type": "film", "role": "Gretchen", "network": "Neon"},
+        {"title": "Kinds of Kindness", "year": "2024", "type": "film", "role": "Anna", "network": "Searchlight Pictures"},
+        {"title": "The Hunger Games: The Ballad of Songbirds & Snakes", "year": "2023", "type": "film", "role": "Tigris Snow", "network": "Lionsgate"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Hunter_Schafer",
+      "stylists": [
+        {"name": "Dara Allen", "source": "https://www.wmagazine.com/fashion/hunter-schafer-prada-spring-2027-skirt-od-knock-the-game-awards"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Euphoria", "slug": "euphoria", "type": "series", "years": "2019–2026", "network": "HBO",
+      "costume_designers": ["Heidi Bivens (seasons 1–2)", "Natasha Newman-Thomas (season 3)"],
+      "costume_source": "https://www.thefader.com/2026/04/17/rosalia-neck-brace-euphoria-season-3-costumes-designer",
+      "coverage": "high",
+      "articles": [
+        "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+        "https://coveteur.com/euphoria-runway-looks",
+        "https://www.nylon.com/fashion/euphoria-season-3-episode-3-fashion-recap",
+        "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
+        "https://nylon.com/fashion/euphoria-season-2-outfits-episode-2/amp",
+        "https://uproxx.com/style/euphoria-fit-watch-where-to-buy-outfits/",
+        "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-2-where-to-buy/",
+        "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-4-where-to-buy/"
+      ]
+    },
+    {
+      "title": "Blade Runner 2099", "slug": "blade-runner-2099", "type": "series", "years": "2026", "network": "Amazon Prime Video",
+      "costume_designers": ["Helen Huang"],
+      "costume_source": "https://hypebae.com/2026/11/blade-runner-2099-costume-designer-hunter-schafer-michelle-yeoh-stone-island-interview",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Mother Mary", "slug": "mother-mary", "type": "film", "years": "2026", "network": "A24",
+      "costume_designers": ["Bina Daigeler"],
+      "costume_source": "https://www.papermag.com/mother-mary-costume-design-interview",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Cuckoo", "slug": "cuckoo", "type": "film", "years": "2024", "network": "Neon",
+      "costume_designers": ["Frauke Firl"],
+      "costume_source": "https://www.thecinemaspot.com/2024/08/09/tilman-singers-cuckoo-non-spoiler-review-schafers-horror-debut-is-a-pharmakon/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Kinds of Kindness", "slug": "kinds-of-kindness", "type": "film", "years": "2024", "network": "Searchlight Pictures",
+      "costume_designers": ["Jennifer Johnson"],
+      "costume_source": "https://www.rottentomatoes.com/m/kinds_of_kindness/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Hunger Games: The Ballad of Songbirds & Snakes", "slug": "the-hunger-games-the-ballad-of-songbirds-and-snakes", "type": "film", "years": "2023", "network": "Lionsgate",
+      "costume_designers": ["Trish Summerville"],
+      "costume_source": "https://www.bustle.com/style/trish-summerville-hunger-games-easter-eggs-ballad-of-songbirds-and-snakes",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-12-10", "event": "The Game Awards 2026", "place": "Los Angeles", "kind": "award show",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-prada-spring-2027-skirt-od-knock-the-game-awards"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-12-01", "event": "Today show appearance (Blade Runner 2099 press)", "place": "Midtown, New York", "kind": "talk show",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-rick-owens-fall-2026-coat", "https://www.thezoereport.com/culture/hunter-schafer-blade-runner-press-looks"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-30", "event": "The Tonight Show Starring Jimmy Fallon (Blade Runner 2099 press)", "place": "New York", "kind": "talk show",
+      "articles": ["https://www.thezoereport.com/culture/hunter-schafer-blade-runner-press-looks"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-30", "event": "SiriusXM cast interview (Blade Runner 2099 press)", "place": "SiriusXM Studios", "kind": "press tour",
+      "articles": ["https://www.thezoereport.com/culture/hunter-schafer-blade-runner-press-looks"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-19", "event": "Blade Runner 2099 London photocall", "place": "Regis House Rooftop, London", "kind": "photo call",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-vintage-prada-raincoat-blade-runner-2099", "https://www.thezoereport.com/culture/hunter-schafer-blade-runner-press-looks", "https://nylon.com/fashion/fashion-news-nov-25-2026"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-17", "event": "Blade Runner 2099 London screening", "place": "Odeon Luxe Leicester Square, London", "kind": "premiere",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-celine-blade-runner-2099-bridal-tuxedo", "https://www.tatlerasia.com/style/fashion/hunter-schafer-style-blade-runner", "https://www.thezoereport.com/culture/hunter-schafer-blade-runner-press-looks"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11-12", "event": "Blade Runner 2099 Los Angeles premiere", "place": "Academy Museum of Motion Pictures, Los Angeles", "kind": "premiere",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-michelle-yeoh-blade-runner-2099-prada-laquan-smith", "https://www.tatlerasia.com/style/fashion/hunter-schafer-style-blade-runner", "https://www.thezoereport.com/culture/hunter-schafer-blade-runner-press-looks"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11", "event": "Blade Runner 2099 press tour (Colleen Allen skirt suit)", "place": null, "kind": "press tour",
+      "articles": ["https://www.wmagazine.com/fashion/colleen-allen-scarf-suit-hunter-schafer-sarah-pidgeon", "https://nylon.com/fashion/fashion-news-nov-25-2026"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-04", "event": "WIRED World Fair (Blade Runner 2099 talk)", "place": "The Sacred Space, Wynwood, Miami", "kind": "event",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-neon-miami-blade-runner-2099", "https://www.tatlerasia.com/style/fashion/hunter-schafer-style-blade-runner", "https://nylon.com/fashion/fashion-news-nov-25-2026"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-10", "event": "New York Comic Con, Blade Runner 2099 panel", "place": "Javits Center, New York", "kind": "press tour",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-prada-spring-2027-skirt-blade-runner-2099", "https://www.tatlerasia.com/style/fashion/hunter-schafer-style-blade-runner"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-22", "event": "Prada spring 2027 show, Milan Fashion Week", "place": "Fondazione Prada, Milan", "kind": "fashion show",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-prada-trench-carolyn-bessette-kennedy", "https://www.tatlerasia.com/style/fashion/hunter-schafer-style-blade-runner", "https://www.thezoereport.com/culture/prada-spring-2027-front-row-celebs"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-07", "event": "San Diego Comic-Con (Blade Runner 2099 promotion)", "place": "San Diego", "kind": "press tour",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-colored-tights-marc-jacobs", "https://www.nylon.com/fashion/hunter-schafer-comic-con-prada-marc-jacobs-jil-sander"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-03", "event": "Prada Mode opening", "place": "Hotel Chelsea, New York", "kind": "event",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-party-girl-boots-prada", "https://www.nylon.com/fashion/fashion-news-june-4-2026"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04", "event": "Met Gala 2026", "place": "New York", "kind": "red carpet",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-2026-met-gala-look-gustav-klimt", "https://www.tatlerasia.com/style/fashion/hunter-schafer-style-blade-runner"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-07", "event": "Euphoria season 3 premiere", "place": "TCL Chinese Theatre, Los Angeles", "kind": "premiere",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-euphoria-season-3-premiere-sheer-tiger-dress"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-03", "event": "Gentle Monster Haus Nowhere Seoul pre-opening", "place": "IICOMBINED, Seoul", "kind": "event",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-strapless-white-archival-dress-orange-heels-seoul"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-05", "event": "Met Gala 2025", "place": "New York", "kind": "red carpet",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-distressed-corset-dress-met-gala-after-party"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-05", "event": "Met Gala 2025 after-parties", "place": "New York", "kind": "event",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-distressed-corset-dress-met-gala-after-party"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-18", "event": "Kinds of Kindness photocall, Cannes Film Festival", "place": "Cannes", "kind": "photo call",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-best-red-carpet-fashion"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-05-17", "event": "Kinds of Kindness premiere, Cannes Film Festival", "place": "Cannes", "kind": "premiere",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-blue-couture-dress-cannes-film-fetsival", "https://www.marieclaire.com/fashion/hunter-schafer-cannes-2024-armani-gown-with-pockets", "https://www.wmagazine.com/fashion/hunter-schafer-best-red-carpet-fashion"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-05-17", "event": "Kinds of Kindness Cannes premiere after-party", "place": "Cannes", "kind": "event",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-blue-couture-dress-cannes-film-fetsival"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-16", "event": "Challengers Los Angeles premiere after-party", "place": "Funke, Beverly Hills", "kind": "event",
+      "articles": ["https://whowhatwear.com/fashion/celebrity-style/hunter-schafer-satin-prada-heels"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-04-11", "event": "GQ Global Creativity Awards", "place": "WSA, New York", "kind": "award show",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-hand-painted-marni-dress", "https://www.wmagazine.com/fashion/hunter-schafer-best-red-carpet-fashion"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-03-14", "event": "Cuckoo premiere, SXSW", "place": "Austin", "kind": "premiere",
+      "articles": ["https://wmagazine.com/fashion/hunter-schafer-prada-blazer-skirt-leg-warmers-sxsw", "https://www.wmagazine.com/fashion/hunter-schafer-best-red-carpet-fashion"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-03-06", "event": "Vanity Fair and Instagram's Vanities: A Night for Young Hollywood", "place": "Los Angeles", "kind": "event",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-vintage-prada-top-skirt-los-angeles"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-22", "event": "Prada fall 2024 show, Milan Fashion Week", "place": "Milan", "kind": "fashion show",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-emma-watson-prada-show-milan-fashion-week"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-16", "event": "Cuckoo premiere, Berlin International Film Festival", "place": "Berlin", "kind": "premiere",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-margiela-couture-dress-cuckoo-premiere", "https://www.marieclaire.com/fashion/hunter-schafer-maison-margiela-cuckoo-premiere", "https://www.wmagazine.com/fashion/hunter-schafer-best-red-carpet-fashion"],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-16", "event": "Berlin International Film Festival, daytime look on the Cuckoo premiere day", "place": "Berlin", "kind": "event",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-margiela-couture-dress-cuckoo-premiere"],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-01-07", "event": "Golden Globe Awards 2024", "place": "Beverly Hills", "kind": "award show",
+      "articles": ["https://www.wmagazine.com/fashion/hunter-schafer-golden-globes-2024-prada-dress-red-carpet", "https://www.wmagazine.com/fashion/hunter-schafer-best-red-carpet-fashion"],
+      "buyable": "unlikely"
+    }
+  ]
+}
