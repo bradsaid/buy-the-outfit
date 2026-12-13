@@ -293,6 +293,20 @@
       "date": "2026-01-24",
       "restrictions": "personality",
       "fetched": "2026-12-12"
+    },
+    "https://commons.wikimedia.org/wiki/File:McKenna_Grace_at_WWD_Style_Awards_2026.jpg": {
+      "image": "people/mckenna-grace-at-wwd-style-awards-2026-04cd46.jpg",
+      "w": 480,
+      "h": 600,
+      "title": "File:McKenna Grace at WWD Style Awards 2026.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:McKenna_Grace_at_WWD_Style_Awards_2026.jpg",
+      "artist": "Kevin Paul",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Mckenna Grace at the WWD Style Awards 2026",
+      "date": "2026-01-09",
+      "restrictions": "personality",
+      "fetched": "2026-12-12"
     }
   },
   "portraits": {
@@ -315,7 +329,8 @@
     "ariana-grande": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg",
     "margot-robbie": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
     "meryl-streep": "https://commons.wikimedia.org/wiki/File:The_Laundromat_09_(48816216163).jpg",
-    "florence-pugh": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg"
+    "florence-pugh": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg",
+    "mckenna-grace": "https://commons.wikimedia.org/wiki/File:McKenna_Grace_at_WWD_Style_Awards_2026.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -777,6 +792,33 @@
       "caption": "P A L O M A ✨ @007 “NO TIME TO DIE” @cary_fukunaga",
       "review": "reports/instagram/B5nzO84HG5o.jpg",
       "account_kind": "person"
+    },
+    "https://www.instagram.com/p/De4nr-Ympv1/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "mollyddickson",
+      "caption": "McKenna x archival Gucci For @thehungergames press Hair: @glencocoforhair Makeup: @tuddynana Styling team: @lilyannesh @aviauncee Cc: @mckennagraceful @gucci",
+      "review": "reports/instagram/De4nr-Ympv1.jpg",
+      "account_kind": "stylist",
+      "tie": "note"
+    },
+    "https://www.instagram.com/p/DX5OhDLm10U/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "mckennagraceful",
+      "caption": "Shake and bake 🏁🏎️💨💜",
+      "review": "reports/instagram/DX5OhDLm10U.jpg",
+      "account_kind": "person",
+      "tie": "note"
+    },
+    "https://www.instagram.com/p/Dfm-8NAGuHh/": {
+      "checked": "2026-12-12",
+      "ok": true,
+      "account": "mollyddickson",
+      "caption": "McKenna x Annie’s Ibiza 🖤 For the @cultured_mag event last night in LA Photogrpaher: @stevensimione Hair: @glencocoforhair Makeup: @patrickta Styling team: @lilyannesh @aviauncee cc: @mckennagraceful @anniesibiza",
+      "review": "reports/instagram/Dfm-8NAGuHh.jpg",
+      "account_kind": "stylist",
+      "tie": "caption"
     }
   },
   "failed": {}

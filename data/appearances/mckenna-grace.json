@@ -3,7 +3,7 @@
   "appearances": [
     {
       "date": "2026-11-10",
-      "event": "Sunrise on the Reaping press tour, Los Angeles dinner",
+      "event": "Cultured magazine dinner, Los Angeles",
       "place": "Los Angeles",
       "kind": "event",
       "summary": "Sheer black Annie's Ibiza mini dress with embellishments and a matching choker",
@@ -25,7 +25,9 @@
           "sourced_on": "2026-12-12",
           "original_publisher": null
         }
-      ]
+      ],
+      "instagram": "https://www.instagram.com/p/Dfm-8NAGuHh/",
+      "instagram_tie": "Stylist Molly Dickson's caption: \"for the @cultured_mag event last night in LA\"; CinemaBlend's story on this look embeds her own post of the same photo."
     },
     {
       "date": "2026-11",
@@ -204,7 +206,9 @@
           "checked_on": "2026-12-12",
           "checked_by": "script"
         }
-      ]
+      ],
+      "instagram": "https://www.instagram.com/p/De4nr-Ympv1/",
+      "instagram_tie": "Stylist Molly Dickson's caption says the look was for The Hunger Games press, posted the day after (Oct 24, 2026); Fashion Times embeds it in its press-tour story."
     },
     {
       "date": "2026-10-09",
@@ -337,7 +341,9 @@
           "checked_on": "2026-12-12",
           "checked_by": "script"
         }
-      ]
+      ],
+      "instagram": "https://www.instagram.com/p/DX5OhDLm10U/",
+      "instagram_tie": "Her own post from the Miami circuit, posted May 3, 2026 (the day after the qualifying event), in the white vest top and skirt Marie Claire describes, with a Raising Cane's wristband."
     }
   ]
 }
