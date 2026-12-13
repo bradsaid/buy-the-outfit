@@ -503,6 +503,34 @@
       "date": "2026-07-14",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg": {
+      "image": "people/scarlett-johansson-8588-9b24be.jpg",
+      "w": 450,
+      "h": 600,
+      "title": "File:Scarlett Johansson-8588.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
+      "artist": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Film director Scarlett Johansson at the 2025 Cannes Film Festival",
+      "date": "2025-05-21",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-072.jpg": {
+      "image": "people/scarlett-johansson-at-the-2026-new-york-film-festival-072-7299e1.jpg",
+      "w": 480,
+      "h": 720,
+      "title": "File:Scarlett Johansson at the 2026 New York Film Festival-072.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-072.jpg",
+      "artist": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center",
+      "date": "2026-09-25",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -539,7 +567,8 @@
     "elle-fanning": "https://commons.wikimedia.org/wiki/File:Elle_Fanning_by_Gage_Skidmore_2.jpg",
     "teyana-taylor": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(cropped).jpg",
     "maya-hawke": "https://commons.wikimedia.org/wiki/File:Maya_Hawke_@_Sid_The_Cat_Auditorium.jpg",
-    "charlize-theron": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg"
+    "charlize-theron": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg",
+    "scarlett-johansson": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {

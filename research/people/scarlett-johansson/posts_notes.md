@@ -1,0 +1,18 @@
+# Scarlett Johansson: posts step notes (2026-12-13)
+
+1 of 7 outfits matched, by Commons (Bryan Berlin, CC BY-SA 4.0, NYFF Paper Tiger premiere). About 22 web searches. Search results almost never surface Instagram post pages (only profile pages, mostly fan accounts), and profile embed pages (instagram.com/<account>/embed/) show only the latest posts: @kateyoung's reach back only to Nov 16 2026, @flymetothemoon's stop at Sep 28 2024.
+
+## Matched
+
+- Paper Tiger premiere, NYFF opening night (2026-09-25): File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-072.jpg. Own work, CC BY-SA 4.0, dated 2026-09-25 17:45, category "2026 New York Film Festival Premiere of Paper Tiger". Solo, head to knee, sleeveless onyx-gray minidress at the Paper Tiger / NYFF64 backdrop. The pink bag isn't in this frame or in the other solo files (064-080, 108). The group shots (-100, -107) and the two files with her husband were not used.
+
+## Not matched
+
+- Ray Gunn gala, BFI (2026-10-10): Hola and the InStyle copy on Yahoo embed no Ray Gunn post. The only Kate Young post in the InStyle article (DeXGIIblst9, "in Prada & Barron") and Barron London's post (DeWc6HFCGcG) both show the evening's other look, the custom Prada gown at the Paper Tiger gala. Cinemablend, Hello! US and Comic Basics embed nothing; fictionhorizon.com and ensonhaber.com answered 403. Commons' 2026 BFI London Film Festival category (412 files) has no photo of her or of Ray Gunn. A search for a Manolo Blahnik post found nothing.
+- Seoul photo call (2025-07-01): Marie Claire, Woman & Home (both articles), W, Hola (US and ES) and the Yahoo FN gallery embed no post of the polka-dot dress. Dilei's only embed is a @jurassicworld trailer (DJ37lhMxd8m). Roberto Coin's site has a story only for the Seoul premiere, a different look. inkl answered 403. Nothing on Commons.
+- SiriusXM, Julia Cunningham Show (2025-06-25): Woman & Home, the WWD copy on Yahoo, the InStyle copy on AOL ("quiet luxury") and the FN gallery embed no post; their photos are Getty or "courtesy of Giuliva Heritage". A search for a Giuliva Heritage post found nothing. Nothing on Commons.
+- Tonight Show (2025-06-24): the FN gallery and the WWD copy on Yahoo embed no post (wwd.com itself is a known block and was not opened). Searches for @fallontonight, Hung Vanngo or Max Mara posts found nothing. Other hits were StarStyle, CelebMafia and Red Carpet Fashion Awards, none of them opened.
+- Time100 Gala 2025 (2025-04-24): the HB copy on AOL, TZR, SheKnows, Hello! and SI embed no usable post. Gabriel NY's article embeds DI2ndsXpXUY for her, but it comes from @scarlyolsen, a fan account, and the post can no longer be embedded (FAIL). Roberto Coin's own Time100 story uses Getty photos, so a Roberto Coin post would likely be Getty too. TIME's own pictures (Nina Westervelt for TIME) appear only in TIME's galleries, and I found no TIME Instagram post of her look. Nothing on Commons.
+- Fly Me to the Moon after-party (2024-07-08): People's story on Yahoo Canada credits the after-party photo to "Marion Curtis / Starpix for Sony Pictures" and embeds only Hung Vanngo's premiere post (C9L-Ul6sjbS, the gingham look, credited to Getty). TZR embeds Kate Young's premiere post (C9NK4UpJB97, "in Prada & Taffin at the Fly me to the Moon premiere"), also the gingham look. No post of the orange Patou dress was found. The only Commons file from the film's promotion (File:Scarlett Johansson - Fly Me to The Moon.jpg) is an Empire Movies interview still from 2024-06-21, not the after-party.
+
+Blocks hit this session (not requested again): fictionhorizon.com 403, ensonhaber.com 403, inkl.com 403, abs-cbn.com 403.
