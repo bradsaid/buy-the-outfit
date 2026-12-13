@@ -1,0 +1,204 @@
+{
+  "celebs": [
+    {
+      "slug": "kaya-scodelario",
+      "name": "Kaya Scodelario",
+      "department": "women",
+      "bio": "Kaya Scodelario was cast at 14 with no acting experience as Effy Stonem in E4's Skins (2007–2010, 2013), the breakthrough role that earned her two Golden Nymph nominations. She went on to lead Andrea Arnold's Wuthering Heights, the Maze Runner films, Pirates of the Caribbean: Dead Men Tell No Tales, the horror films Crawl and Resident Evil: Welcome to Raccoon City, and Netflix's The Woman in Cabin 10. Since 2024 she has played crime boss Susie Glass in Netflix's The Gentlemen, which brought her a Gotham TV Award nomination, and she also starred in the Netflix miniseries Senna.",
+      "bio_source": "https://en.wikipedia.org/wiki/Kaya_Scodelario",
+      "credits": [
+        {"title": "The Gentlemen", "year": "2024–", "type": "series", "role": "Susie Glass", "network": "Netflix"},
+        {"title": "The Woman in Cabin 10", "year": "2025", "type": "film", "role": "Grace", "network": "Netflix"},
+        {"title": "Adulthood", "year": "2025", "type": "film", "role": "Megan", "network": "Republic Pictures"},
+        {"title": "Senna", "year": "2024", "type": "series", "role": "Laura Harrison", "network": "Netflix"},
+        {"title": "This Is Christmas", "year": "2022", "type": "film", "role": "Emma", "network": "Sky Cinema"},
+        {"title": "Don't Make Me Go", "year": "2022", "type": "film", "role": "Annie", "network": "Amazon Studios"},
+        {"title": "The King's Daughter", "year": "2022", "type": "film", "role": "Marie-Joséphe D'Alembert", "network": "Gravitas Ventures"},
+        {"title": "Resident Evil: Welcome to Raccoon City", "year": "2021", "type": "film", "role": "Claire Redfield", "network": "Sony Pictures Releasing"},
+        {"title": "Spinning Out", "year": "2020", "type": "series", "role": "Kat Baker", "network": "Netflix"},
+        {"title": "The Pale Horse", "year": "2020", "type": "series", "role": "Hermia Easterbrook", "network": "BBC One"},
+        {"title": "Crawl", "year": "2019", "type": "film", "role": "Haley Keller", "network": "Paramount Pictures"},
+        {"title": "Extremely Wicked, Shockingly Evil and Vile", "year": "2019", "type": "film", "role": "Carole Ann Boone", "network": "Netflix"},
+        {"title": "Maze Runner: The Death Cure", "year": "2018", "type": "film", "role": "Teresa", "network": "20th Century Fox"},
+        {"title": "Pirates of the Caribbean: Dead Men Tell No Tales", "year": "2017", "type": "film", "role": "Carina Smyth", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "Maze Runner: The Scorch Trials", "year": "2015", "type": "film", "role": "Teresa", "network": "20th Century Fox"},
+        {"title": "The Maze Runner", "year": "2014", "type": "film", "role": "Teresa", "network": "20th Century Fox"},
+        {"title": "Tiger House", "year": "2014", "type": "film", "role": "Kelly", "network": "Koch Media"},
+        {"title": "The Truth About Emanuel", "year": "2013", "type": "film", "role": "Emanuel", "network": "MRB Productions"},
+        {"title": "Southcliffe", "year": "2013", "type": "series", "role": "Anna Salter", "network": "Channel 4"},
+        {"title": "Now Is Good", "year": "2012", "type": "film", "role": "Zoey Walker", "network": "Warner Bros. Pictures"},
+        {"title": "Wuthering Heights", "year": "2011", "type": "film", "role": "Catherine Earnshaw", "network": "Curzon Artificial Eye"},
+        {"title": "Shank", "year": "2010", "type": "film", "role": "Tasha", "network": "Revolver Entertainment"},
+        {"title": "Clash of the Titans", "year": "2010", "type": "film", "role": "Peshet", "network": "Warner Bros. Pictures"},
+        {"title": "Moon", "year": "2009", "type": "film", "role": "Eve Bell", "network": "Sony Pictures Classics"},
+        {"title": "Skins", "year": "2007–2010, 2013", "type": "series", "role": "Effy Stonem", "network": "E4"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Kaya_Scodelario",
+      "stylists": [
+        {"name": "Holly Gorst", "source": "https://hollygorst.co.uk/bio"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "The Gentlemen",
+      "slug": "the-gentlemen",
+      "type": "series",
+      "years": "2024–",
+      "network": "Netflix",
+      "costume_designers": ["Loulou Bontemps"],
+      "costume_source": "https://www.netflix.com/tudum/features/the-gentlemen-season-2-style",
+      "coverage": "medium",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/culture/515322/how-to-replicate-susie-glass-wardrobe-in-the-gentlemen",
+        "https://www.hellomagazine.com/shopping/922244/the-gentlemen-susie-glass-outfits/",
+        "https://thesetset.com/articles/the-gentlemen-season-2-womens-wardrobes-susie",
+        "https://www.womanandhome.com/us/fashion/the-gentlemen-season-2-style/",
+        "https://www.netflix.com/tudum/features/the-gentlemen-season-2-style"
+      ]
+    },
+    {
+      "title": "The Woman in Cabin 10",
+      "slug": "the-woman-in-cabin-10",
+      "type": "film",
+      "years": "2025",
+      "network": "Netflix",
+      "costume_designers": ["Eimer Ní Mhaoldomhnaigh"],
+      "costume_source": "https://en.wikipedia.org/wiki/Eimer_N%C3%AD_Mhaoldomhnaigh",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Adulthood",
+      "slug": "adulthood",
+      "type": "film",
+      "years": "2025",
+      "network": "Republic Pictures",
+      "costume_designers": ["Jennifer Stroud"],
+      "costume_source": "https://www.rottentomatoes.com/m/adulthood_2025/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "This Is Christmas",
+      "slug": "this-is-christmas",
+      "type": "film",
+      "years": "2022",
+      "network": "Sky Cinema",
+      "costume_designers": ["Sekou Traoré"],
+      "costume_source": "https://www.rottentomatoes.com/m/this_is_christmas_2022/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Don't Make Me Go",
+      "slug": "dont-make-me-go",
+      "type": "film",
+      "years": "2022",
+      "network": "Amazon Studios",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Spinning Out",
+      "slug": "spinning-out",
+      "type": "series",
+      "years": "2020",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Crawl",
+      "slug": "crawl",
+      "type": "film",
+      "years": "2019",
+      "network": "Paramount Pictures",
+      "costume_designers": ["Momirka Bailovic"],
+      "costume_source": "https://www.rottentomatoes.com/m/crawl_2019/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-07",
+      "event": "Netflix FYSEE: The Gentlemen FYC event",
+      "place": "Los Angeles (Netflix Tudum Theater)",
+      "kind": "event",
+      "articles": [
+        "https://www.hellomagazine.com/us/933852/kaya-scodelario-34-turns-heads-in-striking-strapless-gown-alongside-theo-james/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-02",
+      "event": "The Gentlemen Season 2 world premiere",
+      "place": "London (Guildhall)",
+      "kind": "premiere",
+      "articles": [
+        "https://glamadelaide.com.au/netflix-star-kaya-scodelario-wears-dreamy-paolo-sebastian-couture-from-adelaide-on-the-global-red-carpet/",
+        "https://www.vanityteen.com/?p=256591"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-08-31",
+      "event": "81st Venice Film Festival red carpet and Armani Beauty dinner",
+      "place": "Venice",
+      "kind": "red carpet",
+      "articles": [
+        "https://ca.style.yahoo.com/getting-ready-venice-film-festival-150400412.html",
+        "https://www.yahoo.com/entertainment/armani-delivered-parade-stars-venice-101526345.html",
+        "https://www.hellomagazine.com/hfm/fashion-trends/715943/kaya-scodelario-venice-film-festival-dress-susie-glass-coded"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-07-08",
+      "event": "Wimbledon Championships, day 8",
+      "place": "London (Wimbledon)",
+      "kind": "event",
+      "articles": [
+        "https://www.hellomagazine.com/brides/705113/elegant-bridal-worthy-looks-wimbledon-lady-eliza-spencer-nicole-scherzinger/",
+        "https://www.yahoo.com/entertainment/celebrities-cheered-style-2024-wimbledon-144736408.html",
+        "https://www.hellomagazine.com/celebrities/704868/wimbledon-day-8-star-studded-arrivals/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03-05",
+      "event": "The Gentlemen world premiere",
+      "place": "London (Theatre Royal Drury Lane)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/kaya-scodelario-stuns-red-carpet-133946487.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-18",
+      "event": "BAFTA Film Awards 2024",
+      "place": "London",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity/baftas-red-carpet-2024-celebrity-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-17",
+      "event": "Molly Goddard AW24 show, London Fashion Week",
+      "place": "London",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/512559/best-dressed-stars-february-2024/"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
