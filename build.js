@@ -288,6 +288,13 @@ function build() {
       item.families = sw.families;
       item.pattern = sw.pattern || patternIn(it.name) || (sw.families.length ? 'solid' : '');
       return item;
+    }).map((item, i, all) => {
+      // A link target for each piece, unique on any page that shows the look.
+      // Appearance ids are unique per person, so theirs carry the person too (press-tour pages mix people).
+      const lookKey = look.kind === 'appearance' ? `${look.celeb.slug}-${look.id}` : look.id;
+      const base = `${lookKey}-${slugify(`${item.brandName} ${item.name || item.category}`)}`.slice(0, 90).replace(/-+$/, '');
+      item.anchor = all.slice(0, i).some((x) => x.anchor === base) ? `${base}-${i + 1}` : base;
+      return item;
     });
   }
 
@@ -646,7 +653,7 @@ ${body}
     ? `${esc(l.celeb.name)} at ${esc(l.event)}${l.date ? `, ${esc(fmtDate(l.date, 'short'))}` : ''}`
     : `${esc(l.celeb ? l.celeb.name : '')} as ${esc(l.character)}, <em>${esc(l.title.title)}</em>${epShort(l)}`;
   const itemPhoto = (it) => `<a class="item-img" href="${esc(it.shopLink.url)}" ${AFF} tabindex="-1" aria-hidden="true"><img src="${u('/assets/' + it.img.image)}" alt="" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async"></a>`;
-  function itemCard(it, { showLook = false, heading = 'h4', id = null } = {}) {
+  function itemCard(it, { showLook = false, heading = 'h4', id = it.anchor } = {}) {
     const st = STATUS[it.status];
     const look = it.look;
     return `<li class="item${it.img ? ' has-img' : ''}"${id ? ` id="${esc(id)}"` : ''}>
@@ -752,6 +759,35 @@ ${body}
   const famSwatch = (k) => `<span class="dot${k === 'multi' ? ' multi' : ''}" style="--a:${FAMILIES[k].hex}" aria-hidden="true"></span>`;
   const familyCounts = () => Object.entries(FAMILIES).map(([k, f]) => [k, f, allItems.filter((i) => i.families.includes(k)).length]).filter(([, , n]) => n);
 
+  // ---------- structured data ----------
+  // No Offer, price, Review or AggregateRating anywhere: we don't sell, and we don't rate.
+  const CTX = 'https://schema.org';
+  const ORG = { '@type': 'Organization', '@id': abs('/#organization'), name: SITE, url: abs('/') };
+  const orgRef = { '@id': ORG['@id'] };
+  const clean = (o) => JSON.parse(JSON.stringify(o, (k, v) => (Array.isArray(v) && !v.length ? undefined : v))); // drops undefined fields and empty lists
+  const personLd = (c) => clean({ '@type': 'Person', name: c.name, url: abs(c.url), sameAs: [c.bio_source].filter((x) => isHttp(x) && /wikipedia\.org/.test(x)) });
+  const imageLd = (ph) => ph && clean({
+    '@type': 'ImageObject', contentUrl: abs('/assets/' + ph.image), width: ph.w, height: ph.h,
+    creator: { '@type': 'Person', name: ph.artist }, creditText: `${ph.artist} via Wikimedia Commons`,
+    license: ph.license_url || undefined, acquireLicensePage: ph.file_page,
+  });
+  // A piece as a Product (name, brand, color, category, photo) whose URL is its place on this page.
+  const productLd = (it, pagePath) => clean({
+    '@type': 'Product', name: it.name || CATS[it.category], brand: it.brandName ? { '@type': 'Brand', name: it.brandName } : undefined,
+    color: it.color || undefined, category: CATS[it.category], image: it.img ? abs('/assets/' + it.img.image) : undefined,
+    url: `${abs(pagePath)}#${it.anchor}`,
+  });
+  const itemListLd = (items, pagePath) => ({ '@type': 'ItemList', numberOfItems: items.length, itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, item: productLd(it, pagePath) })) });
+  const designerName = (d) => String(d).replace(/\s*\([^)]*\)/g, '').trim();
+  const workLd = (t) => clean({
+    '@type': t.film ? 'Movie' : 'TVSeries', name: t.title, url: t.page ? abs(t.url) : undefined,
+    sameAs: [t.wikipedia, t.wikidata].filter(isHttp),
+    productionCompany: (t.production_companies || []).map((n) => ({ '@type': 'Organization', name: n })),
+    contributor: t.designers.map((d) => ({ '@type': 'Person', name: designerName(d), jobTitle: 'Costume designer' })),
+    actor: t.celebs.map((c) => ({ '@type': 'Person', name: c.name, url: abs(c.url) })),
+  });
+  const collectionLd = (name, pagePath, extra = {}) => clean({ '@context': CTX, '@type': 'CollectionPage', name, url: abs(pagePath), isPartOf: { '@id': abs('/#website') }, publisher: orgRef, ...extra });
+
   // ---------- home ----------
   {
     const latest = titles.filter((t) => t.page).sort((a, b) => b.startYear - a.startYear || b.items.length - a.items.length).slice(0, 6);
@@ -759,7 +795,7 @@ ${body}
       path: '/',
       title: SITE,
       description: `What ${listify(liveCelebs.slice(0, 4).map((c) => c.name))} and more wore on screen and off: ${allItems.length} pieces, each with its source and where to buy it.`,
-      jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE, url: abs('/') }],
+      jsonld: [{ '@context': CTX, '@type': 'WebSite', '@id': abs('/#website'), name: SITE, url: abs('/'), publisher: orgRef }, { '@context': CTX, ...ORG }],
       body: `<section class="hero">
   <div class="wrap">
     <p class="eyebrow">On-screen wardrobe, sourced</p>
@@ -858,7 +894,7 @@ ${appearances.length ? `<section class="wrap block">
         listHead: `${plural(c.items.length, 'sourced piece')}`, rows: cardRows(c.items),
         alt: `${possessive(c.name)} outfits from ${celebSources(c)}, with where to buy them`,
       },
-      jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${possessive(c.name)} outfits`, url: abs(c.url), about: { '@type': 'Person', name: c.name, ...(c.bio_source && /wikipedia\.org/.test(c.bio_source) ? { sameAs: c.bio_source } : {}) } }],
+      jsonld: [collectionLd(`${possessive(c.name)} outfits`, c.url, { about: personLd(c), primaryImageOfPage: imageLd(portraitFor(c.slug)) || undefined, mainEntity: itemListLd(c.items, c.url) })],
       body: `<section class="wrap page-head${portraitFor(c.slug) ? ' has-portrait' : ''}">
   ${(() => { const p = portraitFor(c.slug); return p ? `<figure class="portrait"><img src="${u('/assets/' + p.image)}" alt="${esc(c.name)}" width="${p.w}" height="${p.h}" decoding="async"><figcaption>${credit(p)}</figcaption></figure>` : ''; })()}
   <p class="eyebrow">${both ? 'On screen and off' : c.titleList.length ? 'On-screen wardrobe' : 'Public appearances'}</p>
@@ -899,7 +935,12 @@ ${appearances.length ? `<section class="wrap block">
         listHead: plural(a.items.length, 'sourced piece'), rows: cardRows(a.items),
         alt: `${c.name} at ${a.event}: ${listify(pieces)}${a.items.length > 3 ? ' and more' : ''}, with where to buy them`,
       },
-      jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${c.name} at ${a.event}`, url: abs(a.url), about: { '@type': 'Person', name: c.name } }],
+      jsonld: [collectionLd(`${c.name} at ${a.event}`, a.url, {
+        about: personLd(c),
+        mentions: clean({ '@type': 'Event', name: a.event, startDate: /^\d{4}-\d{2}-\d{2}$/.test(a.date || '') ? a.date : undefined, location: a.place ? { '@type': 'Place', name: a.place } : undefined }),
+        primaryImageOfPage: imageLd(commonsFor(commonsKey(a.photo))) || undefined,
+        mainEntity: itemListLd(a.items, a.url),
+      })],
       body: `<section class="wrap page-head">
   <p class="eyebrow">${appearanceMeta(a)}</p>
   <h1>${esc(c.name)} at ${esc(a.event)}</h1>
@@ -950,7 +991,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
         listHead: `${plural(t.items.length, 'sourced piece')}`, rows: cardRows(t.items),
         alt: `${t.title} outfits: what ${listify(who)} ${who.length > 1 ? 'wear' : 'wears'}, and where to buy it`,
       },
-      jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${t.title} outfits`, url: abs(t.url), about: { '@type': t.film ? 'Movie' : 'TVSeries', name: t.title, ...(t.designers.length ? { contributor: t.designers.map((d) => ({ '@type': 'Person', name: d, jobTitle: 'Costume designer' })) } : {}), actor: t.celebs.map((c) => ({ '@type': 'Person', name: c.name })) } }],
+      jsonld: [collectionLd(`${t.title} outfits`, t.url, { about: workLd(t), mainEntity: itemListLd(t.items, t.url) })],
       body: `<section class="wrap page-head">
   <p class="eyebrow">${esc([t.kindLabel, t.network, t.years].filter(Boolean).join(' · '))}</p>
   <h1><em>${esc(t.title)}</em> outfits</h1>
@@ -991,6 +1032,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
       crumbs: [{ name: t.film ? 'Movies' : 'TV Shows', path: t.film ? '/movies/' : '/shows/' }, { name: t.title, path: t.url }, { name: ch.name, path: ch.url }],
       shopping: true,
       lastmod: lastmodOf(ch.items),
+      jsonld: [collectionLd(`${possessive(ch.name)} outfits in ${t.title}`, ch.url, { about: workLd(t), mentions: personLd(ch.celeb), mainEntity: itemListLd(ch.items, ch.url) })],
       body: `<section class="wrap page-head">
   <p class="eyebrow">${esc([t.title, t.kindLabel].join(' · '))}</p>
   <h1>${esc(possessive(ch.name))} outfits in <em>${esc(t.title)}</em></h1>
@@ -1005,13 +1047,6 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
   // ---------- episode pages ----------
   for (const e of episodePages) {
     const t = e.title;
-    const used = new Set();
-    const pid = (it) => {
-      let id = slugify(`${it.brandName || ''} ${it.name || CATS[it.category]}`) || 'piece';
-      for (let n = 2, b = id; used.has(id); n++) id = `${b}-${n}`;
-      used.add(id);
-      return id;
-    };
     const chars = [...new Set(e.looks.map((l) => l.character))];
     const epNav = `<nav class="ep-nav" aria-label="Episodes">${e.prev ? `<a rel="prev" href="${u(e.prev.url)}">← S${e.prev.season}E${e.prev.episode}</a>` : '<span></span>'}<a href="${u(t.url)}">All episodes</a>${e.next ? `<a rel="next" href="${u(e.next.url)}">S${e.next.season}E${e.next.episode} →</a>` : '<span></span>'}</nav>`;
     page({
@@ -1021,6 +1056,14 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
       crumbs: [{ name: 'TV Shows', path: '/shows/' }, { name: t.title, path: t.url }, { name: `Season ${e.season}, Episode ${e.episode}`, path: e.url }],
       shopping: true,
       lastmod: lastmodOf(e.items),
+      jsonld: [collectionLd(`${t.title} season ${e.season}, episode ${e.episode} outfits`, e.url, {
+        about: clean({
+          '@type': 'TVEpisode', name: e.episode_title || `Season ${e.season}, Episode ${e.episode}`, episodeNumber: e.episode,
+          partOfSeason: { '@type': 'TVSeason', seasonNumber: e.season },
+          partOfSeries: { '@type': 'TVSeries', name: t.title, url: abs(t.url), sameAs: [t.wikipedia, t.wikidata].filter(isHttp) },
+        }),
+        mainEntity: itemListLd(e.items, e.url),
+      })],
       body: `<section class="wrap page-head">
   <p class="eyebrow">${esc(t.title)} · ${esc(epLabel(e.looks[0]) || '')}</p>
   <h1><em>${esc(t.title)}</em> season ${e.season}, episode ${e.episode} outfits</h1>
@@ -1030,7 +1073,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
 </section>
 <div class="wrap">${e.looks.map((l) => `<section class="block ep-look look" id="${esc(l.id)}">
   <header class="look-head"><p class="look-who">${esc(l.character)}${l.celeb ? ` <span>${esc(l.celeb.name)}</span>` : ''}</p>${l.scene ? `<p class="look-scene">${esc(l.scene)}</p>` : ''}</header>
-  ${(() => { const items = `<ul class="items">${l.items.map((it) => itemCard(it, { heading: 'h2', id: pid(it) })).join('')}</ul>`; const media = lookMedia(l); return media ? `<div class="look-body has-media">${media}${items}</div>` : items; })()}
+  ${(() => { const items = `<ul class="items">${l.items.map((it) => itemCard(it, { heading: 'h2' })).join('')}</ul>`; const media = lookMedia(l); return media ? `<div class="look-body has-media">${media}${items}</div>` : items; })()}
 </section>`).join('')}
 ${epNav}</div>`,
     });
@@ -1057,13 +1100,14 @@ ${epNav}</div>`,
       crumbs: [{ name: 'Press tours', path: '/press-tours/' }, { name: tp.name, path: tp.url }],
       shopping: true,
       lastmod: lastmodOf(tp.items),
+      jsonld: [collectionLd(`${tp.name} press tour outfits`, tp.url, { about: tt ? workLd(tt) : { '@type': 'CreativeWork', name: tp.name }, mentions: tp.people.map(personLd), mainEntity: itemListLd(tp.items, tp.url) })],
       body: `<section class="wrap page-head">
   <p class="eyebrow">Press tour</p>
   <h1><em>${esc(tp.name)}</em> press tour outfits</h1>
   <p class="lede">Premieres, press days and appearances promoting ${tt && tt.page ? `<a href="${u(tt.url)}"><em>${esc(tp.name)}</em></a>` : `<em>${esc(tp.name)}</em>`}: ${plural(tp.looks.length, 'look')} from ${tp.people.map((c) => `<a href="${u(c.url)}">${esc(c.name)}</a>`).join(', ')}, in date order.</p>
   <p class="meta-line">${statLine(tp.items)}</p>
 </section>
-<div class="wrap"><section class="block"><div class="looks">${tp.looks.map((l) => lookBlock(l, { heading: 'h2', withName: tp.people.length > 1 })).join('')}</div></section></div>`,
+<div class="wrap"><section class="block"><div class="looks">${tp.looks.map((l) => lookBlock(l, { heading: 'h2', withName: tp.people.length > 1, idPrefix: `${l.celeb.slug}-` })).join('')}</div></section></div>`,
     });
   }
 
@@ -1082,6 +1126,7 @@ ${epNav}</div>`,
       crumbs: [{ name: 'Brands', path: '/brands/' }, ...(b && b.page ? [{ name: b.name, path: b.url }] : []), { name: pc.name, path: pc.url }],
       shopping: true,
       lastmod: lastmodOf(pc.items),
+      jsonld: [collectionLd(full, pc.url, { about: productLd(pc.lead, pc.url), mentions: [...new Set(pc.looks.map((l) => l.celeb).filter(Boolean))].map(personLd) })],
       body: `<section class="wrap page-head">
   <p class="eyebrow">${esc(CATS[pc.lead.category])} · worn in ${plural(pc.looks.length, 'look')}</p>
   <h1>${esc(full)}</h1>
@@ -1116,6 +1161,7 @@ ${epNav}</div>`,
       shopping: true,
       noindex: !b.indexable,
       lastmod: lastmodOf(b.items),
+      jsonld: [collectionLd(`${b.name} pieces worn by celebrities`, b.url, { about: { '@type': 'Brand', name: b.name }, mainEntity: itemListLd(b.items, b.url) })],
       body: `<section class="wrap page-head">
   <p class="eyebrow">Brand</p>
   <h1>${esc(b.name)}${byTitle.length && !offScreen ? ' on screen' : ''}</h1>

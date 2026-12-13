@@ -1,0 +1,77 @@
+#!/usr/bin/env node
+// Checks the built site in dist/ (run node build.js first):
+//   - every JSON-LD block parses and has @context and @type
+//   - no Offer, price, Review or AggregateRating anywhere
+//   - WebSite only on the home page; a BreadcrumbList on every page with breadcrumbs
+//   - every Product's #anchor exists on its page; no duplicate ids on a page
+//   - <title> at most 60 characters and unique among indexed pages; a meta description on every page
+//   - sitemap lists every indexed page and no noindex page
+// Exit code 1 on any failure.
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const DIST = path.join(__dirname, '..', 'dist');
+const files = [];
+(function walk(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (f.name.endsWith('.html')) files.push(p); } })(DIST);
+
+const fails = [];
+const fail = (file, msg) => fails.push(`${path.relative(DIST, file)}: ${msg}`);
+const FORBIDDEN_TYPES = /^(Offer|AggregateOffer|Review|AggregateRating|Rating)$/;
+const FORBIDDEN_KEYS = new Set(['offers', 'price', 'priceCurrency', 'lowPrice', 'highPrice', 'aggregateRating', 'review', 'reviewRating']);
+const titles = new Map();
+let blocks = 0, products = 0, indexed = 0, noindexed = 0;
+const sitemap = fs.existsSync(path.join(DIST, 'sitemap.xml')) ? fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8') : '';
+const inSitemap = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname));
+const BASE = (fs.readFileSync(path.join(DIST, 'index.html'), 'utf8').match(/data-base="([^"]*)"/) || [, ''])[1];
+
+for (const file of files) {
+  const html = fs.readFileSync(file, 'utf8');
+  const rel = '/' + path.relative(DIST, file).replace(/index\.html$/, '').replace(/\\/g, '/');
+  const isHome = rel === '/';
+  const is404 = /404\.html$/.test(file);
+  const noindex = /<meta name="robots" content="noindex">/.test(html);
+  const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  const idSet = new Set(ids);
+  if (idSet.size !== ids.length) fail(file, `duplicate ids: ${[...new Set(ids.filter((x, i) => ids.indexOf(x) !== i))].slice(0, 5).join(', ')}`);
+  const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1];
+  const t = title && title.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+  if (!t) fail(file, 'no <title>');
+  else if (!is404) {
+    if (t.length > 60) fail(file, `title over 60 characters (${t.length}): ${t}`);
+    if (!noindex) { if (titles.has(t)) fail(file, `same title as ${titles.get(t)}: ${t}`); else titles.set(t, rel); }
+  }
+  if (!/<meta name="description" content="[^"]{20,}">/.test(html)) fail(file, 'no meta description');
+  if (!is404) {
+    if (noindex) { noindexed++; if (inSitemap.has(BASE + rel)) fail(file, 'noindex page is in the sitemap'); }
+    else { indexed++; if (!inSitemap.has(BASE + rel)) fail(file, 'indexed page missing from the sitemap'); }
+  }
+  const lds = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  let types = [];
+  for (const raw of lds) {
+    blocks++;
+    let d;
+    try { d = JSON.parse(raw); } catch (e) { fail(file, `JSON-LD doesn't parse: ${e.message}`); continue; }
+    if (d['@context'] !== 'https://schema.org' || !d['@type']) fail(file, 'JSON-LD block without @context or @type');
+    types.push(d['@type']);
+    (function visit(o, where) {
+      if (Array.isArray(o)) return o.forEach((x, i) => visit(x, `${where}[${i}]`));
+      if (!o || typeof o !== 'object') return;
+      if (o['@type'] && FORBIDDEN_TYPES.test(o['@type'])) fail(file, `forbidden type ${o['@type']} at ${where}`);
+      for (const k of Object.keys(o)) if (FORBIDDEN_KEYS.has(k)) fail(file, `forbidden property ${k} at ${where}`);
+      if (o['@type'] === 'Product') {
+        products++;
+        if (!o.name) fail(file, `Product without a name at ${where}`);
+        const anchor = String(o.url || '').split('#')[1];
+        if (!anchor || !idSet.has(anchor)) fail(file, `Product anchor #${anchor} isn't on the page (${o.name})`);
+      }
+      if (o['@type'] === 'ListItem' && typeof o.position !== 'number') fail(file, `ListItem without a position at ${where}`);
+      for (const [k, v] of Object.entries(o)) visit(v, `${where}.${k}`);
+    })(d, d['@type']);
+  }
+  if (types.includes('WebSite') && !isHome) fail(file, 'WebSite outside the home page');
+  if (isHome && !types.includes('WebSite')) fail(file, 'home page has no WebSite');
+  if (/class="crumbs"/.test(html) && !types.includes('BreadcrumbList')) fail(file, 'breadcrumbs without a BreadcrumbList');
+}
+console.log(`${files.length} pages: ${indexed} indexed, ${noindexed} noindex. ${blocks} JSON-LD blocks, ${products} products. ${titles.size} unique titles among indexed pages.`);
+if (fails.length) { console.log(`${fails.length} problem(s):`); for (const f of fails.slice(0, 80)) console.log(`  ${f}`); if (fails.length > 80) console.log(`  … and ${fails.length - 80} more`); process.exit(1); }
+console.log('All checks passed.');
