@@ -654,6 +654,192 @@
           "original_publisher": null
         }
       ]
+    },
+    {
+      "celeb": "alexa-demie",
+      "character": "Maddy Perez",
+      "season": 1,
+      "episode": 4,
+      "episode_title": "Shook Ones Pt. II",
+      "scene": "At the carnival, in a purple matching set",
+      "items": [
+        {
+          "category": "top",
+          "brand": "I.AM.GIA",
+          "name": "Lucid Top",
+          "color": "Purple",
+          "price": null,
+          "product_url": "https://iamgia.com/products/lucid-top-purple",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://graziamagazine.com/us/articles/euphoria-maddy-perez-shop-best-looks/",
+          "source_note": "Grazia USA (Hannah Militano), identified, March 2022; Who What Wear (Jasmine Fox-Suliaman, Aug 2019) places the purple I.Am.Gia set at the carnival in episode four, and I.AM.GIA's own product page calls it 'As seen on Euphoria (Maddy outfit)'",
+          "source_quote": "Thanks to costume designer Heidi Bivens, some of Maddy’s looks will not be forgotten anytime soon — we’re talking about her I.AM.GIA Lucid plunging bra top and cutout pants matching set (from the carnival scene), and her vintage fashion montage scenes in season 2, where she wore archival Mugler and Norman Norell.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "sold_out",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "pants",
+          "brand": "I.AM.GIA",
+          "name": "Lucid Pant",
+          "color": "Purple",
+          "price": null,
+          "product_url": "https://iamgia.com/products/lucid-pant-purple",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://graziamagazine.com/us/articles/euphoria-maddy-perez-shop-best-looks/",
+          "source_note": "Grazia USA (Hannah Militano), identified, March 2022; Who What Wear (Jasmine Fox-Suliaman, Aug 2019) places the purple I.Am.Gia set at the carnival in episode four, and I.AM.GIA's own product page calls it 'As seen on Euphoria (Maddy outfit)'",
+          "source_quote": "Thanks to costume designer Heidi Bivens, some of Maddy’s looks will not be forgotten anytime soon — we’re talking about her I.AM.GIA Lucid plunging bra top and cutout pants matching set (from the carnival scene), and her vintage fashion montage scenes in season 2, where she wore archival Mugler and Norman Norell.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "sold_out",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "alexa-demie",
+      "character": "Maddy Perez",
+      "season": 2,
+      "episode": 2,
+      "episode_title": "Out of Touch",
+      "scene": "Lounging in the pool with Cassie, in a light green bikini and cover-up skirt",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": "Romé",
+          "name": "Bikini Top",
+          "color": "Light Green",
+          "price": "$55 (Dec 2026)",
+          "product_url": "https://romebyfalize.com/products/high-waisted-bottom-in-shimmery-light-green",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://romebyfalize.com/products/high-waisted-bottom-in-shimmery-light-green",
+          "source_note": "ROMÉ (the maker, formerly Rome by Falize), its own product page, Dec 2026; Nylon (India Roby, March 2022) and Uproxx (Dane Rivera, Jan 2022) name Romé's light green bikini for Maddy in the season 2 'Out of Touch' episode",
+          "source_quote": "ROMÉ Bikini Top in Light Green … The official bikini seen on HBO’s Euphoria.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "swimwear",
+          "brand": "Romé",
+          "name": "Bikini Bottoms",
+          "color": "Light Green",
+          "price": "$55 (Dec 2026)",
+          "product_url": "https://romebyfalize.com/products/luminesce-light-green-bikini-top",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://romebyfalize.com/products/luminesce-light-green-bikini-top",
+          "source_note": "ROMÉ (the maker, formerly Rome by Falize), its own product page, Dec 2026; Nylon (India Roby, March 2022) and Uproxx (Dane Rivera, Jan 2022) name Romé's light green bikini for Maddy in the season 2 'Out of Touch' episode",
+          "source_quote": "ROMÉ Bikini Bottoms in Light Green … The official bikini seen on HBO’s Euphoria.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "skirt",
+          "brand": "Romé",
+          "name": "Cover-up skirt",
+          "color": "Light green",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.nylon.com/fashion/maddy-euphoria-outfits-season-2-ranked",
+          "source_note": "Nylon (India Roby), identified, March 2022; Uproxx (Dane Rivera, Jan 2022) also names the Rome by Falize light green bikini bottoms, top and skirt",
+          "source_quote": "While hanging out with Cassie for a girl’s night out in the hot tub, she wore Romé by Falize’s light green bikini set, which she also styled with a cover-up skirt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "alexa-demie",
+      "character": "Maddy Perez",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "In an organza blouse with her signature rosary necklace",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Karl Lagerfeld",
+          "name": "Organza blouse",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
+          "source_note": "RUSSH (Kirsty Thatcher), identified, May 2026",
+          "source_quote": "Here, she's wearing an organza blouse by Karl Lagerfeld, with a rosary necklace.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "necklace",
+          "brand": "VSA",
+          "name": "Rosary necklace",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://vsadesigns.com/collections/maddie/products/maddie-rosary-necklace-burgundy-gold",
+          "alt_urls": [],
+          "brand_in_link": "https://vsadesigns.com/products/maddie-rosary-necklace-smokey-topaz-gold",
+          "status": "custom",
+          "source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
+          "source_note": "Costume designer Natasha Newman-Thomas to Coveteur (Marie Lodi), May 2026; the article's own link goes to Virgins Saints & Angels' Maddie Rosary Necklace in Smokey Topaz - Gold, whose page is now gone. The maker's page for the same necklace in Burgundy - Gold says it was 'Worn by Maddie in HBO's Euphoria', and The Diamond Collective (Apr 2026) says Maddy 'has consistently worn a custom VSA rosary necklace'. Custom-made for the character per the costume designer, so the store version is a candidate only.",
+          "source_quote": "The cherry on top was her signature rosary necklace, a custom Virgin Saints and Angels piece Newman-Thomas had made specifically for the character after the brand sent over an initial sample.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "alexa-demie",
+      "character": "Maddy Perez",
+      "season": 3,
+      "episode": 7,
+      "episode_title": "Rain or Shine",
+      "scene": "Meeting Alamo to strike a deal",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Ed Hardy",
+          "name": "Mary Mesh Dress",
+          "color": null,
+          "price": null,
+          "product_url": "https://edhardyswim.com/products/mary-mesh-dress",
+          "alt_urls": [],
+          "photo": false,
+          "status": "identified",
+          "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
+          "source_note": "RUSSH (Kirsty Thatcher), identified, May 2026; the article's own link goes to Ed Hardy's 'Mary' Mesh Dress Cover-Up page. W's episode 7 recap (Claire Valentine, May 2026) places Maddy's deal with the devil, Alamo, in episode 7",
+          "source_quote": "What else would Maddy wear when she's striking up a deal with the devil? Aka, Alamo, then a Ed Hardy Mother Mary mesh dress.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
     }
   ]
 }

@@ -1891,6 +1891,30 @@
       "label": "Tiffany & Co. Elsa Peretti Scorpion Necklace",
       "file": "data/appearances/kate-hudson.json",
       "tried": "2026-12-13"
+    },
+    "https://iamgia.com/products/lucid-top-purple": {
+      "reason": "page HTTP 429",
+      "label": "I.AM.GIA Lucid Top",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-13"
+    },
+    "https://iamgia.com/products/lucid-pant-purple": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "I.AM.GIA Lucid Pant",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-13"
+    },
+    "https://romebyfalize.com/products/high-waisted-bottom-in-shimmery-light-green": {
+      "reason": "page HTTP 429",
+      "label": "Romé Bikini Top",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-13"
+    },
+    "https://romebyfalize.com/products/luminesce-light-green-bikini-top": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Romé Bikini Bottoms",
+      "file": "data/titles/euphoria.json",
+      "tried": "2026-12-13"
     }
   }
 }
