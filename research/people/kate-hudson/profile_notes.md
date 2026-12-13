@@ -1,0 +1,280 @@
+# Kate Hudson: profile notes (step 1)
+
+Researched 2026-12-13. Output: `profile.json`, with 25 credits, 4 stylists, 11 on-screen titles (1 "high", 2 "low", 8 "none") and 30 off-screen appearances (20 likely buyable, 10 unlikely). `node scripts/check-research.js` reports no issues.
+
+Overall: Her 2025–2026 awards run for Song Sung Blue (Oscar, Golden Globe, BAFTA and Actor Award nominee) and two seasons of Running Point give a lot of coverage. The big award-show gowns are almost all custom (Armani Privé, Prada, Valentino, Vera Wang, Georges Chakra couture). The buyable looks are mostly the in-between ones: the Oscar Nominees Luncheon (Lanvin pre-fall 2026), Critics' Choice (Stella McCartney SS26 ready-to-wear), CDG Awards (Valentino SS26), AFI Fest (Roksanda SS26), the Running Point S2 premiere (Brandon Maxwell fall 2026), TIME100 Gala (Khaite fall 2026), and talk-show and press-day looks with named shoes and jewelry. On screen, only Running Point has piece-level coverage, and almost all of it is season 1 (2025). InStyle, WWD, Footwear News, People and Us Weekly stories about her mostly reached me as Yahoo/AOL copies found directly in search (original publisher listed per appearance below).
+
+## Sources used
+
+- **Bio and credits:** https://en.wikipedia.org/wiki/Kate_Hudson (article and its `action=raw` wikitext; `Kate_Hudson_filmography` only redirects to its Filmography section). Bio is in my own words, with no family or personal life. Awards come from the article: Golden Globe win and Oscar nomination for Almost Famous; Oscar, Golden Globe, BAFTA and Actor Award nominations for Song Sung Blue.
+- **Network or studio for each credit, from each title's own Wikipedia infobox (wikitext opened):**
+  - Running Point: Netflix, premiered 2025-02-27. Season 2 premiered 2026-04-23. Renewed for season 3 in May 2026.
+  - Song Sung Blue: Focus Features (US); Universal Pictures internationally. AFI Fest 2025-10-26, released 2025-12-25.
+  - Shell: Republic Pictures. TIFF premiere 2024-09-12, US release 2025-10-03; the filmography lists 2024.
+  - Glass Onion: Netflix.
+  - A Little White Lie: Saban Films. Newport Beach Film Festival 2022-10-14, US release 2023-03-03; the filmography lists 2022.
+  - Truth Be Told: Apple TV+, 2019–2023. Hudson was in season 3 only (2022, 10 episodes), so credits say 2022 and the on-screen map uses the series run.
+  - Music: Vertical Entertainment (US), with HanWay Films internationally.
+  - Mona Lisa and the Blood Moon: Saban Films. Venice 2021, US release 2022-09-30; the filmography lists 2021.
+  - Marshall: Open Road Films. Deepwater Horizon: Lionsgate. Mother's Day: Open Road Films. Rock the Kasbah: Open Road Films. Wish I Was Here: Focus Features.
+  - Glee: Fox (she was in 5 episodes, 2012–2013).
+  - Something Borrowed: Warner Bros. Pictures (North America). The Killer Inside Me: IFC Films. Nine: The Weinstein Company. Bride Wars: 20th Century Fox. Fool's Gold: Warner Bros. Pictures. You, Me and Dupree: Universal Pictures (US). The Skeleton Key: Universal Pictures. Raising Helen: Buena Vista Pictures Distribution. How to Lose a Guy in 10 Days: Paramount Pictures. Le Divorce: Fox Searchlight Pictures.
+  - Almost Famous: "DreamWorks Distribution LLC (United States and Canada)", with Columbia Pictures internationally.
+- **Role name doubt:** for Nine, her filmography table spells the character "Stephanie Necrophuros" and the film's own page says "Necrophorus". I used the filmography spelling.
+- **Credits left out** (cap of 25, favoring the best-known work):
+  - Voice roles: Kung Fu Panda 3 (Mei Mei); I'm Still Here (voice special).
+  - Appearances as herself: SNL host, Jamie & Jimmy's Friday Night Feast, Barely Famous, Running Wild with Bear Grylls, Gutsy, and The Voice season 27 (advisor).
+  - One-episode guest spots: Party of Five, EZ Streets.
+  - Lesser films: Desert Blue, 200 Cigarettes, Dr. T & the Women, Gossip, About Adam, Ricochet River, The Four Feathers, Alex & Emma, My Best Friend's Girl, A Little Bit of Heaven, The Reluctant Fundamentalist, Good People.
+  - Clear History (HBO TV film, 2013).
+  - Hello & Paris (Amazon MGM Studios; listed as "Filming", 2027, unreleased).
+
+## Stylists
+
+- **Rob Zangardi and Mariel Haenn** (the current team, since about April 2026):
+  - Hello!, 2026-04-16, Running Point S2 premiere: "Styled by Rob Zangardi and Mariel Haenn".
+  - Also named in InStyle via Yahoo, 2026-05-10 (Marty, Life Is Short premiere), and in theFashionSpot copies (SiriusXM 2026-04-21; Tonight Show 2026-04-23).
+  - For NBC100 (2026-12-10), only Reality Tea, a gossip site I don't use, credits them. W names no stylist.
+- **Sophie Lopez** (longtime stylist; the Song Sung Blue awards run, Oct 2025 – Mar 2026):
+  - Marie Claire, BAFTAs 2026: "The custom Prada gown, styled by Sophie Lopez".
+  - Who What Wear, Golden Globes 2026: "STYLED BY: Sophie Lopez".
+  - People via Yahoo, 2026-01-14: "her stylist of 15 years".
+  - Also WWD via Yahoo (AFI Fest 2025; Oscars 2026), InStyle via Yahoo (Academy Museum Gala 2025; AFI Fest), Hello! 2026-02-13 (Garatti dinner), Netflix Tudum (she approved Isla's Running Point wardrobe), and the Adam Neeley brand page (Gotham Awards, with @emilysanchesstyle).
+  - Hola! (2025-10-08) profiles Lopez with Hudson as a client.
+- **Marc Eram** (Running Point season 1 press, early 2025):
+  - WWD via Yahoo, 2025-03-04, Seth Meyers appearance: "Hudson's look was curated by stylist Marc Eram."
+  - Search snippets (Sportskeeda, soapcentral; not opened or not credible) also credit him for the 2025 Golden Globes, the 2025 Running Point premiere and the 2025 Fashion Trust U.S. Awards.
+  - He seems to have been her stylist for 2025 before Lopez took over the Song Sung Blue run.
+- **"Rob & Mariel" for the 2026 Academy Museum Gala:** this came only from a search snippet with no clear outlet. The InStyle and Hello! stories I opened name no stylist.
+
+## On-screen map: decisions and doubts
+
+- **Running Point: "high"**, but season 1 only.
+  - Costume designer Salvador Pérez (Netflix Tudum, 2025-02-28; Marie Claire).
+  - **Netflix Tudum** (Pérez interview). Pieces:
+    - Gabriela Hearst suit
+    - Seroya bright pink suit (first game)
+    - Sasuphi pink suit and organza blouse (finale)
+    - Sandro butter-yellow suit with a Jacquemus top
+    - Favorite Daughter cream suit and coat
+    - Birkin bag borrowed from Mindy Kaling
+  - **Marie Claire**, 2025-02-27 (Pérez interview plus captions). Pieces:
+    - Ronny Kobo pinstripe suit with a Dion Lee corset top
+    - Ulla Johnson dress with Schutz boots
+    - Sandro suit with a Jacquemus shirt (episode 3, powder blue pumps)
+    - Paige ruffled blouse with a Victoria Beckham skirt
+    - Gabriela Hearst suit
+    - Its shop boxes list Helmut Lang, Favorite Daughter and other products. Those are shop widgets, not identifications.
+  - **Harper's Bazaar UK via Yahoo NZ** (2025-03-14, Hannah Thompson). Pieces:
+    - Sasuphi powder pink suit
+    - Acne one-shoulder waistcoat
+    - Galvan backless halter ivory dress (episode 5, engagement party)
+    - Ganni faux-leather mini shirt dress
+    - Gabriela Hearst blazer
+    - Jenny Bird link earrings (episode 1)
+    - Jean Paul Gaultier top
+    - Sandro suit (episode 3)
+    - The article says readers can "shop the exact pieces", but it doesn't say how they were matched.
+  - **Hello!** (2025-03-31). Pieces:
+    - Gabriela Hearst two-piece
+    - Seroya suit (sold out)
+    - Acne one-shoulder vest
+    - Generation Love navy tweed skirt suit (sold out)
+    - Galvan "Santorini" silk halterneck gown
+    - Paige chiffon blouse
+    - Ulla Johnson crimson velvet dress
+    - Its other picks are labeled as similar.
+  - **PureWow** (2025-03-12). Pieces:
+    - Generation Love navy tweed skirt suit
+    - Seroya blazer (both sold out)
+    - The rest are lookalikes.
+  - **Season 2 (2026):**
+    - I found no credible article naming season 2 pieces. The Favorite Daughter Substack (the brand's own newsletter, 2026-04-28, headline "Every Favorite Daughter Look Kate Hudson Wore in Running Point Season 2") names the Favorite Blazer, Favorite Pant, Phoebe Bustier, Phoebe Blazer and Cropped Fiona Pant, but only in "Shop the Look" captions with no episode. I listed it for step 2 to judge.
+    - Femestella, The Candidly, Seek, Airlitz and ShopYourTV have season 2 episode guides. They are outfit-ID or shopping sites (ShopYourTV is banned), so none was used or opened.
+    - Seek credits "Olga Mill (Season 2)" as costume designer. That isn't confirmed: her Television Academy bio lists only Beef. I left her out.
+  - **Not used:**
+    - Variety's costume interview (variety.com redirected to tollbit, a bot paywall; its Yahoo copy was in the same search results, so I didn't use it).
+    - Elle via Yahoo (only a Chanel-style reference, no worn brand).
+    - InStyle via Yahoo (no brands).
+    - Grazia UK (402).
+    - GMA "inspired by" shopping (lookalikes).
+- **Glass Onion: "low".** Costume designer Jenny Eagan (Netflix Tudum, 2022-12-23). Almost all of Birdie's wardrobe was custom.
+  - Tudum: Birdie's perjury-scene top "was Alexander McQueen".
+  - SI Swimsuit (swimsuit.si.com, 2023-01-03): "Hudson's swimsuit is the very same Andrea Iyamah Mulan Orange Bikini ($167)". This is the writer's own match. swimsuit.si.com is not on the allowlist (only lifestyle.si.com is), so step 2 would need to add it.
+  - Femestella and leurr.com also name the bikini and a Loewe straw tote; they are not credible or not allowlisted, so I didn't use them.
+  - The Costume Designers Guild interview (2022-12-08) names no Birdie brands.
+- **Song Sung Blue: "low"** (period: Milwaukee in the late 1980s and '90s).
+  - Costume designer Ernesto Martinez (Focus Features, 2025-12-19; also on Rotten Tomatoes). Martinez says "I really stayed away from using name brand clothing". Claire's pieces were made, repurposed or vintage.
+  - TheSet (2025-12-25) names no brands.
+  - A search snippet says the Royal Oak, Michigan vintage store Leah's Closet supplied clothing; that's vintage and not buyable.
+  - No articles listed.
+- **"None", with costume designers from pages I opened:**
+  - Shell: Mirren Gordon-Crozier (Rotten Tomatoes).
+  - Truth Be Told: Johanna Argan (her own site lists seasons 2 & 3; Hudson is in season 3).
+  - Music: Christine Wada (TMDB; Sia is also said to have designed the costumes).
+  - Mona Lisa and the Blood Moon: Natalie O'Brien (Rotten Tomatoes).
+  - Deepwater Horizon: Kasia Walicka Maimone (TMDB).
+  - Mother's Day: Marilyn Vance and Beverley Woods (Rotten Tomatoes; same as Jennifer Aniston's existing `mothers-day` entry).
+  - Rock the Kasbah: Deborah Lynn Scott (Rotten Tomatoes).
+  - A Little White Lie: no costume designer found (no crew listed on Rotten Tomatoes; TMDB search failed), so costume_source is null.
+- **Skipped as period:** Marshall (1940s).
+- **Slugs:**
+  - Reused `mothers-day` (the same film as in Jennifer Aniston's profile).
+  - `shell`, `music` and `truth-be-told` are generic and could clash with other titles later; `glass-onion` is short for the full title.
+
+## Off-screen map: notes per appearance
+
+Yahoo/AOL copies were found directly in search, and I checked the publisher on each. Originals: WWD, InStyle, Footwear News, People, Us Weekly, theFashionSpot (see the blocks note).
+
+- **2026-12-10, NBC100 (Dolby Theatre).** W (2026-12-11): "a velvet Balmain gown by Antonin Tron with a champagne-colored leopard-print motif".
+  - The Resort 2027 collection and Christian Louboutin Loubi Queen Alta platform sandals are named only by Reality Tea (via Yahoo) and MyFaceHunter, which I don't use.
+  - Marked "likely" because a resort collection would be in stores now, but a credible source doesn't confirm the collection. The event honored her mother; Hudson walked the carpet.
+- **2026-10-17, Academy Museum Gala.**
+  - InStyle via Yahoo: "custom Armani Privé gown" and "Swarovski jewelry".
+  - Hello!: "champagne-pink evening gown courtesy of Armani Privè". The same Hello! story covers the Armani after-party at Chateau Marmont: an unbranded black gown, feathered coat and silver sequinned bag. I didn't list that separately.
+  - "Unlikely" because the gown is custom.
+- **2026-05-06, Marty, Life Is Short premiere (Egyptian Theatre).**
+  - InStyle via Yahoo (2026-05-10): Tod's spring 2026 ready-to-wear suede halter maxi dress, Beladora jewelry, black pumps and a brown leather overcoat (both unbranded).
+  - A search snippet had placed a Tod's look at this premiere in 2024; the SS26 collection rules that out.
+- **2026-04-23, TIME100 Gala, New York.**
+  - InStyle via AOL: Khaite fall 2026 gown with a cape, "Khaite Blake clutch" and "Khaite Empire earrings". Pointed-toe heels, gloves and stockings are unbranded.
+  - Hello! describes the look without brands.
+  - A theFashionSpot copy on Yahoo calls the dress custom Khaite. InStyle says it is from the fall 2026 collection, so I marked it "likely".
+  - A Yahoo story titled "Kate Hudson Wore Khaite To The TIME100 Gala" turned out to be Red Carpet Fashion Awards (banned). I stopped reading at the publisher name and didn't use it.
+  - The TIME100 Summit the day before (WWD via Yahoo: red dress, no brand) is left out.
+- **2026-04-23, The Tonight Show.**
+  - InStyle via AOL (2026-04-25) describes a draped mint asymmetrical gown, gold earrings and stilettos, and a diamond bangle, with no brand.
+  - Only a theFashionSpot copy (on AOL, credited "Evolve Editors" and passed through Reality Tea) names the Sportmax pre-fall 2026 dress. Treat the Sportmax ID as weaker.
+- **2026-04-21, SiriusXM, New York.**
+  - InStyle via Yahoo: "a $12,000 Giorgio Armani bolero", "teal linen and silk bolero ... included sequin embroidery", plus a beaded top, wide-leg jeans and square-toe heels.
+  - theFashionSpot via Yahoo: "Giorgio Armani top from the SS26 collection", "Armani Embroidered Linen & Silk Bolero", "Jude Fame Croc-Effect Leather Pumps".
+- **2026-04-15, Running Point S2 premiere.**
+  - Hello!: "Look 31 from the Brandon Maxwell fall 2026 collection".
+  - theFashionSpot via Yahoo: Hoorsenbuhs Brute Phantom Ring and Classic Tri-Link Ring.
+  - Hello!'s URL and headline mention her wedding plans, but the content is about the premiere look.
+  - An AOL story claims a different black dress and names one of her children; I didn't use it.
+- **2026-03-15, Vanity Fair Oscar Party.**
+  - Hello!: "sparkling black Gucci dress", Garatti jewelry.
+  - A Fox News snippet called it a custom black column dress with no brand.
+  - "Unlikely". Place left as "Los Angeles area" because I didn't confirm the venue on a page.
+- **2026-03-15, Oscars.**
+  - Custom Armani Privé: E! ("custom Armani Privé gown") and WWD via Yahoo SG.
+  - WWD also gives Garatti green-diamond jewelry, an Akris clutch, styling by Sophie Lopez, and hair by Renato Campora.
+  - The WWD story also covers the Actor Awards look.
+- **2026-03-01, Actor Awards.**
+  - Who What Wear: "custom Valentino dress and bespoke Desert diamond jewelry created by ... Emily P. Wheeler".
+  - WWD via Yahoo: "custom-caped Valentino dress".
+  - "Unlikely".
+- **2026-02-22, BAFTAs.**
+  - Marie Claire: "The custom Prada gown, styled by Sophie Lopez".
+  - W: "a ruby red Prada gown".
+  - Chaumet jewelry appears only in search snippets.
+  - "Unlikely".
+- **2026-02-12, Costume Designers Guild Awards (The Ebell).**
+  - Hello! (2026-02-13): purple silk gown from Valentino's spring/summer 2026 "Fireflies" collection, plus an unbranded choker and drop earrings.
+  - The same Hello! story covers a late-January Garatti dinner (styled by Sophie Lopez: an unbranded gray silk blouse plus Garatti high jewelry). That dinner is left out as not buyable.
+- **2026-02-10, Oscar Nominees Luncheon (Beverly Hilton).**
+  - InStyle via Yahoo UK: Lanvin pre-fall 2026 red satin shift, leather opera gloves, black-and-white slingbacks, diamond huggies, and a David Webb cocktail ring "worth a staggering $87,000".
+  - WWD via Yahoo: "sleeveless draped red dress with a black belted waist from the label's pre-fall 2026 collection".
+  - A Yahoo story titled "Kate Hudson Wore Lanvin To The 2026 Oscar Nominees Luncheon" has a Red Carpet Fashion Awards-style headline; I didn't open it.
+- **2026-01-11, Golden Globes.**
+  - Custom Armani Privé (Hello!: "custom-made for her"), Garatti jewelry, styled by Sophie Lopez (Who What Wear).
+  - "Unlikely".
+- **2026-01-04, Critics' Choice Awards (Barker Hangar).**
+  - Hello!: "a Stella McCartney red mini dress with a plunge neckline and billowing train, styled with Louboutin heels and a dripping diamond necklace".
+  - W: "Stella McCartney high-low dress".
+  - theFashionSpot via Yahoo: "Stella McCartney Spring/Summer 2026 ready-to-wear dress".
+  - CinemaBlend (only a search snippet, not opened) reportedly credits Georges Chakra instead; the Stella McCartney credit is far better supported. A snippet also mentioned the Louboutin "Miss Z" style and Chopard jewelry; unconfirmed.
+- **2026-01-03, Palm Springs International Film Awards.**
+  - Hello! (2026-01-06): "a sheer embellished gown from Georges Chakra".
+  - People via Yahoo: "the red beaded Georges Chakra gown".
+  - The "fall 2025 Couture" label comes from a search snippet, so I marked it "unlikely".
+  - Hello! may give January 4; most outlets give January 3.
+- **2025-12-17, arriving at Late Night with Seth Meyers (30 Rock).**
+  - Zoe Report: "$298 croc-embossed chocolate-brown knee boots from Schutz", plus a full-length fur coat (unbranded; Zoe Report hedges) and a suede bag (unbranded).
+  - The same-day white jumpsuit on the show (InStyle via Yahoo) has no brand, so it's not listed.
+- **2025-12-01, Gotham Awards (Cipriani Wall Street).**
+  - Us Weekly via Yahoo: Ralph Lauren dress with a bow-tied high neck.
+  - Adam Neeley brand page: "Echo Pearl Earrings" and "Avalon Pearl Ring", "fluid Ralph Lauren gown", styled by @sophielopez and @emilysanchesstyle.
+  - InStyle via Yahoo: "a Ralph Lauren satin halter gown".
+  - Search snippets call it Ralph Lauren Collection.
+- **2025-11-23, Paris premiere (Le Grand Rex).**
+  - theFashionSpot via Yahoo: "a pale pink Dolce and Gabbana sheath dress", "diamond fan earrings by Anita Ko", "As per WWD, the look was styled by Sophie Lopez".
+  - People via Yahoo: "satin Dolce & Gabbana dress with a peek-a-boo bustier detail".
+  - Us Weekly via Yahoo: "satin Dolce & Gabbana midi dress".
+  - Color conflict: pale pink or champagne.
+- **2025-11-21, London premiere.**
+  - People via Yahoo: "this intricate Stella McCartney gown".
+  - theFashionSpot via Yahoo: "a baby blue Stella McCartney gown with floral embroidery".
+  - InStyle via Yahoo: a sheer crystal lace gown and platform heels, no brand.
+  - "Unlikely" (a one-off premiere gown).
+- **2025-10-26, AFI Fest closing-night premiere (TCL Chinese Theatre).**
+  - WWD via Yahoo CA: a Roksanda silk maxidress from the "spring 2026 ready-to-wear collection", "curated by stylist Sophie Lopez".
+  - InStyle via Yahoo agrees.
+  - Earrings, ring and gold clutch are unbranded.
+- **2025-10-18, Academy Museum Gala 2025.**
+  - InStyle via Yahoo (2025-10-20): "Styled by Sophie Lopez, Hudson's Stella McCartney dress", "diamond drop earrings and a silver cuff by Chopard", black heels (unbranded).
+  - The 2026 InStyle gala story repeats it ("a butter-yellow gown by Stella McCartney ... black pointed-toe heels and Chopard jewelry").
+  - "Unlikely".
+- **2025-04-25, Stagecoach (performing with Brothers Osborne, Indio).**
+  - InStyle via AOL: "Hudson's Ulla Johnson FW25 dress was made of a completely sheer fabric covered in polkadots", with a lace leotard, cowboy hat and boots (unbranded).
+  - A search snippet wrongly dated this to 2024.
+- **2025-03-03, Late Night with Seth Meyers.**
+  - WWD via Yahoo CA: "disco-inspired look by Roberto Cavalli"; caption "Roberto Cavalli bodysuit dress and silver rene caovilla sandals"; "statement diamond earrings from Hearts On Fire's Inside/Out collection"; styled by Marc Eram.
+  - Footwear News via Yahoo: "silver Rene Caovilla sandals, specifically the brand's Cleo style".
+- **2025-02-25, Good Morning America.**
+  - Footwear News via Yahoo: "a satin trench coat over a sheer set from Etro", "Bared Cacique boot", "Bared sells the boot for $489".
+  - The Yahoo URL slug says "khaite"; the text says Etro and Bared. Flag for step 2.
+- **2025-02-13, Running Point premiere (Egyptian Theatre).**
+  - Footwear News via Yahoo (the GMA story): "a sparkling Roberto Cavalli gown and the perfect Jimmy Choo platform heels. (They were the company's popular Max silhouette with its open-toe.)"
+  - The FN 92NY story repeats the Jimmy Choo platform sandals.
+  - Search snippets call the gown Roberto Cavalli couture by Fausto Puglisi. "Likely" only for the shoes.
+- **2025-01-05, Golden Globes.**
+  - Zoe Report: "navy glue [sic] ballgown from Carolina Herrera".
+  - Woman & Home: "strapless, navy Carolina Herrera gown" and "blue diamond necklace".
+  - The "pre-fall 2025" label and a Bulgari necklace come only from search snippets (Sportskeeda, a blog), so I marked it "unlikely".
+- **2024-09-12, Shell world premiere, TIFF.**
+  - Woman & Home: "a structural Vivienne Westwood creation" and "yellow gold and pavé diamond Tiffany & Co. Elsa Peretti scorpion necklace".
+  - A search snippet calls the gown custom. "Likely" for the Tiffany necklace.
+  - A Yahoo story I opened turned out to be a Parade copy (Parade is a known block); it names no designer, and I didn't use it.
+- **2024-06-11, Max Mara Resort 2025 show, Piazza San Marco, Venice.**
+  - Bustle (2024-06-18): "long-sleeved black maxi dress by Max Mara" and "turquoise cloud statement earrings from Elisabeth Bell Jewelry".
+  - Footwear News via Yahoo: black patent pumps with a buckled strap (unbranded; the Manolo Blahnik pair it names is "Shop a Similar Style", not hers).
+  - She sat with her son, as the articles mention; she attended as a guest of the brand.
+- **2024-05-02, The Tonight Show (album performance of "Gonna Find Out").**
+  - WWD via Yahoo: a dress from the "Roberto Cavalli spring 2024 ready-to-wear collection", plus an unbranded leather skirt and velvet top for the interview.
+  - Two years old, so it may be sold out.
+- **Checked and left out to stay within 30, or for lack of a credible ID:**
+  - Berlin premiere 2025-11-19: custom Vera Wang (People and InStyle via Yahoo).
+  - NYC premiere 2025-12-11: custom Valentino.
+  - Tonight Show 2025-12-10: custom Fendi.
+  - Max Mara × Women in Film party 2025-11-05: the only brand credit is a Getty caption, "dressed in Max Mara", in a Parade copy I opened without knowing the publisher. Not used.
+  - Armani Privé SS26 couture show 2026-01-27: InStyle via Yahoo names only Arielle Ratner jewelry.
+  - 2025 Fashion Trust U.S. Awards: Harbison Studio SS25 gown; only Hello! in passing plus non-credible sites.
+  - GLAAD Media Awards 2024-03-14: Georges Hobeika gown per Woman & Home only.
+  - CBS Mornings and Barnes & Noble signing, July 2024: Isabel Marant, Santoni and Roberto Cavalli per yournextshoes.com (a blog) and an IMDb news item (403).
+  - Paley Center screening and 92NY talk, Feb–Mar 2025: no brands.
+  - Garatti dinner, late January 2026: high jewelry only.
+  - Jennifer Meyer's wedding, October 2026: a private event, so it's excluded.
+- No Met Gala 2025 or 2026 or Emmys 2026 appearance turned up. No Fabletics or King St. Vodka work appearances with piece-level coverage were found for 2024–2026.
+
+## Blocks and refusals
+
+- **variety.com:** redirected to tollbit.variety.com (bot paywall). Not followed, and not retried.
+  - I didn't use the Yahoo copy of Variety's Running Point costume interview.
+  - I did open a Yahoo CA story on Glass Onion looks before seeing it was a Variety copy, after Variety had refused me. It names no Birdie brands; not used.
+- **graziadaily.co.uk:** 402 (Running Point shopping story). Not retried.
+- **imdb.com news:** 403. Not retried.
+- **people.com:** refused by the search tool ("not accessible to our user agent"). I didn't fetch it; People stories reached me only as Yahoo/AOL copies found directly in search.
+- **aol.com:** two story pages returned 404.
+- **Banned and blocked outlets I ran into:**
+  - Red Carpet Fashion Awards: one Yahoo copy, stopped at the publisher name.
+  - Parade: two Yahoo copies, opened unknowingly; not used.
+  - theFashionSpot: a known block. Several Yahoo/AOL copies found directly in search were used as second or third sources, as the brief allows for copies of allowed outlets. Some also carry Reality Tea attribution. If you'd rather not rely on theFashionSpot copies, the affected IDs are:
+    - Hoorsenbuhs rings (Running Point S2 premiere)
+    - Jude pumps (SiriusXM)
+    - Sportmax (Tonight Show 2026)
+    - Anita Ko earrings (Paris premiere)
+    - the SS26 label (Critics' Choice)
+  - Footwear News, WWD and InStyle (known blocks) were used only through Yahoo/AOL copies found directly in search.
+- Not requested at all: WornOnTV, Spotern, CelebMafia, Just Jared, Daily Mail, Tom & Lorenzo, Red Carpet Fashion Awards, ShopYourTV, TheTake, Amazon.

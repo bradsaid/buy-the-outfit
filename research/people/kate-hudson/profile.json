@@ -1,0 +1,690 @@
+{
+  "celebs": [
+    {
+      "slug": "kate-hudson",
+      "name": "Kate Hudson",
+      "department": "women",
+      "bio": "Kate Hudson broke through as Penny Lane in Cameron Crowe's Almost Famous (2000), a role that won her a Golden Globe and an Academy Award nomination for Best Supporting Actress. She went on to lead romantic comedies such as How to Lose a Guy in 10 Days, You, Me and Dupree and Bride Wars, played Birdie Jay in Glass Onion: A Knives Out Mystery, and since 2025 has starred as basketball-team president Isla Gordon in Netflix's Running Point. Her performance as Claire Sardina in Song Sung Blue (2025) earned Best Actress nominations at the Oscars, Golden Globes and BAFTAs; she also co-founded the activewear brand Fabletics and released her debut album, Glorious, in 2024.",
+      "bio_source": "https://en.wikipedia.org/wiki/Kate_Hudson",
+      "credits": [
+        {
+          "title": "Running Point",
+          "year": "2025–",
+          "type": "series",
+          "role": "Isla Gordon",
+          "network": "Netflix"
+        },
+        {
+          "title": "Song Sung Blue",
+          "year": "2025",
+          "type": "film",
+          "role": "Claire Sardina",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Shell",
+          "year": "2024",
+          "type": "film",
+          "role": "Zoe Shannon",
+          "network": "Republic Pictures"
+        },
+        {
+          "title": "Glass Onion: A Knives Out Mystery",
+          "year": "2022",
+          "type": "film",
+          "role": "Birdie Jay",
+          "network": "Netflix"
+        },
+        {
+          "title": "A Little White Lie",
+          "year": "2022",
+          "type": "film",
+          "role": "Simone Cleary",
+          "network": "Saban Films"
+        },
+        {
+          "title": "Truth Be Told",
+          "year": "2022",
+          "type": "series",
+          "role": "Micah Keith",
+          "network": "Apple TV+"
+        },
+        {
+          "title": "Music",
+          "year": "2021",
+          "type": "film",
+          "role": "Kazu \"Zu\" Gamble",
+          "network": "Vertical Entertainment"
+        },
+        {
+          "title": "Mona Lisa and the Blood Moon",
+          "year": "2021",
+          "type": "film",
+          "role": "Bonnie \"Bonnie Belle\" Hunt",
+          "network": "Saban Films"
+        },
+        {
+          "title": "Marshall",
+          "year": "2017",
+          "type": "film",
+          "role": "Eleanor Strubing",
+          "network": "Open Road Films"
+        },
+        {
+          "title": "Deepwater Horizon",
+          "year": "2016",
+          "type": "film",
+          "role": "Felicia Williams",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Mother's Day",
+          "year": "2016",
+          "type": "film",
+          "role": "Jesse Kohli",
+          "network": "Open Road Films"
+        },
+        {
+          "title": "Rock the Kasbah",
+          "year": "2015",
+          "type": "film",
+          "role": "Merci",
+          "network": "Open Road Films"
+        },
+        {
+          "title": "Wish I Was Here",
+          "year": "2014",
+          "type": "film",
+          "role": "Sarah Bloom",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Glee",
+          "year": "2012–2013",
+          "type": "series",
+          "role": "Cassandra July",
+          "network": "Fox"
+        },
+        {
+          "title": "Something Borrowed",
+          "year": "2011",
+          "type": "film",
+          "role": "Darcy Rhone",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "The Killer Inside Me",
+          "year": "2010",
+          "type": "film",
+          "role": "Amy Stanton",
+          "network": "IFC Films"
+        },
+        {
+          "title": "Nine",
+          "year": "2009",
+          "type": "film",
+          "role": "Stephanie Necrophuros",
+          "network": "The Weinstein Company"
+        },
+        {
+          "title": "Bride Wars",
+          "year": "2009",
+          "type": "film",
+          "role": "Liv Lerner",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "Fool's Gold",
+          "year": "2008",
+          "type": "film",
+          "role": "Tess Finnegan",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "You, Me and Dupree",
+          "year": "2006",
+          "type": "film",
+          "role": "Molly Peterson",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Skeleton Key",
+          "year": "2005",
+          "type": "film",
+          "role": "Caroline Ellis",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Raising Helen",
+          "year": "2004",
+          "type": "film",
+          "role": "Helen Harris",
+          "network": "Buena Vista Pictures Distribution"
+        },
+        {
+          "title": "How to Lose a Guy in 10 Days",
+          "year": "2003",
+          "type": "film",
+          "role": "Andie Anderson",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Le Divorce",
+          "year": "2003",
+          "type": "film",
+          "role": "Isabel Walker",
+          "network": "Fox Searchlight Pictures"
+        },
+        {
+          "title": "Almost Famous",
+          "year": "2000",
+          "type": "film",
+          "role": "Penny Lane",
+          "network": "DreamWorks Distribution"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Kate_Hudson#Filmography",
+      "stylists": [
+        {
+          "name": "Rob Zangardi",
+          "source": "https://www.hellomagazine.com/us/896067/kate-hudsons-ethereal-bridal-inspired-gown-nod-to-her-nuptials/"
+        },
+        {
+          "name": "Mariel Haenn",
+          "source": "https://www.hellomagazine.com/us/896067/kate-hudsons-ethereal-bridal-inspired-gown-nod-to-her-nuptials/"
+        },
+        {
+          "name": "Sophie Lopez",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/baftas-2026-red-carpet-best-dressed/"
+        },
+        {
+          "name": "Marc Eram",
+          "source": "https://ca.news.yahoo.com/kate-hudson-shimmers-sequin-minidress-151852002.html"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Running Point",
+      "slug": "running-point",
+      "type": "series",
+      "years": "2025–",
+      "network": "Netflix",
+      "costume_designers": [
+        "Salvador Pérez"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/articles/kate-hudson-running-point-fashion",
+      "coverage": "high",
+      "articles": [
+        "https://www.netflix.com/tudum/articles/kate-hudson-running-point-fashion",
+        "https://www.marieclaire.com/fashion/running-point-netflix-isla-gordon-style/",
+        "https://nz.news.yahoo.com/shop-kate-hudsons-officewear-wardrobe-160100232.html",
+        "https://www.hellomagazine.com/shopping/817591/running-point-kate-hudson-outfits-fashion/",
+        "https://www.purewow.com/fashion/kate-hudson-running-point-style",
+        "https://shopfavoritedaughter.substack.com/p/every-favorite-daughter-look-kate"
+      ]
+    },
+    {
+      "title": "Song Sung Blue",
+      "slug": "song-sung-blue",
+      "type": "film",
+      "years": "2025",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Ernesto Martinez"
+      ],
+      "costume_source": "https://www.focusfeatures.com/article/costuming-song-sung-blue-with-respect-and-verve",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Shell",
+      "slug": "shell",
+      "type": "film",
+      "years": "2024",
+      "network": "Republic Pictures",
+      "costume_designers": [
+        "Mirren Gordon-Crozier"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/shell_2024/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Glass Onion: A Knives Out Mystery",
+      "slug": "glass-onion",
+      "type": "film",
+      "years": "2022",
+      "network": "Netflix",
+      "costume_designers": [
+        "Jenny Eagan"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/articles/kate-hudson-glass-onion-costumes-birdie-jay",
+      "coverage": "low",
+      "articles": [
+        "https://www.netflix.com/tudum/articles/kate-hudson-glass-onion-costumes-birdie-jay",
+        "https://swimsuit.si.com/swimnews/kate-hudsons-glass-onion-bikini-also-worn-si-swimsuit-model-josephine-skriver"
+      ]
+    },
+    {
+      "title": "A Little White Lie",
+      "slug": "a-little-white-lie",
+      "type": "film",
+      "years": "2022",
+      "network": "Saban Films",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Truth Be Told",
+      "slug": "truth-be-told",
+      "type": "series",
+      "years": "2019–2023",
+      "network": "Apple TV+",
+      "costume_designers": [
+        "Johanna Argan"
+      ],
+      "costume_source": "https://www.johannaargancostumedesigner.com/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Music",
+      "slug": "music",
+      "type": "film",
+      "years": "2021",
+      "network": "Vertical Entertainment",
+      "costume_designers": [
+        "Christine Wada"
+      ],
+      "costume_source": "https://www.themoviedb.org/movie/586101-music/cast?language=en-US",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Mona Lisa and the Blood Moon",
+      "slug": "mona-lisa-and-the-blood-moon",
+      "type": "film",
+      "years": "2021",
+      "network": "Saban Films",
+      "costume_designers": [
+        "Natalie O'Brien"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/mona_lisa_and_the_blood_moon/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Deepwater Horizon",
+      "slug": "deepwater-horizon",
+      "type": "film",
+      "years": "2016",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Kasia Walicka Maimone"
+      ],
+      "costume_source": "https://www.themoviedb.org/movie/296524-deepwater-horizon/cast?language=en-US",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Mother's Day",
+      "slug": "mothers-day",
+      "type": "film",
+      "years": "2016",
+      "network": "Open Road Films",
+      "costume_designers": [
+        "Marilyn Vance",
+        "Beverley Woods"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/mothers_day_2016/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Rock the Kasbah",
+      "slug": "rock-the-kasbah",
+      "type": "film",
+      "years": "2015",
+      "network": "Open Road Films",
+      "costume_designers": [
+        "Deborah Lynn Scott"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/rock_the_kasbah/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-12-10",
+      "event": "NBC100: The Live Celebration",
+      "place": "Los Angeles (Dolby Theatre)",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/kate-hudson-goldie-hawn-nbc-100"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-17",
+      "event": "Academy Museum Gala 2026",
+      "place": "Los Angeles (Academy Museum of Motion Pictures)",
+      "kind": "event",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-shimmers-champagne-pink-050909291.html",
+        "https://www.hellomagazine.com/us/930097/kate-hudson-is-a-scene-stealer-in-daring-plunging-dress-with-feathers/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-05-06",
+      "event": "Marty, Life Is Short premiere",
+      "place": "Los Angeles (Egyptian Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-turned-heads-saffron-214913871.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-23",
+      "event": "TIME100 Gala 2026",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.aol.com/articles/kate-hudsons-daring-gown-features-152957000.html",
+        "https://www.hellomagazine.com/us/897573/hailey-bieber-leads-the-best-dressed-at-star-studded-time-100-gala/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-23",
+      "event": "The Tonight Show Starring Jimmy Fallon (Running Point season 2)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.aol.com/articles/kate-hudsons-thigh-high-slit-005416000.html",
+        "https://www.aol.com/articles/kate-hudson-sportmax-dress-comes-121431000.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-21",
+      "event": "SiriusXM appearance (Running Point season 2 press)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-layers-her-12-234555829.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-fully-sheer-armani-050315241.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-15",
+      "event": "Running Point season 2 premiere",
+      "place": "Los Angeles (Egyptian Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/us/896067/kate-hudsons-ethereal-bridal-inspired-gown-nod-to-her-nuptials/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-sleeveless-brandon-maxwell-150922959.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-15",
+      "event": "Vanity Fair Oscar Party 2026",
+      "place": "Los Angeles area",
+      "kind": "event",
+      "articles": [
+        "https://www.hellomagazine.com/us/889683/oscars-2026-best-dressed-after-party-fashion/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-15",
+      "event": "Academy Awards 2026",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.eonline.com/news/1429703/oscars-2026-kate-hudson-in-s35-million-jewelry-on-red-carpet",
+        "https://sg.news.yahoo.com/kate-hudson-15-carat-green-232832493.html",
+        "https://www.hellomagazine.com/fashion/celebrity-style/889598/oscars-best-dressed-2026-red-carpet/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-01",
+      "event": "Actor Awards 2026",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/actor-awards-2026-red-carpet-kate-hudson",
+        "https://sg.news.yahoo.com/kate-hudson-15-carat-green-232832493.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-22",
+      "event": "BAFTA Film Awards 2026",
+      "place": "London",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/baftas-2026-red-carpet-best-dressed/",
+        "https://www.wmagazine.com/fashion/kate-hudson-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-12",
+      "event": "Costume Designers Guild Awards 2026",
+      "place": "Los Angeles (The Ebell)",
+      "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/883797/kate-hudson-stuns-in-bold-new-color-with-striking-silk-gown/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-10",
+      "event": "Oscar Nominees Luncheon 2026",
+      "place": "Beverly Hills (Beverly Hilton)",
+      "kind": "event",
+      "articles": [
+        "https://uk.news.yahoo.com/kate-hudson-pairs-her-dramatic-221125848.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/2026-oscar-nominees-wore-annual-144229163.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "Golden Globe Awards 2026",
+      "place": "Los Angeles area",
+      "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/877051/golden-globes-2026-best-dressed-red-carpet/",
+        "https://www.whowhatwear.com/fashion/red-carpet/every-golden-globes-2026-red-carpet-look",
+        "https://www.wmagazine.com/fashion/kate-hudson-best-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-04",
+      "event": "Critics' Choice Awards 2026",
+      "place": "Santa Monica (Barker Hangar)",
+      "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/876089/27-best-dressed-stars-in-january-2026-including-a-stella-mccartney-mini-dress/",
+        "https://www.wmagazine.com/fashion/kate-hudson-best-red-carpet-fashion-dresses-photos",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-stella-mccartney-dress-101532899.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-03",
+      "event": "Palm Springs International Film Awards 2026",
+      "place": "Palm Springs",
+      "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/876271/kate-hudson-wows-in-red-hot-naked-dress/",
+        "https://ca.news.yahoo.com/kate-hudson-her-stylist-dish-154845811.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12-17",
+      "event": "Arriving at Late Night with Seth Meyers (Song Sung Blue press)",
+      "place": "New York (30 Rockefeller Plaza)",
+      "kind": "street style",
+      "articles": [
+        "https://www.thezoereport.com/culture/kate-hudson-mob-wife-fur-coat"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12-01",
+      "event": "Gotham Awards 2025",
+      "place": "New York (Cipriani Wall Street)",
+      "kind": "award show",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-goes-braless-underneath-175640168.html",
+        "https://www.adamneeley.com/portfolio-items/the-gothams-kate-hudson/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudsons-dramatic-jumpsuit-plunges-171845956.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-23",
+      "event": "Song Sung Blue Paris premiere",
+      "place": "Paris (Le Grand Rex)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-wows-d-g-105107466.html",
+        "https://ca.news.yahoo.com/kate-hudson-her-stylist-dish-154845811.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-goes-braless-underneath-175640168.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-21",
+      "event": "Song Sung Blue London premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudsons-sheer-bedazzled-lace-003502325.html",
+        "https://ca.news.yahoo.com/kate-hudson-her-stylist-dish-154845811.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-wows-d-g-105107466.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-26",
+      "event": "Song Sung Blue premiere, AFI Fest closing night",
+      "place": "Los Angeles (TCL Chinese Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://ca.news.yahoo.com/kate-hudson-leans-autumn-luxe-131956506.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudsons-sheer-bedazzled-lace-003502325.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-18",
+      "event": "Academy Museum Gala 2025",
+      "place": "Los Angeles (Academy Museum of Motion Pictures)",
+      "kind": "event",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudsons-yellow-optical-illusion-164946868.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kate-hudson-shimmers-champagne-pink-050909291.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-04-25",
+      "event": "Stagecoach Festival performance with Brothers Osborne",
+      "place": "Indio, California",
+      "kind": "event",
+      "articles": [
+        "https://www.aol.com/kate-hudson-wears-her-see-164810339.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-03",
+      "event": "Late Night with Seth Meyers (Running Point press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://ca.news.yahoo.com/kate-hudson-shimmers-sequin-minidress-151852002.html",
+        "https://www.yahoo.com/entertainment/kate-hudson-pairs-white-knee-155919180.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-25",
+      "event": "Good Morning America (Running Point press)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.yahoo.com/entertainment/kate-hudson-chooses-popular-khaite-224825627.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-13",
+      "event": "Running Point premiere",
+      "place": "Los Angeles (Egyptian Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/kate-hudson-chooses-popular-khaite-224825627.html",
+        "https://www.yahoo.com/entertainment/kate-hudson-pairs-white-knee-155919180.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-05",
+      "event": "Golden Globe Awards 2025",
+      "place": "Los Angeles area",
+      "kind": "award show",
+      "articles": [
+        "https://www.thezoereport.com/culture/2025-golden-globes-best-fashion-moments",
+        "https://www.womanandhome.com/life/news-entertainment/kate-hudsons-best-looks/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-09-12",
+      "event": "Shell world premiere, Toronto International Film Festival",
+      "place": "Toronto",
+      "kind": "premiere",
+      "articles": [
+        "https://www.womanandhome.com/life/news-entertainment/kate-hudsons-best-looks/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-11",
+      "event": "Max Mara Resort 2025 show",
+      "place": "Venice (Piazza San Marco)",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.bustle.com/style/kate-hudson-max-mara-resort-black-dress",
+        "https://www.yahoo.com/entertainment/kate-hudson-looks-sharp-mary-195333827.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-02",
+      "event": "The Tonight Show Starring Jimmy Fallon (Glorious album performance)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.yahoo.com/entertainment/kate-hudson-hits-high-notes-154614977.html"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
