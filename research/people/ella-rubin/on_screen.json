@@ -1,0 +1,109 @@
+{
+  "titles": [
+    {
+      "slug": "sterling-point",
+      "title": "Sterling Point",
+      "type": "series",
+      "years": "2026–",
+      "network": "Amazon Prime Video",
+      "costume_designers": [
+        "Marissa Schwartz"
+      ],
+      "costume_source": "https://thenodmag.com/content/sterling-point-fashion-teen-drama-costume-design-prime-video"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "ella-rubin",
+      "title": "sterling-point",
+      "character": "Annie Jacobson",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "But I Just Took an Ambien",
+      "scene": "Travel day: flying out of New York and arriving on the island",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Coach",
+          "name": "Brooklyn Bag",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "candidate_url": "https://www.nordstrom.com/s/brooklyn-28-shoulder-bag/7962496",
+          "status": "identified",
+          "source": "https://shopping.yahoo.com/style/clothing/articles/6-sterling-point-outfits-inspiring-192052661.html",
+          "source_note": "ELLE (Lauren Gruber), identified, Aug 2026",
+          "source_quote": "Of course, it makes sense that she would sling her Coach Brooklyn Bag (a staple of NYC It girls) over her Tumi suitcase.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Elle"
+        },
+        {
+          "category": "coat",
+          "brand": "Dries Van Noten",
+          "name": "Coat",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/sterling-point-ella-rubin-annie-jacobson-costumes",
+          "source_note": "Costume designer Marissa Schwartz to The Set Set (Adrienne Murr), Aug 2026",
+          "source_quote": "“It's such a good moment in the pilot when [Annie] gets on the plane and she's draped in her beautiful, dreamy Dries Van Noten coat, almost like a blanket, and takes her Ambien,” says costume designer Marissa Schwartz.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Oversize blue button-up shirt",
+          "color": "Blue",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.bustle.com/style/sterling-point-annie-chanel-dress-interview",
+          "source_note": "Costume designer Marissa Schwartz to Bustle (Dylan Kickham), Sept 2026",
+          "source_quote": "While the show-stopping Chanel look came together super easily, Schwartz struggled way more with Annie’s first major style statement: the oversize blue button-up shirt that the New Yorker wears throughout the pilot.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "top",
+          "brand": "Ardene",
+          "name": "Tank top",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/sterling-point-ella-rubin-annie-jacobson-costumes",
+          "source_note": "Costume designer Marissa Schwartz to The Set Set (Adrienne Murr), Aug 2026",
+          "source_quote": "“We would infuse the Still Here jeans that you see in episode one with a tank top from Ardene, because she's a teen girl, right?” Schwartz says.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "jeans",
+          "brand": "Still Here",
+          "name": "Jeans",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/sterling-point-ella-rubin-annie-jacobson-costumes",
+          "source_note": "Costume designer Marissa Schwartz to The Set Set (Adrienne Murr), Aug 2026",
+          "source_quote": "“We would infuse the Still Here jeans that you see in episode one with a tank top from Ardene, because she's a teen girl, right?” Schwartz says.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
