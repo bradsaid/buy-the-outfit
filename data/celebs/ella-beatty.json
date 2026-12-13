@@ -1,0 +1,38 @@
+{
+  "slug": "ella-beatty",
+  "name": "Ella Beatty",
+  "bio": "Juilliard-trained actress Ella Beatty played Kerry O'Shea in FX's Feud: Capote vs. The Swans and made her Broadway debut in Branden Jacobs-Jenkins's Appropriate, both in 2024. She broke through in the title role of Netflix's Monster: The Lizzie Borden Story (2026), after appearing in the A24 drama If I Had Legs I'd Kick You (2025) and starring in Sophia Takal's psychological thriller Act One (2026). On stage she has also played Regina Engstrand in Ibsen's Ghosts and Annie in Sexual Misconduct of the Middle Classes, both Off-Broadway.",
+  "bio_source": "https://en.wikipedia.org/wiki/Ella_Beatty",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Monster: The Lizzie Borden Story",
+      "year": "2026",
+      "type": "series",
+      "role": "Lizzie Borden",
+      "network": "Netflix"
+    },
+    {
+      "title": "Act One",
+      "year": "2026",
+      "type": "film",
+      "role": "Hannah",
+      "network": "Oscilloscope Laboratories"
+    },
+    {
+      "title": "If I Had Legs I'd Kick You",
+      "year": "2025",
+      "type": "film",
+      "role": "Kate",
+      "network": "A24"
+    },
+    {
+      "title": "Feud: Capote vs. The Swans",
+      "year": "2024",
+      "type": "series",
+      "role": "Kerry O'Shea",
+      "network": "FX"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Ella_Beatty"
+}

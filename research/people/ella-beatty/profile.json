@@ -1,0 +1,156 @@
+{
+  "celebs": [
+    {
+      "slug": "ella-beatty",
+      "name": "Ella Beatty",
+      "department": "women",
+      "bio": "Juilliard-trained actress Ella Beatty played Kerry O'Shea in FX's Feud: Capote vs. The Swans and made her Broadway debut in Branden Jacobs-Jenkins's Appropriate, both in 2024. She broke through in the title role of Netflix's Monster: The Lizzie Borden Story (2026), after appearing in the A24 drama If I Had Legs I'd Kick You (2025) and starring in Sophia Takal's psychological thriller Act One (2026). On stage she has also played Regina Engstrand in Ibsen's Ghosts and Annie in Sexual Misconduct of the Middle Classes, both Off-Broadway.",
+      "bio_source": "https://en.wikipedia.org/wiki/Ella_Beatty",
+      "credits": [
+        {
+          "title": "Monster: The Lizzie Borden Story",
+          "year": "2026",
+          "type": "series",
+          "role": "Lizzie Borden",
+          "network": "Netflix"
+        },
+        {
+          "title": "Act One",
+          "year": "2026",
+          "type": "film",
+          "role": "Hannah",
+          "network": "Oscilloscope Laboratories"
+        },
+        {
+          "title": "If I Had Legs I'd Kick You",
+          "year": "2025",
+          "type": "film",
+          "role": "Kate",
+          "network": "A24"
+        },
+        {
+          "title": "Feud: Capote vs. The Swans",
+          "year": "2024",
+          "type": "series",
+          "role": "Kerry O'Shea",
+          "network": "FX"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Ella_Beatty",
+      "stylists": []
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Act One",
+      "slug": "act-one",
+      "type": "film",
+      "years": "2026",
+      "network": "Oscilloscope Laboratories",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "If I Had Legs I'd Kick You",
+      "slug": "if-i-had-legs-id-kick-you",
+      "type": "film",
+      "years": "2025",
+      "network": "A24",
+      "costume_designers": [
+        "Elizabeth Warn"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/if_i_had_legs_id_kick_you/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-15",
+      "event": "InStyle Imagemaker Awards 2026",
+      "place": "Los Angeles (private residence)",
+      "kind": "award show",
+      "articles": [],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-22",
+      "event": "Through Her Lens: The Tribeca Chanel Women's Filmmaker Program luncheon",
+      "place": "New York (Locanda Verde)",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/best-chanel-outfits-through-her-lens-luncheon-2026/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-16",
+      "event": "Monster: The Lizzie Borden Story New York premiere",
+      "place": "New York (Pulitzer Fountain)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.fashiontimes.com/monster-lizzie-borden-story-traded-its-victorian-corsets-dark-glamour-premiere-14961",
+        "https://entertainmentnow.com/fashion-famous-celebrity-designers/2026/10/monster-star-ella-beatty-best-red-carpet-photos/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-06-10",
+      "event": "Act One premiere, Tribeca Festival 2026",
+      "place": "New York (Village East by Angelika)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.glam.com/2242253/annette-bening-daughter-ella-beatty-red-carpet-superstar-best-looks/",
+        "https://entertainmentnow.com/fashion-famous-celebrity-designers/2026/10/monster-star-ella-beatty-best-red-carpet-photos/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-07",
+      "event": "79th Tony Awards",
+      "place": "New York (Radio City Music Hall)",
+      "kind": "award show",
+      "articles": [
+        "https://www.glam.com/2242253/annette-bening-daughter-ella-beatty-red-carpet-superstar-best-looks/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/40-best-dressed-stars-2026-134243107.html",
+        "https://entertainmentnow.com/fashion-famous-celebrity-designers/2026/10/monster-star-ella-beatty-best-red-carpet-photos/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-06-08",
+      "event": "78th Tony Awards",
+      "place": "New York (Radio City Music Hall)",
+      "kind": "award show",
+      "articles": [
+        "https://www.vogue.nl/fashion/fashion-nieuws/tony-awards-2025-looks/",
+        "https://www.glam.com/2242253/annette-bening-daughter-ella-beatty-red-carpet-superstar-best-looks/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-06",
+      "event": "Chanel and Tribeca Festival Through Her Lens luncheon 2025",
+      "place": "New York (The Greenwich Hotel)",
+      "kind": "event",
+      "articles": [
+        "https://www.glam.com/2242253/annette-bening-daughter-ella-beatty-red-carpet-superstar-best-looks/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-01-23",
+      "event": "Feud: Capote vs. The Swans premiere",
+      "place": "New York (Museum of Modern Art)",
+      "kind": "premiere",
+      "articles": [
+        "https://ca.style.yahoo.com/eyes-ella-beatty-makes-her-194508408.html",
+        "https://www.glam.com/2242253/annette-bening-daughter-ella-beatty-red-carpet-superstar-best-looks/",
+        "https://entertainmentnow.com/fashion-famous-celebrity-designers/2026/10/monster-star-ella-beatty-best-red-carpet-photos/"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
