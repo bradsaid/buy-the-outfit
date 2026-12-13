@@ -1,0 +1,97 @@
+{
+  "slug": "the-undoing",
+  "title": "The Undoing",
+  "type": "series",
+  "years": "2020",
+  "network": "HBO",
+  "costume_designers": [
+    "Signe Sejlund"
+  ],
+  "costume_source": "https://www.thezoereport.com/p/nicole-kidmans-outfits-in-the-undoing-are-so-symbolic-41905423",
+  "looks": [
+    {
+      "celeb": "nicole-kidman",
+      "character": "Grace Fraser",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Grace's stacked gold rings and Secret Woman earrings, worn throughout the series",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "Rebecca Elbek",
+          "name": "Fine Scarab Ring",
+          "color": "Yellow gold",
+          "price": "$7,500 (Dec 2026)",
+          "product_url": "https://rebeccaelbek.com/product/fine-scarab-ring/",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://rebeccaelbek.com/2021/04/07/hbo-2020-the-undoing/",
+          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; Elbek also told JCK (Amy Elliott, Dec 2020) that she and Sejlund chose the Fine Scarab ring for Grace's index finger",
+          "source_quote": "Danish costume designer Signe Sejlund chose Rebecca Elbek’s jewellery to be worn by Nicole Kidman in HBO miniseries The Undoing. Nicole Kidman wore the Secret Woman Earrings, the Fine Scarab Ring, Owl Ring and a Nomad ring.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "ring",
+          "brand": "Rebecca Elbek",
+          "name": "Owl Ring",
+          "color": "Gold",
+          "price": "$4,450 (Dec 2026)",
+          "product_url": "https://rebeccaelbek.com/product/owl-ring/",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://rebeccaelbek.com/2021/04/07/hbo-2020-the-undoing/",
+          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; JCK (Amy Elliott, Dec 2020) and Elbek to The Zoe Report (Dec 2020) also name the Owl ring",
+          "source_quote": "Danish costume designer Signe Sejlund chose Rebecca Elbek’s jewellery to be worn by Nicole Kidman in HBO miniseries The Undoing. Nicole Kidman wore the Secret Woman Earrings, the Fine Scarab Ring, Owl Ring and a Nomad ring.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "earrings",
+          "brand": "Rebecca Elbek",
+          "name": "The Secret Woman Earrings",
+          "color": "Yellow gold",
+          "price": "$5,450 (Dec 2026)",
+          "product_url": "https://rebeccaelbek.com/product/the-secret-woman-earrings/",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://rebeccaelbek.com/2021/04/07/hbo-2020-the-undoing/",
+          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; Elbek also told JCK (Amy Elliott, Dec 2020) that Grace wears the Secret Woman earrings in the show",
+          "source_quote": "Danish costume designer Signe Sejlund chose Rebecca Elbek’s jewellery to be worn by Nicole Kidman in HBO miniseries The Undoing. Nicole Kidman wore the Secret Woman Earrings, the Fine Scarab Ring, Owl Ring and a Nomad ring.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "ring",
+          "brand": "Rebecca Elbek",
+          "name": "Nomad Ring",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://rebeccaelbek.com/product/nomad-ring-two/",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://rebeccaelbek.com/2021/04/07/hbo-2020-the-undoing/",
+          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; JCK (Amy Elliott, Dec 2020) and Elbek to The Zoe Report (Dec 2020) also name the Nomad ring",
+          "source_quote": "Danish costume designer Signe Sejlund chose Rebecca Elbek’s jewellery to be worn by Nicole Kidman in HBO miniseries The Undoing. Nicole Kidman wore the Secret Woman Earrings, the Fine Scarab Ring, Owl Ring and a Nomad ring.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

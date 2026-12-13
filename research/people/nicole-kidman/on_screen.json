@@ -1,0 +1,155 @@
+{
+  "titles": [
+    {
+      "slug": "the-undoing",
+      "title": "The Undoing",
+      "type": "series",
+      "years": "2020",
+      "network": "HBO",
+      "costume_designers": ["Signe Sejlund"],
+      "costume_source": "https://www.thezoereport.com/p/nicole-kidmans-outfits-in-the-undoing-are-so-symbolic-41905423"
+    },
+    {
+      "slug": "babygirl",
+      "title": "Babygirl",
+      "type": "film",
+      "years": "2024",
+      "network": "A24",
+      "costume_designers": ["Kurt Swanson", "Bart Mueller"],
+      "costume_source": "https://www.refinery29.com/en-us/2024/12/11831749/babygirl-movie-nicole-kidman-costumes"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "nicole-kidman",
+      "title": "the-undoing",
+      "character": "Grace Fraser",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Grace's stacked gold rings and Secret Woman earrings, worn throughout the series",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "Rebecca Elbek",
+          "name": "Fine Scarab Ring",
+          "color": "Yellow gold",
+          "price": "$7,500 (Dec 2026)",
+          "product_url": "https://rebeccaelbek.com/product/fine-scarab-ring/",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://rebeccaelbek.com/2021/04/07/hbo-2020-the-undoing/",
+          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; Elbek also told JCK (Amy Elliott, Dec 2020) that she and Sejlund chose the Fine Scarab ring for Grace's index finger",
+          "source_quote": "Danish costume designer Signe Sejlund chose Rebecca Elbek’s jewellery to be worn by Nicole Kidman in HBO miniseries The Undoing. Nicole Kidman wore the Secret Woman Earrings, the Fine Scarab Ring, Owl Ring and a Nomad ring.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "ring",
+          "brand": "Rebecca Elbek",
+          "name": "Owl Ring",
+          "color": "Gold",
+          "price": "$4,450 (Dec 2026)",
+          "product_url": "https://rebeccaelbek.com/product/owl-ring/",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://rebeccaelbek.com/2021/04/07/hbo-2020-the-undoing/",
+          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; JCK (Amy Elliott, Dec 2020) and Elbek to The Zoe Report (Dec 2020) also name the Owl ring",
+          "source_quote": "Danish costume designer Signe Sejlund chose Rebecca Elbek’s jewellery to be worn by Nicole Kidman in HBO miniseries The Undoing. Nicole Kidman wore the Secret Woman Earrings, the Fine Scarab Ring, Owl Ring and a Nomad ring.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "earrings",
+          "brand": "Rebecca Elbek",
+          "name": "The Secret Woman Earrings",
+          "color": "Yellow gold",
+          "price": "$5,450 (Dec 2026)",
+          "product_url": "https://rebeccaelbek.com/product/the-secret-woman-earrings/",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://rebeccaelbek.com/2021/04/07/hbo-2020-the-undoing/",
+          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; Elbek also told JCK (Amy Elliott, Dec 2020) that Grace wears the Secret Woman earrings in the show",
+          "source_quote": "Danish costume designer Signe Sejlund chose Rebecca Elbek’s jewellery to be worn by Nicole Kidman in HBO miniseries The Undoing. Nicole Kidman wore the Secret Woman Earrings, the Fine Scarab Ring, Owl Ring and a Nomad ring.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "ring",
+          "brand": "Rebecca Elbek",
+          "name": "Nomad Ring",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://rebeccaelbek.com/product/nomad-ring-two/",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://rebeccaelbek.com/2021/04/07/hbo-2020-the-undoing/",
+          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; JCK (Amy Elliott, Dec 2020) and Elbek to The Zoe Report (Dec 2020) also name the Nomad ring",
+          "source_quote": "Danish costume designer Signe Sejlund chose Rebecca Elbek’s jewellery to be worn by Nicole Kidman in HBO miniseries The Undoing. Nicole Kidman wore the Secret Woman Earrings, the Fine Scarab Ring, Owl Ring and a Nomad ring.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "nicole-kidman",
+      "title": "babygirl",
+      "character": "Romy Mathis",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Romy's compass-and-locket charm necklace and drop earrings, worn through most of the film",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "Monica Rich Kosann",
+          "name": "Adventure Compass and Anna Locket Charm Necklace",
+          "color": "Yellow gold",
+          "price": "$9,940 (Dec 2026)",
+          "product_url": "https://www.monicarichkosann.com/products/adventure-compass-and-anna-locket-charm-necklace",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://www.townandcountrymag.com/leisure/arts-and-culture/a63351574/baby-girl-nicole-kidman-monica-rich-kassan-necklace-meaning-explained/",
+          "source_note": "Costume designers Kurt Swanson and Bart Mueller to Town & Country (Sophie Dweck), Jan 2025; Town & Country names the exact necklace (18-karat gold, white enamel and blue sapphire compass)",
+          "source_quote": "Babygirl is currently out in theaters and the Monica Rich Kosann “Adventure” Compass and “Anna” Locket Charm Necklace is available to shop now.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "earrings",
+          "brand": "Monica Rich Kosann",
+          "name": "Points North Drop Earrings",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://instoremag.com/nicole-kidman-wears-a-monica-rich-kosann-necklace-in-babygirl/",
+          "source_note": "INSTORE (Beth Bernstein), identified, Oct 2024",
+          "source_quote": "I AM ALWAYS thrilled when an independent jewelry designer gets a piece or more in a film, and such is the case of Monica Rich Kosann finding out that not one, but two of her pieces have been used in the Christmas 2024 release of Babygirl. … The other piece Kidman wears is Kosann’s Points North Drop Earrings.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
