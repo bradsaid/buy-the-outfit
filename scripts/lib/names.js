@@ -15,6 +15,7 @@ const BRAND_SPELLINGS = {
   'alexander mcqueen': ['mcqueen'], 'valentino garavani': ['valentino', 'rockstud'], 'marc jacobs': ['jacobs'], 'alice + olivia': ['alice & olivia', 'alice and olivia'], 'tiffany & co.': ['tiffany'], 'mary katrantzou': ['marie katrantzou'],
   'maison skorpios': ['scorpios', 'skorpios'], '&daughter': ['& daughter', 'and daughter', 'daughter'], 'manolo blahnik': ['manolo'],
   'christian louboutin': ['louboutin'], hermes: ['birkin'], aritzia: ['aritiza'], 'acne studios': ['acne'], 'tiffany & co': ['tiffany'], 'jean paul gaultier': ['gaultier', 'jpg'], 'peter & james atelier': ['peter and james', 'peter & james'], 'louis vuitton': ['lv'], 'dolce & gabbana': ['dolce&gabbana', 'd&g'],
+  'l.l.bean': ['l.l. bean', 'll bean', 'l l bean'],
 };
 const brandAlts = (brand) => {
   if (!brand) return [];

@@ -1,0 +1,245 @@
+{
+  "titles": [
+    {
+      "slug": "love-story",
+      "title": "Love Story",
+      "type": "series",
+      "years": "2026",
+      "network": "FX",
+      "costume_designers": [
+        "Rudy Mance"
+      ],
+      "costume_source": "https://www.thewrap.com/industry-news/awards/love-story-costumes-jfk-jr-carolyn-bessette-rudy-mance-interview/"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "sarah-pidgeon",
+      "title": "love-story",
+      "character": "Carolyn Bessette",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Pilot",
+      "scene": "The opening look: a black button-down shirt and trousers with oval sunglasses",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Selima Optique",
+          "name": "Aldo",
+          "color": null,
+          "price": null,
+          "product_url": "https://selimaoptique.com/products/aldo",
+          "alt_urls": [],
+          "photo": false,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-12",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.papermag.com/carolyn-bessett-kennedy-love-story",
+          "source_note": "Paper (Joan Summers), identified, Feb 2026",
+          "source_quote": "Opening the first episode with Carolyn in a black button down and trouser-loafer ensemble, the cherry on top is her signature Aldo glasses by Selima Salaun, whose boutique now produces a sister pair called The Carolyn.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        },
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Sandals",
+          "color": "Beige",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.thewrap.com/culture-lifestyle/fashion/wrapstyle-carolyn-bessette-love-story-ryan-murphy-fx/",
+          "source_note": "TheWrap (Booth Moore, WrapStyle), identified, Feb 2026",
+          "source_quote": "Bessette’s wardrobe also reflects the sensual minimalism she embodied at the brand, from the opening look — a just-right clingy black button-down shirt, flared khakis, oval ’90s sunglasses, the exact beige Prada sandals she owned and a perfectly aged Birkin 40.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        },
+        {
+          "category": "bag",
+          "brand": "Hermès",
+          "name": "Birkin 40",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.thewrap.com/culture-lifestyle/fashion/wrapstyle-carolyn-bessette-love-story-ryan-murphy-fx/",
+          "source_note": "TheWrap (Booth Moore, WrapStyle), identified, Feb 2026",
+          "source_quote": "Bessette’s wardrobe also reflects the sensual minimalism she embodied at the brand, from the opening look — a just-right clingy black button-down shirt, flared khakis, oval ’90s sunglasses, the exact beige Prada sandals she owned and a perfectly aged Birkin 40.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-pidgeon",
+      "title": "love-story",
+      "character": "Carolyn Bessette",
+      "season": 1,
+      "episode": 5,
+      "episode_title": "Battery Park",
+      "scene": "Talking with John about their future while watching TV in bed",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "J.Crew",
+          "name": "1988 Rollneck Sweater in Cotton",
+          "color": "Mountain White",
+          "price": "$98 (Dec 2026)",
+          "product_url": "https://www.jcrew.com/p/womens/categories/clothing/sweaters/pullovers/1988-rollnecktrade-sweater-in-cotton/BW186?color_name=mountain-white",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-12",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/carolyn-bessette-kennedy-love-story-j-crew-rollneck-sweater-ll-bean-boat-and-tote/",
+          "source_note": "J.Crew womenswear head Olympia Gayot confirmed it in an Instagram Story, reported by Marie Claire (Amy Mackelden), March 2026; PureWow (March 2026) adds that she wore the men's version",
+          "source_quote": "Notably, Pidgeon's Carolyn dons J.Crew's iconic 1988 Rollneck Sweater in Mountain White Cotton in the scene, a staple that continues to have the world in a chokehold decades later.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-pidgeon",
+      "title": "love-story",
+      "character": "Carolyn Bessette",
+      "season": 1,
+      "episode": 5,
+      "episode_title": "Battery Park",
+      "scene": "Carrying L.L. Bean's Boat and Tote",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "L.L.Bean",
+          "name": "Boat and Tote",
+          "color": null,
+          "price": null,
+          "product_url": "https://www.llbean.com/llb/shop/33381?page=boat-and-tote-bag-open-top",
+          "alt_urls": [],
+          "photo": false,
+          "link_status": "live",
+          "checked_on": "2026-12-12",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/carolyn-bessette-kennedy-love-story-j-crew-rollneck-sweater-ll-bean-boat-and-tote/",
+          "source_note": "Marie Claire (Amy Mackelden), identified, March 2026",
+          "source_quote": "Alongside her indispensable J.Crew Rollneck Sweater, Love Story's Carolyn is also seen carrying L.L. Bean's Boat and Tote, a bag that's remained popular for decades.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-pidgeon",
+      "title": "love-story",
+      "character": "Carolyn Bessette",
+      "season": 1,
+      "episode": 6,
+      "episode_title": "The Wedding",
+      "scene": "Visiting Ethel Kennedy's home after the couple's public fight",
+      "items": [
+        {
+          "category": "jeans",
+          "brand": "Levi's",
+          "name": "517 Jeans",
+          "color": null,
+          "price": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.wmagazine.com/culture/love-story-carolyn-bessette-kennedy-wedding-dress-rudy-mance",
+          "source_note": "W Magazine (Fawnia Soo Hoo), with costume designer Rudy Mance, March 2026",
+          "source_quote": "Carolyn tentatively arrives at Ethel Kennedy’s (Jessica Harper) home in Bessette Kennedy’s much-copied uniform that was captured by paparazzi in 1996: a black turtleneck knit, a recreation of her Prada snakeskin loafers, and Levi’s 517s—her go-to. … “It was very important for me to use vintage denim and vintage Levi’s as much as possible.”",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "candidate_url": "https://www.levi.com/US/en_US/clothing/men/jeans/bootcut/517TM-bootcut-mens-jeans/p/005174891",
+          "product_url": null
+        },
+        {
+          "category": "coat",
+          "brand": "Miu Miu",
+          "name": "Faux-fur coat",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.wmagazine.com/culture/love-story-carolyn-bessette-kennedy-wedding-dress-rudy-mance",
+          "source_note": "W Magazine (Fawnia Soo Hoo), identified, March 2026",
+          "source_quote": "Carolyn politely takes off her black Miu Miu faux-fur coat to sit for a real talk with (or from) the Kennedy family matriarch.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        },
+        {
+          "category": "shoes",
+          "brand": null,
+          "name": "Snakeskin loafers",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.wmagazine.com/culture/love-story-carolyn-bessette-kennedy-wedding-dress-rudy-mance",
+          "source_note": "W Magazine (Fawnia Soo Hoo), March 2026: a recreation of Bessette Kennedy's Prada snakeskin loafers",
+          "source_quote": "Carolyn tentatively arrives at Ethel Kennedy’s (Jessica Harper) home in Bessette Kennedy’s much-copied uniform that was captured by paparazzi in 1996: a black turtleneck knit, a recreation of her Prada snakeskin loafers, and Levi’s 517s—her go-to.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-pidgeon",
+      "title": "love-story",
+      "character": "Carolyn Bessette",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "First visit to the Kennedy compound in Hyannis Port",
+      "items": [
+        {
+          "category": "jeans",
+          "brand": "Levi's",
+          "name": "517 Jeans",
+          "color": null,
+          "price": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.thewrap.com/industry-news/awards/love-story-costumes-jfk-jr-carolyn-bessette-rudy-mance-interview/",
+          "source_note": "Costume designer Rudy Mance to TheWrap (Missy Schwartz), June 2026",
+          "source_quote": "Black was a constant for her, as we see in the vintage wool agnès b. turtleneck she pairs with Levi’s when visiting the Kennedy compound in Hyannis Port for the first time. … “All of the jeans were vintage,” Mance said. “She wore 517’s, which is their bootcut.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null,
+          "candidate_url": "https://www.levi.com/US/en_US/clothing/men/jeans/bootcut/517TM-bootcut-mens-jeans/p/005174891",
+          "product_url": null
+        },
+        {
+          "category": "sweater",
+          "brand": "agnès b.",
+          "name": "Wool turtleneck",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.thewrap.com/industry-news/awards/love-story-costumes-jfk-jr-carolyn-bessette-rudy-mance-interview/",
+          "source_note": "TheWrap (Missy Schwartz), from its interview with costume designer Rudy Mance, June 2026",
+          "source_quote": "Black was a constant for her, as we see in the vintage wool agnès b. turtleneck she pairs with Levi’s when visiting the Kennedy compound in Hyannis Port for the first time.",
+          "source_where": "text",
+          "sourced_on": "2026-12-12",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
