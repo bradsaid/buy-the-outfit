@@ -391,6 +391,34 @@
       "date": "2014-09-13",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg": {
+      "image": "people/mkr384262-nicole-kidman-women-in-motion-cannes-2025-f83c1c.jpg",
+      "w": 400,
+      "h": 600,
+      "title": "File:MKr384262 Nicole Kidman (Women In Motion, Cannes 2025).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg",
+      "artist": "Martin Kraft",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Nicole Kidman at Women In Motion , 2025 Cannes Film Festival",
+      "date": "2025-05-18",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Nicole_Kidman_&_Halina_Reijn_at_81st_Venice_International_Film_Festival.jpg": {
+      "image": "people/nicole-kidman-halina-reijn-at-81st-venice-international-film-3a7320.jpg",
+      "w": 480,
+      "h": 720,
+      "title": "File:Nicole Kidman & Halina Reijn at 81st Venice International Film Festival.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Nicole_Kidman_%26_Halina_Reijn_at_81st_Venice_International_Film_Festival.jpg",
+      "artist": "LucaFazPhoto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Nicole Kidman & Halina Reijn, actress and director, at 81st Venice International Film Festival in Venice, Italy for the film Babygirl.",
+      "date": "2024-08-30",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -420,7 +448,8 @@
     "sarah-pidgeon": "https://commons.wikimedia.org/wiki/File:SarahPidgeon-byPhilipRomano.jpg",
     "michelle-pfeiffer": "https://commons.wikimedia.org/wiki/File:Michelle_Pfeiffer_Ant-Man_&_The_Wasp_premiere.jpg",
     "dakota-johnson": "https://commons.wikimedia.org/wiki/File:Dakota_Johnson_at_the_2025_Cannes_Film_Festival_(cropped).jpg",
-    "kim-kardashian": "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_West_2014.jpg"
+    "kim-kardashian": "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_West_2014.jpg",
+    "nicole-kidman": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -981,6 +1010,22 @@
       "review": "reports/instagram/DPz4Ru3CYDD.jpg",
       "account_kind": "show",
       "tie": "note"
+    },
+    "https://www.instagram.com/p/DA3P0Txg3in/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "monicarichkosann",
+      "caption": "Wearing our “Design Your Own” Necklace with the Anna Locket and a Mini Compass, as well as our Points North Drop earrings in the newest movie @babygirlmovie Apparently, the necklace plays an integral part in the movie, can’t wait to see it!!! #monicarichkosann #Babygirl #finejewelry @A24 @halinareijn",
+      "review": "reports/instagram/DA3P0Txg3in.jpg",
+      "account_kind": "brand"
+    },
+    "https://www.instagram.com/p/CIIQMk_F4lg/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "rebeccaelbek",
+      "caption": "It is still unreal to me, that my jewellery has become a part of this thrilling story ✨ Tomorrow, the last episode will air, and I can't wait to see all of the revelations 💫",
+      "review": "reports/instagram/CIIQMk_F4lg.jpg",
+      "account_kind": "brand"
     }
   },
   "failed": {}
