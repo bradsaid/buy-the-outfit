@@ -1,0 +1,109 @@
+{
+  "titles": [
+    {
+      "slug": "the-devil-wears-prada-2",
+      "title": "The Devil Wears Prada 2",
+      "type": "film",
+      "years": "2026",
+      "network": "20th Century Studios",
+      "costume_designers": [
+        "Molly Rogers"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/simone-ashley-devil-wears-prada-2-interview"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "simone-ashley",
+      "title": "the-devil-wears-prada-2",
+      "character": "Amari",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "At the Dolce & Gabbana spring/summer 2026 fashion show in Milan",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Dolce & Gabbana",
+          "name": "Medium My Sicily handbag",
+          "color": "Black",
+          "price": "$3,845 (Dec 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://onlineonly.christies.com/s/auction-inside-devil-wears-prada-2/corseted-bodysuit-sheer-rhinestone-mesh-skirt-black-sunglasses-black-15/318710",
+          "source_note": "Christie's, lot 15 of The Auction: Inside The Devil Wears Prada 2 (sale 25097, online Sept 1–15, 2026), provenance: donated by Dolce & Gabbana. The lot gives the bag as 18 x 30 x 14 cm, the measurements of D&G's Medium My Sicily.; review (Dec 13): Christie's names neither the leather nor the hardware, D&G sells black medium My Sicily bags in several leathers and metals, and the lot photos timed out for us, so the D&G US page is a candidate only",
+          "source_quote": "A black corseted bodysuit, sheer copper-colored rhinestone mesh skirt with a Dolce & Gabbana branded waistband, D&G logo sunglasses and 'My Sicily Top Handle Bag' worn by Simone Ashley in her portrayal of Amari during the Dolce & Gabbana Spring/Summer 2026 fashion show scene in Milan in The Devil Wears Prada 2, together with a black knit corset top. … The handbag 18 h x 30 w x 14 d cm.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "candidate_url": "https://www.dolcegabbana.com/en-us/fashion/women/bags/handbags/medium-my-sicily-handbag-in-plonge-calfskin-black-BB7782B732180999.html"
+        },
+        {
+          "category": "top",
+          "brand": "Dolce & Gabbana",
+          "name": "Corseted bodysuit",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://onlineonly.christies.com/s/auction-inside-devil-wears-prada-2/corseted-bodysuit-sheer-rhinestone-mesh-skirt-black-sunglasses-black-15/318710",
+          "source_note": "Christie's, lot 15 of The Auction: Inside The Devil Wears Prada 2 (sale 25097, Sept 2026), donated by Dolce & Gabbana; W Magazine (Aug 2026) also lists the D&G corseted bodysuit and sheer sequin skirt as screen-worn by Simone Ashley",
+          "source_quote": "A black corseted bodysuit, sheer copper-colored rhinestone mesh skirt with a Dolce & Gabbana branded waistband, D&G logo sunglasses and 'My Sicily Top Handle Bag' worn by Simone Ashley in her portrayal of Amari during the Dolce & Gabbana Spring/Summer 2026 fashion show scene in Milan in The Devil Wears Prada 2, together with a black knit corset top.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "skirt",
+          "brand": "Dolce & Gabbana",
+          "name": "Sheer rhinestone mesh skirt",
+          "color": "Copper",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://onlineonly.christies.com/s/auction-inside-devil-wears-prada-2/corseted-bodysuit-sheer-rhinestone-mesh-skirt-black-sunglasses-black-15/318710",
+          "source_note": "Christie's, lot 15 of The Auction: Inside The Devil Wears Prada 2 (sale 25097, Sept 2026), donated by Dolce & Gabbana; the skirt has a Dolce & Gabbana branded waistband",
+          "source_quote": "A black corseted bodysuit, sheer copper-colored rhinestone mesh skirt with a Dolce & Gabbana branded waistband, D&G logo sunglasses and 'My Sicily Top Handle Bag' worn by Simone Ashley in her portrayal of Amari during the Dolce & Gabbana Spring/Summer 2026 fashion show scene in Milan in The Devil Wears Prada 2, together with a black knit corset top.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Dolce & Gabbana",
+          "name": "Logo sunglasses",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://onlineonly.christies.com/s/auction-inside-devil-wears-prada-2/corseted-bodysuit-sheer-rhinestone-mesh-skirt-black-sunglasses-black-15/318710",
+          "source_note": "Christie's, lot 15 of The Auction: Inside The Devil Wears Prada 2 (sale 25097, Sept 2026), donated by Dolce & Gabbana",
+          "source_quote": "A CORSETED BODYSUIT, SHEER RHINESTONE MESH SKIRT, BLACK SUNGLASSES, BLACK LEATHER PUMPS & BLACK 'MY SICILY TOP HANDLE BAG', SCREEN WORN BY SIMONE ASHLEY … A black corseted bodysuit, sheer copper-colored rhinestone mesh skirt with a Dolce & Gabbana branded waistband, D&G logo sunglasses and 'My Sicily Top Handle Bag' worn by Simone Ashley in her portrayal of Amari during the Dolce & Gabbana Spring/Summer 2026 fashion show scene in Milan in The Devil Wears Prada 2, together with a black knit corset top.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "shoes",
+          "brand": "Dolce & Gabbana",
+          "name": "Leather pumps",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://onlineonly.christies.com/s/auction-inside-devil-wears-prada-2/corseted-bodysuit-sheer-rhinestone-mesh-skirt-black-sunglasses-black-15/318710",
+          "source_note": "Christie's, lot 15 heading (sale 25097, Sept 2026), lot donated by Dolce & Gabbana",
+          "source_quote": "A CORSETED BODYSUIT, SHEER RHINESTONE MESH SKIRT, BLACK SUNGLASSES, BLACK LEATHER PUMPS & BLACK 'MY SICILY TOP HANDLE BAG', SCREEN WORN BY SIMONE ASHLEY … DOLCE & GABBANA, 2025",
+          "source_where": "heading",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
