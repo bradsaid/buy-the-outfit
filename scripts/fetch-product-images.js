@@ -33,6 +33,8 @@ const OUT_DIR = path.join(ROOT, 'src/assets/products');
 const MAX = 600;
 const FORCE = process.env.FORCE === '1';
 const RETRY = FORCE || process.env.RETRY === '1';
+// --skip-host=a.com,b.com: sites that refused another script today (403/429) aren't requested again.
+const SKIP = new Set((process.argv.find((a) => a.startsWith('--skip-host=')) || '').slice('--skip-host='.length).split(',').filter(Boolean));
 const UA = require('./ua');
 const today = new Date().toLocaleDateString('en-CA');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -125,6 +127,7 @@ async function main() {
 
   // A host that answers 403 or 429 has refused us: no further requests to it in this run.
   const refused = {};
+  for (const h of SKIP) refused[h] = 429;
   async function politeGet(url, accept) {
     // At least 2 seconds between requests to any one host.
     const host = new URL(url).hostname;

@@ -812,6 +812,27 @@
       "h": 600,
       "source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/favdr/favdr300011a530/favdr300011a530_1703169182811_2-0.jpg",
       "fetched": "2026-12-13"
+    },
+    "https://www.armani.com/en-us/giorgio-armani/embroidered-linen-and-silk-bolero-cod-GW003000-AF24546-ZZ017/": {
+      "image": "products/giorgio-armani-embroidered-linen-and-silk-bolero-26faeb.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://assets-cf.armani.com/image/upload/v1756754839/GW003000_AF24546_ZZ017_F_SS2026.jpg",
+      "fetched": "2026-12-13"
+    },
+    "https://us.renecaovilla.com/us/en/shoes/sandals/cleo-metallic-silver-468051817967460.html": {
+      "image": "products/rene-caovilla-cleo-sandals-d40356.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://us.renecaovilla.com/dw/image/v2/BGRP_PRD/on/demandware.static/-/Sites-46/default/dw9d801d9d/images/zoom/C123510001105_L001_1.jpg?sw=600&sh=900&sm=fit",
+      "fetched": "2026-12-13"
+    },
+    "https://baredfootwear.com/us/products/cacique-black-boxed-leather-heeled-boots": {
+      "image": "products/bared-cacique-knee-high-boots-b70c72.jpg",
+      "w": 550,
+      "h": 600,
+      "source": "https://image-proxy.baredfootwear.com/s/files/1/0322/6841/9208/files/Cacique_BlackBoxedLeather_250113_01_3000x3273_0-14_3000x3273_b4a22551-7627-49ac-8ee2-575dcce6c503_1200x.png?v=1742876807",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1851,6 +1872,24 @@
       "reason": "page HTTP 429",
       "label": "Hyperbole Accessories Gemma Ring - Moonstone + Labradorite",
       "file": "data/titles/running-point.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.davidwebb.com/products/pistil-ring": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "David Webb Cocktail ring",
+      "file": "data/appearances/kate-hudson.json",
+      "tried": "2026-12-13"
+    },
+    "https://schutz-shoes.com/products/maryana-croc-boot-f23-s0172303720117": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Schutz Croc-embossed knee boots",
+      "file": "data/appearances/kate-hudson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.tiffany.com/jewelry/necklaces-pendants/elsa-peretti-scorpion-necklace-74356281": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Tiffany & Co. Elsa Peretti Scorpion Necklace",
+      "file": "data/appearances/kate-hudson.json",
       "tried": "2026-12-13"
     }
   }

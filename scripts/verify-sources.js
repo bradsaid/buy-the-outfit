@@ -4,6 +4,7 @@
 // Pages that block scripts (403/429) are listed as "unchecked": open those in a browser.
 //   node scripts/verify-sources.js          # everyone
 //   node scripts/verify-sources.js <slug>   # one person's pieces (shows, films and appearances)
+//   node scripts/verify-sources.js <slug> --skip-host=a.com   # leave out sites that refused another script today
 'use strict';
 // Other ways sources write a brand.
 const BRAND_SPELLINGS = { bulgari: ['bvlgari'], 'by malene birger': ['malene birger', 'marlene birger'], 'la doublej': ['le double j', 'la double j'], 'sa su phi': ['sasuphi'], 'saint laurent': ['ysl', 'yves saint laurent'] };
@@ -13,7 +14,9 @@ const ROOT = path.join(__dirname, '..');
 const UA = require('./ua');
 const norm = (s) => String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&amp;/g, '&').replace(/[’'`]/g, '').replace(/\s+/g, ' ');
 const STOP = new Set(['the', 'and', 'with', 'for', 'in', 'a', 'of', 'her', 'from', 'made', 'worn', 'custom', 'vintage', 'dress', 'top', 'set', 'style', 'bought', 'show', 'film']);
-const only = process.argv[2];
+const only = process.argv.slice(2).find((a) => !a.startsWith('--'));
+// --skip-host=a.com,b.com: sites that refused another script today (403/429) aren't requested again.
+const SKIP = new Set((process.argv.find((a) => a.startsWith('--skip-host=')) || '').slice('--skip-host='.length).split(',').filter(Boolean));
 const items = [];
 for (const f of fs.readdirSync(path.join(ROOT, 'data/titles')).filter((x) => x.endsWith('.json'))) {
   const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/titles', f), 'utf8'));
@@ -28,6 +31,7 @@ if (fs.existsSync(appDir)) for (const f of fs.readdirSync(appDir).filter((x) => 
 const pages = new Map();
 // A host that answers 403 or 429 has refused us: its other pages aren't requested in this run.
 const refused = {};
+for (const h of SKIP) refused[h] = 429;
 async function get(url) {
   if (!pages.has(url)) pages.set(url, (async () => {
     const host = new URL(url).hostname;
