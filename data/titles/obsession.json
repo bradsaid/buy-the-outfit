@@ -27,7 +27,11 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.complex.com/style/a/tracewilliamcowen/obsession-nikki-halloween-costume",
-          "source_note": "Complex, Oct 2026: 'the exact Cielo Mesh Halter Top Nikki wears in the scene', with a link to this product"
+          "source_note": "Complex, Oct 2026: 'the exact Cielo Mesh Halter Top Nikki wears in the scene', with a link to this product",
+          "brand_in_link": "https://us.princesspolly.com/products/cielo-mesh-halter-top-red-zebra",
+          "source_quote": "This is the exact Cielo Mesh Halter Top Nikki wears in the scene, and it’ll set you back $49.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     }

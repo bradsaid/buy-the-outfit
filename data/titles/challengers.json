@@ -26,7 +26,11 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.refinery29.com/en-us/2024/04/11711092/challengers-fashion-costume-design-jonathan-anderson",
-          "source_note": "Refinery29 (Irina Grechko), Apr 24, 2024; Vogue Scandinavia notes young Tashi is an Adidas-sponsored player."
+          "source_note": "Refinery29 (Irina Grechko), Apr 24, 2024; Vogue Scandinavia notes young Tashi is an Adidas-sponsored player.",
+          "alt_urls": [],
+          "source_quote": "This is reflected in her meticulously put-together clothing choices as the then 18-year-old seamlessly goes from sporting a spotless white Adidas tennis dress for a junior championship match to a jacquard blue evening dress with black tulle detailing to celebrate her win.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -41,13 +45,19 @@
         {
           "category": "tee",
           "brand": "Loewe",
-          "name": "'I Told Ya' T-shirt",
+          "name": "'I Told Ya' tee",
           "color": "Grey marl",
-          "price": "$330 (The Hollywood Reporter via Yahoo, Apr 26, 2024)",
+          "price": null,
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.yahoo.com/entertainment/zendaya-wore-330-loewe-tee-130000103.html",
-          "source_note": "Designed by the film's costume designer, Loewe creative director Jonathan Anderson; Loewe sold it in a four-piece 'I Told Ya' capsule (The Hollywood Reporter via Yahoo, Apr 26, 2024). Rolling Stone placed it in the dining-hall scene."
+          "source_note": "Designed by the film's costume designer, Loewe creative director Jonathan Anderson; Loewe sold it in a four-piece 'I Told Ya' capsule (The Hollywood Reporter via Yahoo, Apr 26, 2024). Rolling Stone placed it in the dining-hall scene.",
+          "original_publisher": "The Hollywood Reporter",
+          "alt_urls": [],
+          "source_where": "heading",
+          "source_quote": "Where to Buy Zendaya's Loewe \"I Told Ya\" Tee in 'Challengers'",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -68,7 +78,8 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.culturedmag.com/article/2024/04/25/challengers-jonathan-anderson-costume-design-zendaya",
-          "source_note": "Cultured (Jayne O'Dwyer), Apr 25, 2024; Refinery29, Apr 24, 2024, also names a pink Juicy Couture zip-up."
+          "source_note": "Cultured (Jayne O'Dwyer), Apr 25, 2024; Refinery29, Apr 24, 2024, also names a pink Juicy Couture zip-up.",
+          "source_quote": "Dead center of this triangular interaction is Tashi’s fuschia Juicy Couture zip-up hoodie, the unmistakable “j” zipper swinging as she sits and watches."
         }
       ],
       "instagram": "https://www.instagram.com/p/C3pNW7wtghP/"
@@ -90,7 +101,8 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.voguescandinavia.com/articles/challengers-film-jonathan-anderson-outfits",
-          "source_note": "Vogue Scandinavia (Jose Criales-Unzueta), Apr 26, 2024."
+          "source_note": "Vogue Scandinavia (Jose Criales-Unzueta), Apr 26, 2024.",
+          "source_quote": "Yes, there are certainly some Loewe Easter eggs. Among them: Tashi’s many leather handbags (most of which are current season, even though the movie takes place in 2019), the blue jacquard dress she wears in a flashback scene that is a callback to Anderson’s autumn/winter '20 collection, and the cotton shirt dress she’s wearing during the film’s key tennis match."
         }
       ]
     },
@@ -112,7 +124,9 @@
           "status": "identified",
           "source": "https://www.yahoo.com/lifestyle/ultimate-tashi-duncan-style-guide-160000783.html",
           "source_note": "Town & Country (Emily Burack), 'The Ultimate Tashi Duncan Style Guide', May 3, 2024.",
-          "product_url_from": "source article"
+          "product_url_from": "source article",
+          "original_publisher": "Town & Country",
+          "source_quote": "In the earlier timelines of the film, when she isn't playing tennis, Tashi opts for comfortable clothing, including Stanford sweatshirts, black shorts, Adidas superstars, and a Juicy Couture zip-up hoodie in the famed three-way-kiss scene."
         }
       ]
     },
@@ -133,7 +147,8 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.culturedmag.com/article/2024/04/25/challengers-jonathan-anderson-costume-design-zendaya",
-          "source_note": "Cultured, Apr 25, 2024; Vogue Scandinavia, Apr 26, 2024."
+          "source_note": "Cultured, Apr 25, 2024; Vogue Scandinavia, Apr 26, 2024.",
+          "source_quote": "Tashi, meanwhile, sits at center court sporting Chanel espadrilles and a Loewe cotton shirt dress, the knot tied around her stomach as she watches the two duke it out for her affection."
         },
         {
           "category": "shoes",
@@ -144,7 +159,8 @@
           "product_url": null,
           "status": "identified",
           "source": "https://thewrap.com/challengers-costumes-meegan-barnes-jonathan-anderson-luca-guadagnino",
-          "source_note": "TheWrap (Rachel Marlowe), Feb 24, 2025: Anderson and Guadagnino debated which shoes Tashi would wear to watch a tennis match (Chanel espadrilles); also Cultured, Vogue Scandinavia, Refinery29."
+          "source_note": "TheWrap (Rachel Marlowe), Feb 24, 2025: Anderson and Guadagnino debated which shoes Tashi would wear to watch a tennis match (Chanel espadrilles); also Cultured, Vogue Scandinavia, Refinery29.",
+          "source_quote": "They debated details such as which shoes Tashi would wear to watch a tennis match (Chanel espadrilles) or how short Patrick’s shorts should be (very)."
         },
         {
           "category": "bracelet",
@@ -155,7 +171,9 @@
           "product_url": "https://www.cartier.com/en-us/jewelry/bracelets/love-bracelet-B6067517.html",
           "status": "identified",
           "source": "https://www.yahoo.com/lifestyle/ultimate-tashi-duncan-style-guide-160000783.html",
-          "source_note": "Town & Country's Tashi Duncan style guide (May 2024). Vogue Scandinavia notes that grown-up Tashi wears Cartier jewelry throughout. The metal isn't specified."
+          "source_note": "Town & Country's Tashi Duncan style guide (May 2024). Vogue Scandinavia notes that grown-up Tashi wears Cartier jewelry throughout. The metal isn't specified.",
+          "original_publisher": "Town & Country",
+          "source_quote": "She also sports a Cartier trinity necklace, and a Cartier Love bracelet, along with an assortment of other layered gold jewelry, including what appears to be a friendship bracelet."
         },
         {
           "category": "necklace",
@@ -166,7 +184,9 @@
           "product_url": "https://www.cartier.com/en-us/jewelry/necklaces/trinity/trinity-pendant-paved-B7224808.html",
           "status": "identified",
           "source": "https://www.yahoo.com/lifestyle/ultimate-tashi-duncan-style-guide-160000783.html",
-          "source_note": "Town & Country, May 3, 2024 (writer's identification)"
+          "source_note": "Town & Country, May 3, 2024 (writer's identification)",
+          "original_publisher": "Town & Country",
+          "source_quote": "She also sports a Cartier trinity necklace, and a Cartier Love bracelet, along with an assortment of other layered gold jewelry, including what appears to be a friendship bracelet."
         }
       ]
     },
@@ -188,7 +208,9 @@
           "status": "identified",
           "source": "https://www.yahoo.com/lifestyle/ultimate-tashi-duncan-style-guide-160000783.html",
           "source_note": "Town & Country, May 3, 2024; Vogue Scandinavia notes Tashi carries mostly Loewe leather bags.",
-          "product_url_from": "source article"
+          "product_url_from": "source article",
+          "original_publisher": "Town & Country",
+          "source_quote": "As she ages, Tashi also embodies the quiet luxury aesthethic—moisturizing with Augustinus Bader body cream , wearing an understated (but almost certainly expensive) brown sweater, and carrying the Loewe flamenco tote ."
         }
       ]
     }

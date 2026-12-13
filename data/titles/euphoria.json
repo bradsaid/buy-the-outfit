@@ -21,13 +21,17 @@
         {
           "category": "dress",
           "brand": "House of CB",
-          "name": "Ella mini dress in printed ruched organza mesh",
+          "name": "Dress",
           "color": "Sky blue",
           "price": null,
           "product_url": null,
           "status": "confirmed",
           "source": "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
-          "source_note": "Costume designer Heidi Bivens to Interview Magazine (Mel Ottenberg), Jan 11, 2022, named House of CB for Cassie's dress; style name from Uproxx (Dane Rivera), Jan 12, 2022."
+          "source_note": "Costume designer Heidi Bivens to Interview Magazine (Mel Ottenberg), Jan 11, 2022, named House of CB for Cassie's dress; style name from Uproxx (Dane Rivera), Jan 12, 2022.",
+          "alt_urls": [],
+          "source_quote": "OTTENBERG: Who makes Cassie’s dress? BIVENS: House of CB.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "shoes",
@@ -38,7 +42,8 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
-          "source_note": "Heidi Bivens to Interview Magazine, Jan 2022 ('white Prada heels from The Real Real'); THR, Jul 2022, calls them vintage Prada kitten heels; Uproxx names them Prada appliqued patent leather sandals (sold out)"
+          "source_note": "Heidi Bivens to Interview Magazine, Jan 2022 ('white Prada heels from The Real Real'); THR, Jul 2022, calls them vintage Prada kitten heels; Uproxx names them Prada appliqued patent leather sandals (sold out)",
+          "source_quote": "BIVENS: She’s also in white Prada heels from The Real Real."
         }
       ]
     },
@@ -53,14 +58,18 @@
         {
           "category": "swimwear",
           "brand": "Frankies Bikinis",
-          "name": "Gemma Wrap One-Piece Swimsuit",
+          "name": "Cutout one-piece",
           "color": "Pink (Pink Punch)",
           "price": null,
-          "product_url": "https://frankiesbikinis.com/products/gemma-wrap-one-piece-swimsuit-pink-punch",
+          "product_url": null,
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/sydney-sweeney-bikini-one-piece-swimsuits/amp",
           "source_note": "The Zoe Report (Valerie Stepanova), Feb 9, 2022, identified the pink cut-out one-piece from Cassie's viral season 2 swim scene; Uproxx (Mar 2023) reports Sweeney wore a Frankies piece in a season 2 episode; Hypebae (Jan 31, 2022) places Cassie's pink swimsuit in episode 4.",
-          "product_url_from": "source article"
+          "candidate_url": "https://frankiesbikinis.com/products/gemma-wrap-one-piece-swimsuit-pink-punch",
+          "alt_urls": [],
+          "source_quote": "In the viral pool scene from Season 2 of Euphoria , Sweeney donned a pink cutout one-piece from Frankies Bikinis.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -81,7 +90,8 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.bustle.com/style/heidi-bivens-euphorias-costume-designer-zendaya-kept-rue-outfits",
-          "source_note": "Heidi Bivens to Bustle (Alyssa Lapid), Apr 2023: 'the sweatshirt that Cassie's wearing is something I built'"
+          "source_note": "Heidi Bivens to Bustle (Alyssa Lapid), Apr 2023: 'the sweatshirt that Cassie's wearing is something I built'",
+          "source_quote": "It’s a corseted cropped sweatshirt, and it’s a seemingly ordinary piece, but I was looking for [one] everywhere and I couldn't find exactly what I was looking for."
         }
       ]
     },
@@ -96,13 +106,17 @@
         {
           "category": "dress",
           "brand": "Wiederhoeft",
-          "name": "Custom wedding gown with a long bustle and twisted skirt (several versions, including minis)",
+          "name": "Custom dress",
           "color": null,
           "price": null,
           "product_url": null,
           "status": "custom",
           "source": "https://www.bustle.com/style/euphoria-cassie-wedding-dress-maddy-gown-details",
-          "source_note": "Costume designer Natasha Newman-Thomas to Bustle (Alyssa Lapid), Apr 27, 2026; designed with Jackson Wiederhoeft."
+          "source_note": "Costume designer Natasha Newman-Thomas to Bustle (Alyssa Lapid), Apr 27, 2026; designed with Jackson Wiederhoeft.",
+          "alt_urls": [],
+          "source_quote": "First, we have to talk about the dress. Who made it? That was a custom design between Jackson Wiederhoeft and me.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "shoes",
@@ -113,7 +127,8 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.nylon.com/fashion/euphoria-season-3-episode-3-fashion-recap",
-          "source_note": "Nylon (Kevin LeBlanc), Apr 27, 2026, wedding fashion recap."
+          "source_note": "Nylon (Kevin LeBlanc), Apr 27, 2026, wedding fashion recap.",
+          "source_quote": "The train, twisted skirt, Cartier jewelry, and platform Jimmy Choo heels all screamed “new money” while making Cassie’s dreams, at least on the surface, come true."
         }
       ],
       "instagram": "https://www.instagram.com/p/DXpoPYvDqrN/"
@@ -135,7 +150,8 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
-          "source_note": "Costume designer Natasha Newman-Thomas to Coveteur (Marie Lodi), May 12, 2026; secondhand, not a current-season piece."
+          "source_note": "Costume designer Natasha Newman-Thomas to Coveteur (Marie Lodi), May 12, 2026; secondhand, not a current-season piece.",
+          "source_quote": "Case in point: a pink Balenciaga dress Cassie (Sydney Sweeney) wears later in the season, which Newman-Thomas tracked down in two matching versions on the platform."
         }
       ]
     },
@@ -156,7 +172,8 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
-          "source_note": "Heidi Bivens to Interview Magazine, Jan 11, 2022 (spelled 'John Paul Gaultier' in the article); she says the whole look is thrifted."
+          "source_note": "Heidi Bivens to Interview Magazine, Jan 11, 2022 (spelled 'John Paul Gaultier' in the article); she says the whole look is thrifted.",
+          "source_quote": "She’s wearing a vintage thermal from a thrift store with a John Paul Gaultier vest over it, and the pants are vintage Roberto Cavalli."
         },
         {
           "category": "pants",
@@ -167,7 +184,8 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
-          "source_note": "Heidi Bivens to Interview Magazine, Jan 11, 2022: 'the pants are vintage Roberto Cavalli'"
+          "source_note": "Heidi Bivens to Interview Magazine, Jan 11, 2022: 'the pants are vintage Roberto Cavalli'",
+          "source_quote": "She’s wearing a vintage thermal from a thrift store with a John Paul Gaultier vest over it, and the pants are vintage Roberto Cavalli."
         }
       ]
     },
@@ -188,7 +206,8 @@
           "product_url": null,
           "status": "identified",
           "source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
-          "source_note": "Coveteur, May 12, 2026, on costume designer Natasha Newman-Thomas’s season 3 wardrobe."
+          "source_note": "Coveteur, May 12, 2026, on costume designer Natasha Newman-Thomas’s season 3 wardrobe.",
+          "source_quote": "But in the first episode, she wears a Saint MXXXXXX hoodie emblazoned with the words \"Angel of Death.\" Whether it's costume foreshadowing is, of course, speculation, but when Rue later brings Angel (Priscilla Delgado) to what appears to be a very sus rehab facility, it's hard not to wonder if this was a very grim Easter egg."
         }
       ]
     },
@@ -209,18 +228,23 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
-          "source_note": "Coveteur, May 12, 2026; color per Nylon, Apr 27, 2026."
+          "source_note": "Coveteur, May 12, 2026; color per Nylon, Apr 27, 2026.",
+          "source_quote": "\"She's becoming like a chameleon to fit into all these different scenarios.\" At the wedding, Rue arrives with Jules in a men's 1950s suit paired with a vintage shirt and her signature Converse."
         },
         {
           "category": "sneakers",
           "brand": "Converse",
-          "name": "Sneakers",
+          "name": "Signature Converse",
           "color": null,
           "price": null,
           "product_url": null,
           "status": "identified",
           "source": "https://coveteur.com/euphoria-season-3-wardrobe-easter-eggs",
-          "source_note": "Coveteur, May 12, 2026 ('her signature Converse'); also Nylon, Apr 27, 2026."
+          "source_note": "Coveteur, May 12, 2026 ('her signature Converse'); also Nylon, Apr 27, 2026.",
+          "alt_urls": [],
+          "source_quote": "At the wedding, Rue arrives with Jules in a men's 1950s suit paired with a vintage shirt and her signature Converse.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -235,14 +259,18 @@
         {
           "category": "swimwear",
           "brand": "437",
-          "name": "The Kenzie Top",
+          "name": "Tie-front bikini",
           "color": "Rose",
           "price": null,
-          "product_url": "https://shop437.com/products/the-kenzie-top-rose",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/sydney-sweeney-bikini-one-piece-swimsuits/amp",
-          "source_note": "The Zoe Report (Valerie Stepanova), Feb 9, 2022, identified the pastel pink tie-front top from the season 2, episode 3 poolside scene; Uproxx (Dane Rivera), Jan 24, 2022, also names the Kenzie Top by 437 for Cassie's pool scene in episode 3."
+          "source_note": "The Zoe Report (Valerie Stepanova), Feb 9, 2022, identified the pastel pink tie-front top from the season 2, episode 3 poolside scene; Uproxx (Dane Rivera), Jan 24, 2022, also names the Kenzie Top by 437 for Cassie's pool scene in episode 3.",
+          "candidate_url": "https://shop437.com/products/the-kenzie-top-rose",
+          "source_quote": "In a poolside scene from episode 3 of Euphoria Season 2, Sweeney wore a pastel pink, tie-front bikini from 437.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -263,18 +291,25 @@
           "product_url": null,
           "status": "custom",
           "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
-          "source_note": "The Hollywood Reporter (Fawnia Soo Hoo), Jul 30, 2022, with costume designer Heidi Bivens."
+          "source_note": "The Hollywood Reporter (Fawnia Soo Hoo), Jul 30, 2022, with costume designer Heidi Bivens.",
+          "original_publisher": "The Hollywood Reporter",
+          "source_quote": "While trying to impress her love interest, Cassie is confronted by her friends in the school bathroom who question her over-the-top Dolly Parton-inspired blue gingham and puff-sleeve wrap-top and matching floral, inverted-pleat minidress, which were designed in collaboration with and custom-built by L.A. designer Seth Pratt."
         },
         {
           "category": "skirt",
           "brand": null,
-          "name": "Matching floral inverted-pleat mini skirt",
+          "name": "Matching floral inverted-pleat minidress",
           "color": "Blue floral",
           "price": null,
           "product_url": null,
           "status": "custom",
           "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
-          "source_note": "The Hollywood Reporter, Jul 30, 2022, with Heidi Bivens."
+          "source_note": "The Hollywood Reporter, Jul 30, 2022, with Heidi Bivens.",
+          "original_publisher": "The Hollywood Reporter",
+          "alt_urls": [],
+          "source_quote": "While trying to impress her love interest, Cassie is confronted by her friends in the school bathroom who question her over-the-top Dolly Parton-inspired blue gingham and puff-sleeve wrap-top and matching floral, inverted-pleat minidress, which were designed in collaboration with and custom-built by …",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "top",
@@ -286,7 +321,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://graziamagazine.com/us/articles/cassies-obsessive-nature-takes-her-down-the-country-road-in-euphoria/",
-          "source_note": "Grazia USA (Hannah Militano), Jan 2022: the custom Seth Pratt look worn 'with For Love and Lemons Luella bustier peaking through' in the school bathroom scene."
+          "source_note": "Grazia USA (Hannah Militano), Jan 2022: the custom Seth Pratt look worn 'with For Love and Lemons Luella bustier peaking through' in the school bathroom scene.",
+          "source_quote": "The custom creation from designer Seth Pratt , was given an extra frilly element at the bust-line with For Love and Lemons Luella bustier peaking through."
         }
       ],
       "instagram": "https://www.instagram.com/p/CZKjsr4PuEZ/"
@@ -311,7 +347,8 @@
           ],
           "status": "identified",
           "source": "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-7-where-to-buy/",
-          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022: 'To her sister's big play Cassie wore a full outfit by Danielle Guizio', a baby blue and lime-trimmed knit scoop-neck top and matching mini skirt."
+          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022: 'To her sister's big play Cassie wore a full outfit by Danielle Guizio', a baby blue and lime-trimmed knit scoop-neck top and matching mini skirt.",
+          "source_quote": "To her sister’s big play Cassie wore a full outfit by Danielle Guizio. The baby blue and lime-trimmed fit features a knit scoop neck top with a matching plaited knit mini skirt, running in an extra small to large size run."
         },
         {
           "category": "skirt",
@@ -323,7 +360,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-7-where-to-buy/",
-          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022, episode 7 style watch; Uproxx's Feb 28, 2022 finale piece repeats the Knit Dual-Color top and skirt."
+          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022, episode 7 style watch; Uproxx's Feb 28, 2022 finale piece repeats the Knit Dual-Color top and skirt.",
+          "source_quote": "To her sister’s big play Cassie wore a full outfit by Danielle Guizio. The baby blue and lime-trimmed fit features a knit scoop neck top with a matching plaited knit mini skirt, running in an extra small to large size run. Pick up the Knit Dual-Color top and skirt at Guizio."
         },
         {
           "category": "bag",
@@ -335,7 +373,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.russh.com/euphoria-season-2-outfits/",
-          "source_note": "RUSSH (Jasmine Pirovic), Feb 15, 2022: in episode 7 'Cassie is wearing Nodaleto pumps and a Balenciaga Hourglass in XS.'"
+          "source_note": "RUSSH (Jasmine Pirovic), Feb 15, 2022: in episode 7 'Cassie is wearing Nodaleto pumps and a Balenciaga Hourglass in XS.'",
+          "source_quote": "Kat wears vintage Jean Paul Gaultier and a Telfar mini bag. Cassie is wearing Nodaleto pumps and a Balenciaga Hourglass in XS."
         }
       ]
     },
@@ -357,7 +396,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.complex.com/style/a/tracewilliamcowen/sydney-sweeney-syrn-lingerie-euphoria",
-          "source_note": "Complex (Trace William Cowen), Apr 13, 2026: Cassie 'is seen wearing the brand's Date Night Satin Corset' in the season 3 premiere; shade Bitter Sweet per Page Six Style, Apr 13, 2026. SYRN is Sweeney's own lingerie brand."
+          "source_note": "Complex (Trace William Cowen), Apr 13, 2026: Cassie 'is seen wearing the brand's Date Night Satin Corset' in the season 3 premiere; shade Bitter Sweet per Page Six Style, Apr 13, 2026. SYRN is Sweeney's own lingerie brand.",
+          "source_quote": "Sweeney, as Cassie, is seen wearing the brand’s Date Night Satin Corset, priced at $269 and available in multiple colors. Billed as “a playground for self-expression,” SYRN first turned heads with a stunt back in January in which Sweeney scaled the famed Hollywood Sign to adorn it with bras ."
         }
       ],
       "instagram": "https://www.instagram.com/p/DXFoW4MEvgJ/"
@@ -389,14 +429,17 @@
         {
           "category": "sunglasses",
           "brand": "Dior",
-          "name": "Butterfly sunglasses",
+          "name": "Vintage sunglasses",
           "color": null,
           "price": null,
           "product_url": null,
           "alt_urls": [],
           "status": "vintage",
           "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
-          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: 'vintage Dior sunglasses', listed as Dior Butterfly Sunglasses (linked to a vintage resale listing)."
+          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: 'vintage Dior sunglasses', listed as Dior Butterfly Sunglasses (linked to a vintage resale listing).",
+          "source_quote": "This time, it's a Frankie's Bikinis set, and vintage Dior sunglasses.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -418,7 +461,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hollywoodreporter.com/lifestyle/style/euphoria-costume-designer-talks-shows-street-style-1221315/",
-          "source_note": "The Hollywood Reporter (Bronwyn Cosgrave), June 27, 2019: the 'oversize burgundy Hanes hoodie' Rue wears for the first half of the series; costume designer Heidi Bivens calls it her 'hero piece'."
+          "source_note": "The Hollywood Reporter (Bronwyn Cosgrave), June 27, 2019: the 'oversize burgundy Hanes hoodie' Rue wears for the first half of the series; costume designer Heidi Bivens calls it her 'hero piece'.",
+          "source_quote": "Of the oversize burgundy Hanes hoodie into which Rue retreats for the first half of the series, notably during a Narcotics Anonymous meeting, Bivens admits: “It’s her ‘hero piece.’ It’s like her baby blanket – a safety net.”"
         },
         {
           "category": "sneakers",
@@ -432,7 +476,8 @@
           ],
           "status": "identified",
           "source": "https://www.hollywoodreporter.com/lifestyle/style/euphoria-costume-designer-talks-shows-street-style-1221315/",
-          "source_note": "The Hollywood Reporter (Bronwyn Cosgrave), June 27, 2019, feature with costume designer Heidi Bivens: Rue's 'well-worn Converse Chuck Taylor All Star black high tops'."
+          "source_note": "The Hollywood Reporter (Bronwyn Cosgrave), June 27, 2019, feature with costume designer Heidi Bivens: Rue's 'well-worn Converse Chuck Taylor All Star black high tops'.",
+          "source_quote": "So out went any whiff of Law Roach (her longtime fashion stylist) and on went baggy shorts, anonymous denim and well-worn Converse Chuck Taylor All Star black high tops."
         }
       ]
     },
@@ -447,14 +492,18 @@
         {
           "category": "jacket",
           "brand": "Peels",
-          "name": "Z Jacket",
+          "name": "Z Jacket with custom embroidery",
           "color": "Navy",
           "price": null,
           "product_url": "https://peels.nyc/products/z-jacket",
           "alt_urls": [],
           "status": "identified",
           "source": "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-7-where-to-buy/",
-          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022: 'Peels NYC Z Jacket With Custom Embroidery' from the label's Fall-Winter 2021 season, linked to Peels. NYLON (India Roby), Feb 22, 2022, gives the navy color in the bathroom scene; RUSSH also names a Peels jacket for the play episode. NYLON's episode 2 recap (Jan 18, 2022) links the same Z Jacket for an earlier look."
+          "source_note": "Uproxx (Dane Rivera), Feb 23, 2022: 'Peels NYC Z Jacket With Custom Embroidery' from the label's Fall-Winter 2021 season, linked to Peels. NYLON (India Roby), Feb 22, 2022, gives the navy color in the bathroom scene; RUSSH also names a Peels jacket for the play episode. NYLON's episode 2 recap (Jan 18, 2022) links the same Z Jacket for an earlier look.",
+          "source_where": "heading",
+          "source_quote": "Rue — Peels NYC Z Jacket With Custom Embroidery … Rue is almost always wearing some hard-to-find vintage piece, so we were surprised to see her wearing this custom embroidery jacket from Peels NYC from the label’s Fall-Winter 2021 season.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -468,15 +517,19 @@
       "items": [
         {
           "category": "jacket",
-          "brand": "Saint Michael x Shermer Academy",
-          "name": "Safari Jacket",
-          "color": "Multi",
+          "brand": "Saint Michael",
+          "name": "Jacket",
+          "color": "Multicolor",
           "price": null,
-          "product_url": "https://feature.com/products/saint-michael-x-shermer-academy-safari-jacket-multi-saint-michael",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
-          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: Rue's 'multicoloured jacket by Saint Michael' on the drug-mule mission that opens episode 1, linked as the Saint Michael x Shermer Academy Safari Jacket. Vanity Teen (May 29, 2026) also places a multicolored Saint Michael safari jacket in the opening scene."
+          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: Rue's 'multicoloured jacket by Saint Michael' on the drug-mule mission that opens episode 1, linked as the Saint Michael x Shermer Academy Safari Jacket. Vanity Teen (May 29, 2026) also places a multicolored Saint Michael safari jacket in the opening scene.",
+          "candidate_url": "https://feature.com/products/saint-michael-x-shermer-academy-safari-jacket-multi-saint-michael",
+          "source_quote": "When we get re-acquainted with her on a drug mule mission in outback Mexico, she's wearing this multicoloured jacket by Saint Michael.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ],
       "instagram": "https://www.instagram.com/p/DW_uFWAj9Rr/"

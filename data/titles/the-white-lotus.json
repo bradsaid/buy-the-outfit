@@ -20,14 +20,18 @@
         {
           "category": "swimwear",
           "brand": "Frankies Bikinis",
-          "name": "Cash Terry One-Piece Swimsuit (floral print with cut-out)",
+          "name": "Floral bathing suit with cutout",
           "color": "Tropical floral (Summer Melon)",
           "price": null,
-          "product_url": "https://frankiesbikinis.com/products/cash-terry-one-piece-swimsuit-summer-melon",
+          "product_url": null,
           "status": "confirmed",
           "source": "https://www.glossy.co/fashion/the-white-lotus-costume-designer-alex-bovaird-on-gen-z-style-vintage-and-traffic-jackets-being-cool/",
           "source_note": "Costume designer Alex Bovaird to Glossy (Sara Spruch-Feiner), Aug 15, 2021: the floral cut-out suit is 'from Frankie's Bikinis'; style name from The Zoe Report, Feb 9, 2022.",
-          "product_url_from": "source article"
+          "candidate_url": "https://frankiesbikinis.com/products/cash-terry-one-piece-swimsuit-summer-melon",
+          "alt_urls": [],
+          "source_quote": "I saw a lot of chatter online about Olivia's floral bathing suit with the cutout and whether it was from Shein, where did you find that? “ Although I do love Shein for fast fashion, that is the original — it’s from Frankie’s Bikinis .",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -48,7 +52,8 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.glossy.co/fashion/the-white-lotus-costume-designer-alex-bovaird-on-gen-z-style-vintage-and-traffic-jackets-being-cool/",
-          "source_note": "Alex Bovaird to Glossy, Aug 15, 2021: 'She's like all thrift store, but then she has her Givenchy slides'"
+          "source_note": "Alex Bovaird to Glossy, Aug 15, 2021: 'She's like all thrift store, but then she has her Givenchy slides'",
+          "source_quote": "She also has Givenchy slides."
         }
       ]
     },
@@ -69,7 +74,9 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://uk.news.yahoo.com/costume-designers-detail-sydney-sweeney-183000391.html",
-          "source_note": "The Hollywood Reporter (Fawnia Soo Hoo), Jul 30, 2022, with costume designer Alex Bovaird."
+          "source_note": "The Hollywood Reporter (Fawnia Soo Hoo), Jul 30, 2022, with costume designer Alex Bovaird.",
+          "original_publisher": "The Hollywood Reporter",
+          "source_quote": "In \"mean girl\" mode, while emotionally terrorizing millennial writer Rachel (Alexandra Daddario), Olivia wears a high school uniform-referential vintage swim ensemble: a striped tank and skater-skirt set."
         }
       ]
     }

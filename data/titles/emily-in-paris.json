@@ -27,7 +27,8 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.papermag.com/patricia-field-emily-in-paris-costumes",
-          "source_note": "Patricia Field to Paper (Aaron Royce), Oct 2, 2020: an oversized Dope Tavio patchwork dress from her ARTFashion Gallery boutique that she had 'cut down to fit her.'"
+          "source_note": "Patricia Field to Paper (Aaron Royce), Oct 2, 2020: an oversized Dope Tavio patchwork dress from her ARTFashion Gallery boutique that she had 'cut down to fit her.'",
+          "source_quote": "As a costume pro, Field wasn't deterred by using pieces that needed adjustments — like an oversized Dope Tavio patchwork dress worn by the petite Collins."
         },
         {
           "category": "jacket",
@@ -38,7 +39,8 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.papermag.com/patricia-field-emily-in-paris-costumes",
-          "source_note": "Paper, Oct 2, 2020: Field paired the belted patchwork dress with a Chanel jacket."
+          "source_note": "Paper, Oct 2, 2020: Field paired the belted patchwork dress with a Chanel jacket.",
+          "source_quote": "It picked up the white in the patchwork dress,\" Field says of the piece from her ARTFashion Gallery boutique , which she also belted and paired with a Chanel jacket."
         },
         {
           "category": "boots",
@@ -49,7 +51,8 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.papermag.com/patricia-field-emily-in-paris-costumes",
-          "source_note": "Patricia Field to Paper, Oct 2, 2020: 'I teamed it up with a Vivienne Westwood white boot that has big, deep scallop finishes.'"
+          "source_note": "Patricia Field to Paper, Oct 2, 2020: 'I teamed it up with a Vivienne Westwood white boot that has big, deep scallop finishes.'",
+          "source_quote": "And I teamed it up with a Vivienne Westwood white boot that has big, deep scallop finishes."
         }
       ]
     },
@@ -70,7 +73,8 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.papermag.com/patricia-field-emily-in-paris-costumes",
-          "source_note": "Patricia Field to Paper, Oct 2, 2020: 'I used a beautiful black tulle dress by Christian Siriano.'"
+          "source_note": "Patricia Field to Paper, Oct 2, 2020: 'I used a beautiful black tulle dress by Christian Siriano.'",
+          "source_quote": "You look at her, you go, 'Audrey Hepburn.' And so, I used a beautiful black tulle dress by Christian Siriano .\""
         }
       ]
     },
@@ -91,7 +95,9 @@
           "product_url": null,
           "status": "identified",
           "source": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html",
-          "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'Emily's bright pink Kenzo coat was the centerpiece of several season 1 outfits.'"
+          "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'Emily's bright pink Kenzo coat was the centerpiece of several season 1 outfits.'",
+          "original_publisher": "People",
+          "source_quote": "Emily's bright pink Kenzo coat was the centerpiece of several season 1 outfits, from dressed-up work looks to errand-running weekend ensembles."
         }
       ]
     },
@@ -112,7 +118,9 @@
           "product_url": null,
           "status": "identified",
           "source": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html",
-          "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'a pink-and-yellow floral-printed puffer coat and matching skirt from Off-White.'"
+          "source_note": "PEOPLE (Kara Nesvig), syndicated on Yahoo News Canada, Dec 20, 2022: 'a pink-and-yellow floral-printed puffer coat and matching skirt from Off-White.'",
+          "original_publisher": "People",
+          "source_quote": "Emily celebrated designer Pierre Cadeau's Fashion Week show in a pink-and-yellow floral-printed puffer coat and matching skirt from Off-White, which she wore with — you guessed it! — a matching pink beret."
         }
       ]
     },
@@ -133,7 +141,9 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://ca.news.yahoo.com/emily-paris-outfits-lily-collins-181330305.html",
-          "source_note": "PEOPLE, Dec 20, 2022: 'a crimson red tulle gown from Giambattista Valli's H&M collaboration.' The collaboration was a limited 2019 release, so it is no longer sold new."
+          "source_note": "PEOPLE, Dec 20, 2022: 'a crimson red tulle gown from Giambattista Valli's H&M collaboration.' The collaboration was a limited 2019 release, so it is no longer sold new.",
+          "original_publisher": "People",
+          "source_quote": "Emily donned a crimson red tulle gown from Giambattista Valli's H&M collaboration to watch a runway show alongside Madeline."
         }
       ]
     },
@@ -148,13 +158,17 @@
         {
           "category": "coat",
           "brand": null,
-          "name": "Feathered coat",
+          "name": "Feathered frock",
           "color": "Pink and red",
           "price": null,
           "product_url": null,
           "status": "custom",
           "source": "https://www.today.com/popculture/tv/emily-in-paris-fashion-outfits-rcna61606",
-          "source_note": "Marylin Fitoussi to TODAY (Chrissy Callahan), Dec 21, 2022: she couldn't find a suitable piece, so she designed it and had it dyed pink and red to match Emily's dress. 'I wanted her to fall like a bird of paradise.'"
+          "source_note": "Marylin Fitoussi to TODAY (Chrissy Callahan), Dec 21, 2022: she couldn't find a suitable piece, so she designed it and had it dyed pink and red to match Emily's dress. 'I wanted her to fall like a bird of paradise.'",
+          "alt_urls": [],
+          "source_quote": "She had the feathered frock dyed the same colors as the dress Emily was wearing underneath — pink and red.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -175,7 +189,9 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html",
-          "source_note": "Yahoo Entertainment (Philiana Ng), Sept 12, 2024, via AOL, in an interview with Marylin Fitoussi; the brand is named in the writer's text: 'Collins's striped Nina Ricci jumpsuit.'"
+          "source_note": "Yahoo Entertainment (Philiana Ng), Sept 12, 2024, via AOL, in an interview with Marylin Fitoussi; the brand is named in the writer's text: 'Collins's striped Nina Ricci jumpsuit.'",
+          "source_quote": "Collins's striped Nina Ricci jumpsuit has echoes of the floor-length white gown in My Fair Lady, and her look is capped off by a dramatic train, '50s-inspired curls, a dark lip, lace eye mask and matching wide-brimmed hat.",
+          "original_publisher": "Yahoo Entertainment"
         }
       ]
     },
@@ -196,7 +212,9 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html",
-          "source_note": "Yahoo Entertainment, Sept 12, 2024: 'a multicolored polka-dot Vivienne Westwood dress and petticoat'; Fitoussi discusses the look's Lollobrigida/Loren inspiration."
+          "source_note": "Yahoo Entertainment, Sept 12, 2024: 'a multicolored polka-dot Vivienne Westwood dress and petticoat'; Fitoussi discusses the look's Lollobrigida/Loren inspiration.",
+          "source_quote": "In one of Emily and Marcello's early outings on his scooter, she wears a multicolored polka-dot Vivienne Westwood dress and petticoat.",
+          "original_publisher": "Yahoo Entertainment"
         }
       ]
     },
@@ -217,7 +235,11 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.refinery29.com/en-us/emily-in-paris-fashion-season-4",
-          "source_note": "Refinery29, season 4: 'Her red Peter and James Atelier butterfly backpack makes a symbolic statement behind her' on Marcello's scooter in Rome. Yahoo Entertainment (Sept 12, 2024) says it was 'custom-made by a German designer for the show'."
+          "source_note": "Refinery29, season 4: 'Her red Peter and James Atelier butterfly backpack makes a symbolic statement behind her' on Marcello's scooter in Rome. Yahoo Entertainment (Sept 12, 2024) says it was 'custom-made by a German designer for the show'.",
+          "alt_urls": [],
+          "source_quote": "Her red Peter and James Atelier butterfly backpack makes a symbolic statement behind her.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -238,7 +260,8 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.bustle.com/style/emily-in-paris-season-4-costume-designer-marylin-fitoussi-interview",
-          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Aug 15, 2024: 'She wears a beautiful Balmain outfit in a black pattern with big flowers.'"
+          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Aug 15, 2024: 'She wears a beautiful Balmain outfit in a black pattern with big flowers.'",
+          "source_quote": "She wears a beautiful Balmain outfit in a black pattern with big flowers."
         }
       ]
     },
@@ -260,7 +283,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
           "source_note": "W Magazine (Carolyn Twersky Winkler), Oct 23, 2025, updated Dec 19, 2025: 'a green-and-white striped Sebline blazer and shirt.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "The social media star takes a selfie in a green-and-white striped Sebline blazer and shirt, which she pairs with Claudie Pierlot green-and-white printed shorts, a green Francesca Bellavita bucket bag, a Call It By Your Name bandana tote, and white Maison Margiela x Gentle Monster sunglasses."
         },
         {
           "category": "shorts",
@@ -272,7 +296,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
           "source_note": "W Magazine, Dec 2025: 'Claudie Pierlot green-and-white printed shorts.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "The social media star takes a selfie in a green-and-white striped Sebline blazer and shirt, which she pairs with Claudie Pierlot green-and-white printed shorts, a green Francesca Bellavita bucket bag, a Call It By Your Name bandana tote, and white Maison Margiela x Gentle Monster sunglasses."
         }
       ]
     },
@@ -294,7 +319,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
           "source_note": "W Magazine, Dec 2025: 'a floral off-the-shoulder number from Bernadette.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "Sylvie and Emily once again push the boundaries of office attire in a red, one-shoulder dress and a floral off-the-shoulder number from Bernadette, respectively."
         }
       ]
     },
@@ -315,7 +341,8 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: the 'brown-and-white print Diane von Furstenberg jumpsuit' at the end of Episode 2. Fitoussi: 'We love Diane.'"
+          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: the 'brown-and-white print Diane von Furstenberg jumpsuit' at the end of Episode 2. Fitoussi: 'We love Diane.'",
+          "source_quote": "One look that hinged on the new do was the brown-and-white print Diane von Furstenberg jumpsuit that Emily wears at the end of episode 2."
         }
       ]
     },
@@ -336,7 +363,8 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'a Dolce & Gabbana set.' Netflix Tudum (Apr 2026) describes the same red-rose print shirt and shorts at the Fendi pitch, without naming the brand."
+          "source_note": "W Magazine, Dec 2025: 'a Dolce & Gabbana set.' Netflix Tudum (Apr 2026) describes the same red-rose print shirt and shorts at the Fendi pitch, without naming the brand.",
+          "source_quote": "Episode three kicks off with another pitch meeting, which Emily attends in printed Dolce & Gabbana shorts and bustier top, worn with a Marc by Marc Jacobs red-orange blazer, Dolce & Gabbana polka dot platform heels, and Aurelie Bidermann hoops."
         },
         {
           "category": "shorts",
@@ -347,18 +375,23 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025 (same set)."
+          "source_note": "W Magazine, Dec 2025 (same set).",
+          "source_quote": "Episode three kicks off with another pitch meeting, which Emily attends in printed Dolce & Gabbana shorts and bustier top, worn with a Marc by Marc Jacobs red-orange blazer, Dolce & Gabbana polka dot platform heels, and Aurelie Bidermann hoops."
         },
         {
           "category": "bag",
           "brand": "Fendi",
-          "name": "Baguette-style bag made for the show",
+          "name": "Baguette (a replica made for the show)",
           "color": "Brown",
           "price": null,
           "product_url": null,
           "status": "custom",
           "source": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag",
-          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025: she declined to make a fake ('It's piracy'), so the team asked Fendi to create the replica Baguette themselves, and the label agreed."
+          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025: she declined to make a fake ('It's piracy'), so the team asked Fendi to create the replica Baguette themselves, and the label agreed.",
+          "alt_urls": [],
+          "source_quote": "To show that her love for the Italian institution runs deep, Emily takes her beloved Fendi Baguette , an heirloom she inherited from her grandma, to a meeting with the brand. … When creator Darren Star asked costume designer Marylin Fitoussi to design the fake Baguette, she initially declined the request.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -380,7 +413,8 @@
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
           "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "However, one look that Collins insisted on pairing with heels was the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3."
         },
         {
           "category": "dress",
@@ -392,7 +426,8 @@
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
           "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "However, one look that Collins insisted on pairing with heels was the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3."
         },
         {
           "category": "shoes",
@@ -403,7 +438,8 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum, Apr 16, 2026: 'Collins opted for Aquazzura heels' for this look."
+          "source_note": "Netflix Tudum, Apr 16, 2026: 'Collins opted for Aquazzura heels' for this look.",
+          "source_quote": "Though flat shoes were offered, Collins opted for Aquazzura heels."
         }
       ]
     },
@@ -425,7 +461,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
           "source_note": "W Magazine, Dec 2025: 'Emily wears an Antonio Marras dress, Fendi belt, and Malone Souliers raffia heels.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "Emily wears an Antonio Marras dress, Fendi belt, and Malone Souliers raffia heels to her big event in Solitano."
         }
       ]
     },
@@ -446,7 +483,8 @@
           "product_url": "https://katebarton.com/products/goldfish-accessory-bag",
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: worn with a floral Gucci blazer and pants and a Ganni shirt; '...and Kate Barton goldfish bag.'"
+          "source_note": "W Magazine, Dec 2025: worn with a floral Gucci blazer and pants and a Ganni shirt; '...and Kate Barton goldfish bag.'",
+          "source_quote": "The marketing star heads to her first day back at the Paris office in a floral Gucci blazer and just-as-loud pants, collared Ganni shirt, striped wedges, Pierre Hardy raffia bag, and Kate Barton goldfish bag."
         }
       ]
     },
@@ -467,7 +505,8 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://www.thedailybeast.com/emily-in-paris-costume-designer-on-the-shows-iconic-looks",
-          "source_note": "Marylin Fitoussi to The Daily Beast (Marie M. Lodi), Dec 23, 2025: 'A beautiful John Galliano for Dior suit and pencil skirt from 1997.' Also confirmed to Bustle (Dec 18, 2025); episode placement from W Magazine."
+          "source_note": "Marylin Fitoussi to The Daily Beast (Marie M. Lodi), Dec 23, 2025: 'A beautiful John Galliano for Dior suit and pencil skirt from 1997.' Also confirmed to Bustle (Dec 18, 2025); episode placement from W Magazine.",
+          "source_quote": "“A beautiful John Galliano for Dior suit and pencil skirt from 1997,” says Fitoussi."
         }
       ]
     },
@@ -489,7 +528,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
           "source_note": "W Magazine, Dec 2025: 'Emily looks especially chic in a Markgong set with a silver clutch.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "Emily looks especially chic in a Markgong set with a silver clutch."
         }
       ]
     },
@@ -504,13 +544,17 @@
         {
           "category": "set",
           "brand": "Stine Goya",
-          "name": "Polka-dot set in a custom XXL print",
+          "name": "Custom XXL polka-dot print",
           "color": "Black and white polka dot",
           "price": null,
           "product_url": null,
           "status": "custom",
           "source": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag",
-          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025, on Stine Goya: 'she did this XXL polka dot print custom-made for Lily.' W Magazine (Dec 2025) places 'a polka dot set from Stine Goya' on the Venice boat trip."
+          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025, on Stine Goya: 'she did this XXL polka dot print custom-made for Lily.' W Magazine (Dec 2025) places 'a polka dot set from Stine Goya' on the Venice boat trip.",
+          "alt_urls": [],
+          "source_quote": "I called Stine Goya, who was unexpected because she’s not an Italian brand, but I also like to put a spotlight on Danish and Swedish designers. … So she did this XXL polka dot print custom-made for Lily, because I wanted to keep it romantic with the shape, but very powerful, and having a different scale of polka dots.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -525,13 +569,18 @@
         {
           "category": "top",
           "brand": "Marine Serre",
-          "name": "Sheer patterned long-sleeve top, Fall/Winter 2024",
+          "name": "Sheer long-sleeved top, Fall/Winter 2024",
           "color": "Red",
           "price": null,
           "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
-          "source_note": "Us Weekly (Samantha Benitz) via Yahoo, Dec 29, 2025, after Collins posted the look on Instagram calling it 'one of my favorite looks'; W Magazine (Dec 2025) also names Marine Serre."
+          "source_note": "Us Weekly (Samantha Benitz) via Yahoo, Dec 29, 2025, after Collins posted the look on Instagram calling it 'one of my favorite looks'; W Magazine (Dec 2025) also names Marine Serre.",
+          "original_publisher": "Us Weekly",
+          "alt_urls": [],
+          "source_quote": "Collins, 36, showcased her ensemble that was nothing short of a Parisian daydream, rocking a red sheer long-sleeved top with an intricate pattern and skirt with a striking bubble hem silhouette from Marine Serre's Fall/Winter 2024 collection.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "shoes",
@@ -542,7 +591,9 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
-          "source_note": "Us Weekly via Yahoo, Dec 29, 2025: 'Glass' Paul Andrew pumps in 'tomato spazzolato' with a plexiglass heel. Paul Andrew's own Instagram reel (DSkWgvFDX9W) says Lily Collins wears the Glass pump in tomato spazzolato in season 5."
+          "source_note": "Us Weekly via Yahoo, Dec 29, 2025: 'Glass' Paul Andrew pumps in 'tomato spazzolato' with a plexiglass heel. Paul Andrew's own Instagram reel (DSkWgvFDX9W) says Lily Collins wears the Glass pump in tomato spazzolato in season 5.",
+          "original_publisher": "Us Weekly",
+          "source_quote": "The look was paired with matching mesh flock tights and pointed toe \"Glass\" Paul Andrew pumps in \"tomato spazzolato,\" which came equipped with a sculptural translucent plexiglass heel that is nearly four inches tall, inspired by East London-based glass blower Jochen Holz ."
         },
         {
           "category": "bag",
@@ -553,7 +604,9 @@
           "product_url": "https://mesh--mesh.com/products/alhambra-bag-in-ruby",
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
-          "source_note": "Us Weekly (Samantha Benitz) via Yahoo, Dec 29, 2025: Collins 'carried the 3D-printed Alhambra bag courtesy of Egyptian brand MESH–MESH, which retails for $746.'"
+          "source_note": "Us Weekly (Samantha Benitz) via Yahoo, Dec 29, 2025: Collins 'carried the 3D-printed Alhambra bag courtesy of Egyptian brand MESH–MESH, which retails for $746.'",
+          "original_publisher": "Us Weekly",
+          "source_quote": "To complete her iconic ensemble , Collins carried the 3D-printed Alhambra bag courtesy of Egyptian brand MESH–MESH, which retails for $746."
         }
       ],
       "instagram": "https://www.instagram.com/p/DSkWgvFDX9W/"
@@ -576,7 +629,8 @@
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
           "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the Mary Katrantzou floral dress on the Venetian gondola.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "One of Fitoussi’s favorite outfits that captures Emily’s fairytale: the Mary Katrantzou floral dress on the Venetian gondola where Nico (Paul Forman) proposes to Mindy (Ashley Park)."
         }
       ]
     },
@@ -598,7 +652,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
           "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "Emily and Marcello match in suits, though the former clearly wins the tailoring battle thanks to her Barbara Bui resort 2019 design and Vivienne Westwood bag."
         },
         {
           "category": "bag",
@@ -610,7 +665,8 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
           "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.'",
-          "alt_urls": []
+          "alt_urls": [],
+          "source_quote": "She’s also rocking a Fendi resort 2014 coat, Andrew Gn resort 2014 blouse, and embellished L’alingi bag."
         }
       ]
     },
@@ -631,7 +687,8 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag",
-          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025: 'It was just a simple orange hoodie from Not From Paris Madame.'"
+          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025: 'It was just a simple orange hoodie from Not From Paris Madame.'",
+          "source_quote": "It was just a simple orange hoodie from Not From Paris Madame."
         }
       ]
     },
@@ -669,7 +726,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
-          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022: 'a Marie Katrantzou dress' in the episode 4 look; Bustle (Dec 2021) also names a Mary Katrantzou dress with the Vassilis Zoulias jacket."
+          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022: 'a Marie Katrantzou dress' in the episode 4 look; Bustle (Dec 2021) also names a Mary Katrantzou dress with the Vassilis Zoulias jacket.",
+          "source_quote": "Emily’s Dress and Cape Outfit (S2 E4): Throughout Episode 4 (which includes a day at the office focused on the possibility of Savoir marketing leeks), Emily wears a detailed outfit full of patterns and color — a Marie Katrantzou dress, Vassilis Zoulias cape , brown Scorpios boots and a checkered hat from Shein with a vintage brooch."
         },
         {
           "category": "boots",
@@ -681,7 +739,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/emily-in-paris-outfits-season-2",
-          "source_note": "Bustle (Avery Matera), Dec 23, 2021: 'knee-high boots from Maison Skorpios' with the Mary Katrantzou dress and Vassilis Zoulias jacket; Variety (Feb 2022) calls them 'brown Scorpios boots'."
+          "source_note": "Bustle (Avery Matera), Dec 23, 2021: 'knee-high boots from Maison Skorpios' with the Mary Katrantzou dress and Vassilis Zoulias jacket; Variety (Feb 2022) calls them 'brown Scorpios boots'.",
+          "source_quote": "Emily piled on the patterns in a Mary Katrantzou dress, Vassilis Zoulias jacket, and knee-high boots from Maison Skorpios."
         },
         {
           "category": "hat",
@@ -693,7 +752,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
-          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022: 'a checkered hat from Shein', linked in the text to Shein's Two-Tone Plaid Pattern Bucket Hat."
+          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022: 'a checkered hat from Shein', linked in the text to Shein's Two-Tone Plaid Pattern Bucket Hat.",
+          "source_quote": "Emily’s Dress and Cape Outfit (S2 E4): Throughout Episode 4 (which includes a day at the office focused on the possibility of Savoir marketing leeks), Emily wears a detailed outfit full of patterns and color — a Marie Katrantzou dress, Vassilis Zoulias cape , brown Scorpios boots and a checkered hat from Shein with a vintage brooch."
         }
       ]
     },
@@ -715,7 +775,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/emily-in-paris-season-3-outfits",
-          "source_note": "Bustle (Dominique Norman), Dec 22, 2022: 'Even when going for a morning jog, Emily wears designer labels. This jacket ... comes courtesy of Italian brand Le Double J', linked in the text to La DoubleJ's Anorak Jacket in Black Cherries."
+          "source_note": "Bustle (Dominique Norman), Dec 22, 2022: 'Even when going for a morning jog, Emily wears designer labels. This jacket ... comes courtesy of Italian brand Le Double J', linked in the text to La DoubleJ's Anorak Jacket in Black Cherries.",
+          "source_quote": "This jacket, which retails for $990 , comes courtesy of Italian brand Le Double J."
         }
       ]
     },
@@ -737,7 +798,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.jckonline.com/editorial-article/parisian-jewelers-netflix-emily/",
-          "source_note": "JCK (Karen Dybis), Dec 21, 2022, on season 3: 'Emily Cooper will wear the Lucky Move PM necklace and the Glam'Azone double pavé ring', with the pink gold necklace linked in the text."
+          "source_note": "JCK (Karen Dybis), Dec 21, 2022, on season 3: 'Emily Cooper will wear the Lucky Move PM necklace and the Glam'Azone double pavé ring', with the pink gold necklace linked in the text.",
+          "source_quote": "Messika’s new Lucky Move PM necklace seeks to “reinvent the diamond jewelry talisman,” the brand says ($3,400)."
         }
       ]
     },
@@ -759,7 +821,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.jckonline.com/editorial-article/parisian-jewelers-netflix-emily/",
-          "source_note": "JCK (Karen Dybis), Dec 21, 2022, on season 3: Emily wears 'the Glam'Azone double pavé ring', linked in the text to the white gold version."
+          "source_note": "JCK (Karen Dybis), Dec 21, 2022, on season 3: Emily wears 'the Glam'Azone double pavé ring', linked in the text to the white gold version.",
+          "source_quote": "Messika’s Glam’Azone double pavé ring features white gold and pavé diamonds along with a center oval diamond ($7,880)."
         }
       ]
     },
@@ -797,7 +860,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'The all-yellow Emily ... tops a sheer Marlene Birger ruffled blouse and Isabel Marant corduroy miniskirt with a yellow wax jacket from Possery.'"
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'The all-yellow Emily ... tops a sheer Marlene Birger ruffled blouse and Isabel Marant corduroy miniskirt with a yellow wax jacket from Possery.'",
+          "source_quote": "The all-yellow Emily, meanwhile, tops a sheer Marlene Birger ruffled blouse and Isabel Marant corduroy miniskirt with a yellow wax jacket from Possery."
         },
         {
           "category": "skirt",
@@ -809,7 +873,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'Isabel Marant corduroy miniskirt' in the all-yellow look."
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'Isabel Marant corduroy miniskirt' in the all-yellow look.",
+          "source_quote": "The all-yellow Emily, meanwhile, tops a sheer Marlene Birger ruffled blouse and Isabel Marant corduroy miniskirt with a yellow wax jacket from Possery."
         },
         {
           "category": "bag",
@@ -821,7 +886,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'a quirky Silvia Tcherassi fringed bag'."
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'a quirky Silvia Tcherassi fringed bag'.",
+          "source_quote": "She then finishes off the look with a quirky Silvia Tcherassi fringed bag, yellow checkered Marni socks, platform Sergio Rossi heels, and a Lelet NY pony cuff in her hair."
         },
         {
           "category": "other",
@@ -833,7 +899,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'yellow checkered Marni socks'."
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'yellow checkered Marni socks'.",
+          "source_quote": "She then finishes off the look with a quirky Silvia Tcherassi fringed bag, yellow checkered Marni socks, platform Sergio Rossi heels, and a Lelet NY pony cuff in her hair."
         },
         {
           "category": "shoes",
@@ -845,7 +912,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'platform Sergio Rossi heels'."
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'platform Sergio Rossi heels'.",
+          "source_quote": "She then finishes off the look with a quirky Silvia Tcherassi fringed bag, yellow checkered Marni socks, platform Sergio Rossi heels, and a Lelet NY pony cuff in her hair."
         },
         {
           "category": "other",
@@ -857,7 +925,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'a Lelet NY pony cuff in her hair'."
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'a Lelet NY pony cuff in her hair'.",
+          "source_quote": "She then finishes off the look with a quirky Silvia Tcherassi fringed bag, yellow checkered Marni socks, platform Sergio Rossi heels, and a Lelet NY pony cuff in her hair."
         }
       ]
     },
@@ -895,7 +964,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'Emily wears a Miu Miu red leather jacket, floral black and white tie, checked shirt from Ralph Lauren spring 2014, and a fur-lined shoulder bag from Ozias.'"
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'Emily wears a Miu Miu red leather jacket, floral black and white tie, checked shirt from Ralph Lauren spring 2014, and a fur-lined shoulder bag from Ozias.'",
+          "source_quote": "Emily wears a Miu Miu red leather jacket, floral black and white tie, checked shirt from Ralph Lauren spring 2014, and a fur-lined shoulder bag from Ozias."
         },
         {
           "category": "shirt",
@@ -907,7 +977,8 @@
           "alt_urls": [],
           "status": "vintage",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'checked shirt from Ralph Lauren spring 2014'."
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024: 'checked shirt from Ralph Lauren spring 2014'.",
+          "source_quote": "Emily wears a Miu Miu red leather jacket, floral black and white tie, checked shirt from Ralph Lauren spring 2014, and a fur-lined shoulder bag from Ozias."
         }
       ]
     },
@@ -918,22 +989,7 @@
       "episode": null,
       "episode_title": null,
       "scene": "With a navy-and-white striped top, hair pulled back",
-      "items": [
-        {
-          "category": "earrings",
-          "brand": "Ottoman Hands",
-          "name": "Aristea Pearl and Gold Bead Hoop Earrings",
-          "color": "Gold",
-          "price": null,
-          "product_url": null,
-          "alt_urls": [],
-          "status": "confirmed",
-          "source": "https://www.ottomanhands.com/products/aristea-earrings",
-          "source_note": "Ottoman Hands' own product page: 'As worn by Lily Collins on Netflix's Emily in Paris.' HELLO! (Dulcie Troup, Jan 2023, written in partnership with an advertiser) lists them 'AS WORN BY EMILY' with a still of the scene.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human"
-        }
-      ]
+      "items": []
     },
     {
       "celeb": "lily-collins",
@@ -955,7 +1011,8 @@
           "source": "https://www.hellomagazine.com/fashion/20230127162882/ottoman-hands-seen-emily-in-paris/",
           "source_note": "HELLO! (Dulcie Troup), Jan 27, 2023, written in partnership with an advertiser: 'AS WORN BY EMILY: Jale Antique Gold Hoop Earrings', with a still of the scene. Ottoman Hands lists them in its 'Emily in Paris Jewellery' collection with a photo of Collins wearing them.",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "source_quote": "AS WORN BY EMILY: Jale Antique Gold Hoop Earrings, £32 / $33, Ottoman Hands"
         }
       ]
     },
@@ -966,22 +1023,7 @@
       "episode": null,
       "episode_title": null,
       "scene": "In a green blazer over a pink collar, raising a glass at a table",
-      "items": [
-        {
-          "category": "earrings",
-          "brand": "Ottoman Hands",
-          "name": "Tesoro Chain Drop Earrings",
-          "color": "Gold",
-          "price": null,
-          "product_url": null,
-          "alt_urls": [],
-          "status": "confirmed",
-          "source": "https://www.hellomagazine.com/fashion/20230127162882/ottoman-hands-seen-emily-in-paris/",
-          "source_note": "HELLO! (Dulcie Troup), Jan 27, 2023, written in partnership with an advertiser: 'AS WORN BY EMILY: Tesoro Hand-Hammered Earrings', with a still of the scene. Ottoman Hands lists them in its 'Emily in Paris Jewellery' collection with a photo of Collins wearing them.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human"
-        }
-      ]
+      "items": []
     }
   ]
 }

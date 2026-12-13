@@ -18,7 +18,9 @@
           "alt_urls": [],
           "status": "custom",
           "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/florence-pugh-shimmers-head-toe-222242567.html",
-          "source_note": "Footwear News (via Yahoo), identified as custom Valentino, Nov 2026"
+          "source_note": "Footwear News (via Yahoo), identified as custom Valentino, Nov 2026",
+          "original_publisher": "Footwear News",
+          "source_quote": "Courtesy of Bloomingdale's Pugh's footwear choice was the perfect complement to her custom Valentino dress, which was blush pink and embellished with a constellation of crystals concentrated most heavily along the bodice."
         },
         {
           "category": "shoes",
@@ -30,7 +32,9 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/florence-pugh-shimmers-head-toe-222242567.html",
-          "source_note": "Footwear News (via Yahoo), identified by name in metallic silver with a 105 mm heel, Nov 2026; FN repeated it in its Avengers: Doomsday fan-event shoe roundup, Dec 2026"
+          "source_note": "Footwear News (via Yahoo), identified by name in metallic silver with a 105 mm heel, Nov 2026; FN repeated it in its Avengers: Doomsday fan-event shoe roundup, Dec 2026",
+          "original_publisher": "Footwear News",
+          "source_quote": "The style is elevated by a 105 mm stiletto heel, providing a significant boost in height. Pugh wore the barely-there Love Struck sandal in a metallic silver colorway, which added extra shine to the look alongside its light-catching crystals. Aquazzura Love Struck sandal."
         }
       ]
     },
@@ -51,7 +55,9 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/articles/florence-pugh-struck-nyc-quintet-165300677.html",
-          "source_note": "Harper's Bazaar (via Yahoo), identified with a link to this boot at marcjacobs.com, May 2025; Bustle also names black leather Marc Jacobs Kiki boots for this appearance"
+          "source_note": "Harper's Bazaar (via Yahoo), identified with a link to this boot at marcjacobs.com, May 2025; Bustle also names black leather Marc Jacobs Kiki boots for this appearance",
+          "original_publisher": "Harper's Bazaar",
+          "source_quote": "First, she stepped out in a mirror-disc minidress that featured a jutting, heart-shaped neckline, like something straight out of Betty Boop's closet—and she paired the look with towering black platform Kiki boots from Marc Jacobs."
         }
       ]
     },
@@ -65,14 +71,19 @@
         {
           "category": "dress",
           "brand": "Altuzarra",
-          "name": "Polly Dress",
+          "name": "Tiered dress",
           "color": "Black",
-          "price": "$995 (Dec 2026)",
-          "product_url": "https://www.saksfifthavenue.com/product/altuzarra-polly-shimmery-knit-maxi-dress-0400022287425.html",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/articles/florence-pugh-struck-nyc-quintet-165300677.html",
-          "source_note": "Harper's Bazaar (via Yahoo), identified as the Altuzarra Polly maxi dress in black with a link to it at Farfetch, May 2025"
+          "source_note": "Harper's Bazaar (via Yahoo), identified as the Altuzarra Polly maxi dress in black with a link to it at Farfetch, May 2025",
+          "original_publisher": "Harper's Bazaar",
+          "candidate_url": "https://www.saksfifthavenue.com/product/altuzarra-polly-shimmery-knit-maxi-dress-0400022287425.html",
+          "source_quote": "Then, Pugh switched into a black Altuzarra dress with a tiered skirt.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -93,7 +104,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/florence-pugh-lacy-see-through-minidress-cinemacon",
-          "source_note": "Bustle, identified as Stella McCartney from the Fall 2025 runway, Apr 2025; Footwear News also credits Stella McCartney"
+          "source_note": "Bustle, identified as Stella McCartney from the Fall 2025 runway, Apr 2025; Footwear News also credits Stella McCartney",
+          "source_quote": "For the event, Pugh donned a pure white minidress designed by Stella McCartney, fresh off the designer’s Fall 2025 runway. The look featured a mockneck collar, long billowing sleeves, and very slightly padded shoulders, adding just a touch of theatrics to her look. The structured top led to a see-through bustier with a super short hem and a sheer panel with floral lace embroidery at her midriff, which continued down both of her legs, tied together with ribbed detailing."
         },
         {
           "category": "boots",
@@ -105,7 +117,9 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/florence-pugh-dons-white-leather-225914707.html",
-          "source_note": "Footwear News (via Yahoo), identified by name with price and a link to the brand's US page, Apr 2025; Bustle also names white leather Paris Texas boots"
+          "source_note": "Footwear News (via Yahoo), identified by name with price and a link to the brand's US page, Apr 2025; Bustle also names white leather Paris Texas boots",
+          "original_publisher": "Footwear News",
+          "source_quote": "Pugh created a white monochrome ensemble with a pair of boots hailing from Paris Texas, specifically the brand's Nadia Boot."
         }
       ]
     }

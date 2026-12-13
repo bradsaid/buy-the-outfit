@@ -2,8 +2,13 @@ Rules for every outfit item:
 
 Sources
 - Good sources: costume designer or stylist interviews, the brand's own post or press release, studio or network press (Netflix Tudum, HBO, Apple TV), the person themself, and established fashion or entertainment outlets (Vogue, ELLE, Harper's Bazaar, InStyle, Who What Wear, Glamour, Marie Claire, People, Us Weekly, E! News, WWD, Hollywood Reporter, Variety, PopSugar, Today, Page Six Style, Footwear News).
-- Never use fan outfit-ID sites as a source, and don't copy their data: WornOnTV, Spotern, ShopYourTV, TheTake, Pinterest, Reddit, Instagram fan accounts. If an item is only identified there, skip it.
+- Never use fan outfit-ID sites, gossip sites or fan blogs as a source, and don't copy their data: WornOnTV, Spotern, ShopYourTV, TheTake, CelebMafia, Just Jared, Daily Mail, Tom & Lorenzo, Pinterest, Reddit, Instagram fan accounts. If an item is only identified there, skip it.
+- The source's domain must be in data/source-allowlist.json (publications and official sites), or be the brand's own site. To use a new publication, add it there first; only add outlets that write their own identifications.
+- Yahoo, AOL and MSN copies of another outlet's story are fine if you found them directly: record the outlet in original_publisher ("Elle", "People"). Don't go looking for a copy of a story whose own site refused you.
 - Record who made the identification in source_note, e.g. "Stylist Law Roach to Vogue, May 2026" or "People, identified, March 2026".
+- source_quote (required): the source's own sentence that names the piece, copied exactly. Join two sentences from the same page with " … " if the brand and the piece are in different sentences. It must contain the brand (or, for unbranded pieces, the name's words), every model word of the name, and the kind of garment. node scripts/check-research.js rejects the piece otherwise.
+- source_where: where on the page the quote is: text (default), caption, credit_line ("On Lily Collins: Saint Laurent ..."), heading, brand (the brand's own page) or costume_designer. Shop boxes, product cards and "Get the look" lines are not sources (only_in_shop_widget).
+- Hedged wording is not an identification: "appeared to be wearing", "seems to be", "what looks like", "a similar", "a dupe", "inspired by". If the wording only looks like a hedge (for example "the exact match is sold out, a similar one is on sale"), set hedge_ok to the reason.
 
 Status
 - confirmed: the costume designer, stylist, brand, studio or the person said it.
@@ -13,11 +18,14 @@ Status
 
 Where to buy (this matters most)
 - The site promotes pieces people can buy, each shown with a product photo. A look is worth recording only if at least one of its pieces can be bought now; other pieces in that look can be recorded with product_url null.
-- product_url: a live product page for the exact piece (same product name and color), on the brand's site or a major store. A product_url is only for a piece a source names, or links to, as that product; never match a described piece to a product yourself. Only URLs you opened or saw in search results for that exact product. Never a search page, a category page or a "similar" pick.
+- product_url: a live product page for the exact piece (same product name and color), on the brand's site or a major store. A product_url is only for a piece a source names, or links to, as that product; never match a described piece to a product yourself. Only URLs you opened or saw in search results for that exact product. Never a search page, a category page or a "similar" pick. A page for the exact color variant (?color=..., /black/) is fine.
+- The name rule: the source text must name the model we link to. "A Khaite python belt" doesn't name the Axel belt: the piece is "Python belt", with no link. Keep the link you found in candidate_url (the site doesn't show it) so a person can confirm it later. If the article text says "this dress" and its own link goes to the brand's product page, record that link in brand_in_link.
+- US store pages only, prices in US dollars. No /en-gb/, /ca/en/, en-int, .com.au, .co.uk or other-country pages; stores that only sell in pounds or euros go in data/source-allowlist.json under stores_not_usd and can't be linked.
 - Links in "Shop the Look", "Get the look" or product-carousel boxes are not identifications: magazines fill them with lookalikes. Use a link only when the article's own text names that product as the one worn. If the text says "an Alaïa set" and the box links an Alaïa bodysuit, the bodysuit is not the piece.
 - alt_urls: up to 2 more stores selling the same exact piece, so we can link to whichever store's page we can check. Large stores are best: Nordstrom, Net-a-Porter, Mr Porter, FWRD, Revolve, Shopbop, Saks, Bergdorf Goodman, Neiman Marcus, Ssense, Bloomingdale's, Mytheresa, Farfetch.
 - Don't load amazon.com pages, and never use Amazon as product_url.
-- Sold out everywhere? Record product_url null and say "sold out" in your notes file, not in the item.
+- Sold out everywhere? Keep the product_url if the page still exists and set "link_status": "sold_out"; the site greys the button and offers resale searches (The RealReal, Vestiaire, eBay) and the brand's shop. If the page is gone, product_url null and say "sold out" in your notes file.
+- link_status: live, sold_out_color, sold_out, dead or unchecked_blocked (the store refuses our script; a person checks it in a browser). checked_on (YYYY-MM-DD) and checked_by (script, feed or human) record the last check. A person checking a page in their own browser is fine; a script never gets around a bot check.
 - Still sold, but not in the color worn? Give the product page anyway and add "color_sold_out": true to the item, so the site links the style without showing a photo in the wrong color.
 - One store page sells several colors or metals, and the same piece is worn in two of them (or you can't tell which the page's photo shows)? Add "photo": false to the item: the site keeps the link and shows no photo.
 

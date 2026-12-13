@@ -1,0 +1,17 @@
+{
+  "_note": "Who may be cited as a source (check-research.js: source_domain_not_allowlisted). A piece's source must be on one of these lists, or be the brand's own site. To add a site, check that it writes its own identifications (not a fan ID site, aggregator or blog) and add it here in the same commit as the piece. Hosts match with or without www. and with any subdomain.",
+  "publications": [
+    "marieclaire.com", "marieclaire.com.au", "wmagazine.com", "whowhatwear.com", "wwd.com", "thezoereport.com", "hellomagazine.com", "bustle.com",
+    "womanandhome.com", "jckonline.com", "thesetset.com", "graziamagazine.com", "graziadaily.co.uk", "grazia.my", "refinery29.com", "coveteur.com",
+    "hollywoodreporter.com", "purewow.com", "instoremag.com", "cinemablend.com", "complex.com", "papermag.com", "interviewmagazine.com", "russh.com",
+    "harpersbazaar.com", "variety.com", "uproxx.com", "thestar.com.my", "lifestyle.si.com", "theknot.com", "culturedmag.com", "nylon.com", "glossy.co",
+    "thefashionspot.com", "eonline.com", "ibtimes.co.uk", "today.com", "thedailybeast.com", "fashionunited.com", "elitedaily.com", "thecut.com",
+    "thecontending.com", "voguescandinavia.com", "nationaljeweler.com", "istitutomarangoni.com", "thewrap.com", "vogue.com", "syfy.com", "thegloss.ie",
+    "timeandtidewatches.com", "worldtempus.com", "awardsfocus.com", "goodmorningamerica.com", "hola.com", "etonline.com", "thediamondcollective.world",
+    "instyle.com", "elle.com", "people.com", "usmagazine.com", "townandcountrymag.com", "cosmopolitan.com", "footwearnews.com", "stylecaster.com", "glamour.com", "vanityfair.com", "nytimes.com"
+  ],
+  "official": ["netflix.com", "newsletter.oscars.org", "christies.com.cn", "christies.com", "hbo.com", "max.com", "apple.com", "disney.com"],
+  "syndicators": ["yahoo.com", "aol.com", "msn.com"],
+  "banned": ["wornontv.net", "spotern.com", "shopyourtv.com", "thetake.com", "celebmafia.com", "justjared.com", "dailymail.co.uk", "tomandlorenzo.com", "pinterest.com", "reddit.com", "hawtcelebs.com", "theimpression.com"],
+  "stores_not_usd": ["possery.com", "ozias.fr", "vassiliszoulias.com", "ottomanhands.com", "violantenessi.com", "souliers-martinez.com", "ilkyazozel.com", "homebodii.com", "simonejewels.com", "fashionclinic.com", "revolveclothing.com.au", "levelshoes.com", "international.tiffany.com", "tigermist.com", "unisportstore.com", "ounass.com"]
+}

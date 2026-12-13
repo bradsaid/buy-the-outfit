@@ -20,7 +20,7 @@
         {
           "category": "bag",
           "brand": "Coach",
-          "name": "Empire Carryall Bag 34",
+          "name": "Empire 34 bag",
           "color": "Black",
           "price": null,
           "product_url": "https://www.bloomingdales.com/shop/product/coach-glazed-empire-34-medium-leather-carryall-top-handle-bag?ID=5430903",
@@ -30,7 +30,10 @@
           ],
           "status": "identified",
           "source": "https://www.grazia.my/fashion/the-devil-wears-prada-2-is-finally-here-heres-all-the-exact-outfits/",
-          "source_note": "Grazia (Hitanshi Kamdar), May 2026: Coach Empire Carryall 34 with the black Khaite maxi; Marie Claire (Aug 2025) and Harper's Bazaar (Aug 2025) also name Coach's glazed-leather Empire Carryall"
+          "source_note": "Grazia (Hitanshi Kamdar), May 2026: Coach Empire Carryall 34 with the black Khaite maxi; Marie Claire (Aug 2025) and Harper's Bazaar (Aug 2025) also name Coach's glazed-leather Empire Carryall",
+          "source_quote": "Presumably dressed for a funeral, Hathaway sported a pintucked maxi from Khaite, styled with tailored black coat, slingback heels and the Coach Empire Caryall 34 bag.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "dress",
@@ -42,7 +45,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), set-photo guide updated Oct 2025: Khaite's Wes dress under a longline black top coat; Harper's Bazaar (Aug 2025) describes it as a black pin-tucked Khaite dress"
+          "source_note": "W Magazine (Matthew Velasco), set-photo guide updated Oct 2025: Khaite's Wes dress under a longline black top coat; Harper's Bazaar (Aug 2025) describes it as a black pin-tucked Khaite dress",
+          "source_quote": "Andy, wearing Khaite’s “Wes” dress under a longline black top coat, and Nigel slipped into funeral attire during an August 20 shoot."
         },
         {
           "category": "shoes",
@@ -54,7 +58,9 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.aol.com/lifestyle/anne-hathaway-sleek-black-look-172200668.html",
-          "source_note": "Harper's Bazaar (Joel Calfee) via AOL, Aug 2025: inky Aquazzura pumps with clear slingback straps"
+          "source_note": "Harper's Bazaar (Joel Calfee) via AOL, Aug 2025: inky Aquazzura pumps with clear slingback straps",
+          "original_publisher": "Harper's Bazaar",
+          "source_quote": "Like an honorary Addams family member , Hathaway kept the ensemble entirely black, pairing the dress with a long trench, a glazed-leather carryall from Coach, and inky Aquazzura pumps with clear slingback straps that gave them a backless appearance."
         }
       ]
     },
@@ -76,7 +82,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: sparkling pleated dress from Rabanne's resort 2026 collection, filmed Aug 5, 2025; Rabanne's own Instagram post calls it a pleated blue mesh and metal dress by Julien Dossena"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: sparkling pleated dress from Rabanne's resort 2026 collection, filmed Aug 5, 2025; Rabanne's own Instagram post calls it a pleated blue mesh and metal dress by Julien Dossena",
+          "source_quote": "Fittingly, she wore an outfit Carrie Bradshaw would have loved: a sparkling pleated dress from Rabanne’s resort 2026 collection paired with the label’s Nano 1969 bag."
         },
         {
           "category": "bag",
@@ -91,7 +98,8 @@
           ],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: paired with the label's Nano 1969 bag; W links the silver Nano 1969"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: paired with the label's Nano 1969 bag; W links the silver Nano 1969",
+          "source_quote": "Fittingly, she wore an outfit Carrie Bradshaw would have loved: a sparkling pleated dress from Rabanne’s resort 2026 collection paired with the label’s Nano 1969 bag."
         }
       ],
       "instagram": "https://www.instagram.com/p/DOtZGSTAgtX/"
@@ -107,7 +115,7 @@
         {
           "category": "dress",
           "brand": "Gabriela Hearst",
-          "name": "Niki Patchwork Embroidered Maxi Dress",
+          "name": "Patchwork dress",
           "color": "Aurora Multi",
           "price": null,
           "product_url": null,
@@ -116,31 +124,38 @@
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
           "source_note": "W Magazine (Matthew Velasco), Oct 2025: Gabriela Hearst dress in a colorful patchwork pattern; W and Hello! (Nov 2025) both link the Niki Patchwork Embroidered Maxi Dress in Aurora Multi Linen",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "source_quote": "By the looks of it, Andy was catching the Jitney to the Hamptons while wearing this rainbow of a Gabriela Hearst dress in a colorful patchwork pattern."
         },
         {
           "category": "bag",
           "brand": "Fendi",
-          "name": "Basket Forty8",
+          "name": "Mesh tote bag",
           "color": "Blue",
           "price": null,
           "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: a plastic mesh tote bag from Fendi, linked to the blue Basket Forty8"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: a plastic mesh tote bag from Fendi, linked to the blue Basket Forty8",
+          "source_quote": "For luggage, she went with a navy suitcase, her “Runway” garment bag, and a plastic mesh tote bag from Fendi.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "necklace",
           "brand": "Jemma Wynne",
-          "name": "Forme Emerald-Cut Diamond Toggle Pendant Necklace",
+          "name": "Forme toggle necklace",
           "color": "Yellow gold",
-          "price": "$14,910 (Jul 2025)",
+          "price": null,
           "product_url": null,
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://nationaljeweler.com/articles/14129-piece-of-the-week-jemma-wynne-s-forme-necklace",
-          "source_note": "Jemma Wynne co-founders Jenny Klatt and Stephanie Wynne Lalin to National Jeweler, Jul 2025: Hathaway wears the Forme diamond toggle necklace in The Devil Wears Prada 2; W Magazine places it in this look"
+          "source_note": "Jemma Wynne co-founders Jenny Klatt and Stephanie Wynne Lalin to National Jeweler, Jul 2025: Hathaway wears the Forme diamond toggle necklace in The Devil Wears Prada 2; W Magazine places it in this look",
+          "source_quote": "Piece of the Week: Jemma Wynne’s ‘Forme’ Necklace Anne Hathaway was seen wearing the toggle necklace three times while filming scenes for “The Devil Wears Prada 2.”",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "necklace",
@@ -152,7 +167,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.grazia.my/fashion/the-devil-wears-prada-2-is-finally-here-heres-all-the-exact-outfits/",
-          "source_note": "Grazia (Hitanshi Kamdar), May 2026, links the Marlo Laz Squash Blossom Bead Choker; W Magazine (Oct 2025) names a beaded choker by Marlo Laz in this look"
+          "source_note": "Grazia (Hitanshi Kamdar), May 2026, links the Marlo Laz Squash Blossom Bead Choker; W Magazine (Oct 2025) names a beaded choker by Marlo Laz in this look",
+          "source_quote": "As for jewellery, she wore a stack of pearl necklaces with a gold diamond toggle pendant necklace by Jemma Wynne (you can shop a similar one from Tilly Sveaas) as well as the Squash Blossom Bead Choker from Marlo Laz ."
         }
       ]
     },
@@ -167,26 +183,34 @@
         {
           "category": "vest",
           "brand": "Gabriela Hearst",
-          "name": "Coleridge Vest",
+          "name": "Vest",
           "color": "Bordeaux",
           "price": null,
-          "product_url": "https://gabrielahearst.com/products/coleridge-vest-bordeaux-wool-silk",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Gabriela Hearst's burgundy vest, linked to the Coleridge vest; Grazia (May 2026) also names the Coleridge vest"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Gabriela Hearst's burgundy vest, linked to the Coleridge vest; Grazia (May 2026) also names the Coleridge vest",
+          "candidate_url": "https://gabrielahearst.com/products/coleridge-vest-bordeaux-wool-silk",
+          "source_quote": "Are you wearing the ... Paris Texas boots? With Gabriela Hearst’s burgundy vest?",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "boots",
           "brand": "Paris Texas",
-          "name": "Stiletto Boot 85",
+          "name": "Boots",
           "color": "Rouge Noir croco-embossed",
           "price": null,
-          "product_url": "https://us.paristexasbrand.com/products/pointed-knee-high-boots-in-rouge-noir-soft-croco-embossed-leatherpx548xcocorougenoir",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Paris Texas boots, linked to the Stiletto Boot 85 in rouge noir croco-embossed leather"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Paris Texas boots, linked to the Stiletto Boot 85 in rouge noir croco-embossed leather",
+          "candidate_url": "https://us.paristexasbrand.com/products/pointed-knee-high-boots-in-rouge-noir-soft-croco-embossed-leatherpx548xcocorougenoir",
+          "source_quote": "Are you wearing the ... Paris Texas boots?",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -208,7 +232,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Sachs's skirt is from Sacai, linked to the Sacai Pleated Cargo Midi Skirt; Tom & Lorenzo (Aug 2025) describes it as khaki"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Sachs's skirt is from Sacai, linked to the Sacai Pleated Cargo Midi Skirt; Tom & Lorenzo (Aug 2025) describes it as khaki",
+          "source_quote": "This time around, it looks as though Sachs is better versed in fashion industry happenings—cargo-inspired bottoms were all over the summer 2025 runways . Sachs’s skirt, which she paired with braided Gabriela Hearst heels, is from Sacai."
         },
         {
           "category": "shirt",
@@ -220,19 +245,23 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/shopping/the-devil-wears-prada-2-outfits",
-          "source_note": "Who What Wear (Marina Avraam), May 2026: a full Sacai look, the pleated skirt balanced by a crisp white shirt"
+          "source_note": "Who What Wear (Marina Avraam), May 2026: a full Sacai look, the pleated skirt balanced by a crisp white shirt",
+          "source_quote": "White Shirt + Pleated Skirt Style Notes: A full Sacai look I can’t stop thinking about."
         },
         {
           "category": "shoes",
           "brand": "Gabriela Hearst",
-          "name": "Andres Braided Pump",
+          "name": "Braided heels",
           "color": "Navy Multi",
           "price": null,
           "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: braided Gabriela Hearst heels, linked to the Andres Braided Pump in Navy Multi Leather"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: braided Gabriela Hearst heels, linked to the Andres Braided Pump in Navy Multi Leather",
+          "source_quote": "Sachs’s skirt, which she paired with braided Gabriela Hearst heels, is from Sacai.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -247,26 +276,33 @@
         {
           "category": "top",
           "brand": "Toteme",
-          "name": "Curved ribbed stretch organic cotton-jersey tank",
+          "name": "Ribbed tank",
           "color": "White",
           "price": null,
-          "product_url": "https://www.net-a-porter.com/en-us/shop/product/toteme/+-net-sustain-curved-ribbed-stretch-organic-cotton-jersey-tank/17957409490182036",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
-          "source_note": "Hello! (Leanne Bayley), Nov 2025: Andy's chunky sandals teamed with a Toteme ribbed tank, linked to this Net-a-Porter piece"
+          "source_note": "Hello! (Leanne Bayley), Nov 2025: Andy's chunky sandals teamed with a Toteme ribbed tank, linked to this Net-a-Porter piece",
+          "candidate_url": "https://www.net-a-porter.com/en-us/shop/product/toteme/+-net-sustain-curved-ribbed-stretch-organic-cotton-jersey-tank/17957409490182036",
+          "source_quote": "Her chunky sandals have been teamed with a Toteme ribbed tank and a cool-girl denim maxi skirt.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "skirt",
           "brand": "Agolde",
-          "name": "Della Denim Maxi Skirt",
+          "name": "Longline denim skirt",
           "color": null,
           "price": null,
           "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: a longline denim skirt from Agolde, linked to the Della Denim Maxi Skirt"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: a longline denim skirt from Agolde, linked to the Della Denim Maxi Skirt",
+          "source_quote": "The first look at “Andy Sachs 2025,” as Hathaway put it, came from this relaxed outfit featuring a longline denim skirt from Agolde and a white tank top paired with an open black vest.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -291,7 +327,8 @@
           "source_note": "Hello! (Leanne Bayley), Nov 2025, names DiorPacific sunglasses in this scene; it links the B4I but describes the B1U, so the model is unclear. Harper's Bazaar (Jul 2025) describes black oval shades.",
           "photo": false,
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "source_quote": "For this scene Emily is wearing a satin bustier top by Wiederhoeft, which she has teamed with a pair of Jean Paul Gaultier pants, a Dior shirt, a pair of Brandon Blackwood NYC 'Paloma' sneaker heels in black mesh, and her handbag is the Dior Large D-Journey Bag as well as the DiorPacific cat-eye sunglasses ."
         },
         {
           "category": "bag",
@@ -303,7 +340,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
-          "source_note": "Hello! (Leanne Bayley), Nov 2025: her handbag is the Dior Large D-Journey Bag; W Magazine (Jul 2025) names Dior's D-Journey bag and Harper's Bazaar (Jul 2025) a slouchy black leather Dior handbag"
+          "source_note": "Hello! (Leanne Bayley), Nov 2025: her handbag is the Dior Large D-Journey Bag; W Magazine (Jul 2025) names Dior's D-Journey bag and Harper's Bazaar (Jul 2025) a slouchy black leather Dior handbag",
+          "source_quote": "For this scene Emily is wearing a satin bustier top by Wiederhoeft, which she has teamed with a pair of Jean Paul Gaultier pants, a Dior shirt, a pair of Brandon Blackwood NYC 'Paloma' sneaker heels in black mesh, and her handbag is the Dior Large D-Journey Bag as well as the DiorPacific cat-eye sunglasses ."
         },
         {
           "category": "shoes",
@@ -315,7 +353,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
-          "source_note": "Hello! (Leanne Bayley), Nov 2025: Brandon Blackwood NYC 'Paloma' sneaker heels in black mesh"
+          "source_note": "Hello! (Leanne Bayley), Nov 2025: Brandon Blackwood NYC 'Paloma' sneaker heels in black mesh",
+          "source_quote": "For this scene Emily is wearing a satin bustier top by Wiederhoeft, which she has teamed with a pair of Jean Paul Gaultier pants, a Dior shirt, a pair of Brandon Blackwood NYC 'Paloma' sneaker heels in black mesh, and her handbag is the Dior Large D-Journey Bag as well as the DiorPacific cat-eye sunglasses ."
         },
         {
           "category": "top",
@@ -327,7 +366,9 @@
           "alt_urls": [],
           "status": "custom",
           "source": "https://www.aol.com/defense-devil-wears-prada-2-180000123.html",
-          "source_note": "ELLE (Alexandra Hildreth) via AOL, Aug 2025: Emily Blunt's Dior and custom Wiederhoeft corseted look; costume designer Molly Rogers to The New York Times (May 2026) names the Wiederhoeft corset"
+          "source_note": "ELLE (Alexandra Hildreth) via AOL, Aug 2025: Emily Blunt's Dior and custom Wiederhoeft corseted look; costume designer Molly Rogers to The New York Times (May 2026) names the Wiederhoeft corset",
+          "original_publisher": "Elle",
+          "source_quote": "The same goes for Emily Blunt's Dior and custom Wiederhoeft corseted look, though if the rumors about her character's billionaire boyfriend are true, then it's likely a little bit more on the nose."
         },
         {
           "category": "shirt",
@@ -339,7 +380,8 @@
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.thestar.com.my/lifestyle/style/2026/05/07/a-deep-dive-into-the-fabulous-fashion-behind-039the-devil-wears-prada-2039",
-          "source_note": "Costume designer Molly Rogers to The New York Times, reprinted in The Star, May 2026: a white Dior button-down; Harper's Bazaar (Jul 2025) notes the house's name stamped in black along the front"
+          "source_note": "Costume designer Molly Rogers to The New York Times, reprinted in The Star, May 2026: a white Dior button-down; Harper's Bazaar (Jul 2025) notes the house's name stamped in black along the front",
+          "source_quote": "The character still has a mix-and-match aesthetic, pairing, for instance, a white Dior button-down with a Wiederhoeft corset and Gaultier black-and-white pin-striped pants."
         },
         {
           "category": "pants",
@@ -351,7 +393,8 @@
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.thestar.com.my/lifestyle/style/2026/05/07/a-deep-dive-into-the-fabulous-fashion-behind-039the-devil-wears-prada-2039",
-          "source_note": "Costume designer Molly Rogers to The New York Times, reprinted in The Star, May 2026: Gaultier black-and-white pin-striped pants; Hello! (Nov 2025) also names Jean Paul Gaultier"
+          "source_note": "Costume designer Molly Rogers to The New York Times, reprinted in The Star, May 2026: Gaultier black-and-white pin-striped pants; Hello! (Nov 2025) also names Jean Paul Gaultier",
+          "source_quote": "The character still has a mix-and-match aesthetic, pairing, for instance, a white Dior button-down with a Wiederhoeft corset and Gaultier black-and-white pin-striped pants."
         }
       ]
     },
@@ -373,19 +416,23 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.womanandhome.com/us/fashion/fashion-news/emily-blunt-knitwear-with-tailoring/",
-          "source_note": "Woman & Home (Lucy Trievnor), Aug 2025: the cat eye DiorPacific B1U frames"
+          "source_note": "Woman & Home (Lucy Trievnor), Aug 2025: the cat eye DiorPacific B1U frames",
+          "source_quote": "Emily has nailed it with the cat eye DiorPacific B1U frames, one of the biggest sunglasses trends for 2025, the shape works with her face and hair (which we can't believe has gone from her iconic auburn to platinum blonde for the sequel), and the Christian Dior logo detailing finishes them off perfectly."
         },
         {
           "category": "sweater",
           "brand": "Coach",
-          "name": "Striped knit with NY apple",
+          "name": "Custom striped knit",
           "color": "Black and red striped",
           "price": null,
           "product_url": null,
           "alt_urls": [],
           "status": "custom",
           "source": "https://www.womanandhome.com/us/fashion/fashion-news/emily-blunt-knitwear-with-tailoring/",
-          "source_note": "Woman & Home (Lucy Trievnor), Aug 2025: a custom-made piece by Coach with a big apple and 'NY' on the front; Marie Claire (Meguire Hennes, Aug 2025) reports Coach made the sweater for the character"
+          "source_note": "Woman & Home (Lucy Trievnor), Aug 2025: a custom-made piece by Coach with a big apple and 'NY' on the front; Marie Claire (Meguire Hennes, Aug 2025) reports Coach made the sweater for the character",
+          "source_quote": "The black and red striped knit is a custom-made piece by Coach, the sunglasses are Dior, and of course, her purse had to be Prada.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "bag",
@@ -397,7 +444,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.womanandhome.com/us/fashion/fashion-news/emily-blunt-knitwear-with-tailoring/",
-          "source_note": "Woman & Home (Lucy Trievnor), Aug 2025: her purse had to be Prada; W Magazine (Matthew Velasco, Oct 2025) also gives her a Prada bag on set in August 2025"
+          "source_note": "Woman & Home (Lucy Trievnor), Aug 2025: her purse had to be Prada; W Magazine (Matthew Velasco, Oct 2025) also gives her a Prada bag on set in August 2025",
+          "source_quote": "The black and red striped knit is a custom-made piece by Coach, the sunglasses are Dior, and of course, her purse had to be Prada."
         }
       ]
     },
@@ -419,7 +467,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
-          "source_note": "Hello! (Leanne Bayley), Nov 2025: a pink blush trench coat by Lanvin, no longer available; W Magazine (Matthew Velasco, Oct 2025) also names a tangerine Lanvin coat; Dazed (Jul 2025) describes the peach trench on her first day on set"
+          "source_note": "Hello! (Leanne Bayley), Nov 2025: a pink blush trench coat by Lanvin, no longer available; W Magazine (Matthew Velasco, Oct 2025) also names a tangerine Lanvin coat; Dazed (Jul 2025) describes the peach trench on her first day on set",
+          "source_quote": "Wow, I am loving this pink blush colored trench coat by Lanvin which is sadly no longer available."
         },
         {
           "category": "skirt",
@@ -431,7 +480,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Jul 2025, updated Oct 2025: on July 23 Streep wore a cognac Gabriela Hearst skirt; Woman & Home and INSTORE describe it as a tan leather skirt"
+          "source_note": "W Magazine (Matthew Velasco), Jul 2025, updated Oct 2025: on July 23 Streep wore a cognac Gabriela Hearst skirt; Woman & Home and INSTORE describe it as a tan leather skirt",
+          "source_quote": "Offering a first look at Priestly’s TDWP 2 style, Streep donned bold Jimmy Choo glasses and a cognac Gabriela Hearst skirt."
         },
         {
           "category": "sunglasses",
@@ -443,7 +493,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Jul 2025: bold Jimmy Choo glasses with the cognac skirt; Grazia (Hitanshi Kamdar, May 2026) also says her sunglasses in this look are Jimmy Choo"
+          "source_note": "W Magazine (Matthew Velasco), Jul 2025: bold Jimmy Choo glasses with the cognac skirt; Grazia (Hitanshi Kamdar, May 2026) also says her sunglasses in this look are Jimmy Choo",
+          "source_quote": "Offering a first look at Priestly’s TDWP 2 style, Streep donned bold Jimmy Choo glasses and a cognac Gabriela Hearst skirt."
         },
         {
           "category": "ring",
@@ -471,7 +522,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Jul 2025: a pink rhinestone water bottle from Collina Strada; Dazed (Elliot Hoste, Jul 2025) calls it Collina Strada's $100 bedazzled water bottle"
+          "source_note": "W Magazine (Matthew Velasco), Jul 2025: a pink rhinestone water bottle from Collina Strada; Dazed (Elliot Hoste, Jul 2025) calls it Collina Strada's $100 bedazzled water bottle",
+          "source_quote": "In her hand, Priestly carried a pink rhinestone water bottle from Collina Strada, one of New York’s most artistic and beloved young labels."
         }
       ]
     },
@@ -493,7 +545,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thestar.com.my/lifestyle/style/2026/03/12/still-think-the-devil-wears-prada-fashion-has-moved-on-she-now-wears-sasuphi",
-          "source_note": "The New York Times, Feb 2026, reprinted in The Star, Mar 2026: Miranda at her desk in a heather gray suit, the Sasuphi grey suit seen in the trailer; Istituto Marangoni's maze35 (Agnese Pasquinelli, Jun 2026) says Molly Rogers chose a grey Sa Su Phi jacket and skirt for the opening office scene"
+          "source_note": "The New York Times, Feb 2026, reprinted in The Star, Mar 2026: Miranda at her desk in a heather gray suit, the Sasuphi grey suit seen in the trailer; Istituto Marangoni's maze35 (Agnese Pasquinelli, Jun 2026) says Molly Rogers chose a grey Sa Su Phi jacket and skirt for the opening office scene",
+          "source_quote": "“That’s her!” Streep reportedly exclaimed during fittings for the character of Miranda, when, amid oceans of blazers and assorted editorial-office attire, she slipped on a Sasuphi jacket."
         },
         {
           "category": "shoes",
@@ -505,7 +558,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.istitutomarangoni.com/en/maze35/community/the-devil-wears-prada-2-molly-rogers",
-          "source_note": "Istituto Marangoni's maze35 (Agnese Pasquinelli), Jun 2026: Rogers chose DeiMille heels for the opening office scene"
+          "source_note": "Istituto Marangoni's maze35 (Agnese Pasquinelli), Jun 2026: Rogers chose DeiMille heels for the opening office scene",
+          "source_quote": "For Miranda Priestly’s opening office scene, Rogers chose a grey Sa Su Phi jacket and skirt, DeiMille heels, and a Briony Raymond necklace—understated authority, from head to toe."
         },
         {
           "category": "necklace",
@@ -518,7 +572,8 @@
           "status": "identified",
           "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
           "source_note": "INSTORE (Beth Bernstein), Aug 2025: a pale gray blazer and midi skirt suit with a Briony Raymond white gold Jumbo Cobalt Necklace; Istituto Marangoni (Jun 2026) also names a Briony Raymond necklace in the opening office scene",
-          "photo": false
+          "photo": false,
+          "source_quote": "This is one of my favorite looks so far that suits the character of Miranda so well: a pale gray blazer and midi skirt suit with a Briony Raymond white gold Jumbo Cobalt Necklace and yellow gold Slim Sloan Ring."
         },
         {
           "category": "ring",
@@ -530,7 +585,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
-          "source_note": "INSTORE (Beth Bernstein), Aug 2025: a yellow gold Slim Sloan Ring with the pale gray suit"
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: a yellow gold Slim Sloan Ring with the pale gray suit",
+          "source_quote": "This is one of my favorite looks so far that suits the character of Miranda so well: a pale gray blazer and midi skirt suit with a Briony Raymond white gold Jumbo Cobalt Necklace and yellow gold Slim Sloan Ring."
         }
       ]
     },
@@ -552,7 +608,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
-          "source_note": "INSTORE (Beth Bernstein), Aug 2025: in this scene Streep is in a Sa Su Phi camel coat, white shirt and navy pants; W Magazine (Oct 2025) names a power coat by Sasuphi and Grazia (May 2026) a Sa Su Phi coat with a ribbed white blouse and navy trousers"
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: in this scene Streep is in a Sa Su Phi camel coat, white shirt and navy pants; W Magazine (Oct 2025) names a power coat by Sasuphi and Grazia (May 2026) a Sa Su Phi coat with a ribbed white blouse and navy trousers",
+          "source_quote": "In this scene, Streep is in a Sa Su Phi camel coat, white shirt and navy pants and wearing Briony Raymond’s yellow gold Jumbo Cobalt chain, yellow gold Jumbo Sloan Dome Earrings, and Slim Sloan diamond ring and yellow gold watch."
         },
         {
           "category": "shoes",
@@ -564,7 +621,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Jacquemus's scarlet Cubisto sling backs with Briony Raymond jewels and a Sasuphi power coat; Grazia (May 2026) describes ruby red Jacquemus heels"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Jacquemus's scarlet Cubisto sling backs with Briony Raymond jewels and a Sasuphi power coat; Grazia (May 2026) describes ruby red Jacquemus heels",
+          "source_quote": "Priestly is no stranger to the “Unexpected Red Theory.” Here, she dabbled in the look with a pair of Jacquemus’s scarlet Cubisto sling backs that popped against her Briony Raymond jewels and sleek power coat by Sasuphi."
         },
         {
           "category": "necklace",
@@ -577,7 +635,8 @@
           "status": "identified",
           "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
           "source_note": "INSTORE (Beth Bernstein), Aug 2025: Briony Raymond's yellow gold Jumbo Cobalt chain with the camel coat; W Magazine (Oct 2025) also names Briony Raymond jewels in this look",
-          "photo": false
+          "photo": false,
+          "source_quote": "This is one of my favorite looks so far that suits the character of Miranda so well: a pale gray blazer and midi skirt suit with a Briony Raymond white gold Jumbo Cobalt Necklace and yellow gold Slim Sloan Ring."
         },
         {
           "category": "earrings",
@@ -589,7 +648,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
-          "source_note": "INSTORE (Beth Bernstein), Aug 2025: yellow gold Jumbo Sloan Dome Earrings with the camel coat"
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: yellow gold Jumbo Sloan Dome Earrings with the camel coat",
+          "source_quote": "In this scene, Streep is in a Sa Su Phi camel coat, white shirt and navy pants and wearing Briony Raymond’s yellow gold Jumbo Cobalt chain, yellow gold Jumbo Sloan Dome Earrings, and Slim Sloan diamond ring and yellow gold watch."
         }
       ]
     },
@@ -611,7 +671,8 @@
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.jckonline.com/editorial-article/jewelry-devil-wears-prada-2/",
-          "source_note": "JCK (Karen Dybis), Apr 2026: kWIT Mood Orb ring with pink tourmaline, which she wears as Miranda Priestly in the movie; kWIT's own product page says the ring was spotted on Streep in the film"
+          "source_note": "JCK (Karen Dybis), Apr 2026: kWIT Mood Orb ring with pink tourmaline, which she wears as Miranda Priestly in the movie; kWIT's own product page says the ring was spotted on Streep in the film",
+          "source_quote": "kWIT Mood Orb ring ($7,995) with pink tourmaline, as worn in The Devil Wears Prada 2 by Meryl Streep"
         }
       ]
     },
@@ -633,7 +694,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.jckonline.com/editorial-article/jewelry-devil-wears-prada-2/",
-          "source_note": "JCK (Karen Dybis), Apr 2026: Renato Cipullo amethyst, yellow sapphire and diamond Goccio earrings in 18k yellow gold ($10,950), seen on Streep on screen"
+          "source_note": "JCK (Karen Dybis), Apr 2026: Renato Cipullo amethyst, yellow sapphire and diamond Goccio earrings in 18k yellow gold ($10,950), seen on Streep on screen",
+          "source_quote": "When The Devil Wears Prada 2 opens May 1, fans should see Streep in these Renato Cipullo amethyst, yellow sapphire, and diamond Goccio earrings in 18k yellow gold ($10,950) on screen ."
         }
       ]
     }

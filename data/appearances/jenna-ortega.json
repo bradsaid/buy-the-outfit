@@ -18,7 +18,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/jenna-ortega-preppy-plaid-skirt-suit-sundance",
-          "source_note": "Bustle, identified, Jan 2026"
+          "source_note": "Bustle, identified, Jan 2026",
+          "source_quote": "On Jan. 24, Ortega wore a camel-colored skirt suit from Mugler’s Spring 2026 collection, which had an exaggerated corset silhouette."
         },
         {
           "category": "bag",
@@ -30,7 +31,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.purewow.com/fashion/jenna-ortega-jw-pei-carmen-bag-sundance",
-          "source_note": "PureWow, identified, Jan 2026"
+          "source_note": "PureWow, identified, Jan 2026",
+          "source_quote": "The 23-year-old accessorized with an earthy green belted bag from JW Pei—and it's under $120. Ortega was photographed carrying the Carmen Top Handle Bag ($119) in a mossy green."
         }
       ],
       "photo": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega_at_the_Premiere_of_%22The_Gallerist%22.jpg"
@@ -52,7 +54,8 @@
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-dilara-findikoglu-dress-golden-globes-red-carpet-2026/",
-          "source_note": "Stylist Enrique Melendez to Marie Claire, Jan 2026"
+          "source_note": "Stylist Enrique Melendez to Marie Claire, Jan 2026",
+          "source_quote": "Before finding her seat inside The Beverly Hill Hotel, Ortega posed for photographers in a Dilara Findikoglu Spring 2026 gown: a look fit for the two-time nominee."
         },
         {
           "category": "earrings",
@@ -64,7 +67,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://thediamondcollective.world/culture-and-style/golden-globes-2026/",
-          "source_note": "The Diamond Collective (Natural Diamond Council), identified, Jan 2026"
+          "source_note": "The Diamond Collective (Natural Diamond Council), identified, Jan 2026",
+          "source_quote": "Jenna Ortega teamed her black Dilara Findikoglu gown with Simone Jewels earrings, featuring 10-carat pear-shaped diamonds, along with mother of pearl in 18-karat white gold from the Birds in Poetry Collection."
         },
         {
           "category": "ring",
@@ -78,7 +82,8 @@
           "source": "https://thediamondcollective.world/culture-and-style/golden-globes-2026/",
           "source_note": "The Diamond Collective (Natural Diamond Council), identified, Jan 2026",
           "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_by": "human",
+          "source_quote": "The Wednesday star added two white gold diamond Sumi rings by Simone x Tomo from the collaborative collection with Japanese-American Artist, Tomoyuki Iwanami."
         }
       ]
     },
@@ -99,19 +104,23 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.jckonline.com/editorial-article/2025-emmy-jewelry/",
-          "source_note": "JCK, identified, Sep 2025"
+          "source_note": "JCK, identified, Sep 2025",
+          "source_quote": "Gotta give a jewelry industry high-five to Ortega of Netflix’s Wednesday for her nearly naked top made entirely of multicolored gems and crystals. Snaps to Givenchy by Sarah Burton for creating this shirt that had the right shapes and sizes to keep Ortega covered and make a splash that got all of the celebrity magazines going."
         },
         {
           "category": "bracelet",
           "brand": "Pomellato",
-          "name": "Nudo Classic & Petit Bracelet",
+          "name": "Nudo bracelet",
           "color": "Rose gold with prasiolite",
           "price": "$11,600 (Dec 2026)",
           "product_url": "https://pomellato.com/en-us/products/nudo-classic-petit-bracelet-pbc1006-o7whr-db0pa",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.jckonline.com/editorial-article/2025-emmy-jewelry/",
-          "source_note": "JCK, identified, Sep 2025"
+          "source_note": "JCK, identified, Sep 2025",
+          "source_quote": "Pomellato Nudo bracelet ($10,300) in 18k rose gold with 2 prasiolites and 38 white diamonds",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ],
       "instagram": "https://www.instagram.com/p/DOnnzHjiMTE/"
@@ -126,26 +135,34 @@
         {
           "category": "earrings",
           "brand": "Gabriel & Co.",
-          "name": "14K White Gold Three Bar Diamond Stud Earrings",
+          "name": "Diamond earrings (style EG13653W45JJ)",
           "color": "White gold",
           "price": "$1,725 (Dec 2026)",
           "product_url": "https://www.gabrielny.com/14k-white-gold-three-bar-diamond-stud-earrings-eg13653w45jj",
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.gabrielny.com/press/celebs?pm_celebs_pub_year=2025&p=5",
-          "source_note": "Gabriel & Co. celebrity press page, Sep 2025"
+          "source_note": "Gabriel & Co. celebrity press page, Sep 2025",
+          "source_where": "brand",
+          "source_quote": "Actress Jenna Ortega had a press day for Wednesday Season 2 wearing Gabriel & Co. diamond earrings and a signet ring in 14K White Gold. (Style#: EG13653W45JJ, LR51795W45JJ)",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "ring",
           "brand": "Gabriel & Co.",
-          "name": "14K White Gold Diamond Pave Signet Ring",
+          "name": "Signet ring (style LR51795W45JJ)",
           "color": "White gold",
           "price": "$4,750 (Dec 2026)",
           "product_url": "https://www.gabrielny.com/14k-white-gold-diamond-pave-signet-ring-size-5-lr51795w45jj",
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.gabrielny.com/press/celebs?pm_celebs_pub_year=2025&p=5",
-          "source_note": "Gabriel & Co. celebrity press page, Sep 2025"
+          "source_note": "Gabriel & Co. celebrity press page, Sep 2025",
+          "source_where": "brand",
+          "source_quote": "Actress Jenna Ortega had a press day for Wednesday Season 2 wearing Gabriel & Co. diamond earrings and a signet ring in 14K White Gold. (Style#: EG13653W45JJ, LR51795W45JJ)",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -166,7 +183,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/jenna-ortega-rihanna-bella-hadid-valentino-panthea-bag/",
-          "source_note": "Marie Claire, identified, Aug 2025"
+          "source_note": "Marie Claire, identified, Aug 2025",
+          "source_quote": "A model wore Jenna's fur coat and Panthea bag in the Valentino Resort 2026 show."
         },
         {
           "category": "bag",
@@ -178,7 +196,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/jenna-ortega-rihanna-bella-hadid-valentino-panthea-bag/",
-          "source_note": "Marie Claire, identified, Aug 2025"
+          "source_note": "Marie Claire, identified, Aug 2025",
+          "source_quote": "Next, Ortega followed the brand's directive, coupling the statement topper with the black Valentino Panthea. The nappa leather bag is defined by a chevron pattern, studded straps, and the metal \"V\" emblem."
         },
         {
           "category": "boots",
@@ -190,7 +209,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/jenna-ortega-rihanna-bella-hadid-valentino-panthea-bag/",
-          "source_note": "Marie Claire, identified, Aug 2025"
+          "source_note": "Marie Claire, identified, Aug 2025",
+          "source_quote": "To finish, the 22-year-old re-wore lace-up boots from Miista, days after she paired them with a satin Ann Demeulemeester slip ."
         }
       ]
     },
@@ -211,7 +231,8 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/715728/jenna-ortegas-red-tights-and-no-trousers/",
-          "source_note": "HELLO!, identified, Aug 2024"
+          "source_note": "HELLO!, identified, Aug 2024",
+          "source_quote": "Jenna oozed cool in a burgundy double-breasted blazer featuring a cinched waist, statement shoulders and bold contrasting red lapels, from McQueen by Seán McGir's RE25 collection."
         },
         {
           "category": "tights",
@@ -223,19 +244,23 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/715728/jenna-ortegas-red-tights-and-no-trousers/",
-          "source_note": "HELLO!, identified, Aug 2024"
+          "source_note": "HELLO!, identified, Aug 2024",
+          "source_quote": "Eschewing trousers for the occasion, she paired the piece with showstopping red tights from Calzedonia and matching platform heels by Le Silla."
         },
         {
           "category": "shoes",
           "brand": "Le Silla",
-          "name": "Uma Slingback 140 mm",
+          "name": "Uma slingback pumps",
           "color": "Red",
           "price": "$1,132 (Dec 2026)",
           "product_url": "https://www.lesilla.com/en-us/products/uma-slingback-140-mm-red-2861v090r1ppkab111",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/jenna-ortega-beetlejuice-tux-tribute/",
-          "source_note": "Marie Claire, identified, Aug 2024"
+          "source_note": "Marie Claire, identified, Aug 2024",
+          "source_quote": "Ortega paired an Alexander McQueen Resort 2025 jacket with red leggings from Calzedonia and matching red Le Silla Uma slingback pumps, harkening back to Keaton's memorable burgundy suit worn during the original 1998 film's wedding scene.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     }

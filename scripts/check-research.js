@@ -4,10 +4,49 @@
 // in fields, made-up-looking values, looks with nothing to buy. Nothing is changed.
 //
 //   node scripts/check-research.js research/people/<slug>/*.json
+//   node scripts/check-research.js --data [slug]      # every piece already on the site
+//   node scripts/check-research.js --data --warnings  # also list the warnings
 //
 // Exit code 1 if anything is an ERROR (fix before importing); WARN lines are judgment calls.
+// Hard errors, by code:
+//   no_source_quote             the piece has no source_quote: the source's own sentence that names it
+//   name_not_in_source          the quote lacks the brand, a model word of the name, or the kind of garment
+//   hedged_source               the source hedges ("appeared to be wearing", "a similar ...")
+//   only_in_shop_widget         the piece is named only in a shop box or product card (source_where)
+//   currency_not_usd            a price not in US dollars, or a store page for another country
+//   source_domain_not_allowlisted  the source isn't in data/source-allowlist.json or the brand's own site
+//   syndicated_without_publisher   a Yahoo/AOL/MSN copy without original_publisher
+// Fields:
+//   brand_in_link: when the text names the piece without the brand but links it to the brand's store,
+//     set brand_in_link to that link; it counts as the brand.
+//   candidate_url: a link we found but can't yet tie to the source's words. Not shown on the site.
 'use strict';
 const fs = require('fs');
+const path = require('path');
+const { norm, hasBrand, brandAlts, missingWords, hedgedQuote, garmentMismatch, nameWordsFound } = require('./lib/names');
+const ROOT = path.join(__dirname, '..');
+const ALLOW = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/source-allowlist.json'), 'utf8'));
+const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, '').toLowerCase(); } catch (e) { return ''; } };
+const inList = (host, list) => list.some((d) => host === d || host.endsWith(`.${d}`));
+const LINK_STATUS = new Set(['live', 'sold_out_color', 'sold_out', 'dead', 'unchecked_blocked']);
+const CHECKED_BY = new Set(['script', 'feed', 'human']);
+// Store pages for another country: a locale in the path or host, or a shop that only charges in another currency.
+const FOREIGN_PATH = /(^|\/)(?:en[-_])?(gb|uk|au|ca|ie|int|lu|nz|ae|sg|hk|fr|de|it|es|nl|ch|be|at|dk|se|eu|jp|kr|cn|mx|br)(\/|$)/i;
+const FOREIGN_HOST = /\.(co\.uk|uk|com\.au|au|ca|fr|de|it|es|ie|nz|ae|sg|hk|ch|nl|be|at|dk|se|eu|jp|kr|cn|mx|br)$|^(uk|au|ca|gb|eu|int|international|oman|saudi|kuwait|qatar|uae|nz|sg)\./i;
+function foreignStore(u) {
+  let x; try { x = new URL(u); } catch (e) { return false; }
+  const host = x.hostname.replace(/^www\./, '').toLowerCase();
+  if (host.startsWith('us.')) return false;
+  if (ALLOW.stores_not_usd.some((d) => host === d || host.endsWith(`.${d}`))) return true;
+  return FOREIGN_HOST.test(host) || FOREIGN_PATH.test(x.pathname.split('/').slice(0, 3).join('/'));
+}
+const brandSite = (host, brand) => {
+  if (!brand) return false;
+  const b = norm(brand).replace(/[^a-z0-9]/g, '');
+  const first = norm(brand).split(/[^a-z0-9]+/)[0];
+  const h = host.replace(/[^a-z0-9]/g, '');
+  return (b.length > 2 && h.includes(b)) || (first.length > 4 && h.includes(first));
+};
 
 const CATS = new Set('coat jacket blazer suit vest sweater cardigan sweatshirt shirt polo tee top pants jeans shorts dress skirt jumpsuit set uniform robe costume swimwear lingerie shoes boots sneakers bag necklace earrings ring bracelet watch jewelry sunglasses glasses hat belt scarf tie gloves socks tights accessory other'.split(' '));
 const STATUS = new Set(['confirmed', 'identified', 'custom', 'vintage']);
@@ -34,15 +73,66 @@ function checkItem(it, where, seen) {
   if (it.status === 'custom' && it.product_url) add('WARN', w, 'custom piece with a product_url');
   for (const a of it.alt_urls || []) if (!isHttp(a) || BANNED.test(a)) add('ERROR', w, `bad alt_url: ${a}`);
   if (it.price && !/\(\w{3,9} \d{4}\)|\d{4}\)/.test(it.price)) add('WARN', w, `price has no date: "${it.price}"`);
-  if (it.price && !/[$£€¥]|USD|GBP|EUR/.test(it.price)) add('WARN', w, `price has no currency: "${it.price}"`);
   if (!it.source_note) add('WARN', w, 'no source_note saying who identified it');
+  // --- hard gates (Dec 2026 review)
+  const host = hostOf(it.source);
+  if (isHttp(it.source)) {
+    if (inList(host, ALLOW.banned)) add('ERROR', w, `source_domain_not_allowlisted: ${host} is banned`);
+    else if (inList(host, ALLOW.syndicators)) { if (!it.original_publisher) add('ERROR', w, `syndicated_without_publisher: ${host} copy; record original_publisher`); }
+    else if (!inList(host, ALLOW.publications) && !inList(host, ALLOW.official) && !brandSite(host, it.brand)) add('ERROR', w, `source_domain_not_allowlisted: ${host} (add it to data/source-allowlist.json if it writes its own identifications)`);
+  }
+  const q = it.source_quote;
+  if (!q) add('ERROR', w, 'no_source_quote: add the sentence from the source that names it (node scripts/quote-sources.js --write fills most)');
+  else {
+    const miss = missingWords(q, it.name, it.brand);
+    // brand_in_link: the text says "this dress" and links it to the brand's own store; record that link.
+    const linkBrand = isHttp(it.brand_in_link) && it.brand && brandAlts(it.brand).some((b) => hostOf(it.brand_in_link).replace(/[^a-z]/g, '').includes(b.replace(/[^a-z]/g, '')));
+    if (it.brand_in_link && !linkBrand) add('ERROR', w, `brand_in_link ${it.brand_in_link} isn't on the ${it.brand} site`);
+    const brandOk = it.brand ? hasBrand(q, it.brand) || linkBrand : nameWordsFound(q, it.name);
+    if (!brandOk || miss.length || garmentMismatch(q, it.name)) add('ERROR', w, `name_not_in_source: the quote lacks ${[!brandOk && (it.brand ? 'the brand' : 'the name'), miss.length && `"${miss.join('", "')}"`, garmentMismatch(q, it.name) && 'the kind of garment'].filter(Boolean).join(', ')}. Use the source's words, or unlink`);
+    if (hedgedQuote(q, it.brand, it.name) && !it.hedge_ok) add('ERROR', w, `hedged_source: "${q.slice(0, 120)}" (if the wording isn't really a hedge, set hedge_ok to the reason)`);
+  }
+  if (it.source_where === 'shop_widget') add('ERROR', w, 'only_in_shop_widget: named only in a shop box or product card');
+  if (it.source_where && !/^(text|caption|credit_line|heading|shop_widget|brand|costume_designer)$/.test(it.source_where)) add('ERROR', w, `source_where "${it.source_where}" is not text, caption, credit_line, heading, brand, costume_designer or shop_widget`);
+  if (it.price && !/^(US)?\$\s?\d/.test(String(it.price).trim())) add('ERROR', w, `currency_not_usd: price "${it.price}"`);
+  for (const u of [it.product_url, ...(it.alt_urls || [])]) if (isHttp(u) && foreignStore(u)) add('ERROR', w, `currency_not_usd: store page for another country (${u})`);
+  if (it.candidate_url != null && (!isHttp(it.candidate_url) || BANNED.test(it.candidate_url))) add('ERROR', w, `candidate_url isn't a usable URL: ${it.candidate_url}`);
+  if (it.candidate_url && it.candidate_url === it.product_url) add('WARN', w, 'candidate_url is the same as product_url (drop candidate_url once the link is confirmed)');
+  if (it.link_status && !LINK_STATUS.has(it.link_status)) add('ERROR', w, `link_status "${it.link_status}" is not one of ${[...LINK_STATUS].join(', ')}`);
+  if (it.checked_by && !CHECKED_BY.has(it.checked_by)) add('ERROR', w, `checked_by "${it.checked_by}" is not script, feed or human`);
+  if (it.checked_on && !/^\d{4}-\d{2}-\d{2}$/.test(it.checked_on)) add('ERROR', w, `checked_on "${it.checked_on}" isn't YYYY-MM-DD`);
   if (!it.color) add('WARN', w, 'no color');
   const key = `${String(it.brand).toLowerCase()}|${String(it.name).toLowerCase()}|${String(it.color).toLowerCase()}`;
   if (seen.has(key)) add('WARN', w, `same piece already listed in ${seen.get(key)}`);
   else seen.set(key, where);
 }
 
-for (const file of process.argv.slice(2)) {
+// --data: check every piece already on the site, file by file.
+const args = process.argv.slice(2);
+const DATA = args.includes('--data');
+const SHOW_WARN = args.includes('--warnings') || !DATA;
+const onlySlug = DATA ? args.find((a) => !a.startsWith('--')) : null;
+if (DATA) {
+  for (const dir of ['titles', 'appearances']) for (const f of fs.readdirSync(path.join(ROOT, 'data', dir)).filter((x) => x.endsWith('.json'))) {
+    const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', dir, f), 'utf8'));
+    const seen = new Map();
+    if (dir === 'titles') {
+      for (const [i, l] of (d.looks || []).entries()) {
+        if (onlySlug && l.celeb !== onlySlug) continue;
+        const w = `${dir}/${f} › ${l.celeb} ${l.season != null ? `S${l.season}E${l.episode ?? '?'}` : ''} (look ${i + 1})`.replace(/\s+/g, ' ');
+        for (const it of l.items || []) checkItem(it, w, seen);
+      }
+    } else {
+      const celeb = d.celeb || f.replace('.json', '');
+      if (onlySlug && celeb !== onlySlug) continue;
+      for (const a of Array.isArray(d) ? d : d.appearances || []) {
+        const w = `${dir}/${f} › ${a.date} ${a.event}`;
+        for (const it of a.items || []) checkItem(it, w, seen);
+      }
+    }
+  }
+}
+for (const file of DATA ? [] : args) {
   let r;
   try { r = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { add('ERROR', file, `not valid JSON: ${e.message}`); continue; }
   const f = file.split('/').slice(-2).join('/');
@@ -110,6 +200,12 @@ for (const file of process.argv.slice(2)) {
 }
 
 const errors = issues.filter((x) => x.startsWith('ERROR')).length;
-console.log(issues.length ? issues.join('\n') : 'No issues.');
+const shown = SHOW_WARN ? issues : issues.filter((x) => x.startsWith('ERROR'));
+console.log(shown.length ? shown.join('\n') : 'No issues.');
+if (DATA) {
+  const by = {};
+  for (const x of issues.filter((y) => y.startsWith('ERROR'))) { const code = (x.match(/: ([a-z_]+):/) || [, 'other'])[1]; by[code] = (by[code] || 0) + 1; }
+  console.log(`\nErrors by code: ${Object.entries(by).map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}`);
+}
 console.log(`\n${errors} error(s), ${issues.length - errors} warning(s).`);
 process.exit(errors ? 1 : 0);
