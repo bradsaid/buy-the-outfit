@@ -742,6 +742,13 @@
       "h": 600,
       "source": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1312497/BLACK/1312497.1.BLACK?_s=RAABAB0",
       "fetched": "2026-12-13"
+    },
+    "https://www.hibbett.com/ray-ban-elliot-sunglasses-black/F3700.html": {
+      "image": "products/ray-ban-elliot-8ad71b.jpg",
+      "w": 600,
+      "h": 352,
+      "source": "https://classic.cdn.media.amplience.net/i/hibbett/F3700_0001_main",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1598,6 +1605,12 @@
       "tried": "2026-12-13"
     },
     "https://www.lorenstewart.com/products/emerald-cut-bezel-necklace": {
+      "reason": "page HTTP 429",
+      "label": "Loren Stewart Emerald Cut Bezel Necklace",
+      "file": "data/titles/yellowstone.json",
+      "tried": "2026-12-13"
+    },
+    "https://maisonrogue.com/products/emerald-cut-bezel-necklace-1": {
       "reason": "page HTTP 429",
       "label": "Loren Stewart Emerald Cut Bezel Necklace",
       "file": "data/titles/yellowstone.json",

@@ -1,0 +1,22 @@
+{
+  "repairs": [
+    {
+      "brand": "Ray-Ban",
+      "name": "Elliot",
+      "color": "Black",
+      "alt_urls": [
+        "https://www.hibbett.com/ray-ban-elliot-sunglasses-black/F3700.html"
+      ],
+      "note": "Hibbett refused my browser (403), Dec 2026; our script read it (ok). The page's product data, read with our script's User-Agent, lists 'Ray-Ban Elliot Sunglasses-Black' with GTIN 8056597625883, the same code as the source's ray-ban.com link (RB2197 901/48, black frame, polarized black lenses, 52 mm). It describes a polished black acetate frame with polarized lenses, $244 (Ray-Ban's list price), in stock, US dollars. I viewed the photo: the black Elliot with dark lenses and the 'P' polarized mark. Carl's Golfland has the same 901/48 (our script read it) but marks it out of stock, so it's left out. Jomashop's page gave our script no photo. Kohl's, Bass Pro, Backcountry, Target Optical and Mr-Sunglass refused our script (403), as Macy's did in the earlier step, and Solstice and Designer Optics returned 429. Abt sells only other Elliot colorways."
+    },
+    {
+      "brand": "Loren Stewart",
+      "name": "Emerald Cut Bezel Necklace",
+      "color": "Yellow gold, green onyx",
+      "alt_urls": [
+        "https://maisonrogue.com/products/emerald-cut-bezel-necklace-1"
+      ],
+      "note": "Maison Rogue returned 429 to my browser, Dec 2026; our script read it (ok). The page's product data, read with our script's User-Agent, lists Loren Stewart 'Emerald Cut Bezel Necklace', 14Kt yellow gold curb chain, 4x6mm emerald-cut green onyx, SKU N60013-YG-GR (the brand's own code), in 16\" ($1,210) and 18\" ($1,295), both in stock, US dollars. Its description also mentions green quartz, but the SKU and the details list match the green onyx piece. I viewed the photo: a fine gold chain with a small green emerald-cut stone in a gold bezel. Maisonette's page is gone (404), and Garmentory is a marketplace."
+    }
+  ]
+}
