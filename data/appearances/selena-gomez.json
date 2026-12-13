@@ -45,7 +45,10 @@
           "status": "identified",
           "source": "https://wwd.com/pop-culture/celebrity-news/selena-gomez-black-velvet-oufits-jimmy-kimmel-1239460444/",
           "source_note": "WWD, named in article text as Saint Laurent's Black SL 557 Shade Sunglasses, Nov 2026",
-          "source_quote": "She paired the dress with sheer black tights and pointed-toe pumps, along with Saint Laurent ’s Black SL 557 Shade Sunglasses and a set of dangling earrings."
+          "source_quote": "She paired the dress with sheer black tights and pointed-toe pumps, along with Saint Laurent ’s Black SL 557 Shade Sunglasses and a set of dangling earrings.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "bag",
@@ -58,7 +61,10 @@
           "status": "confirmed",
           "source": "https://wwd.com/pop-culture/celebrity-news/selena-gomez-black-velvet-oufits-jimmy-kimmel-1239460444/",
           "source_note": "WWD, named in article text as JW PEI's Delphine Faux Suede Top Handle Bag, Nov 2026; JW PEI's own Instagram post (Df82dxFxgTs) shows her with the bag on her way to Jimmy Kimmel Live",
-          "source_quote": "Gomez also carried JW PEI’s Delphine Faux Suede Top Handle Bag, a small rectangular style with a short handle and metallic hardware."
+          "source_quote": "Gomez also carried JW PEI’s Delphine Faux Suede Top Handle Bag, a small rectangular style with a short handle and metallic hardware.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ],
       "instagram": "https://www.instagram.com/p/Df82dxFxgTs/"
@@ -94,7 +100,10 @@
           "status": "identified",
           "source": "https://wwd.com/pop-culture/celebrity-news/selena-gomez-black-velvet-oufits-jimmy-kimmel-1239460444/",
           "source_note": "WWD, article text says she kept the same JW Pei bag for the departure, on sale for $87, Nov 2026",
-          "source_quote": "Gomez also carried JW PEI’s Delphine Faux Suede Top Handle Bag, a small rectangular style with a short handle and metallic hardware."
+          "source_quote": "Gomez also carried JW PEI’s Delphine Faux Suede Top Handle Bag, a small rectangular style with a short handle and metallic hardware.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -129,7 +138,10 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-dress-emmys-2026-red-carpet-photos/",
           "source_note": "Marie Claire, linked in article text as a $175,000 bracelet from the Bird on a Rock line, Sep 2026",
-          "source_quote": "Opting out of a necklace, she instead chose Tiffany & Co. gold-and-diamond drop earrings, contrasting cocktail rings, and a $175,000 bracelet from the Bird on a Rock line ."
+          "source_quote": "Opting out of a necklace, she instead chose Tiffany & Co. gold-and-diamond drop earrings, contrasting cocktail rings, and a $175,000 bracelet from the Bird on a Rock line .",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "earrings",
@@ -201,7 +213,10 @@
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/selena-gomez-christian-louboutin-erozee-martin-short-carpet-1238946625/",
           "source_note": "Footwear News, named in article text as Christian Louboutin Erozee 100mm strappy pumps in black patent calf, May 2026",
-          "source_quote": "The actress opted for the Christian Louboutin Erozee 100mm strappy pumps in black."
+          "source_quote": "The actress opted for the Christian Louboutin Erozee 100mm strappy pumps in black.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "dress",
@@ -236,7 +251,10 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-little-black-dress-tacori-diamond-jewelry/",
           "source_note": "Marie Claire, named and linked in article text in 18K White Gold, Dec 2025",
-          "source_quote": "The Only Murders in the Building star accessorized her dress with Tacori jewelry, including the brand's $26,389 Classic Crescent RoyalT Diamond Hoop Earrings in 18K White Gold."
+          "source_quote": "The Only Murders in the Building star accessorized her dress with Tacori jewelry, including the brand's $26,389 Classic Crescent RoyalT Diamond Hoop Earrings in 18K White Gold.",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -425,7 +443,10 @@
           "status": "confirmed",
           "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
           "source_note": "Bustle, named in article text, May 2024; stylist Erin Walsh's Instagram post (C7FLinHpyn9, \"SEL x CANNES Day 1, look 1\") credits the dress to Self-Portrait",
-          "source_quote": "However, Gomez was actually wearing a vintage-inspired dress — specifically, Self-Portrait’s White Knit Peplum Mini Dress."
+          "source_quote": "However, Gomez was actually wearing a vintage-inspired dress — specifically, Self-Portrait’s White Knit Peplum Mini Dress.",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "shoes",
@@ -502,7 +523,10 @@
           "source": "https://www.yahoo.com/entertainment/selena-gomez-wears-beige-manolo-140517160.html",
           "source_note": "Footwear News (via Yahoo), named and linked in article text as beige suede BB pumps, May 2024",
           "original_publisher": "Footwear News",
-          "source_quote": "Manolo Blahnik's BB shoe up close in suede."
+          "source_quote": "Manolo Blahnik's BB shoe up close in suede.",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "dress",

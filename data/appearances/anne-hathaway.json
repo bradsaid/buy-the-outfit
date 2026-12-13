@@ -119,7 +119,10 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/all-black-summer-maternity-look-anne-hathaway-lein/",
           "source_note": "Marie Claire, identified with a link to this necklace, Aug 2026",
-          "source_quote": "To finish the late-show look, the Oscar winner accessorized with Bulgari's 18-karat gold Vimini Necklace, a matching Serpenti diamond bracelet, cat-eye sunglasses, and slingback sandals ."
+          "source_quote": "To finish the late-show look, the Oscar winner accessorized with Bulgari's 18-karat gold Vimini Necklace, a matching Serpenti diamond bracelet, cat-eye sunglasses, and slingback sandals .",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -156,7 +159,10 @@
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-maternity-crop-top",
           "source_note": "The Zoe Report, identified with a link to this product, Aug 2026; Marie Claire also names her Jenny jeans from La Ligne",
-          "source_quote": "Her wide-leg Jenny denim from La Ligne is ideal for her bump, as it features a drawstring waist to allow for an adjustable, customizable fit."
+          "source_quote": "Her wide-leg Jenny denim from La Ligne is ideal for her bump, as it features a drawstring waist to allow for an adjustable, customizable fit.",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "shoes",
@@ -173,8 +179,7 @@
           "checked_on": "2026-12-12",
           "checked_by": "human"
         }
-      ],
-      "instagram": "https://www.instagram.com/p/Db11D6qjMdP/"
+      ]
     },
     {
       "date": "2026-07-28",
@@ -224,8 +229,9 @@
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/anne-hathaway-blue-striped-skirt-and-embellished-pink-sandals",
           "source_note": "Who What Wear (Erin Fitzpatrick), Jul 29, 2026. The color is from Marie Claire's text: 'Aquazzura designed her peony pink pair, which featured 3-D fruit and ladybug appliqués'.",
           "source_quote": "And her Aquazzura Botanica Heeled Sandals ($1220) couldn't be cuter.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "link_status": "live"
         }
       ]
     },
@@ -287,7 +293,10 @@
           "status": "identified",
           "source": "https://www.womanandhome.com/us/fashion/fashion-news/anne-hathaway-white-crochet-cardigan-and-wide-leg-trousers/",
           "source_note": "Woman & Home, identified by name with a link to this product, Aug 2026; W Magazine also names a cotton knit Chloé cardigan at ABC Studios",
-          "source_quote": "Anne's exact outfit features the Chloé pointelle scalloped cotton cardigan , styled with breezy wide-leg trousers and Vivaia kitten heels for a comfortable finish."
+          "source_quote": "Anne's exact outfit features the Chloé pointelle scalloped cotton cardigan , styled with breezy wide-leg trousers and Vivaia kitten heels for a comfortable finish.",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "pants",
@@ -315,8 +324,9 @@
           "source_note": "The Zoe Report, identified with a link to this product, Jul 2026; W Magazine, Woman & Home and Marie Claire also name the Valentino Devain",
           "photo": false,
           "source_quote": "An embroidered green version of Valentino’s Devain handbag smoothly finished her ensemble.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "link_status": "live"
         }
       ]
     },
@@ -418,7 +428,10 @@
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/anne-hathaway-pregnancy-baby-bump-jumpsuit-celebrity-style",
           "source_note": "W Magazine, identified by name, Jun 2026; The Zoe Report also names Alaïa's Le Coeur bag",
-          "source_quote": "Alaïa ’s signature red leather Le Coeur shoulder bag added a sweet, whimsical touch to her vibrant ensemble."
+          "source_quote": "Alaïa ’s signature red leather Le Coeur shoulder bag added a sweet, whimsical touch to her vibrant ensemble.",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "link_status": "live"
         },
         {
           "category": "sunglasses",
@@ -453,7 +466,8 @@
           "checked_by": "human"
         }
       ],
-      "instagram": "https://www.instagram.com/p/DaQFY10Krg7/"
+      "instagram": "https://www.instagram.com/p/DaQFY10Krg7/",
+      "instagram_tie": "The Zoe Report and W Magazine embed this post in their Odyssey press-tour stories."
     },
     {
       "date": "2026-04-15",
@@ -504,7 +518,8 @@
           "checked_by": "human"
         }
       ],
-      "instagram": "https://www.instagram.com/p/DXMDHPODUMH/"
+      "instagram": "https://www.instagram.com/p/DXMDHPODUMH/",
+      "instagram_tie": "Marie Claire's story on this appearance embeds the post."
     },
     {
       "date": "2026-04-14",
@@ -550,7 +565,10 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-longchamp-bag-naked-dress/",
           "source_note": "Marie Claire, identified with a link to this product and price, Apr 2026",
-          "source_quote": "Then, Hathaway's creative liberties began with a black Valentino blazer, shield Khaite sunglasses, pointy Dolce & Gabbana pumps, and last but not least, the Longchamp Le Roseau bag ."
+          "source_quote": "Then, Hathaway's creative liberties began with a black Valentino blazer, shield Khaite sunglasses, pointy Dolce & Gabbana pumps, and last but not least, the Longchamp Le Roseau bag .",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -588,7 +606,10 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-devil-wears-prada-2-press-tour-outfits-photos/",
           "source_note": "Marie Claire, identified with a link to this product, Mar 2026",
-          "source_quote": "Hathaway was all smiles in a five-figure outfit from Schiaparelli . Elongated fringe atop the button-down 's flat collar and cuffs added movement to her otherwise-sleek skirt set."
+          "source_quote": "Hathaway was all smiles in a five-figure outfit from Schiaparelli . Elongated fringe atop the button-down 's flat collar and cuffs added movement to her otherwise-sleek skirt set.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "belt",
@@ -601,7 +622,10 @@
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-devil-wears-prada-2-press-tour-outfits-photos/",
           "source_note": "Marie Claire, identified with a link to this product, Mar 2026",
-          "source_quote": "Schiaparelli's equally-expensive, eye-shaped Bijou Belt popped against the black fringe."
+          "source_quote": "Schiaparelli's equally-expensive, eye-shaped Bijou Belt popped against the black fringe.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ],
       "short_event": "Devil Wears Prada 2 Mexico City press conference"
@@ -708,7 +732,10 @@
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
           "source_note": "The Zoe Report, identified with a link to these earrings (ref. 356911), Mar 2024",
-          "source_quote": "Even though the Bvlgari ambassador was surprisingly missing a statement necklace, she accessorized with plenty of Bvlgari staples, including the Fiorever Ring , the matching diamond floral earrings , and the Serpenti Viper Bracelet (which is priced at $69,000)."
+          "source_quote": "Even though the Bvlgari ambassador was surprisingly missing a statement necklace, she accessorized with plenty of Bvlgari staples, including the Fiorever Ring , the matching diamond floral earrings , and the Serpenti Viper Bracelet (which is priced at $69,000).",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "bag",
@@ -720,7 +747,10 @@
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
           "source_note": "The Zoe Report, identified with a link to this bag (ref. 293349), Mar 2024",
-          "source_quote": "Hathaway rounded out her look with another Bvlgari must-have, a metallic silver Serpenti Baia Shoulder Bag along with matching platform pumps from Aquazzura."
+          "source_quote": "Hathaway rounded out her look with another Bvlgari must-have, a metallic silver Serpenti Baia Shoulder Bag along with matching platform pumps from Aquazzura.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "bracelet",

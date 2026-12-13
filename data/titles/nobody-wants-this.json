@@ -56,7 +56,10 @@
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
           "source_note": "Marie Claire, Oct 2024: worn with black jeans. Hello! (2026) also lists the Khaite Bambi belt.",
           "product_url_from": "source article",
-          "source_quote": "Underneath it, she wears an off-the-shoulder black bodysuit from Abercrombie & Fitch and black jeans with a Khaite Bambi belt for a high-low, mob-wife-coded look that does all the talking for her."
+          "source_quote": "Underneath it, she wears an off-the-shoulder black bodysuit from Abercrombie & Fitch and black jeans with a Khaite Bambi belt for a high-low, mob-wife-coded look that does all the talking for her.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -80,7 +83,10 @@
           "source_note": "Marie Claire, Oct 2024: Reformation Layla Skirt in 'Poinsettia Red', worn in episodes 1 and 2; that color was already sold out (other colors sold). Kline to Netflix Tudum (Apr 2025) and The Contending (Jun 2025) on why Joanne had to be in red.",
           "product_url_from": "source article",
           "color_sold_out": true,
-          "source_quote": "The Reformation Layla Skirt in \"Poinsettia Red\" Joanne wore in episodes one and two is sold-out apart from a handful still available on Poshmark ."
+          "source_quote": "The Reformation Layla Skirt in \"Poinsettia Red\" Joanne wore in episodes one and two is sold-out apart from a handful still available on Poshmark .",
+          "link_status": "sold_out",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "cardigan",
@@ -132,7 +138,10 @@
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
           "source_note": "Show creator Erin Foster, co-owner of Favorite Daughter, to Marie Claire (Oct 2024): 'The suit was the perfect outfit for Joanne…' Marie Claire notes she wears the same suit for a later meeting with executives.",
-          "source_quote": "The pinstripe vest and matching pants Joanne chooses for the show’s fifth episode, for instance, are both Favorite Daughter best-sellers."
+          "source_quote": "The pinstripe vest and matching pants Joanne chooses for the show’s fifth episode, for instance, are both Favorite Daughter best-sellers.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "pants",
@@ -144,7 +153,10 @@
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
           "source_note": "Erin Foster to Marie Claire (Oct 2024).",
-          "source_quote": "The pinstripe vest and matching pants Joanne chooses for the show’s fifth episode, for instance, are both Favorite Daughter best-sellers."
+          "source_quote": "The pinstripe vest and matching pants Joanne chooses for the show’s fifth episode, for instance, are both Favorite Daughter best-sellers.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -451,7 +463,10 @@
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits",
           "source_note": "Who What Wear UK (Oct 2025); also identified by The Gloss and Hello!. The tee in this look is credited differently by different outlets, so we left it out.",
           "product_url_from": "source article",
-          "source_quote": "Kristen Bell wearing Adina Reyter necklaces , a Good American tee and the Khaite Benny belt ."
+          "source_quote": "Kristen Bell wearing Adina Reyter necklaces , a Good American tee and the Khaite Benny belt .",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -474,7 +489,10 @@
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits",
           "source_note": "Who What Wear UK (Oct 2025): 'The exact top worn by Bell on screen.' The Gloss (Oct 2025) also identifies the Toteme jersey polo sweater.",
           "product_url_from": "source article",
-          "source_quote": "Kristen Bell wearing a Toteme polo top ."
+          "source_quote": "Kristen Bell wearing a Toteme polo top .",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -615,7 +633,10 @@
           "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
           "source_note": "Hello! (Nov 2026): 'the baby pink Jil Sander Virgin wool polo sweater', linked in its text to Mytheresa. Marie Claire's season 3 piece shows the look but names the sweater only in a product card.",
           "product_url_from": "source article",
-          "source_quote": "Another stunning piece of knitwear from Kristen Bell's character, as she's seen wearing the baby pink Jil Sander Virgin wool polo sweater ."
+          "source_quote": "Another stunning piece of knitwear from Kristen Bell's character, as she's seen wearing the baby pink Jil Sander Virgin wool polo sweater .",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -638,7 +659,10 @@
           "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
           "source_note": "Hello! (Oct/Nov 2026): 'She wears the Khaite Fritz Top in Dahlia.'",
           "product_url_from": "source article",
-          "source_quote": "She wears the Khaite Fritz Top in Dhalia, and it's a bit of a one of a kind - there's not a lot like it."
+          "source_quote": "She wears the Khaite Fritz Top in Dhalia, and it's a bit of a one of a kind - there's not a lot like it.",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "link_status": "sold_out"
         }
       ]
     },
@@ -661,7 +685,10 @@
           "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
           "source_note": "Hello! (Oct/Nov 2026).",
           "product_url_from": "source article",
-          "source_quote": "A backyard party calls for plaid, and Joanne's Rosie Assoulin halterneck checked midi dress is actually on sale - great to buy now and stash for summer."
+          "source_quote": "A backyard party calls for plaid, and Joanne's Rosie Assoulin halterneck checked midi dress is actually on sale - great to buy now and stash for summer.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -702,7 +729,10 @@
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
           "source_note": "Hello! (Carla Challis), updated Nov 6, 2026: in the season 3 'Joanne's Bucket Bag' section, 'You can't beat her LE Jean Martha denim shirt either', linking the Nordstrom page in the text. Grazia (Nov 2026) describes the same still as \"a cropped denim jacket\" with her Sézane bag, without naming a brand.",
-          "source_quote": "You can't beat her LE Jean Martha denim shirt either."
+          "source_quote": "You can't beat her LE Jean Martha denim shirt either.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -726,8 +756,9 @@
           "source_note": "Hello! (Oct/Nov 2026).",
           "color_sold_out": true,
           "source_quote": "Joanne wears the SPANX Medium Impact Sports Bra and matching SPANX Booty Boost 7/8 Leggings in the brand's deep cove blue.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "link_status": "live"
         },
         {
           "category": "pants",
@@ -740,7 +771,10 @@
           "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
           "source_note": "Hello! (Oct/Nov 2026): matching leggings in the same deep cove blue.",
           "product_url_from": "source article",
-          "source_quote": "Joanne wears the SPANX Medium Impact Sports Bra and matching SPANX Booty Boost 7/8 Leggings in the brand's deep cove blue."
+          "source_quote": "Joanne wears the SPANX Medium Impact Sports Bra and matching SPANX Booty Boost 7/8 Leggings in the brand's deep cove blue.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -763,7 +797,10 @@
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
           "source_note": "Hello! (Carla Challis), updated Nov 6, 2026: 'The navy Loewe Scarf Jumper that Joanne wears is a dream', in its season 3 section. Grazia (Nov 4, 2026) agrees: 'this navy wool jumper from Loewe that comes with a cosy scarf detail at the neckline.'",
-          "source_quote": "The navy Loewe Scarf Jumper that Joanne wears is a dream - luckily M&S has a navy sweater with scarf for $70.99 / £36 ."
+          "source_quote": "The navy Loewe Scarf Jumper that Joanne wears is a dream - luckily M&S has a navy sweater with scarf for $70.99 / £36 .",
+          "dead_checks": 1,
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -786,7 +823,10 @@
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/930684/kristen-bell-joanne-nobody-wants-this-outfits/",
           "source_note": "Hello! (Carla Challis), updated Nov 6, 2026, season 3 section: 'In another episode, she uses the Sezane Gabin Tote in chocolate brown suede', linking this Sézane US page in the text.",
-          "source_quote": "In another episode, she uses the Sezane Gabin Tote in chocolate brown suede."
+          "source_quote": "In another episode, she uses the Sezane Gabin Tote in chocolate brown suede.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -818,7 +858,10 @@
           "status": "identified",
           "source": "https://thesetset.com/articles/nobody-wants-this-shopping-guide",
           "source_note": "The Set Set (April Hollamby), Oct 28, 2025, on Joanne in season 2: 'a trusty statement belt elevates ensembles, whether it's a classic Dehanche Hollyhock leather belt or the Khaite studded belt', linking this Déhanche page in the text.",
-          "source_quote": "Plus, a trusty statement belt elevates ensembles, whether it’s a classic Dehanche Hollyhock leather belt or the Khaite studded belt worn with a bright teal blue tee and jeans, a key color that has followed through from season one, harking back to the cerulean Alex Perry strapless dress in the final episode."
+          "source_quote": "Plus, a trusty statement belt elevates ensembles, whether it’s a classic Dehanche Hollyhock leather belt or the Khaite studded belt worn with a bright teal blue tee and jeans, a key color that has followed through from season one, harking back to the cerulean Alex Perry strapless dress in the final episode.",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     }

@@ -71,7 +71,10 @@
           "status": "identified",
           "source": "https://www.eonline.com/news/1433392/millie-bobby-brown-wears-daring-sheer-fashion-to-enola-holmes-3-party",
           "source_note": "E! Online, identified, Jun 2026",
-          "source_quote": "The 22-year-old completed her outfit with Studio Amelia's Wishbone 90 Heel in beige and a floral head scarf."
+          "source_quote": "The 22-year-old completed her outfit with Studio Amelia's Wishbone 90 Heel in beige and a floral head scarf.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "scarf",
@@ -106,10 +109,10 @@
           "status": "identified",
           "source": "https://www.harpersbazaar.com/celebrity/latest/a69675798/millie-bobby-brown-pointelle-catsuit-naked-dressing-streak-lily-allen/",
           "source_note": "Harper’s Bazaar, Dec 2025, links this product in its text (the Martine pointelle knit bardot jumpsuit with belt); WWD also names the Manière de Voir pointelle knit bardot jumpsuit with belt (stylist Ryan Young). Manière de Voir’s own shop prices in GBP, so the link is Nordstrom US.",
-          "link_status": "unchecked_blocked",
-          "checked_by": "human",
+          "link_status": "live",
+          "checked_by": "script",
           "source_quote": "For her talk show visit, Brown chose a black pointelle catsuit from Manière De Voir, which featured a chunky leather belt",
-          "checked_on": "2026-12-12"
+          "checked_on": "2026-12-13"
         }
       ],
       "instagram": "https://www.instagram.com/p/DR_PWOgDlvU/"
@@ -132,9 +135,10 @@
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/867085/millie-bobby-brown-red-hair-mini-dress-beauty-event",
           "source_note": "HELLO! Fashion, identified as Tiger Mist's Octavia Mini Dress, Nov 2025",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
-          "source_quote": "For the exclusive beauty event, the mother-of-one slipped into Tiger Mist’s Octavia Mini Dress, featuring a crimson colourway, 90s-inspired strap detailing, a romantic, sprawling floral design and a body-sculpting cut."
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "source_quote": "For the exclusive beauty event, the mother-of-one slipped into Tiger Mist’s Octavia Mini Dress, featuring a crimson colourway, 90s-inspired strap detailing, a romantic, sprawling floral design and a body-sculpting cut.",
+          "link_status": "live"
         }
       ],
       "instagram": "https://www.instagram.com/p/DQ7ItATDoQK/"

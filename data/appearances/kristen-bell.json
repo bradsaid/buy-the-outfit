@@ -21,7 +21,10 @@
           "status": "identified",
           "source": "https://www.womanandhome.com/us/fashion/fashion-news/kristen-bell-demellier-bag-trench-coat/",
           "source_note": "Woman & Home, identified in the article text with a link to the black small grain bag, Oct 2025",
-          "source_quote": "Carrying her timeless DeMellier Midi Hudson bag and wearing an oversized, beige trench coat, the star leaned into timeless autumn outfit ideas to make her showstopping look a little more daytime relevant."
+          "source_quote": "Carrying her timeless DeMellier Midi Hudson bag and wearing an oversized, beige trench coat, the star leaned into timeless autumn outfit ideas to make her showstopping look a little more daytime relevant.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ],
       "short_event": "Late-night talk show, Nobody Wants This season 2 press"
@@ -59,8 +62,9 @@
           "source": "https://www.hellomagazine.com/shopping/863324/kristen-bell-vivaia-sock-boots",
           "source_note": "Hello!, identified in the article text with a link to the Rita boots, Oct 2025; Marie Claire and Woman & Home also name Vivaia's convertible knit boots at this outing",
           "source_quote": "Her chocolate brown overcoat was perfectly complemented by a pair of knitted boots from Vivaia in the same shade. … The boots, named the 'Rita', are handily a mid-heel height (4.5cm / 1.77inches)",
-          "checked_on": "2026-12-12",
-          "checked_by": "human"
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "dead_checks": 1
         },
         {
           "category": "bag",
@@ -73,7 +77,10 @@
           "status": "identified",
           "source": "https://www.womanandhome.com/fashion/fashion-news/kristen-bell-vivaia-ankle-boots/",
           "source_note": "Woman & Home, identified in the article text with a link to the black small grain bag, Oct 2025; Marie Claire names the $745 DeMellier top-handle bag at the same outing",
-          "source_quote": "While her Hudson bag by DeMellier echoed the black of her skirt, her Vivaia 2-in-1 detachable mid heel Rita boots tied in perfectly to the rest of her autumn-hued ensemble."
+          "source_quote": "While her Hudson bag by DeMellier echoed the black of her skirt, her Vivaia 2-in-1 detachable mid heel Rita boots tied in perfectly to the rest of her autumn-hued ensemble.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ],
       "instagram": "https://www.instagram.com/p/DQILrKNkQBI/"
@@ -97,7 +104,10 @@
           "status": "identified",
           "source": "https://purewow.com/fashion/kristen-bell-kate-middleton-favorite-bag",
           "source_note": "PureWow, identified in the article text with a link to the bag, Oct 2024",
-          "source_quote": "kate spade new york The Deco Pebbled Leather & Suede Chain Shoulder Bag is roomy enough to fit an iPhone Max, a cardholder and a lipgloss and has a luxurious microsuede and faille lining."
+          "source_quote": "kate spade new york The Deco Pebbled Leather & Suede Chain Shoulder Bag is roomy enough to fit an iPhone Max, a cardholder and a lipgloss and has a luxurious microsuede and faille lining.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     }

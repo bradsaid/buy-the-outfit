@@ -82,6 +82,25 @@ Every item Grok raised was rechecked against its source page before anything cha
 - **Margot Robbie, Khaite Clive boots:** Grok reads them as a mid-calf slouch boot, while every source says ankle boot and the linked page is the ankle style. Check a photo against both Khaite styles.
 - **Jessica McCormack Gypset hoops (Margot Robbie):** the store refused us, so we couldn't see which currency it charges in.
 
+## After the Grok review (Dec 12, phase 2: rules and gates)
+
+`node scripts/check-research.js --data` now fails a piece that has no source quote, a quote that doesn't name it, hedged wording, a name found only in a shop box, a non-US store or price, or a source outside `data/source-allowlist.json`. All 600 pieces pass.
+
+- **Quotes:** 472 pieces were quoted by `scripts/quote-sources.js`. The other 113 were done by hand in `scripts/fixes/2026-12-12-quotes.js`, each with the sentence it rests on.
+- **The strict name rule (your call):** when the text doesn't name the model we linked to ("a Khaite python belt", not "the Axel belt"), the piece takes the text's words and loses its link. That unlinked **34 links**. Each one is kept in `candidate_url`, so restoring any of them is a one-line change. To list them: `grep -rn candidate_url data/`. Relaxing the rule for pieces with a strong single match (Calzedonia tights, Toteme tank, Krewe Sasha) would bring a few back.
+- **Syndicated copies (your call):** a Yahoo, AOL or MSN copy found directly counts as a source, with `original_publisher` recorded (72 are). We don't look for a copy of a story whose own site refused us. This is in `docs/briefs/_rules.md`.
+- **Removed (named only in shop lists):** Ottoman Hands Aristea and Tesoro earrings, Violante Nessi Eiza top and Rebecca skirt, Isabel Marant Lispa boots.
+- **Sold-out pieces stay:** a greyed "Sold out" button, resale searches (The RealReal, Vestiaire, eBay) and "Shop <Brand>". Five pieces are sold out per their store's own product data: Messika Lucky Move necklace, &Daughter argyle crewneck, Reformation Layla skirt, Khaite Fritz top, Miu Miu corduroy backpack.
+- **Pages:** every appearance with a sourced piece is back on the site. Pages with fewer than 3 sourced pieces (or none to buy) get `noindex` and stay out of the sitemap: 42 of 100 appearance pages.
+- **Link checks:** `node scripts/check-links.js --stores-only --write` records `link_status` on each linked piece. It also catches redirects to another color or to a page with no product, and moves a working backup link up once the main link has failed on two different days. Pending a second check: the Loewe Scarf sweater and McQueen Country Check waistcoat (404) and the Vivaia Rita boots (redirect to the home page). 69 links are on sites that refuse scripts (`unchecked_blocked`); a browser check can set `checked_by: "human"`.
+- **Photos and embeds:** `scripts/fetch-people-photos.js` now refuses Commons photos with private-life words, Commons photos credited to a magazine (unless the look gives `photo_license_proof`), and posts from publication accounts. A post for a public appearance must name the event in its caption, or the appearance must say how we know (`instagram_tie`). Accounts are classified in `data/instagram-accounts.json`.
+  - 5 more embeds were removed: Prabal Gurung's ("Photos via Getty"), Jenny Yoo's ("Photos via @vogueweddings"), and three with no tie to their event (Jessie Buckley at The Bride! premiere, Margot Robbie on Kimmel, Sydney Sweeney at W's party).
+  - 3 are kept because a source article embeds them for that appearance.
+
+### Still needs a person
+- **Unreadable sources, quoted from the page's own data instead:** Christie's lot 6385181 (No Time to Die), the Refinery29 pages (Malcolm & Marie, Challengers, Wednesday, Beetlejuice Beetlejuice, Emily in Paris S4) and Gabriel & Co.'s press page. The quotes match, but nobody has read these pages in a browser.
+- **The 34 candidate links:** confirm by eye that each is the piece worn, then move it back to `product_url` and add a quote that names it, or leave it unlinked.
+
 ## Decisions for the operator
 - **UK store links:** removed on Dec 12 at the operator's request (4 main links and 6 backups). The Chloé cardigan now links Mytheresa US. Sydney Sweeney's Nov 4, 2025 Good Morning America look and Zendaya's Shanghai press-day look have nothing left to buy, so they're off the site. Source articles from UK outlets are unaffected.
 - **Amazon Associates tag:** not set yet, so Amazon links carry no tracking ID.

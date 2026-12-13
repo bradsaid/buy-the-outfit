@@ -213,6 +213,33 @@ function build() {
     b.items.push(it);
   };
 
+  // Resale searches for a sold-out piece: brand plus the name's own words.
+  const resaleLinks = (it) => {
+    const q = [it.brand, String(it.name || '').replace(/\(.*?\)/g, '')].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+    const e = encodeURIComponent(q);
+    return [
+      { label: 'The RealReal', url: `https://www.therealreal.com/products?keywords=${e}` },
+      { label: 'Vestiaire', url: `https://us.vestiairecollective.com/search/?q=${e}` },
+      { label: 'eBay', url: `https://www.ebay.com/sch/i.html?_nkw=${e.replace(/%20/g, '+')}` },
+    ];
+  };
+  // A brand's own US store, from any product link on file that is on the brand's site.
+  let brandHomes = null;
+  const brandHome = (it) => {
+    if (!brandHomes) {
+      brandHomes = new Map();
+      for (const x of allItems) {
+        const words = slugify(x.brandName || '').split('-').filter((w) => w.length > 3 && w !== 'and');
+        for (const url of [x.product_url, ...(x.alt_urls || [])]) {
+          if (!isHttp(url) || !words.length || brandHomes.has(x.brandSlug)) continue;
+          const h = hostOf(url);
+          if (words.some((w) => h.replace(/[^a-z0-9]/g, '').includes(w))) brandHomes.set(x.brandSlug, `https://${new URL(url).hostname}/`);
+        }
+      }
+    }
+    return it.brandSlug ? brandHomes.get(it.brandSlug) : null;
+  };
+
   // Checks a look's items and adds store links, Amazon searches, photos and search facets.
   // Shared by show and film looks and by public appearances.
   function makeItems(rawItems, look, where) {
@@ -225,7 +252,10 @@ function build() {
     }).map((it) => {
       const brandName = (it.brand || '').trim();
       const item = { ...it, look, brandName, brandSlug: brandName && !/^(unknown|custom|vintage|n\/a)$/i.test(brandName) ? slugify(brandName) : null };
-      item.shop = isHttp(it.product_url) && it.status !== 'custom' ? it.product_url : null;
+      // link_status sold_out or dead: the piece stays, with a greyed button and resale searches.
+      item.soldOut = /^(sold_out|dead)$/.test(it.link_status || '');
+      item.shop = isHttp(it.product_url) && it.status !== 'custom' && !item.soldOut ? it.product_url : null;
+      item.resale = item.soldOut && it.status !== 'custom' ? resaleLinks(it) : [];
       item.shopLink = item.shop ? linker.link(item.shop) : null;
       // color_sold_out: the store still sells the piece, but not in the color worn, so its photo
       // would show the wrong color. Keep the link, drop the photo, and say so.
@@ -312,7 +342,10 @@ function build() {
       if (!look.items.length) continue;
       // An appearance is on the site only while at least one piece can be bought. The data stays,
       // so the page comes back if a store link is found again.
-      if (!look.items.some((it) => it.shop)) { warnings.push(`left off the site, nothing to buy: ${celeb.name} at ${a.event}`); continue; }
+      // Every sourced appearance is on the site; search engines get only the ones worth a visit:
+      // 3+ sourced pieces with at least one to buy, or 2+ to buy.
+      look.buyable = look.items.filter((it) => it.shop).length;
+      look.indexable = (look.items.length >= 3 && look.buyable >= 1) || look.buyable >= 2;
       look.page = look.items.length >= MIN_APPEARANCE_ITEMS;
       look.url = look.page ? `${celeb.url}${id}/` : `${celeb.url}#${id}`;
       appearances.push(look);
@@ -522,7 +555,7 @@ ${body}
     ${showLook ? `<p class="item-look"><a href="${u(look.url)}">${lookWhoHtml(look)}</a></p>` : ''}
     <p class="item-meta"><span class="badge b-${it.status}" title="${esc(st.long)}">${st.label}</span>${it.price ? ` <span class="price">${esc(it.price)}</span>` : ''}${it.shop && it.color_sold_out ? ' <span class="note">This color is sold out; the store has others.</span>' : ''}</p>
     <p class="item-source">${sourceLine(it)}</p>
-    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}>${shopLabel(it)}</a>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : 'No current listing found'}</span>`}${it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}>Similar at ${esc(s.label)}</a>`).join('')}</p>
+    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}>${shopLabel(it)}</a>` : it.soldOut ? `<span class="btn btn-off" aria-disabled="true">Sold out</span>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : 'No current listing found'}</span>`}${it.resale.map((r) => `<a class="btn ghost" href="${esc(r.url)}" ${EXT}>Resale: ${esc(r.label)}</a>`).join('')}${it.soldOut && brandHome(it) ? `<a class="btn ghost" href="${esc(brandHome(it))}" ${EXT}>Shop ${esc(it.brandName)}</a>` : ''}${it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}>Similar at ${esc(s.label)}</a>`).join('')}</p>
   </div>
 </li>`;
   }
@@ -754,6 +787,7 @@ ${appearances.length ? `<section class="wrap block">
       description: `What ${c.name} wore to ${a.event}${a.date ? ` (${fmtDate(a.date)})` : ''}: ${listify(pieces)}${a.items.length > 3 ? ' and more' : ''}, with sources and where to buy each piece.`,
       crumbs: [{ name: 'Celebrities', path: '/celebrities/' }, { name: c.name, path: c.url }, { name: a.event, path: a.url }],
       shopping: true,
+      noindex: !a.indexable,
       card: {
         key: `look-${c.slug}-${a.id}`, eyebrow: a.date ? fmtDate(a.date) : 'Public appearance', title: c.name,
         sub: `At ${ev}: what was worn, and where to buy each piece`,

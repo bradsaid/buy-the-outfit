@@ -19,6 +19,18 @@
 //   RECHECK=1 node scripts/fetch-people-photos.js  # also re-check every Instagram post
 //   FORCE=1 node scripts/fetch-people-photos.js    # refetch everything
 //   node scripts/fetch-people-photos.js --check <post URL or code>...   # look at candidate posts only
+//
+// Gates (Dec 2026 review):
+//   - Private life: a Commons photo whose title or description mentions pregnancy, children,
+//     family, a wedding, a hospital, a beach or a vacation is refused; so is an Instagram post for a
+//     public appearance whose caption does (shows and films are fiction, so there it's a warning).
+//   - Magazines: a Commons photo credited to a magazine or outlet (often a magazine's YouTube video)
+//     needs the look's "photo_license_proof": a link showing the outlet released it under that license.
+//   - Accounts: each embedded account is classified in data/instagram-accounts.json (person, stylist,
+//     glam, brand, show, publication). Publication posts are refused; unlisted accounts are flagged.
+//   - Event tie: an appearance's post must name the event in its caption or be posted within 3 days
+//     of the appearance date; otherwise it's refused unless the appearance gives "instagram_tie",
+//     a sentence saying how we know the post shows that appearance.
 'use strict';
 
 const fs = require('fs');
@@ -37,6 +49,10 @@ const AGENCY = /\b(getty|backgrid|splash news|shutterstock|gc images|mega agency
 const RECHECK = FORCE || process.env.RECHECK === '1';
 const UA = require('./ua');
 const today = new Date().toISOString().slice(0, 10);
+const PRIVATE = /\b(pregnant|pregnancy|baby bump|maternity|newborn|her (son|daughter|kids|children|husband|baby)|his (son|daughter|kids|children|wife|baby)|children|family (trip|vacation|holiday|day)|wedding (day|ceremony|reception)|hospital|beach|vacation|honeymoon)\b/i;
+const OUTLET = /\b(vogue|elle|harper'?s bazaar|instyle|glamour|marie claire|w magazine|vanity fair|gq|esquire|people magazine|variety|hollywood reporter|who what wear|cosmopolitan|town & country|tatler|grazia|hola!?|e! news|entertainment tonight|access hollywood|extra tv)\b/i;
+const PUB_CREDIT = /\b(photos?|ph|images?|📸)\s*(via|by|:)?\s*@?(vogue\w*|elle\w*|harpersbazaar\w*|instyle\w*|wmag\w*|vanityfair\w*|glamour\w*|whowhatwear|people|variety|hollywoodreporter)\b/i;
+const ACCOUNTS = fs.existsSync(path.join(ROOT, 'data/instagram-accounts.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/instagram-accounts.json'), 'utf8')).kinds : {};
 const FREE = /^(CC BY(-SA)? \d(\.\d)?( [A-Za-z-]+)?|CC0( 1\.0)?|Public domain|PD.*)$/i;
 
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
@@ -68,9 +84,9 @@ for (const f of fs.readdirSync(path.join(ROOT, 'data/celebs')).filter((x) => x.e
   const c = read(path.join(ROOT, 'data/celebs', f));
   want.portraits.push(c);
 }
-function collect(look, label) {
-  if (look.photo) want.commons.set(look.photo, label);
-  if (look.instagram) want.instagram.set(normPost(look.instagram), label);
+function collect(look, label, appearance) {
+  if (look.photo) want.commons.set(look.photo, { label, proof: look.photo_license_proof || null });
+  if (look.instagram) want.instagram.set(normPost(look.instagram), { label, appearance, event: look.event || '', date: look.date || null, tie: look.instagram_tie || null });
 }
 function normPost(u) {
   const m = String(u).match(/instagram\.com\/(?:[A-Za-z0-9_.]+\/)?(p|reel|tv)\/([A-Za-z0-9_-]+)/);
@@ -78,12 +94,12 @@ function normPost(u) {
 }
 for (const f of fs.readdirSync(path.join(ROOT, 'data/titles')).filter((x) => x.endsWith('.json'))) {
   const t = read(path.join(ROOT, 'data/titles', f));
-  for (const l of t.looks || []) collect(l, `${t.title}: ${l.character}`);
+  for (const l of t.looks || []) collect(l, `${t.title}: ${l.character}`, false);
 }
 const appDir = path.join(ROOT, 'data/appearances');
 if (fs.existsSync(appDir)) for (const f of fs.readdirSync(appDir).filter((x) => x.endsWith('.json'))) {
   const d = read(path.join(appDir, f));
-  for (const a of d.appearances || []) collect(a, `${d.celeb}: ${a.event}`);
+  for (const a of (Array.isArray(d) ? d : d.appearances) || []) collect(a, `${d.celeb}: ${a.event}`, true);
 }
 
 // ---------- Wikimedia Commons ----------
@@ -112,6 +128,8 @@ async function fetchCommons(title, width) {
   const ii = page.imageinfo[0];
   const meta = (k) => strip((ii.extmetadata[k] || {}).value);
   const license = meta('LicenseShortName');
+  const priv = `${title} ${meta('ImageDescription')} ${meta('ObjectName')}`.match(PRIVATE);
+  if (priv) throw new Error(`the photo's title or description says "${priv[0]}": private life, not a public appearance`);
   if (!FREE.test(license)) throw new Error(`license "${license}" doesn't allow reuse`);
   const img = await get(ii.thumburl || ii.url, UA, 'image/jpeg,image/png,image/*');
   if (!img.ok) throw new Error(`photo HTTP ${img.status}`);
@@ -131,14 +149,38 @@ async function fetchCommons(title, width) {
     // Some free-licensed sources (government Flickr accounts, for one) add a note that limits use to news
     // or forbids cropping; that doesn't fit a commercial site, so flag it.
     use_note: /only for publication|news organi[sz]ations|for public purposes|non-?commercial use|editorial use only|strictly prohibited|partial reproduction/i.test(meta('ImageDescription')) || undefined,
+    // Credited to a magazine or outlet (or taken from its video): needs proof it released it under this license.
+    outlet: (`${meta('Artist')} ${meta('Credit')}`.match(OUTLET) || [])[0] || undefined,
     description: meta('ImageDescription').slice(0, 300), date: meta('DateTimeOriginal').slice(0, 10) || null,
     restrictions: meta('Restrictions') || null, fetched: today,
   };
 }
 
-async function commons(title, width, label) {
+async function commons(title, width, label, proof = null) {
   const key = filePage(title);
-  if (store.commons[key] && !FORCE) return key;
+  const outletCheck = () => {
+    const c = store.commons[key];
+    // Records fetched before these gates: check them from what was stored.
+    if (c && c.outlet === undefined) c.outlet = (String(c.artist).match(OUTLET) || [])[0] || undefined;
+    const priv = c && `${c.title} ${c.description}`.match(PRIVATE);
+    if (priv) {
+      store.failed[key] = { reason: `the photo's title or description says "${priv[0]}": private life`, label, tried: today };
+      console.log(`FAIL  ${label}  ${title}: ${store.failed[key].reason}`);
+      fs.rmSync(path.join(ROOT, 'src/assets', c.image), { force: true });
+      delete store.commons[key];
+      return null;
+    }
+    if (c && c.outlet && !proof) {
+      store.failed[key] = { reason: `credited to ${c.outlet}: add photo_license_proof (a link showing ${c.outlet} released it under ${c.license})`, label, tried: today };
+      console.log(`FAIL  ${label}  ${title}: ${store.failed[key].reason}`);
+      fs.rmSync(path.join(ROOT, 'src/assets', c.image), { force: true });
+      delete store.commons[key];
+      return null;
+    }
+    if (c && proof) c.license_proof = proof;
+    return key;
+  };
+  if (store.commons[key] && !FORCE) return outletCheck();
   try {
     store.commons[key] = await fetchCommons(title, width);
     delete store.failed[key];
@@ -146,7 +188,7 @@ async function commons(title, width, label) {
     // A professional event photo "released" into the public domain by a personal account is often an agency picture.
     if (/cc0|public domain/i.test(store.commons[key].license)) console.log('  WARN  public-domain claim on a recent photo: check it is the uploader\'s own work before using it ("portrait": false turns it off)');
     if (store.commons[key].use_note) console.log('  WARN  the file\'s description limits how it may be used (news only, no cropping or the like): pick another photo with "portrait": "File:..."');
-    return key;
+    return outletCheck();
   } catch (e) {
     store.failed[key] = { reason: e.message, label, tried: today };
     console.log(`FAIL  ${label}  ${title}: ${e.message}`);
@@ -168,6 +210,8 @@ async function checkPost(url, label) {
   out.ok = true;
   out.account = user.trim();
   out.caption = caption.replace(new RegExp(`^${out.account}\\s*`), '').slice(0, 400);
+  const when = (html.match(/datetime="(\d{4}-\d{2}-\d{2})/) || html.match(/"taken_at_timestamp"\s*:\s*(\d{9,})/) || [])[1];
+  if (when) out.posted = /^\d+$/.test(when) ? new Date(+when * 1000).toISOString().slice(0, 10) : when;
   // The post's picture, for checking the outfit by eye. Never published.
   const img = (html.match(/class="EmbeddedMediaImage"[^>]*src="([^"]+)"/) || [])[1];
   if (img) {
@@ -199,26 +243,53 @@ async function checkPost(url, label) {
     if (have && !FORCE && !RECHECK && (!title || have === filePage(title)) && store.commons[have]) continue;
     try { if (!title) title = await leadImage(c.bio_source); } catch (e) { console.log(`FAIL  portrait ${c.slug}: ${e.message}`); continue; }
     if (!title) { console.log(`--    portrait ${c.slug}: no lead photo on the Wikipedia article`); delete store.portraits[c.slug]; continue; }
-    const key = await commons(title, 600, `portrait ${c.slug}`);
+    const key = await commons(title, 600, `portrait ${c.slug}`, c.portrait_license_proof || null);
     if (key) store.portraits[c.slug] = key; else delete store.portraits[c.slug];
   }
-  for (const [u, label] of want.commons) {
+  for (const [u, { label, proof }] of want.commons) {
     const title = fileTitle(u);
     if (!title) { console.log(`FAIL  ${label}: "${u}" isn't a Commons file page`); continue; }
-    await commons(title, 720, label);
+    await commons(title, 720, label, proof);
   }
-  for (const [u, label] of want.instagram) {
-    if (store.instagram[u] && !RECHECK) continue;
+  for (const [u, { label }] of want.instagram) {
+    // A post a person rejected stays rejected until the record is deleted by hand.
+    if (store.instagram[u] && (store.instagram[u].rejected || !RECHECK)) continue;
     try {
       store.instagram[u] = await checkPost(u, label);
     } catch (e) { store.instagram[u] = { checked: today, ok: false, reason: e.message }; }
     const p = store.instagram[u];
     console.log(p.ok ? `ok    ${label}  @${p.account}: ${p.caption.slice(0, 90)}` : `FAIL  ${label}  ${u}: ${p.reason}`);
   }
+  // Gates on every post the data names, checked or not this run.
+  const EVENT_STOP = new Set(['the', 'and', 'for', 'with', 'from', 'season', 'premiere', 'awards', 'award', 'show', 'tour', 'press', 'party', 'event', 'night', 'world', 'arriving', 'appearances', 'look', 'first', 'day', 'film', 'festival']);
+  for (const [u, w] of want.instagram) {
+    const p = store.instagram[u];
+    if (!p || p.rejected) continue;
+    p.account_kind = ACCOUNTS[p.account] || 'unclassified';
+    const flag = (msg) => console.log(`  WARN  ${w.label} @${p.account}: ${msg}`);
+    // p.gate: refused by a gate on an earlier run, though the post itself loaded; check it again.
+    if (p.gate) { p.ok = true; delete p.gate; delete p.reason; }
+    if (!p.ok) continue;
+    const refuse = (why) => { p.ok = false; p.gate = true; p.reason = why; flag(why); };
+    if (p.account_kind === 'publication') { refuse('posted by a publication: the picture is the outlet\'s'); continue; }
+    if (p.account_kind === 'unclassified') flag('account not in data/instagram-accounts.json: add who runs it');
+    if (AGENCY.test(p.caption || '')) flag('the caption credits a photo agency');
+    if (PUB_CREDIT.test(p.caption || '')) flag(`the caption credits a publication for the photo ("${(p.caption.match(PUB_CREDIT) || [])[0]}")`);
+    const priv = (p.caption || '').match(PRIVATE);
+    if (priv && w.appearance) { refuse(`the caption says "${priv[0]}": private life`); continue; }
+    if (priv) flag(`the caption says "${priv[0]}" (a show or film, so allowed; check it)`);
+    if (!w.appearance) continue;
+    const words = slugify(w.event).split('-').filter((x) => x.length > 3 && !EVENT_STOP.has(x) && !/^\d+$/.test(x));
+    const cap = slugify(p.caption || '');
+    const byCaption = words.some((x) => cap.includes(x));
+    const byDate = p.posted && w.date && Math.abs(Date.parse(p.posted) - Date.parse(w.date)) <= 3 * 864e5;
+    p.tie = byCaption ? 'caption' : byDate ? 'date' : w.tie ? 'note' : null;
+    if (!p.tie) refuse('caption doesn\'t name the event and the post date isn\'t within 3 days of it (add instagram_tie to the appearance if you know it shows this appearance)');
+  }
   // Forget what the data no longer names, and delete its file.
   const keep = new Set([...Object.values(store.portraits), ...[...want.commons.keys()].map((u) => { const t = fileTitle(u); return t && filePage(t); })]);
   for (const [k, v] of Object.entries(store.commons)) if (!keep.has(k)) { fs.rmSync(path.join(ROOT, 'src/assets', v.image), { force: true }); delete store.commons[k]; }
-  for (const k of Object.keys(store.instagram)) if (!want.instagram.has(k)) delete store.instagram[k];
+  for (const k of Object.keys(store.instagram)) if (!want.instagram.has(k) && !store.instagram[k].rejected) delete store.instagram[k];
   write(STORE, store);
   const okPosts = Object.values(store.instagram).filter((p) => p.ok).length;
   console.log(`\n${Object.keys(store.portraits).length} portraits, ${Object.keys(store.commons).length - Object.keys(store.portraits).length} outfit photos from Commons, ${okPosts} of ${Object.keys(store.instagram).length} Instagram posts live.`);

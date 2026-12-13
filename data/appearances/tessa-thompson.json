@@ -32,7 +32,10 @@
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/satin-handbag-trend-tessa-thompson",
           "source_note": "Who What Wear, identified with a link to this pump at Mytheresa, Jun 2026; W Magazine links the same Mytheresa page and WWD names white Jude Haze pumps",
-          "source_quote": "On Tessa Thompson: Giovanna Flores dress; Attersee The Brea Bag in Satin in Cream ($395); Jude Haze Leather Pumps ($620)"
+          "source_quote": "On Tessa Thompson: Giovanna Flores dress; Attersee The Brea Bag in Satin in Cream ($395); Jude Haze Leather Pumps ($620)",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "bag",
@@ -45,7 +48,10 @@
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/satin-handbag-trend-tessa-thompson",
           "source_note": "Who What Wear, identified with a link to the brand's page, Jun 2026",
-          "source_quote": "On Tessa Thompson: Giovanna Flores dress; Attersee The Brea Bag in Satin in Cream ($395); Jude Haze Leather Pumps ($620)"
+          "source_quote": "On Tessa Thompson: Giovanna Flores dress; Attersee The Brea Bag in Satin in Cream ($395); Jude Haze Leather Pumps ($620)",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -67,7 +73,10 @@
           "status": "identified",
           "source": "https://wwd.com/pop-culture/celebrity-news/tessa-thompson-late-night-with-seth-meyers-outfit-1238682071/",
           "source_note": "WWD, identified by name and color, Mar 2026",
-          "source_quote": "The “Hedda” star merged three distinct pieces together for a seamless variation on layered styling in a Eckhaus Latta gossamer top in obsidian and the gossamer skirt in obsidian from the fall 2026 collection."
+          "source_quote": "The “Hedda” star merged three distinct pieces together for a seamless variation on layered styling in a Eckhaus Latta gossamer top in obsidian and the gossamer skirt in obsidian from the fall 2026 collection.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "skirt",
@@ -80,7 +89,10 @@
           "status": "identified",
           "source": "https://wwd.com/pop-culture/celebrity-news/tessa-thompson-late-night-with-seth-meyers-outfit-1238682071/",
           "source_note": "WWD, identified by name and color, Mar 2026",
-          "source_quote": "The “Hedda” star merged three distinct pieces together for a seamless variation on layered styling in a Eckhaus Latta gossamer top in obsidian and the gossamer skirt in obsidian from the fall 2026 collection."
+          "source_quote": "The “Hedda” star merged three distinct pieces together for a seamless variation on layered styling in a Eckhaus Latta gossamer top in obsidian and the gossamer skirt in obsidian from the fall 2026 collection.",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -130,7 +142,10 @@
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/tessa-thompson-louboutin-miss-z-pumps-nytw-benefit-gala-1238644044/",
           "source_note": "WWD / Footwear News, identified as black patent Miss Z 100mm pumps with retail price, Mar 2026",
-          "source_quote": "The “Hedda” star arrived in black patent Miss Z 100 mm pumps , worn with silk suiting from Kallmeyer’s fall 2026 ready-to-wear collection. Tessa Thompson wearing Louboutin Miss Z patent pumps ."
+          "source_quote": "The “Hedda” star arrived in black patent Miss Z 100 mm pumps , worn with silk suiting from Kallmeyer’s fall 2026 ready-to-wear collection. Tessa Thompson wearing Louboutin Miss Z patent pumps .",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -216,7 +231,10 @@
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/cinch-waist-blazer-big-pants-outfit-tessa-thompson",
           "source_note": "Who What Wear, identified as black Tory Burch Pierced Pumps with a link to this style, May 2026",
-          "source_quote": "She also wore a pair of black Tory Burch Pierced Pumps , a fashion favorite for some time now."
+          "source_quote": "She also wore a pair of black Tory Burch Pierced Pumps , a fashion favorite for some time now.",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "link_status": "live"
         }
       ]
     }
