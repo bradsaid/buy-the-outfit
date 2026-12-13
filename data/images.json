@@ -1615,6 +1615,30 @@
       "label": "Loren Stewart Emerald Cut Bezel Necklace",
       "file": "data/titles/yellowstone.json",
       "tried": "2026-12-13"
+    },
+    "https://khaite.com/products/marcy-pump-30-in-black": {
+      "reason": "page HTTP 429",
+      "label": "Khaite Marcy Pump",
+      "file": "data/appearances/ella-rubin.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/khaite/shoes/mid-heel/marcy-leather-pumps/46376663163090016": {
+      "reason": "page HTTP 403",
+      "label": "Khaite Marcy Pump",
+      "file": "data/appearances/ella-rubin.json",
+      "tried": "2026-12-13"
+    },
+    "https://frejanyc.com/products/mercer-bag-black": {
+      "reason": "page HTTP 429",
+      "label": "Freja New York Mercer Bag",
+      "file": "data/appearances/ella-rubin.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.revolve.com/freja-new-york-mercer-bag-in-black/dp/FNEW-WY44/": {
+      "reason": "fetch failed",
+      "label": "Freja New York Mercer Bag",
+      "file": "data/appearances/ella-rubin.json",
+      "tried": "2026-12-13"
     }
   }
 }

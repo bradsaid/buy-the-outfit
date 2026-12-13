@@ -1,0 +1,52 @@
+{
+  "appearances": [
+    {
+      "celeb": "ella-rubin",
+      "date": "2026-08",
+      "event": "Sterling Point press day, outside NBC Studios",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "High-boat-neck white minidress with Khaite's black leather Marcy Pumps, a black Freja Mercer Bag and sporty sunglasses",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Khaite",
+          "name": "Marcy Pump",
+          "color": "Black",
+          "price": "$1,100 (Aug 2026)",
+          "product_url": "https://khaite.com/products/marcy-pump-30-in-black",
+          "alt_urls": [
+            "https://www.net-a-porter.com/en-us/shop/product/khaite/shoes/mid-heel/marcy-leather-pumps/46376663163090016"
+          ],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/high-vamp-heels-minidress-outfit-trend-ella-rubin-2026",
+          "source_note": "Who What Wear, identified in the credit line and the text, Aug 2026; the credit line links Net-a-Porter's US page for Khaite's Marcy leather pumps",
+          "source_quote": "On Ella Rubin: Freja Mercer Bag ($298); Khaite Marcy Pumps ($1100)",
+          "source_where": "credit_line",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "bag",
+          "brand": "Freja New York",
+          "name": "Mercer Bag",
+          "color": "Black",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/high-vamp-heels-minidress-outfit-trend-ella-rubin-2026",
+          "source_note": "Who What Wear, identified in the credit line, Aug 2026; the credit line links Revolve's Freja New York Mercer Bag in Black",
+          "source_quote": "On Ella Rubin: Freja Mercer Bag ($298); Khaite Marcy Pumps ($1100)",
+          "source_where": "credit_line",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "candidate_url": "https://frejanyc.com/products/mercer-bag-black",
+          "note": "Who What Wear's credit line says \"Freja Mercer Bag\", but its text describes a black long-strap shoulder bag; the Mercer Bag is top-handle only and Freja also sells a Mercer Shoulder Bag, so the link is a candidate until a photo settles which."
+        }
+      ]
+    }
+  ]
+}
