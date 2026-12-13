@@ -615,6 +615,20 @@
       "date": "2018-07-22",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Keri_Russell_(13948636905)_(cropped).jpg": {
+      "image": "people/keri-russell-13948636905-cropped-b517da.jpg",
+      "w": 449,
+      "h": 600,
+      "title": "File:Keri Russell (13948636905) (cropped).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Keri_Russell_(13948636905)_(cropped).jpg",
+      "artist": "Gage Skidmore from Peoria, AZ, United States of America",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "description": "Keri Russell speaking at the 2014 WonderCon, for \"Dawn of the Planet of the Apes\", at the Anaheim Convention Center in Anaheim, California. Please attribute to Gage Skidmore if used elsewhere.",
+      "date": "2014-04-19",
+      "restrictions": null,
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -657,7 +671,8 @@
     "hunter-schafer": "https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64144_(cropped_portrait_2).jpg",
     "simone-ashley": "https://commons.wikimedia.org/wiki/File:Simone_Ashley_at_the_2025_Cannes_Film_Festival.jpg",
     "kate-hudson": "https://commons.wikimedia.org/wiki/File:Kate_Hudson_-_Song_Sung_Blue.jpg",
-    "jean-smart": "https://commons.wikimedia.org/wiki/File:Jean_Smart_by_Gage_Skidmore.jpg"
+    "jean-smart": "https://commons.wikimedia.org/wiki/File:Jean_Smart_by_Gage_Skidmore.jpg",
+    "keri-russell": "https://commons.wikimedia.org/wiki/File:Keri_Russell_(13948636905)_(cropped).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -1312,6 +1327,15 @@
       "caption": "@alexademie as Maddy Perez wearing Ed Hardy for @euphoria Season 3 🤍",
       "review": "reports/instagram/DWhbKV6idPz.jpg",
       "account_kind": "brand"
+    },
+    "https://www.instagram.com/p/DTHAeBlgTw_/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "tina_turnbow",
+      "caption": "stunnningly gifted and so stunninggggg #matthewrhys #kerirussell 🖤🤍 styling @flfstyle2 hair @anthonycampbellhair #makeup me using @welovecoco @haleysbeauty @saiebeauty #criticschoiceawards",
+      "review": "reports/instagram/DTHAeBlgTw_.jpg",
+      "account_kind": "glam",
+      "tie": "caption"
     }
   },
   "failed": {}
