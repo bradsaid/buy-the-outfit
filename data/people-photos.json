@@ -447,6 +447,20 @@
       "date": "2025-03-29",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Elle_Fanning_by_Gage_Skidmore_2.jpg": {
+      "image": "people/elle-fanning-by-gage-skidmore-2-c05318.jpg",
+      "w": 495,
+      "h": 600,
+      "title": "File:Elle Fanning by Gage Skidmore 2.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Elle_Fanning_by_Gage_Skidmore_2.jpg",
+      "artist": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Elle Fanning speaking at the 2025 San Diego Comic-Con International in San Diego, California.",
+      "date": "2025-07-25",
+      "restrictions": null,
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -479,7 +493,8 @@
     "kim-kardashian": "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_West_2014.jpg",
     "nicole-kidman": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg",
     "kelly-reilly": "https://commons.wikimedia.org/wiki/File:Kelly_Reilly_2013.jpg",
-    "ella-rubin": "https://commons.wikimedia.org/wiki/File:Ella_Rubin_by_Gage_Skidmore.jpg"
+    "ella-rubin": "https://commons.wikimedia.org/wiki/File:Ella_Rubin_by_Gage_Skidmore.jpg",
+    "elle-fanning": "https://commons.wikimedia.org/wiki/File:Elle_Fanning_by_Gage_Skidmore_2.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -1064,6 +1079,15 @@
       "caption": "And that’s standing on business. #YellowstoneTV",
       "review": "reports/instagram/DDoEqgguTdh.jpg",
       "account_kind": "show"
+    },
+    "https://www.instagram.com/p/DdG9Ql5TqGU/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "coach",
+      "caption": "#Spotted 🐆 @ellefanning arrives at the #CoachSpring27 show to celebrate 85 years of #CoachNY . #CourageToBeReal #nyfw",
+      "review": "reports/instagram/DdG9Ql5TqGU.jpg",
+      "account_kind": "brand",
+      "tie": "caption"
     }
   },
   "failed": {}
