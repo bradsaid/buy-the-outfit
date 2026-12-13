@@ -1,0 +1,59 @@
+{
+  "slug": "do-revenge",
+  "title": "Do Revenge",
+  "type": "film",
+  "years": "2022",
+  "network": "Netflix",
+  "costume_designers": [
+    "Alana Morshead"
+  ],
+  "costume_source": "https://www.wmagazine.com/culture/do-revenge-costume-designer-alana-morshead-interview",
+  "looks": [
+    {
+      "celeb": "maya-hawke",
+      "character": "Eleanor",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Breaking into the school farm with Drea, in matching floral overalls and a hat",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": "Miracle Eye",
+          "name": "Jane Overall",
+          "color": "Marigold floral print",
+          "price": "$225 (Dec 2026)",
+          "product_url": "https://shopmiracleeye.com/products/jane-overall-in-marigold",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://shopmiracleeye.com/products/jane-overall-in-marigold",
+          "source_note": "Miracle Eye (the maker), its own product page, Dec 2026; costume designer Alana Morshead to The Zoe Report (Oct 2022) and E! News (Sept 2022) also credit Miracle Eye with Eleanor's floral overalls and hat",
+          "source_quote": "AS SEEN IN: Netflix film \"Do Revenge\" starring Maya Hawke of Stranger Things! The Jane Overall combines a vintage-inspired cut with contemporary comfort. … Miracle Eye is a Latina-owned family-run small business.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "hat",
+          "brand": "Miracle Eye",
+          "name": "Floral hat",
+          "color": "Floral print",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "candidate_url": "https://shopmiracleeye.com/products/the-marigold-sun-hat",
+          "status": "confirmed",
+          "source": "https://www.thezoereport.com/culture/do-revenge-outfits-costume-designer-interview",
+          "source_note": "Costume designer Alana Morshead to The Zoe Report (Hayley Prokos), Oct 2022",
+          "source_quote": "Miracle Eye made Eleanor’s floral overalls and hat ensemble, which she wore when they broke into the school farm.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

@@ -1683,6 +1683,12 @@
       "label": "Spinelli Kilcollin Platinum diamond ring",
       "file": "data/appearances/teyana-taylor.json",
       "tried": "2026-12-13"
+    },
+    "https://shopmiracleeye.com/products/jane-overall-in-marigold": {
+      "reason": "page HTTP 429",
+      "label": "Miracle Eye Jane Overall",
+      "file": "data/titles/do-revenge.json",
+      "tried": "2026-12-13"
     }
   }
 }
