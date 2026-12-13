@@ -1,0 +1,58 @@
+{
+  "slug": "sarah-pidgeon",
+  "name": "Sarah Pidgeon",
+  "bio": "Carnegie Mellon-trained actress Sarah Pidgeon first drew notice as Leah Rilke in Amazon Prime Video's The Wilds (2020–2022) and played the younger Clare in Hulu's Tiny Beautiful Things (2023). Her Broadway debut as Diana in Stereophonic earned her a 2024 Tony nomination for Best Featured Actress in a Play and a Theatre World Award. She broke through playing Carolyn Bessette-Kennedy in FX's Love Story (2026), which brought her a Primetime Emmy nomination for Outstanding Lead Actress in a Limited or Anthology Series, followed by Golden Globe and Critics' Choice nominations.",
+  "bio_source": "https://en.wikipedia.org/wiki/Sarah_Pidgeon",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Love Story",
+      "year": "2026",
+      "type": "series",
+      "role": "Carolyn Bessette-Kennedy",
+      "network": "FX"
+    },
+    {
+      "title": "I Know What You Did Last Summer",
+      "year": "2025",
+      "type": "film",
+      "role": "Stevie Ward",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "The Friend",
+      "year": "2024",
+      "type": "film",
+      "role": "Val",
+      "network": "Bleecker Street"
+    },
+    {
+      "title": "Lazareth",
+      "year": "2024",
+      "type": "film",
+      "role": "Maeve",
+      "network": "Vertical"
+    },
+    {
+      "title": "Tiny Beautiful Things",
+      "year": "2023",
+      "type": "series",
+      "role": "Young Clare Pierce",
+      "network": "Hulu"
+    },
+    {
+      "title": "The Wilds",
+      "year": "2020–2022",
+      "type": "series",
+      "role": "Leah Rilke",
+      "network": "Amazon Prime Video"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Sarah_Pidgeon",
+  "stylists": [
+    {
+      "name": "Emma Jade Morrison",
+      "source": "https://www.whowhatwear.com/fashion/celebrity-style/sarah-pidgeon-street-style-2026"
+    }
+  ]
+}

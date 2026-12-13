@@ -1,0 +1,366 @@
+{
+  "celebs": [
+    {
+      "slug": "sarah-pidgeon",
+      "name": "Sarah Pidgeon",
+      "department": "women",
+      "bio": "Carnegie Mellon-trained actress Sarah Pidgeon first drew notice as Leah Rilke in Amazon Prime Video's The Wilds (2020–2022) and played the younger Clare in Hulu's Tiny Beautiful Things (2023). Her Broadway debut as Diana in Stereophonic earned her a 2024 Tony nomination for Best Featured Actress in a Play and a Theatre World Award. She broke through playing Carolyn Bessette-Kennedy in FX's Love Story (2026), which brought her a Primetime Emmy nomination for Outstanding Lead Actress in a Limited or Anthology Series, followed by Golden Globe and Critics' Choice nominations.",
+      "bio_source": "https://en.wikipedia.org/wiki/Sarah_Pidgeon",
+      "credits": [
+        {
+          "title": "Love Story",
+          "year": "2026",
+          "type": "series",
+          "role": "Carolyn Bessette-Kennedy",
+          "network": "FX"
+        },
+        {
+          "title": "I Know What You Did Last Summer",
+          "year": "2025",
+          "type": "film",
+          "role": "Stevie Ward",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "The Friend",
+          "year": "2024",
+          "type": "film",
+          "role": "Val",
+          "network": "Bleecker Street"
+        },
+        {
+          "title": "Lazareth",
+          "year": "2024",
+          "type": "film",
+          "role": "Maeve",
+          "network": "Vertical"
+        },
+        {
+          "title": "Tiny Beautiful Things",
+          "year": "2023",
+          "type": "series",
+          "role": "Young Clare Pierce",
+          "network": "Hulu"
+        },
+        {
+          "title": "The Wilds",
+          "year": "2020–2022",
+          "type": "series",
+          "role": "Leah Rilke",
+          "network": "Amazon Prime Video"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Sarah_Pidgeon",
+      "stylists": [
+        {
+          "name": "Emma Jade Morrison",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/sarah-pidgeon-street-style-2026"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Love Story",
+      "slug": "love-story",
+      "type": "series",
+      "years": "2026",
+      "network": "FX",
+      "costume_designers": [
+        "Rudy Mance"
+      ],
+      "costume_source": "https://www.thewrap.com/industry-news/awards/love-story-costumes-jfk-jr-carolyn-bessette-rudy-mance-interview/",
+      "coverage": "high",
+      "articles": [
+        "https://www.thewrap.com/industry-news/awards/love-story-costumes-jfk-jr-carolyn-bessette-rudy-mance-interview/",
+        "https://www.wmagazine.com/culture/love-story-carolyn-bessette-kennedy-wedding-dress-rudy-mance",
+        "https://www.aol.com/articles/love-story-costume-designer-rudy-154055562.html",
+        "https://www.culturedmag.com/article/2026/03/02/fashion-love-story-costume-design-jfk-carolyn-kennedy/",
+        "https://www.papermag.com/carolyn-bessett-kennedy-love-story",
+        "https://www.televisionacademy.com/features/emmy-magazine/articles/ryan-murphy-911-love-story-fashion",
+        "https://www.marieclaire.com/fashion/love-story-carolyn-bessette-kennedy-wedding-dress-interview",
+        "https://www.whowhatwear.com/fashion/celebrity-style/carolyn-bessette-kennedy-wedding-dress"
+      ]
+    },
+    {
+      "title": "I Know What You Did Last Summer",
+      "slug": "i-know-what-you-did-last-summer",
+      "type": "film",
+      "years": "2025",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [
+        "Mari-An Ceo"
+      ],
+      "costume_source": "https://www.motionpictures.org/2025/07/i-know-what-you-did-last-summer-director-jennifer-kaytin-robinson-on-hooking-a-new-generation/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Friend",
+      "slug": "the-friend",
+      "type": "film",
+      "years": "2024",
+      "network": "Bleecker Street",
+      "costume_designers": [
+        "Stacey Battat"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_friend_2024/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Lazareth",
+      "slug": "lazareth",
+      "type": "film",
+      "years": "2024",
+      "network": "Vertical",
+      "costume_designers": [
+        "Erin Aldridge Orr"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/lazareth/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Wilds",
+      "slug": "the-wilds",
+      "type": "series",
+      "years": "2020–2022",
+      "network": "Amazon Prime Video",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-12-07",
+      "event": "Outing on the day of her Golden Globe nomination (Love Story)",
+      "place": "Not stated in the text I could read",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/sarah-pidgeon-carolyn-bessette-kennedy-yohji-yamamoto-vintage-black-dress-golden-globes-nomination/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11-30",
+      "event": "Gotham Film Awards 2026",
+      "place": "New York (Cipriani Wall Street)",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/open-toe-slingback-heels-sarah-pidgeon-2026",
+        "https://www.wmagazine.com/fashion/gotham-film-awards-2026-best-looks-red-carpet-dresses"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-11-17",
+      "event": "Chanel Watches & Fine Jewelry holiday dinner",
+      "place": "New York (Humm, West Village)",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/chanel-watches-fine-jewelry-dinner-humm-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-14",
+      "event": "78th Primetime Emmy Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/uk/fashion/red-carpet/emmy-awards-red-carpet-2026",
+        "https://www.jckonline.com/editorial-article/2026-emmys-jewelry-subdued/",
+        "https://www.marieclaire.com/fashion/celebrity-style/sarah-pidgeon-chanel-dress-emmys-2026-red-carpet-photos/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-08-19",
+      "event": "Out in New York (Khaite Astor dress, Balenciaga Rodeo bag)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sarah-pidgeon-love-story-khaite-balenciaga-bag"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-08-16",
+      "event": "Television Academy Televerse 26 festival, Love Story panel",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sarah-pidgeon-love-story-khaite-balenciaga-bag"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-02",
+      "event": "Love Story FYC screening event",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sarah-pidgeon-carolyn-bessette-kennedy-celebrity-style-yohji-yamamoto-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-06-01",
+      "event": "Gotham TV Awards 2026",
+      "place": "New York (Cipriani Wall Street)",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/sarah-pidgeon-backless-tom-ford-jumpsuit-2026-gotham-awards/",
+        "https://www.fashiontimes.com/7-celebrity-style-moments-2026-gotham-tv-awards-worth-obsessing-over-14394"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York (The Metropolitan Museum of Art)",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/sarah-pidgeon-loewe-outfit-met-gala-red-carpet-2026-photos/",
+        "https://vmagazine.com/article/the-best-dressed-women-at-the-2026-met-gala/",
+        "https://www.wmagazine.com/fashion/met-gala-2026-every-red-carpet-look-fashion"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026",
+      "event": "Out in red leather jacket and light-wash jeans with Chanel pre-fall 2026 accessories (worn before 2026-05-02)",
+      "place": "Not stated in the article",
+      "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/light-wash-jeans-metallic-heel-trend-sarah-pidgeon"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-29",
+      "event": "Love Story FYC screening",
+      "place": "New York (downtown Manhattan)",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sarah-pidgeon-jeans-celebrity-style-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-29",
+      "event": "Daytime press-tour outing (Chanel flap bag and Métiers d'Art cap-toe pumps)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sarah-pidgeon-jeans-celebrity-style-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-15",
+      "event": "Vanity Fair Oscar Party 2026",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/sarah-pidgeon-vanity-fair-oscar-after-party-2026-calvin-klein-dress",
+        "https://www.aol.com/articles/sarah-pidgeon-pays-homage-carolyn-160224537.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-14",
+      "event": "Chanel and Charles Finch Pre-Oscars Dinner",
+      "place": "Beverly Hills (Polo Lounge, The Beverly Hills Hotel)",
+      "kind": "event",
+      "articles": [
+        "https://www.aol.com/lifestyle/sarah-pidgeon-ditches-bra-sheer-213752798.html",
+        "https://www.bustle.com/style/chanel-2026-pre-oscars-dinner-best-dressed-celebrities",
+        "https://www.marieclaire.com/fashion/celebrity-style/sarah-pidgeon-chanel-90s-lace-slip-dress-trend-carolyn-bessette-kennedy"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-06",
+      "event": "Loewe Fall/Winter 2026 show, Paris Fashion Week",
+      "place": "Paris (Château de Vincennes)",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sarah-pidgeon-black-leather-coat-white-pants-loewe-show",
+        "https://coveteur.com/sarah-pidgeon-fashion-week-style",
+        "https://www.marieclaire.com/fashion/celebrity-style/sarah-pidgeon-loewe-fall-2026-scarf-coat-trend"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-01",
+      "event": "32nd Actor Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/best-dressed-actor-awards-2026",
+        "https://www.aol.com/articles/sarah-pidgeon-pretty-pink-balenciaga-231421006.html",
+        "https://www.aol.com/sarah-pidgeon-breaks-her-carolyn-003731710.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-26",
+      "event": "Prada Fall/Winter 2026 show, Milan Fashion Week",
+      "place": "Milan (Fondazione Prada)",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sarah-pidgeon-sweater-fringe-skirt-prada-show-milan-fashion-week",
+        "https://coveteur.com/sarah-pidgeon-fashion-week-style",
+        "https://www.marieclaire.com/fashion/celebrity-style/sarah-pidgeon-carolyn-bessette-kennedy-prada-bag-fall-2026-fashion-show"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-25",
+      "event": "Arriving in Milan for Milan Fashion Week",
+      "place": "Milan",
+      "kind": "street style",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/90s-black-stovepipe-jeans-outfit-sarah-pidgeon",
+        "https://www.yahoo.com/entertainment/celebrity/articles/carolyn-bessette-kennedy-wouldve-adored-183957570.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02",
+      "event": "Love Story press tour (black Jimmy Choo sandals)",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/sarah-pidgeon-carolyn-bessette-kennedy-outfit"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-03",
+      "event": "Love Story New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sarah-pidgeon-paul-kelly-love-story-premiere-new-york",
+        "https://www.thezoereport.com/culture/red-carpet-love-story-nyc-premiere",
+        "https://www.marieclaire.com/fashion/celebrity-style/sarah-pidgeon-love-story-nyc-premiere-chanel"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-16",
+      "event": "77th Tony Awards",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity/sarah-pidgeon-tony-awards"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
