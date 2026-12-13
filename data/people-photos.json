@@ -489,6 +489,20 @@
       "date": "2026-04-20",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg": {
+      "image": "people/charlizetheron-byphilipromano2-b5df05.jpg",
+      "w": 399,
+      "h": 600,
+      "title": "File:CharlizeTheron-byPhilipRomano2.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg",
+      "artist": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Charlize Theron at the NYC Premiere of \"The Odyssey\" - July 14, 2026",
+      "date": "2026-07-14",
+      "restrictions": null,
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -524,7 +538,8 @@
     "ella-rubin": "https://commons.wikimedia.org/wiki/File:Ella_Rubin_by_Gage_Skidmore.jpg",
     "elle-fanning": "https://commons.wikimedia.org/wiki/File:Elle_Fanning_by_Gage_Skidmore_2.jpg",
     "teyana-taylor": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(cropped).jpg",
-    "maya-hawke": "https://commons.wikimedia.org/wiki/File:Maya_Hawke_@_Sid_The_Cat_Auditorium.jpg"
+    "maya-hawke": "https://commons.wikimedia.org/wiki/File:Maya_Hawke_@_Sid_The_Cat_Auditorium.jpg",
+    "charlize-theron": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
