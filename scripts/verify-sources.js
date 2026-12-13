@@ -26,10 +26,15 @@ if (fs.existsSync(appDir)) for (const f of fs.readdirSync(appDir).filter((x) => 
   for (const a of d.appearances || []) for (const it of a.items || []) items.push({ title: `${d.celeb}: ${a.event}`, ...it });
 }
 const pages = new Map();
+// A host that answers 403 or 429 has refused us: its other pages aren't requested in this run.
+const refused = {};
 async function get(url) {
   if (!pages.has(url)) pages.set(url, (async () => {
+    const host = new URL(url).hostname;
+    if (refused[host]) return { status: refused[host] };
     try {
       const r = await fetch(url, { redirect: 'follow', headers: { 'user-agent': UA, accept: 'text/html' }, signal: AbortSignal.timeout(25000) });
+      if (r.status === 403 || r.status === 429) refused[host] = r.status;
       if (!r.ok) return { status: r.status };
       const html = await r.text();
       // Product links in the page count too: an article may link the product without naming the brand.

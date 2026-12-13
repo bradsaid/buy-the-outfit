@@ -1,0 +1,376 @@
+{
+  "titles": [
+    {
+      "slug": "running-point",
+      "title": "Running Point",
+      "type": "series",
+      "years": "2025–",
+      "network": "Netflix",
+      "costume_designers": [
+        "Salvador Pérez"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/articles/kate-hudson-running-point-fashion"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "kate-hudson",
+      "title": "running-point",
+      "character": "Isla Gordon",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Pilot",
+      "scene": "The opening sequence, as Isla introduces her family, in a black trouser suit",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Gabriela Hearst",
+          "name": "Double-breasted blazer",
+          "color": "Black",
+          "price": "$2,280 (Dec 2026)",
+          "product_url": "https://www.mytheresa.com/us/en/women/gabriela-hearst-angela-wool-blazer-black-p00756123",
+          "alt_urls": [
+            "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/blazers/angela-double-breasted-wool-crepe-blazer/1647597325727990"
+          ],
+          "status": "identified",
+          "source": "https://nz.news.yahoo.com/shop-kate-hudsons-officewear-wardrobe-160100232.html",
+          "source_note": "Harper's Bazaar UK (Hannah Thompson, via Yahoo NZ), identified, Mar 2025; the text links Mytheresa's Gabriela Hearst Angela wool blazer in black, and the photo is captioned episode 101. Hello! (Mar 2025) links Net-a-Porter's Angela double-breasted wool-crepe blazer for the same opening-scene black trouser suit, and costume designer Salvador Pérez told Netflix Tudum (Feb 2025) the opening look is a Gabriela Hearst suit. Product link is Gabriela Hearst's own Angela Blazer in Black Wool page; review (Dec 13): the shop link is now the Mytheresa page Harper's Bazaar UK links in its text, with Hello!'s Net-a-Porter link as the alt. The brand's current \"Angela Blazer in Black Sportswear Wool\" (https://gabrielahearst.com/products/angela-blazer-black-sportswear-wool) may be a newer cloth than the wool crepe she wore, so it isn't used",
+          "source_quote": "The double-breasted blazer … A classic staple of the corporate wardrobe, blazers feature heavily in Isla's day-to-day looks, and this Gabriela Hearst piece is an absolute classic.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Harper's Bazaar UK",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "title": "running-point",
+      "character": "Isla Gordon",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Pilot",
+      "scene": "Gold link earrings, worn with several of her outfits in the first episode",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Jenny Bird",
+          "name": "Link earrings",
+          "color": "Gold",
+          "price": null,
+          "product_url": "https://www.revolve.com/dp/JENR-WL147/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://nz.news.yahoo.com/shop-kate-hudsons-officewear-wardrobe-160100232.html",
+          "source_note": "Harper's Bazaar UK (Hannah Thompson, via Yahoo NZ), identified, Mar 2025; the text links this Revolve listing (item JENR-WL147) under the heading \"The gold earrings\"",
+          "source_quote": "Isla displays a covetable array of jewellery throughout the series, and this pair of large link earrings by Jenny Bird is a sleek staple, with the character wearing them with multiple outfits in episode one.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Harper's Bazaar UK",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "title": "running-point",
+      "character": "Isla Gordon",
+      "season": 1,
+      "episode": 3,
+      "episode_title": "The Travis Bugg Affair",
+      "scene": "Isla in a butter-yellow suit with a matching yellow top, blue pumps and a yellow Birkin",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Sandro",
+          "name": "Blazer",
+          "color": "Butter yellow",
+          "price": null,
+          "product_url": "https://www.yoox.com/us/49992410VN/item",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://nz.news.yahoo.com/shop-kate-hudsons-officewear-wardrobe-160100232.html",
+          "source_note": "Harper's Bazaar UK (Hannah Thompson, via Yahoo NZ), identified, Mar 2025; the text links YOOX item 49992410VN. Costume designer Salvador Pérez confirms the butter-yellow Sandro suit to Netflix Tudum (Feb 2025) and Marie Claire (Feb 2025) places it in episode three",
+          "source_quote": "An adopter of the butter-yellow trend, Isla shows up in episode three in a pastel-hued Sandro blazer and matching trousers, a look that stays right on theme with her rotation of colourful tailoring.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Harper's Bazaar UK",
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "pants",
+          "brand": "Sandro",
+          "name": "Matching trousers",
+          "color": "Butter yellow",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://nz.news.yahoo.com/shop-kate-hudsons-officewear-wardrobe-160100232.html",
+          "source_note": "Harper's Bazaar UK (Hannah Thompson, via Yahoo NZ), identified, Mar 2025; no product named or linked",
+          "source_quote": "An adopter of the butter-yellow trend, Isla shows up in episode three in a pastel-hued Sandro blazer and matching trousers, a look that stays right on theme with her rotation of colourful tailoring.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Harper's Bazaar UK"
+        },
+        {
+          "category": "top",
+          "brand": "Jacquemus",
+          "name": "Matching top",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/articles/kate-hudson-running-point-fashion",
+          "source_note": "Costume designer Salvador Pérez to Netflix Tudum (Tara Bitran), Feb 2025; Marie Claire calls it a Jacquemus shirt",
+          "source_quote": "The yellow matching top was Jacquemus, and then she wore them with blue pumps.",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "bag",
+          "brand": "Hermès",
+          "name": "Birkin bag",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/articles/kate-hudson-running-point-fashion",
+          "source_note": "Costume designer Salvador Pérez to Netflix Tudum (Tara Bitran), Feb 2025; borrowed from Mindy Kaling's collection, so not sold",
+          "source_quote": "I borrowed her yellow Birkin bag from Mindy’s closet.",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "title": "running-point",
+      "character": "Isla Gordon",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "In a scene with Ali, in a crimson velvet dress and over-the-knee boots",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Ulla Johnson",
+          "name": "Velvet dress",
+          "color": "Carnelian",
+          "price": null,
+          "product_url": "https://www.modaoperandi.com/women/p/ulla-johnson/cornelia-midi-dress/603094",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/817591/running-point-kate-hudson-outfits-fashion/",
+          "source_note": "Hello! (Hollie Brotherton), identified, Mar 2025; the text links The Outnet's Ulla Johnson Cornelia Ruched Velvet Midi Dress (that page is now gone). Moda Operandi's page is the same Cornelia Ruched Velvet Midi Dress, red (designer color Carnelian), sold out in every size. Marie Claire (Feb 2025) also names the ruched velvet Ulla Johnson dress",
+          "source_quote": "Isla looked red hot in her crimson velvet dress by Ulla Johnson, which is cut with beautiful draping and features artfully flattering ruching down the bodice.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "sold_out",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "boots",
+          "brand": "Schutz",
+          "name": "Over-the-knee boots",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/running-point-netflix-isla-gordon-style/",
+          "source_note": "Marie Claire (Hanna Lustig), identified in the text and a photo caption, Feb 2025; no model named",
+          "source_quote": "Or, a ruched velvet Ulla Johnson dress juxtaposed with over-the-knee dominatrix boots from Schutz.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "title": "running-point",
+      "character": "Isla Gordon",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "At the office with a coffee, in an ivory blazer and trousers",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Favorite Daughter",
+          "name": "The Favorite Blazer",
+          "color": "Ivory",
+          "price": null,
+          "product_url": "https://www.shopbop.com/favorite-blazer-daughter/vp/v=1/1586891125.htm",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://shopfavoritedaughter.substack.com/p/every-favorite-daughter-look-kate",
+          "source_note": "Favorite Daughter (the maker), its own newsletter, Apr 2026; its caption links The Favorite Blazer in ivory (the brand's page is now gone). Shopbop's page is The Favorite Blazer in Ivory",
+          "source_quote": "Every Favorite Daughter Look Kate Hudson Wore in Running Point Season 2 … THE FAVORITE BLAZER",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "pants",
+          "brand": "Favorite Daughter",
+          "name": "The Favorite Pant",
+          "color": "Ivory",
+          "price": null,
+          "product_url": "https://www.shopbop.com/favorite-pant-daughter/vp/v=1/1524599534.htm",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://shopfavoritedaughter.substack.com/p/every-favorite-daughter-look-kate",
+          "source_note": "Favorite Daughter (the maker), its own newsletter, Apr 2026; its caption links The Favorite Pant in ivory (the brand's page is now gone). Shopbop's page is The Favorite Pants in Ivory, sold out",
+          "source_quote": "Every Favorite Daughter Look Kate Hudson Wore in Running Point Season 2 … THE FAVORITE PANT",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "sold_out",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "title": "running-point",
+      "character": "Isla Gordon",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Isla in chunky gold hoop earrings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Hyperbole Accessories",
+          "name": "Chunky Gold Hoops",
+          "color": "Gold",
+          "price": "$40 (Dec 2026)",
+          "product_url": "https://hyperboleaccessories.com/products/chunky-gold-hoops",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://hyperboleaccessories.com/pages/as-seen-on-celebrities",
+          "source_note": "Hyperbole Accessories (the maker), its own \"As Seen On Celebrities\" page and product page, Dec 2026; no scene or episode given",
+          "source_quote": "Chunky Gold Hoops - As Seen On Kate Hudson in Running Point on Netflix.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "brand_in_link": "https://hyperboleaccessories.com/products/chunky-gold-hoops",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "title": "running-point",
+      "character": "Isla Gordon",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Isla in faceted gold hoop earrings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Hyperbole Accessories",
+          "name": "Faceted Gold Hoops",
+          "color": "Gold",
+          "price": "$35 (Dec 2026)",
+          "product_url": "https://hyperboleaccessories.com/products/faceted-gold-hoops",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://hyperboleaccessories.com/pages/as-seen-on-celebrities",
+          "source_note": "Hyperbole Accessories (the maker), its own \"As Seen On Celebrities\" page and product page, Dec 2026; no scene or episode given",
+          "source_quote": "Faceted Gold Hoops As Seen On Kate Hudson in Running Point on Netflix",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "brand_in_link": "https://hyperboleaccessories.com/products/faceted-gold-hoops",
+          "link_status": "sold_out",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "title": "running-point",
+      "character": "Isla Gordon",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Isla in a gold dew-drop necklace",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "Hyperbole Accessories",
+          "name": "Dew Drop Necklace",
+          "color": "Gold",
+          "price": "$120 (Dec 2026)",
+          "product_url": "https://hyperboleaccessories.com/products/dew-drop-necklace-as-seen-on-kate-hudson",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://hyperboleaccessories.com/pages/as-seen-on-celebrities",
+          "source_note": "Hyperbole Accessories (the maker), its own \"As Seen On Celebrities\" page and product page, Dec 2026; no scene or episode given",
+          "source_quote": "Dew Drop Necklace - As Seen On Kate Hudson in Running Point on Netflix",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "brand_in_link": "https://hyperboleaccessories.com/products/dew-drop-necklace-as-seen-on-kate-hudson",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "title": "running-point",
+      "character": "Isla Gordon",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Isla in a two-stone moonstone and labradorite ring",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "Hyperbole Accessories",
+          "name": "Gemma Ring - Moonstone + Labradorite",
+          "color": "Gold with moonstone and labradorite",
+          "price": "$40 (Dec 2026)",
+          "product_url": "https://hyperboleaccessories.com/products/gemma-ring-moonstone-labradorite",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://hyperboleaccessories.com/pages/as-seen-on-celebrities",
+          "source_note": "Hyperbole Accessories (the maker), its own \"As Seen On Celebrities\" page and product page, Dec 2026; no scene or episode given",
+          "source_quote": "Kate Hudson in Gemma Ring Moonstone and Labradorite for Running Point on Netflix",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "brand_in_link": "https://hyperboleaccessories.com/products/gemma-ring-moonstone-labradorite",
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        }
+      ]
+    }
+  ]
+}

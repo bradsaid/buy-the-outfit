@@ -123,13 +123,18 @@ async function main() {
   const lastHit = {};
   let ok = 0, failed = 0, skipped = 0, switched = 0;
 
+  // A host that answers 403 or 429 has refused us: no further requests to it in this run.
+  const refused = {};
   async function politeGet(url, accept) {
     // At least 2 seconds between requests to any one host.
     const host = new URL(url).hostname;
+    if (refused[host]) throw new Error(`page HTTP ${refused[host]} (host refused earlier in this run; not retried)`);
     const wait = (lastHit[host] || 0) + 2000 - Date.now();
     if (wait > 0) await sleep(wait);
     lastHit[host] = Date.now();
-    return get(url, accept);
+    const res = await get(url, accept);
+    if (res.status === 403 || res.status === 429) refused[host] = res.status;
+    return res;
   }
 
   // Finds the product photo on a store page, checking the page is the product.

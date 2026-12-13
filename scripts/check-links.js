@@ -8,6 +8,7 @@
 //   node scripts/check-links.js --stores-only            # store links only
 //   node scripts/check-links.js <celeb-slug>             # one person
 //   node scripts/check-links.js --stores-only --write    # also record link_status on each piece
+//   node scripts/check-links.js <slug> --skip-host=a.com,b.com   # don't request sites that refused another script today
 //
 // A store link is also flagged when it redirects to another color, or to a page with no product on
 // it (a category or home page), and its schema.org availability is read for sold-out pieces.
@@ -24,6 +25,8 @@ const args = process.argv.slice(2);
 const storesOnly = args.includes('--stores-only');
 const WRITE = args.includes('--write');
 const only = args.find((a) => !a.startsWith('--'));
+// --skip-host=a.com,b.com: sites that refused another script today (403/429) aren't requested again.
+const SKIP = new Set((args.find((a) => a.startsWith('--skip-host=')) || '').slice('--skip-host='.length).split(',').filter(Boolean));
 const TODAY = new Date().toLocaleDateString('en-CA');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const files = ['titles', 'appearances'].flatMap((d) => fs.readdirSync(path.join(ROOT, 'data', d)).filter((x) => x.endsWith('.json')).map((f) => {
@@ -151,6 +154,7 @@ function record() {
   await Promise.all(Array.from({ length: 6 }, async () => {
     while (sites.length) {
       const list = sites.shift();
+      if (SKIP.has(new URL(list[0].url).hostname)) { for (const l of list) { l.status = 429; l.note = 'not tried: the site refused another script earlier (--skip-host)'; } continue; }
       for (const l of list) {
         await check(l);
         if (l.status === 429) { for (const rest of list.slice(list.indexOf(l) + 1)) { rest.status = 429; rest.note = 'not tried: the site asked us to slow down'; } break; }

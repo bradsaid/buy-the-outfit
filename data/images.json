@@ -791,6 +791,27 @@
       "h": 512,
       "source": "https://cdn.modaoperandi.com/assets/images/products/1060732/708776/medium_toteme-black-slingback-mary-janes.jpg?_v=1785520716",
       "fetched": "2026-12-13"
+    },
+    "https://www.modaoperandi.com/women/p/ulla-johnson/cornelia-midi-dress/603094": {
+      "image": "products/ulla-johnson-velvet-dress-cab3d5.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/963489/603094/medium_ulla-johnson-red-cornelia-midi-dress.jpg?_v=0",
+      "fetched": "2026-12-13"
+    },
+    "https://www.shopbop.com/favorite-blazer-daughter/vp/v=1/1586891125.htm": {
+      "image": "products/favorite-daughter-the-favorite-blazer-8a6abc.jpg",
+      "w": 338,
+      "h": 600,
+      "source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/favdr/favdr300021a530/favdr300021a530_1681398307090_2-0.jpg",
+      "fetched": "2026-12-13"
+    },
+    "https://www.shopbop.com/favorite-pant-daughter/vp/v=1/1524599534.htm": {
+      "image": "products/favorite-daughter-the-favorite-pant-5b46ed.jpg",
+      "w": 338,
+      "h": 600,
+      "source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/favdr/favdr300011a530/favdr300011a530_1703169182811_2-0.jpg",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1782,6 +1803,54 @@
       "reason": "page HTTP 403",
       "label": "Christian Louboutin Rosalie sandals",
       "file": "data/appearances/simone-ashley.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.mytheresa.com/us/en/women/gabriela-hearst-angela-wool-blazer-black-p00756123": {
+      "reason": "page title doesn't name the product: \"Women's Luxury Fashion & Designer Shopping | Mytheresa\"",
+      "label": "Gabriela Hearst Double-breasted blazer",
+      "file": "data/titles/running-point.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/blazers/angela-double-breasted-wool-crepe-blazer/1647597325727990": {
+      "reason": "page HTTP 403",
+      "label": "Gabriela Hearst Double-breasted blazer",
+      "file": "data/titles/running-point.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.revolve.com/dp/JENR-WL147/": {
+      "reason": "fetch failed",
+      "label": "Jenny Bird Link earrings",
+      "file": "data/titles/running-point.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.yoox.com/us/49992410VN/item": {
+      "reason": "page HTTP 403",
+      "label": "Sandro Blazer",
+      "file": "data/titles/running-point.json",
+      "tried": "2026-12-13"
+    },
+    "https://hyperboleaccessories.com/products/chunky-gold-hoops": {
+      "reason": "page HTTP 429",
+      "label": "Hyperbole Accessories Chunky Gold Hoops",
+      "file": "data/titles/running-point.json",
+      "tried": "2026-12-13"
+    },
+    "https://hyperboleaccessories.com/products/faceted-gold-hoops": {
+      "reason": "page HTTP 429",
+      "label": "Hyperbole Accessories Faceted Gold Hoops",
+      "file": "data/titles/running-point.json",
+      "tried": "2026-12-13"
+    },
+    "https://hyperboleaccessories.com/products/dew-drop-necklace-as-seen-on-kate-hudson": {
+      "reason": "page HTTP 429",
+      "label": "Hyperbole Accessories Dew Drop Necklace",
+      "file": "data/titles/running-point.json",
+      "tried": "2026-12-13"
+    },
+    "https://hyperboleaccessories.com/products/gemma-ring-moonstone-labradorite": {
+      "reason": "page HTTP 429",
+      "label": "Hyperbole Accessories Gemma Ring - Moonstone + Labradorite",
+      "file": "data/titles/running-point.json",
       "tried": "2026-12-13"
     }
   }
