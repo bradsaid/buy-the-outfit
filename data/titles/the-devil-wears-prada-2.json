@@ -110,11 +110,13 @@
           "name": "Niki Patchwork Embroidered Maxi Dress",
           "color": "Aurora Multi",
           "price": null,
-          "product_url": "https://fashionclinic.com/products/gabriela-hearst-aurora-multi-niki-patchwork-maxi-dress-2254548e009amu",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-anne-hathaway-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Gabriela Hearst dress in a colorful patchwork pattern; W and Hello! (Nov 2025) both link the Niki Patchwork Embroidered Maxi Dress in Aurora Multi Linen"
+          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Gabriela Hearst dress in a colorful patchwork pattern; W and Hello! (Nov 2025) both link the Niki Patchwork Embroidered Maxi Dress in Aurora Multi Linen",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "bag",
@@ -152,8 +154,7 @@
           "source": "https://www.grazia.my/fashion/the-devil-wears-prada-2-is-finally-here-heres-all-the-exact-outfits/",
           "source_note": "Grazia (Hitanshi Kamdar), May 2026, links the Marlo Laz Squash Blossom Bead Choker; W Magazine (Oct 2025) names a beaded choker by Marlo Laz in this look"
         }
-      ],
-      "instagram": "https://www.instagram.com/p/DMYRV53pNPn/"
+      ]
     },
     {
       "celeb": "anne-hathaway",
@@ -280,16 +281,17 @@
         {
           "category": "sunglasses",
           "brand": "Dior",
-          "name": "DiorPacific B4I",
+          "name": "DiorPacific sunglasses",
           "color": "Black",
           "price": null,
-          "product_url": "https://www.dior.com/en_us/fashion/products/DPFCB4IQR_10A1",
-          "alt_urls": [
-            "https://www.neimanmarcus.com/p/dior-diorpacific-b4i-sunglasses-prod284830690"
-          ],
+          "product_url": null,
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/845722/the-devil-wears-prada-2-outfits-how-to-shop-fashion-looks",
-          "source_note": "Hello! (Leanne Bayley), Nov 2025: Emily wears the DiorPacific sunglasses in this scene, linked in the text to the DiorPacific B4I; Harper's Bazaar (Jul 2025) describes black oval shades"
+          "source_note": "Hello! (Leanne Bayley), Nov 2025, names DiorPacific sunglasses in this scene; it links the B4I but describes the B1U, so the model is unclear. Harper's Bazaar (Jul 2025) describes black oval shades.",
+          "photo": false,
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "bag",
@@ -447,13 +449,17 @@
           "category": "ring",
           "brand": "Briony Raymond",
           "name": "Slim Sloan Diamond Ring",
-          "color": "18k white gold",
+          "color": "White gold",
           "price": "$12,650 (Apr 2026)",
           "product_url": "https://brionyraymond.com/products/slim-sloan-diamond-ring",
           "alt_urls": [],
           "status": "identified",
           "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
-          "source_note": "INSTORE (Beth Bernstein), Aug 2025: with a purple shirt and leather skirt, a Briony Raymond white gold Slim Sloan Diamond Ring; Grazia (May 2026) links the Slim Sloan Diamond Ring in this look; price from JCK (Karen Dybis), Apr 2026"
+          "source_note": "INSTORE (Beth Bernstein), Aug 2025: with a purple shirt and leather skirt, a Briony Raymond white gold Slim Sloan Diamond Ring; Grazia (May 2026) links the Slim Sloan Diamond Ring in this look; price from JCK (Karen Dybis), Apr 2026",
+          "photo": false,
+          "source_quote": "With a purple shirt, leather skirt and camel coat, Streep wears ... a Briony Raymond white gold Slim Sloan Diamond Ring.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "other",

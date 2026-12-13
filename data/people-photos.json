@@ -418,10 +418,12 @@
     },
     "https://www.instagram.com/p/DVs3JDMDH2w/": {
       "checked": "2026-12-12",
-      "ok": true,
+      "ok": false,
       "account": "voguefrance",
       "caption": "@Zendaya est présente au défilé @LouisVuitton automne-hiver 2026-2027 au Louvre. Vidéo : @enzoply #pfw",
-      "review": "reports/instagram/DVs3JDMDH2w.jpg"
+      "review": "reports/instagram/DVs3JDMDH2w.jpg",
+      "rejected": "publication account (@voguefrance)",
+      "rejected_on": "2026-12-12"
     },
     "https://www.instagram.com/p/C6JiSo5AztA/": {
       "checked": "2026-12-12",
@@ -439,10 +441,12 @@
     },
     "https://www.instagram.com/p/DMYRV53pNPn/": {
       "checked": "2026-12-12",
-      "ok": true,
+      "ok": false,
       "account": "annehathaway",
       "caption": "👠👠 #dwp2",
-      "review": "reports/instagram/DMYRV53pNPn.jpg"
+      "review": "reports/instagram/DMYRV53pNPn.jpg",
+      "rejected": "caption ('#dwp2') doesn't tie it to this scene; matched by eye",
+      "rejected_on": "2026-12-12"
     },
     "https://www.instagram.com/p/Db11D6qjMdP/": {
       "checked": "2026-12-12",
@@ -474,10 +478,12 @@
     },
     "https://www.instagram.com/p/DWiBGn0lJAH/": {
       "checked": "2026-12-12",
-      "ok": true,
+      "ok": false,
       "account": "whowhatwear",
       "caption": "Gird your loins! The press tour for #TheDevilWearsPrada2 has officially commenced in Mexico City. @annehathaway , wearing @schiaparelli , made an appearance with Meryl Streep, in custom @dolcegabbana , at La Casa Azul today. photos: @20thcenturystudiosla",
-      "review": "reports/instagram/DWiBGn0lJAH.jpg"
+      "review": "reports/instagram/DWiBGn0lJAH.jpg",
+      "rejected": "publication account (@whowhatwear); photos credited to the studio",
+      "rejected_on": "2026-12-12"
     },
     "https://www.instagram.com/p/C6WddHcOkDP/": {
       "checked": "2026-12-12",
@@ -495,10 +501,12 @@
     },
     "https://www.instagram.com/p/DgYw4l8BWtR/": {
       "checked": "2026-12-12",
-      "ok": true,
+      "ok": false,
       "account": "instylemagazine",
       "caption": "Scream queen #IndeNavarette did what what she does best on the #GothamAwards red carpet in @maisonalaia 🎞️ @sydney.somerville",
-      "review": "reports/instagram/DgYw4l8BWtR.jpg"
+      "review": "reports/instagram/DgYw4l8BWtR.jpg",
+      "rejected": "publication account (@instylemagazine)",
+      "rejected_on": "2026-12-12"
     },
     "https://www.instagram.com/p/DR_PWOgDlvU/": {
       "checked": "2026-12-12",
@@ -544,10 +552,12 @@
     },
     "https://www.instagram.com/p/DOeQozljCVA/": {
       "checked": "2026-12-12",
-      "ok": true,
+      "ok": false,
       "account": "britishvogue",
       "caption": "To follow her lingerie-inspired look earlier today, #MargotRobbie stepped out this evening on the red carpet at the London premiere of her new film, #ABigBoldBeautifulJourney , wearing a sheer gown from Armani Privé SS25 couture collection.",
-      "review": "reports/instagram/DOeQozljCVA.jpg"
+      "review": "reports/instagram/DOeQozljCVA.jpg",
+      "rejected": "publication account (@britishvogue)",
+      "rejected_on": "2026-12-12"
     },
     "https://www.instagram.com/p/DWyxLYniL9h/": {
       "checked": "2026-12-12",
@@ -586,17 +596,21 @@
     },
     "https://www.instagram.com/p/DAg2BCaT-az/": {
       "checked": "2026-12-12",
-      "ok": true,
+      "ok": false,
       "account": "negar_ali_kline",
       "caption": "Some #bts and a few favorite costume moments from #nobodywantsthis",
-      "review": "reports/instagram/DAg2BCaT-az.jpg"
+      "review": "reports/instagram/DAg2BCaT-az.jpg",
+      "rejected": "general BTS carousel opening on a studio still; matched by eye",
+      "rejected_on": "2026-12-12"
     },
     "https://www.instagram.com/p/De-bioQI1yw/": {
       "checked": "2026-12-12",
-      "ok": true,
+      "ok": false,
       "account": "thesetsetofficial",
       "caption": "Warning! This video contains @nobodywantsthisofficial spoilers! Three seasons into the Netflix show, audiences may feel they know what to expect from its leading ladies’ wardrobes. But the latest season brought up a development that costume designer Negar Ali Kline ( @negar_ali_kline ) was keen to make sure Joanne was caught off guard for—right down to her outfit. Read more on thesetset.com",
-      "review": "reports/instagram/De-bioQI1yw.jpg"
+      "review": "reports/instagram/De-bioQI1yw.jpg",
+      "rejected": "publication account (@thesetsetofficial); show footage",
+      "rejected_on": "2026-12-12"
     },
     "https://www.instagram.com/p/DQILrKNkQBI/": {
       "checked": "2026-12-12",

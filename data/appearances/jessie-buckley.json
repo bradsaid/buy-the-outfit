@@ -126,14 +126,18 @@
         {
           "category": "jeans",
           "brand": "Proenza Schouler",
-          "name": "Fontana Jean in Black Rigid Denim",
-          "color": "Black",
-          "price": "$295 (Dec 2026)",
-          "product_url": "https://www.proenzaschouler.com/products/fontana-jean-in-black-rigid-denim-black",
+          "name": "Fontana jean",
+          "color": "Dark wash",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.womanandhome.com/fashion/fashion-news/jessie-buckley-barrel-leg-jeans-teal-cardigan/",
-          "source_note": "Woman & Home (Charlie Elizabeth Culverhouse), identified and linked in the article text, Mar 2026"
+          "source_note": "Woman & Home (Charlie Elizabeth Culverhouse), Mar 2026. Its link goes to the Black Rigid version, which conflicts with the dark wash in its text.",
+          "photo": false,
+          "source_quote": "the Fontana jean by Proenza Schouler, her dark wash denim beautifully contrasted the rich teal of her knitwear",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     }

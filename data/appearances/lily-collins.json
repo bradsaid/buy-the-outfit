@@ -13,24 +13,30 @@
           "brand": "Ilkyaz Ozel",
           "name": "Antoinette Mini Dress",
           "color": "Hocus Pocus polka dot",
-          "price": "€1,180 (Dec 2026)",
-          "product_url": "https://ilkyazozel.com/products/antoinette-mini-dress-in-hocus-pocus",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/lily-collins-polka-dot-dress",
-          "source_note": "The Zoe Report (Gabriella Onessimo), named as the Antoinette Mini Dress in the Hocus Pocus print, Dec 2026; WWD (Julia Teti, Dec 2026) also names an Ilkyaz Ozel polka-dot dress"
+          "source_note": "The Zoe Report (Gabriella Onessimo), named as the Antoinette Mini Dress in the Hocus Pocus print, Dec 2026; WWD (Julia Teti, Dec 2026) also names an Ilkyaz Ozel polka-dot dress",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "shoes",
           "brand": "Gianvito Rossi",
-          "name": "Sofia Mule 95",
-          "color": "Silver",
-          "price": "$945 (Dec 2026)",
-          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10165.95RIC.GMETRAR.html",
+          "name": "Sofia mules",
+          "color": null,
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/lily-collins-polka-dot-dress",
-          "source_note": "The Zoe Report, named and linked in the article text as Gianvito Rossi Sofia mules, Dec 2026; WWD also credits Gianvito Rossi mules"
+          "source_note": "The Zoe Report, named and linked in the article text as Gianvito Rossi Sofia mules, Dec 2026; WWD also credits Gianvito Rossi mules",
+          "photo": false,
+          "source_quote": "Sheer black tights and Gianvito Rossi Sofia mules grounded the dress, echoing its darker accents",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "tights",
@@ -250,12 +256,14 @@
           "brand": "Souliers Martinez",
           "name": "Flamenca",
           "color": "White leather",
-          "price": "€395 (Dec 2026)",
-          "product_url": "https://souliers-martinez.com/products/flamenca-white-leather-ballerina",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/lily-collins-souliers-martinez-ballet-flats-wimbledon-1237979310/",
-          "source_note": "Footwear News, identified as the white leather Souliers Martinez Flamenca Mary Janes, Jul 2025; Marie Claire (Jun 2026) links the white Flamenca flats in its text"
+          "source_note": "Footwear News, identified as the white leather Souliers Martinez Flamenca Mary Janes, Jul 2025; Marie Claire (Jun 2026) links the white Flamenca flats in its text",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "dress",

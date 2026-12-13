@@ -56,8 +56,7 @@
           "source": "https://www.hola.com/us-es/moda/20261201938437/de-zoe-saldana-a-inde-navarrette-las-mejor-vestidas-de-los-premios-gotham-2026/",
           "source_note": "¡HOLA! (Spanish edition), identified, Dec 2026"
         }
-      ],
-      "instagram": "https://www.instagram.com/p/DgYw4l8BWtR/"
+      ]
     },
     {
       "date": "2026-11-02",
@@ -73,12 +72,12 @@
           "color": "Black and white",
           "price": "$120 (Nov 2026)",
           "product_url": "https://www.adidas.com/us/adisignature-vista-wind-track-jacket/LF3022.html",
-          "alt_urls": [
-            "https://www.unisportstore.com/jackets/adidas-originals-adisignature-vista-wind-track-jacket/486060/"
-          ],
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/inde-navarrette-adidas-tracksuit-windbreaker-shorts-heels/",
-          "source_note": "Marie Claire, identified with a link to this product (styled by Enrique Melendez), Nov 2026"
+          "source_note": "Marie Claire, identified with a link to this product (styled by Enrique Melendez), Nov 2026",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "shorts",
@@ -144,12 +143,12 @@
           "color": "Platinum",
           "price": null,
           "product_url": "https://www.tiffany.com/jewelry/rings/schlumberger-bird-on-a-rock-platinum-diamond-rings-75366337.html",
-          "alt_urls": [
-            "https://www.international.tiffany.com/jewelry/rings/bird-on-a-rock-by-tiffany-wings-wide-ring-GRP13133/"
-          ],
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
-          "source_note": "Complex, identified, Sep 2026"
+          "source_note": "Complex, identified, Sep 2026",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "necklace",

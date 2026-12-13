@@ -646,14 +646,18 @@
         {
           "category": "jacket",
           "brand": "Vassilis Zoulias",
-          "name": "Vertigo short jacket",
-          "color": "Yellow floral",
-          "price": "€520 (Dec 2026)",
-          "product_url": "https://vassiliszoulias.com/collections/emily-in-paris/products/vertigo-short-jacket",
+          "name": "Cape",
+          "color": null,
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
-          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022, Patricia Field's favorite season 2 looks: in episode 4 Emily wears a 'Vassilis Zoulias cape', linked in the text to this jacket. Vassilis Zoulias lists it in its own 'Emily in Paris' collection ('Spotted on Emily'); Variety's still matches the brand's photo."
+          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022. Bustle (Dec 2021) calls it a 'Vassilis Zoulias jacket'. Variety's link goes to the brand's Vertigo short jacket, but the text says cape.",
+          "photo": false,
+          "source_quote": "Emily wears a detailed outfit full of patterns and color — a Marie Katrantzou dress, Vassilis Zoulias cape, brown Scorpios boots and a checkered hat from Shein",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "dress",
@@ -770,15 +774,18 @@
         {
           "category": "jacket",
           "brand": "Possery",
-          "name": "Chemisette en Cuir Sabadell Waxy",
-          "color": "Jaune",
-          "price": "€987 (Dec 2026)",
-          "product_url": "https://possery.com/en/products/chemisette-en-cuir-sabadell-waxy",
+          "name": "Sabadell Waxy leather jacket",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "photo": false,
-          "status": "confirmed",
+          "status": "identified",
           "source": "https://fashionunited.com/news/fashion/emily-in-paris-who-wears-what-in-season-4/2024082361542",
-          "source_note": "FashionUnited (Julia Garel), Aug 23, 2024: Emily 'rocks the Sabadell Waxy leather jacket by Parisian brand Possery.' Possery's own page says the Sabadell Waxy was seen in Emily in Paris in yellow (jaune). Marie Claire UK (Aug 2024) puts the all-yellow look in the first episode."
+          "source_note": "FashionUnited (Julia Garel), Aug 23, 2024. W Magazine (June 5, 2024) places 'a yellow wax jacket from Possery' in the all-yellow look. Possery's own shop prices in euros.",
+          "source_quote": "Lily Collins, a.k.a. Emily Cooper, rocks the Sabadell Waxy leather jacket by Parisian brand Possery.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "top",
@@ -865,14 +872,18 @@
         {
           "category": "bag",
           "brand": "Ozias",
-          "name": "The Panther",
+          "name": "Fur-lined shoulder bag",
           "color": "Black",
-          "price": "€1,490 (Dec 2026)",
-          "product_url": "https://ozias.fr/products/the-panther?variant=45215016026378",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
-          "source": "https://www.russh.com/emily-in-paris-season-4-where-to-buy/",
-          "source_note": "RUSSH (Cassandra Dimitroff), Sep 16, 2024, links 'Ozias bag' in its text to Ozias's The Panther for this look. W Magazine (June 2024) calls it 'a fur-lined shoulder bag from Ozias' and Marie Claire UK (Aug 2024) 'a black Ozias handbag'; W's still matches the brand's photo."
+          "source": "https://www.wmagazine.com/culture/emily-in-paris-season-4-fashion-style-where-to-find",
+          "source_note": "W Magazine (Carolyn Twersky Winkler), June 5, 2024. Marie Claire UK (Aug 2024) calls it 'a black Ozias handbag'. RUSSH links The Panther, but its text says only 'Ozias bag', and Ozias's shop is in euros.",
+          "photo": false,
+          "source_quote": "Emily wears a Miu Miu red leather jacket, floral black and white tie, checked shirt from Ralph Lauren spring 2014, and a fur-lined shoulder bag from Ozias.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "jacket",
@@ -913,12 +924,14 @@
           "brand": "Ottoman Hands",
           "name": "Aristea Pearl and Gold Bead Hoop Earrings",
           "color": "Gold",
-          "price": "£69 (Dec 2026)",
-          "product_url": "https://www.ottomanhands.com/products/aristea-earrings",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.ottomanhands.com/products/aristea-earrings",
-          "source_note": "Ottoman Hands' own product page: 'As worn by Lily Collins on Netflix's Emily in Paris.' HELLO! (Dulcie Troup, Jan 2023, written in partnership with an advertiser) lists them 'AS WORN BY EMILY' with a still of the scene."
+          "source_note": "Ottoman Hands' own product page: 'As worn by Lily Collins on Netflix's Emily in Paris.' HELLO! (Dulcie Troup, Jan 2023, written in partnership with an advertiser) lists them 'AS WORN BY EMILY' with a still of the scene.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -935,12 +948,14 @@
           "brand": "Ottoman Hands",
           "name": "Jale Antique Gold Hoop Earrings",
           "color": "Gold",
-          "price": "£49 (Dec 2026)",
-          "product_url": "https://www.ottomanhands.com/products/jale-antique-hoop-earrings",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.hellomagazine.com/fashion/20230127162882/ottoman-hands-seen-emily-in-paris/",
-          "source_note": "HELLO! (Dulcie Troup), Jan 27, 2023, written in partnership with an advertiser: 'AS WORN BY EMILY: Jale Antique Gold Hoop Earrings', with a still of the scene. Ottoman Hands lists them in its 'Emily in Paris Jewellery' collection with a photo of Collins wearing them."
+          "source_note": "HELLO! (Dulcie Troup), Jan 27, 2023, written in partnership with an advertiser: 'AS WORN BY EMILY: Jale Antique Gold Hoop Earrings', with a still of the scene. Ottoman Hands lists them in its 'Emily in Paris Jewellery' collection with a photo of Collins wearing them.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -957,12 +972,14 @@
           "brand": "Ottoman Hands",
           "name": "Tesoro Chain Drop Earrings",
           "color": "Gold",
-          "price": "£49 (Dec 2026)",
-          "product_url": "https://www.ottomanhands.com/products/tesoro-hand-hammered-double-chain-drop-earrings",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.hellomagazine.com/fashion/20230127162882/ottoman-hands-seen-emily-in-paris/",
-          "source_note": "HELLO! (Dulcie Troup), Jan 27, 2023, written in partnership with an advertiser: 'AS WORN BY EMILY: Tesoro Hand-Hammered Earrings', with a still of the scene. Ottoman Hands lists them in its 'Emily in Paris Jewellery' collection with a photo of Collins wearing them."
+          "source_note": "HELLO! (Dulcie Troup), Jan 27, 2023, written in partnership with an advertiser: 'AS WORN BY EMILY: Tesoro Hand-Hammered Earrings', with a still of the scene. Ottoman Hands lists them in its 'Emily in Paris Jewellery' collection with a photo of Collins wearing them.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     }

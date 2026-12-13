@@ -11,16 +11,18 @@
         {
           "category": "dress",
           "brand": "Emilia Wickstead",
-          "name": "Neelam Dress",
-          "color": "Lemon Moire Mikado",
+          "name": "Moiré dress",
+          "color": "Lemon yellow",
           "price": null,
-          "product_url": "https://emiliawickstead.com/products/neelam-dress-lemon-moire-mikado",
-          "alt_urls": [
-            "https://overthemoon.com/products/neelam-dress-lemon-moire-mikado"
-          ],
+          "product_url": null,
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/ella-bright-off-campus-lemon-yellow-color-trend/",
-          "source_note": "Marie Claire US (Meguire Hennes), identified with a product link under its text, May 2026; Fashion Times also names Emilia Wickstead moiré, May 2026"
+          "source_note": "Marie Claire US (Meguire Hennes), May 22, 2026 ('Ella Bright Is an It Girl to Watch in the Lemon Yellow Color Trend'). The Neelam Dress is named only in its product box.",
+          "photo": false,
+          "source_quote": "Croysdill sourced Emilia Wickstead ... for a fitted, four-figure style sculpted from silky-smooth moiré fabric.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "bag",

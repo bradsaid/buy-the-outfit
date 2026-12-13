@@ -60,6 +60,28 @@ A person with a browser can check them; `node scripts/check-links.js --stores-on
 - **Jennifer Aniston, Friends:** one bridesmaid dress may be from S7E24, not S7E23.
 - **Selena Gomez, Fast Company festival look:** the event has only a month, and the look is hidden because nothing in it can be linked.
 
+## After the Grok review (Dec 12, phase 1)
+
+Every item Grok raised was rechecked against its source page before anything changed. The record is in `scripts/fixes/2026-12-12-grok-review.js`, with the quote each decision rests on.
+
+- **Photo files:** 17 photo files had never been committed, so the live site lacked them. They're committed now, and the build stops if any photo the data lists is missing (`node scripts/check-assets.js` also catches files that exist but aren't committed).
+- **Commons photo removed:** Anne Hathaway "pregnant at NYFW 2026" (private life).
+- **Other countries' stores:** Grok found 7. A full sweep of all 136 store hosts found 13 more pages priced in EUR, GBP, NZD or SGD (Possery, Ozias, Vassilis Zoulias, Ottoman Hands ×3, Violante Nessi ×2, Souliers Martinez, Ilkyaz Ozel, Homebodii, Simone Jewels, Fashion Clinic), a store in Oman (Stella McCartney tee) and Bulgari's Irish and international pages. All of these are unlinked. Euro prices beside US links were cleared, and 7 foreign backup links were removed.
+- **Names that were only in a link or shop box:** each piece now uses the name the article's text gives (e.g. "Satin bra", "Moiré dress", "Mesh midi skirt", "Cape", "Fur-lined shoulder bag") and is unlinked. The Whistles boot and the Frankies bikini names were only in shop boxes, so the boot was removed and the bikini became one unlinked "Bikini set".
+- **Hedged:** the Schutz Roslyn wedges ("appeared to be wearing") were removed.
+- **Colors:** each color is now the one the source text states, or blank.
+  - **Where Grok was wrong:** the text supports Anne's Aquazzura (Marie Claire: "peony pink"), Meryl's Slim Sloan ring (INSTORE: "white gold" for this look; the yellow gold Grok saw is the camel-coat scene) and both of Sydney's Arcadie bags (Bustle: black). Those colors stay.
+  - **Changed:** Jessie's jeans ("dark wash", while the link was black rigid) and Lily's Sofia mules (text implies dark, the link was silver) lost their links. The Khaite Loulou sources disagree (brown vs. black), so its color is blank and it is unlinked.
+- **Sold out:** Sadie Sink's Prada pumps (no US page) and Reese's Victoria Beckham Eve dress (the fig page redirects to a dead black page) are marked `link_status: sold_out`, and the &Daughter argyle crewneck is sold out at FWRD.
+- **Instagram embeds:** 7 removed. Five are from publication accounts (@voguefrance, @whowhatwear, @instylemagazine, @britishvogue, @thesetsetofficial). The other two were tied to their looks by eye: @annehathaway DMYRV53pNPn, and @negar_ali_kline's BTS carousel, which also opens on a studio still. @annehathaway DaQFY10Krg7 stays, because the source articles for that look embed it.
+- **Pages:** 11 appearances now have nothing to buy and drop off the site until sold-out pieces are shown (phase 2/3).
+
+### Needs a person with a browser
+- **Euphoria S3, Frankies bikini set:** check whether revolve.com (US) sells FRBI-WX1282 and FRBI-WX1283. Revolve refuses scripts. Even then, the style names are only in RUSSH's shop links.
+- **Millie Bobby Brown, Manière De Voir Martine jumpsuit:** now linked to Nordstrom US, which serves scripts a bot check. Confirm that the page loads and the item is in stock; us.manieredevoir.com refused us with 429.
+- **Margot Robbie, Khaite Clive boots:** Grok reads them as a mid-calf slouch boot, while every source says ankle boot and the linked page is the ankle style. Check a photo against both Khaite styles.
+- **Jessica McCormack Gypset hoops (Margot Robbie):** the store refused us, so we couldn't see which currency it charges in.
+
 ## Decisions for the operator
 - **UK store links:** removed on Dec 12 at the operator's request (4 main links and 6 backups). The Chloé cardigan now links Mytheresa US. Sydney Sweeney's Nov 4, 2025 Good Morning America look and Zendaya's Shanghai press-day look have nothing left to buy, so they're off the site. Source articles from UK outlets are unaffected.
 - **Amazon Associates tag:** not set yet, so Amazon links carry no tracking ID.

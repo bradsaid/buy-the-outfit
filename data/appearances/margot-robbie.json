@@ -118,7 +118,7 @@
         {
           "category": "boots",
           "brand": "Khaite",
-          "name": "Clive Ankle Boot",
+          "name": "Clive boots",
           "color": "Black",
           "price": "$1,680 (Mar 2026)",
           "product_url": "https://www.net-a-porter.com/en-us/shop/product/khaite/shoes/ankle/clive-leather-boots/46376663162859084",
@@ -127,7 +127,10 @@
           ],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/margot-robbie-black-mini-dress-leather-jacket-boots-los-angeles",
-          "source_note": "W Magazine, identified (Khaite's Clive boots), Mar 2026; Marie Claire calls them Khaite's black leather ankle boots; Who What Wear links this Net-a-Porter page on her Mar 28 rewear of the outfit"
+          "source_note": "W Magazine, identified (Khaite's Clive boots), Mar 2026; Marie Claire calls them Khaite's black leather ankle boots; Who What Wear links this Net-a-Porter page on her Mar 28 rewear of the outfit",
+          "source_quote": "Robbie upped the edge of her dress by pairing it with Khaite's Clive boots, a pointed-toe style",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "jacket",
@@ -235,14 +238,18 @@
         {
           "category": "shoes",
           "brand": "Khaite",
-          "name": "Loulou Sandal",
-          "color": "Cigar",
+          "name": "Loulou sandals",
+          "color": null,
           "price": "$920 (Sep 2025)",
-          "product_url": "https://www.neimanmarcus.com/p/khaite-loulou-nappa-leather-sandals-prod280280409",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/suede-pencil-skirt-margot-robbie",
-          "source_note": "Who What Wear, identified as Khaite's brown Loulou sandals with a link to the Cigar colorway, Sep 2025; Footwear News (WWD) names Loulou sandals in Cigar Leather"
+          "source_note": "Who What Wear, Sep 2025, says brown; Coveteur says black strappy heeled sandals for the same look, so the color is left open and the piece is not linked.",
+          "photo": false,
+          "source_quote": "She completed the outfit with Khaite's brown Loulou strappy sandals.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -279,8 +286,7 @@
           "source": "https://wwd.com/footwear-news/shoe-trends/margot-robbie-armani-prive-dress-aquazzura-sandals-london-1238144533/",
           "source_note": "Footwear News (WWD), identified by name with a link to this Mytheresa page (silver, 105mm), Sep 2025; Grazia also names silver Aquazzura sandals"
         }
-      ],
-      "instagram": "https://www.instagram.com/p/DOeQozljCVA/"
+      ]
     },
     {
       "date": "2025-09-11",

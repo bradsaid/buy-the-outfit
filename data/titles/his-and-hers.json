@@ -91,13 +91,18 @@
           "category": "sweater",
           "brand": "&Daughter",
           "name": "Argyle Slouch Crewneck",
-          "color": "Natural & Burgundy",
+          "color": "Multicolor",
           "price": null,
           "product_url": "https://www.fwrd.com/product-daughter-argyle-slouch-crewneck-in-natural-burgundy/AHTF-WK38/",
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://thesetset.com/articles/his-and-hers-tessa-thompson-bold-wardrobe",
-          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: 'a multicolor argyle crewneck by &Daughter', linked in the text to FWRD's Argyle Slouch Crewneck in Natural & Burgundy"
+          "source_note": "The Setup (Fawnia Soo Hoo), interview with costume designer Mirren Gordon-Crozier, Jan 2026: 'a multicolor argyle crewneck by &Daughter', linked in the text to FWRD's Argyle Slouch Crewneck in Natural & Burgundy",
+          "photo": false,
+          "link_status": "sold_out",
+          "source_quote": "Anna stays elevated in vibrant knits, like a vintage red-and-blue striped Ralph Lauren Polo sweater and a multicolor argyle crewneck by &Daughter",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "bag",

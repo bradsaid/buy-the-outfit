@@ -71,12 +71,14 @@
           "brand": "Simone Jewels",
           "name": "Simone x Tomo Sumi Ring (Diamond)",
           "color": "White gold",
-          "price": "S$5,900 (Dec 2026)",
-          "product_url": "https://simonejewels.com/products/collaboration-capsule-simone-x-tomo-20",
+          "price": null,
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://thediamondcollective.world/culture-and-style/golden-globes-2026/",
-          "source_note": "The Diamond Collective (Natural Diamond Council), identified, Jan 2026"
+          "source_note": "The Diamond Collective (Natural Diamond Council), identified, Jan 2026",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },

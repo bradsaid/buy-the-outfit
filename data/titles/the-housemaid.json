@@ -22,11 +22,14 @@
           "brand": "Homebodii",
           "name": "Sian Robe (satin with lace trim)",
           "color": null,
-          "price": "NZ$149 (Dec 2026)",
-          "product_url": "https://www.homebodii.com/products/sian-satin-robe-white-with-blush",
+          "price": null,
+          "product_url": null,
           "status": "confirmed",
           "source": "https://nz.homebodii.com/blogs/journal/sydney-sweeney-wore-homebodii-in-the-housemaid-the-sian-robe-from-that-bathroom-scene",
-          "source_note": "Homebodii's own journal post says the film's costume team 'specifically requested' its Sian Robe. The on-screen colorway isn't stated."
+          "source_note": "Homebodii's own journal post says the film's costume team 'specifically requested' its Sian Robe. The on-screen colorway isn't stated.",
+          "alt_urls": [],
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     }

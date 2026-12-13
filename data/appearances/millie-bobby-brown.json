@@ -19,18 +19,6 @@
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/millie-bobby-brown-thong-wedge-sandals-1239062674/",
           "source_note": "Footwear News (WWD), identified, Jul 2026; ¡HOLA! USA also credits Donde Esteban, Jul 2026"
-        },
-        {
-          "category": "shoes",
-          "brand": "Schutz",
-          "name": "Roslyn Wedge Sandals",
-          "color": "Sugar White",
-          "price": "$138 (Jul 2026)",
-          "product_url": "https://www.shopbop.com/roslyn-jelly-wedge-schutz/vp/v=1/1505825258.htm",
-          "alt_urls": [],
-          "status": "identified",
-          "source": "https://wwd.com/footwear-news/shoe-trends/millie-bobby-brown-thong-wedge-sandals-1239062674/",
-          "source_note": "Footwear News (WWD), identified, Jul 2026"
         }
       ]
     },
@@ -104,13 +92,15 @@
           "name": "Martine Pointelle Knit Bardot Jumpsuit with Belt",
           "color": "Black",
           "price": null,
-          "product_url": "https://www.manieredevoir.com/products/pointelle-knit-bardot-jumpsuit-with-belt-black",
-          "alt_urls": [
-            "https://www.nordstrom.com/s/martine-pointelle-knit-bardot-jumpsuit-with-belt/8880641"
-          ],
+          "product_url": "https://www.nordstrom.com/s/martine-pointelle-knit-bardot-jumpsuit-with-belt/8880641",
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.harpersbazaar.com/celebrity/latest/a69675798/millie-bobby-brown-pointelle-catsuit-naked-dressing-streak-lily-allen/",
-          "source_note": "Harper's Bazaar, identified with a link to this product, Dec 2025; WWD also names the Manière de Voir pointelle knit bardot jumpsuit with belt (stylist Ryan Young), Dec 2025"
+          "source_note": "Harper's Bazaar, identified with a link to this product, Dec 2025; WWD also names the Manière de Voir pointelle knit bardot jumpsuit with belt (stylist Ryan Young), Dec 2025",
+          "link_status": "unchecked_blocked",
+          "checked_by": "human",
+          "source_quote": "For her talk show visit, Brown chose a black pointelle catsuit from Manière De Voir, which featured a chunky leather belt",
+          "checked_on": "2026-12-12"
         }
       ],
       "instagram": "https://www.instagram.com/p/DR_PWOgDlvU/"
@@ -129,12 +119,12 @@
           "color": "Cherry Red",
           "price": null,
           "product_url": "https://www.asos.com/us/tiger-mist/tiger-mist-octavia-cami-scoop-neck-open-back-mesh-diamante-floral-mini-dress-in-red/prd/209369814",
-          "alt_urls": [
-            "https://tigermist.com/products/octavia-dress-red-cherry-red"
-          ],
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/867085/millie-bobby-brown-red-hair-mini-dress-beauty-event",
-          "source_note": "HELLO! Fashion, identified as Tiger Mist's Octavia Mini Dress, Nov 2025"
+          "source_note": "HELLO! Fashion, identified as Tiger Mist's Octavia Mini Dress, Nov 2025",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ],
       "instagram": "https://www.instagram.com/p/DQ7ItATDoQK/"

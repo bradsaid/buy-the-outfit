@@ -126,12 +126,15 @@
           "name": "Patent Leather Slingback Pumps",
           "color": "Red",
           "price": "$1,200 (Jan 2026)",
-          "product_url": "https://www.prada.com/ca/en/p/patent-leather-slingback-pumps/1I901M_XUW_F0GCM_F_DD75",
+          "product_url": null,
           "alt_urls": [],
-          "color_sold_out": true,
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/sadie-sink-prada-slingbacks-red-live-with-kelly-and-mark-1238440500/",
-          "source_note": "Footwear News (WWD), identified, Jan 2026"
+          "source_note": "Footwear News (WWD), identified, Jan 2026",
+          "link_status": "sold_out",
+          "source_quote": "Prada patent leather slingback pumps in red, which are sold out on the brand's website but retailed for $1,200.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     }

@@ -84,14 +84,18 @@
         {
           "category": "shoes",
           "brand": "Valentino Garavani",
-          "name": "Bowow Pump in Kidskin 45mm",
-          "color": "Ivory",
+          "name": "Bowow Pumps",
+          "color": null,
           "price": "$660 (Dec 2026)",
           "product_url": "https://www.valentino.com/en-us/product-bowow-pump-in-kidskin-45mm-WS0LB5DDT_098",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/ariana-grande-block-heel-pumps",
-          "source_note": "Who What Wear, identified, Feb 2025; Marie Claire also names the Valentino Garavani pumps, Feb 2025"
+          "source_note": "Who What Wear, identified, Feb 2025; Marie Claire also names the Valentino Garavani pumps, Feb 2025",
+          "photo": false,
+          "source_quote": "On Ariana Grande: Valentino Bowow Pumps ($1050)",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },

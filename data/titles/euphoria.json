@@ -277,20 +277,6 @@
           "source_note": "The Hollywood Reporter, Jul 30, 2022, with Heidi Bivens."
         },
         {
-          "category": "boots",
-          "brand": "Whistles",
-          "name": "Dahlia Lace Up Boot",
-          "color": "Stone",
-          "price": "£199 (Apr 2026)",
-          "product_url": "https://www.whistles.com/product/dahlia-lace-up-boot-30202.html",
-          "alt_urls": [
-            "https://www.whistles.com/us/product/154208.html"
-          ],
-          "status": "identified",
-          "source": "https://www.whowhatwear.com/fashion/celebrity-style/best-euphoria-outfits",
-          "source_note": "Who What Wear (Imani-Nia Francis-Tsolaki), Apr 13, 2026: 'Shop Cassie's exact boots' for the pastel-blue cropped shirt and floral minidress look. Nylon (India Roby), Jan 24, 2022, places 'Cassie's Oklahoma outfit' in episode 3."
-        },
-        {
           "category": "top",
           "brand": "For Love & Lemons",
           "name": "Luella Bustier",
@@ -387,26 +373,18 @@
         {
           "category": "swimwear",
           "brand": "Frankies Bikinis",
-          "name": "Cola Bikini Top",
-          "color": "Rosewater Print",
+          "name": "Bikini set",
+          "color": null,
           "price": null,
-          "product_url": "https://www.revolveclothing.com.au/frankies-bikinis-cola-bikini-top-in-rosewater-print/dp/FRBI-WX1282/",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
-          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026: 'This time, it's a Frankie's Bikinis set, and vintage Dior sunglasses', listed as the Cola Bikini Top and Ghaia Bikini Bottom in Rosewater Print."
-        },
-        {
-          "category": "swimwear",
-          "brand": "Frankies Bikinis",
-          "name": "Ghaia Bikini Bottom",
-          "color": "Rosewater Print",
-          "price": null,
-          "product_url": "https://www.revolveclothing.com.au/frankies-bikinis-ghaia-bikini-bottom-in-rosewater-print/dp/FRBI-WX1283/",
-          "alt_urls": [],
-          "status": "identified",
-          "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
-          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026, Cassie section."
+          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026, Cassie section. The Cola top and Ghaia bottom in Rosewater Print are named only in its shop links, which go to Revolve Australia.",
+          "photo": false,
+          "source_quote": "This time, it's a Frankie's Bikinis set, and vintage Dior sunglasses.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "sunglasses",

@@ -11,14 +11,18 @@
         {
           "category": "dress",
           "brand": "Victoria Beckham",
-          "name": "Eve Midi Dress",
+          "name": "Eve midi dress",
           "color": "Fig",
           "price": null,
-          "product_url": "https://www.victoriabeckham.com/en-us/products/eve-midi-dress-in-fig",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.womanandhome.com/fashion/fashion-news/reese-witherspoon-victoria-beckham-midi-dress/",
-          "source_note": "Woman & Home, identified with a link to Victoria Beckham, Nov 2025"
+          "source_note": "Woman & Home, Nov 2025. Victoria Beckham's fig page now redirects to the black dress, which is gone too.",
+          "link_status": "sold_out",
+          "source_quote": "Reese stunned in the Eve midi dress by Victoria Beckham for her final day on tour. Opting for the rich, fig colourway of this woollen midi",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ],
       "instagram": "https://www.instagram.com/p/DQbtEx_jdjY/"
@@ -33,14 +37,18 @@
         {
           "category": "bag",
           "brand": "DeMellier",
-          "name": "The Midi New York",
-          "color": "Black",
+          "name": "Midi New York",
+          "color": null,
           "price": "$595 (Sep 2025)",
-          "product_url": "https://demellierlondon.com/products/the-midi-new-york-black-small-grain",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.aol.com/shopping/style/article/reese-witherspoon-demellier-bag-swap-183620305.html",
-          "source_note": "AOL Shopping, identified with a link to DeMellier, Sep 2025"
+          "source_note": "AOL Shopping (Korin Miller), Sep 18, 2025, an AOL original. The text gives no color; only its link points to the black version.",
+          "photo": false,
+          "source_quote": "clutching a $595 DeMellier London tote bag ... The label's Midi New York bag was designed with triangular folds on each side",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },

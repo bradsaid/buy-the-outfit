@@ -246,7 +246,10 @@
           ],
           "status": "identified",
           "source": "https://www.bustle.com/style/sydney-sweeney-exposed-bra-trend-miu-miu-event",
-          "source_note": "Bustle, identified, June 2025"
+          "source_note": "Bustle, identified, June 2025",
+          "source_quote": "She completed her look by carrying Miu Miu's viral Arcadie bag in a black leather finish with gold hardware, which retails for $3,200.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "dress",
@@ -343,13 +346,16 @@
           "name": "Arcadie Leather Top-Handle Bag",
           "color": "Black",
           "price": "$3,050 (Jun 2025)",
-          "product_url": "https://www.selfridges.com/US/en/product/miu-miu-arcadie-leather-top-handle-bag_R04536720/",
+          "product_url": "https://www.saksfifthavenue.com/product/miu-miu-arcadie-leather-top-handle-bag-0400023025622.html",
           "alt_urls": [
-            "https://www.saksfifthavenue.com/product/miu-miu-arcadie-leather-top-handle-bag-0400023025622.html"
+            "https://www.selfridges.com/US/en/product/miu-miu-arcadie-leather-top-handle-bag_R04536720/"
           ],
           "status": "identified",
           "source": "https://www.bustle.com/style/sydney-sweeney-miniskirt-nautical-miu-miu-arcadie-bag",
-          "source_note": "Bustle, identified, June 2025"
+          "source_note": "Bustle, identified, June 2025",
+          "source_quote": "For her latest outing, she chose the Arcadie in smooth black leather. It could be yours — for the small, small price of $3,050.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ],
       "instagram": "https://www.instagram.com/p/DKeuYM7RI_E/"
@@ -485,12 +491,12 @@
           "color": "Black / Slate Gray Lenses",
           "price": "$515 (Dec 2026)",
           "product_url": "https://www.miumiu.com/us/en/p/miu-regard-sunglasses/SMU04Z_E1AB_F05S0_C_050",
-          "alt_urls": [
-            "https://www.levelshoes.com/miu-miu-miu-regard-sunglasses-black-acetate-women-round-frames-9qzh46.html"
-          ],
+          "alt_urls": [],
           "status": "identified",
           "source": "https://whowhatwear.com/fashion/celebrity/celebrity-style/sydney-sweeney-pantsless-outfit",
-          "source_note": "Who What Wear, identified (Miu Miu F/W 23 eyewear), March 2024"
+          "source_note": "Who What Wear, identified (Miu Miu F/W 23 eyewear), March 2024",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },

@@ -265,12 +265,12 @@
           "color": "White gold",
           "price": "$4,200 (Mar 2026)",
           "product_url": "https://www.cartier.com/en-us/jewelry/rings/clash-de-cartier/clash-de-cartier-ring-medium-model-CRB4233000.html",
-          "alt_urls": [
-            "https://www.cartier.com/en-lu/clash-de-cartier-ring-medium-model_cod25372685655710152.html"
-          ],
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
-          "source_note": "Marie Claire, identified with a link to reference CRB4233000, Mar 2026"
+          "source_note": "Marie Claire, identified with a link to reference CRB4233000, Mar 2026",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "earrings",
@@ -307,8 +307,7 @@
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-wedding-cartier-rings-louis-vuitton-fashion-show/",
           "source_note": "Marie Claire, identified, Mar 2026"
         }
-      ],
-      "instagram": "https://www.instagram.com/p/DVs3JDMDH2w/"
+      ]
     },
     {
       "date": "2024-04-23",

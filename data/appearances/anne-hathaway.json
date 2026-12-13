@@ -26,11 +26,13 @@
           "name": "Serpenti Cuore 1968 Top Handle",
           "color": "Light amethyst",
           "price": null,
-          "product_url": "https://www.bulgari.com/en-ie/295311.html",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-new-york-fashion-week-2026-purple-bulgari-bag/",
-          "source_note": "Marie Claire, identified by name (purple Serpenti Cuore 1968 top-handle bag, on loan from Bulgari), Sep 2026"
+          "source_note": "Marie Claire, identified by name (purple Serpenti Cuore 1968 top-handle bag, on loan from Bulgari), Sep 2026",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -59,11 +61,13 @@
           "name": "Serpenti Tubogas Watch",
           "color": "Yellow gold with carnelian dial",
           "price": "$54,000 (Aug 2026)",
-          "product_url": "https://www.bulgari.com/en-int/watches/womens/serpenti-tubogas-watch-yellow-gold-red-104302",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/cobalt-blue-color-trend-anne-hathaway-aflalo-dress-2026/",
-          "source_note": "Marie Claire, identified with a link to this watch (ref. 104302), Aug 2026"
+          "source_note": "Marie Claire, identified with a link to this watch (ref. 104302), Aug 2026",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -168,14 +172,18 @@
         {
           "category": "tee",
           "brand": "Stella McCartney",
-          "name": "High Summer Hybrid T-shirt in Net",
+          "name": "T-shirt",
           "color": "White",
           "price": null,
-          "product_url": "https://oman.ounass.com/shop-stella-mccartney-high-summer-hybrid-t-shirt-in-net-for-women-219653496_26.html",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/semi-sheer-pregnancy-shirt-trend-anne-hathaway/",
-          "source_note": "Marie Claire, identified with a link to this product (styled by Erin Walsh), Jul 2026; Who What Wear also credits a Stella McCartney T-shirt"
+          "source_note": "Marie Claire, Jul 2026. Its link went to a store in Oman, and the text doesn't name the style.",
+          "photo": false,
+          "source_quote": "Erin Walsh, dressed Hathaway in a skirt set from Stella McCartney, starting with an unconventional summer tee.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "skirt",
@@ -192,14 +200,17 @@
         {
           "category": "shoes",
           "brand": "Aquazzura",
-          "name": "Botanica 105 Sandals",
+          "name": "Botanica Heeled Sandals",
           "color": "Pink",
           "price": "$1,220 (Jul 2026)",
           "product_url": "https://us.levelshoes.com/aquazzura-botanica-105-sandals-pink-raffia-women-sandals-gouif2",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/anne-hathaway-blue-striped-skirt-and-embellished-pink-sandals",
-          "source_note": "Who What Wear, identified by name (Aquazzura Botanica Heeled Sandals) with a price, Jul 2026; Marie Claire also names peony pink Aquazzura pumps with fruit and ladybug appliqués"
+          "source_note": "Who What Wear (Erin Fitzpatrick), Jul 29, 2026. The color is from Marie Claire's text: 'Aquazzura designed her peony pink pair, which featured 3-D fruit and ladybug appliqués'.",
+          "source_quote": "And her Aquazzura Botanica Heeled Sandals ($1220) couldn't be cuter.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ]
     },
@@ -534,8 +545,7 @@
           "source_note": "Marie Claire, identified with a link to this product, Mar 2026"
         }
       ],
-      "short_event": "Devil Wears Prada 2 Mexico City press conference",
-      "instagram": "https://www.instagram.com/p/DWiBGn0lJAH/"
+      "short_event": "Devil Wears Prada 2 Mexico City press conference"
     },
     {
       "date": "2024-04-29",
@@ -547,27 +557,34 @@
         {
           "category": "top",
           "brand": "Simkhai",
-          "name": "Oakley ribbed mesh top",
+          "name": "Semi-sheer ribbed tank top",
           "color": "Turquoise",
           "price": null,
           "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-the-idea-of-you-press-tour-outfits",
-          "source_note": "The Zoe Report, identified with a link to this product, Apr 2024"
+          "source_note": "The Zoe Report, identified with a link to this product, Apr 2024",
+          "photo": false,
+          "source_quote": "The A-lister paired a semi-sheer ribbed tank top with a matching mesh midi skirt",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "skirt",
           "brand": "Simkhai",
-          "name": "Kelso Skirt",
+          "name": "Mesh midi skirt",
           "color": "Turquoise",
           "price": null,
-          "product_url": "https://www.shopbop.com/kelso-skirt-simkhai/vp/v=1/1503179607.htm",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-the-idea-of-you-press-tour-outfits",
           "source_note": "The Zoe Report, identified with a link to the Simkhai Kelso midi skirt, Apr 2024",
-          "color_sold_out": true
+          "photo": false,
+          "source_quote": "Hathaway opted for a particularly summer-ready turquoise set from Simkhai. The A-lister paired a semi-sheer ribbed tank top with a matching mesh midi skirt adorned with sculptural ruffles at the hem.",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "shoes",
@@ -608,14 +625,14 @@
           "brand": "Bulgari",
           "name": "Fiorever Ring",
           "color": "White gold with diamonds",
-          "price": "€15,000 (Dec 2026)",
+          "price": null,
           "product_url": "https://www.bulgari.com/en-us/jewelry/rings/fiorever-ring-white-gold-356916",
-          "alt_urls": [
-            "https://www.bulgari.com/en-int/356916.html"
-          ],
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
-          "source_note": "The Zoe Report, identified with a link to this ring (ref. 356916), Mar 2024"
+          "source_note": "The Zoe Report, identified with a link to this ring (ref. 356916), Mar 2024",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         },
         {
           "category": "earrings",
@@ -647,12 +664,12 @@
           "color": "White gold with diamonds",
           "price": "$69,000 (Mar 2024)",
           "product_url": "https://www.bulgari.com/en-us/357277.html",
-          "alt_urls": [
-            "https://www.bulgari.com/en-ca/357277.html"
-          ],
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-rhinestone-mini-dress",
-          "source_note": "The Zoe Report, identified with a link to this bracelet (ref. 357277) and its price, Mar 2024"
+          "source_note": "The Zoe Report, identified with a link to this bracelet (ref. 357277) and its price, Mar 2024",
+          "checked_on": "2026-12-12",
+          "checked_by": "human"
         }
       ],
       "instagram": "https://www.instagram.com/p/C4oXBqkRuIC/"
