@@ -1,0 +1,160 @@
+{
+  "celeb": "hunter-schafer",
+  "appearances": [
+    {
+      "date": "2026-11",
+      "event": "Blade Runner 2099 press tour",
+      "place": null,
+      "kind": "press tour",
+      "summary": "Storm-gray Colleen Allen fall 2026 wool skirt set with a sewn-in scarf at the neck, worn with tonal Manolo Blahnik pumps",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Colleen Allen",
+          "name": "Skirt set",
+          "color": "Storm gray",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/colleen-allen-scarf-suit-hunter-schafer-sarah-pidgeon",
+          "source_note": "W Magazine, identified, Dec 2026 (photos from stylist Dara Allen's Instagram); Nylon (Nov 25, 2026) also names 'a rigid steel-gray Colleen Allen skirt suit'. The brand's own store sells a fall 2026 Tailored Scarf Jacket and Tailored Panel Skirt in Grey Melange, but no source names those products, so the link is a candidate only",
+          "source_quote": "A slim-fitting skirt set from emerging designer Colleen Allen has been pulling heavy duty on the red carpet as of late. … Schafer and stylist Dara Allen opted for the storm gray version.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "candidate_url": "https://colleenallen.com/products/tailored-scarf-jacket-grey-melange"
+        },
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "Pumps",
+          "color": "Gray",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/colleen-allen-scarf-suit-hunter-schafer-sarah-pidgeon",
+          "source_note": "W Magazine, identified, Dec 2026; no model named",
+          "source_quote": "With a side-parted slicked bun and tonal Manolo Blahnik pumps, she nailed a certain retro-futuristic secretary aesthetic.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026, Saint Laurent after-party",
+      "place": "People's Bar, New York",
+      "kind": "event",
+      "summary": "Custom Steve O Smith mini dress with Prada's Wish Pouch",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Prada",
+          "name": "Wish Pouch",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/luxury/prada-wish-pouch-summer-2026",
+          "source_note": "Who What Wear, identified, May 2026; the text names the model but not the material (silk, Re-Nylon or leather) or the color, so the link is a candidate only",
+          "source_quote": "Then, for the Saint Laurent after-party at People's Bar in New York City, she changed into a custom dress by emerging British designer Steve O Smith and carried one particular accessory: Prada's Wish Pouch.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "candidate_url": "https://www.prada.com/us/en/p/prada-wish-silk-duchesse-pouch/1NK063_2G6B_F077G"
+        },
+        {
+          "category": "dress",
+          "brand": "Steve O Smith",
+          "name": "Mini dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/best-met-gala-after-party-looks-2026/",
+          "source_note": "Marie Claire, identified as custom, May 2026; Who What Wear also calls it a custom dress by Steve O Smith",
+          "source_quote": "Hunter Schafer proved me right in a custom mini dress from Steve O Smith, plus a splash of Spring 2026 color trends atop her drawstring Prada pouch.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2024-04-16",
+      "event": "Challengers Los Angeles premiere after-party",
+      "place": "Funke, Beverly Hills",
+      "kind": "event",
+      "summary": "Relaxed black suit with Prada's moss-green satin pumps from the spring 2024 show and a mini gray Galleria bag",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Modellerie Pointed Toe Pump",
+          "color": "Moss green",
+          "price": "$1,170 (Apr 2024)",
+          "product_url": "https://www.nordstrom.com/s/modellerie-pointed-toe-pump-women/7710375",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/hunter-schafer-satin-prada-heels",
+          "source_note": "Who What Wear, identified in the credit line, Apr 2024; the credit line links this Nordstrom page. The text says the moss green she wore wasn't yet sold, only red and brown",
+          "source_quote": "On Schafer's feet were Prada's green satin pumps from the S/S 24 show, shoes that kick-started today's satin-footwear obsession. … On Hunter Schafer: Prada bag and Modellerie Pointed Toe Pump ($1170)",
+          "source_where": "credit_line",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "color_sold_out": true,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
+        },
+        {
+          "category": "bag",
+          "brand": "Prada",
+          "name": "Mini Galleria bag",
+          "color": "Gray",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/hunter-schafer-satin-prada-heels",
+          "source_note": "Who What Wear, identified, Apr 2024; the material isn't stated and the credit line has no link for the bag",
+          "source_quote": "Specifically, Schafer arrived at the party in a relaxed-fit black suit with her strawberry-blonde hair tied back in a bun and a mini gray Galleria bag worn with the long crossbody strap on her shoulder. … On Hunter Schafer: Prada bag and Modellerie Pointed Toe Pump ($1170)",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2024-03-27",
+      "event": "The Hollywood Reporter Power Stylists event 2024",
+      "place": "Sunset Tower Hotel, Los Angeles",
+      "kind": "event",
+      "summary": "Black Maison Margiela Tabi patent heels",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Maison Margiela",
+          "name": "Tabi Patent heels",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/lifestyle/hunter-schafer-models-maison-margiela-204710881.html",
+          "source_note": "Footwear News (Yahoo copy, provider footwear_news_642), identified, Mar 2024. FN gives a 3.75-inch heel; Maison Margiela's current Tabi patent pump is listed with an 11 cm heel in black and red, so the link is a candidate only",
+          "source_quote": "Hunter Schafer arrived at the THR Power Stylists event at Sunset Tower Hotel on Wednesday in Los Angeles wearing black Maison Margiela Tabi Patent heels.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Footwear News",
+          "candidate_url": "https://www.maisonmargiela.com/en-us/tabi-patent-pump-S39WL0131P4347T4028.html"
+        }
+      ]
+    }
+  ]
+}
