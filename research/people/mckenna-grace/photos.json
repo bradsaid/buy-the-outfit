@@ -1,0 +1,11 @@
+{
+  "repairs": [
+    {
+      "brand": "Aldo",
+      "name": "Carah heels",
+      "color": "Black",
+      "alt_urls": ["https://www.aldoshoes.com/products/carah-black"],
+      "note": "Same page as the current link: Aldo's US page for Carah in Black now prints ok with our script (the earlier 429 was temporary). No other US store lists Carah (Lyst shows ALDO as the only seller), Dec 2026. Re-run with RETRY=1 to fetch the photo."
+    }
+  ]
+}

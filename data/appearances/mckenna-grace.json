@@ -93,7 +93,7 @@
           "source_where": "text",
           "sourced_on": "2026-12-12",
           "original_publisher": "Footwear News",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
           "checked_by": "script"
         }
@@ -137,7 +137,7 @@
           "source_where": "text",
           "sourced_on": "2026-12-12",
           "original_publisher": "Footwear News",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
           "checked_by": "script"
         },
@@ -156,7 +156,7 @@
           "source_where": "text",
           "sourced_on": "2026-12-12",
           "original_publisher": "Footwear News",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
           "checked_by": "script"
         }
@@ -200,7 +200,7 @@
           "source_where": "text",
           "sourced_on": "2026-12-12",
           "original_publisher": "Footwear News",
-          "link_status": "live",
+          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-12",
           "checked_by": "script"
         }

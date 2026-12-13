@@ -1,0 +1,6 @@
+# Mckenna Grace: photo step notes (2026-12-12)
+
+- Helsa | The Little Teacup Dress | Black: sold only at Revolve and FWRD (Lyst lists those two, both $329; Helsa has no store of its own we could find). Our script fails on both (revolve.com/.../dp/HLSA-WD249/ and fwrd.com/product-helsa-the-little-teacup-dress-in-black/HLSA-WD249/ give "fetch failed", an HTTP/2 stream error, i.e. the connection is refused); my own browsing also times out on fwrd.com. Left out.
+- Betsey Johnson | Briar slingback pumps | Pink Multi: only on betseyjohnson.com (preorder, per WWD/Footwear News); searched DSW, Zappos, Macy's, Dillard's, Nordstrom, Lulus: no Briar in Pink Multi (Macy's "Briar Peep-Toe" is a different Blue by Betsey Johnson shoe). betseyjohnson.com still gives our script HTTP 429. Left out.
+- Larroudé | Larroudé x Nicolò B. Nana Sandal | Gold Specchio: the collab is sold only on larroude.com (per Luxyora); searched Revolve, Shopbop, Saks, Bergdorf, Nordstrom, Moda Operandi, Lyst: no Nana. larroude.com and its sister store overthemoon.com both give HTTP 429 to our script (and to my browsing). Left out.
+- Aldo | Carah heels | Black: no other US store sells it (Lyst: ALDO only; not at DSW, Zappos, Nordstrom). Aldo's own page now reads ok with our script, so it is listed in photos.json as a re-try, not a new store.
