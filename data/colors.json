@@ -177,7 +177,9 @@
     "crystal": "#e6ecef",
     "oro": "#c9a44c",
     "chocolat": "#4a2c1e",
-    "chalk": "#ece8dc"
+    "chalk": "#ece8dc",
+    "fondant": "#4a3328",
+    "eggshell": "#f0ead6"
   },
   "patterns": {
     "stripe": "stripe",
@@ -264,7 +266,8 @@
         "nude",
         "khaki",
         "natural",
-        "chalk"
+        "chalk",
+        "eggshell"
       ]
     },
     "brown": {
@@ -295,7 +298,8 @@
         "tobacco",
         "cigar",
         "reddish-brown",
-        "chocolat"
+        "chocolat",
+        "fondant"
       ]
     },
     "red": {

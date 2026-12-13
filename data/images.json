@@ -749,6 +749,13 @@
       "h": 352,
       "source": "https://classic.cdn.media.amplience.net/i/hibbett/F3700_0001_main",
       "fetched": "2026-12-13"
+    },
+    "https://www.bottegaveneta.com/en-us/small-veneta-fondant-856736V66V02190.html": {
+      "image": "products/bottega-veneta-small-veneta-9145ca.jpg",
+      "w": 509,
+      "h": 600,
+      "source": "https://bottega-veneta.dam.kering.com/asset/a4c09f09-a802-4515-997f-d83209e4914c/eCom/856736V66V02190_A.jpg?v=5",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1628,16 +1635,22 @@
       "file": "data/appearances/ella-rubin.json",
       "tried": "2026-12-13"
     },
-    "https://frejanyc.com/products/mercer-bag-black": {
-      "reason": "page HTTP 429",
-      "label": "Freja New York Mercer Bag",
-      "file": "data/appearances/ella-rubin.json",
+    "https://www.coach.com/products/tabby-shoulder-bag-26-inspired-by-elle-fanning/CGV15.html?frp=CGV15+LHCHK": {
+      "reason": "page HTTP 403",
+      "label": "Coach Tabby",
+      "file": "data/appearances/elle-fanning.json",
       "tried": "2026-12-13"
     },
-    "https://www.revolve.com/freja-new-york-mercer-bag-in-black/dp/FNEW-WY44/": {
-      "reason": "fetch failed",
-      "label": "Freja New York Mercer Bag",
-      "file": "data/appearances/ella-rubin.json",
+    "https://fleurdumal.com/products/hamptons-bustier-black": {
+      "reason": "page HTTP 429",
+      "label": "Fleur du Mal Hamptons Bustier",
+      "file": "data/appearances/elle-fanning.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.coach.com/products/chain-tabby-shoulder-bag/CY919-B4PUB.html": {
+      "reason": "page HTTP 403",
+      "label": "Coach Tabby bag",
+      "file": "data/appearances/elle-fanning.json",
       "tried": "2026-12-13"
     }
   }
