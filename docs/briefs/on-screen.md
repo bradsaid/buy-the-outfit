@@ -24,7 +24,8 @@ Write JSON to {{OUT}}/on_screen.json in exactly this shape:
     "items": [{
       "category": "sweater", "brand": "Brand", "name": "Product name", "color": "Color",
       "price": "$298 (Oct 2025)", "product_url": "https://... or null", "alt_urls": ["https://..."],
-      "status": "confirmed", "source": "https://...", "source_note": "Costume designer X to Vogue, Oct 2025"
+      "status": "confirmed", "source": "https://...", "source_note": "Costume designer X to Vogue, Oct 2025",
+      "source_quote": "The source's own sentence naming the piece, copied exactly", "source_where": "text", "sourced_on": "{{TODAY}}", "original_publisher": null
     }]
   }]
 }
