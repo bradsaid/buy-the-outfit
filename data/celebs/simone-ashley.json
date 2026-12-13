@@ -1,0 +1,100 @@
+{
+  "slug": "simone-ashley",
+  "name": "Simone Ashley",
+  "bio": "Simone Ashley is an English actress who first drew attention as Olivia Hanan in Netflix's Sex Education (2019–2021) and broke out as Kate Sharma, the lead of the second season of Netflix's Regency drama Bridgerton (2022), a role she has kept in later seasons. Her films include Disney's live-action The Little Mermaid (2023), the Prime Video rom-com Picture This (2025), which she also executive produced, and The Devil Wears Prada 2 (2026), in which she plays Miranda Priestly's assistant Amari, and in 2026 she joined Only Murders in the Building for its London-set sixth season. She received the Monte-Carlo Television Festival's Golden Nymph for Most Promising Talent in 2024.",
+  "bio_source": "https://en.wikipedia.org/wiki/Simone_Ashley",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Only Murders in the Building",
+      "year": "2026",
+      "type": "series",
+      "role": "Maya",
+      "network": "Hulu"
+    },
+    {
+      "title": "The Devil Wears Prada 2",
+      "year": "2026",
+      "type": "film",
+      "role": "Amari Mari",
+      "network": "20th Century Studios"
+    },
+    {
+      "title": "This Tempting Madness",
+      "year": "2025",
+      "type": "film",
+      "role": "Mia",
+      "network": "Vertical"
+    },
+    {
+      "title": "Picture This",
+      "year": "2025",
+      "type": "film",
+      "role": "Pia",
+      "network": "Amazon Prime Video"
+    },
+    {
+      "title": "The Little Mermaid",
+      "year": "2023",
+      "type": "film",
+      "role": "Indira",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Bridgerton",
+      "year": "2022–",
+      "type": "series",
+      "role": "Kate Sharma",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Sister",
+      "year": "2020",
+      "type": "series",
+      "role": "Elise Fox",
+      "network": "ITV"
+    },
+    {
+      "title": "Sex Education",
+      "year": "2019–2021",
+      "type": "series",
+      "role": "Olivia Hanan",
+      "network": "Netflix"
+    },
+    {
+      "title": "Detective Pikachu",
+      "year": "2019",
+      "type": "film",
+      "role": "Girlfriend",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Kill Ben Lyk",
+      "year": "2018",
+      "type": "film",
+      "role": "Girl Ben Lyk",
+      "network": "ZORG Studios"
+    },
+    {
+      "title": "Broadchurch",
+      "year": "2017",
+      "type": "series",
+      "role": "Dana",
+      "network": "ITV"
+    },
+    {
+      "title": "Wolfblood",
+      "year": "2016",
+      "type": "series",
+      "role": "Zuhra",
+      "network": "CBBC"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Simone_Ashley",
+  "stylists": [
+    {
+      "name": "Rebecca Corbin-Murray",
+      "source": "https://www.wmagazine.com/fashion/simone-ashley-nicola-coughlan-richard-quinn-gucci-only-murders-in-london"
+    }
+  ]
+}

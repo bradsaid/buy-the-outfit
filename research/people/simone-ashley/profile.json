@@ -1,0 +1,569 @@
+{
+  "celebs": [
+    {
+      "slug": "simone-ashley",
+      "name": "Simone Ashley",
+      "department": "women",
+      "bio": "Simone Ashley is an English actress who first drew attention as Olivia Hanan in Netflix's Sex Education (2019–2021) and broke out as Kate Sharma, the lead of the second season of Netflix's Regency drama Bridgerton (2022), a role she has kept in later seasons. Her films include Disney's live-action The Little Mermaid (2023), the Prime Video rom-com Picture This (2025), which she also executive produced, and The Devil Wears Prada 2 (2026), in which she plays Miranda Priestly's assistant Amari, and in 2026 she joined Only Murders in the Building for its London-set sixth season. She received the Monte-Carlo Television Festival's Golden Nymph for Most Promising Talent in 2024.",
+      "bio_source": "https://en.wikipedia.org/wiki/Simone_Ashley",
+      "credits": [
+        {
+          "title": "Only Murders in the Building",
+          "year": "2026",
+          "type": "series",
+          "role": "Maya",
+          "network": "Hulu"
+        },
+        {
+          "title": "The Devil Wears Prada 2",
+          "year": "2026",
+          "type": "film",
+          "role": "Amari Mari",
+          "network": "20th Century Studios"
+        },
+        {
+          "title": "This Tempting Madness",
+          "year": "2025",
+          "type": "film",
+          "role": "Mia",
+          "network": "Vertical"
+        },
+        {
+          "title": "Picture This",
+          "year": "2025",
+          "type": "film",
+          "role": "Pia",
+          "network": "Amazon Prime Video"
+        },
+        {
+          "title": "The Little Mermaid",
+          "year": "2023",
+          "type": "film",
+          "role": "Indira",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Bridgerton",
+          "year": "2022–",
+          "type": "series",
+          "role": "Kate Sharma",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Sister",
+          "year": "2020",
+          "type": "series",
+          "role": "Elise Fox",
+          "network": "ITV"
+        },
+        {
+          "title": "Sex Education",
+          "year": "2019–2021",
+          "type": "series",
+          "role": "Olivia Hanan",
+          "network": "Netflix"
+        },
+        {
+          "title": "Detective Pikachu",
+          "year": "2019",
+          "type": "film",
+          "role": "Girlfriend",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Kill Ben Lyk",
+          "year": "2018",
+          "type": "film",
+          "role": "Girl Ben Lyk",
+          "network": "ZORG Studios"
+        },
+        {
+          "title": "Broadchurch",
+          "year": "2017",
+          "type": "series",
+          "role": "Dana",
+          "network": "ITV"
+        },
+        {
+          "title": "Wolfblood",
+          "year": "2016",
+          "type": "series",
+          "role": "Zuhra",
+          "network": "CBBC"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Simone_Ashley",
+      "stylists": [
+        {
+          "name": "Rebecca Corbin-Murray",
+          "source": "https://www.wmagazine.com/fashion/simone-ashley-nicola-coughlan-richard-quinn-gucci-only-murders-in-london"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Only Murders in the Building",
+      "slug": "only-murders-in-the-building",
+      "type": "series",
+      "years": "2021–",
+      "network": "Hulu",
+      "costume_designers": [
+        "Dana Covarrubias"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/only-murders-in-the-building-costume-designer-dana-covarrubias-coats-selena-gomez-interview",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Devil Wears Prada 2",
+      "slug": "the-devil-wears-prada-2",
+      "type": "film",
+      "years": "2026",
+      "network": "20th Century Studios",
+      "costume_designers": [
+        "Molly Rogers"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/simone-ashley-devil-wears-prada-2-interview",
+      "coverage": "medium",
+      "articles": [
+        "https://www.marieclaire.com/fashion/simone-ashley-devil-wears-prada-taylor-swift-ufo-dress",
+        "https://www.hellomagazine.com/hfm/fashion-trends/846356/simone-ashley-recycles-forgotten-favourite-dress-devil-wears-prada",
+        "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
+        "https://shopping.yahoo.com/style/clothing/articles/shop-exact-devil-wears-prada-173300748.html",
+        "https://www.wmagazine.com/culture/simone-ashley-devil-wears-prada-2-interview",
+        "https://www.bustle.com/entertainment/the-devil-wears-prada-2-carolyn-bessette-kennedy-amari-style"
+      ]
+    },
+    {
+      "title": "This Tempting Madness",
+      "slug": "this-tempting-madness",
+      "type": "film",
+      "years": "2025",
+      "network": "Vertical",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Picture This",
+      "slug": "picture-this",
+      "type": "film",
+      "years": "2025",
+      "network": "Amazon Prime Video",
+      "costume_designers": [
+        "Charlie Jones"
+      ],
+      "costume_source": "https://comedy.co.uk/film/picture-this/cast_crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Bridgerton",
+      "slug": "bridgerton",
+      "type": "series",
+      "years": "2020–",
+      "network": "Netflix",
+      "costume_designers": [
+        "Sophie Canale",
+        "John Glaser"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Bridgerton",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "The Sister",
+      "slug": "the-sister",
+      "type": "series",
+      "years": "2020",
+      "network": "ITV",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Sex Education",
+      "slug": "sex-education",
+      "type": "series",
+      "years": "2019–2023",
+      "network": "Netflix",
+      "costume_designers": [
+        "Rosa Dias"
+      ],
+      "costume_source": "https://www.comedy.co.uk/people/rosa_dias",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Detective Pikachu",
+      "slug": "detective-pikachu",
+      "type": "film",
+      "years": "2019",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Kill Ben Lyk",
+      "slug": "kill-ben-lyk",
+      "type": "film",
+      "years": "2018",
+      "network": "ZORG Studios",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Broadchurch",
+      "slug": "broadchurch",
+      "type": "series",
+      "years": "2013–2017",
+      "network": "ITV",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Wolfblood",
+      "slug": "wolfblood",
+      "type": "series",
+      "years": "2012–2017",
+      "network": "CBBC",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-23",
+      "event": "Only Murders in London premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/simone-ashley-nicola-coughlan-richard-quinn-gucci-only-murders-in-london",
+        "https://www.hellomagazine.com/fashion/celebrity-style/936781/simone-ashley-wows-in-gucci-mini-dress/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-11-18",
+      "event": "Vogue India Forces of Fashion awards",
+      "place": "Mumbai",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/simone-ashley-john-galliano-vintage-dress-india"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-07-04",
+      "event": "Wimbledon 2026, day six (Ralph Lauren)",
+      "place": "London",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/wimbledon-2026-best-celebrity-looks/",
+        "https://www.wmagazine.com/fashion/wimbledon-2026-celebrity-fashion-style-photos",
+        "https://www.whowhatwear.com/fashion/live/best-dressed-celebrities-wimbledon-2026"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05",
+      "event": "Cannes Film Festival 2026, arrival",
+      "place": "Cannes",
+      "kind": "street style",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/900853/cannes-film-festival-2026-best-dressed/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05",
+      "event": "Cannes Film Festival 2026, Karma screening",
+      "place": "Cannes",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/900853/cannes-film-festival-2026-best-dressed/",
+        "https://www.whowhatwear.com/fashion/red-carpet/cannes-red-carpet-looks-2026"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.eonline.com/news/1431214/met-gala-2026-simone-ashley-of-bridgertons-nearly-naked-dress",
+        "https://www.hellomagazine.com/hfm/fashion-trends/899417/best-dressed-stars-2026-met-gala-red-carpet/",
+        "https://www.tatlerasia.com/style/fashion/simone-ashley-style-the-devil-wears-prada-2"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-27",
+      "event": "The Devil Wears Prada 2 screening",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/simone-ashley-nicolas-ghesquieres-balenciaga-vintage-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04",
+      "event": "The Devil Wears Prada 2 press appearance, BBC Broadcasting House",
+      "place": "London",
+      "kind": "press tour",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/grey-knit-spring-skirt-anne-hathaway-simone-ashley-outfit-2026"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-04-22",
+      "event": "The Devil Wears Prada 2 European premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/simone-ashley-style-devil-wears-prada-carpet",
+        "https://www.marieclaire.com/fashion/celebrity-style/devil-wears-prada-2-red-carpet-london/",
+        "https://www.whowhatwear.com/fashion/celebrity/the-devil-wears-prada-two-red-carpet-outfits-2026"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-20",
+      "event": "The Devil Wears Prada 2 world premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://coveteur.com/simone-ashley-devil-wears-prada-2-premiere",
+        "https://www.wmagazine.com/fashion/simone-ashley-style-devil-wears-prada-carpet",
+        "https://www.whowhatwear.com/fashion/celebrity/the-devil-wears-prada-two-red-carpet-outfits-2026"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-23",
+      "event": "Burberry AW26 show, London Fashion Week",
+      "place": "London",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/884673/london-fashion-week-aw26-best-dressed-celebrity-guests/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-04",
+      "event": "Balenciaga SS26 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/859912/simone-ashley-and-anne-hathaway-twin-in-leather-for-a-girls-night-out-in-paris/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-23",
+      "event": "F1: The Movie European premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/simone-ashley-gold-peplum-dress-f1-the-movie-premiere-london",
+        "https://www.hellomagazine.com/hfm/fashion-trends/839935/simone-ashley-revives-peplum-trend-f1-the-movie-premiere"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-24",
+      "event": "Cannes Film Festival 2025, closing day",
+      "place": "Cannes",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/833994/simone-ashley-red-dress-cannes/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-23",
+      "event": "Cannes Film Festival 2025, The Mastermind screening",
+      "place": "Cannes",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/833941/simone-ashley-vivienne-westwood-gown-cannes",
+        "https://www.hellomagazine.com/fashion/833994/simone-ashley-red-dress-cannes/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-22",
+      "event": "Cannes Film Festival 2025, Hotel Martinez",
+      "place": "Cannes",
+      "kind": "street style",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/833755/simone-ashley-nylon-bralette-mini-skirt-cannes/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-05",
+      "event": "Picture This press tour, NBC Studios",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.wmagazine.com/fashion/simone-ashley-vintage-denim-skirt-fur-coat-new-york",
+        "https://www.hellomagazine.com/hfm/fashion-trends/818795/simone-ashley-mob-wife-outfit"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-07",
+      "event": "Calvin Klein FW25 show, New York Fashion Week",
+      "place": "New York",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/simone-ashley-white-sheer-dress-calvin-klein-new-york-fashion-week"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-05",
+      "event": "Picture This press tour",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/812354/simone-ashley-oozes-cool-girl-chic-in-mini-dress-and-knee-high-boots",
+        "https://hellomagazine.com/hfm/fashion-trends/813748/simone-ashley-burgundy-leather-jacket-jeans",
+        "https://www.wmagazine.com/fashion/simone-ashley-white-sheer-dress-calvin-klein-new-york-fashion-week"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-12-02",
+      "event": "The Fashion Awards 2024",
+      "place": "London",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/best-fashion-award-looks-of-all-time",
+        "https://www.wmagazine.com/fashion/simone-ashley-best-carpet-fashion-style-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-11",
+      "event": "The Night Before Christmas in Wonderland press day",
+      "place": "London",
+      "kind": "press tour",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/729543/simone-ashleys-leather-co-ord/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-10-01",
+      "event": "Glamour Women of the Year Awards 2024",
+      "place": "London",
+      "kind": "award show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/721977/simone-ashley-jacquemus-suede-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-14",
+      "event": "Monte-Carlo Television Festival opening ceremony",
+      "place": "Monaco",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/simone-ashley-red-latex-dress-clear-heels-monte-carlo-festival",
+        "https://hellomagazine.com/hfm/fashion-trends/838393/simone-ashley-liquid-latex-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-12",
+      "event": "Bridgerton season 3 part 2 screening",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://bustle.com/style/simone-ashley-exposed-bra-outfit-bridgerton-premiere",
+        "https://www.marieclaire.com/fashion/bridgerton-season-3-part-2-premiere-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-25",
+      "event": "Cannes Film Festival 2024 closing ceremony",
+      "place": "Cannes",
+      "kind": "red carpet",
+      "articles": [
+        "https://cinemablend.com/streaming-news/bridgerton-simone-ashley-mini-dress-fit-for-viscountess-cannes-netflix",
+        "https://www.hellomagazine.com/fashion/celebrity-style/553929/cannes-film-festival-2024-closing-ceremony-best-dressed",
+        "https://graziamagazine.com/articles/best-dressed-cannes-film-festival-2024/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-05",
+      "event": "L'Oréal Paris Lights on Women's Worth, Cannes Film Festival",
+      "place": "Cannes",
+      "kind": "event",
+      "articles": [
+        "https://hellomagazine.com/brides/554167/bridgerton-simone-ashley-slinky-backless-bridal-gown"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-13",
+      "event": "Bridgerton season 3 world premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/simone-ashley-bridgerton-four-outfit-changes/",
+        "https://hellomagazine.com/hfm/fashion-trends/553002/simone-ashley-dazzles-in-strapless-sequin-dress-at-the-bridgerton-premiere",
+        "https://www.wmagazine.com/fashion/simone-ashley-best-carpet-fashion-style-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-05-13",
+      "event": "Good Morning America (Bridgerton season 3)",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/simone-ashley-bridgerton-four-outfit-changes/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-13",
+      "event": "Arriving at Good Morning America (Bridgerton season 3 press)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/simone-ashley-bridgerton-four-outfit-changes/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-13",
+      "event": "Leaving Good Morning America (Bridgerton season 3 press)",
+      "place": "New York",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/simone-ashley-bridgerton-four-outfit-changes/"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
