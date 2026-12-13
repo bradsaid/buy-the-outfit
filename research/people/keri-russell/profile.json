@@ -1,0 +1,420 @@
+{
+  "celebs": [
+    {
+      "slug": "keri-russell",
+      "name": "Keri Russell",
+      "department": "women",
+      "bio": "Keri Russell broke through in the title role of The WB drama Felicity (1998–2002), which won her a Golden Globe, and went on to films including Mission: Impossible III, Waitress, Dawn of the Planet of the Apes and Star Wars: The Rise of Skywalker. Playing KGB officer Elizabeth Jennings on FX's The Americans (2013–2018) earned her three Emmy nominations for lead actress in a drama. Since 2023 she has starred in and executive produced Netflix's The Diplomat as ambassador Kate Wyler, a role that has brought further Emmy and Golden Globe nominations and the 2026 Actor Award for drama actress.",
+      "bio_source": "https://en.wikipedia.org/wiki/Keri_Russell",
+      "credits": [
+        {
+          "title": "The Diplomat",
+          "year": "2023–",
+          "type": "series",
+          "role": "Kate Wyler",
+          "network": "Netflix"
+        },
+        {
+          "title": "Cocaine Bear",
+          "year": "2023",
+          "type": "film",
+          "role": "Sari",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Antlers",
+          "year": "2021",
+          "type": "film",
+          "role": "Julia Meadows",
+          "network": "Searchlight Pictures"
+        },
+        {
+          "title": "Star Wars: The Rise of Skywalker",
+          "year": "2019",
+          "type": "film",
+          "role": "Zorii Bliss",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Free State of Jones",
+          "year": "2016",
+          "type": "film",
+          "role": "Serena Knight",
+          "network": "STX Entertainment"
+        },
+        {
+          "title": "Dawn of the Planet of the Apes",
+          "year": "2014",
+          "type": "film",
+          "role": "Ellie",
+          "network": "20th Century Fox"
+        },
+        {
+          "title": "The Americans",
+          "year": "2013–2018",
+          "type": "series",
+          "role": "Elizabeth Jennings",
+          "network": "FX"
+        },
+        {
+          "title": "Austenland",
+          "year": "2013",
+          "type": "film",
+          "role": "Jane Hayes",
+          "network": "Sony Pictures Classics"
+        },
+        {
+          "title": "Dark Skies",
+          "year": "2013",
+          "type": "film",
+          "role": "Lacy Barrett",
+          "network": "Dimension Films"
+        },
+        {
+          "title": "Goats",
+          "year": "2012",
+          "type": "film",
+          "role": "Judy",
+          "network": "Image Entertainment"
+        },
+        {
+          "title": "Running Wilde",
+          "year": "2010–2011",
+          "type": "series",
+          "role": "Emmy Kadubic",
+          "network": "Fox"
+        },
+        {
+          "title": "Extraordinary Measures",
+          "year": "2010",
+          "type": "film",
+          "role": "Aileen Crowley",
+          "network": "CBS Films"
+        },
+        {
+          "title": "Leaves of Grass",
+          "year": "2009",
+          "type": "film",
+          "role": "Janet",
+          "network": "Millennium Films"
+        },
+        {
+          "title": "Bedtime Stories",
+          "year": "2008",
+          "type": "film",
+          "role": "Jill Hastings",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Waitress",
+          "year": "2007",
+          "type": "film",
+          "role": "Jenna Hunterson",
+          "network": "Fox Searchlight Pictures"
+        },
+        {
+          "title": "August Rush",
+          "year": "2007",
+          "type": "film",
+          "role": "Lyla Novacek",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Mission: Impossible III",
+          "year": "2006",
+          "type": "film",
+          "role": "Lindsey Farris",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "The Upside of Anger",
+          "year": "2005",
+          "type": "film",
+          "role": "Emily Wolfmeyer",
+          "network": "New Line Cinema"
+        },
+        {
+          "title": "The Magic of Ordinary Days",
+          "year": "2005",
+          "type": "film",
+          "role": "Olivia \"Livy\" Dunne",
+          "network": "CBS"
+        },
+        {
+          "title": "We Were Soldiers",
+          "year": "2002",
+          "type": "film",
+          "role": "Barbara Geoghegan",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Mad About Mambo",
+          "year": "2000",
+          "type": "film",
+          "role": "Lucy McLoughlin",
+          "network": "USA Films"
+        },
+        {
+          "title": "Felicity",
+          "year": "1998–2002",
+          "type": "series",
+          "role": "Felicity Porter",
+          "network": "The WB"
+        },
+        {
+          "title": "Malibu Shores",
+          "year": "1996",
+          "type": "series",
+          "role": "Chloe Walker",
+          "network": "NBC"
+        },
+        {
+          "title": "Honey, I Blew Up the Kid",
+          "year": "1992",
+          "type": "film",
+          "role": "Mandy Park",
+          "network": "Buena Vista Pictures Distribution"
+        },
+        {
+          "title": "The All New Mickey Mouse Club",
+          "year": "1991–1993",
+          "type": "series",
+          "role": "Herself",
+          "network": "Disney Channel"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Keri_Russell",
+      "stylists": [
+        {
+          "name": "Frank Fleming",
+          "source": "https://www.whowhatwear.com/uk/fashion/red-carpet/emmy-awards-red-carpet-2026"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "The Diplomat",
+      "slug": "the-diplomat",
+      "type": "series",
+      "years": "2023–",
+      "network": "Netflix",
+      "costume_designers": [
+        "Roland Sanchez",
+        "Jenny Gering"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/articles/the-diplomat-season-3-hair-costume-production-design",
+      "coverage": "low",
+      "articles": [
+        "https://www.netflix.com/tudum/articles/the-diplomat-keri-russell-red-dress"
+      ]
+    },
+    {
+      "title": "Antlers",
+      "slug": "antlers",
+      "type": "film",
+      "years": "2021",
+      "network": "Searchlight Pictures",
+      "costume_designers": [
+        "Karin Nosella"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/antlers/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-08",
+      "event": "Barbour x Dean's event",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-cuffed-jeans-trend-barbour-jacket-the-diplomat/",
+        "https://www.womanandhome.com/fashion/fashion-news/keri-russell-checked-barbour-jacket/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-05",
+      "event": "Out during Paris Fashion Week",
+      "place": "Paris",
+      "kind": "street style",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-cuffed-jeans-trend-barbour-jacket-the-diplomat/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-14",
+      "event": "78th Primetime Emmy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/uk/fashion/red-carpet/emmy-awards-red-carpet-2026",
+        "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-khaite-dress-emmys-2026-red-carpet-photos/",
+        "https://www.wmagazine.com/fashion/2026-emmys-red-carpet-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-13",
+      "event": "Netflix pre-Emmys party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-khaite-dress-emmys-2026-red-carpet-photos/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-01",
+      "event": "32nd Actor Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sag-actor-awards-2026-red-carpet-dresses-photos",
+        "https://www.marieclaire.com/fashion/keri-russell-sag-actor-awards-2026-red-carpet-dress",
+        "https://www.tatlerasia.com/style/fashion/actor-awards-2026-best-dressed"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "83rd Golden Globe Awards",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/golden-globes-2026-red-carpet-fashion-dresses-photos",
+        "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-stephane-rolland-golden-globes-red-carpet-2026"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-04",
+      "event": "31st Critics Choice Awards",
+      "place": "Santa Monica",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/critics-choice-awards-2026-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-15",
+      "event": "The Diplomat season 3 press event",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-capri-pants-trend"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-14",
+      "event": "The Diplomat season 3 premiere",
+      "place": null,
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-diplomat-season-3-premiere-wide-leg-trouser-trend"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-06",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-diplomat-season-3-premiere-wide-leg-trouser-trend"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-14",
+      "event": "77th Primetime Emmy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/emmys-2025-red-carpet-dresses-photos",
+        "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-armani-prive-dress-emmys-2025-red-carpet",
+        "https://www.thewrap.com/wrapstyle-emmys-fashion-prada-armani-gapstudio"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-18",
+      "event": "The Diplomat screening and Q&A, The Huntington Library",
+      "place": "San Marino, California",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/keri-russell-diplomat-skirt-suit/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-23",
+      "event": "31st Screen Actors Guild Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/sag-awards-2025-red-carpet-fashion-dresses-photos",
+        "https://www.marieclaire.com/fashion/keri-russell-2025-sag-awards-red-carpet/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02-07",
+      "event": "30th Critics Choice Awards",
+      "place": "Santa Monica",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/critics-choice-awards-2025-red-carpet-fashion-dresses-photos"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-05",
+      "event": "82nd Golden Globe Awards",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/golden-globes-red-carpet-2025",
+        "https://www.wmagazine.com/fashion/golden-globes-red-carpet-fashion-dresses-photos-2025",
+        "https://www.thezoereport.com/culture/structured-shoulder-trend-2025-golden-globes"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-01-15",
+      "event": "75th Primetime Emmy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/emmys-red-carpet-fashion-dresses-2023-2024"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-01-14",
+      "event": "29th Critics Choice Awards",
+      "place": "Santa Monica",
+      "kind": "award show",
+      "articles": [
+        "https://wmagazine.com/fashion/critics-choice-awards-2024-red-carpet-dresses"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-01-07",
+      "event": "81st Golden Globe Awards",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/white-fashion-golden-globes-2024",
+        "https://www.nylon.com/life/2024-golden-globes-avant-garde-bridal-gowns"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
