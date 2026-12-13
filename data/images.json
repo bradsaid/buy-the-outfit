@@ -770,6 +770,20 @@
       "h": 600,
       "source": "https://www.chloe.com/dw/image/v2/BLMX_PRD/on/demandware.static/-/Sites-chloe-master/default/dwc0423825/images/all-images/CH26ADP4690140C/yQCCHpQ_S6GXtv2js3PdNw_66ca40e7.jpeg?sw=1440&sfrm=png&q=90",
       "fetched": "2026-12-13"
+    },
+    "https://us.robertocoin.com/products/navarra-pave-lock-collar-with-chain-necklace": {
+      "image": "products/roberto-coin-navarra-collar-necklace-390cb4.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://shop.us.robertocoin.com/cdn/shop/files/ROBERTO-COIN-NAVARRA-18K-GOLD-DIAMOND-NECKLACE-8883347AY14X.jpg?v=1752527078",
+      "fetched": "2026-12-13"
+    },
+    "https://us.robertocoin.com/products/designer-gold-black-ceramic-and-diamond-hoop-earrings": {
+      "image": "products/roberto-coin-geometric-gold-hoop-earrings-8c8da6.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://shop.us.robertocoin.com/cdn/shop/files/8883596AYERX.jpg?v=1783010551",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1707,6 +1721,36 @@
       "reason": "page HTTP 403",
       "label": "Bottega Veneta Leather Brogues",
       "file": "data/appearances/charlize-theron.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.fwrd.com/product-manolo-blahnik-leva-105-sandal-in-bright-red/MNIF-WZ349/": {
+      "reason": "fetch failed",
+      "label": "Manolo Blahnik Leva",
+      "file": "data/appearances/scarlett-johansson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.prada.com/us/en/p/prada-re-edition-2005-re-nylon-and-saffiano-mini-bag/1N204P_R064_F0WZT": {
+      "reason": "fetch failed",
+      "label": "Prada Re-Edition 2005 Re-Nylon and Saffiano Mini Bag",
+      "file": "data/appearances/scarlett-johansson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.prada.com/us/en/p/polka-dot-silk-chiffon-shirt-dress/P3P78G_17LD_F0002_S_OOO": {
+      "reason": "fetch failed",
+      "label": "Prada Polka-dot silk chiffon shirt dress",
+      "file": "data/appearances/scarlett-johansson.json",
+      "tried": "2026-12-13"
+    },
+    "https://us.jessicamccormack.com/products/hex-diamond-ring": {
+      "reason": "page HTTP 429",
+      "label": "Jessica McCormack Hex Diamond Ring",
+      "file": "data/appearances/scarlett-johansson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.patou.com/en-us/products/halterneck-dress-bright-orange": {
+      "reason": "page HTTP 429",
+      "label": "Patou Halter-style satin minidress",
+      "file": "data/appearances/scarlett-johansson.json",
       "tried": "2026-12-13"
     }
   }
