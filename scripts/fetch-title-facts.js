@@ -39,10 +39,12 @@ async function findArticle(t) {
   const titles = (res.query.search || []).map((x) => x.title).filter((x) => x.toLowerCase().startsWith(t.title.toLowerCase().replace(/[:!?]/g, '').slice(0, 12)) || x.toLowerCase().startsWith(t.title.toLowerCase()));
   if (!titles.length) return null;
   const info = await getJSON(`${WP}action=query&prop=description|pageprops&ppprop=wikibase_item&redirects=1&titles=${encodeURIComponent(titles.join('|'))}`);
-  const kindRe = t.type === 'film' ? /\bfilm\b/i : /\b(television|tv|streaming|web) (series|show|drama|comedy|miniseries)|\bseries\b/i;
+  const kindRe = t.type === 'film' ? /\bfilm\b/i : /\b(television|tv|streaming|web) (series|show|drama|comedy|miniseries|sitcom)|\bseries\b|\bsitcom\b/i;
   for (const name of titles) {
     const pg = (info.query.pages || []).find((p) => p.title === name || (info.query.redirects || []).some((r) => r.from === name && r.to === p.title));
     if (!pg || !pg.description) continue;
+    // A season, episode or list article is not the title itself.
+    if (/^(season|episode|list)\b/i.test(pg.description) || /\bseason \d|\(season\b|^list of/i.test(pg.title)) continue;
     // Films must match the year; series descriptions often carry no year.
     if (kindRe.test(pg.description) && (!year || pg.description.includes(year) || (t.type !== 'film' && !/\b(19|20)\d\d\b/.test(pg.description)))) {
       return { wikipedia: `https://en.wikipedia.org/wiki/${encodeURIComponent(pg.title.replace(/ /g, '_'))}`, wikidata: pg.pageprops && pg.pageprops.wikibase_item, description: pg.description };
