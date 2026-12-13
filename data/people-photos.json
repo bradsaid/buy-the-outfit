@@ -349,6 +349,20 @@
       "date": "2026-12-08",
       "restrictions": null,
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Michelle_Pfeiffer_Ant-Man_&_The_Wasp_premiere.jpg": {
+      "image": "people/michelle-pfeiffer-ant-man-the-wasp-premiere-c4d899.jpg",
+      "w": 441,
+      "h": 600,
+      "title": "File:Michelle Pfeiffer Ant-Man & The Wasp premiere.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Michelle_Pfeiffer_Ant-Man_%26_The_Wasp_premiere.jpg",
+      "artist": "joyparris",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "description": "Michelle Pfeiffer at Ant-Man & The Wasp premiere in 2018",
+      "date": "2018-06-30",
+      "restrictions": null,
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -375,7 +389,8 @@
     "mckenna-grace": "https://commons.wikimedia.org/wiki/File:McKenna_Grace_at_WWD_Style_Awards_2026.jpg",
     "zoey-deutch": "https://commons.wikimedia.org/wiki/File:Zoey_Deutch_at_the_Sundance_Film_Festival_(cropped).jpg",
     "ella-beatty": "https://commons.wikimedia.org/wiki/File:EllaBeatty-byPhilipRomano.jpg",
-    "sarah-pidgeon": "https://commons.wikimedia.org/wiki/File:SarahPidgeon-byPhilipRomano.jpg"
+    "sarah-pidgeon": "https://commons.wikimedia.org/wiki/File:SarahPidgeon-byPhilipRomano.jpg",
+    "michelle-pfeiffer": "https://commons.wikimedia.org/wiki/File:Michelle_Pfeiffer_Ant-Man_&_The_Wasp_premiere.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -873,6 +888,24 @@
       "review": "reports/instagram/DV7m5WEjgcd.jpg",
       "account_kind": "brand",
       "tie": "caption"
+    },
+    "https://www.instagram.com/p/DcSKInElEgj/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "fallontonightbts",
+      "caption": "@michellepfeifferofficial stops by to talk her show Margo’s Got Money Troubles and her fragrance line @henryrose tonight! #FallonTonight 📷 @toddowyoung",
+      "review": "reports/instagram/DcSKInElEgj.jpg",
+      "account_kind": "show",
+      "tie": "caption"
+    },
+    "https://www.instagram.com/p/DVdQvfSDQdK/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "michellepfeifferofficial",
+      "caption": "Absolutely stunning show! 🔥 Thank you for having me, @ysl @anthonyvaccarello 🤍 Styled by: @samanthamcmillen_stylist Look: @ysl Hair: @richardmarin Makeup: @valli.oreilly",
+      "review": "reports/instagram/DVdQvfSDQdK.jpg",
+      "account_kind": "person",
+      "tie": "note"
     }
   },
   "failed": {}
