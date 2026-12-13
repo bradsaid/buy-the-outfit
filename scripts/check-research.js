@@ -152,7 +152,7 @@ for (const file of DATA ? [] : args) {
     if (!c.slug || !c.name) add('ERROR', f, 'person without slug or name');
     if (!c.bio || c.bio.split(/[.!?]\s/).length > 5) add('WARN', `${f} › ${c.name}`, 'bio missing or longer than 2–3 sentences');
     if (!isHttp(c.bio_source)) add('ERROR', `${f} › ${c.name}`, 'bio has no source');
-    if (c.bio && /\b(married|divorc|husband|wife|boyfriend|girlfriend|dating|engaged|pregnan|daughter|son\b|children|baby|diagnos|rehab)\w*/i.test(c.bio)) add('ERROR', `${f} › ${c.name}`, 'bio mentions personal life');
+    if (c.bio && /\b(married|divorc|husband|wife|boyfriend|girlfriend|dating|engaged|pregnan|daughter|son\b|children|bab(?:y|ies)\b|diagnos|rehab)\w*/i.test(c.bio)) add('ERROR', `${f} › ${c.name}`, 'bio mentions personal life');
     if (!(c.credits || []).length) add('WARN', `${f} › ${c.name}`, 'no credits');
     else if (!isHttp(c.credits_source)) add('WARN', `${f} › ${c.name}`, 'credits have no source');
     for (const cr of c.credits || []) if (!cr.title || !cr.year || !/^(film|series)$/.test(cr.type || '')) add('WARN', `${f} › credits`, `incomplete credit: ${JSON.stringify(cr)}`);

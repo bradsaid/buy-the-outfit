@@ -1,0 +1,452 @@
+{
+  "celebs": [
+    {
+      "slug": "jean-smart",
+      "name": "Jean Smart",
+      "department": "women",
+      "bio": "Jean Smart broke through as Charlene Frazier Stillfield on the CBS sitcom Designing Women (1986–1991), then won Primetime Emmys for her guest role as Lana Gardner on Frasier and for leading the ABC comedy Samantha Who? in the 2000s. Her later television work includes Fargo, Legion, Watchmen and Mare of Easttown, and her films include The Brady Bunch Movie, Sweet Home Alabama, Garden State, The Accountant and A Simple Favor. Playing comedian Deborah Vance in HBO Max's Hacks (2021–2026) brought her five more Emmys, for a total of eight that ties the record for acting wins, and her honors also include three Golden Globes and three Actor Awards.",
+      "bio_source": "https://en.wikipedia.org/wiki/Jean_Smart",
+      "credits": [
+        {
+          "title": "Hacks",
+          "year": "2021–2026",
+          "type": "series",
+          "role": "Deborah Vance",
+          "network": "HBO Max"
+        },
+        {
+          "title": "Babylon",
+          "year": "2022",
+          "type": "film",
+          "role": "Elinor St. John",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Wildflower",
+          "year": "2022",
+          "type": "film",
+          "role": "Peg",
+          "network": "Momentum Pictures"
+        },
+        {
+          "title": "Mare of Easttown",
+          "year": "2021",
+          "type": "series",
+          "role": "Helen Fahey",
+          "network": "HBO"
+        },
+        {
+          "title": "Senior Moment",
+          "year": "2021",
+          "type": "film",
+          "role": "Caroline Summers",
+          "network": "Screen Media Films"
+        },
+        {
+          "title": "Superintelligence",
+          "year": "2020",
+          "type": "film",
+          "role": "President Monahan",
+          "network": "HBO Max"
+        },
+        {
+          "title": "Watchmen",
+          "year": "2019",
+          "type": "series",
+          "role": "Laurie Blake",
+          "network": "HBO"
+        },
+        {
+          "title": "Dirty John",
+          "year": "2018–2019",
+          "type": "series",
+          "role": "Arlane Hart",
+          "network": "Bravo"
+        },
+        {
+          "title": "A Simple Favor",
+          "year": "2018",
+          "type": "film",
+          "role": "Margaret McLanden",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Life Itself",
+          "year": "2018",
+          "type": "film",
+          "role": "Linda Dempsey",
+          "network": "Amazon Studios"
+        },
+        {
+          "title": "Legion",
+          "year": "2017–2019",
+          "type": "series",
+          "role": "Melanie Bird",
+          "network": "FX"
+        },
+        {
+          "title": "The Accountant",
+          "year": "2016",
+          "type": "film",
+          "role": "Rita Blackburn",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Girlfriends' Guide to Divorce",
+          "year": "2015–2016",
+          "type": "series",
+          "role": "Katherine Miller",
+          "network": "Bravo"
+        },
+        {
+          "title": "Fargo",
+          "year": "2015",
+          "type": "series",
+          "role": "Floyd Gerhardt",
+          "network": "FX"
+        },
+        {
+          "title": "Hope Springs",
+          "year": "2012",
+          "type": "film",
+          "role": "Eileen",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Harry's Law",
+          "year": "2011–2012",
+          "type": "series",
+          "role": "Roseanna Remmick",
+          "network": "NBC"
+        },
+        {
+          "title": "Youth in Revolt",
+          "year": "2009",
+          "type": "film",
+          "role": "Estelle Twisp",
+          "network": "Dimension Films"
+        },
+        {
+          "title": "Samantha Who?",
+          "year": "2007–2009",
+          "type": "series",
+          "role": "Regina Newly",
+          "network": "ABC"
+        },
+        {
+          "title": "24",
+          "year": "2006–2007",
+          "type": "series",
+          "role": "Martha Logan",
+          "network": "Fox"
+        },
+        {
+          "title": "Garden State",
+          "year": "2004",
+          "type": "film",
+          "role": "Carol",
+          "network": "Fox Searchlight Pictures"
+        },
+        {
+          "title": "Bringing Down the House",
+          "year": "2003",
+          "type": "film",
+          "role": "Kate Sanderson",
+          "network": "Buena Vista Pictures Distribution"
+        },
+        {
+          "title": "Sweet Home Alabama",
+          "year": "2002",
+          "type": "film",
+          "role": "Stella Kay Perry",
+          "network": "Buena Vista Pictures Distribution"
+        },
+        {
+          "title": "Frasier",
+          "year": "2000–2001",
+          "type": "series",
+          "role": "Lana Gardner",
+          "network": "NBC"
+        },
+        {
+          "title": "The Brady Bunch Movie",
+          "year": "1995",
+          "type": "film",
+          "role": "Dena Dittmeyer",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Designing Women",
+          "year": "1986–1991",
+          "type": "series",
+          "role": "Charlene Frazier-Stillfield",
+          "network": "CBS"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Jean_Smart_filmography",
+      "stylists": [
+        {
+          "name": "Micah Schifman",
+          "source": "https://www.whowhatwear.com/fashion/red-carpet/emmys-red-carpet-looks-2025"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Hacks",
+      "slug": "hacks",
+      "type": "series",
+      "years": "2021–2026",
+      "network": "HBO Max",
+      "costume_designers": [
+        "Kathleen Felix-Hager"
+      ],
+      "costume_source": "https://www.thewrap.com/hacks-season-4-episode-4-behind-the-scenes-late-night-set/",
+      "coverage": "medium",
+      "articles": [
+        "https://www.yahoo.com/entertainment/articles/costume-designer-kathleen-felix-hager-152232716.html",
+        "https://www.thewrap.com/hacks-season-4-episode-4-behind-the-scenes-late-night-set/",
+        "https://theartofcostume.com/2025/06/17/from-late-night-dreams-to-quiet-heartbreak-kathleen-felix-hager-unpacks-the-emotional-storytelling-of-hacks-season-4-through-costume-design/",
+        "https://amyodell.substack.com/p/the-genius-of-deborah-vances-hacks",
+        "https://theartofcostume.com/2024/08/23/from-vegas-glamour-to-talk-show-chic-inside-the-iconic-costumes-of-hacks-season-three/",
+        "https://www.thewrap.com/art-of-costumes-designer-discussion-nbcu/",
+        "https://www.papermag.com/hacks-costume-design"
+      ]
+    },
+    {
+      "title": "Babylon",
+      "slug": "babylon",
+      "type": "film",
+      "years": "2022",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Mary Zophres"
+      ],
+      "costume_source": "https://www.voguescandinavia.com/articles/the-story-behind-the-7000-costumes-of-babylon",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Wildflower",
+      "slug": "wildflower",
+      "type": "film",
+      "years": "2022",
+      "network": "Momentum Pictures",
+      "costume_designers": [
+        "Debra LeClair"
+      ],
+      "costume_source": "https://www.imdb.com/title/tt12024308/fullcredits/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Mare of Easttown",
+      "slug": "mare-of-easttown",
+      "type": "series",
+      "years": "2021",
+      "network": "HBO",
+      "costume_designers": [
+        "Meghan Kasperlik"
+      ],
+      "costume_source": "https://theartofcostume.com/2021/08/12/interview-with-mare-of-easttown-costume-designer-meghan-kasperlik/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Senior Moment",
+      "slug": "senior-moment",
+      "type": "film",
+      "years": "2021",
+      "network": "Screen Media Films",
+      "costume_designers": [
+        "Yasmine Mustaklim"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/senior_moment/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Superintelligence",
+      "slug": "superintelligence",
+      "type": "film",
+      "years": "2020",
+      "network": "HBO Max",
+      "costume_designers": [
+        "Louise Mingenbach"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/superintelligence/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Watchmen",
+      "slug": "watchmen",
+      "type": "series",
+      "years": "2019",
+      "network": "HBO",
+      "costume_designers": [
+        "Meghan Kasperlik",
+        "Sharen Davis"
+      ],
+      "costume_source": "https://www.motionpictures.org/2019/11/watchmens-costume-designer-meghan-kasperlik-on-this-extraordinary-series/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Dirty John",
+      "slug": "dirty-john",
+      "type": "series",
+      "years": "2018–2019",
+      "network": "Bravo",
+      "costume_designers": [
+        "Susie DeSanto"
+      ],
+      "costume_source": "https://www.bravotv.com/dirty-john/season-1/videos/heres-the-story-behind-connie-brittons-dirty-john-wardrobe",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "A Simple Favor",
+      "slug": "a-simple-favor",
+      "type": "film",
+      "years": "2018",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Renee Ehrlich Kalfus"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/a_simple_favor/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Life Itself",
+      "slug": "life-itself",
+      "type": "film",
+      "years": "2018",
+      "network": "Amazon Studios",
+      "costume_designers": [
+        "Melissa Toth"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/life_itself_2018/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Accountant",
+      "slug": "the-accountant",
+      "type": "film",
+      "years": "2016",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Nancy Steiner"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_accountant_2016/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Girlfriends' Guide to Divorce",
+      "slug": "girlfriends-guide-to-divorce",
+      "type": "series",
+      "years": "2014–2018",
+      "network": "Bravo",
+      "costume_designers": [
+        "Cynthia Ann Summers"
+      ],
+      "costume_source": "https://www.motionpictures.org/2016/02/girlfriends-guide-divorces-costume-designer-cynthia-ann-summers/",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-09-14",
+      "event": "78th Primetime Emmy Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "articles": [
+        "https://www.tadashishoji.com/blogs/celebrity-press/jean-smart-celebrates-emmy-win-in-tadashi-shoji",
+        "https://www.glam.com/2274447/high-fashion-jewelry-trends-that-dominated-red-carpet-at-2026-emmys/",
+        "https://www.hellomagazine.com/second-act/923492/fashionistas-over-50-at-78th-emmy-awards-2026/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-01",
+      "event": "32nd Actor Awards",
+      "place": "Los Angeles (Shrine Auditorium)",
+      "kind": "award show",
+      "articles": [
+        "https://www.eonline.com/news/1428828/actor-awards-2026-red-carpet-fashion-every-celeb-look-live-updates",
+        "https://www.aol.com/articles/jean-smart-returns-actor-awards-005158659.html",
+        "https://www.whowhatwear.com/fashion/red-carpet/actor-awards-red-carpet-2026"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "83rd Golden Globe Awards",
+      "place": "Beverly Hills (The Beverly Hilton)",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/golden-globes-2026-red-carpet-fashion-dresses-photos",
+        "https://www.nzherald.co.nz/viva/fashion/golden-globes-2026-red-carpet-arrivals-what-the-celebs-are-wearing/NVTQCHWMEVBLZMV2JWVF42FITQ/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-04",
+      "event": "31st Critics' Choice Awards",
+      "place": "Santa Monica (Barker Hangar)",
+      "kind": "award show",
+      "articles": [
+        "https://www.eonline.com/photos/38019/2026-critics-choice-awards-red-carpet-fashion/page/2"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-14",
+      "event": "77th Primetime Emmy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/red-carpet/emmys-red-carpet-looks-2025",
+        "https://thediamondcollective.world/culture-and-style/2025-emmy-awards-jewelry/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-06-08",
+      "event": "78th Tony Awards",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.eonline.com/photos/37737/tony-awards-2025-see-every-celebrity-red-carpet-look"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-01-05",
+      "event": "82nd Golden Globe Awards",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://goldenglobes.com/articles/jean-smart-on-the-red-carpet-for-the-82nd-golden-globe-awards-arrivals/",
+        "https://www.yahoo.com/entertainment/red-carpet-looks-2025-golden-215400618.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-15",
+      "event": "76th Primetime Emmy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.yahoo.com/entertainment/emmy-awards-2024-winners-wearing-010729749.html",
+        "https://www.yahoo.com/entertainment/jean-smart-brings-timeless-elegance-193203978.html"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}
