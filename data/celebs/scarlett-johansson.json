@@ -1,0 +1,191 @@
+{
+  "slug": "scarlett-johansson",
+  "name": "Scarlett Johansson",
+  "bio": "Scarlett Johansson drew early notice as a child and teen actor in Manny & Lo, The Horse Whisperer and Ghost World, then moved into adult roles in 2003 with Lost in Translation, which won her the BAFTA for Best Actress, and Girl with a Pearl Earring. She became a global star as Natasha Romanoff / Black Widow in eight Marvel Cinematic Universe films, from Iron Man 2 (2010) to her solo film Black Widow (2021), and in 2019 earned simultaneous Academy Award nominations for Best Actress (Marriage Story) and Best Supporting Actress (Jojo Rabbit). She also won a Tony Award for the Broadway revival of A View from the Bridge, and the films she has led have grossed more than $15 billion worldwide, placing her among the highest-grossing actors in history.",
+  "bio_source": "https://en.wikipedia.org/wiki/Scarlett_Johansson",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Paper Tiger",
+      "year": "2026",
+      "type": "film",
+      "role": "Hester Pearl",
+      "network": "Neon"
+    },
+    {
+      "title": "Jurassic World Rebirth",
+      "year": "2025",
+      "type": "film",
+      "role": "Zora Bennett",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "The Phoenician Scheme",
+      "year": "2025",
+      "type": "film",
+      "role": "Cousin Hilda",
+      "network": "Focus Features"
+    },
+    {
+      "title": "Fly Me to the Moon",
+      "year": "2024",
+      "type": "film",
+      "role": "Kelly Jones",
+      "network": "Sony Pictures Releasing / Apple Original Films"
+    },
+    {
+      "title": "Asteroid City",
+      "year": "2023",
+      "type": "film",
+      "role": "Midge Campbell / Mercedes Ford",
+      "network": "Focus Features"
+    },
+    {
+      "title": "My Mother's Wedding",
+      "year": "2023",
+      "type": "film",
+      "role": "Katherine",
+      "network": "Vertical"
+    },
+    {
+      "title": "Black Widow",
+      "year": "2021",
+      "type": "film",
+      "role": "Natasha Romanoff / Black Widow",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Marriage Story",
+      "year": "2019",
+      "type": "film",
+      "role": "Nicole Barber",
+      "network": "Netflix"
+    },
+    {
+      "title": "Jojo Rabbit",
+      "year": "2019",
+      "type": "film",
+      "role": "Rosie Betzler",
+      "network": "Fox Searchlight Pictures"
+    },
+    {
+      "title": "Avengers: Endgame",
+      "year": "2019",
+      "type": "film",
+      "role": "Natasha Romanoff / Black Widow",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Avengers: Infinity War",
+      "year": "2018",
+      "type": "film",
+      "role": "Natasha Romanoff / Black Widow",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Rough Night",
+      "year": "2017",
+      "type": "film",
+      "role": "Jessica \"Jess\" Thayer",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Ghost in the Shell",
+      "year": "2017",
+      "type": "film",
+      "role": "Major Mira Killian / Motoko Kusanagi",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "Captain America: Civil War",
+      "year": "2016",
+      "type": "film",
+      "role": "Natasha Romanoff / Black Widow",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Hail, Caesar!",
+      "year": "2016",
+      "type": "film",
+      "role": "DeeAnna Moran",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Avengers: Age of Ultron",
+      "year": "2015",
+      "type": "film",
+      "role": "Natasha Romanoff / Black Widow",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Lucy",
+      "year": "2014",
+      "type": "film",
+      "role": "Lucy Miller",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Captain America: The Winter Soldier",
+      "year": "2014",
+      "type": "film",
+      "role": "Natasha Romanoff / Black Widow",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Under the Skin",
+      "year": "2013",
+      "type": "film",
+      "role": "Laura",
+      "network": "A24"
+    },
+    {
+      "title": "Don Jon",
+      "year": "2013",
+      "type": "film",
+      "role": "Barbara Sugarman",
+      "network": "Relativity Media"
+    },
+    {
+      "title": "The Avengers",
+      "year": "2012",
+      "type": "film",
+      "role": "Natasha Romanoff / Black Widow",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Iron Man 2",
+      "year": "2010",
+      "type": "film",
+      "role": "Natasha Romanoff / Black Widow",
+      "network": "Paramount Pictures"
+    },
+    {
+      "title": "Vicky Cristina Barcelona",
+      "year": "2008",
+      "type": "film",
+      "role": "Cristina",
+      "network": "The Weinstein Company"
+    },
+    {
+      "title": "Match Point",
+      "year": "2005",
+      "type": "film",
+      "role": "Nola Rice",
+      "network": "DreamWorks Pictures"
+    },
+    {
+      "title": "Lost in Translation",
+      "year": "2003",
+      "type": "film",
+      "role": "Charlotte",
+      "network": "Focus Features"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Scarlett_Johansson_on_screen_and_stage",
+  "stylists": [
+    {
+      "name": "Kate Young",
+      "source": "https://www.wmagazine.com/fashion/scarlett-johansson-pink-dress-back-tattoo-toronto-film-festival"
+    }
+  ]
+}

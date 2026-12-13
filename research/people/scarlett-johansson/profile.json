@@ -1,0 +1,704 @@
+{
+  "celebs": [
+    {
+      "slug": "scarlett-johansson",
+      "name": "Scarlett Johansson",
+      "department": "women",
+      "bio": "Scarlett Johansson drew early notice as a child and teen actor in Manny & Lo, The Horse Whisperer and Ghost World, then moved into adult roles in 2003 with Lost in Translation, which won her the BAFTA for Best Actress, and Girl with a Pearl Earring. She became a global star as Natasha Romanoff / Black Widow in eight Marvel Cinematic Universe films, from Iron Man 2 (2010) to her solo film Black Widow (2021), and in 2019 earned simultaneous Academy Award nominations for Best Actress (Marriage Story) and Best Supporting Actress (Jojo Rabbit). She also won a Tony Award for the Broadway revival of A View from the Bridge, and the films she has led have grossed more than $15 billion worldwide, placing her among the highest-grossing actors in history.",
+      "bio_source": "https://en.wikipedia.org/wiki/Scarlett_Johansson",
+      "credits": [
+        {
+          "title": "Paper Tiger",
+          "year": "2026",
+          "type": "film",
+          "role": "Hester Pearl",
+          "network": "Neon"
+        },
+        {
+          "title": "Jurassic World Rebirth",
+          "year": "2025",
+          "type": "film",
+          "role": "Zora Bennett",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "The Phoenician Scheme",
+          "year": "2025",
+          "type": "film",
+          "role": "Cousin Hilda",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Fly Me to the Moon",
+          "year": "2024",
+          "type": "film",
+          "role": "Kelly Jones",
+          "network": "Sony Pictures Releasing / Apple Original Films"
+        },
+        {
+          "title": "Asteroid City",
+          "year": "2023",
+          "type": "film",
+          "role": "Midge Campbell / Mercedes Ford",
+          "network": "Focus Features"
+        },
+        {
+          "title": "My Mother's Wedding",
+          "year": "2023",
+          "type": "film",
+          "role": "Katherine",
+          "network": "Vertical"
+        },
+        {
+          "title": "Black Widow",
+          "year": "2021",
+          "type": "film",
+          "role": "Natasha Romanoff / Black Widow",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Marriage Story",
+          "year": "2019",
+          "type": "film",
+          "role": "Nicole Barber",
+          "network": "Netflix"
+        },
+        {
+          "title": "Jojo Rabbit",
+          "year": "2019",
+          "type": "film",
+          "role": "Rosie Betzler",
+          "network": "Fox Searchlight Pictures"
+        },
+        {
+          "title": "Avengers: Endgame",
+          "year": "2019",
+          "type": "film",
+          "role": "Natasha Romanoff / Black Widow",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Avengers: Infinity War",
+          "year": "2018",
+          "type": "film",
+          "role": "Natasha Romanoff / Black Widow",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Rough Night",
+          "year": "2017",
+          "type": "film",
+          "role": "Jessica \"Jess\" Thayer",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Ghost in the Shell",
+          "year": "2017",
+          "type": "film",
+          "role": "Major Mira Killian / Motoko Kusanagi",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Captain America: Civil War",
+          "year": "2016",
+          "type": "film",
+          "role": "Natasha Romanoff / Black Widow",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Hail, Caesar!",
+          "year": "2016",
+          "type": "film",
+          "role": "DeeAnna Moran",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Avengers: Age of Ultron",
+          "year": "2015",
+          "type": "film",
+          "role": "Natasha Romanoff / Black Widow",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Lucy",
+          "year": "2014",
+          "type": "film",
+          "role": "Lucy Miller",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Captain America: The Winter Soldier",
+          "year": "2014",
+          "type": "film",
+          "role": "Natasha Romanoff / Black Widow",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Under the Skin",
+          "year": "2013",
+          "type": "film",
+          "role": "Laura",
+          "network": "A24"
+        },
+        {
+          "title": "Don Jon",
+          "year": "2013",
+          "type": "film",
+          "role": "Barbara Sugarman",
+          "network": "Relativity Media"
+        },
+        {
+          "title": "The Avengers",
+          "year": "2012",
+          "type": "film",
+          "role": "Natasha Romanoff / Black Widow",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Iron Man 2",
+          "year": "2010",
+          "type": "film",
+          "role": "Natasha Romanoff / Black Widow",
+          "network": "Paramount Pictures"
+        },
+        {
+          "title": "Vicky Cristina Barcelona",
+          "year": "2008",
+          "type": "film",
+          "role": "Cristina",
+          "network": "The Weinstein Company"
+        },
+        {
+          "title": "Match Point",
+          "year": "2005",
+          "type": "film",
+          "role": "Nola Rice",
+          "network": "DreamWorks Pictures"
+        },
+        {
+          "title": "Lost in Translation",
+          "year": "2003",
+          "type": "film",
+          "role": "Charlotte",
+          "network": "Focus Features"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Scarlett_Johansson_on_screen_and_stage",
+      "stylists": [
+        {
+          "name": "Kate Young",
+          "source": "https://www.wmagazine.com/fashion/scarlett-johansson-pink-dress-back-tattoo-toronto-film-festival"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Paper Tiger",
+      "slug": "paper-tiger",
+      "type": "film",
+      "years": "2026",
+      "network": "Neon",
+      "costume_designers": [
+        "Amy Roth"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/paper_tiger/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Jurassic World Rebirth",
+      "slug": "jurassic-world-rebirth",
+      "type": "film",
+      "years": "2025",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Sammy Sheldon Differ"
+      ],
+      "costume_source": "https://www.motionpictures.org/2025/07/jurassic-world-rebirth-costume-designer-sammy-sheldon-differ/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Phoenician Scheme",
+      "slug": "the-phoenician-scheme",
+      "type": "film",
+      "years": "2025",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Milena Canonero"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/The_Phoenician_Scheme",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Fly Me to the Moon",
+      "slug": "fly-me-to-the-moon",
+      "type": "film",
+      "years": "2024",
+      "network": "Sony Pictures Releasing / Apple Original Films",
+      "costume_designers": [
+        "Mary Zophres"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/fly_me_to_the_moon_2024/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Asteroid City",
+      "slug": "asteroid-city",
+      "type": "film",
+      "years": "2023",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Milena Canonero"
+      ],
+      "costume_source": "https://www.focusfeatures.com/article/interview_milena-canonero_asteroid-city",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "My Mother's Wedding",
+      "slug": "my-mothers-wedding",
+      "type": "film",
+      "years": "2023",
+      "network": "Vertical",
+      "costume_designers": [
+        "Sinéad Kidao"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/my_mothers_wedding/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Black Widow",
+      "slug": "black-widow",
+      "type": "film",
+      "years": "2021",
+      "network": "Walt Disney Studios Motion Pictures",
+      "costume_designers": [
+        "Jany Temime"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/black_widow_2021/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Marriage Story",
+      "slug": "marriage-story",
+      "type": "film",
+      "years": "2019",
+      "network": "Netflix",
+      "costume_designers": [
+        "Mark Bridges"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/marriage_story_2019/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Jojo Rabbit",
+      "slug": "jojo-rabbit",
+      "type": "film",
+      "years": "2019",
+      "network": "Fox Searchlight Pictures",
+      "costume_designers": [
+        "Mayes C. Rubeo"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/jojo_rabbit/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Avengers: Endgame",
+      "slug": "avengers-endgame",
+      "type": "film",
+      "years": "2019",
+      "network": "Walt Disney Studios Motion Pictures",
+      "costume_designers": [
+        "Judianna Makovsky"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/avengers_endgame/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Avengers: Infinity War",
+      "slug": "avengers-infinity-war",
+      "type": "film",
+      "years": "2018",
+      "network": "Walt Disney Studios Motion Pictures",
+      "costume_designers": [
+        "Judianna Makovsky"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/avengers_infinity_war/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Rough Night",
+      "slug": "rough-night",
+      "type": "film",
+      "years": "2017",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [
+        "Leah Katznelson"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/rough_night/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Ghost in the Shell",
+      "slug": "ghost-in-the-shell",
+      "type": "film",
+      "years": "2017",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Kurt & Bart"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/ghost_in_the_shell_2017/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Captain America: Civil War",
+      "slug": "captain-america-civil-war",
+      "type": "film",
+      "years": "2016",
+      "network": "Walt Disney Studios Motion Pictures",
+      "costume_designers": [
+        "Judianna Makovsky"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/captain_america_civil_war/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Hail, Caesar!",
+      "slug": "hail-caesar",
+      "type": "film",
+      "years": "2016",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Mary Zophres"
+      ],
+      "costume_source": "https://en.wikipedia.org/wiki/Hail,_Caesar!",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Avengers: Age of Ultron",
+      "slug": "avengers-age-of-ultron",
+      "type": "film",
+      "years": "2015",
+      "network": "Walt Disney Studios Motion Pictures",
+      "costume_designers": [
+        "Alexandra Byrne"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/avengers_age_of_ultron/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2024-07-08",
+      "event": "Fly Me to the Moon world premiere",
+      "place": "AMC Lincoln Square, New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/scarlett-johansson-prada-crop-top-fly-me-to-the-moon",
+        "https://www.thezoereport.com/culture/scarlett-johansson-gingham-skirt-set-prada",
+        "https://ca.news.yahoo.com/scarlett-johansson-swaps-gingham-look-165305768.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-07-08",
+      "event": "Fly Me to the Moon premiere after-party",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://ca.news.yahoo.com/scarlett-johansson-swaps-gingham-look-165305768.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-07-10",
+      "event": "Fly Me to the Moon German premiere",
+      "place": "Zoo Palast, Berlin",
+      "kind": "premiere",
+      "articles": [
+        "https://wmagazine.com/fashion/scarlett-johannson-berlin-beaded-dress-fly-me-to-the-moon"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-07-11",
+      "event": "Fly Me to the Moon Madrid premiere",
+      "place": "Madrid",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hola.com/fashion/tendencias/20240712706554/scarlett-johansson-look-estreno-fly-me-to-the-moon-madrid-vestido-negro-sandalias-plateadas"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09-19",
+      "event": "Transformers One European premiere",
+      "place": "Cineworld Leicester Square, London",
+      "kind": "premiere",
+      "articles": [
+        "https://thezoereport.com/culture/scarlett-johansson-red-saint-laurent-gown",
+        "https://au.lifestyle.yahoo.com/scarlett-johansson-gives-old-hollywood-172417023.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-11-26",
+      "event": "LIVE with Kelly and Mark",
+      "place": "ABC studios, New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.hellomagazine.com/hfm/fashion-trends/732572/scarlett-johansson-power-dressing-suit"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-02",
+      "event": "SNL 50th Anniversary Special",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.womanandhome.com/fashion/fashion-news/scarlett-johansson-prada-little-black-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-02",
+      "event": "97th Academy Awards (presenter)",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://aol.com/lifestyle/scarlett-johanssons-2025-oscars-dress-003501711.html",
+        "https://www.wmagazine.com/gallery/scarlett-johansson-style-red-carpet/all"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-04-24",
+      "event": "Time100 Gala",
+      "place": "Jazz at Lincoln Center, New York",
+      "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/celebrities-2025-time-100-gala",
+        "https://www.aol.com/scarlett-johansson-proves-little-black-170000172.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-19",
+      "event": "Cannes Film Festival red carpet (Vie Privée / Eleanor the Great)",
+      "place": "Cannes",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.aol.com/lifestyle/scarlett-johansson-dazzles-more-62-192440820.html",
+        "https://www.aol.com/stylist-kate-young-dressing-scarlett-164600053.html",
+        "https://www.marieclaire.com/fashion/2025-cannes-film-festival-best-dressed/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-21",
+      "event": "Eleanor the Great photocall, Cannes Film Festival",
+      "place": "Cannes",
+      "kind": "photo call",
+      "articles": [
+        "https://www.wmagazine.com/fashion/scarlett-johansson-orange-dress-the-phoenician-scheme-premiere",
+        "https://www.aol.com/stylist-kate-young-dressing-scarlett-164600053.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-28",
+      "event": "The Phoenician Scheme New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/scarlett-johansson-orange-dress-the-phoenician-scheme-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-06-16",
+      "event": "Jurassic World Rebirth photocall",
+      "place": "The Corinthia Hotel, London",
+      "kind": "photo call",
+      "articles": [
+        "https://schiaparelli.com/en/blogs/news/scarlett-johansson-wears-schiaparelli-at-the-jurassic-world-rebirth-photocall",
+        "https://whowhatwear.com/fashion/celebrity-style/scarlett-johansson-skirt-suit",
+        "https://www.aol.com/scarlett-johansson-rocks-shortest-skirt-161339095.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-17",
+      "event": "Jurassic World Rebirth world premiere",
+      "place": "Odeon Luxe Leicester Square, London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/scarlett-johansson-pink-corset-dress-jurassic-world-premiere-london",
+        "https://www.thezoereport.com/culture/scarlett-johansson-vivienne-westwood-gown"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-06-18",
+      "event": "Jurassic World Rebirth Berlin premiere",
+      "place": "Zoo Palast, Berlin",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hola.com/moda/20250619839042/scarlett-johansson-look-berlin-estreno/",
+        "https://www.wmagazine.com/fashion/scarlett-johansson-white-lace-dress-jurassic-world-rebirth-premiere-nyc",
+        "https://www.aol.com/scarlett-johansson-stuns-reptilian-lbd-230017221.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-23",
+      "event": "Jurassic World Rebirth New York premiere",
+      "place": "Lincoln Center, New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.thezoereport.com/culture/scarlett-johansson-jurassic-world-rebirth-new-york-premiere",
+        "https://www.wmagazine.com/fashion/scarlett-johansson-white-lace-dress-jurassic-world-rebirth-premiere-nyc",
+        "https://www.hellomagazine.com/hfm/fashion-trends/839968/scarlett-johanssons-daring-lace-dress-is-perfect-for-brides-to-be"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-25",
+      "event": "Jurassic World Rebirth New York press day",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.aol.com/scarlett-johansson-pairs-her-quiet-004533408.html",
+        "https://www.womanandhome.com/fashion/fashion-news/scarlett-johansson-warm-caramel-coord/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-06-29",
+      "event": "Jurassic World Rebirth Shanghai premiere",
+      "place": "Shanghai",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hola.com/us/fashion/20250630841244/scarlett-johansson-figure-hugging-red-dress-diamond-choker",
+        "https://www.wmagazine.com/fashion/scarlett-johansson-white-dress-jurassic-world-premiere-seoul"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-07-01",
+      "event": "Jurassic World Rebirth Seoul photo call",
+      "place": "Seoul",
+      "kind": "photo call",
+      "articles": [
+        "https://www.marieclaire.com/fashion/scarlett-johansson-polka-dot-prada-sheer-shirt-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-07-01",
+      "event": "Jurassic World Rebirth Seoul premiere",
+      "place": "Seoul",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/scarlett-johansson-white-dress-jurassic-world-premiere-seoul"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-08",
+      "event": "Eleanor the Great premiere, Toronto International Film Festival",
+      "place": "Roy Thomson Hall, Toronto",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/scarlett-johansson-pink-dress-back-tattoo-toronto-film-festival",
+        "https://www.thezoereport.com/culture/best-dressed-celebrities-2025-toronto-film-festival"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-09-22",
+      "event": "The Late Show with Stephen Colbert",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://wmagazine.com/fashion/scarlett-johansson-black-dress-statement-belt-new-york",
+        "https://www.aol.com/articles/scarlett-johansson-gives-y2k-chunky-143600967.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-23",
+      "event": "CBS Mornings",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/scarlett-johansson-fall-jacket-trend",
+        "https://www.aol.com/articles/scarlett-johansson-rocks-extreme-millennial-174322911.html",
+        "https://www.aol.com/articles/scarlett-johansson-proves-brown-black-163400948.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-24",
+      "event": "Eleanor the Great screening hosted by Sony Pictures Classics and The Cinema Society",
+      "place": "Village East by Angelika, New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.aol.com/articles/scarlett-johansson-power-suit-includes-144428784.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-09-25",
+      "event": "Paper Tiger North American premiere, New York Film Festival opening night",
+      "place": "Lincoln Center, New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/scarlett-johansson-brings-italian-luxury-143321522.html",
+        "https://www.whowhatwear.com/fashion/celebrity-style/scarlett-johansson-prada-bag-color-trend",
+        "https://graziamagazine.com/us/articles/pink-bag-fall-trend-scarlett-johansson/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-10",
+      "event": "Ray Gunn world premiere, BFI London Film Festival",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hola.com/moda/20261011928421/scarlett-johansson-vestido-rojo-2006/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/scarlett-johansson-looks-ethereal-romantic-195932320.html",
+        "https://www.cinemablend.com/movies/scarlett-johansson-bfi-london-red-carpet-paper-tiger-ray-gunn-stunning"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-10-10",
+      "event": "Paper Tiger gala screening, BFI London Film Festival",
+      "place": "Royal Festival Hall, London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hola.com/moda/20261011928421/scarlett-johansson-vestido-rojo-2006/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/scarlett-johansson-looks-ethereal-romantic-195932320.html",
+        "https://www.cinemablend.com/movies/scarlett-johansson-bfi-london-red-carpet-paper-tiger-ray-gunn-stunning"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}
