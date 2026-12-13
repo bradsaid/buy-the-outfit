@@ -531,6 +531,20 @@
       "date": "2026-09-25",
       "restrictions": "personality",
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg": {
+      "image": "people/anya-taylor-joy-at-the-2025-toronto-international-film-festi-ea2291.jpg",
+      "w": 501,
+      "h": 600,
+      "title": "File:Anya Taylor-Joy at the 2025 Toronto International Film Festival. 07 (cropped).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg",
+      "artist": "Sara Komatsu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Anya Taylor-Joy, actor and Executive Producer, at the 2025 Toronto International Film Festival (TIFF) for the movie Sacrifice .",
+      "date": "2025-09-06",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -568,7 +582,8 @@
     "teyana-taylor": "https://commons.wikimedia.org/wiki/File:Teyana_Taylor_(cropped).jpg",
     "maya-hawke": "https://commons.wikimedia.org/wiki/File:Maya_Hawke_@_Sid_The_Cat_Auditorium.jpg",
     "charlize-theron": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg",
-    "scarlett-johansson": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg"
+    "scarlett-johansson": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
+    "anya-taylor-joy": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
