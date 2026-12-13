@@ -66,7 +66,7 @@
     },
     {
       "date": "2026-04",
-      "event": "SiriusXM's Front Row with the cast of Margo's Got Money Troubles",
+      "event": "SiriusXM Front Row, Margo's Got Money Troubles cast",
       "place": null,
       "kind": "press tour",
       "summary": "Silk Saint Laurent lavallière-collar blouse tucked into high-waisted navy trousers, with nude Manolo Blahnik pumps",
@@ -108,7 +108,8 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null
         }
-      ]
+      ],
+      "short_event": "SiriusXM Front Row"
     },
     {
       "date": "2026-03-09",
