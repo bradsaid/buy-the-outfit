@@ -1,0 +1,95 @@
+{
+  "celeb": "kim-kardashian",
+  "appearances": [
+    {
+      "date": "2026-10-24",
+      "event": "All's Fair season 2 world premiere, Rome Film Festival",
+      "place": "Rome",
+      "kind": "premiere",
+      "summary": "Archival leopard-print Saint Laurent couture corset gown with a matching wrap and black patent Christian Louboutin La Pigalle pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "La Pigalle",
+          "color": "Black patent",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "photo": false,
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/kim-kardashian-models-christian-louboutin-170836316.html",
+          "source_note": "Footwear News, identified, Oct 2026 (Yahoo copy)",
+          "source_quote": "She opted instead to coordinate the brown and black leopard print palette with black patent leather pumps from Christian Louboutin. … She wore the French luxury label’s La Pigalle style, a classic pointed-toe",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Footwear News",
+          "candidate_url": "https://www.nordstrom.com/s/christian-louboutin-120mm-la-pigalle-pump/9096807",
+          "note": "Footwear News says \"La Pigalle style, a classic pointed-toe\" with no heel height; the Pigalle comes in 85, 100 and 120 mm, so the 120 mm link is a candidate only."
+        },
+        {
+          "category": "dress",
+          "brand": "Saint Laurent",
+          "name": "Leopard-print corset dress",
+          "color": "Leopard",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.thezoereport.com/culture/alls-fair-looks-rome-film-festival",
+          "source_note": "The Zoe Report, identified as Saint Laurent Fall 1998 couture (styled by Law Roach), Oct 2026",
+          "source_quote": "Still on her vintage kick, Kardashian dipped into the archives for her leopard-print corset dress from Saint Laurent’s Fall 1998 Couture Collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "scarf",
+          "brand": "Saint Laurent",
+          "name": "Matching leopard wrap",
+          "color": "Leopard",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.thezoereport.com/culture/alls-fair-looks-rome-film-festival",
+          "source_note": "The Zoe Report, identified as Saint Laurent Fall 1998 couture, Oct 2026",
+          "source_quote": "The latest in her series of Law Roach-selected styles, Kardashian’s leopard Saint Laurent gown and matching wrap were pulled from the iconic label’s Fall Haute Couture 1998 collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2025-10-15",
+      "event": "Call Her Daddy",
+      "place": null,
+      "kind": "talk show",
+      "summary": "All-black SKIMS look: the Fits Everybody Cami in Onyx with skintight leggings and black peep-toe pumps tied with satin ribbons",
+      "items": [
+        {
+          "category": "top",
+          "brand": "SKIMS",
+          "name": "Fits Everybody Cami",
+          "color": "Onyx",
+          "price": "$48 (Dec 2026)",
+          "product_url": "https://skims.com/products/fits-everybody-cami-onyx",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/kim-kardashian-call-her-daddy-podcast-interview-skims/",
+          "source_note": "Marie Claire, identified with a link to this product, Oct 2025",
+          "source_quote": "She sourced the SKIMS shelves for the Fits Everybody Cami in the Onyx colorway.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DPz4Ru3CYDD/",
+      "instagram_tie": "The show's own teaser for her episode (\"@kimkardashian x CHD. WEDNESDAY.\"), taken on the Call Her Daddy set at its branded microphone; Reality Tea embeds it in its story on the episode."
+    }
+  ]
+}

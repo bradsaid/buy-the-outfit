@@ -665,6 +665,13 @@
       "h": 600,
       "source": "https://assets.levelshoes.com/cdn-cgi/image/width=720,height=1008,quality=85,format=webp/media/catalog/product/0/1/01f884-762434_1.jpg?ts=20240815030514",
       "fetched": "2026-12-13"
+    },
+    "https://skims.com/products/fits-everybody-cami-onyx": {
+      "image": "products/skims-fits-everybody-cami-f9b864.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-CAM-3384-ONX.jpg?v=1695360428",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {

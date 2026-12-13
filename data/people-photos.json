@@ -377,6 +377,20 @@
       "date": "2025-05-19",
       "restrictions": "personality",
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_West_2014.jpg": {
+      "image": "people/kim-kardashian-west-2014-d6327a.jpg",
+      "w": 400,
+      "h": 600,
+      "title": "File:Kim Kardashian West 2014.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_West_2014.jpg",
+      "artist": "Eva Rinaldi",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "description": "Kim Kardashian West, Parramatta Westfield Sydney Australia",
+      "date": "2014-09-13",
+      "restrictions": null,
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -405,7 +419,8 @@
     "ella-beatty": "https://commons.wikimedia.org/wiki/File:EllaBeatty-byPhilipRomano.jpg",
     "sarah-pidgeon": "https://commons.wikimedia.org/wiki/File:SarahPidgeon-byPhilipRomano.jpg",
     "michelle-pfeiffer": "https://commons.wikimedia.org/wiki/File:Michelle_Pfeiffer_Ant-Man_&_The_Wasp_premiere.jpg",
-    "dakota-johnson": "https://commons.wikimedia.org/wiki/File:Dakota_Johnson_at_the_2025_Cannes_Film_Festival_(cropped).jpg"
+    "dakota-johnson": "https://commons.wikimedia.org/wiki/File:Dakota_Johnson_at_the_2025_Cannes_Film_Festival_(cropped).jpg",
+    "kim-kardashian": "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_West_2014.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
@@ -956,6 +971,15 @@
       "caption": "#dakotajohnson in #gucci & #tiffany",
       "review": "reports/instagram/C8FM4jqOky7.jpg",
       "account_kind": "stylist",
+      "tie": "note"
+    },
+    "https://www.instagram.com/p/DPz4Ru3CYDD/": {
+      "checked": "2026-12-13",
+      "ok": true,
+      "account": "callherdaddy",
+      "caption": "@kimkardashian x CHD. WEDNESDAY.",
+      "review": "reports/instagram/DPz4Ru3CYDD.jpg",
+      "account_kind": "show",
       "tie": "note"
     }
   },
