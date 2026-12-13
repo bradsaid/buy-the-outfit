@@ -672,6 +672,48 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-CAM-3384-ONX.jpg?v=1695360428",
       "fetched": "2026-12-13"
+    },
+    "https://rebeccaelbek.com/product/fine-scarab-ring/": {
+      "image": "products/rebecca-elbek-fine-scarab-ring-065fc1.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://rebeccaelbek.com/wp-content/uploads/2021/04/FineScarabRIng.jpg",
+      "fetched": "2026-12-13"
+    },
+    "https://rebeccaelbek.com/product/owl-ring/": {
+      "image": "products/rebecca-elbek-owl-ring-927d33.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://rebeccaelbek.com/wp-content/uploads/2021/03/owl_ring.jpg",
+      "fetched": "2026-12-13"
+    },
+    "https://rebeccaelbek.com/product/the-secret-woman-earrings/": {
+      "image": "products/rebecca-elbek-the-secret-woman-earrings-e8ea1e.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://rebeccaelbek.com/wp-content/uploads/2021/03/Secret-Woman-Earring-Fritlagt.jpg",
+      "fetched": "2026-12-13"
+    },
+    "https://us.robertocoin.com/products/cobra-diamond-cuff-bangle-and-ring": {
+      "image": "products/roberto-coin-snake-cuff-bangle-and-ring-ff6e9c.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://shop.us.robertocoin.com/cdn/shop/files/8884076AYBAX_2.jpg?v=1784302286",
+      "fetched": "2026-12-13"
+    },
+    "https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43455342061001": {
+      "image": "products/omega-34mm-de-ville-prestige-b24049.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.omegawatches.com/media/catalog/product/o/m/omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43455342061001-49762b.png",
+      "fetched": "2026-12-13"
+    },
+    "https://us.robertocoin.com/products/love-in-verona-diamond-open-frame-ring": {
+      "image": "products/roberto-coin-love-in-verona-diamond-open-frame-ring-660a1d.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://shop.us.robertocoin.com/cdn/shop/files/ROBERTO-COIN-LOVE-IN-VERONA-18K-GOLD-DIAMOND-RING-8883248AY65X.jpg?v=1755009316",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1489,6 +1531,24 @@
       "reason": "page HTTP 429",
       "label": "Verdura Night Band Ring",
       "file": "data/appearances/dakota-johnson.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.monicarichkosann.com/products/adventure-compass-and-anna-locket-charm-necklace": {
+      "reason": "page HTTP 429",
+      "label": "Monica Rich Kosann Adventure Compass and Anna Locket Charm Necklace",
+      "file": "data/titles/babygirl.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.nordstrom.com/s/cha-cha-slide-sandal-women/7710862?color=WHITE": {
+      "reason": "no product photo named on the page",
+      "label": "Bottega Veneta Heeled mules",
+      "file": "data/appearances/nicole-kidman.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.bloomingdales.com/shop/product/roberto-coin-18k-rose-gold-venetian-princess-black-white-diamond-drop-earrings?ID=3484201": {
+      "reason": "page HTTP 403",
+      "label": "Roberto Coin Diamond earrings",
+      "file": "data/appearances/nicole-kidman.json",
       "tried": "2026-12-13"
     }
   }
