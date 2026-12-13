@@ -721,6 +721,27 @@
       "h": 600,
       "source": "https://shop.us.robertocoin.com/cdn/shop/files/7772929AXERX.png?v=1752522997",
       "fetched": "2026-12-13"
+    },
+    "https://commonform.co/shopall/p/beth-dutton-earrings": {
+      "image": "products/commonform-the-original-beth-dutton-porcupine-quill-earrings-a711c3.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "http://static1.squarespace.com/static/5a9b6d8a31d4dffb8b3f7a53/63eebaa678d62b7530c7a846/5aa855c9f9619a4570539789/1795590458428/Artboard+1+copy+5.png?format=1500w",
+      "fetched": "2026-12-13"
+    },
+    "https://realisationpar.com/the-monica-fantasy/": {
+      "image": "products/realisation-par-the-monica-477984.jpg",
+      "w": 385,
+      "h": 513,
+      "source": "https://cdn11.bigcommerce.com/s-c3pn5ygarq/products/379/images/2692/MONICA-FANTASY_WEB_STOREVIEW__36271__37168.1793184262.386.513.jpg?c=1",
+      "fetched": "2026-12-13"
+    },
+    "https://www.thereformation.com/products/woodson-dress/1312497BLK.html": {
+      "image": "products/reformation-woodson-dress-9c5bd8.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1312497/BLACK/1312497.1.BLACK?_s=RAABAB0",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
@@ -1562,6 +1583,24 @@
       "reason": "page title doesn't name the product: \"Cha-Cha Vinyl Sandals By Bottega Veneta | Moda Operandi\"",
       "label": "Bottega Veneta Heeled mules",
       "file": "data/appearances/nicole-kidman.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.ray-ban.com/usa/sunglasses/RB2197elliot-black/8056597625883": {
+      "reason": "page HTTP 403",
+      "label": "Ray-Ban Elliot",
+      "file": "data/titles/yellowstone.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.jennikayne.com/products/rove-dress-ivory": {
+      "reason": "page HTTP 429",
+      "label": "Jenni Kayne Rove Dress",
+      "file": "data/titles/yellowstone.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.lorenstewart.com/products/emerald-cut-bezel-necklace": {
+      "reason": "page HTTP 429",
+      "label": "Loren Stewart Emerald Cut Bezel Necklace",
+      "file": "data/titles/yellowstone.json",
       "tried": "2026-12-13"
     }
   }

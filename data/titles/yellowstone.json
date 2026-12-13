@@ -1,0 +1,254 @@
+{
+  "slug": "yellowstone",
+  "title": "Yellowstone",
+  "type": "series",
+  "years": "2018–2024",
+  "network": "Paramount Network",
+  "costume_designers": [
+    "Ruth E. Carter",
+    "Johnetta Boone"
+  ],
+  "costume_source": "https://www.elle.com/culture/movies-tv/a42269402/yellowstone-costume-designer-johnette-boone-interview/",
+  "looks": [
+    {
+      "celeb": "kelly-reilly",
+      "character": "Beth Dutton",
+      "season": 5,
+      "episode": 3,
+      "episode_title": "Tall Drink of Water",
+      "scene": "Beth wears porcupine-quill hoop earrings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Commonform",
+          "name": "The Original Beth Dutton Porcupine Quill Earrings",
+          "color": "Predominantly White",
+          "price": "$64 (Dec 2026)",
+          "product_url": "https://commonform.co/shopall/p/beth-dutton-earrings",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://commonform.co/shopall/p/beth-dutton-earrings",
+          "source_note": "Commonform (the maker), its own product page, Dec 2026; the brand's Beth Dutton collection page also says she wears them in season 5, episode 3",
+          "source_quote": "AS SEEN ON YELLOWSTONE // THE ORIGINAL BETH DUTTON PORCUPINE QUILL EARRINGS // WORN IN S5E3 … An original Commonform design; our quill jewelry caught the attention of Yellowstone’s wardrobe team for their unmistakable style and Western sensibility.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kelly-reilly",
+      "character": "Beth Dutton",
+      "season": 5,
+      "episode": 9,
+      "episode_title": "Desire Is All You Need",
+      "scene": "A distressed Beth receives news about her father",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Réalisation Par",
+          "name": "The Monica",
+          "color": "Fantasy floral",
+          "price": "$280 (Dec 2026)",
+          "product_url": "https://realisationpar.com/the-monica-fantasy/",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/734896/beth-dutton-outfits-yellowstone/",
+          "source_note": "Hello! (Leanne Bayley), identified, updated Feb 2026",
+          "source_quote": "For this scene, we saw Beth wearing the Monica Dress in Fantasy by Réalisation Par.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "earrings",
+          "brand": "Apres Ski",
+          "name": "Earrings",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/734896/beth-dutton-outfits-yellowstone/",
+          "source_note": "Hello! (Leanne Bayley), identified, updated Feb 2026",
+          "source_quote": "Accessorize wise, Beth wore a pair of earrings by Apres Ski.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kelly-reilly",
+      "character": "Beth Dutton",
+      "season": 5,
+      "episode": 14,
+      "episode_title": "Life Is a Promise",
+      "scene": "Beth at John Dutton's funeral",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Reformation",
+          "name": "Woodson Dress",
+          "color": "Black",
+          "price": "$298 (May 2026)",
+          "product_url": "https://www.thereformation.com/products/woodson-dress/1312497BLK.html",
+          "alt_urls": [],
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/734896/beth-dutton-outfits-yellowstone/",
+          "source_note": "Hello! (Leanne Bayley), identified, updated Feb 2026; Hello!'s funeral-look article (May 2026) names it again and gives the $298 price",
+          "source_quote": "She wore the Reformation Woodson dress in black along with sky-high shoes and her trusty Ray Ban sunglasses.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Ray-Ban",
+          "name": "Elliot",
+          "color": "Black",
+          "price": "$244 (May 2026)",
+          "product_url": "https://www.ray-ban.com/usa/sunglasses/RB2197elliot-black/8056597625883",
+          "alt_urls": [],
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/736962/beth-dutton-funeral-dress-and-ray-ban-sunglasses-how-to-shop-the-exact-look/",
+          "source_note": "Hello! (Leanne Bayley), identified, May 2026; Hello!'s Yellowstone outfit guide (Feb 2026) also names the Ray-Ban Elliot for the funeral episode",
+          "source_quote": "With a simple bun hairstyle, Beth let her dress do the talking and opted for just a pair of her mom's diamond earrings, and a pair of Ray Ban sunglasses, $244 / £202. Beth's jet-black polarised 'Elliot' shades got a lot of air time during the episode as Beth tried to hide her emotions behind the sunglasses.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kelly-reilly",
+      "character": "Beth Dutton",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Beth holds an auction to sell off the family's belongings",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Jenni Kayne",
+          "name": "Rove Dress",
+          "color": "Ivory",
+          "price": "$395 (Dec 2026)",
+          "product_url": "https://www.jennikayne.com/products/rove-dress-ivory",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/734896/beth-dutton-outfits-yellowstone/",
+          "source_note": "Hello! (Leanne Bayley), identified, updated Feb 2026",
+          "source_quote": "In the episode when Beth Dutton holds an auction to sell off her family's belongings, she's wearing the Jenni Kayne ivory 'Rove' dress which is now, as a result, a best seller.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kelly-reilly",
+      "character": "Beth Dutton",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Beth's emerald-cut pendant necklace, worn throughout season 5",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "Loren Stewart",
+          "name": "Emerald Cut Bezel Necklace",
+          "color": "Yellow gold, green onyx",
+          "price": "$1,210 (Dec 2026)",
+          "product_url": "https://www.lorenstewart.com/products/emerald-cut-bezel-necklace",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/734896/beth-dutton-outfits-yellowstone/",
+          "source_note": "Hello! (Leanne Bayley), identified, updated Feb 2026",
+          "source_quote": "Beth wears the must-have Loren Stewart Emerald Cut Bezel Necklace throughout the fifth season.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kelly-reilly",
+      "character": "Beth Dutton",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "One of Beth's pairs of sunglasses in the series",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Oliver Peoples",
+          "name": "O'Malley Sun",
+          "color": null,
+          "price": null,
+          "product_url": "https://www.oliverpeoples.com/en-us/products/0ov5183s-166952",
+          "alt_urls": [],
+          "photo": false,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/734896/beth-dutton-outfits-yellowstone/",
+          "source_note": "Hello! (Leanne Bayley), identified, updated Feb 2026",
+          "source_quote": "We've seen her wear the Oliver Peoples O'Malley sunglasses, the Oliver Peoples Lynnes and the Oliver Peoples Finley Esq. Sun.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "kelly-reilly",
+      "character": "Beth Dutton",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Another of Beth's pairs of sunglasses in the series",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Oliver Peoples",
+          "name": "Finley Esq. Sun",
+          "color": null,
+          "price": null,
+          "product_url": "https://www.oliverpeoples.com/en-us/products/0ov5298su-1454o9",
+          "alt_urls": [],
+          "photo": false,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/734896/beth-dutton-outfits-yellowstone/",
+          "source_note": "Hello! (Leanne Bayley), identified, updated Feb 2026",
+          "source_quote": "We've seen her wear the Oliver Peoples O'Malley sunglasses, the Oliver Peoples Lynnes and the Oliver Peoples Finley Esq. Sun.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
