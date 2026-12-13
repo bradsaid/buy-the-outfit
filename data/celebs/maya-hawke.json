@@ -1,0 +1,128 @@
+{
+  "slug": "maya-hawke",
+  "name": "Maya Hawke",
+  "bio": "Maya Hawke made her screen debut as Jo March in the BBC's 2017 Little Women and broke out as Robin Buckley, whom she played on Netflix's Stranger Things from its third season in 2019 through the 2025 finale, winning a Saturn Award for the role. Her films include Once Upon a Time in Hollywood, Do Revenge, Asteroid City, Maestro, Wildcat and The Hunger Games: Sunrise on the Reaping (2026), in which she plays Wiress, and her voice work as Anxiety in Pixar's Inside Out 2 earned her an Annie Award nomination. She is also a singer-songwriter with four studio albums.",
+  "bio_source": "https://en.wikipedia.org/wiki/Maya_Hawke",
+  "department": "women",
+  "credits": [
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "type": "film",
+      "role": "Wiress",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "One Night Only",
+      "year": "2026",
+      "type": "film",
+      "role": "Malika",
+      "network": "Universal Pictures"
+    },
+    {
+      "title": "Wishful Thinking",
+      "year": "2026",
+      "type": "film",
+      "role": "Julia",
+      "network": "Sony Pictures Classics"
+    },
+    {
+      "title": "Stranger Things",
+      "year": "2019–2025",
+      "type": "series",
+      "role": "Robin Buckley",
+      "network": "Netflix"
+    },
+    {
+      "title": "Maestro",
+      "year": "2023",
+      "type": "film",
+      "role": "Jamie Bernstein",
+      "network": "Netflix"
+    },
+    {
+      "title": "The Kill Room",
+      "year": "2023",
+      "type": "film",
+      "role": "Grace",
+      "network": "Shout! Studios"
+    },
+    {
+      "title": "Wildcat",
+      "year": "2023",
+      "type": "film",
+      "role": "Flannery O'Connor",
+      "network": "Oscilloscope Laboratories"
+    },
+    {
+      "title": "Asteroid City",
+      "year": "2023",
+      "type": "film",
+      "role": "June Douglas / Lucretia Shaver",
+      "network": "Focus Features"
+    },
+    {
+      "title": "Do Revenge",
+      "year": "2022",
+      "type": "film",
+      "role": "Eleanor Levetan / Nora Cutler",
+      "network": "Netflix"
+    },
+    {
+      "title": "Fear Street Part One: 1994",
+      "year": "2021",
+      "type": "film",
+      "role": "Heather Watkins",
+      "network": "Netflix"
+    },
+    {
+      "title": "Italian Studies",
+      "year": "2021",
+      "type": "film",
+      "role": "Erin",
+      "network": "Magnolia Pictures"
+    },
+    {
+      "title": "Mainstream",
+      "year": "2020",
+      "type": "film",
+      "role": "Frankie",
+      "network": "IFC Films"
+    },
+    {
+      "title": "Human Capital",
+      "year": "2019",
+      "type": "film",
+      "role": "Shannon Hagel",
+      "network": "Vertical Entertainment / DirecTV Cinema"
+    },
+    {
+      "title": "Once Upon a Time in Hollywood",
+      "year": "2019",
+      "type": "film",
+      "role": "Flower Child",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Ladyworld",
+      "year": "2018",
+      "type": "film",
+      "role": "Romy",
+      "network": "Cleopatra Entertainment"
+    },
+    {
+      "title": "Little Women",
+      "year": "2017",
+      "type": "series",
+      "role": "Jo March",
+      "network": "BBC One / PBS Masterpiece"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Maya_Hawke",
+  "stylists": [
+    {
+      "name": "Harry Lambert",
+      "source": "https://www.hellomagazine.com/hfm/fashion-trends/931237/maya-hawke-best-street-style-looks/"
+    }
+  ]
+}

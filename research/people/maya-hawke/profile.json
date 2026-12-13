@@ -1,0 +1,405 @@
+{
+  "celebs": [
+    {
+      "slug": "maya-hawke",
+      "name": "Maya Hawke",
+      "department": "women",
+      "bio": "Maya Hawke made her screen debut as Jo March in the BBC's 2017 Little Women and broke out as Robin Buckley, whom she played on Netflix's Stranger Things from its third season in 2019 through the 2025 finale, winning a Saturn Award for the role. Her films include Once Upon a Time in Hollywood, Do Revenge, Asteroid City, Maestro, Wildcat and The Hunger Games: Sunrise on the Reaping (2026), in which she plays Wiress, and her voice work as Anxiety in Pixar's Inside Out 2 earned her an Annie Award nomination. She is also a singer-songwriter with four studio albums.",
+      "bio_source": "https://en.wikipedia.org/wiki/Maya_Hawke",
+      "credits": [
+        {
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "year": "2026",
+          "type": "film",
+          "role": "Wiress",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "One Night Only",
+          "year": "2026",
+          "type": "film",
+          "role": "Malika",
+          "network": "Universal Pictures"
+        },
+        {
+          "title": "Wishful Thinking",
+          "year": "2026",
+          "type": "film",
+          "role": "Julia",
+          "network": "Sony Pictures Classics"
+        },
+        {
+          "title": "Stranger Things",
+          "year": "2019–2025",
+          "type": "series",
+          "role": "Robin Buckley",
+          "network": "Netflix"
+        },
+        {
+          "title": "Maestro",
+          "year": "2023",
+          "type": "film",
+          "role": "Jamie Bernstein",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Kill Room",
+          "year": "2023",
+          "type": "film",
+          "role": "Grace",
+          "network": "Shout! Studios"
+        },
+        {
+          "title": "Wildcat",
+          "year": "2023",
+          "type": "film",
+          "role": "Flannery O'Connor",
+          "network": "Oscilloscope Laboratories"
+        },
+        {
+          "title": "Asteroid City",
+          "year": "2023",
+          "type": "film",
+          "role": "June Douglas / Lucretia Shaver",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Do Revenge",
+          "year": "2022",
+          "type": "film",
+          "role": "Eleanor Levetan / Nora Cutler",
+          "network": "Netflix"
+        },
+        {
+          "title": "Fear Street Part One: 1994",
+          "year": "2021",
+          "type": "film",
+          "role": "Heather Watkins",
+          "network": "Netflix"
+        },
+        {
+          "title": "Italian Studies",
+          "year": "2021",
+          "type": "film",
+          "role": "Erin",
+          "network": "Magnolia Pictures"
+        },
+        {
+          "title": "Mainstream",
+          "year": "2020",
+          "type": "film",
+          "role": "Frankie",
+          "network": "IFC Films"
+        },
+        {
+          "title": "Human Capital",
+          "year": "2019",
+          "type": "film",
+          "role": "Shannon Hagel",
+          "network": "Vertical Entertainment / DirecTV Cinema"
+        },
+        {
+          "title": "Once Upon a Time in Hollywood",
+          "year": "2019",
+          "type": "film",
+          "role": "Flower Child",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Ladyworld",
+          "year": "2018",
+          "type": "film",
+          "role": "Romy",
+          "network": "Cleopatra Entertainment"
+        },
+        {
+          "title": "Little Women",
+          "year": "2017",
+          "type": "series",
+          "role": "Jo March",
+          "network": "BBC One / PBS Masterpiece"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Maya_Hawke",
+      "stylists": [
+        {
+          "name": "Harry Lambert",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/931237/maya-hawke-best-street-style-looks/"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "One Night Only",
+      "slug": "one-night-only",
+      "type": "film",
+      "years": "2026",
+      "network": "Universal Pictures",
+      "costume_designers": [
+        "Jacqueline Demeterio"
+      ],
+      "costume_source": "https://www.tvinsider.com/show/one-night-only/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Wishful Thinking",
+      "slug": "wishful-thinking",
+      "type": "film",
+      "years": "2026",
+      "network": "Sony Pictures Classics",
+      "costume_designers": [
+        "Erin Orr"
+      ],
+      "costume_source": "https://innovative-production.com/production/production-headlines/erin-orr-wishful-thinking/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Stranger Things",
+      "slug": "stranger-things",
+      "type": "series",
+      "years": "2016–2025",
+      "network": "Netflix",
+      "costume_designers": [
+        "Amy Parris"
+      ],
+      "costume_source": "https://www.netflix.com/tudum/articles/everything-to-know-about-the-80s-fashion-of-stranger-things",
+      "coverage": "low",
+      "articles": [
+        "https://www.bustle.com/style/stranger-things-costume-designer-season-5-fan-theories-easter-eggs",
+        "https://www.netflix.com/tudum/articles/everything-to-know-about-the-80s-fashion-of-stranger-things"
+      ]
+    },
+    {
+      "title": "The Kill Room",
+      "slug": "the-kill-room",
+      "type": "film",
+      "years": "2023",
+      "network": "Shout! Studios",
+      "costume_designers": [
+        "Evren Catlin"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/the_kill_room/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Do Revenge",
+      "slug": "do-revenge",
+      "type": "film",
+      "years": "2022",
+      "network": "Netflix",
+      "costume_designers": [
+        "Alana Morshead"
+      ],
+      "costume_source": "https://www.wmagazine.com/culture/do-revenge-costume-designer-alana-morshead-interview",
+      "coverage": "medium",
+      "articles": [
+        "https://www.thezoereport.com/culture/do-revenge-outfits-costume-designer-interview",
+        "https://www.eonline.com/news/1346920/how-netflixs-do-revenge-created-all-the-costumes-we-cant-stop-obsessing-over",
+        "https://www.wmagazine.com/culture/do-revenge-costume-designer-alana-morshead-interview",
+        "https://www.whowhatwear.com/netflix-do-revenge-costumes"
+      ]
+    },
+    {
+      "title": "Italian Studies",
+      "slug": "italian-studies",
+      "type": "film",
+      "years": "2021",
+      "network": "Magnolia Pictures",
+      "costume_designers": [
+        "Victoria Cronin",
+        "Rob Nicholls"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/italian_studies/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Mainstream",
+      "slug": "mainstream",
+      "type": "film",
+      "years": "2020",
+      "network": "IFC Films",
+      "costume_designers": [
+        "Jacqui Getty"
+      ],
+      "costume_source": "https://www.labiennale.org/en/cinema/2020/orizzonti/mainstream",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Human Capital",
+      "slug": "human-capital",
+      "type": "film",
+      "years": "2019",
+      "network": "Vertical Entertainment / DirecTV Cinema",
+      "costume_designers": [
+        "Vanessa Porter"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/human_capital_2019/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Ladyworld",
+      "slug": "ladyworld",
+      "type": "film",
+      "years": "2018",
+      "network": "Cleopatra Entertainment",
+      "costume_designers": [
+        "Jillian Cainghug"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/ladyworld/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-16",
+      "event": "The Hunger Games: Sunrise on the Reaping New York premiere",
+      "place": "New York (Alice Tully Hall)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.hellomagazine.com/fashion/celebrity-style/935558/ethan-hawke-and-uma-thurmans-daughter-maya-hawke-wows-in-striking-red-look/",
+        "https://www.thezoereport.com/culture/the-hunger-games-sunrise-on-the-reaping-premiere-red-carpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-17",
+      "event": "Academy Museum Gala 2026",
+      "place": "Los Angeles (Academy Museum of Motion Pictures)",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.thezoereport.com/culture/2026-academy-museum-gala-best-celebrity-looks",
+        "https://www.wmagazine.com/fashion/academy-museum-gala-2026-red-carpet-dresses-photos"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-09-22",
+      "event": "Prada spring/summer 2027 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/uma-thurman-maya-hawke-prada",
+        "https://www.thezoereport.com/culture/prada-spring-2027-front-row-celebs"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-03",
+      "event": "Prada Mode pop-up opening night",
+      "place": "New York (Hotel Chelsea)",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/maya-hawke-prada-shirtdress-celebrity-style"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.nylon.com/fashion/best-red-carpet-looks-met-gala-2026",
+        "https://www.hellomagazine.com/hfm/fashion-trends/931237/maya-hawke-best-street-style-looks/",
+        "https://www.eonline.com/news/1430893/met-gala-2026-maya-hawke-dior-dress-red-carpet-ball-gown"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12-18",
+      "event": "Arriving at a morning-show appearance (Stranger Things 5 press)",
+      "place": "New York (Hudson Square)",
+      "kind": "street style",
+      "articles": [
+        "https://www.wmagazine.com/fashion/maya-hawke-cheetah-coat-white-skirt-heels-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-06",
+      "event": "Stranger Things 5 premiere",
+      "place": "Los Angeles (TCL Chinese Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/stranger-things-season-five-premiere-red-carpet-millie-bobby-brown-sadie-sink",
+        "https://www.thezoereport.com/culture/stranger-things-los-angeles-premiere",
+        "https://www.wmagazine.com/fashion/maya-hawke-best-red-carpet-style-fashion"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-06-02",
+      "event": "Eurydice opening night (her off-Broadway play)",
+      "place": "New York (Signature Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/maya-hawke-best-red-carpet-style-fashion",
+        "https://www.wmagazine.com/fashion/uma-thurman-daughters-maya-hawke-luna-eurydice-new-york"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-05-05",
+      "event": "Met Gala 2025",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.eonline.com/news/1417125/met-gala-2025-stranger-things-sadie-sink-maya-hawke-reunite",
+        "https://www.wmagazine.com/fashion/maya-hawke-best-red-carpet-style-fashion",
+        "https://www.hola.com/us/fashion/20250506830268/met-gala-2025-red-carpet-best-looks/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02-27",
+      "event": "Prada fall/winter 2025 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/maya-hawke-red-pants",
+        "https://www.harpersbazaar.in/fashion/story/milan-fashion-week-front-row-and-parties-1178471-2025-03-03",
+        "https://www.nylon.com/fashion/best-celebrity-front-row-looks-milan-fashion-week-fall-2025"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-13",
+      "event": "Good Morning America (Inside Out 2 press)",
+      "place": "New York (ABC Times Square studios)",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/maya-hawke-flamingo-shirt-maxi-skirt-yellow-flats-nyc"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-10",
+      "event": "Inside Out 2 world premiere",
+      "place": "Los Angeles (El Capitan Theatre)",
+      "kind": "premiere",
+      "articles": [
+        "https://www.yahoo.com/entertainment/maya-hawke-blooms-floral-prada-173248922.html",
+        "https://www.wmagazine.com/fashion/maya-hawke-best-red-carpet-style-fashion"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02-28",
+      "event": "The Tonight Show Starring Jimmy Fallon (performing \"Missing Out\")",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://sg.style.yahoo.com/maya-hawke-wears-classic-ballet-195000318.html"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
