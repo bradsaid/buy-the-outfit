@@ -13,8 +13,9 @@
 //
 // Every item must carry a source. Items without one are left off the site and listed as warnings.
 //
-// Environment overrides (the GitHub Pages workflow sets the first two):
-//   SITE_URL   absolute site address, e.g. https://example.com
+// Environment overrides (the GitHub Pages workflow sets BASE_PATH):
+//   SITE_URL   absolute site address. Defaults to site.config.json. The workflow
+//              does not override this: Pages reports http until Enforce HTTPS is on.
 //   BASE_PATH  path prefix when served from a subfolder ("" on a custom domain)
 //   AMAZON_TAG Amazon Associates tracking ID
 'use strict';
