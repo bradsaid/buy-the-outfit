@@ -1,0 +1,21 @@
+{
+  "posts": [
+    {
+      "key": "A|2024-09-12|Shell world premiere, Toronto International Film Festival",
+      "instagram": null,
+      "photo": "https://commons.wikimedia.org/wiki/File:Kate_Hudson_at_the_2024_Toronto_International_Film_Festival_wide_shot_(cropped2).jpg",
+      "account": "Kevin Payravi",
+      "note": "Found in Commons Category:Kate Hudson (WikiPortraits at TIFF 2024, own work, CC BY-SA 4.0, taken 2024-09-12, described as TIFF 'for the movie Shell'); full-length on the TIFF red carpet in the coral-pink strapless structured bodice with bubble peplum, the long pale satin skirt and the gold pavé scorpion necklace."
+    }
+  ],
+  "rejected": [
+    {
+      "key": "A|2025-02-25|Arriving at Good Morning America, Running Point press",
+      "instagram": "https://www.instagram.com/p/DGf3vusudia/",
+      "photo": null,
+      "account": "goodmorningamerica",
+      "note": "Embedded in Footwear News's GMA story (Yahoo copy); the show's own studio photo, posted the same morning (shortcode dates it 2025-02-25), caption 'When two icons are in the same room' with Chelsea Handler: knee-up shot in the sheer charcoal Etro baroque-print shirt and ruffled skirt; the trench is off and the boots are out of frame (she changed shoes inside, per FN).",
+      "why": "review (Dec 13): she changed shoes inside the studio (per FN), the trench is off and the boots, the look's only linked piece, are out of frame, so the post does not show the arrival outfit"
+    }
+  ]
+}

@@ -573,6 +573,34 @@
       "date": "2025-05-24",
       "restrictions": "personality",
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Kate_Hudson_-_Song_Sung_Blue.jpg": {
+      "image": "people/kate-hudson-song-sung-blue-3a1dec.jpg",
+      "w": 480,
+      "h": 600,
+      "title": "File:Kate Hudson - Song Sung Blue.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kate_Hudson_-_Song_Sung_Blue.jpg",
+      "artist": "Kevin Paul",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Kate Hudson speaking at a Q&A for Song Sung Blue in Santa Monica, California",
+      "date": "2026-01-10",
+      "restrictions": null,
+      "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Kate_Hudson_at_the_2024_Toronto_International_Film_Festival_wide_shot_(cropped2).jpg": {
+      "image": "people/kate-hudson-at-the-2024-toronto-international-film-festival--4be7ec.jpg",
+      "w": 473,
+      "h": 720,
+      "title": "File:Kate Hudson at the 2024 Toronto International Film Festival wide shot (cropped2).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Kate_Hudson_at_the_2024_Toronto_International_Film_Festival_wide_shot_(cropped2).jpg",
+      "artist": "Kevin Payravi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Kate Hudson at the 2024 Toronto International Film Festival (TIFF) for the movie Shell .",
+      "date": "2024-09-12",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -613,7 +641,8 @@
     "scarlett-johansson": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
     "anya-taylor-joy": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg",
     "hunter-schafer": "https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64144_(cropped_portrait_2).jpg",
-    "simone-ashley": "https://commons.wikimedia.org/wiki/File:Simone_Ashley_at_the_2025_Cannes_Film_Festival.jpg"
+    "simone-ashley": "https://commons.wikimedia.org/wiki/File:Simone_Ashley_at_the_2025_Cannes_Film_Festival.jpg",
+    "kate-hudson": "https://commons.wikimedia.org/wiki/File:Kate_Hudson_-_Song_Sung_Blue.jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
