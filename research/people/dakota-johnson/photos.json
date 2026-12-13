@@ -1,0 +1,49 @@
+{
+  "repairs": [
+    {
+      "brand": "Khaite",
+      "name": "Ryden Pant",
+      "color": "Black velvet",
+      "alt_urls": [
+        "https://www.modaoperandi.com/women/p/khaite/ryden-velvet-straight-leg-pants/740077"
+      ],
+      "note": "Opened, Dec 2026: Moda Operandi lists the Khaite 'Ryden Velvet Straight-Leg Pants' in Black only, cotton velvet (98% cotton, 2% elastane), Fall/Winter '26, $1,280 (the price Marie Claire gives), product code 1089451, with an Add To Bag button; stock by size isn't shown. Our script read it (ok); its photo file is named khaite-black-ryden-velvet-straight-leg-pants. No other US store in search carries the velvet Ryden; the leather Ryden at other shops is a different piece."
+    },
+    {
+      "brand": "Giuseppe Zanotti",
+      "name": "Intriigo Mule 90",
+      "color": "Red patent leather",
+      "alt_urls": [
+        "https://us.levelshoes.com/giuseppe-zanotti-intriigo-90-mules-red-patent-leather-women-sandals-ftlzuc"
+      ],
+      "note": "Opened, Dec 2026: Level Shoes US lists the Giuseppe Zanotti 'Intriigo 90 mules' in red high-shine patent leather, 9 cm heel, SKU I400007-009 (the same code as the brand's own page, intriigo-mule-90-i400007009), $795 with duties included. Our script read it (ok); the photo file is i400007-009_1.jpg. Stock by size isn't shown on the page. Net-a-Porter's 'Intrigo' suede mule is a different shoe."
+    },
+    {
+      "brand": "The Row",
+      "name": "Fay Flat",
+      "color": "Black",
+      "alt_urls": [
+        "https://www.modaoperandi.com/women/p/the-row/fay-flat/722488"
+      ],
+      "note": "Opened, Dec 2026: Moda Operandi lists The Row 'Fay Bow Wool Flats' (URL slug fay-flat) in Black, 100% wool upper, $920 (the brand's US price), product code 1073307, with an Add To Bag button; stock by size isn't shown. Our script read it (ok); its photo file is named the-row-black-fay-flat. FWRD also lists a Fay Flat at $920, but FWRD's pages didn't answer our script or my browser today (connection reset), so I left it out."
+    },
+    {
+      "brand": "Toteme",
+      "name": "Everyday Dress",
+      "color": "Black",
+      "alt_urls": [
+        "https://www.ssense.com/en-us/women/product/totme/black-everyday-midi-dress/17784621"
+      ],
+      "note": "Opened, Dec 2026: SSENSE US lists the TOTEME 'Black Everyday Midi Dress', supplier color Black, stretch viscose jersey (96% viscose, 4% elastane), round neck, cap sleeves, back zip, style 252771F054003, $590 (the brand's price). Our script read it (ok). Stock is low: XXS to L are sold out and one XL is left."
+    },
+    {
+      "brand": "Ferragamo",
+      "name": "Eva Pumps",
+      "color": "Black patent",
+      "alt_urls": [
+        "https://us.levelshoes.com/ferragamo-eva-pumps-black-patent-leather-women-stiletto-heels-nxfazc.html"
+      ],
+      "note": "Opened, Dec 2026: Level Shoes US lists the Ferragamo 'Eva pumps' in black patent leather, pointed toe, 10.5 cm heel, SKU 01F884-762434, $980 with duties included. That is the same style code (762434) as the Ferragamo page Who What Wear's credit line links, and the same $980 price. Our script read it (ok); the photo file is 01f884-762434_1.jpg. Stock by size isn't shown. Level Shoes also sells a 5.5 cm Eva (01F888-762425) at the same price; that is a different heel height and is not this link."
+    }
+  ]
+}

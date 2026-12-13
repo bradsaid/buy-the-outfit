@@ -51,8 +51,10 @@
           "name": "Ryden Pant",
           "color": "Black velvet",
           "price": "$1,280 (Dec 2026)",
-          "product_url": "https://khaite.com/products/ryden-pant-in-black-velvet",
-          "alt_urls": [],
+          "product_url": "https://www.modaoperandi.com/women/p/khaite/ryden-velvet-straight-leg-pants/740077",
+          "alt_urls": [
+            "https://khaite.com/products/ryden-pant-in-black-velvet"
+          ],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-valentino-leopard-print-coat-fur-trimmed/",
           "source_note": "Marie Claire, Dec 2026",
@@ -127,8 +129,10 @@
           "name": "Intriigo Mule 90",
           "color": "Red patent leather",
           "price": "$850 (Dec 2026)",
-          "product_url": "https://www.giuseppezanotti.com/en-us/products/intriigo-mule-90-i400007009",
-          "alt_urls": [],
+          "product_url": "https://us.levelshoes.com/giuseppe-zanotti-intriigo-90-mules-red-patent-leather-women-sandals-ftlzuc",
+          "alt_urls": [
+            "https://www.giuseppezanotti.com/en-us/products/intriigo-mule-90-i400007009"
+          ],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-birthday-flame-red-versace-pvc-dress-dries-van-noten-robe-snl/",
           "source_note": "Marie Claire, Oct 2026",
@@ -188,8 +192,10 @@
           "name": "Fay Flat",
           "color": "Black",
           "price": "$920 (Dec 2026)",
-          "product_url": "https://www.therow.com/products/fay-flat-black",
-          "alt_urls": [],
+          "product_url": "https://www.modaoperandi.com/women/p/the-row/fay-flat/722488",
+          "alt_urls": [
+            "https://www.therow.com/products/fay-flat-black"
+          ],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-valentino-jacket-jennifer-lawrence-kendall-jenner/",
           "source_note": "Marie Claire, Sep 2026",
@@ -375,8 +381,10 @@
           "name": "Everyday Dress",
           "color": "Black",
           "price": "$590 (Dec 2026)",
-          "product_url": "https://toteme.com/en-us/products/everyday-dress-black",
-          "alt_urls": [],
+          "product_url": "https://www.ssense.com/en-us/women/product/totme/black-everyday-midi-dress/17784621",
+          "alt_urls": [
+            "https://toteme.com/en-us/products/everyday-dress-black"
+          ],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/dakota-johnson-toteme-everyday-dress-verity/",
           "source_note": "Marie Claire, Sep 2026 (stylist Kate Young)",
@@ -840,8 +848,10 @@
           "name": "Eva Pumps",
           "color": "Black patent",
           "price": "$980 (Jun 2025)",
-          "product_url": "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/eva-x5-762434",
-          "alt_urls": [],
+          "product_url": "https://us.levelshoes.com/ferragamo-eva-pumps-black-patent-leather-women-stiletto-heels-nxfazc.html",
+          "alt_urls": [
+            "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/eva-x5-762434"
+          ],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/dakota-johnson-low-cut-blazer",
           "source_note": "Who What Wear, Jun 2025 (all-black per Bustle, Jun 2025)",

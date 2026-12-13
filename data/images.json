@@ -630,6 +630,41 @@
       "h": 600,
       "source": "https://admin.aquazzura.com/media/catalog/product/S/E/SELHIGB0-CFI-000_01.jpg",
       "fetched": "2026-12-13"
+    },
+    "https://www.modaoperandi.com/women/p/khaite/ryden-velvet-straight-leg-pants/740077": {
+      "image": "products/khaite-ryden-pant-c5fb05.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1089451/740077/medium_khaite-black-ryden-velvet-straight-leg-pants.jpg?_v=1788538801",
+      "fetched": "2026-12-13"
+    },
+    "https://us.levelshoes.com/giuseppe-zanotti-intriigo-90-mules-red-patent-leather-women-sandals-ftlzuc": {
+      "image": "products/giuseppe-zanotti-intriigo-mule-90-223b65.jpg",
+      "w": 428,
+      "h": 600,
+      "source": "https://assets.levelshoes.com/cdn-cgi/image/width=720,height=1008,quality=85,format=webp/media/catalog/product/i/4/i400007-009_1.jpg?ts=20260409154635",
+      "fetched": "2026-12-13"
+    },
+    "https://www.modaoperandi.com/women/p/the-row/fay-flat/722488": {
+      "image": "products/the-row-fay-flat-a1746d.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1073307/722488/medium_the-row-black-fay-flat.jpg?_v=1778629451",
+      "fetched": "2026-12-13"
+    },
+    "https://www.ssense.com/en-us/women/product/totme/black-everyday-midi-dress/17784621": {
+      "image": "products/toteme-everyday-dress-107a38.jpg",
+      "w": 139,
+      "h": 600,
+      "source": "https://img.ssensemedia.com/images/252771F054003_1/totme-black-everyday-midi-dress.jpg",
+      "fetched": "2026-12-13"
+    },
+    "https://us.levelshoes.com/ferragamo-eva-pumps-black-patent-leather-women-stiletto-heels-nxfazc.html": {
+      "image": "products/ferragamo-eva-pumps-bba6ba.jpg",
+      "w": 428,
+      "h": 600,
+      "source": "https://assets.levelshoes.com/cdn-cgi/image/width=720,height=1008,quality=85,format=webp/media/catalog/product/0/1/01f884-762434_1.jpg?ts=20240815030514",
+      "fetched": "2026-12-13"
     }
   },
   "failed": {
