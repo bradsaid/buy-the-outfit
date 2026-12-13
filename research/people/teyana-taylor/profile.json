@@ -1,0 +1,607 @@
+{
+  "celebs": [
+    {
+      "slug": "teyana-taylor",
+      "name": "Teyana Taylor",
+      "department": "women",
+      "bio": "Teyana Taylor, a singer, choreographer and music video director, moved into acting with films such as Coming 2 America (2021) and had her screen breakthrough as Inez de la Paz in A Thousand and One (2023), which won her the National Board of Review's breakthrough performance award. Her role as the revolutionary Perfidia Beverly Hills in Paul Thomas Anderson's One Battle After Another (2025) won her the Golden Globe for Best Supporting Actress and brought an Academy Award nomination. She also stars as Milan in Ryan Murphy's Hulu series All's Fair and has appeared in the Netflix films Straw, The Rip and 72 Hours.",
+      "bio_source": "https://en.wikipedia.org/wiki/Teyana_Taylor",
+      "credits": [
+        {
+          "title": "72 Hours",
+          "year": "2026",
+          "type": "film",
+          "role": "Jennifer",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Rip",
+          "year": "2026",
+          "type": "film",
+          "role": "Detective Numa Baptiste",
+          "network": "Netflix"
+        },
+        {
+          "title": "All's Fair",
+          "year": "2025–",
+          "type": "series",
+          "role": "Milan",
+          "network": "Hulu"
+        },
+        {
+          "title": "One Battle After Another",
+          "year": "2025",
+          "type": "film",
+          "role": "Perfidia Beverly Hills",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Straw",
+          "year": "2025",
+          "type": "film",
+          "role": "Detective Kay Raymond",
+          "network": "Netflix"
+        },
+        {
+          "title": "The Book of Clarence",
+          "year": "2023",
+          "type": "film",
+          "role": "Mary Magdalene",
+          "network": "TriStar Pictures"
+        },
+        {
+          "title": "White Men Can't Jump",
+          "year": "2023",
+          "type": "film",
+          "role": "Imani",
+          "network": "Hulu"
+        },
+        {
+          "title": "A Thousand and One",
+          "year": "2023",
+          "type": "film",
+          "role": "Inez de la Paz",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Coming 2 America",
+          "year": "2021",
+          "type": "film",
+          "role": "Bopoto Izzi",
+          "network": "Amazon Studios"
+        },
+        {
+          "title": "Hit the Floor",
+          "year": "2018",
+          "type": "series",
+          "role": "London Scott",
+          "network": "BET"
+        },
+        {
+          "title": "The After Party",
+          "year": "2018",
+          "type": "film",
+          "role": "Bl'asia",
+          "network": "Netflix"
+        },
+        {
+          "title": "Star",
+          "year": "2017–2018",
+          "type": "series",
+          "role": "Joyce Sheree",
+          "network": "Fox"
+        },
+        {
+          "title": "The Breaks",
+          "year": "2017",
+          "type": "series",
+          "role": "Imani X",
+          "network": "VH1"
+        },
+        {
+          "title": "Brotherly Love",
+          "year": "2015",
+          "type": "film",
+          "role": "Zip",
+          "network": "Freestyle Releasing"
+        },
+        {
+          "title": "Madea's Big Happy Family",
+          "year": "2011",
+          "type": "film",
+          "role": "Sabrina",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Stomp the Yard: Homecoming",
+          "year": "2010",
+          "type": "film",
+          "role": "Rena",
+          "network": "Sony Pictures Home Entertainment"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Teyana_Taylor",
+      "stylists": [
+        {
+          "name": "Teyana Taylor (styles herself)",
+          "source": "https://www.wmagazine.com/fashion/teyana-taylor-grammys-2026-interview"
+        },
+        {
+          "name": "Wayman + Micah",
+          "source": "https://www.wmagazine.com/fashion/teyana-taylor-pink-breastplate-skirt-costume-designers-guild-awards"
+        },
+        {
+          "name": "Ruth E. Carter",
+          "source": "https://www.goodmorningamerica.com/style/story/teyana-taylor-met-gala-2025-121509281"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "72 Hours",
+      "slug": "72-hours",
+      "type": "film",
+      "years": "2026",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Rip",
+      "slug": "the-rip",
+      "type": "film",
+      "years": "2026",
+      "network": "Netflix",
+      "costume_designers": [
+        "Kelli Jones"
+      ],
+      "costume_source": "https://www.whats-on-netflix.com/interviews/the-rip-costume-designer-kelli-jones-breaks-down-ben-afflecks-jordans-streetwear-cops-crafting-authentic-style/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "All's Fair",
+      "slug": "alls-fair",
+      "type": "series",
+      "years": "2025–",
+      "network": "Hulu",
+      "costume_designers": [
+        "Paula Bradley"
+      ],
+      "costume_source": "https://www.thezoereport.com/culture/alls-fair-costume-design",
+      "coverage": "low",
+      "articles": [
+        "https://www.thezoereport.com/culture/alls-fair-season-2-looks"
+      ]
+    },
+    {
+      "title": "One Battle After Another",
+      "slug": "one-battle-after-another",
+      "type": "film",
+      "years": "2025",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Colleen Atwood"
+      ],
+      "costume_source": "https://www.motionpictures.org/2026/02/costume-designers-guild-award-winners-include-one-battle-after-another-frankenstein-wicked-for-good/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Straw",
+      "slug": "straw",
+      "type": "film",
+      "years": "2025",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "White Men Can't Jump",
+      "slug": "white-men-cant-jump",
+      "type": "film",
+      "years": "2023",
+      "network": "Hulu",
+      "costume_designers": [
+        "Neishea Lemle"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/white_men_cant_jump_2023/cast-and-crew",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "A Thousand and One",
+      "slug": "a-thousand-and-one",
+      "type": "film",
+      "years": "2023",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Melissa Vargas"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/a_thousand_and_one/cast-and-crew",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Coming 2 America",
+      "slug": "coming-2-america",
+      "type": "film",
+      "years": "2021",
+      "network": "Amazon Studios",
+      "costume_designers": [
+        "Ruth E. Carter"
+      ],
+      "costume_source": "https://www.rottentomatoes.com/m/coming_2_america/cast-and-crew",
+      "coverage": "low",
+      "articles": [
+        "https://www.yahoo.com/now/ruth-e-carter-tapped-39-050249580.html"
+      ]
+    },
+    {
+      "title": "Hit the Floor",
+      "slug": "hit-the-floor",
+      "type": "series",
+      "years": "2018",
+      "network": "BET",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The After Party",
+      "slug": "the-after-party",
+      "type": "film",
+      "years": "2018",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Star",
+      "slug": "star",
+      "type": "series",
+      "years": "2017–2018",
+      "network": "Fox",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Brotherly Love",
+      "slug": "brotherly-love",
+      "type": "film",
+      "years": "2015",
+      "network": "Freestyle Releasing",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-07-20",
+      "event": "72 Hours New York screening",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-gold-necktie-suit"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-08",
+      "event": "Chanel Tribeca Artists Dinner",
+      "place": "Tribeca Grill, New York",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-celebrity-style-chanel-tribeca-film-festival"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-07",
+      "event": "Chanel Through Her Lens panel, Tribeca Festival",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-celebrity-style-chanel-tribeca-film-festival"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-10",
+      "event": "The Roast of Kevin Hart (Netflix Is a Joke Fest)",
+      "place": "Kia Forum, Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/teyana-taylor-slip-dress"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.marieclaire.com/fashion/teyana-taylor-tom-ford-dress-met-gala-red-carpet-2026-photos/",
+        "https://www.eonline.com/news/1431109/2026-met-gala-teyana-taylor-in-head-to-toe-silver-fringe"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-15",
+      "event": "Academy Awards 2026",
+      "place": "Dolby Theatre, Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-2026-oscar-dress-sheer-black-white-chanel"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-03-14",
+      "event": "Pre-Oscars dinner",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-2026-oscar-dress-sheer-black-white-chanel"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-10",
+      "event": "TIME Women of the Year Gala 2026",
+      "place": "The West Hollywood EDITION, Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-black-brown-dress-time-women-of-the-year-gala",
+        "https://schiaparelli.com/blogs/news/teyana-taylor-wears-schiaparelli-to-the-2026-time-women-of-the-year-gala"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-09",
+      "event": "Chanel fall 2026 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.eonline.com/news/1429559/teyana-taylor-silver-hair-paris-fashion-week"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-10",
+      "event": "Oscars Nominees Luncheon",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-style-evolution-red-carpet-fashion"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-01",
+      "event": "Saint Laurent Grammys after-party",
+      "place": "Bar Marmont, Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/teyana-taylor-2026-grammys-after-party-sheer-saint-laurent-trench-coat/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-01",
+      "event": "Grammy Awards 2026",
+      "place": "Crypto.com Arena, Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-grammys-2026-interview",
+        "https://www.marieclaire.com/fashion/celebrity-style/teyana-taylor-grammys-2026-red-carpet"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-13",
+      "event": "The Rip New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-black-sheer-dress-mask-the-rip-premiere-new-york",
+        "https://coveteur.com/teyana-taylor-the-rip-red-carpet",
+        "https://www.thezoereport.com/culture/teyana-taylor-sculptural-dress-the-rip-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-12",
+      "event": "Jimmy Kimmel Live!",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "articles": [
+        "https://www.eonline.com/news/1426470/teyana-taylors-best-red-carpet-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-12",
+      "event": "Gotham Awards 2025",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-style-evolution-red-carpet-fashion"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11",
+      "event": "ELLE Women in Hollywood 2025",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.aol.com/articles/teyana-taylor-steps-daring-balmain-035000732.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-11-03",
+      "event": "CFDA Fashion Awards 2025 (host)",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.thombrowne.com/blogs/archive/what-a-night",
+        "https://www.aol.com/articles/teyana-taylor-most-glamorous-host-005500127.html",
+        "https://www.wmagazine.com/fashion/teyana-taylor-style-evolution-red-carpet-fashion"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-30",
+      "event": "TIME100 Next",
+      "place": "Current at Chelsea Piers, New York",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/teyana-taylor-black-cut-out-dress-thong-blazer-new-york"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-21",
+      "event": "All's Fair Paris premiere",
+      "place": "Paris",
+      "kind": "premiere",
+      "articles": [
+        "https://schiaparelli.com/en/blogs/news/teyana-taylor-wears-schiaparelli-at-the-paris-all-s-fair-premiere",
+        "https://www.eonline.com/news/1426470/teyana-taylors-best-red-carpet-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-16",
+      "event": "All's Fair world premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/alls-fair-premiere-red-carpet-fashion-kim-kardashian-teyana-taylor/",
+        "https://www.eonline.com/news/1426470/teyana-taylors-best-red-carpet-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09",
+      "event": "Saint Laurent spring 2026 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/teyana-taylor-2026-grammys-after-party-sheer-saint-laurent-trench-coat/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-15",
+      "event": "One Battle After Another London photo call",
+      "place": "London",
+      "kind": "photo call",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/teyana-taylor-racing-look-off-white-press-tour",
+        "https://coveteur.com/teyana-taylor-the-rip-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09",
+      "event": "One Battle After Another London premiere",
+      "place": "London",
+      "kind": "premiere",
+      "articles": [
+        "https://www.eonline.com/news/1426470/teyana-taylors-best-red-carpet-looks",
+        "https://www.wmagazine.com/fashion/teyana-taylor-style-evolution-red-carpet-fashion",
+        "https://coveteur.com/teyana-taylor-the-rip-red-carpet"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09",
+      "event": "One Battle After Another New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.eonline.com/news/1426470/teyana-taylors-best-red-carpet-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-09-08",
+      "event": "One Battle After Another Los Angeles premiere",
+      "place": "TCL Chinese Theatre, Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.eonline.com/news/1426470/teyana-taylors-best-red-carpet-looks",
+        "https://www.eonline.com/news/1431536/teyana-taylors-corset-hair-dress-photo-why-red-carpet-look-is-viral"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-02",
+      "event": "Vanity Fair Oscar Party 2025",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "articles": [
+        "https://www.eonline.com/news/1426470/teyana-taylors-best-red-carpet-looks",
+        "https://www.wmagazine.com/fashion/teyana-taylor-style-evolution-red-carpet-fashion"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-10-28",
+      "event": "CFDA Fashion Awards 2024",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.eonline.com/news/1426470/teyana-taylors-best-red-carpet-looks",
+        "https://www.wmagazine.com/fashion/teyana-taylor-style-evolution-red-carpet-fashion"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-26",
+      "event": "Balenciaga fall 2024 couture show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.yahoo.com/entertainment/teyana-taylor-steps-sharp-black-174422371.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-24",
+      "event": "Thom Browne fall 2024 couture show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://ca.news.yahoo.com/serena-williams-plays-patterns-teyana-180744591.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-05-02",
+      "event": "The King's Trust Global Gala 2024",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://sg.news.yahoo.com/teyana-taylor-goes-monochromatic-marc-205642523.html"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
