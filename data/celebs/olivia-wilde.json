@@ -1,0 +1,121 @@
+{
+  "slug": "olivia-wilde",
+  "name": "Olivia Wilde",
+  "bio": "Olivia Wilde became widely known as Dr. Remy “Thirteen” Hadley in House and played Quorra in Tron: Legacy. Her acting work includes Drinking Buddies, Meadowland and The Invite, and she directed Booksmart, Don’t Worry Darling and The Invite.",
+  "bio_source": "https://en.wikipedia.org/wiki/Olivia_Wilde",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Behemoth!",
+      "year": "2026",
+      "type": "film",
+      "role": "Carol Spedding",
+      "network": "Searchlight Pictures"
+    },
+    {
+      "title": "The Invite",
+      "year": "2026",
+      "type": "film",
+      "role": "Angela",
+      "network": "A24"
+    },
+    {
+      "title": "I Want Your Sex",
+      "year": "2026",
+      "type": "film",
+      "role": "Erika Tracy",
+      "network": "Magnolia Pictures"
+    },
+    {
+      "title": "Don't Worry Darling",
+      "year": "2022",
+      "type": "film",
+      "role": "Bunny",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "How It Ends",
+      "year": "2021",
+      "type": "film",
+      "role": "Alay",
+      "network": "American International Pictures"
+    },
+    {
+      "title": "Richard Jewell",
+      "year": "2019",
+      "type": "film",
+      "role": "Kathy Scruggs",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Life Itself",
+      "year": "2018",
+      "type": "film",
+      "role": "Abby Dempsey",
+      "network": "Amazon Studios"
+    },
+    {
+      "title": "A Vigilante",
+      "year": "2018",
+      "type": "film",
+      "role": "Sadie",
+      "network": "Saban Films"
+    },
+    {
+      "title": "Vinyl",
+      "year": "2016",
+      "type": "series",
+      "role": "Devon Finestra",
+      "network": "HBO"
+    },
+    {
+      "title": "Love the Coopers",
+      "year": "2015",
+      "type": "film",
+      "role": "Eleanor Cooper",
+      "network": "CBS Films / Lionsgate"
+    },
+    {
+      "title": "Meadowland",
+      "year": "2015",
+      "type": "film",
+      "role": "Sarah",
+      "network": "Cinedigm"
+    },
+    {
+      "title": "The Lazarus Effect",
+      "year": "2015",
+      "type": "film",
+      "role": "Zoe McConnell",
+      "network": "Relativity Media"
+    },
+    {
+      "title": "Tron: Legacy",
+      "year": "2010",
+      "type": "film",
+      "role": "Quorra",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "House",
+      "year": "2007–2012",
+      "type": "series",
+      "role": "Remy “Thirteen” Hadley",
+      "network": "Fox"
+    },
+    {
+      "title": "The O.C.",
+      "year": "2004–2005",
+      "type": "series",
+      "role": "Alex Kelly",
+      "network": "Fox"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Olivia_Wilde_filmography",
+  "stylists": [
+    {
+      "name": "Karla Welch",
+      "source": "https://www.vogue.com/article/olivia-wilde-outfits"
+    }
+  ]
+}

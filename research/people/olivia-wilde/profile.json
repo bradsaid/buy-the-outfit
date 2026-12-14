@@ -1,0 +1,388 @@
+{
+  "celebs": [
+    {
+      "slug": "olivia-wilde",
+      "name": "Olivia Wilde",
+      "department": "women",
+      "bio": "Olivia Wilde became widely known as Dr. Remy “Thirteen” Hadley in House and played Quorra in Tron: Legacy. Her acting work includes Drinking Buddies, Meadowland and The Invite, and she directed Booksmart, Don’t Worry Darling and The Invite.",
+      "bio_source": "https://en.wikipedia.org/wiki/Olivia_Wilde",
+      "credits": [
+        {
+          "title": "Behemoth!",
+          "year": "2026",
+          "type": "film",
+          "role": "Carol Spedding",
+          "network": "Searchlight Pictures"
+        },
+        {
+          "title": "The Invite",
+          "year": "2026",
+          "type": "film",
+          "role": "Angela",
+          "network": "A24"
+        },
+        {
+          "title": "I Want Your Sex",
+          "year": "2026",
+          "type": "film",
+          "role": "Erika Tracy",
+          "network": "Magnolia Pictures"
+        },
+        {
+          "title": "Don't Worry Darling",
+          "year": "2022",
+          "type": "film",
+          "role": "Bunny",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "How It Ends",
+          "year": "2021",
+          "type": "film",
+          "role": "Alay",
+          "network": "American International Pictures"
+        },
+        {
+          "title": "Richard Jewell",
+          "year": "2019",
+          "type": "film",
+          "role": "Kathy Scruggs",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Life Itself",
+          "year": "2018",
+          "type": "film",
+          "role": "Abby Dempsey",
+          "network": "Amazon Studios"
+        },
+        {
+          "title": "A Vigilante",
+          "year": "2018",
+          "type": "film",
+          "role": "Sadie",
+          "network": "Saban Films"
+        },
+        {
+          "title": "Vinyl",
+          "year": "2016",
+          "type": "series",
+          "role": "Devon Finestra",
+          "network": "HBO"
+        },
+        {
+          "title": "Love the Coopers",
+          "year": "2015",
+          "type": "film",
+          "role": "Eleanor Cooper",
+          "network": "CBS Films / Lionsgate"
+        },
+        {
+          "title": "Meadowland",
+          "year": "2015",
+          "type": "film",
+          "role": "Sarah",
+          "network": "Cinedigm"
+        },
+        {
+          "title": "The Lazarus Effect",
+          "year": "2015",
+          "type": "film",
+          "role": "Zoe McConnell",
+          "network": "Relativity Media"
+        },
+        {
+          "title": "Tron: Legacy",
+          "year": "2010",
+          "type": "film",
+          "role": "Quorra",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "House",
+          "year": "2007–2012",
+          "type": "series",
+          "role": "Remy “Thirteen” Hadley",
+          "network": "Fox"
+        },
+        {
+          "title": "The O.C.",
+          "year": "2004–2005",
+          "type": "series",
+          "role": "Alex Kelly",
+          "network": "Fox"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Olivia_Wilde_filmography",
+      "stylists": [
+        {
+          "name": "Karla Welch",
+          "source": "https://www.vogue.com/article/olivia-wilde-outfits"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "The Invite",
+      "slug": "the-invite",
+      "type": "film",
+      "years": "2026",
+      "network": "A24",
+      "costume_designers": [
+        "Arianne Phillips"
+      ],
+      "costume_source": "https://thesetset.com/articles/the-invite-costumes-arianne-phillips",
+      "coverage": "medium",
+      "articles": [
+        "https://thesetset.com/articles/the-invite-costumes-arianne-phillips",
+        "https://www.wmagazine.com/fashion/the-invite-costumes-olivia-wilde-arianne-phillips-interview"
+      ]
+    },
+    {
+      "title": "Behemoth!",
+      "slug": "behemoth",
+      "type": "film",
+      "years": "2026",
+      "network": "Searchlight Pictures",
+      "costume_designers": [
+        "Mary Zophres"
+      ],
+      "costume_source": "https://thesetset.com/articles/behemoth-costumes-make-hair-design-helps-tell-sweeping-story",
+      "coverage": "low",
+      "articles": [
+        "https://thesetset.com/articles/behemoth-costumes-make-hair-design-helps-tell-sweeping-story"
+      ]
+    },
+    {
+      "title": "I Want Your Sex",
+      "slug": "i-want-your-sex",
+      "type": "film",
+      "years": "2026",
+      "network": "Magnolia Pictures",
+      "costume_designers": [
+        "Arianne Phillips",
+        "Monica Chamberlain"
+      ],
+      "costume_source": "https://www.moviefone.com/movie/i-want-your-sex/ZRzOSm5T7FzsmETX5jWIx2/credits/",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "How It Ends",
+      "slug": "how-it-ends",
+      "type": "film",
+      "years": "2021",
+      "network": "American International Pictures",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "A Vigilante",
+      "slug": "a-vigilante",
+      "type": "film",
+      "years": "2018",
+      "network": "Saban Films",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Life Itself",
+      "slug": "life-itself",
+      "type": "film",
+      "years": "2018",
+      "network": "Amazon Studios",
+      "costume_designers": [
+        "Melissa Toth"
+      ],
+      "costume_source": "https://www.moviefone.com/movie/life-itself/BKn5pr7oQvNBoykktxWYz3/credits/",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Love the Coopers",
+      "slug": "love-the-coopers",
+      "type": "film",
+      "years": "2015",
+      "network": "CBS Films / Lionsgate",
+      "costume_designers": [
+        "Hope Hanafin"
+      ],
+      "costume_source": "https://sandramarsh.com/wp-content/uploads/2024/09/Hanafin.pdf",
+      "coverage": "low",
+      "articles": []
+    },
+    {
+      "title": "Meadowland",
+      "slug": "meadowland",
+      "type": "film",
+      "years": "2015",
+      "network": "Cinedigm",
+      "costume_designers": [
+        "Mirren Gordon-Crozier"
+      ],
+      "costume_source": "https://shotonwhat.com/meadowland-2015",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Lazarus Effect",
+      "slug": "the-lazarus-effect",
+      "type": "film",
+      "years": "2015",
+      "network": "Relativity Media",
+      "costume_designers": [
+        "Pamela Lee Incardona"
+      ],
+      "costume_source": "https://www.imdb.com/title/tt2918436/fullcredits/",
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-05",
+      "event": "Chanel Spring/Summer 2027 show",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/hailey-bieber-chanel-chainmail-jacket-jeans/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-06-24",
+      "event": "The Invite Los Angeles premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.aol.com/articles/olivia-wilde-makes-splash-invite-181346000.html"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-06-15",
+      "event": "Late Night with Seth Meyers",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/onitsuka-tiger-sneakers-olivia-wilde/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-19",
+      "event": "Fendi Baguette re-edition celebration",
+      "place": "New York",
+      "kind": "event",
+      "articles": [
+        "https://www.vogue.com/article/olivia-wilde-boho-nostalgia-milkmaid-braid"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-04",
+      "event": "Met Gala 2026",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/every-met-gala-2026-red-carpet-look/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-18",
+      "event": "Academy Museum Gala 2025",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/olivia-wilde-sheer-lace-top-w-chloe-party"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-10-17",
+      "event": "W Magazine and Chloé dinner",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "articles": [
+        "https://www.bustle.com/style/olivia-wilde-sheer-lace-top-w-chloe-party"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-05",
+      "event": "Chloé Spring/Summer 2026 show",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.aol.com/articles/olivia-wilde-frees-nipple-ab-133057423.html"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03",
+      "event": "Vanity Fair Oscar Party 2025",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "articles": [
+        "https://www.harpersbazaar.com/uk/fashion/a64009480/naked-dresses-oscars-after-parties/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-10",
+      "event": "Academy Museum Gala 2024",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/celebrities-2024-academy-museum-of-motion-pictures-gala"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-09",
+      "event": "Michael Kors Spring/Summer 2025 show",
+      "place": "New York",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.thezoereport.com/culture/celebrities-at-michael-kors-spring-summer-2025"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-06-04",
+      "event": "Michael Kors Rodeo Drive store opening",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/celebrities-michael-kors-rodeo-drive-store"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-03",
+      "event": "Vanity Fair Oscar Party 2024",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "articles": [
+        "https://www.thezoereport.com/culture/2024-oscars-after-party-looks"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2024-02",
+      "event": "Saint Laurent Fall/Winter 2024 show",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.thezoereport.com/culture/celebrity-looks-saint-laurent-fall-winter-2024"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
