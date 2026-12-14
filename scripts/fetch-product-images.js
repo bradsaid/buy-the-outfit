@@ -31,6 +31,8 @@ const ROOT = path.join(__dirname, '..');
 const FILE = path.join(ROOT, 'data/images.json');
 const OUT_DIR = path.join(ROOT, 'src/assets/products');
 const MAX = 600;
+// --person=<slug> limits processing and preserves other people's cached photos.
+const ONLY = (process.argv.find((a) => a.startsWith('--person=')) || '').slice('--person='.length);
 const FORCE = process.env.FORCE === '1';
 const RETRY = FORCE || process.env.RETRY === '1';
 // --skip-host=a.com,b.com: sites that refused another script today (403/429) aren't requested again.
@@ -63,6 +65,7 @@ function dataFiles() {
     const d = path.join(ROOT, dir);
     if (!fs.existsSync(d)) continue;
     for (const f of fs.readdirSync(d).filter((x) => x.endsWith('.json'))) {
+      if (ONLY && dir === 'data/appearances' && f !== `${ONLY}.json`) continue;
       const file = path.join(d, f);
       out.push({ file, rel: `${dir}/${f}`, data: JSON.parse(fs.readFileSync(file, 'utf8')), changed: false });
     }
@@ -213,6 +216,7 @@ async function main() {
   for (const df of files) {
     const groups = df.data.looks || df.data.appearances || [];
     for (const g of groups) for (const it of g.items || []) {
+      if (ONLY && (g.celeb || df.data.celeb) !== ONLY) continue;
       if (it.status === 'custom' || it.color_sold_out || it.photo === false || !isHttp(it.product_url)) continue;
       const label = `${it.brand || ''} ${it.name || ''}`.trim();
       const have = store.images[it.product_url];
@@ -261,21 +265,24 @@ async function main() {
   for (const df of files) if (df.changed) fs.writeFileSync(df.file, JSON.stringify(df.data, null, 2) + '\n');
 
   // Photos for store URLs no longer in the data are removed; so are stale failures.
-  const allUrls = new Set();
-  for (const df of files) for (const g of df.data.looks || df.data.appearances || []) for (const it of g.items || []) {
-    if (isHttp(it.product_url)) allUrls.add(it.product_url);
-    for (const a of it.alt_urls || []) allUrls.add(a);
+  if (!ONLY) {
+    const allUrls = new Set();
+    for (const df of files) for (const g of df.data.looks || df.data.appearances || []) for (const it of g.items || []) {
+      if (isHttp(it.product_url)) allUrls.add(it.product_url);
+      for (const a of it.alt_urls || []) allUrls.add(a);
+    }
+    for (const [url, im] of Object.entries(store.images)) {
+      if (allUrls.has(url) && used.has(url)) continue;
+      fs.rmSync(path.join(ROOT, 'src/assets', im.image), { force: true });
+      delete store.images[url];
+    }
+    for (const url of Object.keys(store.failed)) if (!allUrls.has(url)) delete store.failed[url];
+
   }
-  for (const [url, im] of Object.entries(store.images)) {
-    if (allUrls.has(url) && used.has(url)) continue;
-    fs.rmSync(path.join(ROOT, 'src/assets', im.image), { force: true });
-    delete store.images[url];
-  }
-  for (const url of Object.keys(store.failed)) if (!allUrls.has(url)) delete store.failed[url];
 
   fs.rmSync(tmp, { recursive: true, force: true });
   fs.writeFileSync(FILE, JSON.stringify(store, null, 2) + '\n');
-  console.log(`\n${ok} photo(s) saved${switched ? ` (${switched} via another store, now the shop link)` : ''}, ${failed} without a photo, ${skipped} already done. ${Object.keys(store.images).length} of ${used.size} store links have a photo.`);
+  console.log(`\n${ok} photo(s) saved${switched ? ` (${switched} via another store, now the shop link)` : ''}, ${failed} without a photo, ${skipped} already done. ${[...used].filter((u) => store.images[u]).length} of ${used.size} processed store links have a photo.`);
   if (!hasSips) console.log('sips not found: photos were saved at full size.');
 }
 

@@ -79,8 +79,11 @@ async function get(url, ua, accept = 'text/html,application/json') {
 }
 
 // ---------- what the data asks for ----------
+// Scoped runs preserve cached entries for people outside this run.
+const ONLY = (process.argv.find((a) => a.startsWith('--person=')) || '').slice('--person='.length);
 const want = { portraits: [], commons: new Map(), instagram: new Map() };
 for (const f of fs.readdirSync(path.join(ROOT, 'data/celebs')).filter((x) => x.endsWith('.json'))) {
+  if (ONLY && f !== `${ONLY}.json`) continue;
   const c = read(path.join(ROOT, 'data/celebs', f));
   want.portraits.push(c);
 }
@@ -94,10 +97,11 @@ function normPost(u) {
 }
 for (const f of fs.readdirSync(path.join(ROOT, 'data/titles')).filter((x) => x.endsWith('.json'))) {
   const t = read(path.join(ROOT, 'data/titles', f));
-  for (const l of t.looks || []) collect(l, `${t.title}: ${l.character}`, false);
+  for (const l of t.looks || []) if (!ONLY || l.celeb === ONLY) collect(l, `${t.title}: ${l.character}`, false);
 }
 const appDir = path.join(ROOT, 'data/appearances');
 if (fs.existsSync(appDir)) for (const f of fs.readdirSync(appDir).filter((x) => x.endsWith('.json'))) {
+  if (ONLY && f !== `${ONLY}.json`) continue;
   const d = read(path.join(appDir, f));
   for (const a of (Array.isArray(d) ? d : d.appearances) || []) collect(a, `${d.celeb}: ${a.event}`, true);
 }
@@ -287,9 +291,11 @@ async function checkPost(url, label) {
     if (!p.tie) refuse('caption doesn\'t name the event and the post date isn\'t within 3 days of it (add instagram_tie to the appearance if you know it shows this appearance)');
   }
   // Forget what the data no longer names, and delete its file.
-  const keep = new Set([...Object.values(store.portraits), ...[...want.commons.keys()].map((u) => { const t = fileTitle(u); return t && filePage(t); })]);
-  for (const [k, v] of Object.entries(store.commons)) if (!keep.has(k)) { fs.rmSync(path.join(ROOT, 'src/assets', v.image), { force: true }); delete store.commons[k]; }
-  for (const k of Object.keys(store.instagram)) if (!want.instagram.has(k) && !store.instagram[k].rejected) delete store.instagram[k];
+  if (!ONLY) {
+    const keep = new Set([...Object.values(store.portraits), ...[...want.commons.keys()].map((u) => { const t = fileTitle(u); return t && filePage(t); })]);
+    for (const [k, v] of Object.entries(store.commons)) if (!keep.has(k)) { fs.rmSync(path.join(ROOT, 'src/assets', v.image), { force: true }); delete store.commons[k]; }
+    for (const k of Object.keys(store.instagram)) if (!want.instagram.has(k) && !store.instagram[k].rejected) delete store.instagram[k];
+  }
   write(STORE, store);
   const okPosts = Object.values(store.instagram).filter((p) => p.ok).length;
   console.log(`\n${Object.keys(store.portraits).length} portraits, ${Object.keys(store.commons).length - Object.keys(store.portraits).length} outfit photos from Commons, ${okPosts} of ${Object.keys(store.instagram).length} Instagram posts live.`);
