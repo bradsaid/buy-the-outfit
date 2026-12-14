@@ -425,7 +425,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-pregnant-red-jumpsuit-maternity-style",
-          "source_note": "The Zoe Report, identified, Jun 2026; W Magazine and Marie Claire also credit Ashlyn Spring 2026",
+          "source_note": "The Zoe Report, Jun 2026. Review (Dec 14): the sentence names a bright red Ashlyn jumpsuit and is not a link. It names no style, so the jumpsuit stays unlinked.",
           "source_quote": "On Tuesday morning, Hathaway stepped out in a bright red Ashlyn jumpsuit at the Four Seasons Downtown in New York City. Her one-piece garment, designed by CFDA/ Vogue Fashion Fund winner Ashlynn Park , includes a long-sleeved silhouette with cropped legs and a low dropped waist, creating a sleek, effortless look. With peplum draping as its only accent, the colorful piece was also relaxed and low-maintenance — also ideal for Hathaway, as her baby bump was front and center.",
           "sourced_on": "2026-12-12"
         },
@@ -439,7 +439,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-pregnant-red-jumpsuit-maternity-style",
-          "source_note": "The Zoe Report, identified by name, Jun 2026",
+          "source_note": "The Zoe Report, Jun 2026. Review (Dec 14): the sentence names Aquazzura Bellini Beauty sandals and those words are not a link, so the sandals stay unlinked.",
           "source_quote": "The rich, ruby-red hue also extended to Hathaway’s matching Aquazzura Bellini Beauty sandals, cinched with thin ankle ties.",
           "sourced_on": "2026-12-12"
         },
@@ -489,7 +489,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-dior-cigale-bag-pregnancy-outfit/",
-          "source_note": "Marie Claire, identified as the same Bulgari collar she wore on The Late Show in April, Jun 2026; W Magazine also names a Bulgari Tubogas necklace",
+          "source_note": "Marie Claire, Jun 2026. Review (Dec 14): the sentence names a five-figure diamond necklace from Bulgari and is not a link. It names no style. The candidate page is on Bulgari, and that host is not opened, so the necklace stays unlinked.",
           "candidate_url": "https://www.bulgari.com/en-us/jewelry/necklaces/bvlgari-tubogas-necklace-yellow-gold-diamonds-359948",
           "source_quote": "To finish, the mom-of-three frosted herself in a five-figure, diamond necklace from Bulgari.",
           "checked_on": "2026-12-12",
@@ -532,7 +532,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-jw-pei-bag-bulgari-diamond-necklace/",
-          "source_note": "Marie Claire, identified by name and price, Apr 2026; PureWow and The Daily Beast name the black Lucia",
+          "source_note": "Marie Claire, Apr 2026. Review (Dec 14): the sentence names JW Pei's Lucia Handbag and is not a link. Lucia Classic Top Handle Bag appears only in the shop card, so the bag stays unlinked.",
           "source_quote": "For a stop by The Late Show With Stephen Colbert, Hathaway made her vintage pull a lot more relatable by accessorizing it with L.A. label JW Pei's Lucia Handbag.",
           "sourced_on": "2026-12-12"
         },
@@ -573,7 +573,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-longchamp-bag-naked-dress/",
-          "source_note": "Marie Claire, identified as Calvin Klein Fall 2026 (styled by Erin Walsh), Apr 2026",
+          "source_note": "Marie Claire, Apr 2026. Review (Dec 14): the sentence names a sheer Calvin Klein dress of knotted black mesh and is not a link. It names no style, so the dress stays unlinked.",
           "source_quote": "Stylist Erin Walsh helped her play the pop star part in a sheer Calvin Klein dress, crafted from knotted black mesh and fringed appliqués.",
           "sourced_on": "2026-12-12"
         },
