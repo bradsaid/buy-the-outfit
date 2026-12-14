@@ -1934,6 +1934,36 @@
       "label": "Planet Loving Company Reversible Velvet Cummerbund",
       "file": "data/titles/the-gentlemen.json",
       "tried": "2026-12-13"
+    },
+    "https://us.louisvuitton.com/eng-us/products/alma-trunk-pm-monogram-nvprod7150032v/M27216": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Louis Vuitton Alma Trunk PM",
+      "file": "data/appearances/emma-stone.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.fwrd.com/product-khaite-davin-cashmere-sweater-top-in-zest/KTAH-WK168/": {
+      "reason": "fetch failed",
+      "label": "Khaite Davin",
+      "file": "data/appearances/emma-stone.json",
+      "tried": "2026-12-13"
+    },
+    "https://mariamcmanus.com/products/lace-bias-skirt-in-ivory": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Maria McManus Lace-trimmed slip skirt",
+      "file": "data/appearances/emma-stone.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.fwrd.com/product-khaite-sue-jacket-in-toffee/KTAH-WO91/": {
+      "reason": "fetch failed",
+      "label": "Khaite Sue jacket",
+      "file": "data/appearances/emma-stone.json",
+      "tried": "2026-12-13"
+    },
+    "https://www.fwrd.com/product-khaite-loxley-skirt-in-toffee/KTAH-WQ56/": {
+      "reason": "fetch failed",
+      "label": "Khaite Loxley skirt",
+      "file": "data/appearances/emma-stone.json",
+      "tried": "2026-12-13"
     }
   }
 }
