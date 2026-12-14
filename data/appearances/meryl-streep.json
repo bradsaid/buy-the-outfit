@@ -18,7 +18,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
-          "source_note": "W Magazine, identified, Apr 2026; Woman & Home names the belts as Celine leather belts with gold-tone buckles",
+          "source_note": "W Magazine, Apr 2026. Review (Dec 14): the sentence names a black tailored Celine look with four belts and is not a link. It names no style, so the look stays unlinked.",
           "source_quote": "She headed to the SiriusXM studio on April 20 in a black tailored Celine look featuring not one, not two, but four belts, and Bared Footwear boots.",
           "sourced_on": "2026-12-12"
         },
@@ -59,7 +59,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.aol.com/meryl-streep-looks-incredible-matthieu-174041112.html",
-          "source_note": "Harper's Bazaar (via AOL), identified as Chanel Métiers d'Art Pre-Fall 2026 by Matthieu Blazy, Apr 2026",
+          "source_note": "Harper's Bazaar via AOL, Apr 2026. Review (Dec 14): the caption names Chanel Pre-Fall 2026 look 8 and is not a link. It names no retail style, so the coat and skirt stay unlinked.",
           "original_publisher": "Harper's Bazaar",
           "source_quote": "Look 8 from the Chanel Pre-Fall 2026 collection by Matthieu Blazy. courtesy of Chanel - LAUNCHMETRICS SPOTLIGHT The set consisted of a vermillion coat and midi skirt, which were decorated with a graphic art-style print of white splotches that looked like cracks in the fabric.",
           "sourced_on": "2026-12-12"
@@ -74,7 +74,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.aol.com/meryl-streep-looks-incredible-matthieu-174041112.html",
-          "source_note": "Harper's Bazaar (via AOL), identified, Apr 2026",
+          "source_note": "Harper's Bazaar via AOL, Apr 2026. Review (Dec 14): the sentence names white slingbacks with black toes and is not a link. It names no style, so the slingbacks stay unlinked.",
           "original_publisher": "Harper's Bazaar",
           "source_quote": "Streep completed her straight-off-the-runway look with a few accessories from Chanel as well, including a pair of white slingbacks with black toes, a quilted oval clutch in inky leather, and large square sunglasses .",
           "sourced_on": "2026-12-12"
@@ -89,7 +89,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.aol.com/meryl-streep-looks-incredible-matthieu-174041112.html",
-          "source_note": "Harper's Bazaar (via AOL), identified, Apr 2026",
+          "source_note": "Harper's Bazaar via AOL, Apr 2026. Review (Dec 14): the sentence names a quilted oval clutch and is not a link. It names no style, so the clutch stays unlinked.",
           "original_publisher": "Harper's Bazaar",
           "source_quote": "Streep completed her straight-off-the-runway look with a few accessories from Chanel as well, including a pair of white slingbacks with black toes, a quilted oval clutch in inky leather, and large square sunglasses .",
           "sourced_on": "2026-12-12"
@@ -122,7 +122,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.jckonline.com/editorial-article/jewelry-devil-wears-prada-2/",
-          "source_note": "JCK, identified, Apr 2026",
+          "source_note": "JCK, Apr 2026. Review (Dec 14): the words \"Fred Leighton\" link the brand home page, not the hoop earrings, so the hoops stay unlinked.",
           "source_quote": "On April 6 in Tokyo, Streep opted for Fred Leighton 18k yellow gold and black enamel diamond hoop earrings.",
           "sourced_on": "2026-12-12"
         }
