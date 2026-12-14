@@ -341,7 +341,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'a floral off-the-shoulder number from Bernadette.'",
+          "source_note": "W Magazine, Dec 2025. Review (Dec 14): the sentence names a floral off-the-shoulder dress from Bernadette and is not a link. Bowery Dress appears only in the shop card, so the dress stays unlinked.",
           "alt_urls": [],
           "source_quote": "Sylvie and Emily once again push the boundaries of office attire in a red, one-shoulder dress and a floral off-the-shoulder number from Bernadette, respectively.",
           "sourced_on": "2026-12-12"
@@ -365,7 +365,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: the 'brown-and-white print Diane von Furstenberg jumpsuit' at the end of Episode 2. Fitoussi: 'We love Diane.'",
+          "source_note": "Netflix Tudum, Apr 16, 2026. Review (Dec 14): the sentence names a brown-and-white print Diane von Furstenberg jumpsuit and is not a link. It names no style, so the jumpsuit stays unlinked.",
           "source_quote": "One look that hinged on the new do was the brown-and-white print Diane von Furstenberg jumpsuit that Emily wears at the end of episode 2.",
           "sourced_on": "2026-12-12"
         }
@@ -388,7 +388,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'a Dolce & Gabbana set.' Netflix Tudum (Apr 2026) describes the same red-rose print shirt and shorts at the Fendi pitch, without naming the brand.",
+          "source_note": "W Magazine, Dec 2025. Review (Dec 14): the sentence names a Dolce & Gabbana set and is not a link. Roses Tie-Front Crop Shirt appears only in a Saks shop card, and that host is not opened, so the shirt stays unlinked.",
           "source_quote": "Episode three kicks off with another pitch meeting, which Emily attends in printed Dolce & Gabbana shorts and bustier top, worn with a Marc by Marc Jacobs red-orange blazer, Dolce & Gabbana polka dot platform heels, and Aurelie Bidermann hoops.",
           "sourced_on": "2026-12-12"
         },
@@ -401,7 +401,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025 (same set).",
+          "source_note": "W Magazine, Dec 2025. Review (Dec 14): the sentence names a Dolce & Gabbana set and is not a link. The matching rose shorts appear only in a Saks shop card, and that host is not opened, so the shorts stay unlinked.",
           "source_quote": "Episode three kicks off with another pitch meeting, which Emily attends in printed Dolce & Gabbana shorts and bustier top, worn with a Marc by Marc Jacobs red-orange blazer, Dolce & Gabbana polka dot platform heels, and Aurelie Bidermann hoops.",
           "sourced_on": "2026-12-12"
         },
@@ -440,7 +440,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.'",
+          "source_note": "Netflix Tudum, Apr 16, 2026. Review (Dec 14): the sentence names a turquoise jacquard Huishan Zhang dress and coat and is not a link. It names no style, so the coat stays unlinked.",
           "alt_urls": [],
           "source_quote": "However, one look that Collins insisted on pairing with heels was the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.",
           "sourced_on": "2026-12-12"
@@ -454,7 +454,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.'",
+          "source_note": "Netflix Tudum, Apr 16, 2026. Review (Dec 14): the sentence names a turquoise jacquard Huishan Zhang dress and coat and is not a link. It names no style, so the dress stays unlinked.",
           "alt_urls": [],
           "source_quote": "However, one look that Collins insisted on pairing with heels was the vintage-inspired jacquard, turquoise Huishan Zhang dress and coat in Episode 3.",
           "sourced_on": "2026-12-12"
@@ -468,7 +468,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum, Apr 16, 2026: 'Collins opted for Aquazzura heels' for this look.",
+          "source_note": "Netflix Tudum, Apr 16, 2026. Review (Dec 14): the sentence says Collins opted for Aquazzura heels and is not a link. It names no style, so the heels stay unlinked.",
           "source_quote": "Though flat shoes were offered, Collins opted for Aquazzura heels.",
           "sourced_on": "2026-12-12"
         }
