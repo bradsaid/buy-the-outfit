@@ -45,7 +45,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
-          "source_note": "ELLE.com (Lauren Puckett-Pope), syndicated on Yahoo, Sept 6, 2023: 'the coat is Michael Kors and the boots Kurt Geiger.'",
+          "source_note": "ELLE.com, Sept 6, 2023, via Yahoo. Review (Dec 14): the words \"Kurt Geiger\" link the brand's boots category, not a style, so the boots stay unlinked.",
           "original_publisher": "Elle",
           "source_quote": "So we knew we wanted to use those color tones, the reds and the golds and yellows, for her character a lot.\" The sweater and pants were both thrifted, while the coat is Michael Kors and the boots Kurt Geiger .",
           "sourced_on": "2026-12-12"
@@ -93,7 +93,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
-          "source_note": "ELLE.com, Sept 6, 2023: 'the eye-catching piece is undoubtedly the sweater from Lisa Says Gah.' ELLE's shop card for this look is a lookalike from another brand, not the exact piece.",
+          "source_note": "ELLE.com, Sept 6, 2023, via Yahoo. Review (Dec 14): the sentence names a sweater from Lisa Says Gah and is not a link. The shop card is a lookalike, so the knit stays unlinked.",
           "original_publisher": "Elle",
           "source_quote": "Most of Mabel's looks have a hint of timelessness tying them together, but this lime-green checkered cardigan look is all Gen Z. Covarrubias elevated the outfit with simple, unobtrusive black trousers and Mabel's beloved oversized jewelry, but the eye-catching piece is undoubtedly the sweater from Lisa Says Gah.",
           "sourced_on": "2026-12-12"
@@ -269,7 +269,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
-          "source_note": "W Magazine (Fawnia Soo Hoo), Sept 12, 2024: at the murder board in episode 3, 'a black-and-white buffalo plaid Akris miniskirt' (linked in the text to Nordstrom's Akris Punto Buffalo Check Wrap Miniskirt). ELLE.com (Oct 29, 2024) says the skirt is sold out.",
+          "source_note": "W Magazine, Sept 12, 2024. Review (Dec 14): the words \"buffalo plaid Akris miniskirt\" link Nordstrom, and that host is not opened. ELLE says the skirt is sold out, so it stays unlinked.",
           "source_quote": "Mabel remains all-business at the murder board in a black-and-white buffalo plaid Akris miniskirt and buttoned-up and collared Wilfred jacket.",
           "sourced_on": "2026-12-12"
         },
@@ -282,7 +282,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
-          "source_note": "W Magazine, Sept 12, 2024: 'buttoned-up and collared Wilfred jacket.'",
+          "source_note": "W Magazine, Sept 12, 2024. Review (Dec 14): the sentence names a buttoned-up and collared Wilfred jacket and those words are not a link, so the jacket stays unlinked.",
           "source_quote": "Mabel remains all-business at the murder board in a black-and-white buffalo plaid Akris miniskirt and buttoned-up and collared Wilfred jacket.",
           "sourced_on": "2026-12-12"
         }
@@ -348,7 +348,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
-          "source_note": "ELLE.com, Oct 29, 2024, via AOL: 'which pairs nicely with her Ganni argyle sweater.'",
+          "source_note": "ELLE.com, Oct 29, 2024, via AOL. Review (Dec 14): the sentence names a Ganni argyle sweater and is not a link. The shop card is a Harlequin cardigan, so the sweater stays unlinked.",
           "original_publisher": "Elle",
           "source_quote": "This pleated version is by the French brand Sandro, which pairs nicely with her Ganni argyle sweater and gold jewelry by Rellery.",
           "sourced_on": "2026-12-12"
