@@ -444,7 +444,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/selena-gomez-naked-shoes-diamonds",
-          "source_note": "Bustle, named in article text, Aug 2024",
+          "source_note": "Bustle, Aug 2024. Review (Dec 14): the sentence names the I Love Vivier slingback pumps and is not a link. The shop card links Farfetch, so the pumps stay unlinked.",
           "source_quote": "Gomez wore Roger Vivier’s “I Love Vivier” slingback pumps — a pair whose heel, strap, and bow design were all bedazzled.",
           "sourced_on": "2026-12-12"
         }
@@ -500,7 +500,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
-          "source_note": "Bustle, named in article text, May 2024",
+          "source_note": "Bustle, May 2024. Review (Dec 14): the sentence names the white Midi Mayfair Raffia Bag and is not a link. The shop card is the only link, so the bag stays unlinked.",
           "source_quote": "For one, her Roger Vivier Two-Tone Patent-Leather Slingback Pumps are also described by the brand as adding “vintage charm.” They come in black-and-white, so they went well with her white Midi Mayfair Raffia Bag by Aspinal of London.",
           "sourced_on": "2026-12-12"
         },
@@ -514,7 +514,7 @@
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
-          "source_note": "Bustle, identified in article text, May 2024; stylist Erin Walsh's Instagram post (C7FLinHpyn9, \"SEL x CANNES Day 1, look 1\") credits the jewelry to Jennifer Meyer",
+          "source_note": "Bustle, May 2024. Review (Dec 14): the sentence names gold disc earrings by Jennifer Meyer and is not a link. Large Hammered Disc Earrings is only the shop card, so the earrings stay unlinked.",
           "source_quote": "Plus, Gomez accessorized with gold disc earrings by Jennifer Meyer and a pair of retro white Etnia Barcelona sunglasses that could pass for another piece from Diana’s iconic fashion archives.",
           "sourced_on": "2026-12-12"
         },
@@ -528,7 +528,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/selena-gomez-princess-diana-dress-cannes",
-          "source_note": "Bustle, identified in article text, May 2024",
+          "source_note": "Bustle, May 2024. Review (Dec 14): the sentence names retro white Etnia Barcelona sunglasses and names no style. Those words are not a link. Ampat is only the shop card, so the sunglasses stay unlinked.",
           "source_quote": "Plus, Gomez accessorized with gold disc earrings by Jennifer Meyer and a pair of retro white Etnia Barcelona sunglasses that could pass for another piece from Diana’s iconic fashion archives.",
           "sourced_on": "2026-12-12"
         }
