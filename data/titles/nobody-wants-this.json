@@ -211,7 +211,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
-          "source_note": "Marie Claire, Oct 2024: 'a twisted cut-out top from Christopher Esber… to watch Noah play basketball in episode seven.'",
+          "source_note": "Marie Claire, Oct 2024. Review (Dec 14): the sentence names a twisted cut-out top from Christopher Esber and is not a link. Twisted Cut-Out Top is only the shop card, which goes to Mytheresa, and that host is not opened, so the top stays unlinked.",
           "source_quote": "Kline worked with a team of tailors at Fox to get Joanne's jeans just right, from the olive green Jesse Kamm sailor pants she wears with a striped A.L.C. sleeveless knit for a huddle with her mom and sister, to the Aje x Outland light wash wide-leg jeans she pairs with a twisted cut-out top from Christopher Esber to watch Noah play basketball in episode seven.",
           "sourced_on": "2026-12-12"
         },
@@ -224,7 +224,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
-          "source_note": "Marie Claire, Oct 2024; tailored for Bell by the show's tailors at Fox.",
+          "source_note": "Marie Claire, Oct 2024. Review (Dec 14): the sentence names Aje x Outland light-wash wide-leg jeans and is not a link. It names no style, so the jeans stay unlinked.",
           "source_quote": "Kline worked with a team of tailors at Fox to get Joanne's jeans just right, from the olive green Jesse Kamm sailor pants she wears with a striped A.L.C. sleeveless knit for a huddle with her mom and sister, to the Aje x Outland light wash wide-leg jeans she pairs with a twisted cut-out top from Christopher Esber to watch Noah play basketball in episode seven.",
           "sourced_on": "2026-12-12"
         }
@@ -247,7 +247,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
-          "source_note": "Marie Claire, Oct 2024.",
+          "source_note": "Marie Claire, Oct 2024. Review (Dec 14): the sentence names olive green Jesse Kamm sailor pants and is not a link. Sailor Pants is only the shop card, so the pants stay unlinked.",
           "product_url_from": "source article",
           "alt_urls": [],
           "source_quote": "Kline worked with a team of tailors at Fox to get Joanne's jeans just right, from the olive green Jesse Kamm sailor pants she wears with a striped A.L.C. sleeveless knit for a huddle with her mom and sister, to the Aje x Outland light wash wide-leg jeans she pairs with a twisted cut-out top from Christopher Esber to watch Noah play basketball in episode seven.",
@@ -262,7 +262,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
-          "source_note": "Marie Claire, Oct 2024 ('striped A.L.C. sleeveless knit'); a later Marie Claire piece calls it a green A.L.C. tank. Marie Claire's shop link is the A.L.C. Iris Top ($78, Shopbop); exact style not stated.",
+          "source_note": "Marie Claire, Oct 2024. Review (Dec 14): the sentence names a striped A.L.C. sleeveless knit and is not a link. Iris Top is only the shop card, so the top stays unlinked.",
           "source_quote": "Kline worked with a team of tailors at Fox to get Joanne's jeans just right, from the olive green Jesse Kamm sailor pants she wears with a striped A.L.C. sleeveless knit for a huddle with her mom and sister, to the Aje x Outland light wash wide-leg jeans she pairs with a twisted cut-out top from Christopher Esber to watch Noah play basketball in episode seven.",
           "sourced_on": "2026-12-12"
         }
@@ -285,7 +285,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
-          "source_note": "Kline to Marie Claire (Oct 2024) on trying several Alex Perry options: 'she put that dress on and she shut it down.' Netflix Tudum (Apr 2025) also names Alex Perry. Hello! identifies the style as Alex Perry's strapless crepe midi dress (later sold in royal blue).",
+          "source_note": "Marie Claire, Oct 2024. Review (Dec 14): the sentence names a strapless teal column dress and is not a link. Strapless Midi Dress is only the shop card, which goes to Mytheresa in blue, and that host is not opened, so the dress stays unlinked.",
           "product_url_from": "source article",
           "alt_urls": [],
           "source_quote": "Kline recalls asking Bell to try on several options from Alex Perry to meet the moment. But the decision instantly became clear when the actor donned the strapless teal column dress she ended up wearing for Joanne's grand entrance.",
@@ -300,7 +300,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
-          "source_note": "Kline to Marie Claire (Oct 2024): 'We had to add the Saint Laurent tuxedo jacket because it was so cold.'",
+          "source_note": "Marie Claire, Oct 2024. Review (Dec 14): the sentence names a Saint Laurent cropped black tuxedo jacket and is not a link. Cropped Tuxedo Blazer In Grain De Poudre is only a Saks shop card, and that host is not opened, so the jacket stays unlinked.",
           "source_quote": "Later in the evening, Joanne layers a Saint Laurent cropped black tuxedo jacket over the dress for a lonely shuttle ride that turns into a surprise reunion with Noah.",
           "sourced_on": "2026-12-12"
         }
@@ -323,7 +323,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/nobody-wants-this-outfits/",
-          "source_note": "Kline to Marie Claire (Oct 2024) calls it 'the discarded Reformation dress'. Marie Claire's shop link is the Reformation Edalene Dress ($278); exact style not confirmed.",
+          "source_note": "Marie Claire, Oct 2024. Review (Dec 14): the sentence names a navy polka-dot dress with a ruffled collar and is not a link. Edalene Dress is only the shop card, so the dress stays unlinked.",
           "source_quote": "Right before hosting a Havdalah ceremony for Noah's family, Joanne makes the snap decision to ditch the demure navy polka dot dress with a ruffled collar she was planning to wear in favor of a navy sweatsuit and her signature gold \"J\" initial pendant necklace. \"She was kind of playing dress-up or playing wifey or playing the perfect girlfriend moment,\" Kline says of the discarded Reformation dress.",
           "sourced_on": "2026-12-12"
         }
