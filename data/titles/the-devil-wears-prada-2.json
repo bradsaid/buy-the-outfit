@@ -522,7 +522,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Jul 2025, updated Oct 2025: on July 23 Streep wore a cognac Gabriela Hearst skirt; Woman & Home and INSTORE describe it as a tan leather skirt",
+          "source_note": "W Magazine, Jul 2025. Review (Dec 14): the sentence names a cognac Gabriela Hearst skirt and is not a link. Manuela Midi Skirt appears only in the shop card, so the skirt stays unlinked.",
           "source_quote": "Offering a first look at Priestly’s TDWP 2 style, Streep donned bold Jimmy Choo glasses and a cognac Gabriela Hearst skirt.",
           "sourced_on": "2026-12-12"
         },
@@ -536,7 +536,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Jul 2025: bold Jimmy Choo glasses with the cognac skirt; Grazia (Hitanshi Kamdar, May 2026) also says her sunglasses in this look are Jimmy Choo",
+          "source_note": "W Magazine, Jul 2025. Review (Dec 14): the sentence names bold Jimmy Choo glasses and is not a link. Jimmy Choo Sunglasses appears only in the shop card, so the glasses stay unlinked.",
           "source_quote": "Offering a first look at Priestly’s TDWP 2 style, Streep donned bold Jimmy Choo glasses and a cognac Gabriela Hearst skirt.",
           "sourced_on": "2026-12-12"
         },
@@ -568,7 +568,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Jul 2025: a pink rhinestone water bottle from Collina Strada; Dazed (Elliot Hoste, Jul 2025) calls it Collina Strada's $100 bedazzled water bottle",
+          "source_note": "W Magazine, Jul 2025. Review (Dec 14): the sentence names a pink rhinestone water bottle from Collina Strada and is not a link. The shop card is a charcoal-stripe bottle, so the pink bottle stays unlinked.",
           "source_quote": "In her hand, Priestly carried a pink rhinestone water bottle from Collina Strada, one of New York’s most artistic and beloved young labels.",
           "sourced_on": "2026-12-12"
         }
@@ -665,7 +665,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://instoremag.com/meryl-streep-reprises-her-role-in-the-devil-wears-prada-2-in-trendworthy-yet-timeless-jewelry/",
-          "source_note": "INSTORE (Beth Bernstein), Aug 2025: in this scene Streep is in a Sa Su Phi camel coat, white shirt and navy pants; W Magazine (Oct 2025) names a power coat by Sasuphi and Grazia (May 2026) a Sa Su Phi coat with a ribbed white blouse and navy trousers",
+          "source_note": "INSTORE, Aug 2025. Review (Dec 14): the sentence names a Sa Su Phi camel coat and is not a link. It names no style, so the coat stays unlinked.",
           "source_quote": "In this scene, Streep is in a Sa Su Phi camel coat, white shirt and navy pants and wearing Briony Raymond’s yellow gold Jumbo Cobalt chain, yellow gold Jumbo Sloan Dome Earrings, and Slim Sloan diamond ring and yellow gold watch.",
           "sourced_on": "2026-12-12"
         },
@@ -679,7 +679,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/devil-wears-prada-2-style-fashion-costumes-shop",
-          "source_note": "W Magazine (Matthew Velasco), Oct 2025: Jacquemus's scarlet Cubisto sling backs with Briony Raymond jewels and a Sasuphi power coat; Grazia (May 2026) describes ruby red Jacquemus heels",
+          "source_note": "W Magazine, Oct 2025. Review (Dec 14): the sentence names Jacquemus's scarlet Cubisto sling backs and those words are not a link. The shop card is on SSENSE, and that host is not opened, so the slingbacks stay unlinked.",
           "source_quote": "Priestly is no stranger to the “Unexpected Red Theory.” Here, she dabbled in the look with a pair of Jacquemus’s scarlet Cubisto sling backs that popped against her Briony Raymond jewels and sleek power coat by Sasuphi.",
           "sourced_on": "2026-12-12"
         },
