@@ -87,7 +87,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/emily-blunt-wearing-designer-sneakers",
-          "source_note": "Who What Wear, identified by name and price, Apr 2026",
+          "source_note": "Who What Wear, Apr 2026. The words \"Dice T-Toe Sneakers\" link Farfetch item 27308004. Review (Dec 14): Farfetch already returned 403, so the page stays unconfirmed.",
           "source_quote": "On Emily Blunt: Dior sunglasses; Axel Arigato Dice T-Toe Sneakers ($255); Donna Karan Satin Oversized Tote ($498)",
           "sourced_on": "2026-12-12"
         }
@@ -111,7 +111,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/emily-blunt-cuyana-system-tote/",
-          "source_note": "Marie Claire, identified (styled by Jessica Paster), Apr 2024",
+          "source_note": "Marie Claire, Apr 2024. Review (Dec 14): the sentence names a Louis Vuitton turtleneck and is not a link, so it stays unlinked.",
           "source_quote": "The Brooklyn resident wore a very New York City-feeling all-black ensemble comprised of a Louis Vuitton turtleneck and satin trousers by Stella McCartney.",
           "sourced_on": "2026-12-12"
         },
@@ -125,7 +125,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/emily-blunt-cuyana-system-tote/",
-          "source_note": "Marie Claire, identified, Apr 2024",
+          "source_note": "Marie Claire, Apr 2024. Review (Dec 14): the sentence names satin trousers by Stella McCartney and is not a link, so they stay unlinked.",
           "source_quote": "The Brooklyn resident wore a very New York City-feeling all-black ensemble comprised of a Louis Vuitton turtleneck and satin trousers by Stella McCartney.",
           "sourced_on": "2026-12-12"
         },
@@ -156,7 +156,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/545858/emily-blunt-nike-trainers-it-shoe/",
-          "source_note": "Hello!, identified as Nike Dunks, Apr 2024; Marie Claire describes black-and-white Nike sneakers",
+          "source_note": "Hello!, Apr 2024. Review (Dec 14): the sentence names Nike Dunks in black and white and is not a link, so they stay unlinked.",
           "source_quote": "But what caught our eye above all else was Emily's It-girl-approved footwear choice – Nike Dunks in the supremely versatile black and white colourway.",
           "sourced_on": "2026-12-12"
         },
