@@ -33,7 +33,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://interviewmagazine.com/fashion/heidi-bivens-gives-us-the-dirty-on-euphoria-costume-designs",
-          "source_note": "Costume designer Heidi Bivens to Interview Magazine (Mel Ottenberg), Jan 11, 2022, named House of CB for Cassie's dress; style name from Uproxx (Dane Rivera), Jan 12, 2022.",
+          "source_note": "Interview Magazine, Jan 11, 2022. Review (Dec 14): Interview returned 403. The quote on file names only House of CB, so the dress stays unlinked.",
           "alt_urls": [],
           "source_quote": "OTTENBERG: Who makes Cassie’s dress? BIVENS: House of CB.",
           "checked_on": "2026-12-12",
@@ -403,7 +403,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.russh.com/euphoria-season-2-outfits/",
-          "source_note": "RUSSH (Jasmine Pirovic), Feb 15, 2022: in episode 7 'Cassie is wearing Nodaleto pumps and a Balenciaga Hourglass in XS.'",
+          "source_note": "RUSSH, Feb 15, 2022. Review (Dec 14): the words \"Balenciaga\" and \"Hourglass\" link RUSSH tag pages, not a store, so the bag stays unlinked.",
           "source_quote": "Kat wears vintage Jean Paul Gaultier and a Telfar mini bag. Cassie is wearing Nodaleto pumps and a Balenciaga Hourglass in XS.",
           "sourced_on": "2026-12-12"
         }
@@ -455,7 +455,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.russh.com/euphoria-season-3-outfits-where-to-shop/",
-          "source_note": "RUSSH (Kirsty Thatcher), May 27, 2026, Cassie section. The Cola top and Ghaia bottom in Rosewater Print are named only in its shop links, which go to Revolve Australia.",
+          "source_note": "RUSSH, May 27, 2026. Review (Dec 14): the sentence names a Frankie's Bikinis set and is not a link. Cola and Ghaia appear only in shop cards on Revolve Australia, so the set stays unlinked.",
           "photo": false,
           "source_quote": "This time, it's a Frankie's Bikinis set, and vintage Dior sunglasses.",
           "checked_on": "2026-12-12",
