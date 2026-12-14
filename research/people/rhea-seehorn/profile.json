@@ -1,0 +1,130 @@
+{
+  "celebs": [
+    {
+      "slug": "rhea-seehorn",
+      "name": "Rhea Seehorn",
+      "department": "women",
+      "bio": "Rhea Seehorn is best known as attorney Kim Wexler in AMC's Better Call Saul (2015–2022), a performance that brought her a TCA Award and Emmy nominations for supporting actress. She now stars as novelist Carol Sturka in Vince Gilligan's Apple TV series Pluribus (2025–). For that role she has won a Primetime Emmy for lead actress in a drama, a Golden Globe, and a Critics' Choice award.",
+      "bio_source": "https://en.wikipedia.org/wiki/Rhea_Seehorn",
+      "credits": [
+        {"title": "Stick", "year": "2026", "type": "series", "role": "Amanda", "network": "Apple TV"},
+        {"title": "Pluribus", "year": "2025–", "type": "series", "role": "Carol Sturka", "network": "Apple TV"},
+        {"title": "Bad Boys: Ride or Die", "year": "2024", "type": "film", "role": "Judy Howard", "network": "Sony Pictures Releasing"},
+        {"title": "Linoleum", "year": "2022", "type": "film", "role": "Erin Edwin", "network": "Shout! Studios"},
+        {"title": "Things Heard & Seen", "year": "2021", "type": "film", "role": "Justine Sokolov", "network": "Netflix"},
+        {"title": "Veep", "year": "2019", "type": "series", "role": "Michelle York", "network": "HBO"},
+        {"title": "Better Call Saul", "year": "2015–2022", "type": "series", "role": "Kim Wexler", "network": "AMC"},
+        {"title": "Whitney", "year": "2011–2013", "type": "series", "role": "Roxanne Harris", "network": "NBC"},
+        {"title": "Franklin & Bash", "year": "2011–2014", "type": "series", "role": "Ellen Swatello", "network": "TNT"},
+        {"title": "I'm with Her", "year": "2003–2004", "type": "series", "role": "Cheri Baldzikowski", "network": "ABC"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Rhea_Seehorn",
+      "stylists": [
+        {"name": "Jessica Paster", "source": "https://www.marieclaire.com/fashion/celebrity-style/pluribus-rhea-seehorn-golden-globes-2026-red-carpet-dress-photos/"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Pluribus",
+      "slug": "pluribus",
+      "type": "series",
+      "years": "2025–",
+      "network": "Apple TV",
+      "costume_designers": ["Jennifer Bryan"],
+      "costume_source": "https://reactormag.com/interview-pluribus-costume-designer-studied-specific-authors-for-carols-look/",
+      "coverage": "medium",
+      "articles": [
+        "https://reactormag.com/interview-pluribus-costume-designer-studied-specific-authors-for-carols-look/"
+      ]
+    },
+    {
+      "title": "Stick",
+      "slug": "stick",
+      "type": "series",
+      "years": "2026",
+      "network": "Apple TV",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Bad Boys: Ride or Die",
+      "slug": "bad-boys-ride-or-die",
+      "type": "film",
+      "years": "2024",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Better Call Saul",
+      "slug": "better-call-saul",
+      "type": "series",
+      "years": "2015–2022",
+      "network": "AMC",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Linoleum",
+      "slug": "linoleum",
+      "type": "film",
+      "years": "2022",
+      "network": "Shout! Studios",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Things Heard & Seen",
+      "slug": "things-heard-and-seen",
+      "type": "film",
+      "years": "2021",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Veep",
+      "slug": "veep",
+      "type": "series",
+      "years": "2019",
+      "network": "HBO",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-01-11",
+      "event": "Golden Globe Awards",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/pluribus-rhea-seehorn-golden-globes-2026-red-carpet-dress-photos/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01",
+      "event": "American Film Institute Awards Luncheon",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.arabnews.com/fashion/rhea-seehorn-opts-for-elie-saab-look-in-los-angeles-2628936"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
