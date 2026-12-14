@@ -52,7 +52,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-press-tour-snakeskin-suit-aniye-records/",
-          "source_note": "Marie Claire, identified, Dec 2026; W Magazine also names Le Silla pumps, Dec 2026",
+          "source_note": "Marie Claire, Dec 2026. Review (Dec 14): the sentence names razor-sharp Le Silla stilettos and is not a link. It names no style, so the shoes stay unlinked.",
           "source_quote": "While the elongated legs featured billowy, ruffled hems, they didn't camouflage the razor-sharp Le Silla stilettos.",
           "sourced_on": "2026-12-12"
         }
@@ -76,7 +76,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
-          "source_note": "The Zoe Report, identified as Coach Fall 2026 (styled by Law Roach), Jul 2026; Tatler Asia also credits a Coach red button-down, Aug 2026",
+          "source_note": "The Zoe Report, Jul 2026. Review (Dec 14): the sentence names a red collared shirt from Coach’s Fall 2026 collection and is not a link. It names no style, so the shirt stays unlinked.",
           "source_quote": "Later on, the actress was sharply suited in a red collared shirt and black trousers from Coach’s Fall 2026 collection while in Shanghai.",
           "sourced_on": "2026-12-12"
         },
@@ -90,7 +90,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
-          "source_note": "The Zoe Report, identified as Coach Fall 2026, Jul 2026",
+          "source_note": "The Zoe Report, Jul 2026. Review (Dec 14): the sentence names black trousers from Coach’s Fall 2026 collection and is not a link. It names no style, so the trousers stay unlinked.",
           "source_quote": "Later on, the actress was sharply suited in a red collared shirt and black trousers from Coach’s Fall 2026 collection while in Shanghai.",
           "sourced_on": "2026-12-12"
         },
@@ -104,7 +104,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
-          "source_note": "The Zoe Report, identified as part of the Coach Fall 2026 runway look, Jul 2026",
+          "source_note": "The Zoe Report, Jul 2026. Review (Dec 14): the sentence names the runway look’s beige leather tie and is not a link. It names no style, so the tie stays unlinked.",
           "source_quote": "The runway look’s beige leather tie brought a modern edge to the sartorial set, which Roach paired with Christian Louboutin’s white Miss Z pumps and diamond stud earrings. Courtesy of Coach",
           "sourced_on": "2026-12-12"
         },
@@ -147,7 +147,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
-          "source_note": "The Zoe Report, identified from Law Roach's Instagram Story, Jul 2026",
+          "source_note": "The Zoe Report, Jul 2026. Review (Dec 14): the sentence names a black Conner Ives suit with collared silk trim and is not a link. It names no style, so the suit stays unlinked.",
           "source_quote": "While doing press in Shanghai, Roach shared an Instagram Story video of the actress before she stepped out in a black Conner Ives suit. The look included a structured blazer with collared silk trim, creating the illusion of an untucked shirt.",
           "sourced_on": "2026-12-12"
         },
@@ -161,7 +161,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/zendayas-spider-man-brand-new-day-red-carpet-outfits",
-          "source_note": "The Zoe Report, identified with a link to Khaite's Miles Loafer 35 in black leather, Jul 2026",
+          "source_note": "The Zoe Report, Jul 2026. Review (Dec 14): the words \"Miles loafers\" link Khaite's Miles Loafer 35 in black leather, and that host is not opened, so the loafers stay unlinked.",
           "source_quote": "Khaite’s rounded Miles loafers gave the look an easygoing finish, and also marked a departure from Zendaya’s back-to-back stilettos.",
           "checked_on": "2026-12-12",
           "checked_by": "human",
