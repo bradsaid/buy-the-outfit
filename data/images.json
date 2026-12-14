@@ -931,6 +931,13 @@
       "h": 800,
       "source": "https://img.lilysilk.com/cdn-cgi/image/width=600,quality=90/media/catalog/product/91T5223/498GY/1.jpg",
       "fetched": "2026-12-14"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/pumps/gianvito-105/G28470.15RIC.NAPNERO_34.html": {
+      "image": "products/gianvito-rossi-gianvito-105-b42732.webp",
+      "w": 710,
+      "h": 944,
+      "source": "https://www.gianvitorossi.com/dw/image/v2/BFQL_PRD/on/demandware.static/-/Sites-ggr-master-catalog/default/dw84f67214/images/large/G28470.15RIC.NAPNERO_1.jpg?sw=710&q=85",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
