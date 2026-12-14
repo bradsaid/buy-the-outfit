@@ -1,0 +1,95 @@
+{
+  "titles": [
+    {
+      "slug": "emilia-perez",
+      "title": "Emilia Pérez",
+      "type": "film",
+      "years": "2024",
+      "network": "Netflix",
+      "costume_designers": ["Virginie Montel"],
+      "costume_source": "https://variety.com/2024/artisans/news/emilia-perez-costume-design-silk-and-cashmere-for-zoe-saldana-1236202654/"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "zoe-saldana",
+      "title": "emilia-perez",
+      "character": "Rita Mora Castro",
+      "scene": "When Rita is first seen, still going unnoticed",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "White shirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.indiewire.com/features/craft/emilia-perez-costumes-zoe-saldana-red-suit-interview-netflix-1235062148/",
+          "source_note": "Costume designer Virginie Montel to IndieWire, Nov 2024",
+          "source_quote": "She always has the same costume — white shirts, gray suits.",
+          "source_where": "text",
+          "sourced_on": "2026-12-14",
+          "original_publisher": null
+        },
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Gray suit",
+          "color": "Gray",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.indiewire.com/features/craft/emilia-perez-costumes-zoe-saldana-red-suit-interview-netflix-1235062148/",
+          "source_note": "Costume designer Virginie Montel to IndieWire, Nov 2024; Variety also says she first appears in a gray suit, padded so she looks uncomfortable",
+          "source_quote": "She always has the same costume — white shirts, gray suits.",
+          "source_where": "text",
+          "sourced_on": "2026-12-14",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "zoe-saldana",
+      "title": "emilia-perez",
+      "character": "Rita Mora Castro",
+      "scene": "The fundraising gala, when Rita sings standing on the tables",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Saint Laurent",
+          "name": "Red velvet suit",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.netflix.com/tudum/features/behind-the-scenes-of-emilia-perez",
+          "source_note": "Costume designer Virginie Montel to Netflix Tudum, Jan 2025; the same page says the pieces were chosen from the Saint Laurent archives, and she does not name a collection, so there is no shop link",
+          "source_quote": "French fashion house Saint Laurent and its creative director Anthony Vaccarello were partners to the production and collaborated with Montel on select costumes, in particular on some of the key looks for Rita, Jessi, and Gustavo, played by Edgar Ramírez (Florida Man). … They both wore Lucecita T-shirts, [but] Rita’s red velvet suit stood out from the start.",
+          "source_where": "text",
+          "sourced_on": "2026-12-14",
+          "original_publisher": null
+        },
+        {
+          "category": "tee",
+          "brand": null,
+          "name": "Lucecita T-shirt",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.netflix.com/tudum/features/behind-the-scenes-of-emilia-perez",
+          "source_note": "Costume designer Virginie Montel to Netflix Tudum, Jan 2025; the shirt is for the film's nonprofit, not a store piece",
+          "source_quote": "They both wore Lucecita T-shirts, [but] Rita’s red velvet suit stood out from the start.",
+          "source_where": "text",
+          "sourced_on": "2026-12-14",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
