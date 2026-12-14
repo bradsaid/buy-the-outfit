@@ -74,7 +74,10 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "photo": false
+          "photo": false,
+          "link_status": "live",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "shoes",
