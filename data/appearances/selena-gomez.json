@@ -161,7 +161,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/selena-gomez-2026-emmys-dress",
-          "source_note": "The Zoe Report, named in article text, Sep 2026",
+          "source_note": "The Zoe Report, Sep 2026. Review (Dec 14): the sentence names the 18-carat yellow gold Bird on a Rock diamond earrings and is not a link, so they stay unlinked.",
           "source_quote": "The star’s longtime stylist, Erin Walsh , curated the custom Louis Vuitton design, accessorizing the metallic number with a surplus of Tiffany & Co. jewelry. Gomez’s glittering stack included the 18-carat yellow gold Bird on a Rock diamond earrings, the matching Bird on a Rock bracelet, a Jean Schlumberger ring, and a vintage ring — not to mention her marquise-cut diamond engagement ring.",
           "sourced_on": "2026-12-12"
         }
@@ -184,7 +184,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-longchamp-east-west-bag/",
-          "source_note": "Marie Claire, Sep 2026: \"pointy Gianvito Rossi pumps\" for her trip to speak at the festival.",
+          "source_note": "Marie Claire, Sep 2026. Review (Dec 14): the sentence names pointy Gianvito Rossi pumps and names no style. Those words are not a link, so the pumps stay unlinked.",
           "source_quote": "Her stylist, Erin Walsh , dressed her in a mock-neck bell-sleeve blouse, an asymmetrical pencil skirt, and pointy Gianvito Rossi pumps.",
           "sourced_on": "2026-12-12"
         },
@@ -198,7 +198,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/selena-gomez-longchamp-east-west-bag/",
-          "source_note": "Marie Claire, named in article text as Longchamp's Looong Shoulder Bag in Vanilla, Sep 2026",
+          "source_note": "Marie Claire, Sep 2026. Review (Dec 14): the sentence names Longchamp's Looong Shoulder Bag and is not a link, so the bag stays unlinked.",
           "source_quote": "From there, she shade-matched the calf-length skirt—and its buttoned drapery—to Longchamp's Looong Shoulder Bag.",
           "sourced_on": "2026-12-12"
         }
