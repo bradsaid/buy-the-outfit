@@ -246,7 +246,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
-          "source_note": "W Magazine, Sept 12, 2024: 'a black Helmut Lang turtleneck sweater and thick Wolford tights.'",
+          "source_note": "W Magazine, Sept 12, 2024. Review (Dec 14): the sentence names a black Helmut Lang turtleneck and those words are not a link, so it stays unlinked.",
           "source_quote": "Skeptical, the New Yorker armored up in her most professional “classic Mabel” version of a suit: a khaki Jacquemus cropped linen jacket and pleated Aritiza mini-skirt that speak to David Lean’s 1962 desert-set epic, Lawrence of Arabia , plus a black Helmut Lang turtleneck sweater and thick Wolford tights.",
           "sourced_on": "2026-12-12"
         }
@@ -372,7 +372,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
-          "source_note": "ELLE.com, Oct 29, 2024: 'In episode 8, she pops in a two-tone geometric print top by Simon Miller.' ELLE links Simon Miller's Wendel Geometric Mesh Top but doesn't say it's the exact style.",
+          "source_note": "ELLE.com, Oct 29, 2024. Review (Dec 14): the sentence names a two-tone geometric print top by Simon Miller and those words are not a link. ELLE does not say the Wendel top is the exact style, so it stays unlinked.",
           "original_publisher": "Elle",
           "source_quote": "In episode 8, she pops in a two-tone geometric print top by Simon Miller.",
           "sourced_on": "2026-12-12"
@@ -396,7 +396,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
-          "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024, via AOL: 'She completes the fall-appropriate ensemble with a striped sweater, leather mini skirt, and Alohas two-tone boots.'",
+          "source_note": "ELLE.com, Oct 29, 2024, via AOL. Review (Dec 14): the sentence names Alohas two-tone boots and names no style. Those words are not a link, so the boots stay unlinked.",
           "alt_urls": [],
           "original_publisher": "Elle",
           "source_quote": "(We shopped out designer and budget options below.) She completes the fall-appropriate ensemble with a striped sweater, leather mini skirt, and Alohas two-tone boots.",
@@ -446,7 +446,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
-          "source_note": "ELLE.com, Oct 29, 2024: 'Mabel wraps her vibrant top with a two-tone coat by Alice & Olivia'; ELLE says the exact version is sold out.",
+          "source_note": "ELLE.com, Oct 29, 2024. Review (Dec 14): the words \"Alice & Olivia\" link a Nevada trench page that returns 404. ELLE says the exact coat is sold out, so it stays unlinked.",
           "original_publisher": "Elle",
           "alt_urls": [],
           "source_quote": "Mabel wraps her vibrant top with a two-tone coat by Alice & Olivia , a clever spin on the classic trench.",
