@@ -31,7 +31,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.christies.com.cn/en/lot/lot-6385181",
-          "source_note": "Christie's lot 8 (sale 21364, consigned by EON Productions): 'Michael Lo Sordo Alexandra gown, worn by Ana de Armas as Paloma', one of four made. Refinery29 Australia (Nov 2021) reported the designer then sold it as the Bond 007 Paloma Maxi Dress.",
+          "source_note": "Christie's lot 8, sale 21364. Review (Dec 14): the lot names the Alexandra gown and does not link a store. One of four made for the film, so it stays unlinked.",
           "alt_urls": [],
           "source_quote": "A MICHAEL LO SORDO 'ALEXANDRA' GOWN, WORN BY ANA DE ARMAS AS PALOMA IN NO TIME TO DIE. Navy silk satin 'Alexandra' gown with plunging neckline, cross over strap and two front leg slits, Jimmy Choo 'Vivien' blue liquid velvet clutch bag with 'deco' crystal detail, Aquazzura silver strappy sandals and blue velvet ammunition garter designed and made by the costume department",
           "checked_on": "2026-12-12",
@@ -47,7 +47,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.christies.com.cn/en/lot/lot-6385181",
-          "source_note": "Christie's lot 8 description (EON Productions consignment), 2022.",
+          "source_note": "Christie's lot 8, 2022. Review (Dec 14): the lot names the Vivien clutch and does not link a store, so it stays unlinked.",
           "alt_urls": [],
           "source_quote": "Navy silk satin 'Alexandra' gown with plunging neckline, cross over strap and two front leg slits, Jimmy Choo 'Vivien' blue liquid velvet clutch bag with 'deco' crystal detail, Aquazzura silver strappy sandals and blue velvet ammunition garter designed and made by the costume department",
           "checked_on": "2026-12-12",
@@ -63,7 +63,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.christies.com.cn/en/lot/lot-6385181",
-          "source_note": "Christie's lot 8 description (EON Productions consignment), 2022.",
+          "source_note": "Christie's lot 8, 2022. Review (Dec 14): the lot names Aquazzura silver strappy sandals and does not link a store, so they stay unlinked.",
           "alt_urls": [],
           "source_quote": "Navy silk satin 'Alexandra' gown with plunging neckline, cross over strap and two front leg slits, Jimmy Choo 'Vivien' blue liquid velvet clutch bag with 'deco' crystal detail, Aquazzura silver strappy sandals and blue velvet ammunition garter designed and made by the costume department",
           "checked_on": "2026-12-12",
@@ -95,7 +95,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.jckonline.com/?p=138454",
-          "source_note": "JCK (Karen Dybis), Oct 11, 2021, quoting Chopard co-president Caroline Scheufele on the pieces de Armas wore; Chopard was the film's official jewelry partner.",
+          "source_note": "JCK, Oct 11, 2021. Review (Dec 14): the words \"Chopard's Green Carpet collection\" link the US home page, not a necklace. The pieces are haute joaillerie, so the necklace stays unlinked.",
           "source_quote": "De Armas, who plays a CIA agent working with Bond on his mission, wears three Haute Joaillerie models from Chopard’s Green Carpet collection. What thrilled Chopard copresident and artistic director Caroline Scheufele the most—beyond working on a highly anticipated Bond film—was that de Armas wears Chopard’s High Jewelry pieces in the most challenging action scenes in the movie, “and all this without dropping an earring,” she says.",
           "sourced_on": "2026-12-12"
         },
@@ -108,7 +108,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.jckonline.com/?p=138454",
-          "source_note": "JCK, Oct 11, 2021 (Chopard/Caroline Scheufele); also Tatler Asia, Sep 23, 2021.",
+          "source_note": "JCK, Oct 11, 2021. Review (Dec 14): the collection words link the Chopard US home page, not a bracelet, so it stays unlinked.",
           "source_quote": "De Armas, who plays a CIA agent working with Bond on his mission, wears three Haute Joaillerie models from Chopard’s Green Carpet collection. What thrilled Chopard copresident and artistic director Caroline Scheufele the most—beyond working on a highly anticipated Bond film—was that de Armas wears Chopard’s High Jewelry pieces in the most challenging action scenes in the movie, “and all this without dropping an earring,” she says.",
           "sourced_on": "2026-12-12"
         },
@@ -121,7 +121,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.jckonline.com/?p=138454",
-          "source_note": "JCK, Oct 11, 2021, quoting Chopard co-president Caroline Scheufele. JCK gives two different carat weights, so we leave it out.",
+          "source_note": "JCK, Oct 11, 2021. Review (Dec 14): the collection words link the Chopard US home page, not the earrings, and the carat weight is not settled, so they stay unlinked.",
           "source_quote": "De Armas, who plays a CIA agent working with Bond on his mission, wears three Haute Joaillerie models from Chopard’s Green Carpet collection. What thrilled Chopard copresident and artistic director Caroline Scheufele the most—beyond working on a highly anticipated Bond film—was that de Armas wears Chopard’s High Jewelry pieces in the most challenging action scenes in the movie, “and all this without dropping an earring,” she says.",
           "sourced_on": "2026-12-12"
         }
