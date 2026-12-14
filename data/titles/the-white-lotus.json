@@ -23,19 +23,21 @@
         {
           "category": "swimwear",
           "brand": "Frankies Bikinis",
-          "name": "Floral bathing suit with cutout",
-          "color": "Tropical floral (Summer Melon)",
-          "price": null,
-          "product_url": null,
+          "name": "Cash Terry One Piece",
+          "color": "Summer Melon",
+          "price": "$175 (Dec 2026)",
+          "product_url": "https://frankiesbikinis.com/products/cash-terry-one-piece-swimsuit-summer-melon",
           "status": "confirmed",
-          "source": "https://www.glossy.co/fashion/the-white-lotus-costume-designer-alex-bovaird-on-gen-z-style-vintage-and-traffic-jackets-being-cool/",
-          "source_note": "Costume designer Alex Bovaird to Glossy (Sara Spruch-Feiner), Aug 15, 2021: the floral cut-out suit is 'from Frankie's Bikinis'; style name from The Zoe Report, Feb 9, 2022.",
-          "candidate_url": "https://frankiesbikinis.com/products/cash-terry-one-piece-swimsuit-summer-melon",
+          "source": "https://www.thezoereport.com/culture/sydney-sweeney-bikini-one-piece-swimsuits",
+          "source_note": "The Zoe Report (Valerie Stepanova), Feb 9, 2022. The words \"Frankies Bikinis\" in the sentence about the tropical print one-piece link to the Cash Terry One Piece in Summer Melon. The page is sold out at $175. The current product photo is a solid pink suit with green trim, not a floral print, so no photo. Costume designer Alex Bovaird told Glossy (Aug 2021) the floral cut-out suit is from Frankie's Bikinis",
+          "photo": false,
           "alt_urls": [],
-          "source_quote": "I saw a lot of chatter online about Olivia's floral bathing suit with the cutout and whether it was from Shein, where did you find that? “ Although I do love Shein for fast fashion, that is the original — it’s from Frankie’s Bikinis .",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "source_quote": "This joyful, tropical print one-piece from Frankies Bikinis looked great as a bodysuit when styled with denim shorts.",
+          "source_where": "text",
+          "checked_on": "2026-12-14",
+          "checked_by": "script",
+          "sourced_on": "2026-12-12",
+          "link_status": "sold_out"
         }
       ]
     },
