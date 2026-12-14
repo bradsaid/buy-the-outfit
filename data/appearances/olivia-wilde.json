@@ -1,0 +1,99 @@
+{
+  "celeb": "olivia-wilde",
+  "appearances": [
+    {
+      "date": "2026-06-15",
+      "event": "Late Night with Seth Meyers",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Black tailoring with black and white Onitsuka Tiger trainers",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "Onitsuka Tiger",
+          "name": "Mexico 66 trainers",
+          "color": "Black and white",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://kith.com/products/ot1183c102-001",
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/onitsuka-tiger-sneakers-olivia-wilde/",
+          "source_note": "Marie Claire (Meguire Hennes), identified June 2026; leather/suede in article conflicts with Kith synthetic-leather description; product candidate only",
+          "source_quote": "… Onitsuka Tiger sneakers instead. … But Wilde styles the black-and-white, Mexico 66 trainers so often …",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "alt_urls": []
+        }
+      ]
+    },
+    {
+      "date": "2025-10-17",
+      "event": "W Magazine and Chloé dinner",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "summary": "Tailoring and a sheer lace top with a caramel brown Chloé Paddington bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Chloé",
+          "name": "Paddington bag",
+          "color": "Caramel brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/olivia-wilde-sheer-lace-top-w-chloe-party",
+          "source_note": "Bustle (Alyssa Lapid), identified Oct 2025; source names color in next paragraph but no size/material; no variant selected",
+          "source_quote": "Fashion girls can clock the padlock hardware on the bag, the signature emblem of the Chloé Paddington.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2025-06-13",
+      "event": "Taormina Film Festival photocall",
+      "place": "Taormina",
+      "kind": "photo call",
+      "summary": "Chloé lace slip with amber gold Aria platforms and a maroon suede Bracelet bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Chloé",
+          "name": "Bracelet bag",
+          "color": "Maroon",
+          "price": "$2,690 (Dec 2026)",
+          "product_url": "https://www.chloe.com/en-us/p/bags/shoulder-bag/CH25US623P5755P.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/chloe-bracelet-bag",
+          "source_note": "Bustle (Alyssa Lapid), identified July 2025; Vogue Italia (Giacomo Aricò, June 2025) independently specifies mini hobo in suede at the June 13 photocall: https://www.vogue.it/article/olivia-wilde-taormina-film-festival-2025-look-prada . Retail model is mini Bracelet Hobo in suede; source does not give the maker color name, so photo off.",
+          "source_quote": "… Chloé Bracelet. … Olivia Wilde accented her lace slip with the gilded bag on a red carpet, in a rich maroon suede.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "photo": false
+        },
+        {
+          "category": "shoes",
+          "brand": "Chloé",
+          "name": "Aria",
+          "color": "Amber gold",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.mytheresa.com/us/en/women/chloe-aria-95-velvet-platform-sandals-gold-p01041486",
+          "status": "identified",
+          "source": "https://www.vogue.it/article/olivia-wilde-taormina-film-festival-2025-look-prada",
+          "source_note": "Vogue Italia (Giacomo Aricò), identified June 2025; source says velvet/calfskin and about 12.5cm heel, whereas Mytheresa names 95mm heel, so candidate only",
+          "source_quote": "Per le calzature, ha scelto i sandali platform Aria di Chloé, in una ricca tonalità oro ambrato.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "alt_urls": []
+        }
+      ]
+    }
+  ]
+}
