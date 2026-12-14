@@ -34,7 +34,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://timeandtidewatches.com/jennifer-aniston-has-a-far-better-watch-collection-then-you-do/",
-          "source_note": "TIME+TIDE, identified, Aug 2022 (43mm L.U.C Regulator in rose gold); WorldTempus, Nov 2021 (worn throughout season 1)",
+          "source_note": "TIME+TIDE, Aug 2022. Review (Dec 14): the sentence names the 43mm L.U.C Regulator and is not a store link, so it stays unlinked",
           "source_quote": "Aniston now stars on the Apple TV+ series The Morning Show , and her character, morning news powerhouse Alex Levy, is a devoted fan of Chopard. It’s an outside-the-box bit of placement, but a perfect fit for her character, with some bold references in Alex’s preferred rose gold, including the 40mm L.U.C XPS with small seconds, and the imposing 43mm L.U.C Regulator with GMT functionality, perfect for a girlboss of her stature.",
           "sourced_on": "2026-12-12"
         }
@@ -57,7 +57,7 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://www.hollywoodreporter.com/news/general-news/jennifer-aniston-morning-show-watch-brands-revealed-1257569/",
-          "source_note": "The Hollywood Reporter (Nov 2019): a strapless red jumpsuit from Pierpaolo Piccioli's Fall/Winter 2018 Valentino collection. Runway season, so no longer sold new.",
+          "source_note": "The Hollywood Reporter, Nov 2019. Review (Dec 14): Hollywood Reporter is not opened. The jumpsuit is from a past runway season, so it stays unlinked",
           "source_quote": "Coordinated by her longtime styling team, sisters Nina and Clare Hallworth, the looks subtly convey an idea of power through their details, from the crisp tailoring of a Dior Bar jacket or Burberry trench to the purposely forceful statement of a strapless red jumpsuit, from Pierpaolo Piccioli’s fall/winter 2018 Valentino collection, for a scene at an awards ceremony.",
           "sourced_on": "2026-12-12"
         },
@@ -70,7 +70,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.hollywoodreporter.com/news/general-news/jennifer-aniston-morning-show-watch-brands-revealed-1257569/",
-          "source_note": "Hallworths and Chopard to The Hollywood Reporter: Chopard swapped the usual alligator strap for red fabric to match the Valentino jumpsuit.",
+          "source_note": "Hallworths and Chopard to The Hollywood Reporter. Review (Dec 14): Hollywood Reporter is not opened, so the L.U.C XPS stays unlinked",
           "source_quote": "The 40mm L.U.C XPS is also crafted in rose gold, but features a decidedly more minimalist dial that highlights hours, minutes and a small-seconds subdial. The $16,500 watch typically comes on an alligator strap, but Chopard outfitted the piece with a strap in a red brushed fabric to both suit the evening occasion and better match Alex’s Valentino jumpsuit.",
           "sourced_on": "2026-12-12"
         }
@@ -93,7 +93,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.hollywoodreporter.com/news/general-news/jennifer-aniston-morning-show-watch-brands-revealed-1257569/",
-          "source_note": "The Hollywood Reporter (Nov 2019) cites 'the crisp tailoring of a Dior Bar jacket' among Alex's season 1 looks. Episode not given.",
+          "source_note": "The Hollywood Reporter, Nov 2019. Review (Dec 14): Hollywood Reporter is not opened, and the episode is not given, so the Bar jacket stays unlinked",
           "source_quote": "Coordinated by her longtime styling team, sisters Nina and Clare Hallworth, the looks subtly convey an idea of power through their details, from the crisp tailoring of a Dior Bar jacket or Burberry trench to the purposely forceful statement of a strapless red jumpsuit, from Pierpaolo Piccioli’s fall/winter 2018 Valentino collection, for a scene at an awards ceremony.",
           "sourced_on": "2026-12-12"
         },
@@ -106,7 +106,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.hollywoodreporter.com/news/general-news/jennifer-aniston-morning-show-watch-brands-revealed-1257569/",
-          "source_note": "The Hollywood Reporter (Nov 2019) cites a Burberry trench among Alex's season 1 looks. Episode not given.",
+          "source_note": "The Hollywood Reporter, Nov 2019. Review (Dec 14): Hollywood Reporter is not opened, and the episode is not given, so the trench stays unlinked",
           "source_quote": "Coordinated by her longtime styling team, sisters Nina and Clare Hallworth, the looks subtly convey an idea of power through their details, from the crisp tailoring of a Dior Bar jacket or Burberry trench to the purposely forceful statement of a strapless red jumpsuit, from Pierpaolo Piccioli’s fall/winter 2018 Valentino collection, for a scene at an awards ceremony.",
           "sourced_on": "2026-12-12"
         }
@@ -129,7 +129,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://en.worldtempus.com/article/watches/trends-and-style/chopard-the-watches-of-the-morning-show-30825.html",
-          "source_note": "WorldTempus reports Alex switches to an all-rose-gold Alpine Eagle later in season 1 and in season 2, on loan via the Hallworths; Harper's Bazaar UK (Nov 2023) also names it. Size not confirmed (Time+Tide suggests 41mm).",
+          "source_note": "WorldTempus, Nov 2021. Review (Dec 14): the sentence names an all-rose-gold Alpine Eagle and is not a store link. The Chopard links are the brand home page and the L.U.C collection, so it stays unlinked",
           "source_quote": "Later in season 1 and in season 2, she trades it for something resembling the kind of watch a very successful American would wear : an all-rose-gold Alpine Eagle. Yes, yet another Chopard.",
           "sourced_on": "2026-12-12"
         }
@@ -152,7 +152,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/the-morning-show-costume-designers-interview-jennifer-aniston-reese-witherspoon",
-          "source_note": "W Magazine, identified, Oct 2023",
+          "source_note": "W Magazine, Oct 2023. Review (Dec 14): the sentence names a strapless Khaite jumpsuit and is not a link, and it names no style, so it stays unlinked",
           "source_quote": "There’s a strapless Khaite jumpsuit that makes an appearance, as well as an Alexander McQueen look that unfortunately gets hidden behind a podium.",
           "sourced_on": "2026-12-12"
         }
