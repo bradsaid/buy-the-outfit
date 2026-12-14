@@ -61,7 +61,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/light-wash-bootcut-jeans-trend-sadie-sink",
-          "source_note": "Who What Wear, identified, Apr 2026",
+          "source_note": "Who What Wear, Apr 2026. Review (Dec 14): the words \"Gabardine Shirt Jacket\" link a Prada product page. That host is not opened, so the jacket stays unlinked.",
           "source_quote": "On Sadie Sink: Prada Gabardine Shirt Jacket ($3450), and Chocolate Brushed Leather Loafers ($1270); Paloma Wool Soft Caye Bag ($440)",
           "sourced_on": "2026-12-12"
         },
@@ -92,7 +92,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/light-wash-bootcut-jeans-trend-sadie-sink",
-          "source_note": "Who What Wear, identified, Apr 2026",
+          "source_note": "Who What Wear, Apr 2026. Review (Dec 14): the words \"Soft Caye Bag\" link palomawool.com/products/soft-caye-leather-bag-darkbrown, which returns 404 Not Found, so it stays unlinked.",
           "source_quote": "On Sadie Sink: Prada Gabardine Shirt Jacket ($3450), and Chocolate Brushed Leather Loafers ($1270); Paloma Wool Soft Caye Bag ($440)",
           "sourced_on": "2026-12-12"
         }
