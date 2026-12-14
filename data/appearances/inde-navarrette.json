@@ -138,7 +138,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/inde-navarrette-adidas-tracksuit-windbreaker-shorts-heels/",
-          "source_note": "Marie Claire, identified, Nov 2026",
+          "source_note": "Marie Claire, Nov 2026. Review (Dec 14): the words \"Dior's celebrity-beloved Cigale Bag\" link another Marie Claire story, not a store, so the bag stays unlinked.",
           "source_quote": "For her finishing touches, she accessorized with wired headphones, sunglasses, and Dior's celebrity-beloved Cigale Bag .",
           "sourced_on": "2026-12-12"
         }
@@ -196,7 +196,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.complex.com/style/a/jaelaniturnerwilliams/inde-navarrette-tiffany-tiff-golden-globes-party",
-          "source_note": "Complex, identified, Sep 2026",
+          "source_note": "Complex, Sep 2026. Review (Dec 14): the sentence names the Apollo by Tiffany & Co. pendant and those words are not a link, so the pendant stays unlinked.",
           "source_quote": "The Obsession actress sported the Apollo by Tiffany & Co. pendant in gold and platinum, a platinum Bird on a Rock Wings wide ring and Elsa Peretti High Tide gold earrings.",
           "sourced_on": "2026-12-12"
         }
@@ -235,7 +235,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/inde-navarette-marc-jacobs-fashion-show-cherry",
-          "source_note": "W Magazine, identified as Marc Jacobs Spring 2026, Jun 2026",
+          "source_note": "W Magazine, Jun 2026. Review (Dec 14): the sentence names a matching denim jacket from Jacobs' spring 2026 collection and is not a link, so the jacket stays unlinked.",
           "source_quote": "The young actor made her front row debut at the New York Public Library for Marc Jacobs ’ spring 2027 runway show with an overwhelmingly cheerful vibe, far from her menacing breakout role in Curry Barker’s Obsession. While arriving to the show in midtown, Navarrette stepped out in a matching denim jacket and wide-leg jeans from Jacobs’ spring 2026 collection.",
           "sourced_on": "2026-12-12"
         },
@@ -249,7 +249,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/inde-navarette-marc-jacobs-fashion-show-cherry",
-          "source_note": "W Magazine, identified as Marc Jacobs Spring 2026, Jun 2026",
+          "source_note": "W Magazine, Jun 2026. Review (Dec 14): the sentence names matching wide-leg jeans from Jacobs' spring 2026 collection and is not a link, so the jeans stay unlinked.",
           "source_quote": "The young actor made her front row debut at the New York Public Library for Marc Jacobs ’ spring 2027 runway show with an overwhelmingly cheerful vibe, far from her menacing breakout role in Curry Barker’s Obsession. While arriving to the show in midtown, Navarrette stepped out in a matching denim jacket and wide-leg jeans from Jacobs’ spring 2026 collection.",
           "sourced_on": "2026-12-12"
         }
