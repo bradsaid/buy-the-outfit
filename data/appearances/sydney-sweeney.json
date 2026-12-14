@@ -318,7 +318,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/sydney-sweeney-exposed-bra-trend-miu-miu-event",
-          "source_note": "Bustle, identified, June 2025",
+          "source_note": "Bustle, June 2025. Review (Dec 14): the sentence names a lingerie-inspired pink lamé minidress and is not a link. It names no style, so the dress stays unlinked.",
           "source_quote": "Naturally, Sweeney went to the grand re-opening in head-to-toe Miu Miu and added some frilly yet spicy twists. She donned a lingerie-inspired pink minidress, featuring shiny lamé fabric with a crinkled effect, and wore one strap off the shoulder to tease her black bra underneath.",
           "sourced_on": "2026-12-12"
         }
@@ -401,7 +401,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.bustle.com/style/sydney-sweeney-miniskirt-nautical-miu-miu-arcadie-bag",
-          "source_note": "Bustle, identified (styled by Molly Dickson), June 2025",
+          "source_note": "Bustle, June 2025. Review (Dec 14): the sentence names an inky vest from Coperni with a sailor collar and is not a link. It names no style, so the vest stays unlinked.",
           "source_quote": "Styled by Molly Dickson, the actor wore an inky vest from Coperni which featured a sailor collar, complete with the nautical stripes and back flap.",
           "sourced_on": "2026-12-12"
         },
@@ -460,7 +460,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/sydney-sweeney-shushu-tong-black-lace-mini-dress",
-          "source_note": "W Magazine, identified (spring 2024 collection), March 2024",
+          "source_note": "W Magazine, March 2024. Review (Dec 14): the sentence names a teensy halter dress from Shushu Tong’s spring 2024 collection and is not a link. It names no style, so the dress stays unlinked.",
           "source_quote": "Sweeney, who has been busy promoting her nun-themed horror film Immaculate , sported a teensy halter dress from Shushu Tong’s spring 2024 collection.",
           "sourced_on": "2026-12-12"
         },
@@ -491,7 +491,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/sydney-sweeney-shushu-tong-black-lace-mini-dress",
-          "source_note": "W Magazine, identified, March 2024",
+          "source_note": "W Magazine, March 2024. Review (Dec 14): the sentence names pumps by Aleví Milano and is not a link. It names no style, so the pumps stay unlinked.",
           "source_quote": "From there, the actress rounded out her look with see-through Calzedonia tights, silver jewels, and pumps by Aleví Milano.",
           "checked_on": "2026-12-12",
           "checked_by": "human",
@@ -507,7 +507,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/sydney-sweeney-shushu-tong-black-lace-mini-dress",
-          "source_note": "W Magazine, identified, March 2024",
+          "source_note": "W Magazine, March 2024. Review (Dec 14): the sentence names a mini Miu Miu bag and is not a link. It names no style, so the bag stays unlinked.",
           "source_quote": "She wore a knee-length black coat on top of her mini dress, carried a mini Miu Miu bag, and shielded herself behind some sleek shades.",
           "sourced_on": "2026-12-12"
         }
