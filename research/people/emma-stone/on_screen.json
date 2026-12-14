@@ -1,0 +1,211 @@
+{
+  "titles": [
+    {
+      "title": "Bugonia",
+      "slug": "bugonia",
+      "type": "film",
+      "years": "2025",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Jennifer Johnson"
+      ],
+      "costume_source": "https://thesetset.com/articles/bugonia-costume-designer-jennifer-johnson-interview"
+    },
+    {
+      "title": "La La Land",
+      "slug": "la-la-land",
+      "type": "film",
+      "years": "2016",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Mary Zophres"
+      ],
+      "costume_source": "https://www.awardsdaily.com/2017/01/04/interview-la-la-lands-costume-designer-mary-zophres-opening-number-wanted-appetizer-rest-movie/"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "emma-stone",
+      "title": "bugonia",
+      "character": "Michelle Fuller",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Michelle’s corporate uniform",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "McQueen",
+          "name": "Suit jacket",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/bugonia-costume-designer-jennifer-johnson-interview",
+          "source_note": "Jennifer Johnson to The Set Set, Oct 2025; retail Peak Shoulder Leaf Crepe model appears only in shop widget, not interview prose",
+          "source_quote": "… McQueen suit jacket.",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Pumps",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/bugonia-costume-designer-jennifer-johnson-interview",
+          "source_note": "Jennifer Johnson to The Set Set, Oct 2025; Kate 100 patent model appears only in shop widget",
+          "source_quote": "Costume designer Jennifer Johnson also discusses Stone's ‘comical’ Louboutin pumps.",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "bag",
+          "brand": "Saint Laurent",
+          "name": "Purse",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.harpersbazaar.com/culture/film-tv/a69275522/bugonia-jennifer-johnson-costume-design-interview/",
+          "source_note": "Jennifer Johnson to Harper’s Bazaar, Nov 2025; no model, material or size in interview",
+          "source_quote": "… her purse Saint Laurent.",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "watch",
+          "brand": "Cartier",
+          "name": "Tank",
+          "color": "Maroon band",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.harpersbazaar.com/culture/film-tv/a69275522/bugonia-jennifer-johnson-costume-design-interview/",
+          "source_note": "Jennifer Johnson to Harper’s Bazaar, Nov 2025; Tank size, case metal and submodel unstated",
+          "source_quote": "… her watch was a Cartier Tank with a maroon band.",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "title": "la-la-land",
+      "character": "Mia Dolan",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Mia’s black and white dancing shoes",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Aris Allen",
+          "name": "Black & White Women's Mesh Wingtips",
+          "color": "Black and white",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://arisallen.com/pages/press",
+          "source_note": "Aris Allen, its own La La Land press page; no live exact mesh-wingtip product found",
+          "source_quote": "Featuring Emma Stone in Aris Allen Black & White Women's Mesh Wingtips.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "title": "la-la-land",
+      "character": "Mia Dolan",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Mia at The Echo",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Burberry",
+          "name": "Dress",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.awardsdaily.com/2017/01/04/interview-la-la-lands-costume-designer-mary-zophres-opening-number-wanted-appetizer-rest-movie/",
+          "source_note": "Mary Zophres to Awards Daily, Jan 2017; describes pale pink borrowed dress, no model",
+          "source_quote": "… dress that Emma wears to The Echo, that came from Burberry.",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "title": "la-la-land",
+      "character": "Mia Dolan",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Mia in Arizona",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": "Armani",
+          "name": "Blouse",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.awardsdaily.com/2017/01/04/interview-la-la-lands-costume-designer-mary-zophres-opening-number-wanted-appetizer-rest-movie/",
+          "source_note": "Mary Zophres to Awards Daily, Jan 2017; following sentence ties blouse to Arizona, no model",
+          "source_quote": "She has this Armani blouse, and she wears it.",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "title": "la-la-land",
+      "character": "Mia Dolan",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Mia at the end of the film",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Jason Wu",
+          "name": "Navy halter dress",
+          "color": "Navy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/lifestyle/look-emma-stone-dancing-shoes-165031742.html",
+          "source_note": "Footwear News (Kristen Henning), identified Jan 2017; directly discovered Yahoo copy, publisher checked before reading; no named retail model",
+          "source_quote": "She wears a navy halter dress at the end of the film by Jason Wu.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": "Footwear News"
+        }
+      ]
+    }
+  ]
+}

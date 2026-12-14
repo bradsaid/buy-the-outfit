@@ -1,0 +1,9 @@
+# Emma Stone — on-screen review
+
+Bugonia: one uniform look, four confirmed branded pieces, no retail links. McQueen jacket, Louboutin pumps and Saint Laurent purse do not have models in interview prose. The Set Set shop widget specifies a jacket, Kate 100 patent pumps and Duffle Sac de Jour, but also offers a McQueen skirt and COS shirt even though the interview says those garments were custom; none of those widget links is an identification under the user rule. Cartier Tank has no size/submodel/metal; no variant chosen. Custom skirt, shirt and coat excluded from this unbuyable research look.
+
+La La Land: four research looks, four pieces. Aris Allen own press page explicitly names Black & White Women’s Mesh Wingtips; exact name searches on maker and DanceStore yield current T-strap and Mary Jane shoes, no mesh-wingtip product. No substitution. Awards Daily designer interview names a borrowed pink Burberry dress at The Echo and an Armani blouse in Arizona, without retail model. Its Rag and Bone jeans mention has no scene, colour or model; noted here without inventing an outfit. Yahoo copy found directly during profile, checked as Footwear News before reading: names navy Jason Wu halter dress at finale, no model. Known original FN block respected, no request sent there. Vanity Fair and ET interviews provide design context, not another named retail model.
+
+No buyable look; research retained without import. Low/none titles excluded per user instruction, even though generated brief includes low-rated titles. No new refused hosts. No shop-widget IDs, fan IDs or material/heel/metal variants inferred. All short quote excerpts remain within 25 words per original source.
+
+Added Awards Daily to publications: its original Mary Zophres interview supplies its own costume identifications. Checker caught unsupported category blouse; corrected category to shirt while preserving source name Blouse.
