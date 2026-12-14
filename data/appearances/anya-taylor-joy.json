@@ -67,7 +67,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": "WWD",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -111,7 +111,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -167,13 +167,13 @@
           "photo": false,
           "status": "identified",
           "source": "https://www.yahoo.com/lifestyle/anya-taylor-joy-astronomically-large-163500410.html",
-          "source_note": "Harper's Bazaar, identified, May 2024, via Yahoo; Marie Claire calls it Jacquemus's La Bomba straw hat. La Garçonne's page (Le Chapeau Bomba, Beige, 100% straw, $437) is sold out. The Saks page appeared only in the articles' product cards and returned 403, so it is a candidate",
+          "source_note": "Harper's Bazaar, identified, May 2024, via Yahoo; Marie Claire calls it Jacquemus's La Bomba straw hat. La Garçonne's page (Le Chapeau Bomba, Beige) is live again as of Dec 14. The source does not name the color, so there is no photo. The Saks page appeared only in the articles' product cards and returned 403, so it is a candidate",
           "source_quote": "Yesterday, she swapped arrows for sunshine by wearing a scene-stealing sun hat—specifically, Jacquemus's Le Chapeau Bomba.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": "Harper's Bazaar",
-          "link_status": "sold_out",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -252,7 +252,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": "Footwear News",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
