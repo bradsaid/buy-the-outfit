@@ -79,7 +79,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/margot-robbie-military-jacket-bumsters",
-          "source_note": "W Magazine, identified as McQueen spring 2026, May 2026; Coveteur describes black wool with gold embroidered frogging",
+          "source_note": "W Magazine, May 2026; Coveteur describes black wool with gold embroidered frogging. Review (Dec 14): the words \"a cropped military jacket\" link an Instagram post, so the jacket stays unlinked.",
           "source_quote": "It’s decidedly on trend, but the outfit also harkens back to Alexander McQueen history. The house founder showed a cropped military jacket in his 2003 “Irere” collection.",
           "sourced_on": "2026-12-12"
         },
@@ -93,7 +93,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/margot-robbie-military-jacket-bumsters",
-          "source_note": "W Magazine, identified (McQueen bumsters), May 2026; Woman & Home also says the trousers are McQueen",
+          "source_note": "W Magazine, May 2026; Woman & Home also says the trousers are McQueen. Review (Dec 14): the sentence names the low-rise bumster pants as a McQueen code and is not a link, so the trousers stay unlinked.",
           "source_quote": "The low-rise “bumster” pants that Margot wore are, of course, one of the definitive McQueen codes.",
           "sourced_on": "2026-12-12"
         },
@@ -265,7 +265,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
-          "source_note": "Grazia, identified as Christopher Esber Resort 2026, Sep 2025; Marie Claire names it Look 6 of that collection",
+          "source_note": "Grazia, Sep 2025; Marie Claire names it Look 6. Review (Dec 14): the sentence names a tobacco-toned strapless bustier and those words are not a link. \"Collection\" links another Grazia story, so the bustier stays unlinked.",
           "source_quote": "Keeping loyal to her hometown heroes, Robbie wore a coordinating set from Australian designer Christopher Esber 's Resort 2026 collection that comprised a tobacco-toned strapless bustier with a matching low-rise suede midi skirt.",
           "sourced_on": "2026-12-12"
         },
@@ -279,7 +279,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://graziamagazine.com/articles/margot-robbie-a-big-bold-beautiful-journey-press-tour-outfits/",
-          "source_note": "Grazia, identified as Christopher Esber Resort 2026, Sep 2025",
+          "source_note": "Grazia, Sep 2025. Review (Dec 14): the sentence names a matching low-rise suede midi skirt and those words are not a link, so the skirt stays unlinked.",
           "source_quote": "Keeping loyal to her hometown heroes, Robbie wore a coordinating set from Australian designer Christopher Esber 's Resort 2026 collection that comprised a tobacco-toned strapless bustier with a matching low-rise suede midi skirt.",
           "sourced_on": "2026-12-12"
         },
@@ -293,7 +293,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/suede-pencil-skirt-margot-robbie",
-          "source_note": "Who What Wear, Sep 2025, says brown; Coveteur says black strappy heeled sandals for the same look, so the color is left open and the piece is not linked.",
+          "source_note": "Who What Wear, Sep 2025, says brown; Coveteur says black, so the color stays open. Review (Dec 14): the credit words \"Loulou Leather Sandals\" link khaite.com, and that host is not opened. In the sentence, \"sandals\" links a tag page, so the sandals stay unlinked.",
           "photo": false,
           "source_quote": "She completed the outfit with Khaite's brown Loulou strappy sandals.",
           "checked_on": "2026-12-12",
