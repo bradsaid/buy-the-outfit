@@ -875,6 +875,13 @@
       "h": 2750,
       "source": "https://cdn.shopify.com/s/files/1/2233/8277/files/RESHOOT-NAVY-CREPE-COLBY-7088.jpg?v=1776200908",
       "fetched": "2026-12-14"
+    },
+    "https://www.krewe.com/products/sasha-maple-sunglasses": {
+      "image": "products/krewe-sasha-1ce10f.webp",
+      "w": 1364,
+      "h": 1949,
+      "source": "https://www.krewe.com/cdn/shop/files/Sasha-Maple-Front-Web.jpg?v=1774995369&width=1364",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
