@@ -23,8 +23,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -43,7 +43,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "sold_out",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -89,7 +89,7 @@
           "original_publisher": null,
           "hedge_ok": "'offered a similar silhouette' compares the top's shape with Elle Fanning's dress; it doesn't hedge the identification, and the words 'Saint Laurent top' link this product page",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script",
           "photo": false
         },
@@ -135,7 +135,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -154,7 +154,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ]
