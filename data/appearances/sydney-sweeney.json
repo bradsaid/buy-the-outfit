@@ -35,7 +35,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.ibtimes.co.uk/sydney-sweeney-ditches-2026-golden-globes-stuns-ribbon-draped-dress-w-magazine-party",
-          "source_note": "IBTimes UK, identified, Jan 2026",
+          "source_note": "IBTimes UK, Jan 2026. Review (Dec 14): the sentence names sheer tulle Jimmy Choo pumps and is not a link. It names no style, so the pumps stay unlinked.",
           "source_quote": "Stylist Molly Dickson paired the look with sheer tulle Jimmy Choo pumps and a satin ivory handbag to create an ethereal, modern silhouette that stood out against the party's glittering backdrop.",
           "sourced_on": "2026-12-12"
         }
@@ -57,7 +57,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/articles/sydney-sweeney-bloody-good-time-183200246.html",
-          "source_note": "Harper's Bazaar (via AOL), identified, Dec 2025",
+          "source_note": "Harper's Bazaar via AOL, Dec 2025. Review (Dec 14): the words \"tan wool overcoat\" link an Ermanno Scervino US page that returns 404, so the coat stays unlinked.",
           "original_publisher": "Harper's Bazaar",
           "source_quote": "She took a break from her streak when she stepped into Midtown, changing into a tan wool overcoat from Ermanno Scervino, with wide, alpaca fur lapels and a martingale around the back.",
           "sourced_on": "2026-12-12"
@@ -89,7 +89,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.aol.com/articles/sydney-sweeney-bloody-good-time-183200246.html",
-          "source_note": "Harper's Bazaar (via AOL), identified, Dec 2025",
+          "source_note": "Harper's Bazaar via AOL, Dec 2025. Review (Dec 14): the sentence names a dark brown pair from Prada and is not a link. It names no style, so the sunglasses stay unlinked.",
           "original_publisher": "Harper's Bazaar",
           "source_quote": "In keeping with every other outfit, she rounded things out a set of sunglasses—a dark brown pair from Prada.",
           "sourced_on": "2026-12-12"
@@ -145,7 +145,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.aol.com/articles/sydney-sweeney-trades-naked-dresses-205700460.html",
-          "source_note": "Harper's Bazaar (via AOL), identified, Nov 2025",
+          "source_note": "Harper's Bazaar via AOL, Nov 2025. Review (Dec 14): the sentence names matching suede boots from Gianvito Rossi and is not a link. It names no style, so the boots stay unlinked.",
           "original_publisher": "Harper's Bazaar",
           "source_quote": "First, she stepped out in a 2000s-era Miu Miu dress in chocolate brown, which she paired with matching suede boots from Gianvito Rossi.",
           "sourced_on": "2026-12-12"
