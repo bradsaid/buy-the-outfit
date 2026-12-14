@@ -1,0 +1,299 @@
+{
+  "celebs": [
+    {
+      "slug": "keke-palmer",
+      "name": "Keke Palmer",
+      "department": "women",
+      "bio": "Keke Palmer broke through as Akeelah Anderson in Akeelah and the Bee (2006), then became a Nickelodeon star in the title role of True Jackson, VP (2008–2011). She later led Fox's Scream Queens and starred in Hustlers (2019), Jordan Peele's Nope (2022) and One of Them Days (2025). She has won two Primetime Emmy Awards and a Daytime Emmy Award, and Time named her to its 2019 Time 100 Next list.",
+      "bio_source": "https://en.wikipedia.org/wiki/Keke_Palmer",
+      "credits": [
+        {"title": "The 'Burbs", "year": "2026–", "type": "series", "role": "Samira Fisher", "network": "Peacock"},
+        {"title": "I Love Boosters", "year": "2026", "type": "film", "role": "Corvette", "network": "Neon"},
+        {"title": "Good Fortune", "year": "2025", "type": "film", "role": "Elena", "network": "Lionsgate"},
+        {"title": "The Pickup", "year": "2025", "type": "film", "role": "Zoe", "network": "Amazon MGM Studios"},
+        {"title": "One of Them Days", "year": "2025", "type": "film", "role": "Dreux", "network": "Sony Pictures Releasing"},
+        {"title": "This Is Me... Now: A Love Story", "year": "2024", "type": "film", "role": "Scorpio", "network": "Amazon Prime Video"},
+        {"title": "Nope", "year": "2022", "type": "film", "role": "Emerald \"Em\" Haywood", "network": "Universal Pictures"},
+        {"title": "Alice", "year": "2022", "type": "film", "role": "Alice", "network": "Roadside Attractions"},
+        {"title": "Password", "year": "2022–", "type": "series", "role": "Host", "network": "NBC"},
+        {"title": "Hustlers", "year": "2019", "type": "film", "role": "Mercedes", "network": "STXfilms"},
+        {"title": "Scream", "year": "2019", "type": "series", "role": "Kym", "network": "VH1"},
+        {"title": "Pimp", "year": "2018", "type": "film", "role": "Wednesday", "network": "Vertical Entertainment"},
+        {"title": "Berlin Station", "year": "2017–2019", "type": "series", "role": "April Lewis", "network": "Epix"},
+        {"title": "Star", "year": "2017–2019", "type": "series", "role": "Gigi Nixon", "network": "Fox"},
+        {"title": "Scream Queens", "year": "2015–2016", "type": "series", "role": "Zayday Williams", "network": "Fox"},
+        {"title": "CrazySexyCool: The TLC Story", "year": "2013", "type": "film", "role": "Rozonda \"Chilli\" Thomas", "network": "VH1"},
+        {"title": "Joyful Noise", "year": "2012", "type": "film", "role": "Olivia Hill", "network": "Warner Bros. Pictures"},
+        {"title": "Rags", "year": "2012", "type": "film", "role": "Kadee Worth", "network": "Nickelodeon"},
+        {"title": "True Jackson, VP", "year": "2008–2011", "type": "series", "role": "True Jackson", "network": "Nickelodeon"},
+        {"title": "Akeelah and the Bee", "year": "2006", "type": "film", "role": "Akeelah Anderson", "network": "Lionsgate"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Keke_Palmer",
+      "stylists": [
+        {"name": "Molly Dickson", "source": "https://www.vogue.com/slideshow/keke-palmer-vintage-collection"},
+        {"name": "Zoe Costello", "source": "https://www.marieclaire.com/fashion/keke-palmer-new-movie-outfits-stylist-interview/"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "The 'Burbs",
+      "slug": "the-burbs",
+      "type": "series",
+      "years": "2026–",
+      "network": "Peacock",
+      "costume_designers": ["Trayce Gigi Field"],
+      "costume_source": "https://immersivemedia.substack.com/p/costume-designer-trayce-gigi-field",
+      "coverage": "medium",
+      "articles": [
+        "https://immersivemedia.substack.com/p/costume-designer-trayce-gigi-field"
+      ]
+    },
+    {
+      "title": "I Love Boosters",
+      "slug": "i-love-boosters",
+      "type": "film",
+      "years": "2026",
+      "network": "Neon",
+      "costume_designers": ["Shirley Kurata"],
+      "costume_source": "https://www.motionpictures.org/2026/05/how-shirley-kurata-built-a-surreal-fashion-playground-for-keke-palmer-in-i-love-boosters/",
+      "coverage": "medium",
+      "articles": [
+        "https://www.motionpictures.org/2026/05/how-shirley-kurata-built-a-surreal-fashion-playground-for-keke-palmer-in-i-love-boosters/",
+        "https://www.papermag.com/i-love-boosters-fashion-interview"
+      ]
+    },
+    {
+      "title": "Nope",
+      "slug": "nope",
+      "type": "film",
+      "years": "2022",
+      "network": "Universal Pictures",
+      "costume_designers": ["Alex Bovaird"],
+      "costume_source": "https://www.vogue.com/article/nope-film-jordan-peele-alex-bovaird-costumes",
+      "coverage": "medium",
+      "articles": [
+        "https://www.vogue.com/article/nope-film-jordan-peele-alex-bovaird-costumes",
+        "https://www.popsugar.com/fashion/keke-palmer-nope-movie-outfits-48915198"
+      ]
+    },
+    {
+      "title": "Hustlers",
+      "slug": "hustlers",
+      "type": "film",
+      "years": "2019",
+      "network": "STXfilms",
+      "costume_designers": ["Mitchell Travers"],
+      "costume_source": "https://www.glamour.com/story/the-story-behind-hustlers-costumes",
+      "coverage": "low",
+      "articles": [
+        "https://www.glamour.com/story/the-story-behind-hustlers-costumes",
+        "https://nypost.com/2019/09/08/the-hustlers-costumes-are-an-ode-to-early-2000s-fashion/"
+      ]
+    },
+    {
+      "title": "One of Them Days",
+      "slug": "one-of-them-days",
+      "type": "film",
+      "years": "2025",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Pickup",
+      "slug": "the-pickup",
+      "type": "film",
+      "years": "2025",
+      "network": "Amazon MGM Studios",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Good Fortune",
+      "slug": "good-fortune",
+      "type": "film",
+      "years": "2025",
+      "network": "Lionsgate",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Scream Queens",
+      "slug": "scream-queens",
+      "type": "series",
+      "years": "2015–2016",
+      "network": "Fox",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Berlin Station",
+      "slug": "berlin-station",
+      "type": "series",
+      "years": "2017–2019",
+      "network": "Epix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Star",
+      "slug": "star",
+      "type": "series",
+      "years": "2017–2019",
+      "network": "Fox",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Scream",
+      "slug": "scream",
+      "type": "series",
+      "years": "2019",
+      "network": "VH1",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Pimp",
+      "slug": "pimp",
+      "type": "film",
+      "years": "2018",
+      "network": "Vertical Entertainment",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-11-02",
+      "event": "CFDA Awards",
+      "place": "New York",
+      "kind": "award show",
+      "articles": [
+        "https://www.vogue.com/article/keke-palmer-bob-mackie-dress-2026-cfda-awards",
+        "https://www.wmagazine.com/fashion/keke-palmer-bob-mackie-raquel-welch-dress"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-04-29",
+      "event": "Billboard Women in Music",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a71175558/every-look-red-carpet-photos-billboard-women-in-music-2026/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-05",
+      "event": "The 'Burbs premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/keke-palmer-head-to-toe-gucci-logo-the-burbs/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-02-03",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/keke-palmer-head-to-toe-gucci-logo-the-burbs/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-02-02",
+      "event": "92NY",
+      "place": "New York",
+      "kind": "red carpet",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/keke-palmer-kylie-jenner-vintage-alaia-leopard-print-bodysuit/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-07-27",
+      "event": "The Pickup premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/keke-palmer-sheer-vintage-black-dress-the-pickup-premiere",
+        "https://www.thezoereport.com/culture/keke-palmer-sheer-dress-the-pickup-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-06",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.wmagazine.com/fashion/keke-palmer-sheer-vintage-black-dress-the-pickup-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-03",
+      "event": "Vanity Fair Oscar Party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.wmagazine.com/fashion/keke-palmer-sheer-vintage-black-dress-the-pickup-premiere",
+        "https://www.vogue.com/slideshow/keke-palmer-vintage-collection"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02-23",
+      "event": "Screen Actors Guild Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.vogue.com/slideshow/keke-palmer-vintage-collection"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-01",
+      "event": "Late Night with Seth Meyers",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.vogue.com/slideshow/keke-palmer-had-a-very-stylish-week-in-vintage-dior-and-new-schiaparelli"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-01-15",
+      "event": "One of Them Days press day",
+      "place": "New York",
+      "kind": "press tour",
+      "articles": [
+        "https://www.vogue.com/slideshow/keke-palmer-had-a-very-stylish-week-in-vintage-dior-and-new-schiaparelli",
+        "https://www.marieclaire.com/fashion/keke-palmer-new-movie-outfits-stylist-interview/"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
