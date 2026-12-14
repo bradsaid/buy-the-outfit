@@ -1,0 +1,250 @@
+{
+  "celeb": "emma-stone",
+  "appearances": [
+    {
+      "date": "2026-05-20",
+      "event": "Louis Vuitton Cruise 2027 show",
+      "place": "New York",
+      "kind": "fashion show",
+      "summary": "Black cardigan and trousers with a Louis Vuitton trunk-inspired bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Louis Vuitton",
+          "name": "Trunk PM",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/emma-stone-louis-vuitton-cruise-2027-fashion-show-cardigan-set/",
+          "source_note": "Marie Claire (Meguire Hennes), identified May 2026; text calls unreleased Fall 2026 style Trunk PM, shop card offers existing Side Trunk PM as similar, not used",
+          "source_quote": "… Louis Vuitton bag … Stone's exact Trunk PM won't be shoppable until at least September …",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2026-01-11",
+      "event": "Golden Globes after-parties",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "White cardigan and butter yellow skirt with a Louis Vuitton Pochette Métis bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Louis Vuitton",
+          "name": "Pochette Métis Bag",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/best-golden-globes-after-party-2026-looks/",
+          "source_note": "Marie Claire (Meguire Hennes), identified Jan 2026; no material/size/colour named, no variant chosen",
+          "source_quote": "Louis Vuitton's Pochette Métis Bag secured Stone's essentials.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2026-01-08",
+      "event": "Louis Vuitton pre-Golden Globes dinner",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "summary": "White separates and a scarf coat with a monogram Alma Trunk PM",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Louis Vuitton",
+          "name": "Alma Trunk PM",
+          "color": "Brown monogram",
+          "price": "$3,700 (Jan 2026)",
+          "product_url": "https://us.louisvuitton.com/eng-us/products/alma-trunk-pm-monogram-nvprod7150032v/M27216",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/emma-stone-louis-vuitton-monogram-bag/",
+          "source_note": "Marie Claire (Meguire Hennes), identified Jan 2026; text specifies PM, brown monogram canvas, gold corners and chain strap; linked maker US page refused (403), no retry",
+          "source_quote": "… Louis Vuitton bag … $3,700 Alma Trunk PM … Brown monogram canvas …",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "unchecked_blocked"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-22",
+      "event": "The Late Show with Stephen Colbert",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Vintage green Donna Karan separates with black Manolo Blahnik Susa mules",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "Susa mules",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.vogue.com/article/emma-stone-recreates-gwyneth-paltrow-great-expectations",
+          "source_note": "Vogue (Anna Cafolla), identified Oct 2025; heel height/material not given, no retail variant chosen",
+          "source_quote": "Stone wore black cut-out Manolo Blahnik Susa mules …",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2025-10-20",
+      "event": "Good Morning America",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Zest Khaite Davin sweater, ivory lace-trimmed skirt, beige trench and brown mesh heels",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "Khaite",
+          "name": "Davin",
+          "color": "Zest",
+          "price": "$768 (Dec 2026)",
+          "product_url": "https://www.fwrd.com/product-khaite-davin-cashmere-sweater-top-in-zest/KTAH-WK168/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/emma-stone-mesh-heels-louis-vuitton-bag/",
+          "source_note": "Marie Claire (Meguire Hennes), identified Oct 2025; Harper’s Bazaar (Hannah Banks-Walker, Oct 2025) identifies cashmere and directly links this FWRD SKU in its text: https://www.harpersbazaar.com/uk/fashion/a69104772/emma-stone-trench-coat-outfit-autumn/",
+          "source_quote": "… sweater from Khaite. The Davin top—in the bright Zest colorway—…",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "sold_out"
+        },
+        {
+          "category": "skirt",
+          "brand": "Maria McManus",
+          "name": "Lace-trimmed slip skirt",
+          "color": "Ivory",
+          "price": null,
+          "product_url": "https://mariamcmanus.com/products/lace-bias-skirt-in-ivory",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/uk/fashion/a69104772/emma-stone-trench-coat-outfit-autumn/",
+          "source_note": "Harper’s Bazaar (Hannah Banks-Walker), identified Oct 2025; own in-text link names exact Ivory skirt page; maker refused (429), no retry",
+          "source_quote": "… Maria McManus' lace-trimmed slip skirt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "brand_in_link": "https://mariamcmanus.com/products/lace-bias-skirt-in-ivory",
+          "link_status": "unchecked_blocked"
+        },
+        {
+          "category": "coat",
+          "brand": "Gia Studios",
+          "name": "Trench",
+          "color": "Beige",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/uk/fashion/a69104772/emma-stone-trench-coat-outfit-autumn/",
+          "source_note": "Harper’s Bazaar (Hannah Banks-Walker), identified Oct 2025; original in-text cotton coat page returns 404, no substitute",
+          "source_quote": "… trench from Gia Studios …",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Love Affair heels",
+          "color": "Chocolate brown",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.mytheresa.com/us/en/women/aquazzura-love-affair-85-suede-trimmed-mesh-pumps-brown-p01077837",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/emma-stone-mesh-heels-louis-vuitton-bag/",
+          "source_note": "Marie Claire (Meguire Hennes), identified Oct 2025; text gives 105mm, own linked Mytheresa product is Love Affair 85, so candidate only",
+          "source_quote": "… Aquazzura's Love Affair heels: …",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2025-10-20",
+      "event": "SiriusXM Town Hall for Bugonia",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Brown suede Khaite Sue jacket and coordinating Loxley skirt",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Khaite",
+          "name": "Sue jacket",
+          "color": "Toffee",
+          "price": "$2,420 (Dec 2026)",
+          "product_url": "https://www.fwrd.com/product-khaite-sue-jacket-in-toffee/KTAH-WO91/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/uk/fashion/a69104772/emma-stone-trench-coat-outfit-autumn/",
+          "source_note": "Harper’s Bazaar (Hannah Banks-Walker), identified Oct 2025; its own in-text link goes to FWRD Toffee suede SKU; page available, sold out",
+          "source_quote": "… Khaite pieces … brown suede Sue jacket …",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null,
+          "link_status": "sold_out"
+        },
+        {
+          "category": "skirt",
+          "brand": "Khaite",
+          "name": "Loxley skirt",
+          "color": "Toffee",
+          "price": "$3,800 (Dec 2026)",
+          "product_url": "https://www.fwrd.com/product-khaite-loxley-skirt-in-toffee/KTAH-WQ56/",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/uk/fashion/a69104772/emma-stone-trench-coat-outfit-autumn/",
+          "source_note": "Harper’s Bazaar (Hannah Banks-Walker), identified Oct 2025; own in-text link selects FWRD Toffee SKU, worn at SiriusXM Town Hall in same article",
+          "source_quote": "… Khaite pieces … Loxley skirt …",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "date": "2025-08-28",
+      "event": "Bugonia photocall at Venice Film Festival",
+      "place": "Venice",
+      "kind": "photo call",
+      "summary": "Black Louis Vuitton dress with an Express PM leather handbag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Louis Vuitton",
+          "name": "Express PM",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/celebrity/latest/a65921134/emma-stone-venice-film-festival-bugonia-little-black-dress/",
+          "source_note": "Harper’s Bazaar (Joel Calfee), identified Aug 2025; photocall tie in source; leather type not specified, no variant chosen",
+          "source_quote": "… Express PM leather handbag, also from Louis Vuitton …",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
