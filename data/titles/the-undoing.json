@@ -79,17 +79,19 @@
           "brand": "Rebecca Elbek",
           "name": "Nomad Ring",
           "color": "Gold",
-          "price": null,
-          "product_url": null,
-          "candidate_url": "https://rebeccaelbek.com/product/nomad-ring-two/",
+          "price": "$2,900 (Dec 2026)",
+          "product_url": "https://rebeccaelbek.com/product/nomad-ring-two/",
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://rebeccaelbek.com/2021/04/07/hbo-2020-the-undoing/",
-          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; JCK (Amy Elliott, Dec 2020) and Elbek to The Zoe Report (Dec 2020) also name the Nomad ring",
+          "source_note": "Rebecca Elbek's own journal post on The Undoing, Apr 2021; the post's product card is Nomad Ring, two, in 18K gold. The page says the price varies by size; $2,900 is the lower price shown on Dec 14. JCK (Amy Elliott, Dec 2020) and Elbek to The Zoe Report (Dec 2020) also name the Nomad ring",
           "source_quote": "Danish costume designer Signe Sejlund chose Rebecca Elbek’s jewellery to be worn by Nicole Kidman in HBO miniseries The Undoing. Nicole Kidman wore the Secret Woman Earrings, the Fine Scarab Ring, Owl Ring and a Nomad ring.",
           "source_where": "brand",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-14",
+          "checked_by": "script"
         }
       ],
       "instagram": "https://www.instagram.com/p/CIIQMk_F4lg/"

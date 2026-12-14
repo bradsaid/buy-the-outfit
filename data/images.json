@@ -840,6 +840,13 @@
       "h": 600,
       "source": "https://www.barbour.com/dw/image/v2/blcl_prd/on/demandware.static/-/Sites-master-catalog/default/dwba732845/images/LSP0361BE52/LSP0361BE52_01front.jpg?sw=1500&q=70&strip=false",
       "fetched": "2026-12-13"
+    },
+    "https://rebeccaelbek.com/product/nomad-ring-two/": {
+      "image": "products/rebecca-elbek-nomad-ring-d336f4.jpg",
+      "w": 2392,
+      "h": 2392,
+      "source": "https://rebeccaelbek.com/wp-content/uploads/2021/03/Nomad-Ring-Fritlagt.jpg",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
