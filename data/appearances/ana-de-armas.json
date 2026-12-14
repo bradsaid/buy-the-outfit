@@ -18,7 +18,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/831927/ana-de-armas-bralette-lace-bolero/",
-          "source_note": "Hello!, identified, May 2025; Marie Claire also calls it an ivory lace jacket from Celine, May 2025",
+          "source_note": "Hello!, May 2025. Review (Dec 14): the sentence names an ivory floral lace bolero from Celine and is not a link, so it stays unlinked",
           "source_quote": "For the wholesome outing, the 37-year-old wore CELINE, slipping into a classic pair of vintage-style jeans with a mid-blue wash and high-rise fit by the fashion house. The straight-leg jeans were paired with a ivory-hued floral lace bolero also from the luxury brand - which tied up at the neckline and was layered over a white satin bralette, making for a ghostly yet glamorous casual look.",
           "sourced_on": "2026-12-12"
         },
@@ -32,7 +32,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/ana-de-armas-louis-vuitton-speedy-cargo-bag/",
-          "source_note": "Marie Claire, May 2025. The style name (Luxe Triangle Bra) is only in its link.",
+          "source_note": "Marie Claire, May 2025. The words \"$98 satin bra from Fleur du Mal\" link to Revolve's Luxe Triangle Bra in ivory. Review (Dec 14): Revolve already returned 403, so that page stays unconfirmed.",
           "photo": false,
           "source_quote": "She wore an ivory lace jacket from Celine, layered over a $98 satin bra from Fleur du Mal.",
           "checked_on": "2026-12-12",
@@ -49,7 +49,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/831927/ana-de-armas-bralette-lace-bolero/",
-          "source_note": "Hello!, identified, May 2025",
+          "source_note": "Hello!, May 2025. Review (Dec 14): the sentence names vintage-style Celine jeans and is not a link, so they stay unlinked",
           "source_quote": "For the wholesome outing, the 37-year-old wore CELINE, slipping into a classic pair of vintage-style jeans with a mid-blue wash and high-rise fit by the fashion house.",
           "sourced_on": "2026-12-12"
         },
