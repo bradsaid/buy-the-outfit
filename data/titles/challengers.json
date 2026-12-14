@@ -86,7 +86,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.culturedmag.com/article/2024/04/25/challengers-jonathan-anderson-costume-design-zendaya",
-          "source_note": "Cultured (Jayne O'Dwyer), Apr 25, 2024; Refinery29, Apr 24, 2024, also names a pink Juicy Couture zip-up.",
+          "source_note": "Cultured, Apr 25, 2024. Review (Dec 14): the sentence names a fuchsia Juicy Couture zip-up hoodie and is not a link. It names no style, so the hoodie stays unlinked.",
           "source_quote": "Dead center of this triangular interaction is Tashi’s fuschia Juicy Couture zip-up hoodie, the unmistakable “j” zipper swinging as she sits and watches.",
           "sourced_on": "2026-12-12"
         }
@@ -161,7 +161,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.culturedmag.com/article/2024/04/25/challengers-jonathan-anderson-costume-design-zendaya",
-          "source_note": "Cultured, Apr 25, 2024; Vogue Scandinavia, Apr 26, 2024.",
+          "source_note": "Cultured, Apr 25, 2024. Review (Dec 14): the sentence names a Loewe cotton shirt dress and is not a link. It names no style, so the dress stays unlinked.",
           "source_quote": "Tashi, meanwhile, sits at center court sporting Chanel espadrilles and a Loewe cotton shirt dress, the knot tied around her stomach as she watches the two duke it out for her affection.",
           "sourced_on": "2026-12-12"
         },
@@ -174,7 +174,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://thewrap.com/challengers-costumes-meegan-barnes-jonathan-anderson-luca-guadagnino",
-          "source_note": "TheWrap (Rachel Marlowe), Feb 24, 2025: Anderson and Guadagnino debated which shoes Tashi would wear to watch a tennis match (Chanel espadrilles); also Cultured, Vogue Scandinavia, Refinery29.",
+          "source_note": "TheWrap, Feb 24, 2025. Review (Dec 14): the sentence names Chanel espadrilles and is not a link. Cultured names them the same way and is not a link. Neither sentence names a style, so the shoes stay unlinked.",
           "source_quote": "They debated details such as which shoes Tashi would wear to watch a tennis match (Chanel espadrilles) or how short Patrick’s shorts should be (very).",
           "sourced_on": "2026-12-12"
         },
