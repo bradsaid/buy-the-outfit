@@ -1,0 +1,184 @@
+{
+  "slug": "emma-stone",
+  "name": "Emma Stone",
+  "bio": "Emma Stone broke through with Easy A after her film debut in Superbad, and became known for The Help, the Amazing Spider-Man films and Birdman. She won Academy Awards for Best Actress for La La Land and Poor Things, and her later work includes The Favourite, The Curse, Kinds of Kindness, Eddington and Bugonia.",
+  "bio_source": "https://en.wikipedia.org/wiki/Emma_Stone",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Bugonia",
+      "year": "2025",
+      "type": "film",
+      "role": "Michelle Fuller",
+      "network": "Focus Features"
+    },
+    {
+      "title": "Eddington",
+      "year": "2025",
+      "type": "film",
+      "role": "Louise Cross",
+      "network": "A24"
+    },
+    {
+      "title": "Kinds of Kindness",
+      "year": "2024",
+      "type": "film",
+      "role": "Rita / Liz / Emily",
+      "network": "Searchlight Pictures"
+    },
+    {
+      "title": "Poor Things",
+      "year": "2023",
+      "type": "film",
+      "role": "Bella Baxter",
+      "network": "Searchlight Pictures"
+    },
+    {
+      "title": "The Curse",
+      "year": "2023–2024",
+      "type": "series",
+      "role": "Whitney Siegel",
+      "network": "Showtime"
+    },
+    {
+      "title": "Cruella",
+      "year": "2021",
+      "type": "film",
+      "role": "Estella / Cruella de Vil",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Zombieland: Double Tap",
+      "year": "2019",
+      "type": "film",
+      "role": "Wichita / Krista",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "The Favourite",
+      "year": "2018",
+      "type": "film",
+      "role": "Abigail Masham",
+      "network": "Fox Searchlight Pictures"
+    },
+    {
+      "title": "Maniac",
+      "year": "2018",
+      "type": "series",
+      "role": "Annie Landsberg",
+      "network": "Netflix"
+    },
+    {
+      "title": "Battle of the Sexes",
+      "year": "2017",
+      "type": "film",
+      "role": "Billie Jean King",
+      "network": "Fox Searchlight Pictures"
+    },
+    {
+      "title": "La La Land",
+      "year": "2016",
+      "type": "film",
+      "role": "Amelia “Mia” Dolan",
+      "network": "Lionsgate"
+    },
+    {
+      "title": "Irrational Man",
+      "year": "2015",
+      "type": "film",
+      "role": "Jill Pollard",
+      "network": "Sony Pictures Classics"
+    },
+    {
+      "title": "Aloha",
+      "year": "2015",
+      "type": "film",
+      "role": "Allison Ng",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Birdman or (The Unexpected Virtue of Ignorance)",
+      "year": "2014",
+      "type": "film",
+      "role": "Sam Thomson",
+      "network": "Fox Searchlight Pictures"
+    },
+    {
+      "title": "The Amazing Spider-Man 2",
+      "year": "2014",
+      "type": "film",
+      "role": "Gwen Stacy",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Magic in the Moonlight",
+      "year": "2014",
+      "type": "film",
+      "role": "Sophie Baker",
+      "network": "Sony Pictures Classics"
+    },
+    {
+      "title": "Gangster Squad",
+      "year": "2013",
+      "type": "film",
+      "role": "Grace Faraday",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "The Amazing Spider-Man",
+      "year": "2012",
+      "type": "film",
+      "role": "Gwen Stacy",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "The Help",
+      "year": "2011",
+      "type": "film",
+      "role": "Eugenia “Skeeter” Phelan",
+      "network": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Crazy, Stupid, Love",
+      "year": "2011",
+      "type": "film",
+      "role": "Hannah Weaver",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Easy A",
+      "year": "2010",
+      "type": "film",
+      "role": "Olive Penderghast",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Zombieland",
+      "year": "2009",
+      "type": "film",
+      "role": "Wichita / Krista",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "The House Bunny",
+      "year": "2008",
+      "type": "film",
+      "role": "Natalie Sandler",
+      "network": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Superbad",
+      "year": "2007",
+      "type": "film",
+      "role": "Jules",
+      "network": "Sony Pictures Releasing"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/List_of_Emma_Stone_performances",
+  "stylists": [
+    {
+      "name": "Petra Flannery",
+      "source": "https://www.marieclaire.com/fashion/celebrity-style/emma-stone-louis-vuitton-monogram-bag/"
+    }
+  ]
+}

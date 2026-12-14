@@ -1,0 +1,468 @@
+{
+  "celebs": [
+    {
+      "slug": "emma-stone",
+      "name": "Emma Stone",
+      "department": "women",
+      "bio": "Emma Stone broke through with Easy A after her film debut in Superbad, and became known for The Help, the Amazing Spider-Man films and Birdman. She won Academy Awards for Best Actress for La La Land and Poor Things, and her later work includes The Favourite, The Curse, Kinds of Kindness, Eddington and Bugonia.",
+      "bio_source": "https://en.wikipedia.org/wiki/Emma_Stone",
+      "credits": [
+        {
+          "title": "Bugonia",
+          "year": "2025",
+          "type": "film",
+          "role": "Michelle Fuller",
+          "network": "Focus Features"
+        },
+        {
+          "title": "Eddington",
+          "year": "2025",
+          "type": "film",
+          "role": "Louise Cross",
+          "network": "A24"
+        },
+        {
+          "title": "Kinds of Kindness",
+          "year": "2024",
+          "type": "film",
+          "role": "Rita / Liz / Emily",
+          "network": "Searchlight Pictures"
+        },
+        {
+          "title": "Poor Things",
+          "year": "2023",
+          "type": "film",
+          "role": "Bella Baxter",
+          "network": "Searchlight Pictures"
+        },
+        {
+          "title": "The Curse",
+          "year": "2023–2024",
+          "type": "series",
+          "role": "Whitney Siegel",
+          "network": "Showtime"
+        },
+        {
+          "title": "Cruella",
+          "year": "2021",
+          "type": "film",
+          "role": "Estella / Cruella de Vil",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Zombieland: Double Tap",
+          "year": "2019",
+          "type": "film",
+          "role": "Wichita / Krista",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "The Favourite",
+          "year": "2018",
+          "type": "film",
+          "role": "Abigail Masham",
+          "network": "Fox Searchlight Pictures"
+        },
+        {
+          "title": "Maniac",
+          "year": "2018",
+          "type": "series",
+          "role": "Annie Landsberg",
+          "network": "Netflix"
+        },
+        {
+          "title": "Battle of the Sexes",
+          "year": "2017",
+          "type": "film",
+          "role": "Billie Jean King",
+          "network": "Fox Searchlight Pictures"
+        },
+        {
+          "title": "La La Land",
+          "year": "2016",
+          "type": "film",
+          "role": "Amelia “Mia” Dolan",
+          "network": "Lionsgate"
+        },
+        {
+          "title": "Irrational Man",
+          "year": "2015",
+          "type": "film",
+          "role": "Jill Pollard",
+          "network": "Sony Pictures Classics"
+        },
+        {
+          "title": "Aloha",
+          "year": "2015",
+          "type": "film",
+          "role": "Allison Ng",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Birdman or (The Unexpected Virtue of Ignorance)",
+          "year": "2014",
+          "type": "film",
+          "role": "Sam Thomson",
+          "network": "Fox Searchlight Pictures"
+        },
+        {
+          "title": "The Amazing Spider-Man 2",
+          "year": "2014",
+          "type": "film",
+          "role": "Gwen Stacy",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Magic in the Moonlight",
+          "year": "2014",
+          "type": "film",
+          "role": "Sophie Baker",
+          "network": "Sony Pictures Classics"
+        },
+        {
+          "title": "Gangster Squad",
+          "year": "2013",
+          "type": "film",
+          "role": "Grace Faraday",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "The Amazing Spider-Man",
+          "year": "2012",
+          "type": "film",
+          "role": "Gwen Stacy",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "The Help",
+          "year": "2011",
+          "type": "film",
+          "role": "Eugenia “Skeeter” Phelan",
+          "network": "Walt Disney Studios Motion Pictures"
+        },
+        {
+          "title": "Crazy, Stupid, Love",
+          "year": "2011",
+          "type": "film",
+          "role": "Hannah Weaver",
+          "network": "Warner Bros. Pictures"
+        },
+        {
+          "title": "Easy A",
+          "year": "2010",
+          "type": "film",
+          "role": "Olive Penderghast",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Zombieland",
+          "year": "2009",
+          "type": "film",
+          "role": "Wichita / Krista",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "The House Bunny",
+          "year": "2008",
+          "type": "film",
+          "role": "Natalie Sandler",
+          "network": "Sony Pictures Releasing"
+        },
+        {
+          "title": "Superbad",
+          "year": "2007",
+          "type": "film",
+          "role": "Jules",
+          "network": "Sony Pictures Releasing"
+        }
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/List_of_Emma_Stone_performances",
+      "stylists": [
+        {
+          "name": "Petra Flannery",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/emma-stone-louis-vuitton-monogram-bag/"
+        }
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Bugonia",
+      "slug": "bugonia",
+      "type": "film",
+      "years": "2025",
+      "network": "Focus Features",
+      "costume_designers": [
+        "Jennifer Johnson"
+      ],
+      "costume_source": "https://thesetset.com/articles/bugonia-costume-designer-jennifer-johnson-interview",
+      "coverage": "medium",
+      "articles": [
+        "https://thesetset.com/articles/bugonia-costume-designer-jennifer-johnson-interview",
+        "https://www.harpersbazaar.com/culture/film-tv/a69275522/bugonia-jennifer-johnson-costume-design-interview/"
+      ]
+    },
+    {
+      "title": "Eddington",
+      "slug": "eddington",
+      "type": "film",
+      "years": "2025",
+      "network": "A24",
+      "costume_designers": [
+        "Anna Terrazas"
+      ],
+      "costume_source": "https://theartofcostume.com/2025/07/30/cult-leaders-politicians-and-sheriffs-anna-terrazas-on-the-costumes-that-define-eddingtons-america/",
+      "coverage": "low",
+      "articles": [
+        "https://theartofcostume.com/2025/07/30/cult-leaders-politicians-and-sheriffs-anna-terrazas-on-the-costumes-that-define-eddingtons-america/",
+        "https://www.womansworld.com/entertainment/celebrities/dress-like-eddington-costume-designer-exclusive-set-secrets"
+      ]
+    },
+    {
+      "title": "Kinds of Kindness",
+      "slug": "kinds-of-kindness",
+      "type": "film",
+      "years": "2024",
+      "network": "Searchlight Pictures",
+      "costume_designers": [
+        "Jennifer Johnson"
+      ],
+      "costume_source": "https://costumedesignersguild.com/kinds-of-kindness/",
+      "coverage": "low",
+      "articles": [
+        "https://costumedesignersguild.com/kinds-of-kindness/",
+        "https://www.mrporter.com/en-nl/journal/fashion/kinds-of-kindness-costume-design-25029128"
+      ]
+    },
+    {
+      "title": "The Curse",
+      "slug": "the-curse",
+      "type": "series",
+      "years": "2023–2024",
+      "network": "Showtime",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Maniac",
+      "slug": "maniac",
+      "type": "series",
+      "years": "2018",
+      "network": "Netflix",
+      "costume_designers": [
+        "Jenny Eagan"
+      ],
+      "costume_source": "https://www.bustle.com/p/how-maniac-costume-designer-jenny-eagan-made-multiple-universes-feel-like-one-seamless-show-15650112",
+      "coverage": "low",
+      "articles": [
+        "https://www.bustle.com/p/how-maniac-costume-designer-jenny-eagan-made-multiple-universes-feel-like-one-seamless-show-15650112"
+      ]
+    },
+    {
+      "title": "La La Land",
+      "slug": "la-la-land",
+      "type": "film",
+      "years": "2016",
+      "network": "Lionsgate",
+      "costume_designers": [
+        "Mary Zophres"
+      ],
+      "costume_source": "https://www.awardsdaily.com/2017/01/04/interview-la-la-lands-costume-designer-mary-zophres-opening-number-wanted-appetizer-rest-movie/",
+      "coverage": "medium",
+      "articles": [
+        "https://www.awardsdaily.com/2017/01/04/interview-la-la-lands-costume-designer-mary-zophres-opening-number-wanted-appetizer-rest-movie/",
+        "https://www.yahoo.com/lifestyle/look-emma-stone-dancing-shoes-165031742.html",
+        "https://www.vanityfair.com/hollywood/2017/02/emma-stone-ryan-gosling-la-la-land-costumes",
+        "https://www.etonline.com/movies/211120_la_la_land_costume_designer_mary_zophres_talks_dressing_ryan_gosling_emma_stone_oops_moment"
+      ]
+    },
+    {
+      "title": "Irrational Man",
+      "slug": "irrational-man",
+      "type": "film",
+      "years": "2015",
+      "network": "Sony Pictures Classics",
+      "costume_designers": [
+        "Suzy Benzinger"
+      ],
+      "costume_source": "https://www.sonyclassics.com/irrationalman/irrationalman_presskit.pdf",
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Aloha",
+      "slug": "aloha",
+      "type": "film",
+      "years": "2015",
+      "network": "Sony Pictures Releasing",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2026-10-07",
+      "event": "The Debut premiere at New York Film Festival",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.wmagazine.com/fashion/emma-stone-louis-vuitton-the-debut-new-york-premiere"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-10-06",
+      "event": "Louis Vuitton Spring 2027 show",
+      "place": "Paris",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.harpersbazaar.com/celebrity/latest/a74066395/emma-stone-louis-vuitton-spring-2027-show-photos-blue-skirt-suit/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-05-20",
+      "event": "Louis Vuitton Cruise 2027 show",
+      "place": "New York",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/emma-stone-louis-vuitton-cruise-2027-fashion-show-cardigan-set/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-03-15",
+      "event": "Academy Awards 2026",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.townandcountrymag.com/style/fashion-trends/a70593901/emma-stone-red-carpet-photos-oscars-2026/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "Golden Globes after-parties",
+      "place": "Los Angeles",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/best-golden-globes-after-party-2026-looks/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2026-01-11",
+      "event": "Golden Globe Awards 2026",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://www.townandcountrymag.com/leisure/arts-and-culture/a69840911/emma-stone-red-carpet-yellow-dress-photos-golden-globes-2026/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2026-01-08",
+      "event": "Louis Vuitton pre-Golden Globes dinner",
+      "place": "Beverly Hills",
+      "kind": "event",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/emma-stone-louis-vuitton-monogram-bag/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-22",
+      "event": "The Late Show with Stephen Colbert",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.vogue.com/article/emma-stone-recreates-gwyneth-paltrow-great-expectations"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-21",
+      "event": "Bugonia New York premiere",
+      "place": "New York",
+      "kind": "premiere",
+      "articles": [
+        "https://www.marieclaire.com/fashion/emma-stone-louis-vuitton-dress-bugonia-premiere/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-10-20",
+      "event": "Good Morning America",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/celebrity-style/emma-stone-mesh-heels-louis-vuitton-bag/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-08-28",
+      "event": "Bugonia photocall at Venice Film Festival",
+      "place": "Venice",
+      "kind": "photo call",
+      "articles": [
+        "https://www.harpersbazaar.com/celebrity/latest/a65921134/emma-stone-venice-film-festival-bugonia-little-black-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-22",
+      "event": "Louis Vuitton Cruise 2026 show",
+      "place": "Avignon",
+      "kind": "fashion show",
+      "articles": [
+        "https://www.harpersbazaar.com/celebrity/latest/a64866251/emma-stone-louis-vuitton-cruise-show-floral-boho-dress/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-05-17",
+      "event": "Eddington photocall at Cannes Film Festival",
+      "place": "Cannes",
+      "kind": "photo call",
+      "articles": [
+        "https://www.harpersbazaar.com/celebrity/latest/a64800951/emma-stone-boho-louis-vuitton-gown-2025-cannes-film-festival/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-01-05",
+      "event": "Golden Globe Awards 2025",
+      "place": "Beverly Hills",
+      "kind": "award show",
+      "articles": [
+        "https://www.harpersbazaar.com/uk/fashion/a63348185/emma-stone-golden-globes-red-dress/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-05-17",
+      "event": "Kinds of Kindness Cannes premiere",
+      "place": "Cannes",
+      "kind": "premiere",
+      "articles": [
+        "https://www.vogue.com/article/emma-stone-brings-lauren-hutton-to-cannes"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-02-18",
+      "event": "BAFTA Film Awards 2024",
+      "place": "London",
+      "kind": "award show",
+      "articles": [
+        "https://www.vogue.com/article/emma-stone-custom-louis-vuitton-dress-baftas-2024"
+      ],
+      "buyable": "unlikely"
+    }
+  ]
+}
