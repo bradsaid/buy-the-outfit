@@ -88,7 +88,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/articles/florence-pugh-struck-nyc-quintet-165300677.html",
-          "source_note": "Harper's Bazaar (via Yahoo), identified as the Altuzarra Polly maxi dress in black with a link to it at Farfetch, May 2025",
+          "source_note": "Harper's Bazaar via Yahoo, May 2025. Review (Dec 14): the sentence names a black Altuzarra dress with a tiered skirt and is not a link. \"Altuzarra Poly maxi dress\" appears only in the shop card, which goes to Farfetch, so it stays unlinked.",
           "original_publisher": "Harper's Bazaar",
           "candidate_url": "https://www.saksfifthavenue.com/product/altuzarra-polly-shimmery-knit-maxi-dress-0400022287425.html",
           "source_quote": "Then, Pugh switched into a black Altuzarra dress with a tiered skirt.",
@@ -116,7 +116,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/florence-pugh-lacy-see-through-minidress-cinemacon",
-          "source_note": "Bustle, identified as Stella McCartney from the Fall 2025 runway, Apr 2025; Footwear News also credits Stella McCartney",
+          "source_note": "Bustle, Apr 2025. Review (Dec 14): the sentence names a pure white Stella McCartney minidress and is not a link, so it stays unlinked. Footwear News is not opened.",
           "source_quote": "For the event, Pugh donned a pure white minidress designed by Stella McCartney, fresh off the designer’s Fall 2025 runway. The look featured a mockneck collar, long billowing sleeves, and very slightly padded shoulders, adding just a touch of theatrics to her look. The structured top led to a see-through bustier with a super short hem and a sheer panel with floral lace embroidery at her midriff, which continued down both of her legs, tied together with ribbed detailing.",
           "sourced_on": "2026-12-12"
         },
