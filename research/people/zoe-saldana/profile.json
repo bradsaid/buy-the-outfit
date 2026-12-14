@@ -1,0 +1,158 @@
+{
+  "celebs": [
+    {
+      "slug": "zoe-saldana",
+      "name": "Zoe Saldaña",
+      "department": "women",
+      "bio": "Zoe Saldaña broke through in 2009 as Nyota Uhura in Star Trek and as Neytiri in Avatar, roles she has repeated in later films in both series. She played Gamora in the Marvel films from Guardians of the Galaxy (2014) through Guardians of the Galaxy Vol. 3 (2023), and stars as Joe McNamara in the Paramount+ series Lioness. She won the Academy Award for Best Supporting Actress for Emilia Pérez (2024), and Time named her one of the 100 most influential people in 2023 and 2026.",
+      "bio_source": "https://en.wikipedia.org/wiki/Zoe_Salda%C3%B1a",
+      "credits": [
+        {"title": "Lioness", "year": "2023–", "type": "series", "role": "Joe McNamara", "network": "Paramount+"},
+        {"title": "Emilia Pérez", "year": "2024", "type": "film", "role": "Rita Mora Castro", "network": "Netflix"},
+        {"title": "The Absence of Eden", "year": "2023", "type": "film", "role": "Esmee", "network": "Roadside Attractions"},
+        {"title": "Guardians of the Galaxy Vol. 3", "year": "2023", "type": "film", "role": "Gamora", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "The Adam Project", "year": "2022", "type": "film", "role": "Laura Shane", "network": "Netflix"},
+        {"title": "Amsterdam", "year": "2022", "type": "film", "role": "Irma St. Clair", "network": "20th Century Studios"},
+        {"title": "From Scratch", "year": "2022", "type": "series", "role": "Amy", "network": "Netflix"},
+        {"title": "Vampires vs. the Bronx", "year": "2020", "type": "film", "role": "Becky", "network": "Netflix"},
+        {"title": "Guardians of the Galaxy", "year": "2014", "type": "film", "role": "Gamora", "network": "Walt Disney Studios Motion Pictures"},
+        {"title": "Nina", "year": "2016", "type": "film", "role": "Nina Simone", "network": "RLJ Entertainment"},
+        {"title": "Colombiana", "year": "2011", "type": "film", "role": "Cataleya Restrepo", "network": "EuropaCorp"},
+        {"title": "Avatar", "year": "2009", "type": "film", "role": "Neytiri", "network": "20th Century Fox"},
+        {"title": "Star Trek", "year": "2009", "type": "film", "role": "Nyota Uhura", "network": "Paramount Pictures"},
+        {"title": "Pirates of the Caribbean: The Curse of the Black Pearl", "year": "2003", "type": "film", "role": "Anamaria", "network": "Buena Vista Pictures Distribution"},
+        {"title": "Crossroads", "year": "2002", "type": "film", "role": "Kit", "network": "Paramount Pictures"},
+        {"title": "Center Stage", "year": "2000", "type": "film", "role": "Eva Rodriguez", "network": "Sony Pictures Releasing"}
+      ],
+      "credits_source": "https://en.wikipedia.org/wiki/Zoe_Salda%C3%B1a",
+      "stylists": [
+        {"name": "Petra Flannery", "source": "https://www.vogue.com/article/zoe-saldana-red-saint-laurent-critics-choice-awards-2025"}
+      ]
+    }
+  ],
+  "on_screen_map": [
+    {
+      "title": "Emilia Pérez",
+      "slug": "emilia-perez",
+      "type": "film",
+      "years": "2024",
+      "network": "Netflix",
+      "costume_designers": ["Virginie Montel"],
+      "costume_source": "https://variety.com/2024/artisans/news/emilia-perez-costume-design-silk-and-cashmere-for-zoe-saldana-1236202654/",
+      "coverage": "medium",
+      "articles": [
+        "https://variety.com/2024/artisans/news/emilia-perez-costume-design-silk-and-cashmere-for-zoe-saldana-1236202654/",
+        "https://wwd.com/eye/lifestyle/emilia-perez-costumes-saint-laurent-1236732358/"
+      ]
+    },
+    {
+      "title": "Lioness",
+      "slug": "lioness",
+      "type": "series",
+      "years": "2023–",
+      "network": "Paramount+",
+      "costume_designers": ["Kimberly Adams"],
+      "costume_source": "https://bleedingcool.com/tv/special-ops-lioness-costume-designer-on-bringing-shows-look-to-life/",
+      "coverage": "low",
+      "articles": [
+        "https://bleedingcool.com/tv/special-ops-lioness-costume-designer-on-bringing-shows-look-to-life/"
+      ]
+    },
+    {
+      "title": "From Scratch",
+      "slug": "from-scratch",
+      "type": "series",
+      "years": "2022",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Adam Project",
+      "slug": "the-adam-project",
+      "type": "film",
+      "years": "2022",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "The Absence of Eden",
+      "slug": "the-absence-of-eden",
+      "type": "film",
+      "years": "2023",
+      "network": "Roadside Attractions",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    },
+    {
+      "title": "Vampires vs. the Bronx",
+      "slug": "vampires-vs-the-bronx",
+      "type": "film",
+      "years": "2020",
+      "network": "Netflix",
+      "costume_designers": [],
+      "costume_source": null,
+      "coverage": "none",
+      "articles": []
+    }
+  ],
+  "off_screen_map": [
+    {
+      "date": "2025-06",
+      "event": "Good Morning America",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://www.harpersbazaar.com/celebrity/latest/a64980752/zoe-saldana-honors-new-york-all-red-set/"
+      ],
+      "buyable": "likely"
+    },
+    {
+      "date": "2025-03-02",
+      "event": "Academy Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.marieclaire.com/fashion/zoe-saldana-saint-laurent-dress-oscars-2025-red-carpet/"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-02-07",
+      "event": "Critics Choice Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.vogue.com/article/zoe-saldana-red-saint-laurent-critics-choice-awards-2025"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2025-01-05",
+      "event": "Golden Globe Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "articles": [
+        "https://www.vogue.com/article/zoe-saldana-red-saint-laurent-critics-choice-awards-2025"
+      ],
+      "buyable": "unlikely"
+    },
+    {
+      "date": "2024-11-13",
+      "event": "The Late Show with Stephen Colbert",
+      "place": "New York",
+      "kind": "talk show",
+      "articles": [
+        "https://wwd.com/pop-culture/celebrity-news/zoe-saldana-saint-laurent-suit-stephen-colbert-1236722090/"
+      ],
+      "buyable": "likely"
+    }
+  ]
+}
