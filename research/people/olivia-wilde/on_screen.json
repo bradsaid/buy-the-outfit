@@ -1,0 +1,76 @@
+{
+  "titles": [
+    {
+      "title": "The Invite",
+      "slug": "the-invite",
+      "type": "film",
+      "years": "2026",
+      "network": "A24",
+      "costume_designers": [
+        "Arianne Phillips"
+      ],
+      "costume_source": "https://thesetset.com/articles/the-invite-costumes-arianne-phillips"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "olivia-wilde",
+      "title": "the-invite",
+      "character": "Angela",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Angela at the dinner party",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "Grainne Morton",
+          "name": "All seeing eye ring",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://thesetset.com/articles/the-invite-costumes-arianne-phillips",
+          "source_note": "Costume designer Arianne Phillips, interview, July 2026; excerpt retains the identification",
+          "source_quote": "… her mismatched earrings and ‘all seeing eye’ ring by the Irish designer Grainne Morton …",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "earrings",
+          "brand": "Grainne Morton",
+          "name": "Mismatched earrings",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.wmagazine.com/fashion/the-invite-costumes-olivia-wilde-arianne-phillips-interview",
+          "source_note": "Costume designer Arianne Phillips, interview, July 2026; excerpt retains the identification",
+          "source_quote": "… and her earrings are mismatched, courtesy of Irish jeweler Gráinne Morton.",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "watch",
+          "brand": "Hermès",
+          "name": "Médor watch",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.wmagazine.com/fashion/the-invite-costumes-olivia-wilde-arianne-phillips-interview",
+          "source_note": "Costume designer Arianne Phillips, interview, July 2026; excerpt retains the identification",
+          "source_quote": "… she wears a 1970s-era Hermès Médor watch from Phillips’s personal collection …",
+          "source_where": "costume_designer",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
