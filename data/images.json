@@ -938,6 +938,13 @@
       "h": 944,
       "source": "https://www.gianvitorossi.com/dw/image/v2/BFQL_PRD/on/demandware.static/-/Sites-ggr-master-catalog/default/dw84f67214/images/large/G28470.15RIC.NAPNERO_1.jpg?sw=710&q=85",
       "fetched": "2026-12-14"
+    },
+    "https://www.petarpetrov.com/shop/the-sentinel-jacket-chestnut.html": {
+      "image": "products/petar-petrov-the-sentinel-jacket-187d68.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://petarpetrov-firestarter.profiversity.com/cdn-cgi/image/width=1200,height=1500,format=auto,fit=cover/media/image/cb/c5/petar-petrov-the-sentinel-jacket-chestnut-8fca48e8000db86ae2881445c14d.jpg",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
