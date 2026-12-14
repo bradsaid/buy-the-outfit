@@ -131,7 +131,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/lifestyle/where-shop-selena-gomezs-best-210000470.html",
-          "source_note": "ELLE.com, Sept 6, 2023 (same sentence as the Farm Rio dress). No product link given.",
+          "source_note": "ELLE.com, Sept 6, 2023. Review (Dec 14): the sentence names a simple Zara pearl bag and is not a link. It names no style, so the bag stays unlinked.",
           "original_publisher": "Elle",
           "source_quote": "On a purely \"platonic\" date with Tobert in season 3, Mabel sports this rich crimson dress from Farm Rio, paired with a simple Zara pearl bag.",
           "sourced_on": "2026-12-12"
@@ -232,7 +232,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
-          "source_note": "W Magazine (Fawnia Soo Hoo), Sept 12, 2024: 'a khaki Jacquemus cropped linen jacket and pleated Aritiza [sic] mini-skirt.'",
+          "source_note": "W Magazine, Sept 12, 2024. Review (Dec 14): the words \"pleated Aritiza mini-skirt\" are not a link. Olive Micro Skirt is only the shop card, so the skirt stays unlinked.",
           "alt_urls": [],
           "source_quote": "Skeptical, the New Yorker armored up in her most professional “classic Mabel” version of a suit: a khaki Jacquemus cropped linen jacket and pleated Aritiza mini-skirt that speak to David Lean’s 1962 desert-set epic, Lawrence of Arabia , plus a black Helmut Lang turtleneck sweater and thick Wolford tights.",
           "sourced_on": "2026-12-12"
@@ -335,7 +335,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
-          "source_note": "W Magazine (Sept 12, 2024) and ELLE.com (Oct 29, 2024): 'This pleated version is by the French brand Sandro.'",
+          "source_note": "W Magazine, Sept 12, 2024. Review (Dec 14): the sentence names Mabel's chic Sandro trench and is not a link, so the coat stays unlinked.",
           "source_quote": "Speaking of outerwear, Mabel’s chic Sandro trench, with delicate pleating and statement epaulets, also pays homage to Old Hollywood.",
           "sourced_on": "2026-12-12"
         },
@@ -473,7 +473,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/found-selena-gomez-outfits-only-163200868.html",
-          "source_note": "ELLE.com (Erica Gonzales), Oct 29, 2024: 'She wore a Barbie-pink Rebecca Valance [sic] puff sleeve dress with side slits'; exact style sold out.",
+          "source_note": "ELLE.com, Oct 29, 2024. Review (Dec 14): the sentence names a Barbie-pink Rebecca Vallance puff-sleeve dress and is not a link. The exact style is sold out, so the dress stays unlinked.",
           "original_publisher": "Elle",
           "source_quote": "She wore a Barbie-pink Rebecca Valance puff sleeve dress with side slits and subtle fringe details for Oliver's nuptials in the season 4 finale .",
           "sourced_on": "2026-12-12"
@@ -497,7 +497,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
-          "source_note": "ELLE.com (Erica Gonzales), Oct 28, 2025, via Yahoo: 'This cream pinstriped number by Favorite Daughter'; ELLE's still is captioned with the episode, 'Dirty Birds'.",
+          "source_note": "ELLE.com, Oct 28, 2025, via Yahoo. Review (Dec 14): the sentence names a cream pinstriped coat by Favorite Daughter and is not a link, so the coat stays unlinked.",
           "alt_urls": [],
           "original_publisher": "Elle",
           "source_quote": "Mabel's coat collection keeps getting better. This cream pinstriped number by Favorite Daughter is an unexpected way to vamp up any fall wardrobe.",
