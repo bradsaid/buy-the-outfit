@@ -25,7 +25,7 @@
           "original_publisher": null,
           "photo": false,
           "link_status": "live",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -62,8 +62,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -140,8 +140,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "sold_out",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -205,8 +205,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -265,8 +265,8 @@
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -284,8 +284,8 @@
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -303,8 +303,8 @@
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ],
@@ -334,7 +334,7 @@
           "original_publisher": null,
           "photo": false,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -396,7 +396,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -472,7 +472,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "live",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -507,8 +507,8 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "photo": false,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ]
@@ -536,7 +536,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -572,7 +572,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -590,8 +590,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -609,8 +609,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ],
@@ -654,8 +654,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -689,8 +689,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ]
@@ -735,7 +735,7 @@
           "original_publisher": null,
           "photo": false,
           "link_status": "live",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ],
@@ -779,8 +779,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -824,7 +824,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -843,7 +843,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -863,8 +863,8 @@
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "sold_out",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ]
@@ -908,8 +908,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -928,7 +928,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ]
@@ -973,7 +973,7 @@
           "original_publisher": null,
           "brand_in_link": "https://www.tiffany.com/jewelry/necklaces-pendants/elsa-peretti-bean-design-necklace-70881047/",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ],
@@ -1019,7 +1019,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -1037,8 +1037,8 @@
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ]
