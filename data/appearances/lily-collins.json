@@ -175,7 +175,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-high-vamp-heel-trend-balenciaga-cut-out-dress-emily-in-paris/",
-          "source_note": "Marie Claire, identified as Balenciaga's Winter '26 deep red velvet cut-out dress, Apr 2026",
+          "source_note": "Marie Claire, Apr 2026. Review (Dec 14): the caption describes the dress on Balenciaga's Winter 2026 runway and is not a store link, so the dress stays unlinked.",
           "source_quote": "Lily Collins's dress on Balenciaga's runway at Paris Fashion Week on March 7, 2026. With its side section cut-out and sumptuous velvet draping, the Balenciaga outfit is exactly the sort of outfit Emily dreams about wearing.",
           "sourced_on": "2026-12-12"
         },
@@ -280,7 +280,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.hellomagazine.com/hfm/culture/872925/lily-collins-mcqueen-three-piece-suit-new-york/",
-          "source_note": "HELLO!, identified by name, Dec 2025; WWD also names McQueen's high-rise wool straight pants",
+          "source_note": "HELLO!, Dec 2025. Review (Dec 14): the sentence names the Country Check high-rise wool straight pants and is not a link. WWD is not opened, so the pants stay unlinked.",
           "source_quote": "She slipped into the brands’ Country Check high-rise wool straight pants, featuring a high-rise fit, pleated detailing and a beige checked print that paid homage to Lee McQueen’s Saville Row roots.",
           "sourced_on": "2026-12-12"
         },
@@ -334,7 +334,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-2026-french-open-hermes-birkin-bag/",
-          "source_note": "Marie Claire (Meguire Hennes), identified as a Calvin Klein Fall 2025 shirt dress worn at Wimbledon 2025 with Souliers Martinez Mary Janes, Jun 2026",
+          "source_note": "Marie Claire, Jun 2026. Review (Dec 14): the sentence names a Calvin Klein Fall 2025 shirt dress and is not a link. \"Mary Janes\" links another Marie Claire story, so the dress stays unlinked.",
           "source_quote": "She styled it with the most timeless tennis whites, including a Calvin Klein Fall 2025 shirt dress and Souliers Martinez Mary Janes .",
           "sourced_on": "2026-12-12"
         }
