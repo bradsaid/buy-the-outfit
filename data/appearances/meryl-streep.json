@@ -27,17 +27,17 @@
           "brand": "Bared Footwear",
           "name": "Heeled boots with silver studs",
           "color": "Black",
-          "price": null,
-          "product_url": null,
+          "price": "$419 (Dec 2026)",
+          "product_url": "https://baredfootwear.com/us/products/mino-black-leather-hardware-heeled-boots",
           "alt_urls": [],
           "status": "identified",
           "source": "https://lifestyle.si.com/fashion-beauty/meryl-streep-proves-shes-her-own-miranda-priestly",
-          "source_note": "Sports Illustrated Lifestyle, identified and text-linked for the SiriusXM Front Row recording, Apr 2026; W Magazine and ET also name Bared's Mino boots",
-          "candidate_url": "https://baredfootwear.com/us/products/mino-black-leather-hardware-heeled-boots",
+          "source_note": "Sports Illustrated Lifestyle, identified and text-linked for the SiriusXM Front Row recording, Apr 2026. The words \"heeled black boots with silver studs by Bared ($399)\" link to Bared's Mino Black Leather & Hardware Heeled Boots. The page is in stock at $419. W Magazine and ET also name Bared's Mino boots",
           "source_quote": "All eyes were on her footwear, as the Only Murders in the Building star wore an incredibly cool pair of heeled black boots with silver studs by Bared ($399).",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "checked_on": "2026-12-14",
+          "checked_by": "script",
+          "sourced_on": "2026-12-12",
+          "link_status": "live"
         }
       ],
       "tour": "The Devil Wears Prada 2"

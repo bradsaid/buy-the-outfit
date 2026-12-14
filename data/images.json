@@ -861,6 +861,13 @@
       "h": 265,
       "source": "https://dam.boucheron.com/addon/synolia/JRG03428_1.jpg?width=265&height=265",
       "fetched": "2026-12-14"
+    },
+    "https://baredfootwear.com/us/products/mino-black-leather-hardware-heeled-boots": {
+      "image": "products/bared-footwear-heeled-boots-with-silver-studs-8c20c2.jpg",
+      "w": 1200,
+      "h": 1309,
+      "source": "https://image-proxy.baredfootwear.com/s/files/1/0322/6841/9208/files/Mino_BlackLeather_Hardware_2601_01_3000x3273_45b50c10-0b41-400d-ac9f-42d9cd0b905a_1200x.png?v=1769551512",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
