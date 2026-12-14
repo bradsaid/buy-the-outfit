@@ -147,7 +147,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/meryl-streep-anne-hathaway-emily-blunt-devil-wears-prada-2-press-tour-fashion-photos",
-          "source_note": "W Magazine, identified as Givenchy by Sarah Burton pre-fall 2026, Apr 2026",
+          "source_note": "W Magazine, Apr 2026. Review (Dec 14): the sentence names a leopard print Givenchy by Sarah Burton pre-fall 2026 pussy bow coat and is not a link. It names no retail style, so the coat stays unlinked.",
           "source_quote": "Here, we see the actor en route to The Late Show with Stephen Colbert wearing a leopard print Givenchy by Sarah Burton pre-fall 2026 pussy bow coat, accessorized with The Hudson bag from DeMellier.",
           "sourced_on": "2026-12-12"
         },
@@ -178,7 +178,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
-          "source_note": "Who What Wear, identified, Apr 2026; W Magazine describes the shoes as slingbacks",
+          "source_note": "Who What Wear, Apr 2026. Review (Dec 14): the sentence names Gianvito Rossi shoes and is not a link. It names no style, so the slingbacks stay unlinked.",
           "source_quote": "Streep struck a pose in New York City on April 1 wearing a Givenchy leopard-print coat, DeMellier bag, Gianvito Rossi shoes, Fope jewelry, and Lapima sunglasses.",
           "sourced_on": "2026-12-12"
         },
@@ -192,7 +192,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/meryl-streep-devil-wears-prada-2-press-tour-outfits",
-          "source_note": "Who What Wear, identified, Apr 2026; W Magazine describes cat-eye glasses",
+          "source_note": "Who What Wear, Apr 2026. Review (Dec 14): the sentence names Lapima sunglasses and is not a link. It names no style, so the sunglasses stay unlinked.",
           "source_quote": "Streep struck a pose in New York City on April 1 wearing a Givenchy leopard-print coat, DeMellier bag, Gianvito Rossi shoes, Fope jewelry, and Lapima sunglasses.",
           "sourced_on": "2026-12-12"
         },
@@ -248,7 +248,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.etonline.com/star-sightings-meryl-streep-looks-chic-in-new-york-city-machine-gun-kelly-performs-in-australia/",
-          "source_note": "ET, identified, Apr 2026; W Magazine also names silver Mejuri hoops",
+          "source_note": "ET, Apr 2026. Review (Dec 14): the sentence names Mejuri's silver Brioche Hoops and those words are not a link, so the hoops stay unlinked.",
           "source_quote": "Meryl Streep arrived at The Late Show with Stephen Colbert in New York City carrying DeMellier's Hudson bag before appearing on the show in Mejuri's silver Brioche Hoops.",
           "sourced_on": "2026-12-12"
         },
