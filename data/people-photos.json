@@ -643,6 +643,20 @@
       "date": "2025-09-11",
       "restrictions": "personality",
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Olivia_Wilde_at_the_2026_Sundance_Film_Festival_(cropped).jpg": {
+      "image": "people/olivia-wilde-at-the-2026-sundance-film-festival-cropped-3510a2.jpg",
+      "w": 527,
+      "h": 600,
+      "title": "File:Olivia Wilde at the 2026 Sundance Film Festival (cropped).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Olivia_Wilde_at_the_2026_Sundance_Film_Festival_(cropped).jpg",
+      "artist": "Colleen Sturtevant",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Olivia Wilde at the Premiere of \"The Invite\" at the 2026 Sundance Film Festival",
+      "date": "2026-01-24",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -687,7 +701,8 @@
     "kate-hudson": "https://commons.wikimedia.org/wiki/File:Kate_Hudson_-_Song_Sung_Blue.jpg",
     "jean-smart": "https://commons.wikimedia.org/wiki/File:Jean_Smart_by_Gage_Skidmore.jpg",
     "keri-russell": "https://commons.wikimedia.org/wiki/File:Keri_Russell_(13948636905)_(cropped).jpg",
-    "kaya-scodelario": "https://commons.wikimedia.org/wiki/File:Kaya_Scodelario_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg"
+    "kaya-scodelario": "https://commons.wikimedia.org/wiki/File:Kaya_Scodelario_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg",
+    "olivia-wilde": "https://commons.wikimedia.org/wiki/File:Olivia_Wilde_at_the_2026_Sundance_Film_Festival_(cropped).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
