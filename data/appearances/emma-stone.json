@@ -73,7 +73,9 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked"
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
@@ -142,7 +144,9 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "brand_in_link": "https://mariamcmanus.com/products/lace-bias-skirt-in-ivory",
-          "link_status": "unchecked_blocked"
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         },
         {
           "category": "coat",
@@ -217,7 +221,10 @@
           "source_quote": "… Khaite pieces … Loxley skirt …",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-13",
+          "checked_by": "script"
         }
       ]
     },
