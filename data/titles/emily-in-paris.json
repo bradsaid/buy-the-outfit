@@ -206,7 +206,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html",
-          "source_note": "Yahoo Entertainment (Philiana Ng), Sept 12, 2024, via AOL, in an interview with Marylin Fitoussi; the brand is named in the writer's text: 'Collins's striped Nina Ricci jumpsuit.'",
+          "source_note": "Yahoo Entertainment via AOL, Sept 12, 2024. Review (Dec 14): the sentence names a striped Nina Ricci jumpsuit and is not a link. It names no style, so the jumpsuit stays unlinked.",
           "source_quote": "Collins's striped Nina Ricci jumpsuit has echoes of the floor-length white gown in My Fair Lady, and her look is capped off by a dramatic train, '50s-inspired curls, a dark lip, lace eye mask and matching wide-brimmed hat.",
           "original_publisher": "Yahoo Entertainment",
           "sourced_on": "2026-12-12"
@@ -230,7 +230,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.aol.com/entertainment/emily-paris-costume-designer-shares-190319713.html",
-          "source_note": "Yahoo Entertainment, Sept 12, 2024: 'a multicolored polka-dot Vivienne Westwood dress and petticoat'; Fitoussi discusses the look's Lollobrigida/Loren inspiration.",
+          "source_note": "Yahoo Entertainment via AOL, Sept 12, 2024. Review (Dec 14): the sentence names a multicolored polka-dot Vivienne Westwood dress and is not a link. It names no style, so the dress stays unlinked.",
           "source_quote": "In one of Emily and Marcello's early outings on his scooter, she wears a multicolored polka-dot Vivienne Westwood dress and petticoat.",
           "original_publisher": "Yahoo Entertainment",
           "sourced_on": "2026-12-12"
@@ -280,7 +280,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.bustle.com/style/emily-in-paris-season-4-costume-designer-marylin-fitoussi-interview",
-          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Aug 15, 2024: 'She wears a beautiful Balmain outfit in a black pattern with big flowers.'",
+          "source_note": "Bustle, Aug 15, 2024. Review (Dec 14): Fitoussi names a Balmain outfit in a black pattern with big flowers and the sentence is not a link. It names no style, so the outfit stays unlinked.",
           "source_quote": "She wears a beautiful Balmain outfit in a black pattern with big flowers.",
           "sourced_on": "2026-12-12"
         }
@@ -303,7 +303,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine (Carolyn Twersky Winkler), Oct 23, 2025, updated Dec 19, 2025: 'a green-and-white striped Sebline blazer and shirt.'",
+          "source_note": "W Magazine, Oct 23, 2025. Review (Dec 14): the sentence names a green-and-white striped Sebline blazer and is not a link. Embroidered Smoking Jacket appears only in the shop card, so the blazer stays unlinked.",
           "alt_urls": [],
           "source_quote": "The social media star takes a selfie in a green-and-white striped Sebline blazer and shirt, which she pairs with Claudie Pierlot green-and-white printed shorts, a green Francesca Bellavita bucket bag, a Call It By Your Name bandana tote, and white Maison Margiela x Gentle Monster sunglasses.",
           "sourced_on": "2026-12-12"
@@ -317,7 +317,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'Claudie Pierlot green-and-white printed shorts.'",
+          "source_note": "W Magazine, Oct 23, 2025. Review (Dec 14): the sentence names Claudie Pierlot printed shorts and is not a link. Tie-Up Printed Shorts appears only in the shop card, priced in euros, so the shorts stay unlinked.",
           "alt_urls": [],
           "source_quote": "The social media star takes a selfie in a green-and-white striped Sebline blazer and shirt, which she pairs with Claudie Pierlot green-and-white printed shorts, a green Francesca Bellavita bucket bag, a Call It By Your Name bandana tote, and white Maison Margiela x Gentle Monster sunglasses.",
           "sourced_on": "2026-12-12"
