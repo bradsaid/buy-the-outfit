@@ -415,7 +415,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/lily-collins-exposed-bra-naked-shoe-emily-in-paris-season-4-promo",
-          "source_note": "Bustle, identified and linked in the text as the Cartier top-handle bag, Sep 2024",
+          "source_note": "Bustle, Sep 2024. Review (Dec 14): the sentence names the Cartier top-handle bag and is not a link. Panthère de Cartier is only the shop card, so the bag stays unlinked.",
           "source_quote": "She also incorporated another designer accessory in her ensemble: the Cartier top-handle bag.",
           "sourced_on": "2026-12-12"
         }
@@ -456,7 +456,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
-          "source_note": "Who What Wear (Eliza Huber), named and linked in its 'On Lily Collins' credit, Aug 2024",
+          "source_note": "Who What Wear, Aug 2024. Review (Dec 14): the credit words \"Pencil Skirt\" link a Saint Laurent page, and that host is not opened, so the skirt stays unlinked.",
           "source_quote": "For the Los Angeles premiere of the fourth season of Emily in Paris , Collins didn't come to play, opting for a very office siren–esque Saint Laurent look, including a deep-V bodysuit paired with a fitted knit pencil skirt, black-and-gold belt, sheer tights, and patent-leather slingbacks.",
           "sourced_on": "2026-12-12"
         },
@@ -470,7 +470,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
-          "source_note": "Who What Wear (Eliza Huber), named and linked in its 'On Lily Collins' credit, Aug 2024",
+          "source_note": "Who What Wear, Aug 2024. Review (Dec 14): the credit words \"Cross-Back Bodysuit\" link a Saint Laurent page, and that host is not opened, so the bodysuit stays unlinked.",
           "source_where": "credit_line",
           "source_quote": "On Lily Collins : Saint Laurent Gio Belt ($675), Pencil Skirt ($1050), Cross-Back Bodysuit ($2200), and Lee Slingback Pumps ($1190)",
           "checked_on": "2026-12-12",
@@ -487,7 +487,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
-          "source_note": "Who What Wear (Eliza Huber), named and linked in its 'On Lily Collins' credit, Aug 2024",
+          "source_note": "Who What Wear, Aug 2024. Review (Dec 14): the credit words \"Lee Slingback Pumps\" link a Saint Laurent page, and that host is not opened, so the pumps stay unlinked.",
           "source_quote": "On Lily Collins : Saint Laurent Gio Belt ($675), Pencil Skirt ($1050), Cross-Back Bodysuit ($2200), and Lee Slingback Pumps ($1190) For the Los Angeles premiere of the fourth season of Emily in Paris , Collins didn't come to play, opting for a very office siren–esque Saint Laurent look, including a deep-V bodysuit paired with a fitted knit pencil skirt, black-and-gold belt, sheer tights, and patent-leather slingbacks.",
           "sourced_on": "2026-12-12"
         }
