@@ -260,19 +260,19 @@
         {
           "category": "pants",
           "brand": "La Ligne",
-          "name": "Trousers",
+          "name": "Colby Pant",
           "color": "Navy",
-          "price": null,
-          "product_url": null,
+          "price": "$325 (Dec 2026)",
+          "product_url": "https://lalignenyc.com/products/colby-pant-navy",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
-          "source_note": "The Zoe Report, identified with a link to this product, Jul 2026; Marie Claire also names La Ligne Colby Pants",
-          "candidate_url": "https://lalignenyc.com/products/colby-pant-navy",
+          "source_note": "The Zoe Report, identified, Jul 2026. The words \"navy La Ligne trousers\" link to La Ligne's Colby Pant in navy, in stock at $325. Marie Claire also names La Ligne Colby Pants",
           "source_quote": "The actress layered her simple top and navy La Ligne trousers beneath an open-knit blue Brunello Cucinelli blazer woven with small sequins.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "checked_on": "2026-12-14",
+          "checked_by": "script",
+          "sourced_on": "2026-12-12",
+          "link_status": "live"
         },
         {
           "category": "blazer",

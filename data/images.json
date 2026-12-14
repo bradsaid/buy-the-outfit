@@ -868,6 +868,13 @@
       "h": 1309,
       "source": "https://image-proxy.baredfootwear.com/s/files/1/0322/6841/9208/files/Mino_BlackLeather_Hardware_2601_01_3000x3273_45b50c10-0b41-400d-ac9f-42d9cd0b905a_1200x.png?v=1769551512",
       "fetched": "2026-12-14"
+    },
+    "https://lalignenyc.com/products/colby-pant-navy": {
+      "image": "products/la-ligne-colby-pant-b3082c.webp",
+      "w": 2048,
+      "h": 2750,
+      "source": "https://cdn.shopify.com/s/files/1/2233/8277/files/RESHOOT-NAVY-CREPE-COLBY-7088.jpg?v=1776200908",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
