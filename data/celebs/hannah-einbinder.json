@@ -1,0 +1,41 @@
+{
+  "slug": "hannah-einbinder",
+  "name": "Hannah Einbinder",
+  "bio": "Hannah Einbinder is best known as comedy writer Ava Daniels in the HBO Max series Hacks (2021–2026). The role brought her a Primetime Emmy Award and a Critics' Choice Television Award, and six Golden Globe nominations. In 2026 she had her first film leads, in Seekers of Infinite Love and Teenage Sex and Death at Camp Miasma.",
+  "bio_source": "https://en.wikipedia.org/wiki/Hannah_Einbinder",
+  "department": "women",
+  "credits": [
+    {
+      "title": "Teenage Sex and Death at Camp Miasma",
+      "year": "2026",
+      "type": "film",
+      "role": "Kris Williams",
+      "network": "Mubi"
+    },
+    {
+      "title": "Seekers of Infinite Love",
+      "year": "2026",
+      "type": "film",
+      "role": "Kayla Bachman",
+      "network": "Temple Hill Entertainment"
+    },
+    {
+      "title": "Hacks",
+      "year": "2021–2026",
+      "type": "series",
+      "role": "Ava Daniels",
+      "network": "HBO Max"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Hannah_Einbinder",
+  "stylists": [
+    {
+      "name": "Karla Welch",
+      "source": "https://www.marieclaire.com/fashion/celebrity-style/hannah-einbinder-emmys-2026-red-carpet-photos/"
+    },
+    {
+      "name": "Jamie Mizrahi",
+      "source": "https://www.marieclaire.com/fashion/hannah-einbinder-hacks-season-4-premiere/"
+    }
+  ]
+}
