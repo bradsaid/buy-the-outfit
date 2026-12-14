@@ -58,7 +58,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/millie-bobby-brown-enola-holmes-3-after-party-naked-skirt-set/",
-          "source_note": "Marie Claire, identified, Jun 2026",
+          "source_note": "Marie Claire, Jun 2026. Review (Dec 14): the sentence names the knee-length skirt from the Amantes set and is not a link. The shop card URL is an Anemone skirt, so it stays unlinked.",
           "source_quote": "She looked ready for a romantic, end-of-vacation dinner with her husband, Jake Bongiovi, in the matching Amantes set from Mirror Palais. … Brown coupled her top with the knee-length skirt, which featured the same mesh-and-lace combination.",
           "checked_on": "2026-12-12",
           "checked_by": "human",
@@ -91,7 +91,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/millie-bobby-brown-enola-holmes-3-after-party-naked-skirt-set/",
-          "source_note": "Marie Claire, identified, Jun 2026; E! Online describes a floral head scarf, Jun 2026",
+          "source_note": "Marie Claire, Jun 2026. Review (Dec 14): the words \"Epona Valley\" link the brand home page. The sentence names a head scarf and gives no style, so it stays unlinked.",
           "source_quote": "To finish, she upped the Euro summer-ready energy with NYC-based brand Epona Valley 's take on the head scarf trend tied around her beachy waves.",
           "sourced_on": "2026-12-12"
         }
