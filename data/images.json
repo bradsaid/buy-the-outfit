@@ -924,6 +924,13 @@
       "h": 3000,
       "source": "https://marlinewyork.com/cdn/shop/files/AVEN-E16WGDD_2a404ccf-11ee-4717-b0c2-52d7c447a92d_3000x.jpg?v=1748749600",
       "fetched": "2026-12-14"
+    },
+    "https://www.lilysilk.com/us/product/oversized-long-coat_color-1761.html": {
+      "image": "products/lilysilk-oversized-long-coat-5a1a7b.jpg",
+      "w": 600,
+      "h": 800,
+      "source": "https://img.lilysilk.com/cdn-cgi/image/width=600,quality=90/media/catalog/product/91T5223/498GY/1.jpg",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {

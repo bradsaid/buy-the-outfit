@@ -360,19 +360,20 @@
         {
           "category": "coat",
           "brand": "LilySilk",
-          "name": "Satin trench coat",
+          "name": "Oversized Long Coat",
           "color": "Taupe",
-          "price": null,
-          "product_url": null,
+          "price": "$449 (Dec 2026)",
+          "product_url": "https://www.lilysilk.com/us/product/oversized-long-coat_color-1761.html",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/kate-hudson-satin-trench-knee-high-boots/",
-          "source_note": "Marie Claire, identified, Feb 25 2025 (photo caption; its text says 'a LilySilk taupe trench coat'). The LilySilk Oversized Long Coat ($580) is in a product card only, so it is a candidate, not a link",
-          "source_quote": "Kate Hudson arrives at Good Morning America wrapped in a taupe LilySilk satin trench coat.",
-          "source_where": "caption",
+          "source_note": "Marie Claire, Feb 25 2025. The word \"LilySilk\" in \"a LilySilk taupe trench coat\" links to the Oversized Long Coat. The page is in stock at $449, and the photo is the taupe coat",
+          "source_quote": "Upon arriving for the taping, the 45-year-old stepped out in a LilySilk taupe trench coat that put a balletcore spin on the most classic of all outerwear silhouettes.",
+          "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null,
-          "candidate_url": "https://www.lilysilk.com/us/product/oversized-long-coat_color-1761.html"
+          "checked_on": "2026-12-14",
+          "checked_by": "script",
+          "link_status": "live"
         }
       ]
     },

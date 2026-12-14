@@ -546,7 +546,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
-          "source_note": "ELLE.com, Oct 28, 2025: 'She wears a strapless metallic minidress by Retrofête, which you can shop below.'",
+          "source_note": "ELLE.com, Oct 28, 2025. Review (Dec 14): the sentence says a strapless metallic minidress by Retrofête and is not a link. \"Aura Dress\" appears only in the shop card below, so it stays unlinked",
           "original_publisher": "Elle",
           "candidate_url": "https://retrofete.com/products/aura-dress-gld",
           "alt_urls": [],
