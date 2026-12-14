@@ -847,6 +847,20 @@
       "h": 2392,
       "source": "https://rebeccaelbek.com/wp-content/uploads/2021/03/Nomad-Ring-Fritlagt.jpg",
       "fetched": "2026-12-14"
+    },
+    "https://www.boucheron.com/us/serpent-boheme-stud-earring-s-and-xs-motifs-white-gold-jco01426.html": {
+      "image": "products/boucheron-serpent-boheme-xs-and-s-motifs-diamond-stud-earrin-9fd5cb.webp",
+      "w": 265,
+      "h": 265,
+      "source": "https://dam.boucheron.com/addon/synolia/JCO01426_1.jpg?width=265&height=265",
+      "fetched": "2026-12-14"
+    },
+    "https://www.boucheron.com/us/serpent-bohme-ring-xl-motif-jrg03428.html": {
+      "image": "products/boucheron-serpent-boheme-xl-diamond-ring-5800eb.webp",
+      "w": 265,
+      "h": 265,
+      "source": "https://dam.boucheron.com/addon/synolia/JRG03428_1.jpg?width=265&height=265",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
