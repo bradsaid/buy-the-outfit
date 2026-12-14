@@ -18,3 +18,5 @@ New refused hosts: us.louisvuitton.com403, mariamcmanus.com429; all later reques
 Minor local read-only extraction snippets twice had an extra closing brace; no files or requests changed, corrected extraction.
 
 Checker caught brand_in_link given as boolean; corrected to the actual original in-text maker URL.
+
+Mobile review caught horizontal overflow caused by a long raw secondary-source URL in Davin source_note. Removed the raw URL from the published note, retaining author/publication context and the supporting article here: https://www.harpersbazaar.com/uk/fashion/a69104772/emma-stone-trench-coat-outfit-autumn/ . No IDs or retail links changed.

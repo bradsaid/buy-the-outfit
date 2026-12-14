@@ -657,6 +657,20 @@
       "date": "2026-01-24",
       "restrictions": "personality",
       "fetched": "2026-12-13"
+    },
+    "https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg": {
+      "image": "people/emma-stone-at-the-2025-venice-film-festival-6313-cropped-1b0c92.jpg",
+      "w": 451,
+      "h": 600,
+      "title": "File:Emma Stone at the 2025 Venice Film Festival-6313 (cropped).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg",
+      "artist": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Actress Emma Stone on the red carpet for the film Bugonia at the 2025 Venice Film Festival",
+      "date": "2025-08-28",
+      "restrictions": "personality",
+      "fetched": "2026-12-13"
     }
   },
   "portraits": {
@@ -702,7 +716,8 @@
     "jean-smart": "https://commons.wikimedia.org/wiki/File:Jean_Smart_by_Gage_Skidmore.jpg",
     "keri-russell": "https://commons.wikimedia.org/wiki/File:Keri_Russell_(13948636905)_(cropped).jpg",
     "kaya-scodelario": "https://commons.wikimedia.org/wiki/File:Kaya_Scodelario_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg",
-    "olivia-wilde": "https://commons.wikimedia.org/wiki/File:Olivia_Wilde_at_the_2026_Sundance_Film_Festival_(cropped).jpg"
+    "olivia-wilde": "https://commons.wikimedia.org/wiki/File:Olivia_Wilde_at_the_2026_Sundance_Film_Festival_(cropped).jpg",
+    "emma-stone": "https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {
