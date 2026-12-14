@@ -327,7 +327,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.wmagazine.com/fashion/anne-hathaway-pregnancy-style-odyssey-press-tour",
-          "source_note": "W Magazine, identified in its Odyssey press tour roundup, Jul 2026",
+          "source_note": "W Magazine, Jul 2026. Review (Dec 14): the sentence names La Ligne pants and is not a link. It names no style, so the pants stay unlinked.",
           "source_quote": "The actor wore all white for a trip to ABC studios with an outfit comprised of a cotton knit Chloé cardigan and La Ligne pants.",
           "sourced_on": "2026-12-12"
         },
@@ -369,7 +369,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-heeled-flip-flops-trend-pregnancy-outfit/",
-          "source_note": "Marie Claire, identified with price (styled by Erin Walsh), Jul 2026",
+          "source_note": "Marie Claire, Jul 2026. Review (Dec 14): the sentence says Ashlyn offers the ruffle-trimmed top for $750 and is not a link. Bennett Crewneck appears only in the shop card, so the top stays unlinked.",
           "source_quote": "New York-based brand Ashlyn offers her sleeveless, ruffle-trimmed top for $750.",
           "sourced_on": "2026-12-12"
         },
@@ -383,7 +383,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
-          "source_note": "The Zoe Report, identified, Jul 2026",
+          "source_note": "The Zoe Report, Jul 2026. Review (Dec 14): the sentence names matching La Ligne trousers and is not a link. It names no style, so the trousers stay unlinked.",
           "source_quote": "In her second of two monochrome red looks, Hathaway braved the New York City heat in a gauzy red top and matching La Ligne trousers, plus a coordinating blazer she carried by her side.",
           "sourced_on": "2026-12-12"
         },
@@ -397,7 +397,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.thezoereport.com/culture/anne-hathaway-the-odyssey-fashion-red-carpet",
-          "source_note": "The Zoe Report, identified with a link to this product, Jul 2026; Marie Claire says her exact shade is still available for $129, Jul 2026",
+          "source_note": "The Zoe Report, Jul 2026. Review (Dec 14): the words \"red kitten-heeled sandals\" link Vivaia's Emeline page, and that host is not opened, so the sandals stay unlinked.",
           "source_quote": "Walsh finished this look with cat-eyed Krewe sunnies, two gold Bulgari necklaces, and a pair of red kitten-heeled sandals from comfort-focused shoe brand Vivaia.",
           "candidate_url": "https://www.vivaia.com/products/XRPD01295/Emeline",
           "checked_on": "2026-12-12",
