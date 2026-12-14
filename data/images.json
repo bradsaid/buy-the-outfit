@@ -945,6 +945,13 @@
       "h": 600,
       "source": "https://petarpetrov-firestarter.profiversity.com/cdn-cgi/image/width=1200,height=1500,format=auto,fit=cover/media/image/cb/c5/petar-petrov-the-sentinel-jacket-chestnut-8fca48e8000db86ae2881445c14d.jpg",
       "fetched": "2026-12-14"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10165.95RIC.GMETRAR.html": {
+      "image": "products/gianvito-rossi-sofia-mule-cd7890.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dwe7a0910b/images/large/G10165.95RIC.GMETRAR_1.jpg",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {

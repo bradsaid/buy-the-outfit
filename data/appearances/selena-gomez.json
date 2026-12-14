@@ -571,7 +571,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/selena-gomez-all-white-summer-work-dress/",
-          "source_note": "Marie Claire, identified in article text as an all-white off-the-shoulder Maticevski gown at the summit, Jul 2024",
+          "source_note": "Marie Claire, Jul 2024. Review (Dec 14): the sentence names an all-white off-the-shoulder Maticevski gown and is not a link, so the gown stays unlinked.",
           "source_quote": "For example, during this year's Rare Beauty's annual Mental Health Summit in New York City, the actress wore an all-white off-the-shoulder dress. The Australia-based label Maticevski gown featured an exaggerated neckline that gathered at her collarbone, creating an intentional wrinkly look that gave the gown a more update look and feel.",
           "sourced_on": "2026-12-12"
         }
