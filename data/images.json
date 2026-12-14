@@ -889,6 +889,13 @@
       "h": 1536,
       "source": "https://www.therow.com/cdn/shop/files/10844W4369BLKF_1024x.jpg?v=1768184268",
       "fetched": "2026-12-14"
+    },
+    "https://adinareyter.com/products/rolo-chain-bracelet": {
+      "image": "products/adina-reyter-chunky-rolo-chain-bracelet-71cbc2.webp",
+      "w": 1024,
+      "h": 1243,
+      "source": "https://adinareyter.com/cdn/shop/files/Chunky-Rolo-Chain-Bracelet_C.jpg?v=1762637628&width=1024",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
