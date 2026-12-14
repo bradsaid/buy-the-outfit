@@ -735,7 +735,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.bustle.com/style/emily-in-paris-season-5-costume-designer-fake-fendi-bag",
-          "source_note": "Marylin Fitoussi to Bustle (Alyssa Lapid), Dec 18, 2025: 'It was just a simple orange hoodie from Not From Paris Madame.'",
+          "source_note": "Bustle, Dec 18, 2025. Review (Dec 14): Fitoussi names a simple orange hoodie from Not From Paris Madame and the sentence is not a link. It names no style, so the hoodie stays unlinked.",
           "source_quote": "It was just a simple orange hoodie from Not From Paris Madame.",
           "sourced_on": "2026-12-12"
         }
@@ -759,7 +759,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
-          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022. Bustle (Dec 2021) calls it a 'Vassilis Zoulias jacket'. Variety's link goes to the brand's Vertigo short jacket, but the text says cape.",
+          "source_note": "Variety, Feb 19, 2022. Review (Dec 14): the words \"Vassilis Zoulias cape\" link the Vertigo short jacket, priced at €520. The sentence says cape, so the cape stays unlinked.",
           "photo": false,
           "source_quote": "Emily wears a detailed outfit full of patterns and color — a Marie Katrantzou dress, Vassilis Zoulias cape, brown Scorpios boots and a checkered hat from Shein",
           "checked_on": "2026-12-12",
@@ -776,7 +776,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
-          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022: 'a Marie Katrantzou dress' in the episode 4 look; Bustle (Dec 2021) also names a Mary Katrantzou dress with the Vassilis Zoulias jacket.",
+          "source_note": "Variety, Feb 19, 2022. Review (Dec 14): the sentence names a Marie Katrantzou dress and is not a link. It names no style, so the dress stays unlinked.",
           "source_quote": "Emily’s Dress and Cape Outfit (S2 E4): Throughout Episode 4 (which includes a day at the office focused on the possibility of Savoir marketing leeks), Emily wears a detailed outfit full of patterns and color — a Marie Katrantzou dress, Vassilis Zoulias cape , brown Scorpios boots and a checkered hat from Shein with a vintage brooch.",
           "sourced_on": "2026-12-12"
         },
@@ -790,7 +790,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/emily-in-paris-outfits-season-2",
-          "source_note": "Bustle (Avery Matera), Dec 23, 2021: 'knee-high boots from Maison Skorpios' with the Mary Katrantzou dress and Vassilis Zoulias jacket; Variety (Feb 2022) calls them 'brown Scorpios boots'.",
+          "source_note": "Bustle, Dec 23, 2021. Review (Dec 14): the sentence names knee-high boots from Maison Skorpios and is not a link. Variety's words \"brown Scorpios boots\" are also not a link. Neither sentence names a style, so the boots stay unlinked.",
           "source_quote": "Emily piled on the patterns in a Mary Katrantzou dress, Vassilis Zoulias jacket, and knee-high boots from Maison Skorpios.",
           "sourced_on": "2026-12-12"
         },
@@ -804,7 +804,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://variety.com/2022/artisans/news/emily-in-paris-patricia-field-season-2-fashion-1235186066/",
-          "source_note": "Variety (Wyatte Grantham-Philips), Feb 19, 2022: 'a checkered hat from Shein', linked in the text to Shein's Two-Tone Plaid Pattern Bucket Hat.",
+          "source_note": "Variety, Feb 19, 2022. Review (Dec 14): the words \"checkered hat from Shein\" link the Two-Tone Plaid Pattern Bucket Hat on us.shein.com, and that page answered with a bot challenge, so the hat stays unlinked.",
           "source_quote": "Emily’s Dress and Cape Outfit (S2 E4): Throughout Episode 4 (which includes a day at the office focused on the possibility of Savoir marketing leeks), Emily wears a detailed outfit full of patterns and color — a Marie Katrantzou dress, Vassilis Zoulias cape , brown Scorpios boots and a checkered hat from Shein with a vintage brooch.",
           "sourced_on": "2026-12-12"
         }
@@ -910,7 +910,7 @@
           "photo": false,
           "status": "identified",
           "source": "https://fashionunited.com/news/fashion/emily-in-paris-who-wears-what-in-season-4/2024082361542",
-          "source_note": "FashionUnited (Julia Garel), Aug 23, 2024. W Magazine (June 5, 2024) places 'a yellow wax jacket from Possery' in the all-yellow look. Possery's own shop prices in euros.",
+          "source_note": "FashionUnited, Aug 23, 2024. Review (Dec 14): the sentence names the Sabadell Waxy leather jacket and is not a link. Possery's shop prices in euros, so the jacket stays unlinked.",
           "source_quote": "Lily Collins, a.k.a. Emily Cooper, rocks the Sabadell Waxy leather jacket by Parisian brand Possery.",
           "checked_on": "2026-12-12",
           "checked_by": "human",
