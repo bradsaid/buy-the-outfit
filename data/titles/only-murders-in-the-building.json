@@ -193,7 +193,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/selena-gomez-outfits-only-murders-in-the-building-season-4",
-          "source_note": "W Magazine (Fawnia Soo Hoo), Sept 12, 2024: 'a glittering, sequin-covered teal green mini-dress by Rotate.' Covarrubias discusses the dress's Wizard of Oz inspiration in the same piece but the brand ID is the writer's.",
+          "source_note": "W Magazine, Sept 12, 2024. Review (Dec 14): the sentence names a sequin-covered teal green mini-dress by Rotate and is not a link. The shop card is a different dress, so it stays unlinked.",
           "source_quote": "Mabel’s definitely not in Kansas—well, Manhattan—anymore, as she tentatively walks into a Hollywood Hills industry party in a glittering, sequin-covered teal green mini-dress by Rotate.",
           "sourced_on": "2026-12-12"
         }
@@ -522,7 +522,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
-          "source_note": "ELLE.com, Oct 28, 2025: 'she wears a blue Veronica beard set over a crisp, white button-down top.' ELLE's Veronica Beard shop cards are not confirmed as the exact pieces.",
+          "source_note": "ELLE.com, Oct 28, 2025. Review (Dec 14): the sentence names a blue Veronica Beard set and is not a link. The shop cards are not confirmed as the exact pieces, so the set stays unlinked.",
           "original_publisher": "Elle",
           "source_quote": "While investigating in Flatbush with Charles and Detective Williams, she wears a blue Veronica beard set over a crisp, white button-down top.",
           "sourced_on": "2026-12-12"
@@ -622,7 +622,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/celebrity/articles/selena-gomez-wearing-best-fall-185600470.html",
-          "source_note": "ELLE.com, Oct 28, 2025: 'The exact dress is sold out from Ramy Brook.'",
+          "source_note": "ELLE.com, Oct 28, 2025. Review (Dec 14): the sentence says the exact Ramy Brook dress is sold out and is not a link, so the dress stays unlinked.",
           "original_publisher": "Elle",
           "source_quote": "Mabel wears a black sleeveless shift dress with subtle leather lining and round silver buttons, again over a simple black turtleneck. It's actually a smart hack for your summer-to-fall transitional wardrobe. The exact dress is sold out from Ramy Brook, but you can shop similar styles below.",
           "sourced_on": "2026-12-12"
@@ -646,7 +646,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.cinemablend.com/interviews/how-to-dress-like-selena-gomez-in-only-murders-in-the-building-costume-designer",
-          "source_note": "Covarrubias to CinemaBlend, Sept 28, 2023: 'We always use Sheertex tights because she's running around.'",
+          "source_note": "CinemaBlend, Sept 28, 2023. Review (Dec 14): Covarrubias says they always use Sheertex tights and names no style. The sentence is not a link, so the tights stay unlinked.",
           "source_quote": "We always use Sheertex tights because she's running around and wearing them over and over and over, they really don't rip.",
           "sourced_on": "2026-12-12"
         },
