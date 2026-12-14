@@ -88,6 +88,14 @@ Store links are rewritten when the site is built (`lib/affiliate.js`), so the da
 
 Set `"joined": false` on a store to stop linking through it. The build prints how many store links went through each route.
 
+Where each network stands (Dec 2026):
+
+- **CJ:** publisher ID (`cj_pid`) 101958547. A store's links switch over once its `mid` is filled in.
+- **Awin:** publisher ID (`awin_id`) 3187358. Same: fill in each store's `mid` once it approves us.
+- **Rakuten:** pending. `rakuten_id` is the 11-character encrypted `id=` value from a Rakuten link code. It is not our SID (4792008), which is listed here for reference only.
+- **Partnerize:** publisher ID 1101l446197 (the camref is likely the same; confirm after joining a campaign). Partnerize has no built-in route here: each store needs its own `template` in `data/retailers.json`. Don't add one until that brand approves us.
+- **Skimlinks:** pending.
+
 "Similar at Amazon" links are Amazon searches tagged with `amazon_tag`. Skimlinks and Sovrn don't pay on Amazon links, so the tag is still needed. To add "Similar at <store>" links, give the store a `search` template with `{q}` (check it works in a browser first) and list its key in `affiliate.similar_at`. Only Quince has a checked one so far.
 
 Some programs review a site only once their script is on it (Sovrn Commerce does this). Paste that script into `affiliate.script_html` and it goes into every page's `<head>`.
