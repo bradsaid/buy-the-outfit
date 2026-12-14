@@ -910,6 +910,20 @@
       "h": 1500,
       "source": "https://marissacollections.com/cdn/shop/files/stefere-jewelryfine-jewelearring-white-gold-diamond-sapphire-long-line-earrings.jpg?v=1732621612&width=1000",
       "fetched": "2026-12-14"
+    },
+    "https://blacksuedestudio.com/products/brea-blackgoat": {
+      "image": "products/black-suede-studio-brea-100-mule-e5ae26.webp",
+      "w": 850,
+      "h": 1063,
+      "source": "https://blacksuedestudio.com/cdn/shop/files/RESIZING_0052_Layer101.jpg?v=1764798821",
+      "fetched": "2026-12-14"
+    },
+    "https://marlinewyork.com/products/fifth-avenue-drop-diamond-earrings-white-gold": {
+      "image": "products/marli-fifth-avenue-drop-diamond-earrings-52ddcc.webp",
+      "w": 3000,
+      "h": 3000,
+      "source": "https://marlinewyork.com/cdn/shop/files/AVEN-E16WGDD_2a404ccf-11ee-4717-b0c2-52d7c447a92d_3000x.jpg?v=1748749600",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {

@@ -299,19 +299,19 @@
         {
           "category": "shoes",
           "brand": "Black Suede Studio",
-          "name": "Peep-toe mules",
+          "name": "Brea 100 Mule",
           "color": "Black",
-          "price": null,
-          "product_url": null,
+          "price": "$300 (Dec 2026)",
+          "product_url": "https://blacksuedestudio.com/products/brea-blackgoat",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/selena-gomez-red-hot-minidress",
-          "source_note": "Bustle, linked in article text as peep-toe mules from Black Suede Studio, Sep 2025",
-          "candidate_url": "https://blacksuedestudio.com/products/brea-blackgoat",
+          "source_note": "Bustle, Sep 2025. The words \"peep-toe mules ($298)\" link to the Brea 100 Mule in black leather. The page is in stock at $300",
           "source_quote": "She completed the look with peep-toe mules ($298) from Black Suede Studio.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "checked_on": "2026-12-14",
+          "checked_by": "script",
+          "sourced_on": "2026-12-12",
+          "link_status": "live"
         }
       ]
     },
@@ -420,19 +420,19 @@
         {
           "category": "earrings",
           "brand": "Marli",
-          "name": "Diamond drop earrings",
+          "name": "Fifth Avenue Drop Diamond Earrings",
           "color": "White gold",
-          "price": null,
-          "product_url": null,
+          "price": "$11,850 (Dec 2026)",
+          "product_url": "https://marlinewyork.com/products/fifth-avenue-drop-diamond-earrings-white-gold",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/selena-gomez-naked-shoes-diamonds",
-          "source_note": "Bustle, linked in article text as Marli drop earrings, Aug 2024",
-          "candidate_url": "https://marlinewyork.com/products/fifth-avenue-drop-diamond-earrings-white-gold",
+          "source_note": "Bustle, Aug 2024. The words \"drop earrings\" in \"drop earrings (worth $9,500)\" link to the Fifth Avenue Drop Diamond Earrings in white gold. The page is in stock at $11,850",
           "source_quote": "She adorned herself with drop earrings (worth $9,500) and four diamond-clad rings, each sparklier than the rest. Her entire selection — all from Marli — totaled a cool $35,200.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "checked_on": "2026-12-14",
+          "checked_by": "script",
+          "sourced_on": "2026-12-12",
+          "link_status": "live"
         },
         {
           "category": "shoes",
