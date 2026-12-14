@@ -491,7 +491,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'Emily wears an Antonio Marras dress, Fendi belt, and Malone Souliers raffia heels.'",
+          "source_note": "W Magazine, Dec 2025. Review (Dec 14): the sentence names an Antonio Marras dress and is not a link. Bustier Dress Ibiscus Print appears only in the shop card, priced in euros, so the dress stays unlinked.",
           "alt_urls": [],
           "source_quote": "Emily wears an Antonio Marras dress, Fendi belt, and Malone Souliers raffia heels to her big event in Solitano.",
           "sourced_on": "2026-12-12"
@@ -564,7 +564,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'Emily looks especially chic in a Markgong set with a silver clutch.'",
+          "source_note": "W Magazine, Dec 2025. Review (Dec 14): the sentence names a Markgong set and is not a link. Bow Tie Bodice Top appears only in the shop card, so the set stays unlinked.",
           "alt_urls": [],
           "source_quote": "Emily looks especially chic in a Markgong set with a silver clutch.",
           "sourced_on": "2026-12-12"
@@ -614,7 +614,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
-          "source_note": "Us Weekly (Samantha Benitz) via Yahoo, Dec 29, 2025, after Collins posted the look on Instagram calling it 'one of my favorite looks'; W Magazine (Dec 2025) also names Marine Serre.",
+          "source_note": "Us Weekly via Yahoo, Dec 29, 2025. Review (Dec 14): the sentence names a red sheer Marine Serre Fall/Winter 2024 top and is not a link. It names no style, so the top stays unlinked.",
           "original_publisher": "Us Weekly",
           "alt_urls": [],
           "source_quote": "Collins, 36, showcased her ensemble that was nothing short of a Parisian daydream, rocking a red sheer long-sleeved top with an intricate pattern and skirt with a striking bubble hem silhouette from Marine Serre's Fall/Winter 2024 collection.",
@@ -631,7 +631,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.yahoo.com/entertainment/tv/articles/lily-collins-shares-her-favorite-205041370.html",
-          "source_note": "Us Weekly via Yahoo, Dec 29, 2025: 'Glass' Paul Andrew pumps in 'tomato spazzolato' with a plexiglass heel. Paul Andrew's own Instagram reel (DSkWgvFDX9W) says Lily Collins wears the Glass pump in tomato spazzolato in season 5.",
+          "source_note": "Us Weekly via Yahoo, Dec 29, 2025. Review (Dec 14): the sentence names Glass Paul Andrew pumps in tomato spazzolato and those words are not a link, so the pumps stay unlinked.",
           "original_publisher": "Us Weekly",
           "source_quote": "The look was paired with matching mesh flock tights and pointed toe \"Glass\" Paul Andrew pumps in \"tomato spazzolato,\" which came equipped with a sculptural translucent plexiglass heel that is nearly four inches tall, inspired by East London-based glass blower Jochen Holz .",
           "sourced_on": "2026-12-12"
@@ -673,7 +673,7 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.netflix.com/tudum/features/emily-in-paris-italian-costumes",
-          "source_note": "Netflix Tudum (Madeleine Saaf-Welsh), Apr 16, 2026, with Marylin Fitoussi: 'the Mary Katrantzou floral dress on the Venetian gondola.'",
+          "source_note": "Netflix Tudum, Apr 16, 2026. Review (Dec 14): the sentence names a Mary Katrantzou floral dress and is not a link. It names no style, so the dress stays unlinked.",
           "alt_urls": [],
           "source_quote": "One of Fitoussi’s favorite outfits that captures Emily’s fairytale: the Mary Katrantzou floral dress on the Venetian gondola where Nico (Paul Forman) proposes to Mindy (Ashley Park).",
           "sourced_on": "2026-12-12"
@@ -697,7 +697,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.'",
+          "source_note": "W Magazine, Dec 2025. Review (Dec 14): the sentence names a Barbara Bui resort 2019 design and is not a link. It names no current style, so the jacket stays unlinked.",
           "alt_urls": [],
           "source_quote": "Emily and Marcello match in suits, though the former clearly wins the tailoring battle thanks to her Barbara Bui resort 2019 design and Vivienne Westwood bag.",
           "sourced_on": "2026-12-12"
@@ -711,7 +711,7 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.wmagazine.com/culture/emily-in-paris-season-5-fashion-style-where-to-shop",
-          "source_note": "W Magazine, Dec 2025: 'Emily, in an all-red Barbara Bui suit and L'Alingi bag.'",
+          "source_note": "W Magazine, Dec 2025. Review (Dec 14): the sentence names an embellished L'Alingi bag and is not a link. Black Mirror Mia Bag appears only in the shop card, so the bag stays unlinked.",
           "alt_urls": [],
           "source_quote": "She’s also rocking a Fendi resort 2014 coat, Andrew Gn resort 2014 blouse, and embellished L’alingi bag.",
           "sourced_on": "2026-12-12"
