@@ -1,0 +1,39 @@
+{
+  "titles": [
+    {
+      "slug": "pluribus",
+      "title": "Pluribus",
+      "type": "series",
+      "years": "2025–",
+      "network": "Apple TV",
+      "costume_designers": ["Jennifer Bryan"],
+      "costume_source": "https://reactormag.com/interview-pluribus-costume-designer-studied-specific-authors-for-carols-look/"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "rhea-seehorn",
+      "title": "pluribus",
+      "character": "Carol Sturka",
+      "scene": "The night scenes after she drops the book-tour look",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Yellow cropped leather jacket",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://reactormag.com/interview-pluribus-costume-designer-studied-specific-authors-for-carols-look/",
+          "source_note": "Costume designer Jennifer Bryan to Reactor, Dec 2025; she designed it and had it made",
+          "source_quote": "So I decided it needed to be a leather jacket, and it needed to be a bit cropped so that she could do all of those moves. So I came up with the idea of a hybrid cropped jacket that I designed. … And also, the yellow is the color of caution.",
+          "source_where": "text",
+          "sourced_on": "2026-12-14",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
