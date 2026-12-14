@@ -952,6 +952,13 @@
       "h": 600,
       "source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dwe7a0910b/images/large/G10165.95RIC.GMETRAR_1.jpg",
       "fetched": "2026-12-14"
+    },
+    "https://www.modaoperandi.com/women/p/miu-miu/wander-velvet-matelasse-shoulder-bag/602280": {
+      "image": "products/miu-miu-wander-quilted-velvet-shoulder-bag-127319.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/962730/602280/medium_miu-miu-black-wander-velvet-matelasse-shoulder-bag.jpg?_v=0",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
