@@ -27,19 +27,19 @@
         {
           "category": "shorts",
           "brand": "The Row",
-          "name": "Cropped-length trousers",
+          "name": "Kalyan Short",
           "color": "Black",
-          "price": null,
-          "product_url": null,
+          "price": "$600 (Dec 2026)",
+          "product_url": "https://www.therow.com/products/kalyan-short-black",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.womanandhome.com/us/fashion/fashion-news/margot-robbie-culottes-the-row/",
-          "source_note": "Woman & Home, identified with a link to the Kalyan Short in black, Jul 2026",
-          "candidate_url": "https://www.therow.com/products/kalyan-short-black",
+          "source_note": "Woman & Home, identified, Jul 2026. The words \"cropped-length trouser\" link to The Row's Kalyan Short in black. The US page is that short, in Japanese wool, and it asks to be emailed when it is back in stock. The price shown is $600, next to $1,200",
           "source_quote": "The actress wowed in an all-black ensemble while at a gallery event in London last week, and opted for a fitted jacket and cropped-length trouser combination from The Row.",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "checked_on": "2026-12-14",
+          "checked_by": "script",
+          "sourced_on": "2026-12-12",
+          "link_status": "sold_out"
         },
         {
           "category": "bag",

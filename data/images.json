@@ -882,6 +882,13 @@
       "h": 1949,
       "source": "https://www.krewe.com/cdn/shop/files/Sasha-Maple-Front-Web.jpg?v=1774995369&width=1364",
       "fetched": "2026-12-14"
+    },
+    "https://www.therow.com/products/kalyan-short-black": {
+      "image": "products/the-row-kalyan-short-847b24.webp",
+      "w": 1024,
+      "h": 1536,
+      "source": "https://www.therow.com/cdn/shop/files/10844W4369BLKF_1024x.jpg?v=1768184268",
+      "fetched": "2026-12-14"
     }
   },
   "failed": {
