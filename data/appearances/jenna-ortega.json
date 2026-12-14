@@ -18,7 +18,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.bustle.com/style/jenna-ortega-preppy-plaid-skirt-suit-sundance",
-          "source_note": "Bustle, identified, Jan 2026",
+          "source_note": "Bustle, Jan 2026. Review (Dec 14): the sentence names a camel-colored skirt suit from Mugler's Spring 2026 collection and is not a link, so the suit stays unlinked.",
           "source_quote": "On Jan. 24, Ortega wore a camel-colored skirt suit from Mugler’s Spring 2026 collection, which had an exaggerated corset silhouette.",
           "sourced_on": "2026-12-12"
         },
@@ -60,7 +60,7 @@
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/jenna-ortega-dilara-findikoglu-dress-golden-globes-red-carpet-2026/",
-          "source_note": "Stylist Enrique Melendez to Marie Claire, Jan 2026",
+          "source_note": "Stylist Enrique Melendez to Marie Claire, Jan 2026. Review (Dec 14): the sentence names a Dilara Findikoglu Spring 2026 gown and is not a link, so the gown stays unlinked.",
           "source_quote": "Before finding her seat inside The Beverly Hill Hotel, Ortega posed for photographers in a Dilara Findikoglu Spring 2026 gown: a look fit for the two-time nominee.",
           "sourced_on": "2026-12-12"
         },
@@ -74,7 +74,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://thediamondcollective.world/culture-and-style/golden-globes-2026/",
-          "source_note": "The Diamond Collective (Natural Diamond Council), identified, Jan 2026",
+          "source_note": "The Diamond Collective, Jan 2026. Review (Dec 14): the sentence names Simone Jewels earrings from the Birds in Poetry Collection and those words are not a link. \"10-carat\" links a pear-shape article, so the earrings stay unlinked.",
           "source_quote": "Jenna Ortega teamed her black Dilara Findikoglu gown with Simone Jewels earrings, featuring 10-carat pear-shaped diamonds, along with mother of pearl in 18-karat white gold from the Birds in Poetry Collection.",
           "sourced_on": "2026-12-12"
         },
@@ -88,7 +88,7 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://thediamondcollective.world/culture-and-style/golden-globes-2026/",
-          "source_note": "The Diamond Collective (Natural Diamond Council), identified, Jan 2026",
+          "source_note": "The Diamond Collective, Jan 2026. Review (Dec 14): the words \"Sumi rings by Simone\" link the white-gold diamond Sumi ring, in stock, and the page prices it in Singapore dollars, so it stays unlinked.",
           "checked_on": "2026-12-12",
           "checked_by": "human",
           "source_quote": "The Wednesday star added two white gold diamond Sumi rings by Simone x Tomo from the collaborative collection with Japanese-American Artist, Tomoyuki Iwanami.",
