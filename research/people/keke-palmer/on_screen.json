@@ -1,0 +1,491 @@
+{
+  "titles": [
+    {
+      "slug": "the-burbs",
+      "title": "The 'Burbs",
+      "type": "series",
+      "years": "2026–",
+      "network": "Peacock",
+      "costume_designers": ["Trayce Gigi Field"],
+      "costume_source": "https://immersivemedia.substack.com/p/costume-designer-trayce-gigi-field"
+    },
+    {
+      "slug": "i-love-boosters",
+      "title": "I Love Boosters",
+      "type": "film",
+      "years": "2026",
+      "network": "Neon",
+      "costume_designers": ["Shirley Kurata"],
+      "costume_source": "https://www.motionpictures.org/2026/05/how-shirley-kurata-built-a-surreal-fashion-playground-for-keke-palmer-in-i-love-boosters/"
+    },
+    {
+      "slug": "nope",
+      "title": "Nope",
+      "type": "film",
+      "years": "2022",
+      "network": "Universal Pictures",
+      "costume_designers": ["Alex Bovaird"],
+      "costume_source": "https://www.vogue.com/article/nope-film-jordan-peele-alex-bovaird-costumes"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "keke-palmer",
+      "title": "the-burbs",
+      "character": "Samira Fisher",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The pink sweatshirt viewers noticed",
+      "items": [
+        {
+          "category": "sweatshirt",
+          "brand": "Isabelle Morant",
+          "name": "Pink sweatshirt",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://immersivemedia.substack.com/p/costume-designer-trayce-gigi-field",
+          "source_note": "Costume designer Trayce Gigi Field to Immersive, May 2026",
+          "source_quote": "We had her in this really cute pink sweatshirt, which was Isabelle Morant, that viewers really liked as well.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "the-burbs",
+      "character": "Samira Fisher",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The block party",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Yellow and orange dress",
+          "color": "Yellow and orange",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://immersivemedia.substack.com/p/costume-designer-trayce-gigi-field",
+          "source_note": "Costume designer Trayce Gigi Field to Immersive, May 2026",
+          "source_quote": "The dress Samira wears to the block party just feels fun and fresh. It was like yellow and orange, and the pops of color on her were just perfect.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "the-burbs",
+      "character": "Samira Fisher",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "With tan slacks",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Leopard print sweater",
+          "color": "Leopard",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://immersivemedia.substack.com/p/costume-designer-trayce-gigi-field",
+          "source_note": "Costume designer Trayce Gigi Field to Immersive, May 2026; made by the character's mother",
+          "source_quote": "The sweater with the leopard print on it that’s made by her mother, when Samira is wearing tan slacks, I really love that.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "pants",
+          "brand": null,
+          "name": "Tan slacks",
+          "color": "Tan",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://immersivemedia.substack.com/p/costume-designer-trayce-gigi-field",
+          "source_note": "Costume designer Trayce Gigi Field to Immersive, May 2026",
+          "source_quote": "The sweater with the leopard print on it that’s made by her mother, when Samira is wearing tan slacks, I really love that.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "the-burbs",
+      "character": "Samira Fisher",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The black jacket with pink and yellow",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Black jacket",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://immersivemedia.substack.com/p/costume-designer-trayce-gigi-field",
+          "source_note": "Costume designer Trayce Gigi Field to Immersive, May 2026; the stunt copies were made from dresses in the same print",
+          "source_quote": "Samira wears this black jacket with pops of pink and yellow, and we needed a bunch of them, but we couldn’t find any more. We had to buy dresses in the same print and then make a jacket for the stunt double.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "i-love-boosters",
+      "character": "Corvette",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The competition jumpsuits she designed",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": "Big Bud Press",
+          "name": "Competition jumpsuit",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.motionpictures.org/2026/05/how-shirley-kurata-built-a-surreal-fashion-playground-for-keke-palmer-in-i-love-boosters/",
+          "source_note": "Costume designer Shirley Kurata to The Credits, May 2026; made from her sketch and dyed in several colors",
+          "source_quote": "Corvette’s competition jumpsuit is the MacGuffin that kickstarts this cat-and-mouse caper. … I had the jumpsuits that Corvette designed made in LA. I worked with Philip Seastrom and Lacey Micallef, who run Big Bud Press, to help bring them to life.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "i-love-boosters",
+      "character": "Corvette",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Scenes where she is in a harness",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Turquoise dress",
+          "color": "Turquoise",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.motionpictures.org/2026/05/how-shirley-kurata-built-a-surreal-fashion-playground-for-keke-palmer-in-i-love-boosters/",
+          "source_note": "Costume designer Shirley Kurata to The Credits, May 2026; built, with vinyl meant to look like a car interior",
+          "source_quote": "Corvette’s turquoise dress was also a build, and I needed to make a couple of sets for it because she would be harnessed in some scenes.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "i-love-boosters",
+      "character": "Corvette",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The tweed outfit",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Anna Sui",
+          "name": "Tweed jacket",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.motionpictures.org/2026/05/how-shirley-kurata-built-a-surreal-fashion-playground-for-keke-palmer-in-i-love-boosters/",
+          "source_note": "Costume designer Shirley Kurata to The Credits, May 2026; borrowed, no style name",
+          "source_quote": "That’s thanks to Anna Sui, who let me borrow some pieces, such as the tweed jacket and skirt, and the little argyle socks.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "skirt",
+          "brand": "Anna Sui",
+          "name": "Tweed skirt",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.motionpictures.org/2026/05/how-shirley-kurata-built-a-surreal-fashion-playground-for-keke-palmer-in-i-love-boosters/",
+          "source_note": "Costume designer Shirley Kurata to The Credits, May 2026; borrowed, no style name",
+          "source_quote": "That’s thanks to Anna Sui, who let me borrow some pieces, such as the tweed jacket and skirt, and the little argyle socks.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "socks",
+          "brand": "Anna Sui",
+          "name": "Argyle socks",
+          "color": "Argyle",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.motionpictures.org/2026/05/how-shirley-kurata-built-a-surreal-fashion-playground-for-keke-palmer-in-i-love-boosters/",
+          "source_note": "Costume designer Shirley Kurata to The Credits, May 2026; borrowed, no style name",
+          "source_quote": "That’s thanks to Anna Sui, who let me borrow some pieces, such as the tweed jacket and skirt, and the little argyle socks.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "vest",
+          "brand": null,
+          "name": "Sweater vest",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.motionpictures.org/2026/05/how-shirley-kurata-built-a-surreal-fashion-playground-for-keke-palmer-in-i-love-boosters/",
+          "source_note": "Costume designer Shirley Kurata to The Credits, May 2026; rented, brand not named",
+          "source_quote": "I rented a little sweater vest to go with it.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "nope",
+      "character": "Emerald Haywood",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The Copperpot's Cove parking lot, in Angel's clothes",
+      "items": [
+        {
+          "category": "tee",
+          "brand": null,
+          "name": "Jesus Lizard shirt",
+          "color": null,
+          "price": "$1,000 (Aug 2022)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.vulture.com/2022/08/nope-costume-designer-alex-bovaird-interview-on-easter-eggs.html",
+          "source_note": "Costume designer Alex Bovaird to Vulture, Aug 2022; a vintage shirt she bought on eBay",
+          "source_quote": "We just loved that image of the wolf; it’s really strong,” Bovaird says of the Jesus Lizard shirt, which she found for $1,000 on eBay.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        },
+        {
+          "category": "jeans",
+          "brand": "Rip N Dip",
+          "name": "Jeans",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.popsugar.com/fashion/keke-palmer-nope-movie-outfits-48915198",
+          "source_note": "Producer Ian Cooper to PopSugar, Aug 2022; no model",
+          "source_quote": "The undeniable swagger with which Em pulls off wearing Angel's vintage Jesus Lizard T-shirt and ill-fitting Rip N Dip jeans in the Copperpot's Cove parking lot",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "nope",
+      "character": "Emerald Haywood",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Throwing candy at a praying mantis",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Garfield pajama shirt",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.popsugar.com/fashion/keke-palmer-nope-movie-outfits-48915198",
+          "source_note": "PopSugar, Aug 2022, from Alex Bovaird; a vintage shirt replicated for the film",
+          "source_quote": "one of the designer's favorite pieces: a vintage Garfield pajama shirt that had to be replicated for the film.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "nope",
+      "character": "Emerald Haywood",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The finale",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Green jersey",
+          "color": "Green",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.popsugar.com/fashion/keke-palmer-nope-movie-outfits-48915198",
+          "source_note": "Costume designer Alex Bovaird to PopSugar, Aug 2022; she made it as an OJ hand-me-down",
+          "source_quote": "the green jersey she wears during the finale . … We wanted her to have something green to recall emerald, and I made that jersey in lots of different greens",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "nope",
+      "character": "Emerald Haywood",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "A tee treated as her mother's",
+      "items": [
+        {
+          "category": "tee",
+          "brand": null,
+          "name": "Prince Lovesexy T-shirt",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.popsugar.com/fashion/keke-palmer-nope-movie-outfits-48915198",
+          "source_note": "PopSugar, Aug 2022; Peele and Bovaird decided it belonged to Emerald and OJ's mother",
+          "source_quote": "the \"Lovesexy\" Prince T-shirt, which Peele and Bovaird decided belonged to Emerald and OJ's mom.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "nope",
+      "character": "Emerald Haywood",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Clothes left at the ranch",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Coyote baseball shirt",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/nope-film-jordan-peele-alex-bovaird-costumes",
+          "source_note": "Costume designer Alex Bovaird to Vogue, Aug 2022",
+          "source_quote": "She wears a little boy’s baseball shirt that says “Coyote” on it, and she wears OJ’s soccer shirt in the finale.",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "nope",
+      "character": "Emerald Haywood",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Her western boots",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Yippee Ki Yay",
+          "name": "Vesuvio skeleton cowboy boots",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.popsugar.com/fashion/keke-palmer-nope-movie-outfits-48915198",
+          "source_note": "PopSugar, Aug 2022; Vesuvio is also a leather name on other Old Gringo styles, and the page's own shop link points at a different boot on Amazon, so no link",
+          "source_quote": "Other standout pieces from Palmer's \"Nope\" wardrobe include a pair of Yippee Ki Yay Vesuvio skeleton cowboy boots",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "title": "nope",
+      "character": "Emerald Haywood",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "A vest from the designer's family",
+      "items": [
+        {
+          "category": "vest",
+          "brand": null,
+          "name": "Leather vest",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.popsugar.com/fashion/keke-palmer-nope-movie-outfits-48915198",
+          "source_note": "PopSugar, Aug 2022; it belonged to Bovaird's stepmother-in-law",
+          "source_quote": "a leather vest that belonged to Bovaird's stepmother-in-law, a real-life cowgirl",
+          "source_where": "text",
+          "sourced_on": "2026-12-13",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
