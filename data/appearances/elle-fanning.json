@@ -24,7 +24,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -191,7 +191,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "live",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -250,8 +250,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -298,7 +298,7 @@
           "original_publisher": null,
           "hedge_ok": "'similar' compares the bag's color with the dress; the text names and links the bag itself",
           "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script",
           "color_sold_out": true
         },
