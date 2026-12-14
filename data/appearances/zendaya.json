@@ -280,19 +280,19 @@
         {
           "category": "earrings",
           "brand": "Stéfère",
-          "name": "Diamond and sapphire earrings",
+          "name": "Diamond Sapphire Long Line Earrings",
           "color": "Blue sapphire and white diamond",
-          "price": null,
-          "product_url": null,
+          "price": "$19,510 (Dec 2026)",
+          "product_url": "https://marissacollections.com/products/stefere-diamond-sapphire-long-line-earrings",
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/fringe-trend-zendaya-spider-man-brand-new-day-premiere-madrid/",
-          "source_note": "Marie Claire, identified with a link to this product, Jun 2026; W Magazine and The Zoe Report also credit Stéfère",
-          "candidate_url": "https://marissacollections.com/products/stefere-diamond-sapphire-long-line-earrings",
+          "source_note": "Marie Claire, Jun 2026. The words \"$19,510 diamond and sapphire earrings from Stefere\" link to Marissa Collections' Diamond Sapphire Long Line Earrings. The page is sold out at $19,510, in white gold. W Magazine and The Zoe Report also credit Stéfère",
           "source_quote": "Even her accessories felt decidedly method, especially $19,510 diamond and sapphire earrings from Stefere .",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "checked_on": "2026-12-14",
+          "checked_by": "script",
+          "sourced_on": "2026-12-12",
+          "link_status": "sold_out"
         }
       ],
       "instagram": "https://www.instagram.com/p/DZmiXODpM5X/",
