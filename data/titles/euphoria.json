@@ -680,7 +680,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "sold_out",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -699,7 +699,7 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "link_status": "sold_out",
-          "checked_on": "2026-12-13",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ]
@@ -718,17 +718,17 @@
           "name": "Bikini Top",
           "color": "Light Green",
           "price": "$55 (Dec 2026)",
-          "product_url": "https://romebyfalize.com/products/high-waisted-bottom-in-shimmery-light-green",
+          "product_url": "https://romebyfalize.com/products/luminesce-light-green-bikini-top",
           "alt_urls": [],
           "status": "confirmed",
-          "source": "https://romebyfalize.com/products/high-waisted-bottom-in-shimmery-light-green",
+          "source": "https://romebyfalize.com/products/luminesce-light-green-bikini-top",
           "source_note": "ROMÉ (the maker, formerly Rome by Falize), its own product page, Dec 2026; Nylon (India Roby, March 2022) and Uproxx (Dane Rivera, Jan 2022) name Romé's light green bikini for Maddy in the season 2 'Out of Touch' episode",
           "source_quote": "ROMÉ Bikini Top in Light Green … The official bikini seen on HBO’s Euphoria.",
           "source_where": "brand",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -737,17 +737,17 @@
           "name": "Bikini Bottoms",
           "color": "Light Green",
           "price": "$55 (Dec 2026)",
-          "product_url": "https://romebyfalize.com/products/luminesce-light-green-bikini-top",
+          "product_url": "https://romebyfalize.com/products/high-waisted-bottom-in-shimmery-light-green",
           "alt_urls": [],
           "status": "confirmed",
-          "source": "https://romebyfalize.com/products/luminesce-light-green-bikini-top",
+          "source": "https://romebyfalize.com/products/high-waisted-bottom-in-shimmery-light-green",
           "source_note": "ROMÉ (the maker, formerly Rome by Falize), its own product page, Dec 2026; Nylon (India Roby, March 2022) and Uproxx (Dane Rivera, Jan 2022) name Romé's light green bikini for Maddy in the season 2 'Out of Touch' episode",
           "source_quote": "ROMÉ Bikini Bottoms in Light Green … The official bikini seen on HBO’s Euphoria.",
           "source_where": "brand",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         },
         {
@@ -837,8 +837,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-13",
+          "link_status": "live",
+          "checked_on": "2026-12-14",
           "checked_by": "script"
         }
       ],
