@@ -553,6 +553,7 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="verification" content="7bff87a1810670112128d2805bef948f" />
 ${gaTag}<title>${esc(full)}</title>
 <meta name="description" content="${esc(clip(description))}">
 <link rel="canonical" href="${esc(abs(p))}">
@@ -1450,6 +1451,8 @@ ${pages.filter((pg) => !pg.noindex).map((pg) => `  <url><loc>${esc(abs(pg.path))
 `);
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${abs('/sitemap.xml')}\n`);
   if (config.cname) fs.writeFileSync(path.join(OUT, 'CNAME'), config.cname + '\n');
+  // Awin site verification. Exact bytes, no trailing newline.
+  fs.writeFileSync(path.join(OUT, '7bff87a1810670112128d2805bef948f.html'), 'Validation content="7bff87a1810670112128d2805bef948f"');
   if ((ADS.ads_txt || '').trim()) fs.writeFileSync(path.join(OUT, 'ads.txt'), ADS.ads_txt.trim() + '\n');
   fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
 
