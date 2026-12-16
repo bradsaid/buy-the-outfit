@@ -959,6 +959,265 @@
       "h": 512,
       "source": "https://cdn.modaoperandi.com/assets/images/products/962730/602280/medium_miu-miu-black-wander-velvet-matelasse-shoulder-bag.jpg?_v=0",
       "fetched": "2026-12-14"
+    },
+    "https://www.therow.com/products/parker-black-ans-1": {
+      "image": "products/the-row-parker-bag-c26cae.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://www.therow.com/cdn/shop/files/H001385L694BLANSF_1024x.jpg?v=1781472557",
+      "fetched": "2026-12-16"
+    },
+    "https://colleenallen.com/products/draped-lace-dress-antique-ivory": {
+      "image": "products/colleen-allen-draped-lace-dress-98a2de.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://colleenallen.com/cdn/shop/files/colleen-allen-ivory-sheer-lace-maxi-dress-ecom.jpg?v=1790281732",
+      "fetched": "2026-12-16"
+    },
+    "https://fleurdumal.com/products/luxe-triangle-bra-black": {
+      "image": "products/fleur-du-mal-luxe-triangle-bra-7c1bf0.jpg",
+      "w": 330,
+      "h": 450,
+      "source": "https://fleurdumal.com/cdn/shop/files/FDM_103125_28614_full_69dfb9b1-b356-42ee-8aee-80467443f23d_450x450.jpg?v=1764039312",
+      "fetched": "2026-12-16"
+    },
+    "https://fleurdumal.com/products/luxe-cheeky-black": {
+      "image": "products/fleur-du-mal-luxe-cheeky-b968a0.jpg",
+      "w": 330,
+      "h": 450,
+      "source": "https://fleurdumal.com/cdn/shop/files/FDM_103125_28394_full_450x450.jpg?v=1764038496",
+      "fetched": "2026-12-16"
+    },
+    "https://www.sophiebuhai.com/products/lou-lou-drop-earrings-in-onyx?variant=23612889862": {
+      "image": "products/sophie-buhai-lou-lou-drop-earrings-1bd524.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://www.sophiebuhai.com/cdn/shop/files/20240905_Lightwork_SophieBuhai_SS25_LuluDropEarrings_Onyx_0342.jpg?v=1726874835",
+      "fetched": "2026-12-16"
+    },
+    "https://www.sophiebuhai.com/products/onyx-division-ring": {
+      "image": "products/sophie-buhai-onyx-division-ring-946abd.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://www.sophiebuhai.com/cdn/shop/files/20240605_Lightwork_SophieBuhai_R25_DivisionRing_Onyx_0191_FINAL_21993b98-716a-475c-8fa0-3b80cc6e6593.jpg?v=1720563506",
+      "fetched": "2026-12-16"
+    },
+    "https://us.jessicamccormack.com/products/moonshine-diamond-necklace": {
+      "image": "products/jessica-mccormack-moonshine-diamond-necklace-ddfab5.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://us.jessicamccormack.com/cdn/shop/files/NE0237YGBDIHAM9999_1-3000x4000_fbbffabd-f575-4849-b638-65c622bc51fe.jpg?v=1738687282&width=1200",
+      "fetched": "2026-12-16"
+    },
+    "https://fleurdumal.com/products/top-stitch-convertible-bra-black": {
+      "image": "products/fleur-du-mal-top-stitch-convertible-bra-f29afb.jpg",
+      "w": 330,
+      "h": 450,
+      "source": "https://fleurdumal.com/cdn/shop/files/FDM_012726_50683_full_57d259cb-2aba-404b-85f6-e2a6d7e9d919_450x450.jpg?v=1790605928",
+      "fetched": "2026-12-16"
+    },
+    "https://www.oliverpeoples.com/en-us/products/0ov5573su-149287": {
+      "image": "products/oliver-peoples-x-khaite-1951c-sunglasses-d1f5bd.jpg",
+      "w": 600,
+      "h": 300,
+      "source": "https://www.oliverpeoples.com/cdn/shop/files/0OV5573SU__149287__P21__shad__qt_fa1b5a1adde17ee598e0bb9cab5c2d8ef120b76baf99acd3401b80e3b8c9f1ff.png?v=1792850668",
+      "fetched": "2026-12-16"
+    },
+    "https://www.wearcommando.com/products/classic-control-bodysuit-1": {
+      "image": "products/commando-classic-control-bodysuit-804827.jpg",
+      "w": 460,
+      "h": 600,
+      "source": "https://www.wearcommando.com/cdn/shop/files/CC115_BLK_Alt_2_LR.jpg?v=1758224713",
+      "fetched": "2026-12-16"
+    },
+    "https://verdura.com/products/night-band-ring": {
+      "image": "products/verdura-night-band-ring-16394e.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://verdura.com/cdn/shop/files/Verdura-Night-and-Day-Band-Ring_Blue-Enamel_1.png?v=1719245081",
+      "fetched": "2026-12-16"
+    },
+    "https://khaite.com/products/marcy-pump-30-in-black": {
+      "image": "products/khaite-marcy-pump-917307.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://khaite.com/cdn/shop/files/MARCY-PUMP-30_BLACK_F2056-1027-200_A.jpg?v=1777501365",
+      "fetched": "2026-12-16"
+    },
+    "https://fleurdumal.com/products/hamptons-bustier-black": {
+      "image": "products/fleur-du-mal-satin-bustier-fa4483.jpg",
+      "w": 330,
+      "h": 450,
+      "source": "https://fleurdumal.com/cdn/shop/files/FDM_102524_89383_full_450x450.jpg?v=1730227656",
+      "fetched": "2026-12-16"
+    },
+    "https://cuyana.com/products/mini-system-tote-croco": {
+      "image": "products/cuyana-mini-system-tote-croco-c2e7e9.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cuyana.com/cdn/shop/files/PDP_2000x2500_FA26_MiniSystemTote_BlackCroco_5047_1024x.jpg?v=1783971190",
+      "fetched": "2026-12-16"
+    },
+    "https://www.jwpei.com/products/carmen-top-handle-bag-green": {
+      "image": "products/jw-pei-carmen-top-handle-bag-2e9c08.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://www.jwpei.com/cdn/shop/files/1779705039620-es8v73kl7la.jpg?v=1779786622&width=1920",
+      "fetched": "2026-12-16"
+    },
+    "https://pomellato.com/en-us/products/nudo-classic-petit-bracelet-pbc1006-o7whr-db0pa": {
+      "image": "products/pomellato-nudo-bracelet-f1dfdc.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://pomellato.com/cdn/shop/files/PBC1006-O7WHR-DB0PA_1_20261216085610.jpg?v=1797412815",
+      "fetched": "2026-12-16"
+    },
+    "https://www.lesilla.com/en-us/products/uma-slingback-140-mm-red-2861v090r1ppkab111": {
+      "image": "products/le-silla-uma-slingback-pumps-fdfe16.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.lesilla.com/cdn/shop/files/CHANEL_KABIR_ROSSO_2861V090R1PPKAB111_1.jpg?v=1773744653",
+      "fetched": "2026-12-16"
+    },
+    "https://www.proenzaschouler.com/products/rocio-cardigan-in-cashmere-teal": {
+      "image": "products/proenza-schouler-rocio-cardigan-in-cashmere-a14286.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0027/1699/1534/files/R2617313-KK025-440_Rocio_20Cardigan_20in_20Cashmere_Teal_V1.jpg?v=1760721915",
+      "fetched": "2026-12-16"
+    },
+    "https://www.davidwebb.com/products/pistil-ring": {
+      "image": "products/david-webb-cocktail-ring-761f63.jpg",
+      "w": 516,
+      "h": 600,
+      "source": "https://www.davidwebb.com/cdn/shop/files/32347R-PYB_cropped_1024x.jpg?v=1794848592",
+      "fetched": "2026-12-16"
+    },
+    "https://schutz-shoes.com/products/maryana-croc-boot-f23-s0172303720117": {
+      "image": "products/schutz-croc-embossed-knee-boots-6e9036.jpg",
+      "w": 413,
+      "h": 600,
+      "source": "https://schutz-shoes.com/cdn/shop/files/S0172303720117_01.jpg?v=1756218895",
+      "fetched": "2026-12-16"
+    },
+    "https://demellierlondon.com/products/the-midi-hudson-black-small-grain": {
+      "image": "products/demellier-the-midi-hudson-0b759f.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://scdn.speedsize.com/3b1a9c38-857f-40c4-8824-32979d6c828f/https://demellierlondon.com/cdn/shop/files/The-Midi-Hudson-crossbody-top-handle-bag-black-small-grain-1_a0b8837a-a795-4aaf-a658-2d22bc643be8.jpg?v=1763485380",
+      "fetched": "2026-12-16"
+    },
+    "https://demellierlondon.com/products/the-hudson-black-small-grain": {
+      "image": "products/demellier-the-hudson-6098d1.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://scdn.speedsize.com/3b1a9c38-857f-40c4-8824-32979d6c828f/https://demellierlondon.com/cdn/shop/files/The-Hudson-work-bag-black-small-grain-1_545158d4-e2ad-4c02-a3d0-cb36385dde75.jpg?v=1763485039",
+      "fetched": "2026-12-16"
+    },
+    "https://www.jessicamccormack.com/products/7-50ct-pear-shaped-diamond-gypset-hoop-earrings": {
+      "image": "products/jessica-mccormack-7-50ct-pear-shaped-diamond-gypset-hoop-ear-effa5c.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.jessicamccormack.com/cdn/shop/files/EAYGBDIPES0750PRproduct1.png?v=1756740083&width=1200",
+      "fetched": "2026-12-16"
+    },
+    "https://www.aldoshoes.com/products/carah-black": {
+      "image": "products/aldo-carah-heels-bec58e.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.aldoshoes.com/cdn/shop/files/product_14539008_carah_black_001-001-043_main_sq_gy.jpg?v=1779854592",
+      "fetched": "2026-12-16"
+    },
+    "https://larroude.com/products/b-larroude-x-nicolo-nana-sandal-gold-specchio": {
+      "image": "products/larroude-larroude-x-nicolo-b-nana-sandal-81e525.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://larroude.com/cdn/shop/files/L608-NANA-GOLD-0025_1_a887b2b6-253b-492b-9528-820f2728b5f2.webp?v=1778263549&width=1200",
+      "fetched": "2026-12-16"
+    },
+    "https://solebliss.com/products/riviera-black-suede": {
+      "image": "products/sole-bliss-riviera-a0fd75.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://solebliss.com/cdn/shop/files/Riviera-Black-Suede.jpg?v=1774892531&width=1200",
+      "fetched": "2026-12-16"
+    },
+    "https://www.aldoshoes.com/products/amilie-medium-red": {
+      "image": "products/aldo-amilie-259522.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.aldoshoes.com/cdn/shop/files/product_14398264_amilie_red_610-002-033_main_sq_gy.jpg?v=1768968154",
+      "fetched": "2026-12-16"
+    },
+    "https://fforme.com/products/lola-top-in-raspberry": {
+      "image": "products/fforme-lola-top-0993e1.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://fforme.com/cdn/shop/files/Fforme_PS27_FF00880-RY2602-516_LOLA.TOP_RASPBERRY_GHOST_0168.jpg?v=1789064423&width=3000",
+      "fetched": "2026-12-16"
+    },
+    "https://www.shopcarelli.com/products/dolly-maxi": {
+      "image": "products/carelli-dolly-maxi-coat-f08b25.jpg",
+      "w": 483,
+      "h": 600,
+      "source": "https://www.shopcarelli.com/cdn/shop/files/DollyMaxi.jpg?v=1794238177",
+      "fetched": "2026-12-16"
+    },
+    "https://khaite.com/products/1961c-in-black-grey": {
+      "image": "products/khaite-x-oliver-peoples-1961c-sunglasses-a07f1c.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://khaite.com/cdn/shop/files/1966C_BLACK_0878_Frame.jpg?v=1747740887",
+      "fetched": "2026-12-16"
+    },
+    "https://us.jessicamccormack.com/products/hex-diamond-ring": {
+      "image": "products/jessica-mccormack-hex-diamond-ring-f6570d.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://us.jessicamccormack.com/cdn/shop/files/RI0198YGWDICAC9999_1-3000x4000_30cd08a2-2bc0-4486-ac3d-dca04859d0c6.jpg?v=1738687282&width=3000",
+      "fetched": "2026-12-16"
+    },
+    "https://www.anitako.com/products/tear-drop-earrings?variant=31305558786181": {
+      "image": "products/anita-ko-claw-earrings-ebbf81.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.anitako.com/cdn/shop/products/TEAR_DROP_EARRINGS_YG_1024x1024.jpg?v=1691773516",
+      "fetched": "2026-12-16"
+    },
+    "https://www.anitako.com/collections/rings/products/oval-diamond-twist-ring?variant=42928209494259": {
+      "image": "products/anita-ko-oval-diamond-twist-ring-f2d101.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.anitako.com/cdn/shop/products/StudioSession-420-3_1024x1024.jpg?v=1658260739",
+      "fetched": "2026-12-16"
+    },
+    "https://www.spinellikilcollin.com/products/alix-platinum-pave": {
+      "image": "products/spinelli-kilcollin-platinum-diamond-ring-e2472b.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://spinellikilcollin.com/cdn/shop/files/Alix_Beige6K.jpg?v=1789573995&width=1400",
+      "fetched": "2026-12-16"
+    },
+    "https://khaite.com/products/colt-wedge-mule-75-in-black": {
+      "image": "products/khaite-colt-wedge-40d513.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://khaite.com/cdn/shop/files/COLT_WEDGE_BLACK_1.jpg?v=1747936876",
+      "fetched": "2026-12-16"
+    },
+    "https://www.modaoperandi.com/women/p/bottega-veneta/cha-cha-mule-sandal-bounty-vinyl-2/624797": {
+      "image": "products/bottega-veneta-heeled-mules-6df970.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/983634/624797/medium_bottega-veneta-white-cha-cha-mule-sandal-bounty-vinyl-2.jpg?_v=0",
+      "fetched": "2026-12-16"
+    },
+    "https://demellierlondon.com/products/the-hudson-black-small-grain?country=US": {
+      "image": "products/demellier-the-hudson-6098d1.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://scdn.speedsize.com/3b1a9c38-857f-40c4-8824-32979d6c828f/https://demellierlondon.com/cdn/shop/files/The-Hudson-work-bag-black-small-grain-1_545158d4-e2ad-4c02-a3d0-cb36385dde75.jpg?v=1763485039",
+      "fetched": "2026-12-16"
     }
   },
   "failed": {
@@ -1064,18 +1323,6 @@
       "file": "data/titles/euphoria.json",
       "tried": "2026-12-12"
     },
-    "https://www.anitako.com/products/tear-drop-earrings?variant=31305558786181": {
-      "reason": "page HTTP 429",
-      "label": "Anita Ko Claw Earrings",
-      "file": "data/appearances/sydney-sweeney.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.anitako.com/collections/rings/products/oval-diamond-twist-ring?variant=42928209494259": {
-      "reason": "page HTTP 429",
-      "label": "Anita Ko Oval Diamond Twist Ring",
-      "file": "data/appearances/sydney-sweeney.json",
-      "tried": "2026-12-12"
-    },
     "https://www.saksfifthavenue.com/product/miu-miu-arcadie-leather-top-handle-bag-0400023025622.html": {
       "reason": "page HTTP 403",
       "label": "Miu Miu Arcadie Leather Top-Handle Bag",
@@ -1086,7 +1333,7 @@
       "reason": "photo HTTP 403",
       "label": "Calzedonia Invisible 20 Denier Sheer Tights",
       "file": "data/appearances/sydney-sweeney.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.versace.com/us/en/medusa-95-tote-bag-black/Variants_Bags_ToteMedusa95.html": {
       "reason": "page HTTP 503",
@@ -1107,10 +1354,10 @@
       "tried": "2026-12-12"
     },
     "https://us.christianlouboutin.com/us_en/miss-z-bianco-lin-bianco-1250916w302.html": {
-      "reason": "page HTTP 403",
-      "label": "Christian Louboutin Miss Z 120mm Patent Leather Pumps",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
+      "label": "Christian Louboutin Miss Z pumps",
       "file": "data/appearances/zendaya.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.coach.com/products/empire-carryall-bag-34/CCM57-B4%2FBK.html": {
       "reason": "no product photo named on the page",
@@ -1137,28 +1384,28 @@
       "tried": "2026-12-12"
     },
     "https://schiaparelli.com/en/products/ju01422824999": {
-      "reason": "page HTTP 429",
+      "reason": "page redirected to https://schiaparelli.com/en (product may be gone)",
       "label": "Schiaparelli Fringed Pencil Skirt",
       "file": "data/appearances/anne-hathaway.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://schiaparelli.com/en/products/pm657500999": {
-      "reason": "page HTTP 429",
+      "reason": "page redirected to https://schiaparelli.com/en (product may be gone)",
       "label": "Schiaparelli Eye Bijou Belt",
       "file": "data/appearances/anne-hathaway.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.bulgari.com/en-us/jewelry/rings/fiorever-ring-white-gold-356916": {
-      "reason": "page HTTP 404",
+      "reason": "page HTTP 403",
       "label": "Bulgari Fiorever Ring",
       "file": "data/appearances/anne-hathaway.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.bulgari.com/en-us/jewelry/earrings/fiorever-earrings-white-gold-356911": {
-      "reason": "no product photo named on the page",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Bulgari Fiorever Earrings",
       "file": "data/appearances/anne-hathaway.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://us.princesspolly.com/products/cielo-mesh-halter-top-red-zebra": {
       "reason": "page HTTP 429",
@@ -1167,16 +1414,16 @@
       "tried": "2026-12-12"
     },
     "https://www.mirrorpalais.com/products/amantes-long-sleeve-top-in-caramelo": {
-      "reason": "page HTTP 429",
-      "label": "Mirror Palais Amantes Long Sleeve Top",
+      "reason": "page redirected to https://www.mirrorpalais.com/ (product may be gone)",
+      "label": "Mirror Palais Amantes long-sleeve",
       "file": "data/appearances/millie-bobby-brown.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.nordstrom.com/s/martine-pointelle-knit-bardot-jumpsuit-with-belt/8880641": {
-      "reason": "no product photo named on the page",
-      "label": "Manière De Voir Martine Pointelle Knit Bardot Jumpsuit with Belt",
+      "reason": "page shows a bot check (javascript challenge, empty title)",
+      "label": "Manière De Voir Pointelle catsuit",
       "file": "data/appearances/millie-bobby-brown.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://brandonblackwood.com/products/paloma-sneaker-heel-black-mesh": {
       "reason": "page HTTP 429",
@@ -1185,16 +1432,10 @@
       "tried": "2026-12-12"
     },
     "https://www.nordstrom.com/s/satin-oversized-tote/8784632": {
-      "reason": "no product photo named on the page",
+      "reason": "page shows a bot check (javascript challenge, empty title)",
       "label": "Donna Karan Satin Oversized Tote",
       "file": "data/appearances/emily-blunt.json",
-      "tried": "2026-12-12"
-    },
-    "https://cuyana.com/products/mini-system-tote-croco": {
-      "reason": "page HTTP 429",
-      "label": "Cuyana Mini System Tote (Croco)",
-      "file": "data/appearances/emily-blunt.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://losangelesapparel.net/products/rlh3012-leather-mini-pencil-skirt?variant=41766426738867": {
       "reason": "page HTTP 429",
@@ -1203,58 +1444,52 @@
       "tried": "2026-12-12"
     },
     "https://www.mytheresa.com/us/en/women/jude-haze-leather-pumps-white-p01171550": {
-      "reason": "no product photo named on the page",
+      "reason": "page shows a bot check",
       "label": "Jude Haze Leather Pumps",
       "file": "data/appearances/tessa-thompson.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://shopattersee.com/products/the-brea-bag-in-satin-cream": {
-      "reason": "page HTTP 429",
+      "reason": "photo HTTP 404",
       "label": "Attersee The Brea Bag in Satin",
       "file": "data/appearances/tessa-thompson.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.eckhauslatta.com/products/gossamer-top-obsidian": {
-      "reason": "no product photo named on the page",
+      "reason": "page HTTP 403",
       "label": "Eckhaus Latta Gossamer Top",
       "file": "data/appearances/tessa-thompson.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.eckhauslatta.com/products/gossamer-skirt-obsidian": {
-      "reason": "no product photo named on the page",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Eckhaus Latta Gossamer Skirt",
       "file": "data/appearances/tessa-thompson.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://us.christianlouboutin.com/us_en/miss-z-black-lin-black-1250939b439.html": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Christian Louboutin Miss Z 100",
       "file": "data/appearances/tessa-thompson.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.harrods.com/en-us/p/christian-louboutin-miss-z-patent-leather-pumps-100-000000000007706960": {
-      "reason": "no product photo named on the page",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Christian Louboutin Miss Z 100",
       "file": "data/appearances/tessa-thompson.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.chanel.com/us/fine-jewelry/p/J65375/lion-solaire-de-chanel-ring/": {
-      "reason": "page title doesn't name the product: \"18K Gold rings - Fine Jewelry | CHANEL\"",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Chanel Lion Solaire de Chanel Ring",
       "file": "data/appearances/jessie-buckley.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://khaite.com/products/hilda-dress-in-black": {
-      "reason": "page HTTP 429",
+      "reason": "page redirected to https://khaite.com/ (product may be gone)",
       "label": "Khaite Hilda Dress",
       "file": "data/appearances/jessie-buckley.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.proenzaschouler.com/products/rocio-cardigan-in-cashmere-teal": {
-      "reason": "page HTTP 429",
-      "label": "Proenza Schouler Rocio Cardigan in Cashmere",
-      "file": "data/appearances/jessie-buckley.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.sandyliang.info/products/ballet-pump-40-in-optic-white": {
       "reason": "page HTTP 429",
@@ -1266,13 +1501,7 @@
       "reason": "page HTTP 403",
       "label": "The Row Parker Bag",
       "file": "data/appearances/ariana-grande.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.therow.com/products/parker-black-ans-1": {
-      "reason": "page HTTP 429",
-      "label": "The Row Parker Bag",
-      "file": "data/appearances/ariana-grande.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://withjean.com/products/luca-dress-black": {
       "reason": "page HTTP 429",
@@ -1280,29 +1509,23 @@
       "file": "data/appearances/margot-robbie.json",
       "tried": "2026-12-12"
     },
-    "https://www.jessicamccormack.com/products/7-50ct-pear-shaped-diamond-gypset-hoop-earrings": {
-      "reason": "page HTTP 429",
-      "label": "Jessica McCormack 7.50ct Pear-Shaped Diamond Gypset Hoop Earrings",
-      "file": "data/appearances/margot-robbie.json",
-      "tried": "2026-12-12"
-    },
     "https://www.mytheresa.com/us/en/women/aquazzura-love-struck-embellished-leather-sandals-silver-p01077839": {
-      "reason": "no product photo named on the page",
-      "label": "Aquazzura Love Struck Sandal 105",
+      "reason": "page shows a bot check",
+      "label": "Aquazzura Love Struck Sandals",
       "file": "data/appearances/margot-robbie.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.farfetch.com/shopping/women/aquazzura-105mm-love-struck-crystal-embellished-sandals-item-31327288.aspx": {
-      "reason": "no product photo named on the page",
-      "label": "Aquazzura Love Struck Sandal 105",
+      "reason": "page HTTP 403",
+      "label": "Aquazzura Love Struck Sandals",
       "file": "data/appearances/margot-robbie.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://us.christianlouboutin.com/us_en/iriza-blush-3130524pk1a.html": {
       "reason": "page HTTP 403",
-      "label": "Christian Louboutin Iriza 100 mm Pumps",
+      "label": "Christian Louboutin Iriza pumps",
       "file": "data/appearances/margot-robbie.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://brionyraymond.com/products/slim-sloan-diamond-ring": {
       "reason": "page HTTP 429",
@@ -1334,29 +1557,11 @@
       "file": "data/titles/the-devil-wears-prada-2.json",
       "tried": "2026-12-12"
     },
-    "https://demellierlondon.com/products/the-hudson-black-small-grain?country=US": {
-      "reason": "page HTTP 429",
-      "label": "DeMellier The Hudson",
-      "file": "data/appearances/meryl-streep.json",
-      "tried": "2026-12-12"
-    },
-    "https://solebliss.com/products/riviera-black-suede": {
-      "reason": "page HTTP 429",
-      "label": "Sole Bliss Riviera",
-      "file": "data/appearances/meryl-streep.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.aldoshoes.com/products/amilie-medium-red": {
-      "reason": "page HTTP 429",
-      "label": "ALDO Amilie",
-      "file": "data/appearances/meryl-streep.json",
-      "tried": "2026-12-12"
-    },
     "https://us.paristexasbrand.com/products/white-leather-bootpxnl01wvtnpbiancoottico": {
-      "reason": "page HTTP 429",
+      "reason": "page title doesn't name the product: \"Leather boot- Paris Texas\"",
       "label": "Paris Texas Nadia Boot",
       "file": "data/appearances/florence-pugh.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.net-a-porter.com/en-us/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986": {
       "reason": "page HTTP 403",
@@ -1382,35 +1587,23 @@
       "file": "data/titles/nobody-wants-this.json",
       "tried": "2026-12-12"
     },
-    "https://demellierlondon.com/products/the-midi-hudson-black-small-grain": {
-      "reason": "page HTTP 429",
-      "label": "DeMellier The Midi Hudson",
-      "file": "data/appearances/kristen-bell.json",
-      "tried": "2026-12-12"
-    },
     "https://www.mytheresa.com/us/en/women/demellier-hudson-medium-leather-tote-bag-black-p01076261": {
       "reason": "page title doesn't name the product: \"Women's Luxury Fashion & Designer Shopping | Mytheresa\"",
       "label": "DeMellier The Midi Hudson",
       "file": "data/appearances/kristen-bell.json",
       "tried": "2026-12-12"
     },
-    "https://demellierlondon.com/products/the-hudson-black-small-grain": {
-      "reason": "page HTTP 429",
-      "label": "DeMellier The Hudson",
-      "file": "data/appearances/kristen-bell.json",
-      "tried": "2026-12-12"
-    },
     "https://www.mytheresa.com/us/en/women/balenciaga-duchesse-leather-pumps-black-p01159695": {
-      "reason": "page title doesn't name the product: \"Women's Luxury Fashion & Designer Shopping | Mytheresa\"",
+      "reason": "page shows a bot check",
       "label": "Balenciaga Duchesse Leather Pumps",
       "file": "data/appearances/lily-collins.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.ysl.com/en-us/pr/laced-romper-in-silk-crepe-muslin-851199Y720W5697.html": {
       "reason": "page HTTP 403",
-      "label": "Saint Laurent Laced Romper in Silk Crepe Muslin",
+      "label": "Saint Laurent Laced Romper",
       "file": "data/appearances/lily-collins.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.alexandermcqueen.com/en-us/pr/country-check-waistcoat-857873QJAFR9101.html": {
       "reason": "page HTTP 404",
@@ -1419,70 +1612,52 @@
       "tried": "2026-12-12"
     },
     "https://www.ysl.com/en-us/pr/gio-belt-in-box-leather-788067BOO0J1000.html": {
-      "reason": "page HTTP 403",
-      "label": "Saint Laurent Gio Belt in Box Leather",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
+      "label": "Saint Laurent Gio Belt",
       "file": "data/appearances/lily-collins.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.ysl.com/en-us/pr/sl-557-shade-713740Y99011000.html": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Saint Laurent SL 557 Shade",
       "file": "data/appearances/selena-gomez.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://us.christianlouboutin.com/us_en/erozee-black-lin-black-1260293b439.html": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Christian Louboutin Erozee 100mm Pumps",
       "file": "data/appearances/selena-gomez.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.saksfifthavenue.com/product/christian-louboutin-erozee-100mm-patent-leather-pumps-0400026011706.html": {
       "reason": "page HTTP 403",
       "label": "Christian Louboutin Erozee 100mm Pumps",
       "file": "data/appearances/selena-gomez.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.manoloblahnik.com/us/bb-67045.html": {
-      "reason": "page title doesn't name the product: \"BB\"",
+      "reason": "page HTTP 403",
       "label": "Manolo Blahnik BB Pointed Toe Pumps",
       "file": "data/appearances/selena-gomez.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.jwpei.com/products/carmen-top-handle-bag-green": {
-      "reason": "page HTTP 429",
-      "label": "JW Pei Carmen Top Handle Bag",
-      "file": "data/appearances/jenna-ortega.json",
-      "tried": "2026-12-12"
-    },
-    "https://pomellato.com/en-us/products/nudo-classic-petit-bracelet-pbc1006-o7whr-db0pa": {
-      "reason": "page HTTP 429",
-      "label": "Pomellato Nudo Classic & Petit Bracelet",
-      "file": "data/appearances/jenna-ortega.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.lesilla.com/en-us/products/uma-slingback-140-mm-red-2861v090r1ppkab111": {
-      "reason": "page HTTP 429",
-      "label": "Le Silla Uma Slingback 140 mm",
-      "file": "data/appearances/jenna-ortega.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.net-a-porter.com/en-us/shop/product/victoria-beckham/clothing/blazers/twill-blazer/1647597357045888": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Victoria Beckham Twill blazer",
       "file": "data/appearances/reese-witherspoon.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.celine.com/en-us/celine-shop-women/handbags/camille/small-camille-16-soft-bag-in-smooth-calfskin-120693FX9.04LU.html": {
       "reason": "page HTTP 403",
       "label": "Celine Small Camille 16 Soft Bag in Smooth Calfskin",
       "file": "data/appearances/reese-witherspoon.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://us.louisvuitton.com/eng-us/products/speedy-cargo-vibe-h34-nvprod6090079v/M12934": {
       "reason": "page HTTP 403",
       "label": "Louis Vuitton Speedy Cargo Vibe",
       "file": "data/appearances/ana-de-armas.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.loewe.com/usa/en/women/womenswear/knitwear/scarf-sweater-in-wool/S359Y14KI6-5114.html": {
       "reason": "page HTTP 404",
@@ -1503,34 +1678,22 @@
       "tried": "2026-12-12"
     },
     "https://www.mytheresa.com/us/en/women/chloe-pointelle-scalloped-cotton-cardigan-white-p01167205": {
-      "reason": "page title doesn't name the product: \"Women's Luxury Fashion & Designer Shopping | Mytheresa\"",
+      "reason": "page shows a bot check",
       "label": "Chloé Pointelle scalloped cotton cardigan",
       "file": "data/appearances/anne-hathaway.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.revolve.com/helsa-the-little-teacup-dress-in-black/dp/HLSA-WD249/": {
-      "reason": "fetch failed",
+      "reason": "fetch failed: The operation was aborted due to timeout",
       "label": "Helsa The Little Teacup Dress",
       "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://betseyjohnson.com/products/bria01s5-pink-multi": {
-      "reason": "page HTTP 429",
+      "reason": "page redirected to https://betseyjohnson.com/ (product may be gone)",
       "label": "Betsey Johnson Briar slingback pumps",
       "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-12"
-    },
-    "https://larroude.com/products/b-larroude-x-nicolo-nana-sandal-gold-specchio": {
-      "reason": "page HTTP 429",
-      "label": "Larroudé Larroudé x Nicolò B. Nana Sandal",
-      "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.aldoshoes.com/products/carah-black": {
-      "reason": "page HTTP 429",
-      "label": "Aldo Carah heels",
-      "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.fwrd.com/product-staud-lucca-mini-dress-in-on-the-vine-black/STAD-WD307/": {
       "reason": "fetch failed",
@@ -1566,67 +1729,49 @@
       "reason": "page HTTP 403",
       "label": "Chanel Patent Calfskin Mules",
       "file": "data/appearances/ella-beatty.json",
-      "tried": "2026-12-12"
-    },
-    "https://www.shopcarelli.com/products/dolly-maxi": {
-      "reason": "page HTTP 429",
-      "label": "Carelli Dolly Maxi Coat",
-      "file": "data/appearances/sarah-pidgeon.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.chanel.com/us/fashion/p/AS6234B24979UA692/maxi-flapbag-tweed-mixed-fibers-gold-tone-metal/": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Chanel Maxi Flap Bag",
       "file": "data/appearances/sarah-pidgeon.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.chanel.com/us/eyewear/p/A71780X02016S501155NOCCI/rectangle-sunglasses-black/": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Chanel Rectangle Sunglasses",
       "file": "data/appearances/sarah-pidgeon.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.chanel.com/us/fashion/p/AS6014B23051U5763/evening-bag-strass-imitation-pearls-gold-tone-metal/": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Chanel Evening Bag",
       "file": "data/appearances/sarah-pidgeon.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.chanel.com/us/fine-jewelry/p/J13039/bouton-de-camelia-ring/": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Chanel Bouton de Camélia Ring",
       "file": "data/appearances/sarah-pidgeon.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.loewe.com/usa/en/women/bags/amazona/small-amazona-180-bag-in-suede/A039AS0X02-0090.html": {
       "reason": "photo HTTP 403",
       "label": "Loewe Small Amazona 180 Bag",
       "file": "data/appearances/sarah-pidgeon.json",
-      "tried": "2026-12-12"
-    },
-    "https://khaite.com/products/1961c-in-black-grey": {
-      "reason": "page HTTP 429",
-      "label": "Khaite x Oliver Peoples 1961C Sunglasses",
-      "file": "data/appearances/sarah-pidgeon.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.farfetch.com/shopping/women/aquazzura-70mm-francoise-pointed-toe-ankle-boots-item-31968215.aspx": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Aquazzura Francoise Boots",
       "file": "data/appearances/sarah-pidgeon.json",
-      "tried": "2026-12-12"
+      "tried": "2026-12-16"
     },
     "https://www.chanel.com/us/watches/p/H9857/premiere-ribbon-red-watch/": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Chanel Première Ribbon Red Watch",
       "file": "data/appearances/sarah-pidgeon.json",
-      "tried": "2026-12-12"
-    },
-    "https://fforme.com/products/lola-top-in-raspberry": {
-      "reason": "page HTTP 429",
-      "label": "Fforme Lola Top",
-      "file": "data/appearances/michelle-pfeiffer.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://fforme.com/products/cori-skirt-in-raspberry": {
       "reason": "page HTTP 429",
@@ -1635,16 +1780,16 @@
       "tried": "2026-12-13"
     },
     "https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/biker-jackets/belted-leather-jacket/1647597357891029": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Saint Laurent Belted leather jacket",
       "file": "data/appearances/michelle-pfeiffer.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.harrods.com/en-us/p/000000000007721037": {
       "reason": "page HTTP 403",
       "label": "Saint Laurent A-line skirt",
       "file": "data/appearances/michelle-pfeiffer.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://khaite.com/products/ryden-pant-in-black-velvet": {
       "reason": "page HTTP 429",
@@ -1664,24 +1809,6 @@
       "file": "data/appearances/dakota-johnson.json",
       "tried": "2026-12-13"
     },
-    "https://colleenallen.com/products/draped-lace-dress-antique-ivory": {
-      "reason": "page HTTP 429",
-      "label": "Colleen Allen Draped Lace Dress",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
-    "https://fleurdumal.com/products/luxe-triangle-bra-black": {
-      "reason": "page HTTP 429",
-      "label": "Fleur du Mal Luxe Triangle Bra",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
-    "https://fleurdumal.com/products/luxe-cheeky-black": {
-      "reason": "page HTTP 429",
-      "label": "Fleur du Mal Luxe Cheeky",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
     "https://toteme.com/en-us/products/everyday-dress-black": {
       "reason": "page HTTP 429",
       "label": "Toteme Everyday Dress",
@@ -1689,58 +1816,28 @@
       "tried": "2026-12-13"
     },
     "https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/midi-dresses/lotte-wool-and-silk-blend-midi-dress/46376663162958264": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Khaite Lotte Dress",
       "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.net-a-porter.com/en-us/shop/product/metier/bags/cross-body/stowaway-leather-trimmed-satin-shoulder-bag/1647597352792283": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Métier Stowaway Crossbody",
       "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
-    "https://www.sophiebuhai.com/products/lou-lou-drop-earrings-in-onyx?variant=23612889862": {
-      "reason": "page HTTP 429",
-      "label": "Sophie Buhai Lou Lou Drop Earrings",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
-    "https://www.sophiebuhai.com/products/onyx-division-ring": {
-      "reason": "page HTTP 429",
-      "label": "Sophie Buhai Onyx Division Ring",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
-    "https://us.jessicamccormack.com/products/moonshine-diamond-necklace": {
-      "reason": "page HTTP 429",
-      "label": "Jessica McCormack Moonshine Diamond Necklace",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
-    "https://fleurdumal.com/products/top-stitch-convertible-bra-black": {
-      "reason": "page HTTP 429",
-      "label": "Fleur du Mal Top Stitch Convertible Bra",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
-    "https://www.oliverpeoples.com/en-us/products/0ov5573su-149287": {
-      "reason": "page HTTP 429",
-      "label": "Oliver Peoples x Khaite 1951C Sunglasses",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.ferragamo.com/shop/us/en/women/ready-to-wear-women/g-782706": {
       "reason": "page HTTP 403",
       "label": "Ferragamo Single Breasted Blazer",
       "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.ferragamo.com/shop/us/en/women/ready-to-wear-women/s-782793": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Ferragamo Bouclé Mini Skirt",
       "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.ferragamo.com/shop/us/en/women/shoes/pumps/eva-x5-762434": {
       "reason": "page HTTP 403",
@@ -1748,35 +1845,17 @@
       "file": "data/appearances/dakota-johnson.json",
       "tried": "2026-12-13"
     },
-    "https://www.wearcommando.com/products/classic-control-bodysuit-1": {
-      "reason": "page HTTP 429",
-      "label": "Commando Classic Control Bodysuit",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
-    "https://khaite.com/products/colt-wedge-mule-75-in-black": {
-      "reason": "page HTTP 429",
-      "label": "Khaite Colt Wedge",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
     "https://www.tiffany.com/jewelry/necklaces-pendants/elsa-peretti-bean-design-necklace-70881047/": {
       "reason": "page HTTP 403",
       "label": "Tiffany & Co. Pendant necklace",
       "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.net-a-porter.com/en-us/shop/product/jimmy-choo/bags/tote-bags/bon-bon-velvet-bucket-bag/17428787258948701": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Jimmy Choo Bon Bon Velvet Bucket Bag",
       "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
-    },
-    "https://verdura.com/products/night-band-ring": {
-      "reason": "page HTTP 429",
-      "label": "Verdura Night Band Ring",
-      "file": "data/appearances/dakota-johnson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.monicarichkosann.com/products/adventure-compass-and-anna-locket-charm-necklace": {
       "reason": "page HTTP 429",
@@ -1785,20 +1864,14 @@
       "tried": "2026-12-13"
     },
     "https://www.nordstrom.com/s/cha-cha-slide-sandal-women/7710862?color=WHITE": {
-      "reason": "no product photo named on the page",
+      "reason": "page shows a bot check (javascript challenge, empty title)",
       "label": "Bottega Veneta Heeled mules",
       "file": "data/appearances/nicole-kidman.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.bloomingdales.com/shop/product/roberto-coin-18k-rose-gold-venetian-princess-black-white-diamond-drop-earrings?ID=3484201": {
       "reason": "page HTTP 403",
       "label": "Roberto Coin Diamond earrings",
-      "file": "data/appearances/nicole-kidman.json",
-      "tried": "2026-12-13"
-    },
-    "https://www.modaoperandi.com/women/p/bottega-veneta/cha-cha-mule-sandal-bounty-vinyl-2/624797": {
-      "reason": "page title doesn't name the product: \"Cha-Cha Vinyl Sandals By Bottega Veneta | Moda Operandi\"",
-      "label": "Bottega Veneta Heeled mules",
       "file": "data/appearances/nicole-kidman.json",
       "tried": "2026-12-13"
     },
@@ -1826,12 +1899,6 @@
       "file": "data/titles/yellowstone.json",
       "tried": "2026-12-13"
     },
-    "https://khaite.com/products/marcy-pump-30-in-black": {
-      "reason": "page HTTP 429",
-      "label": "Khaite Marcy Pump",
-      "file": "data/appearances/ella-rubin.json",
-      "tried": "2026-12-13"
-    },
     "https://www.net-a-porter.com/en-us/shop/product/khaite/shoes/mid-heel/marcy-leather-pumps/46376663163090016": {
       "reason": "page HTTP 403",
       "label": "Khaite Marcy Pump",
@@ -1842,13 +1909,7 @@
       "reason": "page HTTP 403",
       "label": "Coach Tabby",
       "file": "data/appearances/elle-fanning.json",
-      "tried": "2026-12-13"
-    },
-    "https://fleurdumal.com/products/hamptons-bustier-black": {
-      "reason": "page HTTP 429",
-      "label": "Fleur du Mal Hamptons Bustier",
-      "file": "data/appearances/elle-fanning.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.coach.com/products/chain-tabby-shoulder-bag/CY919-B4PUB.html": {
       "reason": "page HTTP 403",
@@ -1857,28 +1918,22 @@
       "tried": "2026-12-13"
     },
     "https://www.tiffany.com/jewelry/earrings/tiffany-hardwear-link-earrings-68533651": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Tiffany & Co. Large Link Earrings",
       "file": "data/appearances/teyana-taylor.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.tiffany.com/jewelry/earrings/tiffany-hardwear-18k-yellow-gold-earrings-73584531.html": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Tiffany & Co. Link Earrings",
       "file": "data/appearances/teyana-taylor.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.tiffany.com/jewelry/necklaces-pendants/tiffany-hardwear-18k-yellow-gold-necklaces-pendants-1365317471.html": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Tiffany & Co. Lariat Necklace",
       "file": "data/appearances/teyana-taylor.json",
-      "tried": "2026-12-13"
-    },
-    "https://www.spinellikilcollin.com/products/alix-platinum-pave": {
-      "reason": "page HTTP 429",
-      "label": "Spinelli Kilcollin Platinum diamond ring",
-      "file": "data/appearances/teyana-taylor.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://shopmiracleeye.com/products/jane-overall-in-marigold": {
       "reason": "page HTTP 429",
@@ -1887,40 +1942,34 @@
       "tried": "2026-12-13"
     },
     "https://www.prada.com/us/en/p/suede-slingback-pumps/1I675O_008_F0030_F_075": {
-      "reason": "fetch failed",
+      "reason": "fetch failed: The operation was aborted due to timeout",
       "label": "Prada Suede slingback pumps",
       "file": "data/appearances/maya-hawke.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/shoes/brogues/leather-brogues/46376663163199086": {
       "reason": "page HTTP 403",
       "label": "Bottega Veneta Leather Brogues",
       "file": "data/appearances/charlize-theron.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.fwrd.com/product-manolo-blahnik-leva-105-sandal-in-bright-red/MNIF-WZ349/": {
-      "reason": "fetch failed",
+      "reason": "fetch failed: The operation was aborted due to timeout",
       "label": "Manolo Blahnik Leva",
       "file": "data/appearances/scarlett-johansson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.prada.com/us/en/p/prada-re-edition-2005-re-nylon-and-saffiano-mini-bag/1N204P_R064_F0WZT": {
-      "reason": "fetch failed",
+      "reason": "fetch failed: The operation was aborted due to timeout",
       "label": "Prada Re-Edition 2005 Re-Nylon and Saffiano Mini Bag",
       "file": "data/appearances/scarlett-johansson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.prada.com/us/en/p/polka-dot-silk-chiffon-shirt-dress/P3P78G_17LD_F0002_S_OOO": {
-      "reason": "fetch failed",
+      "reason": "fetch failed: The operation was aborted due to timeout",
       "label": "Prada Polka-dot silk chiffon shirt dress",
       "file": "data/appearances/scarlett-johansson.json",
-      "tried": "2026-12-13"
-    },
-    "https://us.jessicamccormack.com/products/hex-diamond-ring": {
-      "reason": "page HTTP 429",
-      "label": "Jessica McCormack Hex Diamond Ring",
-      "file": "data/appearances/scarlett-johansson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.patou.com/en-us/products/halterneck-dress-bright-orange": {
       "reason": "page HTTP 429",
@@ -1932,7 +1981,7 @@
       "reason": "page HTTP 403",
       "label": "Jacquemus Strapless bustier gown",
       "file": "data/appearances/anya-taylor-joy.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.politeworldwide.com/products/utopia-hand-painted-shirt": {
       "reason": "page HTTP 429",
@@ -1947,10 +1996,10 @@
       "tried": "2026-12-13"
     },
     "https://www.net-a-porter.com/product/36856120585577434": {
-      "reason": "page HTTP 403",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Christian Louboutin Rosalie sandals",
       "file": "data/appearances/simone-ashley.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.mytheresa.com/us/en/women/gabriela-hearst-angela-wool-blazer-black-p00756123": {
       "reason": "page title doesn't name the product: \"Women's Luxury Fashion & Designer Shopping | Mytheresa\"",
@@ -2000,23 +2049,11 @@
       "file": "data/titles/running-point.json",
       "tried": "2026-12-13"
     },
-    "https://www.davidwebb.com/products/pistil-ring": {
-      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
-      "label": "David Webb Cocktail ring",
-      "file": "data/appearances/kate-hudson.json",
-      "tried": "2026-12-13"
-    },
-    "https://schutz-shoes.com/products/maryana-croc-boot-f23-s0172303720117": {
-      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
-      "label": "Schutz Croc-embossed knee boots",
-      "file": "data/appearances/kate-hudson.json",
-      "tried": "2026-12-13"
-    },
     "https://www.tiffany.com/jewelry/necklaces-pendants/elsa-peretti-scorpion-necklace-74356281": {
-      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Tiffany & Co. Elsa Peretti Scorpion Necklace",
       "file": "data/appearances/kate-hudson.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://iamgia.com/products/lucid-top-purple": {
       "reason": "page HTTP 429",
@@ -2055,10 +2092,10 @@
       "tried": "2026-12-13"
     },
     "https://us.louisvuitton.com/eng-us/products/alma-trunk-pm-monogram-nvprod7150032v/M27216": {
-      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Louis Vuitton Alma Trunk PM",
       "file": "data/appearances/emma-stone.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.fwrd.com/product-khaite-davin-cashmere-sweater-top-in-zest/KTAH-WK168/": {
       "reason": "fetch failed",
@@ -2067,10 +2104,10 @@
       "tried": "2026-12-13"
     },
     "https://mariamcmanus.com/products/lace-bias-skirt-in-ivory": {
-      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "reason": "page redirected to https://mariamcmanus.com/ (product may be gone)",
       "label": "Maria McManus Lace-trimmed slip skirt",
       "file": "data/appearances/emma-stone.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     },
     "https://www.fwrd.com/product-khaite-sue-jacket-in-toffee/KTAH-WO91/": {
       "reason": "fetch failed",
@@ -2079,10 +2116,10 @@
       "tried": "2026-12-13"
     },
     "https://www.fwrd.com/product-khaite-loxley-skirt-in-toffee/KTAH-WQ56/": {
-      "reason": "fetch failed",
+      "reason": "fetch failed: The operation was aborted due to timeout",
       "label": "Khaite Loxley skirt",
       "file": "data/appearances/emma-stone.json",
-      "tried": "2026-12-13"
+      "tried": "2026-12-16"
     }
   }
 }
