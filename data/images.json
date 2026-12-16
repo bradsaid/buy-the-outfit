@@ -1386,6 +1386,13 @@
       "h": 358,
       "source": "https://peels.nyc/cdn/shop/products/zfull_grande.jpg?v=1632930534",
       "fetched": "2026-12-16"
+    },
+    "https://nour-hammour.com/products/sofie-noir-classique": {
+      "image": "products/nour-hammour-sofie-shearling-jacket-faa6be.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://nour-hammour.com/cdn/shop/files/SOFIE_NOIR_CLASSIQUE_PACKSHOT_2_grande.jpg?v=1789995390",
+      "fetched": "2026-12-16"
     }
   },
   "failed": {
