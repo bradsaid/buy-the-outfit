@@ -23,7 +23,8 @@
           "source_quote": "Alexa Demie viste 'vintage' Bob Mackie y zapatos Erozee de Christian Louboutin.",
           "source_where": "caption",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "dress",
@@ -39,7 +40,8 @@
           "source_quote": "For the hotly anticipated affair, the 35-year-old actress delved into the sequinned Bob Mackie vault, slipping into a silver, gold and black chevron-striped gown featuring a strapless silhouette (a Mackie signature) and a plunging bust.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     }

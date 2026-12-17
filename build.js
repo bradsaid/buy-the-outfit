@@ -265,6 +265,9 @@ function build() {
   function makeItems(rawItems, look, where) {
     const dept = (look.celeb && look.celeb.department) || 'women';
     return (rawItems || []).filter((it, ii) => {
+      // listed:false keeps the piece in the data and drops it from the site. Sold-out
+      // pieces that still have a store page are not flagged, so they stay.
+      if (it.listed === false) return false;
       if (!isHttp(it.source)) { warnings.push(`${where}, item ${ii + 1} (${it.brand} ${it.name}) has no source; left off the site`); return false; }
       if (!STATUS[it.status]) { warnings.push(`${where}: ${it.brand} ${it.name} has unknown status "${it.status}"`); it.status = 'identified'; }
       if (!CATS[it.category]) { warnings.push(`${where}: ${it.brand} ${it.name} has unknown category "${it.category}"`); it.category = 'other'; }

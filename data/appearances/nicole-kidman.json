@@ -41,7 +41,8 @@
           "source_quote": "Styled by Jason Bolden, Kidman elevated her look with a bold mix of Roberto Coin designs. She wore an 18K yellow gold and diamond ring-and-bangle pairing from the new Cobra Collection ($39,900), complemented by a Classic Diamond rose gold ring ($7,300).",
           "source_where": "brand",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "earrings",
@@ -57,7 +58,8 @@
           "source_quote": "Styled by Jason Bolden, Kidman elevated her look with a bold mix of Roberto Coin designs. … She completed the look with 18K rose gold diamond drop earrings from the Florentine Collection ($10,360).",
           "source_where": "brand",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "top",
@@ -73,7 +75,8 @@
           "source_quote": "Kidman’s glistening mesh top from Fendi’s fall 2026 couture runway was embroidered with elaborate beads that gave it a chain-link effect.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "pants",
@@ -89,7 +92,8 @@
           "source_quote": "Kidman’s glistening mesh top from Fendi’s fall 2026 couture runway was embroidered with elaborate beads that gave it a chain-link effect. … Styled by Jason Bolden, Kidman stayed true to the runway’s nude bralette, ivory-toned sandals, and pleated cream trousers.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -115,7 +119,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "note": "Woman & Home links Jacquemus's UK page (code 251SK076-1519-990). The US address was never seen on a page and jacquemus.com refuses us, so no link."
+          "note": "Woman & Home links Jacquemus's UK page (code 251SK076-1519-990). The US address was never seen on a page and jacquemus.com refuses us, so no link.",
+          "listed": false
         }
       ]
     },
@@ -231,7 +236,8 @@
           "source_quote": "On Nicole Kidman: Valentino Top in Light Double Splittable Gabardine ($2200)",
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "skirt",
@@ -247,7 +253,8 @@
           "source_quote": "On Nicole Kidman: Valentino Top in Light Double Splittable Gabardine ($2200) and Light Double Splittable Gabardine Midi Skirt ($3500)",
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "shoes",
@@ -263,7 +270,8 @@
           "source_quote": "Charles & Keith Flor Rose-Heel Slingback Pumps ($73)",
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -307,7 +315,8 @@
           "source_quote": "Oscar and Emmy winner Nicole Kidman shined wearing Roberto Coin jewelry at a very special evening honoring the actress for her exceptional range of work. … She was wearing 18k White Gold and Diamond Cobra Earrings ($25,500.00)",
           "source_where": "brand",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "ring",
@@ -323,7 +332,8 @@
           "source_quote": "Oscar and Emmy winner Nicole Kidman shined wearing Roberto Coin jewelry at a very special evening honoring the actress for her exceptional range of work. … She was wearing 18k White Gold and Diamond Cobra Earrings ($25,500.00) 18K Yellow Gold and Diamond Domino Ring ($12,000.00)",
           "source_where": "brand",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "dress",
@@ -339,7 +349,8 @@
           "source_quote": "And she looked every inch the Hollywood icon on the night, wearing a glamorous custom Balenciaga look from the Fall '24 collection. The fitted gown was embroidered with gold sequins and featured a long train.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "People"
+          "original_publisher": "People",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -355,7 +366,8 @@
           "source_quote": "Kidman teamed the showstopper look with black pumps, also from Balenciaga.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "People"
+          "original_publisher": "People",
+          "listed": false
         },
         {
           "category": "watch",
@@ -371,7 +383,8 @@
           "source_quote": "OMEGA congratulates friend and brand ambassador Nicole Kidman for her well-earned AFI Life Achievement Award. … Nicole Kidman wearing her special 26 mm De Ville Mini Trésor in Moonshine™ Gold.",
           "source_where": "caption",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     }

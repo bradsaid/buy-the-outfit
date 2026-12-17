@@ -36,7 +36,8 @@
           "alt_urls": [],
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     },
@@ -59,7 +60,8 @@
           "source": "https://whowhatwear.com/blonde-movie-costume-designer-interview",
           "source_note": "Costume designer Jennifer Johnson to Who What Wear (Erin Fitzpatrick), Oct 2022.",
           "source_quote": "I love that nude souffle and silk chiffon beaded dress that Orry-Kelly originally designed.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     },
@@ -82,7 +84,8 @@
           "source": "https://newsletter.oscars.org/features/blonde-costume-design-jennifer-johnson-interview",
           "source_note": "A.frame (Academy) interview with Jennifer Johnson, Sep 28, 2022, lists the Gentlemen Prefer Blondes pink gown among the recreations.",
           "source_quote": "Johnson's design team ultimately put together more than 100 costume changes for Marilyn (played in the film by Ana de Armas ), including the pink gown from Gentlemen Prefer Blondes and the white dress from The Seven Year Itch , originally designed by the legendary William Travilla.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "jewelry",
@@ -98,7 +101,8 @@
           "source_quote": "What brands did you use, or was the jewelry custom-made? … He had a collection of bits and pieces some belonging to Catherine Denueve—it was beautiful in quality and most importantly fake, so no armed guard!",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     },
@@ -121,7 +125,8 @@
           "source": "https://newsletter.oscars.org/features/blonde-costume-design-jennifer-johnson-interview",
           "source_note": "Jennifer Johnson to A.frame, Sep 28, 2022 (describes the fitting; the article does not detail construction)",
           "source_quote": "The funny story was when she tried on the dress that Marilyn wears in Niagara , that pink dress.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     },
@@ -144,7 +149,8 @@
           "source": "https://whowhatwear.com/blonde-movie-costume-designer-interview",
           "source_note": "Costume designer Jennifer Johnson to Who What Wear, Oct 2022: 'the everyday uniforms of Capri pants', cut by cutter-fitter Lydia Jakubowski.",
           "source_quote": "Lydia Jakubowski was our incredible full-time cutter fitter who made so many things including her wedding dress and the everyday uniforms of Capri pants-those outfits are so special too.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     }

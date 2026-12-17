@@ -32,7 +32,8 @@
           "source_quote": "She pairs an Aritzia Wilfred Generation dark navy pinstripe blazer with a wider pinstripe mini skirt.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "skirt",
@@ -48,7 +49,8 @@
           "source_quote": "Reflecting a NYC, always-on-the-move sense of dressing, the costume designer teamed the navy pinstripe blazer with a black, wide-striped mini skirt from a Versace suit and a white satin Banana Republic blouse.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "top",
@@ -64,7 +66,8 @@
           "source_quote": "Reflecting a NYC, always-on-the-move sense of dressing, the costume designer teamed the navy pinstripe blazer with a black, wide-striped mini skirt from a Versace suit and a white satin Banana Republic blouse.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "tights",
@@ -80,7 +83,8 @@
           "source_quote": "For Materialists, the look was “Frankensteined” from several pieces: a vintage Versace skirt, an oversized Aritzia blazer, and a Banana Republic blouse, topped off with Wolford tights and Paris Texas boots that Johnson had found.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "boots",
@@ -97,7 +101,8 @@
           "source_quote": "The white silk blouse and and Paris Texas Anja boots give the corporate-chic outfit an edgier look, while the Hereu Calellia bag (worn by Lucy throughout the film) is a staple we’ll be adding to our capsule wardrobe asap.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "bag",
@@ -162,7 +167,8 @@
           "source_quote": "She wears it with Bottega Veneta's Silver Knot Heel Sandals.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "necklace",
@@ -178,7 +184,8 @@
           "source_quote": "Matchmaker Lucy opts for the statement silhouette, paired with Bottega Veneta Knot sandals and a Cascade Oval Hinge Collar necklace from Meuchner, as her wedding guest outfit of choice.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -204,7 +211,8 @@
           "source_quote": "Lucy’s delicately ruffled floral Dôen top, Nili Lotan straight-leg jeans, and Loeffler Randall mules feel sentimental and hopeful.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "jeans",
@@ -240,7 +248,8 @@
           "source_quote": "Lucy’s delicately ruffled floral Dôen top, Nili Lotan straight-leg jeans, and Loeffler Randall mules feel sentimental and hopeful.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -286,7 +295,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "candidate_url": "https://www.converse.com/shop/p/chuck-taylor-all-star-unisex-low-top-shoe/M9166.html"
+          "candidate_url": "https://www.converse.com/shop/p/chuck-taylor-all-star-unisex-low-top-shoe/M9166.html",
+          "listed": false
         }
       ]
     }

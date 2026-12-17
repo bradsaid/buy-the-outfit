@@ -23,7 +23,8 @@
           "source_where": "brand",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "candidate_url": "https://tylerellis.com/products/suzannah-clutch-8"
+          "candidate_url": "https://tylerellis.com/products/suzannah-clutch-8",
+          "listed": false
         },
         {
           "category": "dress",
@@ -39,7 +40,8 @@
           "source_quote": "On the 76th annual Primetime Emmy Awards red carpet, the Hacks star, 72, looked elegant in a custom couture gown by Laura Basci.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "People"
+          "original_publisher": "People",
+          "listed": false
         },
         {
           "category": "jewelry",
@@ -55,7 +57,8 @@
           "source_quote": "The actress accessorized her look with jewelry by Rahaminov Diamonds, silver pointed-toe shoes and a navy clutch purse.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "People"
+          "original_publisher": "People",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -71,7 +74,8 @@
           "source_quote": "The actress accessorized her look with jewelry by Rahaminov Diamonds, silver pointed-toe shoes and a navy clutch purse.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "People"
+          "original_publisher": "People",
+          "listed": false
         }
       ]
     }

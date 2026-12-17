@@ -22,7 +22,8 @@
           "checked_on": "2026-12-12",
           "checked_by": "human",
           "source_quote": "For a Dec. 10 screening and Q&A at New York’s Paley Museum, Collins wore the Antoinette Mini Dress by İlkyaz Özel.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -54,7 +55,8 @@
           "source": "https://wwd.com/pop-culture/celebrity-news/lily-collins-ilkya-ozel-dress-emily-in-paris-paley-museum-1239492023/",
           "source_note": "WWD (Julia Teti), identified as Wolford sheer black tights, Dec 2026",
           "source_quote": "Collins also wore a pair of Wolford sheer black tights and completed the look with a set of mules courtesy of Gianvito Rossi.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "photo": "https://commons.wikimedia.org/wiki/File:Lily_Collins_Emily_in_Paris.jpg",
@@ -115,7 +117,8 @@
           "source_quote": "Below, charcoal pleated trousers and black Rockstud pumps keep the mood grounded.",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     },
@@ -140,7 +143,8 @@
           "source_quote": "Lily Collins arrived at the King's Trust Celebration in a gold Carolina Herrera gown.",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -154,7 +158,8 @@
           "source": "https://wwd.com/footwear-news/shoe-trends/lily-collins-gold-heels-kings-trust-celebration-1238950323/",
           "source_note": "Footwear News (Maggie Clancy), identified by name and price, May 2026",
           "source_quote": "Collins gave the gold-heel run its barest shape in Jimmy Choo ’s Jenn 100 Gold Metallic Nappa Leather Sandals.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     },
@@ -177,7 +182,8 @@
           "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-high-vamp-heel-trend-balenciaga-cut-out-dress-emily-in-paris/",
           "source_note": "Marie Claire, Apr 2026. Review (Dec 14): the caption describes the dress on Balenciaga's Winter 2026 runway and is not a store link, so the dress stays unlinked.",
           "source_quote": "Lily Collins's dress on Balenciaga's runway at Paris Fashion Week on March 7, 2026. With its side section cut-out and sumptuous velvet draping, the Balenciaga outfit is exactly the sort of outfit Emily dreams about wearing.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -239,7 +245,8 @@
           "source_quote": "On Lily Collins : Saint Laurent Laced Romper ($6500), Trench Coat ($4100), shoes, and bag",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "instagram": "https://www.instagram.com/p/DSQilh9ETUO/",
@@ -282,7 +289,8 @@
           "source": "https://www.hellomagazine.com/hfm/culture/872925/lily-collins-mcqueen-three-piece-suit-new-york/",
           "source_note": "HELLO!, Dec 2025. Review (Dec 14): the sentence names the Country Check high-rise wool straight pants and is not a link. WWD is not opened, so the pants stay unlinked.",
           "source_quote": "She slipped into the brands’ Country Check high-rise wool straight pants, featuring a high-rise fit, pleated detailing and a beige checked print that paid homage to Lee McQueen’s Saville Row roots.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "jacket",
@@ -296,7 +304,8 @@
           "source": "https://wwd.com/pop-culture/celebrity-news/lily-collins-mcqueen-plaid-suit-paris-1238425378/",
           "source_note": "WWD, identified as the matching McQueen single-breasted jacket, Dec 2025",
           "source_quote": "Lily Collins leaned fully into McQueen ’s country check tailoring in Paris on Sunday. The “Emily in Paris” star left her hotel in a three-piece suit from the label’s Country Check line, built around the high-rise wool straight pants, Country Check waistcoat and matching single-breasted jacket.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "tour": "Emily in Paris"
@@ -316,14 +325,12 @@
           "price": null,
           "product_url": "https://souliers-martinez.com/en-us/products/flamenca-white-leather-ballerina",
           "link_status": "live",
-          "checked_on": "2026-12-17",
-          "checked_by": "script",
+          "checked_on": "2026-12-12",
+          "checked_by": "human",
           "alt_urls": [],
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/lily-collins-souliers-martinez-ballet-flats-wimbledon-1237979310/",
           "source_note": "Footwear News, identified as the white leather Souliers Martinez Flamenca Mary Janes, Jul 2025; Marie Claire (Jun 2026) links the white Flamenca flats in its text",
-          "checked_on": "2026-12-12",
-          "checked_by": "human",
           "source_quote": "A closer look at Lily Collin’s Souliers Martinez Flamenca Ballerina Flats worn at Wimbledon on Sunday.",
           "sourced_on": "2026-12-12"
         },
@@ -339,7 +346,8 @@
           "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-2026-french-open-hermes-birkin-bag/",
           "source_note": "Marie Claire, Jun 2026. Review (Dec 14): the sentence names a Calvin Klein Fall 2025 shirt dress and is not a link. \"Mary Janes\" links another Marie Claire story, so the dress stays unlinked.",
           "source_quote": "She styled it with the most timeless tennis whites, including a Calvin Klein Fall 2025 shirt dress and Souliers Martinez Mary Janes .",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     },
@@ -379,7 +387,8 @@
           "source": "https://wwd.com/footwear-news/shoe-trends/lily-collins-alaia-gold-fishnet-ballet-flats-wimbledon-1237968124/",
           "source_note": "Footwear News, identified by name, Jul 2025",
           "source_quote": "She paired the shoes with the Colibrì Dress by Stella Jean, a cotton poplin midi with light blue and white vertical stripes.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "instagram": "https://www.instagram.com/p/DLx-iyYO9z4/"
@@ -420,7 +429,8 @@
           "source": "https://www.bustle.com/style/lily-collins-exposed-bra-naked-shoe-emily-in-paris-season-4-promo",
           "source_note": "Bustle, Sep 2024. Review (Dec 14): the sentence names the Cartier top-handle bag and is not a link. Panthère de Cartier is only the shop card, so the bag stays unlinked.",
           "source_quote": "She also incorporated another designer accessory in her ensemble: the Cartier top-handle bag.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "tour": "Emily in Paris"
@@ -461,7 +471,8 @@
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
           "source_note": "Who What Wear, Aug 2024. Review (Dec 14): the credit words \"Pencil Skirt\" link a Saint Laurent page, and that host is not opened, so the skirt stays unlinked.",
           "source_quote": "For the Los Angeles premiere of the fourth season of Emily in Paris , Collins didn't come to play, opting for a very office siren–esque Saint Laurent look, including a deep-V bodysuit paired with a fitted knit pencil skirt, black-and-gold belt, sheer tights, and patent-leather slingbacks.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "top",
@@ -478,7 +489,8 @@
           "source_quote": "On Lily Collins : Saint Laurent Gio Belt ($675), Pencil Skirt ($1050), Cross-Back Bodysuit ($2200), and Lee Slingback Pumps ($1190)",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -492,7 +504,8 @@
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/lily-collins-emily-in-paris-season-4-press-tour",
           "source_note": "Who What Wear, Aug 2024. Review (Dec 14): the credit words \"Lee Slingback Pumps\" link a Saint Laurent page, and that host is not opened, so the pumps stay unlinked.",
           "source_quote": "On Lily Collins : Saint Laurent Gio Belt ($675), Pencil Skirt ($1050), Cross-Back Bodysuit ($2200), and Lee Slingback Pumps ($1190) For the Los Angeles premiere of the fourth season of Emily in Paris , Collins didn't come to play, opting for a very office siren–esque Saint Laurent look, including a deep-V bodysuit paired with a fitted knit pencil skirt, black-and-gold belt, sheer tights, and patent-leather slingbacks.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "tour": "Emily in Paris"

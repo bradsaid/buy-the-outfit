@@ -110,7 +110,8 @@
           "source_quote": "An adopter of the butter-yellow trend, Isla shows up in episode three in a pastel-hued Sandro blazer and matching trousers, a look that stays right on theme with her rotation of colourful tailoring.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "Harper's Bazaar UK"
+          "original_publisher": "Harper's Bazaar UK",
+          "listed": false
         },
         {
           "category": "top",
@@ -126,7 +127,8 @@
           "source_quote": "The yellow matching top was Jacquemus, and then she wore them with blue pumps.",
           "source_where": "costume_designer",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "bag",
@@ -142,7 +144,8 @@
           "source_quote": "I borrowed her yellow Birkin bag from Mindy’s closet.",
           "source_where": "costume_designer",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -187,7 +190,8 @@
           "source_quote": "Or, a ruched velvet Ulla Johnson dress juxtaposed with over-the-knee dominatrix boots from Schutz.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },

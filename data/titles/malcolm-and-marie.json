@@ -53,7 +53,8 @@
           "source_quote": "Halfway through the film, Zendaya trades her red carpet look — which delightfully includes a pair of Wolford tights with a back seam that get their own scene — for white underwear and a sheer tank top",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -67,7 +68,8 @@
           "source": "https://www.thecut.com/2021/02/law-roach-on-zendayas-timeless-malcolm-and-marie-costumes.html",
           "source_note": "Costume designer Law Roach to The Cut (Sangeeta Singh-Kurtz), Feb 5, 2021: a custom pair Christian Louboutin made for Zendaya.",
           "source_quote": "They’re a custom pair of Louboutins that Christian made as a gift for her last year. So Kate’s covered in black crystals.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "instagram": "https://www.instagram.com/p/CK6fXuslfS1/"
@@ -95,7 +97,8 @@
           "source_quote": "The style that they landed on is refreshingly attainable, a ribbed tank from Aerie .",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     }

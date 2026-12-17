@@ -23,7 +23,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": "Footwear News",
-          "candidate_url": "https://us.jimmychoo.com/en/women/shoes/moza-platform-120/ivory-satin-sandals-MOZAPF120TCU080002.html"
+          "candidate_url": "https://us.jimmychoo.com/en/women/shoes/moza-platform-120/ivory-satin-sandals-MOZAPF120TCU080002.html",
+          "listed": false
         },
         {
           "category": "dress",
@@ -39,7 +40,8 @@
           "source_quote": "The custom Robert Wun dress referenced a scene from the movie that references her character, Alia Atreides. … The white sheer sleeveless dress features a plunging neckline and a slight train, and was embroidered with red crystals designed to give the appearance of blood being splattered, which was a theme from Wun's show for his spring 2024 collection, as reported by WWD.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "Footwear News"
+          "original_publisher": "Footwear News",
+          "listed": false
         }
       ]
     },
@@ -84,7 +86,8 @@
           "source_quote": "With a busy schedule of appearances, Taylor-Joy styled two more looks from Celine by Hedi Slimane. The first featured the Brompton jacket in wool cloth with a coordinated skirt.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "WWD"
+          "original_publisher": "WWD",
+          "listed": false
         }
       ]
     },
@@ -128,7 +131,8 @@
           "source_quote": "On Tuesday, May 14, she made her press rounds in another Jacquemus style: a flat-brimmed style called Le Chapeau with a provincial black ribbon tie detail. … Taylor-Joy wore the ribbon closure like a choker, the circular hat framing her head like the halos surrounding saints in fourteenth-century paintings.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "shoes",
@@ -144,7 +148,8 @@
           "source_quote": "The actress accessorized with classic white Aquazzura heels to complement the gown's clean lines.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -190,7 +195,8 @@
           "source_quote": "Not every red carpet–worthy outfit is easy to re-create, but the coppery-orange strapless dress by Atlein (plus the exaggerated Jacquemus hat, obviously) is one we can imagine wearing IRL.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "shoes",
@@ -206,7 +212,8 @@
           "source_quote": "She completed the look with dark cat-eye sunglasses, strappy Jimmy Choo heels... and, I’d hazard to guess, car service.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "sunglasses",
@@ -222,7 +229,8 @@
           "source_quote": "On Anya Taylor-Joy: Jacquemus hat; Atlein dress; Jimmy Choo shoes; Oliver Peoples sunglasses; Tiffany & Co. jewelry",
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -269,7 +277,8 @@
           "source_quote": "Taylor-Joy’s outfit came from Paco Rabanne’s 1996 spring couture collection. … Her dress featured the late designer’s signature chainmail fabric—assembled by hand in his Paris atelier—in silver and gold metals.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     }

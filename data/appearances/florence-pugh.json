@@ -21,7 +21,8 @@
           "source_note": "Footwear News (via Yahoo), identified as custom Valentino, Nov 2026",
           "original_publisher": "Footwear News",
           "source_quote": "Courtesy of Bloomingdale's Pugh's footwear choice was the perfect complement to her custom Valentino dress, which was blush pink and embellished with a constellation of crystals concentrated most heavily along the bodice.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -94,7 +95,8 @@
           "source_quote": "Then, Pugh switched into a black Altuzarra dress with a tiered skirt.",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "tour": "Thunderbolts*"
@@ -118,7 +120,8 @@
           "source": "https://www.bustle.com/style/florence-pugh-lacy-see-through-minidress-cinemacon",
           "source_note": "Bustle, Apr 2025. Review (Dec 14): the sentence names a pure white Stella McCartney minidress and is not a link, so it stays unlinked. Footwear News is not opened.",
           "source_quote": "For the event, Pugh donned a pure white minidress designed by Stella McCartney, fresh off the designer’s Fall 2025 runway. The look featured a mockneck collar, long billowing sleeves, and very slightly padded shoulders, adding just a touch of theatrics to her look. The structured top led to a see-through bustier with a super short hem and a sheer panel with floral lace embroidery at her midriff, which continued down both of her legs, tied together with ribbed detailing.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "boots",

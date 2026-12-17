@@ -20,7 +20,8 @@
           "source": "https://wwd.com/footwear-news/shoe-trends/emily-blunt-valentino-rockstud-sandals-devil-wears-prada-2-1238929510/",
           "source_note": "WWD, identified as a Michael Kors Fall 2026 look, Apr 2026",
           "source_quote": "Blunt paired the sandals with a Michael Kors fall 2026 look, wearing a fitted black turtleneck with a high-waisted skirt covered in densely layered red floral appliqués.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "skirt",
@@ -34,7 +35,8 @@
           "source": "https://wwd.com/footwear-news/shoe-trends/emily-blunt-valentino-rockstud-sandals-devil-wears-prada-2-1238929510/",
           "source_note": "WWD, identified as a Michael Kors Fall 2026 look, Apr 2026; Your Next Shoes describes red, maroon and black petal-like appliqués",
           "source_quote": "Blunt paired the sandals with a Michael Kors fall 2026 look, wearing a fitted black turtleneck with a high-waisted skirt covered in densely layered red floral appliqués.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -48,7 +50,8 @@
           "source": "https://wwd.com/footwear-news/shoe-trends/emily-blunt-valentino-rockstud-sandals-devil-wears-prada-2-1238929510/",
           "source_note": "WWD, identified by name with retail price, Apr 2026; Your Next Shoes and Hola also name red Valentino Rockstud sandals",
           "source_quote": "At the U.K. photocall for “The Devil Wears Prada 2” at the V&A South Kensington, Blunt wore Valentino Garavani’s Rockstud Kidskin Sandal, a 100 mm red leather style with an open toe, a narrow stiletto heel and an adjustable ankle strap.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "tour": "The Devil Wears Prada 2"
@@ -89,7 +92,8 @@
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/emily-blunt-wearing-designer-sneakers",
           "source_note": "Who What Wear, Apr 2026. The words \"Dice T-Toe Sneakers\" link Farfetch item 27308004. Review (Dec 14): Farfetch already returned 403, so the page stays unconfirmed.",
           "source_quote": "On Emily Blunt: Dior sunglasses; Axel Arigato Dice T-Toe Sneakers ($255); Donna Karan Satin Oversized Tote ($498)",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ],
       "tour": "The Devil Wears Prada 2"
@@ -113,7 +117,8 @@
           "source": "https://www.marieclaire.com/fashion/emily-blunt-cuyana-system-tote/",
           "source_note": "Marie Claire, Apr 2024. Review (Dec 14): the sentence names a Louis Vuitton turtleneck and is not a link, so it stays unlinked.",
           "source_quote": "The Brooklyn resident wore a very New York City-feeling all-black ensemble comprised of a Louis Vuitton turtleneck and satin trousers by Stella McCartney.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "pants",
@@ -127,7 +132,8 @@
           "source": "https://www.marieclaire.com/fashion/emily-blunt-cuyana-system-tote/",
           "source_note": "Marie Claire, Apr 2024. Review (Dec 14): the sentence names satin trousers by Stella McCartney and is not a link, so they stay unlinked.",
           "source_quote": "The Brooklyn resident wore a very New York City-feeling all-black ensemble comprised of a Louis Vuitton turtleneck and satin trousers by Stella McCartney.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "bag",
@@ -158,7 +164,8 @@
           "source": "https://www.hellomagazine.com/hfm/fashion-trends/545858/emily-blunt-nike-trainers-it-shoe/",
           "source_note": "Hello!, Apr 2024. Review (Dec 14): the sentence names Nike Dunks in black and white and is not a link, so they stay unlinked.",
           "source_quote": "But what caught our eye above all else was Emily's It-girl-approved footwear choice – Nike Dunks in the supremely versatile black and white colourway.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "sunglasses",
@@ -172,7 +179,8 @@
           "source": "https://www.marieclaire.com/fashion/emily-blunt-cuyana-system-tote/",
           "source_note": "Marie Claire, Apr 2024. Review (Dec 14): the words \"black sunglasses\" link a Marie Claire roundup, not a Celine page, so they stay unlinked.",
           "source_quote": "She accessorized with Cuyana’s Mini System Tote in the mini croc-printed variation, black-and-white Nike sneakers, and a pair of slender black sunglasses from Celine.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         }
       ]
     },

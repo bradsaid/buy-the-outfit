@@ -44,7 +44,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "candidate_url": "https://toteme.com/en-us/products/crinkled-knit-tank-dress-white"
+          "candidate_url": "https://toteme.com/en-us/products/crinkled-knit-tank-dress-white",
+          "listed": false
         },
         {
           "category": "coat",
@@ -60,7 +61,8 @@
           "source_quote": "She can thank her first-class seat for any creases on her $2,400 Toteme trench coat, though. The same silky satin atop her slingback Mary Janes turned stark white on her ankle-grazing outerwear.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "bag",
@@ -77,7 +79,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "candidate_url": "https://www.tods.com/us-en/Handbag-in-Leather-Mini/p/XBWTIMJ0100WKAB999/"
+          "candidate_url": "https://www.tods.com/us-en/Handbag-in-Leather-Mini/p/XBWTIMJ0100WKAB999/",
+          "listed": false
         }
       ]
     },
@@ -102,7 +105,8 @@
           "source_quote": "The first was pulled from the Fall/Winter 2026 ready-to-wear collection of French prêt-à-porter house Gauchere. Designed by Marie-Christine Statz, the look consisted of a patchwork top with silky black, white, and mustard fields of color, which twisted around Ashley's torso like a flag.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "Harper's Bazaar"
+          "original_publisher": "Harper's Bazaar",
+          "listed": false
         },
         {
           "category": "bag",
@@ -119,7 +123,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": "Harper's Bazaar",
-          "candidate_url": "https://us.antoniomarras.com/products/c-women-caragol-bag?variant=44866567602230"
+          "candidate_url": "https://us.antoniomarras.com/products/c-women-caragol-bag?variant=44866567602230",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -163,7 +168,8 @@
           "source_quote": "On Wednesday, Ashley attended the screening of Bridgerton Season 3, Part 2 in London wearing a blush-colored ensemble from Milan-based brand Del Core's Fall/Winter 2024 collection. … The piece in question was designed with an exposed bra bustier top, which was put on full display by the dress' low-low neckline and see-through fabrication. The gauzy gown layered on top created an ethereal look that was nothing short of angelic.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "shoes",
@@ -198,7 +204,8 @@
           "source_quote": "If her red carpet look wasn't luxe enough, Ashely added more than $50,000 worth of fine jewelry from Suzanne Kalan to her ensemble. She donned a pair of $24,775 platinum diamond drop earrings, which peeked out from underneath her wavy hair.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "ring",
@@ -214,7 +221,8 @@
           "source_quote": "If her red carpet look wasn't luxe enough, Ashely added more than $50,000 worth of fine jewelry from Suzanne Kalan to her ensemble. … On her hand was a platinum diamond band priced at $23,500.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ],
       "instagram": "https://www.instagram.com/p/C8KoWFNovrJ/",
@@ -241,7 +249,8 @@
           "source_quote": "On Saturday, she wore a ruched black Stella McCartney dress with a long train matched with black suede Jimmy Choo shoes and was styled by Rebecca Corbin-Murray.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "Footwear News"
+          "original_publisher": "Footwear News",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -288,7 +297,8 @@
           "source_quote": "Ashley wore a trompe l'oeil Jacquemus shirt from the Spring/Summer 2024 collection—the short-sleeve top giving the illusion of a sweater wrapped around her.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "earrings",
@@ -305,7 +315,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "candidate_url": "https://us.missoma.com/products/ripple-oversized-stud-earrings-gold-plated"
+          "candidate_url": "https://us.missoma.com/products/ripple-oversized-stud-earrings-gold-plated",
+          "listed": false
         }
       ]
     }

@@ -23,7 +23,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "candidate_url": "https://colleenallen.com/products/tailored-scarf-jacket-grey-melange"
+          "candidate_url": "https://colleenallen.com/products/tailored-scarf-jacket-grey-melange",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -39,7 +40,8 @@
           "source_quote": "With a side-parted slicked bun and tonal Manolo Blahnik pumps, she nailed a certain retro-futuristic secretary aesthetic.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -65,7 +67,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "candidate_url": "https://www.prada.com/us/en/p/prada-wish-silk-duchesse-pouch/1NK063_2G6B_F077G"
+          "candidate_url": "https://www.prada.com/us/en/p/prada-wish-silk-duchesse-pouch/1NK063_2G6B_F077G",
+          "listed": false
         },
         {
           "category": "dress",
@@ -81,7 +84,8 @@
           "source_quote": "Hunter Schafer proved me right in a custom mini dress from Steve O Smith, plus a splash of Spring 2026 color trends atop her drawstring Prada pouch.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -126,7 +130,8 @@
           "source_quote": "Specifically, Schafer arrived at the party in a relaxed-fit black suit with her strawberry-blonde hair tied back in a bun and a mini gray Galleria bag worn with the long crossbody strap on her shoulder. … On Hunter Schafer: Prada bag and Modellerie Pointed Toe Pump ($1170)",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -152,7 +157,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": "Footwear News",
-          "candidate_url": "https://www.maisonmargiela.com/en-us/tabi-patent-pump-S39WL0131P4347T4028.html"
+          "candidate_url": "https://www.maisonmargiela.com/en-us/tabi-patent-pump-S39WL0131P4347T4028.html",
+          "listed": false
         }
       ]
     }

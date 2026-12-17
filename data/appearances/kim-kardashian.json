@@ -25,7 +25,8 @@
           "sourced_on": "2026-12-13",
           "original_publisher": "Footwear News",
           "candidate_url": "https://www.nordstrom.com/s/christian-louboutin-120mm-la-pigalle-pump/9096807",
-          "note": "Footwear News says \"La Pigalle style, a classic pointed-toe\" with no heel height; the Pigalle comes in 85, 100 and 120 mm, so the 120 mm link is a candidate only."
+          "note": "Footwear News says \"La Pigalle style, a classic pointed-toe\" with no heel height; the Pigalle comes in 85, 100 and 120 mm, so the 120 mm link is a candidate only.",
+          "listed": false
         },
         {
           "category": "dress",
@@ -41,7 +42,8 @@
           "source_quote": "Still on her vintage kick, Kardashian dipped into the archives for her leopard-print corset dress from Saint Laurent’s Fall 1998 Couture Collection.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "scarf",
@@ -57,7 +59,8 @@
           "source_quote": "The latest in her series of Law Roach-selected styles, Kardashian’s leopard Saint Laurent gown and matching wrap were pulled from the iconic label’s Fall Haute Couture 1998 collection.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },

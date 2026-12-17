@@ -45,7 +45,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": "InStyle",
-          "candidate_url": "https://www.net-a-porter.com/en-us/shop/product/khaite/empire-gold-plated-hoop-earrings/46376663162983692"
+          "candidate_url": "https://www.net-a-porter.com/en-us/shop/product/khaite/empire-gold-plated-hoop-earrings/46376663162983692",
+          "listed": false
         },
         {
           "category": "dress",
@@ -61,7 +62,8 @@
           "source_quote": "Hudson wearing a black plunging gown with an unexpected cape by Khaite from the brand’s fall 2026 collection.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "InStyle"
+          "original_publisher": "InStyle",
+          "listed": false
         }
       ]
     },
@@ -105,7 +107,8 @@
           "source_quote": "Promoting her show Running Point on SiriusXM, she sported a jewel-toned Giorgio Armani jacket, a beaded top, and jeans. … Hudson layered it over a matching sheer beaded top, which plunged all the way down to her abs.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "InStyle"
+          "original_publisher": "InStyle",
+          "listed": false
         },
         {
           "category": "shoes",
@@ -121,7 +124,8 @@
           "source_quote": "On her feet, she wore Jude Fame Croc-Effect Leather Pumps. They were a deep navy color with a sharp, pointed toe.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "theFashionSpot"
+          "original_publisher": "theFashionSpot",
+          "listed": false
         }
       ]
     },
@@ -146,7 +150,8 @@
           "source_quote": "The actress wore Look 31 from the Brandon Maxwell fall 2026 collection. Styled by Rob Zangardi and Mariel Haenn, Kate donned a sleeveless white gown with a high neckline and a softly draped, asymmetrical silhouette that flowed into an elegant maxi skirt.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "ring",
@@ -163,7 +168,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": "theFashionSpot",
-          "candidate_url": "https://akrikks.com/products/hoorsenbuhs-brute-phantom-ring-1"
+          "candidate_url": "https://akrikks.com/products/hoorsenbuhs-brute-phantom-ring-1",
+          "listed": false
         },
         {
           "category": "ring",
@@ -179,7 +185,8 @@
           "source_quote": "Hudson added the Brute Phantom Ring and the Classic Tri-Link Ring, from Hoorsenbuhs.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "theFashionSpot"
+          "original_publisher": "theFashionSpot",
+          "listed": false
         }
       ]
     },
@@ -223,7 +230,8 @@
           "source_quote": "Kate Hudson opted for red hot energy in Lanvin. The \"Song Sung Blue\" Oscar nominee wore sleeveless draped red dress with a black belted waist from the label's pre-fall 2026 collection.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "WWD"
+          "original_publisher": "WWD",
+          "listed": false
         }
       ]
     },
@@ -295,7 +303,8 @@
           "source_quote": "For her appearance on the late-night talk show, Hudson brought a heavy dose of sparkle with a disco-inspired look by Roberto Cavalli featuring one of the hottest red carpet trends. She wore a shimmering minidress with allover sequins and a keyhole cutout on the bodice.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "WWD"
+          "original_publisher": "WWD",
+          "listed": false
         },
         {
           "category": "earrings",
@@ -311,7 +320,8 @@
           "source_quote": "When it came to her accessories, Hudson opted for simple pieces with a pair of statement diamond earrings from Hearts On Fire's Inside/Out collection.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "WWD"
+          "original_publisher": "WWD",
+          "listed": false
         }
       ]
     },
@@ -355,7 +365,8 @@
           "source_quote": "She even flashed a glimpse of the sheer charcoal gray silk separates she was sporting underneath her billowing trench. The baroque-print set, which pairs a ruffled midi skirt with a coordinating long-sleeved button-down blouse, is from the Italian luxury brand Etro.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "coat",

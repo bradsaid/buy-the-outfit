@@ -22,7 +22,8 @@
           "source_quote": "Bell was technically wearing a chocolate brown jumpsuit … On Kristen Bell: Miu Miu MU B09S Sunglasses ($524); Elie Saab jumpsuit",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         },
         {
           "category": "bag",
@@ -58,7 +59,8 @@
           "source_quote": "On Kristen Bell: Miu Miu MU B09S Sunglasses ($524); Elie Saab jumpsuit",
           "source_where": "credit_line",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ],
       "tour": "Nobody Wants This"
@@ -112,7 +114,8 @@
           "source": "https://www.marieclaire.com/fashion/celebrity-style/kristen-bell-sock-boot-trend-nobody-wants-this-press-tour",
           "source_note": "Marie Claire, Oct 2025. Review (Dec 14): the sentence names a brown coat from Aya Muse's Pre-Fall 2025 collection and is not a link. It names no style, so the coat stays unlinked. The words \"knit boots from Vivaia\" link a boot-trends story, not Vivaia.",
           "source_quote": "Her brown coat from Aya Muse's Pre-Fall 2025 collection perfectly matched her knit boots from Vivaia.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false
         },
         {
           "category": "boots",

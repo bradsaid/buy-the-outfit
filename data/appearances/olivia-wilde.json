@@ -23,7 +23,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "alt_urls": []
+          "alt_urls": [],
+          "listed": false
         }
       ]
     },
@@ -48,7 +49,8 @@
           "source_quote": "Fashion girls can clock the padlock hardware on the bag, the signature emblem of the Chloé Paddington.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": null
+          "original_publisher": null,
+          "listed": false
         }
       ]
     },
@@ -94,7 +96,8 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": null,
-          "alt_urls": []
+          "alt_urls": [],
+          "listed": false
         }
       ]
     }
