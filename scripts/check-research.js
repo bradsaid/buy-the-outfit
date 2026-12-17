@@ -52,6 +52,9 @@ const CATS = new Set('coat jacket blazer suit vest sweater cardigan sweatshirt s
 const STATUS = new Set(['confirmed', 'identified', 'custom', 'vintage']);
 const KINDS = new Set(['red carpet', 'premiere', 'press tour', 'award show', 'talk show', 'event', 'fashion show', 'street style', 'photo call', 'social post']);
 const BANNED = /wornontv|spotern|shopyourtv|thetake|pinterest\.|reddit\.com|instagram\.com\/(?!p\/)|amazon\.|amzn\./i;
+// An exact Amazon product page is allowed as a shop link. A search, a short link, or any other Amazon URL is not.
+const AMAZON_DP = /^https?:\/\/(?:www\.)?amazon\.com\/(?:[^/?#]+\/)?(?:dp|gp\/product|gp\/aw\/d)\/[A-Z0-9]{10}(?:[/?#]|$)/i;
+const badShop = (u) => /amazon\.|amzn\./i.test(u) ? !AMAZON_DP.test(u) : BANNED.test(u);
 const HEDGES = /\b(not specified|unspecified|unclear|unknown|possibly|probably|likely|maybe|appears to|seems|unconfirmed|tbd|n\/a|per the|according to)\b|\?|\(episode/i;
 const isHttp = (s) => typeof s === 'string' && /^https?:\/\/[^\s]+$/.test(s);
 const issues = [];
@@ -68,10 +71,10 @@ function checkItem(it, where, seen) {
   for (const f of ['name', 'color', 'brand']) if (it[f] && HEDGES.test(it[f])) add('WARN', w, `${f} reads like a research note: "${it[f]}"`);
   if (it.name && /,\s*(worn|styled|paired|layered|teamed|with)\b/i.test(it.name)) add('WARN', w, `name carries a styling note (put it in the scene or summary): "${it.name}"`);
   if (it.product_url != null && !isHttp(it.product_url)) add('ERROR', w, `product_url isn't a URL: ${it.product_url}`);
-  if (isHttp(it.product_url) && BANNED.test(it.product_url)) add('ERROR', w, `product_url is a banned or Amazon link`);
+  if (isHttp(it.product_url) && badShop(it.product_url)) add('ERROR', w, `product_url is a banned site or not an exact Amazon product page`);
   if (isHttp(it.product_url) && /[?&](q|query|search|s)=|\/search\b|\/s\?/i.test(it.product_url)) add('ERROR', w, 'product_url is a search page');
   if (it.status === 'custom' && it.product_url) add('WARN', w, 'custom piece with a product_url');
-  for (const a of it.alt_urls || []) if (!isHttp(a) || BANNED.test(a)) add('ERROR', w, `bad alt_url: ${a}`);
+  for (const a of it.alt_urls || []) if (!isHttp(a) || badShop(a)) add('ERROR', w, `bad alt_url: ${a}`);
   if (it.price && !/\(\w{3,9} \d{4}\)|\d{4}\)/.test(it.price)) add('WARN', w, `price has no date: "${it.price}"`);
   if (!it.source_note) add('WARN', w, 'no source_note saying who identified it');
   // --- hard gates (Dec 2026 review)
