@@ -92,27 +92,25 @@ function photoSrc(rel) {
   const abs = path.join(ROOT, 'src/assets', rel);
   return fs.existsSync(abs) ? fileUrl(abs) : '';
 }
-function pinFigure(r, photos) {
-  const src = photos ? photoSrc(r.img) : '';
-  const frame = src
-    ? `<div class="ph"><img src="${esc(src)}" alt=""></div>`
-    : `<div class="ph fallback"></div>`;
-  return `<figure>${frame}<figcaption><span class="b">${esc(r.brand)}</span><span class="n">${esc(r.name)}</span></figcaption></figure>`;
+function pinFigure(r) {
+  const src = photoSrc(r.img);
+  if (!src) return '';
+  return `<figure><div class="ph"><img src="${esc(src)}" alt=""></div><figcaption><span class="b">${esc(r.brand)}</span><span class="n">${esc(r.name)}</span></figcaption></figure>`;
 }
 function pin(c) {
-  // pinRows is chosen in build.js from pieces that are on the page. Fall back to rows for an
-  // older share-cards.json: still no color swatch, only a neutral tile.
+  // Only pieces with a real product photo. A name with no photo is text, never a colored square.
   const source = (c.pinRows && c.pinRows.length ? c.pinRows : c.rows) || [];
   const rows = source.slice(0, 6).map((r) => ({ ...r, img: photoSrc(r.img) ? r.img : null }));
-  const photos = rows.some((r) => r.img);
-  const drawn = photos ? rows.filter((r) => r.img) : rows.slice(0, 5);
+  const drawn = rows.filter((r) => r.img);
+  const photos = drawn.length > 0;
   const n = drawn.length;
   const titleSize = c.title.length > 28 ? 64 : c.title.length > 18 ? 76 : 88;
   const cols = !photos ? 1 : n <= 1 ? 1 : 2;
   const rowCount = Math.max(1, Math.ceil(n / cols));
+  const textRows = rows.filter((r) => !r.img).slice(0, 5);
   const body = photos
-    ? `<div class="grid n${n}" style="grid-template-columns: repeat(${cols}, minmax(0, 1fr)); grid-template-rows: repeat(${rowCount}, minmax(0, 1fr))">${drawn.map((r) => pinFigure(r, true)).join('')}</div>`
-    : `<ol class="rows">${drawn.map((r) => `<li><span class="ph fallback"></span><span class="t"><span class="b">${esc(r.brand)}</span><span class="n">${esc(r.name)}</span></span></li>`).join('')}</ol>`;
+    ? `<div class="grid n${n}" style="grid-template-columns: repeat(${cols}, minmax(0, 1fr)); grid-template-rows: repeat(${rowCount}, minmax(0, 1fr))">${drawn.map((r) => pinFigure(r)).join('')}</div>`
+    : `<ol class="rows">${textRows.map((r) => `<li><span class="t"><span class="b">${esc(r.brand)}</span><span class="n">${esc(r.name)}</span></span></li>`).join('')}</ol>`;
   return `<style>
 html, body, .card { width: 1000px; height: 1500px; }
 .card { padding: 64px 68px 56px; display: flex; flex-direction: column; overflow: hidden; }

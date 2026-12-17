@@ -690,7 +690,7 @@ ${body}
     const st = STATUS[it.status];
     const look = it.look;
     return `<li class="item${it.img ? ' has-img' : ''}"${id ? ` id="${esc(id)}"` : ''}>
-  ${it.img ? itemPhoto(it) : swatch(it.color)}
+  ${it.img ? itemPhoto(it) : ''}
   <div class="item-body">
     <p class="item-kicker">${it.img ? swatch(it.color, 'dot') : ''}${esc(CATS[it.category])}${it.color ? ` · ${esc(it.color)}` : ''}</p>
     <${heading} class="item-name">${brandLink(it) ? `<span class="item-brand">${brandLink(it)}</span> ` : ''}${esc(it.name || CATS[it.category])}${id ? ` <a class="anchor" href="#${esc(id)}" aria-label="Link to this piece">#</a>` : ''}</${heading}>
@@ -741,11 +741,6 @@ ${body}
   ${paid ? `<p class="look-disc">${paid} here may earn us a commission. <a href="${u('/about/#disclosure')}">Disclosure</a></p>` : ''}
 </article>`;
   }
-  const swatchRow = (items, max = 12) => {
-    const seen = new Set();
-    const pick = items.filter((it) => it.color && !seen.has(it.color.toLowerCase()) && seen.add(it.color.toLowerCase())).slice(0, max);
-    return `<span class="swatches">${pick.map((it) => swatch(it.color, 'chip')).join('')}</span>`;
-  };
   const statLine = (items) => {
     const conf = items.filter((i) => i.status === 'confirmed').length;
     const shop = items.filter((i) => i.shop).length;
@@ -758,10 +753,10 @@ ${body}
     if (c.appearances.length) parts.push(c.titleList.length ? 'public appearances' : plural(c.appearances.length, 'public appearance'));
     return listify(parts);
   };
-  // A row of product photos when there are some, else color chips.
+  // Product photos only. A card with none shows no thumbnail, never a color or pattern swatch.
   const thumbRow = (items, max = 4) => {
     const withImg = items.filter((it) => it.img).slice(0, max);
-    if (withImg.length < 2) return swatchRow(items);
+    if (!withImg.length) return '';
     return `<span class="thumbs">${withImg.map((it) => `<img src="${u('/assets/' + it.img.image)}" alt="" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async">`).join('')}</span>`;
   };
   const celebCard = (c) => `<a class="card" href="${u(c.url)}">
@@ -1451,7 +1446,7 @@ ${epNav}</div>`,
   // Local review page (reports/, not deployed): every item with its source and store link, for checking.
   {
     const rows = allItems.map((it) => `<tr class="s-${it.status}">
-<td>${it.img ? `<img src="../src/assets/${esc(it.img.image)}" alt="" style="width:56px">` : swatch(it.color)}</td>
+<td>${it.img ? `<img src="../src/assets/${esc(it.img.image)}" alt="" style="width:56px">` : ''}</td>
 <td><strong>${esc(it.look.kind === 'appearance' ? it.look.event : it.look.title.title)}</strong><br><small>${it.look.kind === 'appearance' ? `${esc(it.look.celeb.name)} · ${esc(fmtDate(it.look.date))}` : `${esc(it.look.character)} · ${esc(it.look.celeb?.name || '?')}${it.look.season != null ? ` · S${it.look.season}E${it.look.episode ?? '?'}` : ''}`}</small><br><small>${esc(it.look.scene || '')}</small></td>
 <td>${esc(CATS[it.category])}: <strong>${esc(it.brandName)}</strong> ${esc(it.name || '')}<br><small>${esc(it.color || '')} · ${esc(it.price || 'no price')}</small></td>
 <td>${it.status}</td>
@@ -1644,6 +1639,42 @@ ${pages.filter((pg) => !pg.noindex).map((pg) => `  <url><loc>${esc(abs(pg.path))
   fs.writeFileSync(path.join(OUT, '7bff87a1810670112128d2805bef948f.html'), 'Validation content="7bff87a1810670112128d2805bef948f"');
   if ((ADS.ads_txt || '').trim()) fs.writeFileSync(path.join(OUT, 'ads.txt'), ADS.ads_txt.trim() + '\n');
   fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
+
+  // A product thumbnail is a photograph or it is absent. A swatch or pattern in that spot fails the build.
+  {
+    const problems = [];
+    const walk = (dir) => {
+      for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+        const p = path.join(dir, ent.name);
+        if (ent.isDirectory()) walk(p);
+        else if (ent.name.endsWith('.html')) {
+          const html = fs.readFileSync(p, 'utf8');
+          const rel = path.relative(OUT, p);
+          if (/class="swatches"/.test(html) || /<span class="sw[\s"]/.test(html) || /<span class="chip[\s"]/.test(html)) {
+            problems.push(`${rel} still has a color or pattern thumbnail`);
+          }
+          const bare = html.split('<li class="item').slice(1);
+          for (const chunk of bare) {
+            if (chunk.startsWith(' has-img')) continue;
+            const head = chunk.slice(0, chunk.indexOf('item-body'));
+            if (/<span class="(sw|chip|dot)[\s"]/.test(head) || /p-stripe|p-check|p-dot|p-print|p-animal/.test(head)) {
+              problems.push(`${rel} shows a swatch where a product photo is missing`);
+            }
+          }
+        }
+      }
+    };
+    walk(OUT);
+    const appJs = fs.readFileSync(path.join(ROOT, 'src/assets/app.js'), 'utf8');
+    if (/media = o\.img \?[\s\S]{0,240}swatchHtml\(o\.sw\)/.test(appJs)) problems.push('search results still draw a swatch when a product has no photo');
+    const pinJs = fs.readFileSync(path.join(ROOT, 'scripts/render-share-cards.js'), 'utf8');
+    const pinFn = pinJs.slice(pinJs.indexOf('function pin('), pinJs.indexOf('function chromeBin'));
+    if (/swatchStyle|ph fallback|<span class="sw[\s"]/.test(pinFn)) problems.push('Pinterest pins still draw a swatch or a solid placeholder');
+    if (problems.length) {
+      console.error(`Build stopped: a thumbnail would not be a product photo.\n  ${problems.slice(0, 20).join('\n  ')}${problems.length > 20 ? `\n  … ${problems.length - 20} more` : ''}`);
+      process.exit(1);
+    }
+  }
 
   // ---------- report ----------
   if (unknownColors.size) warnings.push(`colors with no swatch match (add to data/colors.json): ${[...unknownColors].join(', ')}`);

@@ -1407,6 +1407,48 @@
       "h": 600,
       "source": "http://planetlovingcompany.com/cdn/shop/files/VelvetSuitLeaningDoorway_a4683c97-873c-435c-a2ba-613ac32c30d5.jpg?v=1787324001",
       "fetched": "2026-12-17"
+    },
+    "https://www.saintbernard.com/products/hereu-calella-distressed-tote-bag": {
+      "image": "products/hereu-calella-distressed-leather-tote-c160d7.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://hereustudio.com/cdn/shop/files/CALELLABLACKDISTRE-01.png?v=1754639941&width=1920",
+      "fetched": "2026-12-17"
+    },
+    "https://www.mytheresa.com/us/en/women/gabriela-hearst-angela-wool-blazer-black-p00756123": {
+      "image": "products/gabriela-hearst-double-breasted-blazer-aa9dde.jpg",
+      "w": 375,
+      "h": 600,
+      "source": "https://gabrielahearst.com/cdn/shop/files/Facetune_04-06-2026-10-09-10_a94103d6-9311-4b5c-ac55-f5383bd71f65.jpg?v=1786476356&width=1920",
+      "fetched": "2026-12-17"
+    },
+    "https://www.net-a-porter.com/en-us/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986": {
+      "image": "products/khaite-the-benny-studded-leather-belt-4e5f41.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://khaite.com/cdn/shop/files/BENNY_BLACK-SILVER_STUDS_3561_main.jpg?v=1747741000&width=1920",
+      "fetched": "2026-12-17"
+    },
+    "https://www.saksfifthavenue.com/product/khaite-the-bambi-leather-belt-0400020080560.html": {
+      "image": "products/khaite-the-bambi-leather-belt-68c579.jpg",
+      "w": 375,
+      "h": 600,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/945709/583321/large_khaite-black-bambi-skinny-belt-with-gold-hardware.jpg?_v=0",
+      "fetched": "2026-12-17"
+    },
+    "https://www.mytheresa.com/us/en/women/chloe-pointelle-scalloped-cotton-cardigan-white-p01167205": {
+      "image": "products/chloe-pointelle-scalloped-cotton-cardigan-414154.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.chloe.com/dw/image/v2/BLMX_PRD/on/demandware.static/-/Sites-chloe-master/default/dw2e4d2878/images/all-images/CH26AMC10850101/Rz1lyfKGQ5e6WIDSyTOPEg_eefbd1c0.jpeg?sw=1440&sfrm=png&q=90",
+      "fetched": "2026-12-17"
+    },
+    "https://shopattersee.com/products/the-brea-bag-in-satin-cream": {
+      "image": "products/attersee-the-brea-bag-in-satin-d2e8fb.jpg",
+      "w": 461,
+      "h": 600,
+      "source": "https://shopattersee.com/cdn/shop/files/078_ATHE_BREA_BAG_IN_SATINCREAM_003_1_1024x.jpg",
+      "fetched": "2026-12-17"
     }
   },
   "failed": {
@@ -1420,12 +1462,6 @@
       "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
       "label": "Loewe Flamenco tote",
       "file": "data/titles/challengers.json",
-      "tried": "2026-12-16"
-    },
-    "https://www.saksfifthavenue.com/product/khaite-the-bambi-leather-belt-0400020080560.html": {
-      "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
-      "label": "Khaite The Bambi Leather Belt",
-      "file": "data/titles/nobody-wants-this.json",
       "tried": "2026-12-16"
     },
     "https://www.anthropologie.com/shop/hybrid/adina-reyter-groovy-diamond-initial-hinged-charm": {
@@ -1578,12 +1614,6 @@
       "file": "data/appearances/tessa-thompson.json",
       "tried": "2026-12-16"
     },
-    "https://shopattersee.com/products/the-brea-bag-in-satin-cream": {
-      "reason": "photo HTTP 404",
-      "label": "Attersee The Brea Bag in Satin",
-      "file": "data/appearances/tessa-thompson.json",
-      "tried": "2026-12-16"
-    },
     "https://www.eckhauslatta.com/products/gossamer-top-obsidian": {
       "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
       "label": "Eckhaus Latta Gossamer Top",
@@ -1672,12 +1702,6 @@
       "reason": "page title doesn't name the product: \"Leather boot- Paris Texas\"",
       "label": "Paris Texas Nadia Boot",
       "file": "data/appearances/florence-pugh.json",
-      "tried": "2026-12-16"
-    },
-    "https://www.net-a-porter.com/en-us/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986": {
-      "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
-      "label": "Khaite The Benny Studded Leather Belt",
-      "file": "data/titles/nobody-wants-this.json",
       "tried": "2026-12-16"
     },
     "https://www.mytheresa.com/us/en/women/toteme-jersey-polo-sweater-beige-p01040496": {
@@ -1780,12 +1804,6 @@
       "reason": "page HTTP 403 (host refused earlier in this run; not retried)",
       "label": "Sézane Gabin Bag",
       "file": "data/titles/nobody-wants-this.json",
-      "tried": "2026-12-16"
-    },
-    "https://www.mytheresa.com/us/en/women/chloe-pointelle-scalloped-cotton-cardigan-white-p01167205": {
-      "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
-      "label": "Chloé Pointelle scalloped cotton cardigan",
-      "file": "data/appearances/anne-hathaway.json",
       "tried": "2026-12-16"
     },
     "https://www.revolve.com/helsa-the-little-teacup-dress-in-black/dp/HLSA-WD249/": {
@@ -2080,12 +2098,6 @@
       "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
       "label": "Christian Louboutin Rosalie sandals",
       "file": "data/appearances/simone-ashley.json",
-      "tried": "2026-12-16"
-    },
-    "https://www.mytheresa.com/us/en/women/gabriela-hearst-angela-wool-blazer-black-p00756123": {
-      "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
-      "label": "Gabriela Hearst Double-breasted blazer",
-      "file": "data/titles/running-point.json",
       "tried": "2026-12-16"
     },
     "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/blazers/angela-double-breasted-wool-crepe-blazer/1647597325727990": {

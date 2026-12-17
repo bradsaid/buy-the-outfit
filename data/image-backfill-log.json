@@ -2549,6 +2549,132 @@
       "switched_from": null,
       "note": "json-ld-name",
       "pass": 2
+    },
+    {
+      "id": null,
+      "brand": "Hereu",
+      "name": "Calella Distressed Leather Tote",
+      "color": "Black",
+      "status": "updated",
+      "reason_code": "updated",
+      "product_url": "https://www.saintbernard.com/products/hereu-calella-distressed-tote-bag",
+      "source_page": "https://hereustudio.com/products/calella-distressed-leather-tote-bag-black",
+      "image": "products/hereu-calella-distressed-leather-tote-c160d7.jpg",
+      "pass": 3
+    },
+    {
+      "id": null,
+      "brand": "Gabriela Hearst",
+      "name": "Double-breasted blazer",
+      "color": "Black",
+      "status": "updated",
+      "reason_code": "updated",
+      "product_url": "https://www.mytheresa.com/us/en/women/gabriela-hearst-angela-wool-blazer-black-p00756123",
+      "source_page": "https://gabrielahearst.com/products/angela-blazer-black-sportswear-wool",
+      "image": "products/gabriela-hearst-double-breasted-blazer-aa9dde.jpg",
+      "pass": 3
+    },
+    {
+      "id": null,
+      "brand": "Khaite",
+      "name": "The Benny Studded Leather Belt",
+      "color": "Black",
+      "status": "updated",
+      "reason_code": "updated",
+      "product_url": "https://www.net-a-porter.com/en-us/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986",
+      "source_page": "https://khaite.com/products/benny-belt-with-studs-silver-buckle-3mm-in-black-leather",
+      "image": "products/khaite-the-benny-studded-leather-belt-4e5f41.jpg",
+      "pass": 3
+    },
+    {
+      "id": null,
+      "brand": "Khaite",
+      "name": "The Bambi Leather Belt",
+      "color": null,
+      "status": "updated",
+      "reason_code": "updated",
+      "product_url": "https://www.saksfifthavenue.com/product/khaite-the-bambi-leather-belt-0400020080560.html",
+      "source_page": "https://www.modaoperandi.com/women/p/khaite/bambi-skinny-belt-with-gold-hardware/583321",
+      "image": "products/khaite-the-bambi-leather-belt-68c579.jpg",
+      "pass": 3
+    },
+    {
+      "id": null,
+      "brand": "Chloé",
+      "name": "Pointelle scalloped cotton cardigan",
+      "color": "White",
+      "status": "updated",
+      "reason_code": "updated",
+      "product_url": "https://www.mytheresa.com/us/en/women/chloe-pointelle-scalloped-cotton-cardigan-white-p01167205",
+      "source_page": "https://www.chloe.com/en-us/p/ready-to-wear/cardigan/CH26AMC10850101.html",
+      "image": "products/chloe-pointelle-scalloped-cotton-cardigan-414154.jpg",
+      "pass": 3
+    },
+    {
+      "id": null,
+      "brand": "Attersee",
+      "name": "The Brea Bag in Satin",
+      "color": "Cream",
+      "status": "updated",
+      "reason_code": "updated",
+      "product_url": "https://shopattersee.com/products/the-brea-bag-in-satin-cream",
+      "source_page": "https://shopattersee.com/products/the-brea-bag-in-satin-cream",
+      "image": "products/attersee-the-brea-bag-in-satin-d2e8fb.jpg",
+      "pass": 3
     }
-  ]
+  ],
+  "pass3": {
+    "generated": "2026-12-17",
+    "note": "Photos for listed pieces whose shop link had no image. product_url was left unchanged. The image came from the brand site or another retailer page for that exact product. Thumbnails must be a picture of the product. Solid color or pattern thumbnails are not allowed. It must be an actual picture of the product.",
+    "filled": [
+      {
+        "brand": "Hereu",
+        "name": "Calella Distressed Leather Tote",
+        "color": "Black",
+        "product_url": "https://www.saintbernard.com/products/hereu-calella-distressed-tote-bag",
+        "source_page": "https://hereustudio.com/products/calella-distressed-leather-tote-bag-black",
+        "image": "products/hereu-calella-distressed-leather-tote-c160d7.jpg"
+      },
+      {
+        "brand": "Gabriela Hearst",
+        "name": "Double-breasted blazer",
+        "color": "Black",
+        "product_url": "https://www.mytheresa.com/us/en/women/gabriela-hearst-angela-wool-blazer-black-p00756123",
+        "source_page": "https://gabrielahearst.com/products/angela-blazer-black-sportswear-wool",
+        "image": "products/gabriela-hearst-double-breasted-blazer-aa9dde.jpg"
+      },
+      {
+        "brand": "Khaite",
+        "name": "The Benny Studded Leather Belt",
+        "color": "Black",
+        "product_url": "https://www.net-a-porter.com/en-us/shop/product/khaite/accessories/skinny/the-benny-studded-leather-belt/1647597331540986",
+        "source_page": "https://khaite.com/products/benny-belt-with-studs-silver-buckle-3mm-in-black-leather",
+        "image": "products/khaite-the-benny-studded-leather-belt-4e5f41.jpg"
+      },
+      {
+        "brand": "Khaite",
+        "name": "The Bambi Leather Belt",
+        "color": null,
+        "product_url": "https://www.saksfifthavenue.com/product/khaite-the-bambi-leather-belt-0400020080560.html",
+        "source_page": "https://www.modaoperandi.com/women/p/khaite/bambi-skinny-belt-with-gold-hardware/583321",
+        "image": "products/khaite-the-bambi-leather-belt-68c579.jpg"
+      },
+      {
+        "brand": "Chloé",
+        "name": "Pointelle scalloped cotton cardigan",
+        "color": "White",
+        "product_url": "https://www.mytheresa.com/us/en/women/chloe-pointelle-scalloped-cotton-cardigan-white-p01167205",
+        "source_page": "https://www.chloe.com/en-us/p/ready-to-wear/cardigan/CH26AMC10850101.html",
+        "image": "products/chloe-pointelle-scalloped-cotton-cardigan-414154.jpg"
+      },
+      {
+        "brand": "Attersee",
+        "name": "The Brea Bag in Satin",
+        "color": "Cream",
+        "product_url": "https://shopattersee.com/products/the-brea-bag-in-satin-cream",
+        "source_page": "https://shopattersee.com/products/the-brea-bag-in-satin-cream",
+        "image": "products/attersee-the-brea-bag-in-satin-d2e8fb.jpg"
+      }
+    ]
+  }
 }

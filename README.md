@@ -47,7 +47,8 @@ Rules:
 - **`color_sold_out: true`** means the store still sells the piece, but not in the color worn: the link stays, the photo is hidden and the card says so.
 - **`image_source`** (rare) is a product photo address copied from the store page by hand, for stores that refuse scripts.
 - **`similar`** (optional) overrides the Amazon search text. Otherwise the build makes one from the color, style words in the name and the category.
-- **No photos of actors**: no stills, screenshots, paparazzi, agency, Instagram or red-carpet shots. Photos are the brand's or store's own product shots; a color swatch stands in when there is none.
+- **No photos of actors**: no stills, screenshots, paparazzi, agency, Instagram or red-carpet shots. Photos are the brand's or store's own product shots.
+- Thumbnails must be a picture of the product. Solid color or pattern thumbnails are not allowed. It must be an actual picture of the product. A piece with no product photo shows no thumbnail.
 
 `node scripts/import-research.js file.json` merges a research file shaped `{celebs, titles, looks, appearances, repairs}` into `data/`. Each look in that file names its title with a `title` slug. It never overwrites what's already on file.
 
@@ -120,7 +121,9 @@ Journey by Mediavine starts at about 5,000 sessions a month, Raptive at 25,000 p
 
 ## Share images
 
-Each show, film, actor and look page has a 1200x630 image for link previews and a 1000x1500 image for Pinterest. The link preview is drawn from the page's title and color swatches. The Pinterest image uses the product photo of each piece on the page that has one, and a plain tile when none do.
+Each show, film, actor and look page has a 1200x630 image for link previews and a 1000x1500 image for Pinterest. The link preview is drawn from the page's title and color swatches. The Pinterest image uses the product photo of each piece on the page that has one. A piece with no photo is named in text and has no thumbnail.
+
+Thumbnails must be a picture of the product. Solid color or pattern thumbnails are not allowed. It must be an actual picture of the product.
 
 ```sh
 node build.js && node scripts/render-share-cards.js && node build.js

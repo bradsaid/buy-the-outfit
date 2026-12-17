@@ -123,7 +123,7 @@
     return '<span class="sw' + (sw[2] ? ' p-' + sw[2] : '') + (sw[1] ? ' two' : '') + '" style="--a:' + sw[0] + (sw[1] ? ';--b:' + sw[1] : '') + '" aria-hidden="true"></span>';
   }
   function itemHtml(o) {
-    var media = o.img ? '<a class="item-img" href="' + esc(o.u) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(o.img) + '" alt="" loading="lazy" decoding="async"></a>' : swatchHtml(o.sw);
+    var media = o.img ? '<a class="item-img" href="' + esc(o.u) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(o.img) + '" alt="" loading="lazy" decoding="async"></a>' : '';
     return '<li class="item' + (o.img ? ' has-img' : '') + '">' + media + '<div class="item-body">' +
       '<p class="item-kicker">' + esc(D.cats[o.cat] || '') + (o.color ? ' · ' + esc(o.color) : '') + '</p>' +
       '<h4 class="item-name">' + (o.brand ? '<span class="item-brand">' + esc(o.brand) + '</span> ' : '') + esc(o.name) + '</h4>' +
