@@ -1,0 +1,1302 @@
+{
+  "_note": "Pages that were live before unlinked pieces were hidden (sitemap and page list from the build of 5a0f6a8, the commit before the hide). build.js writes a redirect stub for any of these that is not a real page again, and leaves a URL out once its page exists. Targets are computed from the current data so a redirect never points at another redirect.",
+  "former": [
+    "/brands/6397/",
+    "/brands/and-daughter/",
+    "/brands/antonio-marras/",
+    "/brands/ashlyn/",
+    "/brands/betsey-johnson/",
+    "/brands/calvin-klein-collection/",
+    "/brands/calvin-klein/",
+    "/brands/calzedonia/",
+    "/brands/carolina-herrera/",
+    "/brands/chopard/",
+    "/brands/christopher-esber/",
+    "/brands/colleen-allen/",
+    "/brands/converse/",
+    "/brands/coperni/",
+    "/brands/diane-von-furstenberg/",
+    "/brands/dior/",
+    "/brands/dolce-and-gabbana/",
+    "/brands/fendi/",
+    "/brands/fope/",
+    "/brands/frankies-bikinis/",
+    "/brands/gabriela-hearst/",
+    "/brands/giorgio-armani/",
+    "/brands/giuliva-heritage/",
+    "/brands/gucci/",
+    "/brands/hermes/",
+    "/brands/hoorsenbuhs/",
+    "/brands/huishan-zhang/",
+    "/brands/isabel-marant/",
+    "/brands/j-crew/",
+    "/brands/jean-paul-gaultier/",
+    "/brands/jennifer-meyer/",
+    "/brands/jil-sander/",
+    "/brands/jude/",
+    "/brands/kallmeyer/",
+    "/brands/lafayette-148-new-york/",
+    "/brands/lanvin/",
+    "/brands/le-silla/",
+    "/brands/lein/",
+    "/brands/levi-s/",
+    "/brands/longchamp/",
+    "/brands/mary-katrantzou/",
+    "/brands/max-mara/",
+    "/brands/michael-kors/",
+    "/brands/miracle-eye/",
+    "/brands/mirror-palais/",
+    "/brands/monica-rich-kosann/",
+    "/brands/mugler/",
+    "/brands/nike/",
+    "/brands/nili-lotan/",
+    "/brands/omega/",
+    "/brands/paris-texas/",
+    "/brands/patou/",
+    "/brands/rabanne/",
+    "/brands/ralph-lauren/",
+    "/brands/retrofete/",
+    "/brands/roberto-cavalli/",
+    "/brands/roger-vivier/",
+    "/brands/sa-su-phi/",
+    "/brands/sacai/",
+    "/brands/saint-michael/",
+    "/brands/sandro/",
+    "/brands/sandy-liang/",
+    "/brands/schutz/",
+    "/brands/self-portrait/",
+    "/brands/sergio-rossi/",
+    "/brands/simkhai/",
+    "/brands/simone-jewels/",
+    "/brands/stella-mccartney/",
+    "/brands/stuart-weitzman/",
+    "/brands/suzanne-kalan/",
+    "/brands/tom-ford/",
+    "/brands/vaquera/",
+    "/brands/versace/",
+    "/brands/victoria-beckham/",
+    "/brands/vivaia/",
+    "/brands/vivienne-westwood/",
+    "/brands/wiederhoeft/",
+    "/brands/wilfred/",
+    "/brands/wolford/",
+    "/brands/ymc/",
+    "/celebrities/alexa-demie/euphoria-season-3-los-angeles-premiere-2026/",
+    "/celebrities/ana-de-armas/ballerina-run-x-lift-fight-like-a-ballerina-class-at-barry-s-noho-2025/",
+    "/celebrities/anne-hathaway/bulgari-auruboros-installation-unveiling-2026/",
+    "/celebrities/anne-hathaway/disney-legends-awards-d23-2026/",
+    "/celebrities/anne-hathaway/jimmy-kimmel-live-2026/",
+    "/celebrities/anne-hathaway/live-with-kelly-and-mark-2024/",
+    "/celebrities/anne-hathaway/mother-mary-press-new-york-2026/",
+    "/celebrities/anne-hathaway/the-end-of-oak-street-press-day-new-york-2026/",
+    "/celebrities/anne-hathaway/the-end-of-oak-street-world-premiere-2026/",
+    "/celebrities/anne-hathaway/the-late-show-with-stephen-colbert-2026/",
+    "/celebrities/anne-hathaway/the-odyssey-press-day-new-york-second-look-2026/",
+    "/celebrities/anne-hathaway/the-odyssey-press-tour-new-york-street-style-2026/",
+    "/celebrities/anya-taylor-joy/cannes-film-festival-2024-arrival-hotel-martinez/",
+    "/celebrities/anya-taylor-joy/cannes-film-festival-2024-furiosa-press-day/",
+    "/celebrities/anya-taylor-joy/dune-part-three-paris-premiere-2026/",
+    "/celebrities/anya-taylor-joy/furiosa-a-mad-max-saga-australian-premiere-2024/",
+    "/celebrities/anya-taylor-joy/the-gorge-press-day-new-york-celine-brompton-set-2025/",
+    "/celebrities/ariana-grande/wicked-new-york-premiere-after-party-2024/",
+    "/celebrities/charlize-theron/late-night-with-seth-meyers-2025/",
+    "/celebrities/charlize-theron/palm-royale-season-2-finale-event-2026/",
+    "/celebrities/charlize-theron/the-odyssey-press-tour-paris-leaving-her-hotel-2026/",
+    "/celebrities/charlize-theron/the-view-2025/",
+    "/celebrities/dakota-johnson/daddio-new-york-premiere-tribeca-festival-2024/",
+    "/celebrities/dakota-johnson/materialists-new-york-premiere-2025/",
+    "/celebrities/dakota-johnson/saturday-night-live-host-dinner-lattanzi-2026/",
+    "/celebrities/dakota-johnson/saturday-night-live-monologue-2026/",
+    "/celebrities/dakota-johnson/splitsville-los-angeles-premiere-2025/",
+    "/celebrities/dakota-johnson/verity-press-junket-2026/",
+    "/celebrities/dakota-johnson/verity-press-tour-new-york-2026/",
+    "/celebrities/ella-beatty/chanel-and-tribeca-through-her-lens-luncheon-2026/",
+    "/celebrities/ella-bright/new-york-knicks-game-courtside-2026/",
+    "/celebrities/ella-rubin/sterling-point-press-day-outside-nbc-studios-2026/",
+    "/celebrities/elle-fanning/apple-tv-press-day-margo-s-got-money-troubles-2026/",
+    "/celebrities/elle-fanning/cannes-film-festival-2025-day-look-in-custom-coach/",
+    "/celebrities/elle-fanning/coach-spring-2027-show-new-york-fashion-week-2026/",
+    "/celebrities/elle-fanning/good-morning-america-arrival-2025/",
+    "/celebrities/elle-fanning/sentimental-value-premiere-63rd-new-york-film-festival-2025/",
+    "/celebrities/emily-blunt/jimmy-kimmel-live-2024/",
+    "/celebrities/emily-blunt/the-devil-wears-prada-2-press-tour-2026/",
+    "/celebrities/emily-blunt/the-devil-wears-prada-2-uk-photocall-2026/",
+    "/celebrities/florence-pugh/cinemacon-2025-walt-disney-studios-presentation/",
+    "/celebrities/florence-pugh/governors-awards-2026/",
+    "/celebrities/hunter-schafer/blade-runner-2099-press-tour-2026/",
+    "/celebrities/hunter-schafer/challengers-los-angeles-premiere-after-party-2024/",
+    "/celebrities/hunter-schafer/met-gala-2026-saint-laurent-after-party/",
+    "/celebrities/inde-navarrette/marc-jacobs-spring-2027-show-2026/",
+    "/celebrities/jean-smart/",
+    "/celebrities/jean-smart/76th-primetime-emmy-awards-2024/",
+    "/celebrities/jenna-ortega/83rd-golden-globe-awards-2026/",
+    "/celebrities/jenna-ortega/beetlejuice-beetlejuice-photocall-london-2024/",
+    "/celebrities/jenna-ortega/emmy-awards-2025/",
+    "/celebrities/jenna-ortega/the-gallerist-premiere-sundance-film-festival-2026/",
+    "/celebrities/jenna-ortega/wednesday-season-2-fan-event-sydney-2025/",
+    "/celebrities/jennifer-aniston/",
+    "/celebrities/jessie-buckley/afi-awards-luncheon-2026/",
+    "/celebrities/jessie-buckley/hamnet-photography-exhibition-even-as-a-shadow-even-as-a-dream-2025/",
+    "/celebrities/jessie-buckley/the-bride-new-york-premiere-2026/",
+    "/celebrities/kate-hudson/late-night-with-seth-meyers-2025/",
+    "/celebrities/kate-hudson/oscar-nominees-luncheon-2026/",
+    "/celebrities/kate-hudson/running-point-season-2-premiere-2026/",
+    "/celebrities/kate-hudson/siriusxm-running-point-season-2-press-2026/",
+    "/celebrities/kate-hudson/time100-gala-2026/",
+    "/celebrities/kim-kardashian/all-s-fair-season-2-world-premiere-rome-film-festival-2026/",
+    "/celebrities/kristen-bell/nobody-wants-this-season-3-press-empire-state-building-2026/",
+    "/celebrities/lily-collins/emily-in-paris-final-season-screening-and-q-and-a-paley-museum-2026/",
+    "/celebrities/lily-collins/emily-in-paris-season-4-photo-call-2024/",
+    "/celebrities/lily-collins/emily-in-paris-season-4-press-tour-new-york-2024/",
+    "/celebrities/lily-collins/emily-in-paris-season-5-press-days-paris-2025/",
+    "/celebrities/lily-collins/emily-in-paris-season-5-press-event-gare-d-austerlitz-2025/",
+    "/celebrities/lily-collins/paleyfest-la-2026-emily-in-paris-panel/",
+    "/celebrities/lily-collins/the-king-s-trust-50th-anniversary-celebration-2026/",
+    "/celebrities/lily-collins/wimbledon-2025-guest-of-champagne-lanson/",
+    "/celebrities/lily-collins/wimbledon-2025-guest-of-emirates/",
+    "/celebrities/margot-robbie/1536-west-end-opening-night-2026/",
+    "/celebrities/margot-robbie/a-big-bold-beautiful-journey-london-photocall-2025/",
+    "/celebrities/margot-robbie/a-big-bold-beautiful-journey-press-tour-new-york-2025/",
+    "/celebrities/margot-robbie/a-big-bold-beautiful-journey-uk-premiere-2025/",
+    "/celebrities/maya-hawke/inside-out-2-world-premiere-2024/",
+    "/celebrities/mckenna-grace/formula-1-miami-grand-prix-2026/",
+    "/celebrities/mckenna-grace/sunrise-on-the-reaping-press-tour-midtown-manhattan-2026/",
+    "/celebrities/mckenna-grace/sunrise-on-the-reaping-press-tour-new-york-street-style-2026/",
+    "/celebrities/mckenna-grace/today-2026/",
+    "/celebrities/meryl-streep/cannes-film-festival-2024-photocall/",
+    "/celebrities/meryl-streep/the-devil-wears-prada-2-mexico-city-premiere-2026/",
+    "/celebrities/meryl-streep/the-devil-wears-prada-2-mexico-city-press-conference-2026/",
+    "/celebrities/meryl-streep/the-devil-wears-prada-2-press-tour-siriusxm-2026/",
+    "/celebrities/meryl-streep/the-devil-wears-prada-2-tokyo-fan-event-2026/",
+    "/celebrities/meryl-streep/the-late-show-with-stephen-colbert-2026/",
+    "/celebrities/meryl-streep/the-late-show-with-stephen-colbert-arrival-2026/",
+    "/celebrities/michelle-pfeiffer/saint-laurent-fall-winter-2026-show-paris-fashion-week/",
+    "/celebrities/michelle-pfeiffer/siriusxm-front-row-margo-s-got-money-troubles-cast-2026/",
+    "/celebrities/nicole-kidman/49th-afi-life-achievement-award-gala-2024/",
+    "/celebrities/nicole-kidman/lioness-season-3-new-york-premiere-2026/",
+    "/celebrities/nicole-kidman/omega-her-time-event-omega-house-paris-2024/",
+    "/celebrities/olivia-wilde/taormina-film-festival-photocall-2025/",
+    "/celebrities/sadie-sink/bafta-film-awards-2026/",
+    "/celebrities/sadie-sink/romeo-and-juliet-leaving-the-harold-pinter-theatre-2026/",
+    "/celebrities/sarah-pidgeon/chanel-coco-crush-fragrance-dinner-2026/",
+    "/celebrities/sarah-pidgeon/love-story-fyc-screening-2026/",
+    "/celebrities/sarah-pidgeon/street-style-during-filming-in-brisbane-2026/",
+    "/celebrities/sarah-pidgeon/vanity-fair-oscar-party-2026/",
+    "/celebrities/scarlett-johansson/jurassic-world-rebirth-photo-call-seoul-2025/",
+    "/celebrities/scarlett-johansson/paper-tiger-premiere-new-york-film-festival-opening-night-2026/",
+    "/celebrities/scarlett-johansson/ray-gunn-gala-bfi-london-film-festival-2026/",
+    "/celebrities/scarlett-johansson/the-julia-cunningham-show-siriusxm-jurassic-world-rebirth-press-day-2025/",
+    "/celebrities/scarlett-johansson/the-tonight-show-starring-jimmy-fallon-2025/",
+    "/celebrities/selena-gomez/2024-emmy-awards/",
+    "/celebrities/selena-gomez/2026-emmy-awards/",
+    "/celebrities/selena-gomez/arriving-at-the-2026-fast-company-innovation-festival/",
+    "/celebrities/selena-gomez/cannes-film-festival-first-day-of-emilia-perez-appearances-2024/",
+    "/celebrities/selena-gomez/emilia-perez-photocall-2024/",
+    "/celebrities/selena-gomez/jimmy-kimmel-live-departure-2026/",
+    "/celebrities/selena-gomez/marty-life-is-short-premiere-2026/",
+    "/celebrities/selena-gomez/only-murders-in-the-building-season-4-premiere-2024/",
+    "/celebrities/selena-gomez/rare-beauty-3rd-annual-mental-health-summit-2024/",
+    "/celebrities/selena-gomez/rare-impact-fund-appearances-black-jacquemus-look-2025/",
+    "/celebrities/simone-ashley/bridgerton-season-3-part-2-screening-london-2024/",
+    "/celebrities/simone-ashley/cannes-film-festival-2024-closing-ceremony/",
+    "/celebrities/simone-ashley/cannes-film-festival-2026-arrival-at-hotel-martinez/",
+    "/celebrities/simone-ashley/good-morning-america-bridgerton-season-3-press-2024/",
+    "/celebrities/simone-ashley/the-devil-wears-prada-2-press-day-new-york-2026/",
+    "/celebrities/sydney-sweeney/christy-press-day-midtown-2025/",
+    "/celebrities/sydney-sweeney/good-morning-america-2025/",
+    "/celebrities/sydney-sweeney/good-morning-america-echo-valley-press-tour-2025/",
+    "/celebrities/sydney-sweeney/immaculate-press-tour-92ny-in-conversation-with-josh-horowitz-2024/",
+    "/celebrities/sydney-sweeney/miu-miu-london-store-re-opening-2025/",
+    "/celebrities/sydney-sweeney/saturday-night-live-after-party-2024/",
+    "/celebrities/sydney-sweeney/the-housemaid-press-day-midtown-2025/",
+    "/celebrities/sydney-sweeney/w-magazine-s-best-performances-party-2026/",
+    "/celebrities/tessa-thompson/golden-eve-2026/",
+    "/celebrities/tessa-thompson/his-and-hers-screening-sag-aftra-foundation-2026/",
+    "/celebrities/tessa-thompson/new-york-theatre-workshop-benefit-gala-2026/",
+    "/celebrities/teyana-taylor/72-hours-new-york-screening-2026/",
+    "/celebrities/teyana-taylor/saint-laurent-grammys-after-party-bar-marmont-2026/",
+    "/celebrities/teyana-taylor/the-rip-new-york-premiere-2026/",
+    "/celebrities/zendaya/spider-man-brand-new-day-fan-event-amsterdam-2026/",
+    "/celebrities/zendaya/spider-man-brand-new-day-shanghai-press-day-first-look-2026/",
+    "/celebrities/zendaya/spider-man-brand-new-day-shanghai-press-day-second-look-2026/",
+    "/movies/blonde/",
+    "/movies/legally-blonde/",
+    "/movies/malcolm-and-marie/",
+    "/movies/no-time-to-die/",
+    "/movies/the-devil-wears-prada-2/andy-sachs/",
+    "/movies/the-devil-wears-prada-2/emily-charlton/",
+    "/movies/the-idea-of-you/",
+    "/pieces/christian-louboutin-so-kate-pumps/",
+    "/pieces/khaite-jett-d-orsay-pump/",
+    "/press-tours/a-big-bold-beautiful-journey/",
+    "/press-tours/spider-man-brand-new-day/",
+    "/shows/big-little-lies/",
+    "/shows/big-little-lies/s1e7/",
+    "/shows/emily-in-paris/s2e4/",
+    "/shows/emily-in-paris/s4e1/",
+    "/shows/emily-in-paris/s5e1/",
+    "/shows/emily-in-paris/s5e10/",
+    "/shows/emily-in-paris/s5e2/",
+    "/shows/emily-in-paris/s5e3/",
+    "/shows/euphoria/cassie-howard/",
+    "/shows/euphoria/maddy-perez/",
+    "/shows/euphoria/rue-bennett/",
+    "/shows/euphoria/s2e2/",
+    "/shows/euphoria/s2e3/",
+    "/shows/euphoria/s2e4/",
+    "/shows/euphoria/s3e1/",
+    "/shows/euphoria/s3e3/",
+    "/shows/friends/",
+    "/shows/his-and-hers/s1e2/",
+    "/shows/love-story/s1e1/",
+    "/shows/love-story/s1e6/",
+    "/shows/nobody-wants-this/s2e3/",
+    "/shows/only-murders-in-the-building/",
+    "/shows/only-murders-in-the-building/s3e5/",
+    "/shows/only-murders-in-the-building/s4e1/",
+    "/shows/running-point/s1e3/",
+    "/shows/the-morning-show/",
+    "/shows/the-morning-show/alex-levy/",
+    "/shows/the-morning-show/bradley-jackson/",
+    "/shows/the-white-lotus/",
+    "/shows/wednesday/"
+  ],
+  "redirects": [
+    {
+      "from": "/brands/6397/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/and-daughter/",
+      "to": "/celebrities/tessa-thompson/"
+    },
+    {
+      "from": "/brands/antonio-marras/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/ashlyn/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/betsey-johnson/",
+      "to": "/celebrities/mckenna-grace/"
+    },
+    {
+      "from": "/brands/calvin-klein-collection/",
+      "to": "/celebrities/sarah-pidgeon/"
+    },
+    {
+      "from": "/brands/calvin-klein/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/calzedonia/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/brands/carolina-herrera/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/chopard/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/christopher-esber/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/colleen-allen/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/brands/converse/",
+      "to": "/celebrities/zendaya/"
+    },
+    {
+      "from": "/brands/coperni/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/diane-von-furstenberg/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/dior/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/dolce-and-gabbana/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/fendi/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/fope/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/frankies-bikinis/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/brands/gabriela-hearst/",
+      "to": "/celebrities/kate-hudson/"
+    },
+    {
+      "from": "/brands/giorgio-armani/",
+      "to": "/celebrities/kate-hudson/"
+    },
+    {
+      "from": "/brands/giuliva-heritage/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/gucci/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/hermes/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/hoorsenbuhs/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/huishan-zhang/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/isabel-marant/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/j-crew/",
+      "to": "/celebrities/sarah-pidgeon/"
+    },
+    {
+      "from": "/brands/jean-paul-gaultier/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/jennifer-meyer/",
+      "to": "/celebrities/kristen-bell/"
+    },
+    {
+      "from": "/brands/jil-sander/",
+      "to": "/celebrities/kristen-bell/"
+    },
+    {
+      "from": "/brands/jude/",
+      "to": "/celebrities/tessa-thompson/"
+    },
+    {
+      "from": "/brands/kallmeyer/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/lafayette-148-new-york/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/lanvin/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/le-silla/",
+      "to": "/celebrities/jenna-ortega/"
+    },
+    {
+      "from": "/brands/lein/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/levi-s/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/longchamp/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/brands/mary-katrantzou/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/max-mara/",
+      "to": "/celebrities/scarlett-johansson/"
+    },
+    {
+      "from": "/brands/michael-kors/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/miracle-eye/",
+      "to": "/celebrities/maya-hawke/"
+    },
+    {
+      "from": "/brands/mirror-palais/",
+      "to": "/celebrities/millie-bobby-brown/"
+    },
+    {
+      "from": "/brands/monica-rich-kosann/",
+      "to": "/celebrities/nicole-kidman/"
+    },
+    {
+      "from": "/brands/mugler/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/nike/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/nili-lotan/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/brands/omega/",
+      "to": "/celebrities/nicole-kidman/"
+    },
+    {
+      "from": "/brands/paris-texas/",
+      "to": "/celebrities/florence-pugh/"
+    },
+    {
+      "from": "/brands/patou/",
+      "to": "/celebrities/scarlett-johansson/"
+    },
+    {
+      "from": "/brands/rabanne/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/brands/ralph-lauren/",
+      "to": "/celebrities/zendaya/"
+    },
+    {
+      "from": "/brands/retrofete/",
+      "to": "/celebrities/zoey-deutch/"
+    },
+    {
+      "from": "/brands/roberto-cavalli/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/roger-vivier/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/sa-su-phi/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/sacai/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/brands/saint-michael/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/sandro/",
+      "to": "/celebrities/kate-hudson/"
+    },
+    {
+      "from": "/brands/sandy-liang/",
+      "to": "/celebrities/ariana-grande/"
+    },
+    {
+      "from": "/brands/schutz/",
+      "to": "/celebrities/kate-hudson/"
+    },
+    {
+      "from": "/brands/self-portrait/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/brands/sergio-rossi/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/simkhai/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/simone-jewels/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/stella-mccartney/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/stuart-weitzman/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/suzanne-kalan/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/tom-ford/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/vaquera/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/versace/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/brands/victoria-beckham/",
+      "to": "/celebrities/reese-witherspoon/"
+    },
+    {
+      "from": "/brands/vivaia/",
+      "to": "/celebrities/kristen-bell/"
+    },
+    {
+      "from": "/brands/vivienne-westwood/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/wiederhoeft/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/wilfred/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/wolford/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/brands/ymc/",
+      "to": "/brands/"
+    },
+    {
+      "from": "/celebrities/alexa-demie/euphoria-season-3-los-angeles-premiere-2026/",
+      "to": "/celebrities/alexa-demie/"
+    },
+    {
+      "from": "/celebrities/ana-de-armas/ballerina-run-x-lift-fight-like-a-ballerina-class-at-barry-s-noho-2025/",
+      "to": "/celebrities/ana-de-armas/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/bulgari-auruboros-installation-unveiling-2026/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/disney-legends-awards-d23-2026/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/jimmy-kimmel-live-2026/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/live-with-kelly-and-mark-2024/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/mother-mary-press-new-york-2026/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/the-end-of-oak-street-press-day-new-york-2026/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/the-end-of-oak-street-world-premiere-2026/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/the-late-show-with-stephen-colbert-2026/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/the-odyssey-press-day-new-york-second-look-2026/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anne-hathaway/the-odyssey-press-tour-new-york-street-style-2026/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/celebrities/anya-taylor-joy/cannes-film-festival-2024-arrival-hotel-martinez/",
+      "to": "/celebrities/anya-taylor-joy/"
+    },
+    {
+      "from": "/celebrities/anya-taylor-joy/cannes-film-festival-2024-furiosa-press-day/",
+      "to": "/celebrities/anya-taylor-joy/"
+    },
+    {
+      "from": "/celebrities/anya-taylor-joy/dune-part-three-paris-premiere-2026/",
+      "to": "/celebrities/anya-taylor-joy/"
+    },
+    {
+      "from": "/celebrities/anya-taylor-joy/furiosa-a-mad-max-saga-australian-premiere-2024/",
+      "to": "/celebrities/anya-taylor-joy/"
+    },
+    {
+      "from": "/celebrities/anya-taylor-joy/the-gorge-press-day-new-york-celine-brompton-set-2025/",
+      "to": "/celebrities/anya-taylor-joy/"
+    },
+    {
+      "from": "/celebrities/ariana-grande/wicked-new-york-premiere-after-party-2024/",
+      "to": "/celebrities/ariana-grande/"
+    },
+    {
+      "from": "/celebrities/charlize-theron/late-night-with-seth-meyers-2025/",
+      "to": "/celebrities/charlize-theron/"
+    },
+    {
+      "from": "/celebrities/charlize-theron/palm-royale-season-2-finale-event-2026/",
+      "to": "/celebrities/charlize-theron/"
+    },
+    {
+      "from": "/celebrities/charlize-theron/the-odyssey-press-tour-paris-leaving-her-hotel-2026/",
+      "to": "/celebrities/charlize-theron/"
+    },
+    {
+      "from": "/celebrities/charlize-theron/the-view-2025/",
+      "to": "/celebrities/charlize-theron/"
+    },
+    {
+      "from": "/celebrities/dakota-johnson/daddio-new-york-premiere-tribeca-festival-2024/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/celebrities/dakota-johnson/materialists-new-york-premiere-2025/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/celebrities/dakota-johnson/saturday-night-live-host-dinner-lattanzi-2026/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/celebrities/dakota-johnson/saturday-night-live-monologue-2026/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/celebrities/dakota-johnson/splitsville-los-angeles-premiere-2025/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/celebrities/dakota-johnson/verity-press-junket-2026/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/celebrities/dakota-johnson/verity-press-tour-new-york-2026/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/celebrities/ella-beatty/chanel-and-tribeca-through-her-lens-luncheon-2026/",
+      "to": "/celebrities/ella-beatty/"
+    },
+    {
+      "from": "/celebrities/ella-bright/new-york-knicks-game-courtside-2026/",
+      "to": "/celebrities/ella-bright/"
+    },
+    {
+      "from": "/celebrities/ella-rubin/sterling-point-press-day-outside-nbc-studios-2026/",
+      "to": "/celebrities/ella-rubin/"
+    },
+    {
+      "from": "/celebrities/elle-fanning/apple-tv-press-day-margo-s-got-money-troubles-2026/",
+      "to": "/celebrities/elle-fanning/"
+    },
+    {
+      "from": "/celebrities/elle-fanning/cannes-film-festival-2025-day-look-in-custom-coach/",
+      "to": "/celebrities/elle-fanning/"
+    },
+    {
+      "from": "/celebrities/elle-fanning/coach-spring-2027-show-new-york-fashion-week-2026/",
+      "to": "/celebrities/elle-fanning/"
+    },
+    {
+      "from": "/celebrities/elle-fanning/good-morning-america-arrival-2025/",
+      "to": "/celebrities/elle-fanning/"
+    },
+    {
+      "from": "/celebrities/elle-fanning/sentimental-value-premiere-63rd-new-york-film-festival-2025/",
+      "to": "/celebrities/elle-fanning/"
+    },
+    {
+      "from": "/celebrities/emily-blunt/jimmy-kimmel-live-2024/",
+      "to": "/celebrities/emily-blunt/"
+    },
+    {
+      "from": "/celebrities/emily-blunt/the-devil-wears-prada-2-press-tour-2026/",
+      "to": "/celebrities/emily-blunt/"
+    },
+    {
+      "from": "/celebrities/emily-blunt/the-devil-wears-prada-2-uk-photocall-2026/",
+      "to": "/celebrities/emily-blunt/"
+    },
+    {
+      "from": "/celebrities/florence-pugh/cinemacon-2025-walt-disney-studios-presentation/",
+      "to": "/celebrities/florence-pugh/"
+    },
+    {
+      "from": "/celebrities/florence-pugh/governors-awards-2026/",
+      "to": "/celebrities/florence-pugh/"
+    },
+    {
+      "from": "/celebrities/hunter-schafer/blade-runner-2099-press-tour-2026/",
+      "to": "/celebrities/hunter-schafer/"
+    },
+    {
+      "from": "/celebrities/hunter-schafer/challengers-los-angeles-premiere-after-party-2024/",
+      "to": "/celebrities/hunter-schafer/"
+    },
+    {
+      "from": "/celebrities/hunter-schafer/met-gala-2026-saint-laurent-after-party/",
+      "to": "/celebrities/hunter-schafer/"
+    },
+    {
+      "from": "/celebrities/inde-navarrette/marc-jacobs-spring-2027-show-2026/",
+      "to": "/celebrities/inde-navarrette/"
+    },
+    {
+      "from": "/celebrities/jean-smart/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/jean-smart/76th-primetime-emmy-awards-2024/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/jenna-ortega/83rd-golden-globe-awards-2026/",
+      "to": "/celebrities/jenna-ortega/"
+    },
+    {
+      "from": "/celebrities/jenna-ortega/beetlejuice-beetlejuice-photocall-london-2024/",
+      "to": "/celebrities/jenna-ortega/"
+    },
+    {
+      "from": "/celebrities/jenna-ortega/emmy-awards-2025/",
+      "to": "/celebrities/jenna-ortega/"
+    },
+    {
+      "from": "/celebrities/jenna-ortega/the-gallerist-premiere-sundance-film-festival-2026/",
+      "to": "/celebrities/jenna-ortega/"
+    },
+    {
+      "from": "/celebrities/jenna-ortega/wednesday-season-2-fan-event-sydney-2025/",
+      "to": "/celebrities/jenna-ortega/"
+    },
+    {
+      "from": "/celebrities/jennifer-aniston/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/jessie-buckley/afi-awards-luncheon-2026/",
+      "to": "/celebrities/jessie-buckley/"
+    },
+    {
+      "from": "/celebrities/jessie-buckley/hamnet-photography-exhibition-even-as-a-shadow-even-as-a-dream-2025/",
+      "to": "/celebrities/jessie-buckley/"
+    },
+    {
+      "from": "/celebrities/jessie-buckley/the-bride-new-york-premiere-2026/",
+      "to": "/celebrities/jessie-buckley/"
+    },
+    {
+      "from": "/celebrities/kate-hudson/late-night-with-seth-meyers-2025/",
+      "to": "/celebrities/kate-hudson/"
+    },
+    {
+      "from": "/celebrities/kate-hudson/oscar-nominees-luncheon-2026/",
+      "to": "/celebrities/kate-hudson/"
+    },
+    {
+      "from": "/celebrities/kate-hudson/running-point-season-2-premiere-2026/",
+      "to": "/celebrities/kate-hudson/"
+    },
+    {
+      "from": "/celebrities/kate-hudson/siriusxm-running-point-season-2-press-2026/",
+      "to": "/celebrities/kate-hudson/"
+    },
+    {
+      "from": "/celebrities/kate-hudson/time100-gala-2026/",
+      "to": "/celebrities/kate-hudson/"
+    },
+    {
+      "from": "/celebrities/kim-kardashian/all-s-fair-season-2-world-premiere-rome-film-festival-2026/",
+      "to": "/celebrities/kim-kardashian/"
+    },
+    {
+      "from": "/celebrities/kristen-bell/nobody-wants-this-season-3-press-empire-state-building-2026/",
+      "to": "/celebrities/kristen-bell/"
+    },
+    {
+      "from": "/celebrities/lily-collins/emily-in-paris-final-season-screening-and-q-and-a-paley-museum-2026/",
+      "to": "/celebrities/lily-collins/"
+    },
+    {
+      "from": "/celebrities/lily-collins/emily-in-paris-season-4-photo-call-2024/",
+      "to": "/celebrities/lily-collins/"
+    },
+    {
+      "from": "/celebrities/lily-collins/emily-in-paris-season-4-press-tour-new-york-2024/",
+      "to": "/celebrities/lily-collins/"
+    },
+    {
+      "from": "/celebrities/lily-collins/emily-in-paris-season-5-press-days-paris-2025/",
+      "to": "/celebrities/lily-collins/"
+    },
+    {
+      "from": "/celebrities/lily-collins/emily-in-paris-season-5-press-event-gare-d-austerlitz-2025/",
+      "to": "/celebrities/lily-collins/"
+    },
+    {
+      "from": "/celebrities/lily-collins/paleyfest-la-2026-emily-in-paris-panel/",
+      "to": "/celebrities/lily-collins/"
+    },
+    {
+      "from": "/celebrities/lily-collins/the-king-s-trust-50th-anniversary-celebration-2026/",
+      "to": "/celebrities/lily-collins/"
+    },
+    {
+      "from": "/celebrities/lily-collins/wimbledon-2025-guest-of-champagne-lanson/",
+      "to": "/celebrities/lily-collins/"
+    },
+    {
+      "from": "/celebrities/lily-collins/wimbledon-2025-guest-of-emirates/",
+      "to": "/celebrities/lily-collins/"
+    },
+    {
+      "from": "/celebrities/margot-robbie/1536-west-end-opening-night-2026/",
+      "to": "/celebrities/margot-robbie/"
+    },
+    {
+      "from": "/celebrities/margot-robbie/a-big-bold-beautiful-journey-london-photocall-2025/",
+      "to": "/celebrities/margot-robbie/"
+    },
+    {
+      "from": "/celebrities/margot-robbie/a-big-bold-beautiful-journey-press-tour-new-york-2025/",
+      "to": "/celebrities/margot-robbie/"
+    },
+    {
+      "from": "/celebrities/margot-robbie/a-big-bold-beautiful-journey-uk-premiere-2025/",
+      "to": "/celebrities/margot-robbie/"
+    },
+    {
+      "from": "/celebrities/maya-hawke/inside-out-2-world-premiere-2024/",
+      "to": "/celebrities/maya-hawke/"
+    },
+    {
+      "from": "/celebrities/mckenna-grace/formula-1-miami-grand-prix-2026/",
+      "to": "/celebrities/mckenna-grace/"
+    },
+    {
+      "from": "/celebrities/mckenna-grace/sunrise-on-the-reaping-press-tour-midtown-manhattan-2026/",
+      "to": "/celebrities/mckenna-grace/"
+    },
+    {
+      "from": "/celebrities/mckenna-grace/sunrise-on-the-reaping-press-tour-new-york-street-style-2026/",
+      "to": "/celebrities/mckenna-grace/"
+    },
+    {
+      "from": "/celebrities/mckenna-grace/today-2026/",
+      "to": "/celebrities/mckenna-grace/"
+    },
+    {
+      "from": "/celebrities/meryl-streep/cannes-film-festival-2024-photocall/",
+      "to": "/celebrities/meryl-streep/"
+    },
+    {
+      "from": "/celebrities/meryl-streep/the-devil-wears-prada-2-mexico-city-premiere-2026/",
+      "to": "/celebrities/meryl-streep/"
+    },
+    {
+      "from": "/celebrities/meryl-streep/the-devil-wears-prada-2-mexico-city-press-conference-2026/",
+      "to": "/celebrities/meryl-streep/"
+    },
+    {
+      "from": "/celebrities/meryl-streep/the-devil-wears-prada-2-press-tour-siriusxm-2026/",
+      "to": "/celebrities/meryl-streep/"
+    },
+    {
+      "from": "/celebrities/meryl-streep/the-devil-wears-prada-2-tokyo-fan-event-2026/",
+      "to": "/celebrities/meryl-streep/"
+    },
+    {
+      "from": "/celebrities/meryl-streep/the-late-show-with-stephen-colbert-2026/",
+      "to": "/celebrities/meryl-streep/"
+    },
+    {
+      "from": "/celebrities/meryl-streep/the-late-show-with-stephen-colbert-arrival-2026/",
+      "to": "/celebrities/meryl-streep/"
+    },
+    {
+      "from": "/celebrities/michelle-pfeiffer/saint-laurent-fall-winter-2026-show-paris-fashion-week/",
+      "to": "/celebrities/michelle-pfeiffer/"
+    },
+    {
+      "from": "/celebrities/michelle-pfeiffer/siriusxm-front-row-margo-s-got-money-troubles-cast-2026/",
+      "to": "/celebrities/michelle-pfeiffer/"
+    },
+    {
+      "from": "/celebrities/nicole-kidman/49th-afi-life-achievement-award-gala-2024/",
+      "to": "/celebrities/nicole-kidman/"
+    },
+    {
+      "from": "/celebrities/nicole-kidman/lioness-season-3-new-york-premiere-2026/",
+      "to": "/celebrities/nicole-kidman/"
+    },
+    {
+      "from": "/celebrities/nicole-kidman/omega-her-time-event-omega-house-paris-2024/",
+      "to": "/celebrities/nicole-kidman/"
+    },
+    {
+      "from": "/celebrities/olivia-wilde/taormina-film-festival-photocall-2025/",
+      "to": "/celebrities/olivia-wilde/"
+    },
+    {
+      "from": "/celebrities/sadie-sink/bafta-film-awards-2026/",
+      "to": "/celebrities/sadie-sink/"
+    },
+    {
+      "from": "/celebrities/sadie-sink/romeo-and-juliet-leaving-the-harold-pinter-theatre-2026/",
+      "to": "/celebrities/sadie-sink/"
+    },
+    {
+      "from": "/celebrities/sarah-pidgeon/chanel-coco-crush-fragrance-dinner-2026/",
+      "to": "/celebrities/sarah-pidgeon/"
+    },
+    {
+      "from": "/celebrities/sarah-pidgeon/love-story-fyc-screening-2026/",
+      "to": "/celebrities/sarah-pidgeon/"
+    },
+    {
+      "from": "/celebrities/sarah-pidgeon/street-style-during-filming-in-brisbane-2026/",
+      "to": "/celebrities/sarah-pidgeon/"
+    },
+    {
+      "from": "/celebrities/sarah-pidgeon/vanity-fair-oscar-party-2026/",
+      "to": "/celebrities/sarah-pidgeon/"
+    },
+    {
+      "from": "/celebrities/scarlett-johansson/jurassic-world-rebirth-photo-call-seoul-2025/",
+      "to": "/celebrities/scarlett-johansson/"
+    },
+    {
+      "from": "/celebrities/scarlett-johansson/paper-tiger-premiere-new-york-film-festival-opening-night-2026/",
+      "to": "/celebrities/scarlett-johansson/"
+    },
+    {
+      "from": "/celebrities/scarlett-johansson/ray-gunn-gala-bfi-london-film-festival-2026/",
+      "to": "/celebrities/scarlett-johansson/"
+    },
+    {
+      "from": "/celebrities/scarlett-johansson/the-julia-cunningham-show-siriusxm-jurassic-world-rebirth-press-day-2025/",
+      "to": "/celebrities/scarlett-johansson/"
+    },
+    {
+      "from": "/celebrities/scarlett-johansson/the-tonight-show-starring-jimmy-fallon-2025/",
+      "to": "/celebrities/scarlett-johansson/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/2024-emmy-awards/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/2026-emmy-awards/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/arriving-at-the-2026-fast-company-innovation-festival/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/cannes-film-festival-first-day-of-emilia-perez-appearances-2024/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/emilia-perez-photocall-2024/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/jimmy-kimmel-live-departure-2026/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/marty-life-is-short-premiere-2026/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/only-murders-in-the-building-season-4-premiere-2024/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/rare-beauty-3rd-annual-mental-health-summit-2024/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/selena-gomez/rare-impact-fund-appearances-black-jacquemus-look-2025/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/celebrities/simone-ashley/bridgerton-season-3-part-2-screening-london-2024/",
+      "to": "/celebrities/simone-ashley/"
+    },
+    {
+      "from": "/celebrities/simone-ashley/cannes-film-festival-2024-closing-ceremony/",
+      "to": "/celebrities/simone-ashley/"
+    },
+    {
+      "from": "/celebrities/simone-ashley/cannes-film-festival-2026-arrival-at-hotel-martinez/",
+      "to": "/celebrities/simone-ashley/"
+    },
+    {
+      "from": "/celebrities/simone-ashley/good-morning-america-bridgerton-season-3-press-2024/",
+      "to": "/celebrities/simone-ashley/"
+    },
+    {
+      "from": "/celebrities/simone-ashley/the-devil-wears-prada-2-press-day-new-york-2026/",
+      "to": "/celebrities/simone-ashley/"
+    },
+    {
+      "from": "/celebrities/sydney-sweeney/christy-press-day-midtown-2025/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/celebrities/sydney-sweeney/good-morning-america-2025/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/celebrities/sydney-sweeney/good-morning-america-echo-valley-press-tour-2025/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/celebrities/sydney-sweeney/immaculate-press-tour-92ny-in-conversation-with-josh-horowitz-2024/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/celebrities/sydney-sweeney/miu-miu-london-store-re-opening-2025/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/celebrities/sydney-sweeney/saturday-night-live-after-party-2024/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/celebrities/sydney-sweeney/the-housemaid-press-day-midtown-2025/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/celebrities/sydney-sweeney/w-magazine-s-best-performances-party-2026/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/celebrities/tessa-thompson/golden-eve-2026/",
+      "to": "/celebrities/tessa-thompson/"
+    },
+    {
+      "from": "/celebrities/tessa-thompson/his-and-hers-screening-sag-aftra-foundation-2026/",
+      "to": "/celebrities/tessa-thompson/"
+    },
+    {
+      "from": "/celebrities/tessa-thompson/new-york-theatre-workshop-benefit-gala-2026/",
+      "to": "/celebrities/tessa-thompson/"
+    },
+    {
+      "from": "/celebrities/teyana-taylor/72-hours-new-york-screening-2026/",
+      "to": "/celebrities/teyana-taylor/"
+    },
+    {
+      "from": "/celebrities/teyana-taylor/saint-laurent-grammys-after-party-bar-marmont-2026/",
+      "to": "/celebrities/teyana-taylor/"
+    },
+    {
+      "from": "/celebrities/teyana-taylor/the-rip-new-york-premiere-2026/",
+      "to": "/celebrities/teyana-taylor/"
+    },
+    {
+      "from": "/celebrities/zendaya/spider-man-brand-new-day-fan-event-amsterdam-2026/",
+      "to": "/celebrities/zendaya/"
+    },
+    {
+      "from": "/celebrities/zendaya/spider-man-brand-new-day-shanghai-press-day-first-look-2026/",
+      "to": "/celebrities/zendaya/"
+    },
+    {
+      "from": "/celebrities/zendaya/spider-man-brand-new-day-shanghai-press-day-second-look-2026/",
+      "to": "/celebrities/zendaya/"
+    },
+    {
+      "from": "/movies/blonde/",
+      "to": "/celebrities/ana-de-armas/"
+    },
+    {
+      "from": "/movies/legally-blonde/",
+      "to": "/celebrities/reese-witherspoon/"
+    },
+    {
+      "from": "/movies/malcolm-and-marie/",
+      "to": "/celebrities/zendaya/"
+    },
+    {
+      "from": "/movies/no-time-to-die/",
+      "to": "/celebrities/ana-de-armas/"
+    },
+    {
+      "from": "/movies/the-devil-wears-prada-2/andy-sachs/",
+      "to": "/movies/the-devil-wears-prada-2/"
+    },
+    {
+      "from": "/movies/the-devil-wears-prada-2/emily-charlton/",
+      "to": "/movies/the-devil-wears-prada-2/"
+    },
+    {
+      "from": "/movies/the-idea-of-you/",
+      "to": "/celebrities/anne-hathaway/"
+    },
+    {
+      "from": "/pieces/christian-louboutin-so-kate-pumps/",
+      "to": "/celebrities/zendaya/"
+    },
+    {
+      "from": "/pieces/khaite-jett-d-orsay-pump/",
+      "to": "/celebrities/dakota-johnson/"
+    },
+    {
+      "from": "/press-tours/a-big-bold-beautiful-journey/",
+      "to": "/celebrities/margot-robbie/"
+    },
+    {
+      "from": "/press-tours/spider-man-brand-new-day/",
+      "to": "/celebrities/zendaya/"
+    },
+    {
+      "from": "/shows/big-little-lies/",
+      "to": "/celebrities/reese-witherspoon/"
+    },
+    {
+      "from": "/shows/big-little-lies/s1e7/",
+      "to": "/celebrities/reese-witherspoon/"
+    },
+    {
+      "from": "/shows/emily-in-paris/s2e4/",
+      "to": "/shows/emily-in-paris/"
+    },
+    {
+      "from": "/shows/emily-in-paris/s4e1/",
+      "to": "/shows/emily-in-paris/"
+    },
+    {
+      "from": "/shows/emily-in-paris/s5e1/",
+      "to": "/shows/emily-in-paris/"
+    },
+    {
+      "from": "/shows/emily-in-paris/s5e10/",
+      "to": "/shows/emily-in-paris/"
+    },
+    {
+      "from": "/shows/emily-in-paris/s5e2/",
+      "to": "/shows/emily-in-paris/"
+    },
+    {
+      "from": "/shows/emily-in-paris/s5e3/",
+      "to": "/shows/emily-in-paris/"
+    },
+    {
+      "from": "/shows/euphoria/cassie-howard/",
+      "to": "/shows/euphoria/"
+    },
+    {
+      "from": "/shows/euphoria/maddy-perez/",
+      "to": "/shows/euphoria/"
+    },
+    {
+      "from": "/shows/euphoria/rue-bennett/",
+      "to": "/shows/euphoria/"
+    },
+    {
+      "from": "/shows/euphoria/s2e2/",
+      "to": "/shows/euphoria/"
+    },
+    {
+      "from": "/shows/euphoria/s2e3/",
+      "to": "/shows/euphoria/"
+    },
+    {
+      "from": "/shows/euphoria/s2e4/",
+      "to": "/shows/euphoria/"
+    },
+    {
+      "from": "/shows/euphoria/s3e1/",
+      "to": "/shows/euphoria/"
+    },
+    {
+      "from": "/shows/euphoria/s3e3/",
+      "to": "/shows/euphoria/"
+    },
+    {
+      "from": "/shows/friends/",
+      "to": "/shows/"
+    },
+    {
+      "from": "/shows/his-and-hers/s1e2/",
+      "to": "/shows/his-and-hers/"
+    },
+    {
+      "from": "/shows/love-story/s1e1/",
+      "to": "/shows/love-story/"
+    },
+    {
+      "from": "/shows/love-story/s1e6/",
+      "to": "/shows/love-story/"
+    },
+    {
+      "from": "/shows/nobody-wants-this/s2e3/",
+      "to": "/shows/nobody-wants-this/"
+    },
+    {
+      "from": "/shows/only-murders-in-the-building/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/shows/only-murders-in-the-building/s3e5/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/shows/only-murders-in-the-building/s4e1/",
+      "to": "/celebrities/selena-gomez/"
+    },
+    {
+      "from": "/shows/running-point/s1e3/",
+      "to": "/shows/running-point/"
+    },
+    {
+      "from": "/shows/the-morning-show/",
+      "to": "/celebrities/reese-witherspoon/"
+    },
+    {
+      "from": "/shows/the-morning-show/alex-levy/",
+      "to": "/shows/"
+    },
+    {
+      "from": "/shows/the-morning-show/bradley-jackson/",
+      "to": "/celebrities/reese-witherspoon/"
+    },
+    {
+      "from": "/shows/the-white-lotus/",
+      "to": "/celebrities/sydney-sweeney/"
+    },
+    {
+      "from": "/shows/wednesday/",
+      "to": "/celebrities/jenna-ortega/"
+    }
+  ]
+}

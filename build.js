@@ -1446,6 +1446,168 @@ ${epNav}</div>`,
   const missingCards = shareCards.filter((c) => !fs.existsSync(path.join(ROOT, 'src/assets/og', `${c.key}.jpg`))).length;
   if (missingCards) warnings.push(`${missingCards} share card(s) not rendered yet: run node scripts/render-share-cards.js, then build again`);
 
+  // Former URLs from before unlinked pieces were hidden. A stub is written only when that
+  // path is not a real page again, and its target is always a page this build still emits.
+  {
+    const storePath = path.join(ROOT, 'data/redirects.json');
+    const store = fs.existsSync(storePath) ? JSON.parse(fs.readFileSync(storePath, 'utf8')) : { former: [] };
+    const former = store.former || [];
+    const livePaths = new Set(pages.map((pg) => (pg.path.endsWith('.html') || pg.path.endsWith('/') ? pg.path : `${pg.path}/`)));
+    const rawTitles = readDir('data/titles').map((t) => ({
+      slug: t.slug, film: t.type === 'film',
+      looks: (t.looks || []).map((l) => ({
+        celeb: l.celeb, character: l.character, season: l.season, episode: l.episode,
+        items: (l.items || []).map((it) => ({ brand: it.brand, name: it.name, listed: it.listed !== false && isHttp(it.source) })),
+      })),
+    }));
+    const titleBySlug = Object.fromEntries(rawTitles.map((t) => [t.slug, t]));
+    const counts = (looks, pred) => {
+      const by = new Map();
+      for (const l of looks) {
+        if (!l.celeb || (pred && !pred(l))) continue;
+        const kept = l.items.filter((it) => it.listed).length;
+        const row = by.get(l.celeb) || { slug: l.celeb, n: 0, all: 0 };
+        row.n += kept;
+        row.all += l.items.length;
+        by.set(l.celeb, row);
+      }
+      return [...by.values()];
+    };
+    const bestCeleb = (rows) => {
+      const ranked = [...rows].sort((a, b) => b.n - a.n || b.all - a.all || a.slug.localeCompare(b.slug));
+      for (const r of ranked) {
+        const p = `/celebrities/${r.slug}/`;
+        if (livePaths.has(p)) return p;
+      }
+      return null;
+    };
+    const titlePath = (t) => {
+      if (!t) return null;
+      const p = `/${t.film ? 'movies' : 'shows'}/${t.slug}/`;
+      return livePaths.has(p) ? p : null;
+    };
+    const indexOr = (p) => (livePaths.has(p) ? p : '/');
+    const celebHome = (slug) => {
+      const related = rawTitles
+        .map((t) => ({ t, rows: counts(t.looks, (l) => l.celeb === slug) }))
+        .filter((x) => x.rows.length)
+        .sort((a, b) => b.rows[0].n - a.rows[0].n || b.rows[0].all - a.rows[0].all);
+      for (const r of related) {
+        const p = titlePath(r.t);
+        if (p) return p;
+      }
+      return indexOr('/celebrities/');
+    };
+    const castTarget = (t) => bestCeleb(counts(t.looks)) || indexOr(t.film ? '/movies/' : '/shows/');
+    const pieceHits = [];
+    const addPiece = (celeb, brand, name) => {
+      const slug = slugify(`${brand || ''} ${name || ''}`);
+      if (slug) pieceHits.push({ slug, celeb });
+    };
+    for (const t of rawTitles) for (const l of t.looks) for (const it of l.items) addPiece(l.celeb, it.brand, it.name);
+    for (const f of readDir('data/appearances')) for (const a of f.appearances || []) for (const it of a.items || []) addPiece(f.celeb, it.brand, it.name);
+    const tourCelebs = new Map();
+    for (const f of readDir('data/appearances')) for (const a of f.appearances || []) {
+      if (!a.tour) continue;
+      const k = slugify(a.tour);
+      if (!tourCelebs.has(k)) tourCelebs.set(k, new Map());
+      const m = tourCelebs.get(k);
+      m.set(f.celeb, (m.get(f.celeb) || 0) + (a.items || []).filter((it) => it.listed !== false).length);
+    }
+    const targetFor = (urlPath) => {
+      let m = urlPath.match(/^\/celebrities\/([^/]+)\/$/);
+      if (m) return celebHome(m[1]);
+      m = urlPath.match(/^\/celebrities\/([^/]+)\/([^/]+)\/$/);
+      if (m) return livePaths.has(`/celebrities/${m[1]}/`) ? `/celebrities/${m[1]}/` : celebHome(m[1]);
+      m = urlPath.match(/^\/shows\/([^/]+)\/s(\d+)e(\d+)\/$/);
+      if (m) {
+        const t = titleBySlug[m[1]];
+        const show = titlePath(t);
+        if (show) return show;
+        const rows = t ? counts(t.looks, (l) => String(l.season) === m[2] && String(l.episode) === m[3]) : [];
+        return bestCeleb(rows) || indexOr('/shows/');
+      }
+      m = urlPath.match(/^\/(shows|movies)\/([^/]+)\/([^/]+)\/$/);
+      if (m) {
+        const t = titleBySlug[m[2]];
+        const parent = titlePath(t);
+        if (parent) return parent;
+        const rows = t ? counts(t.looks, (l) => slugify(l.character || '') === m[3]) : [];
+        return bestCeleb(rows) || indexOr(m[1] === 'movies' ? '/movies/' : '/shows/');
+      }
+      m = urlPath.match(/^\/(shows|movies)\/([^/]+)\/$/);
+      if (m) return titleBySlug[m[2]] ? castTarget(titleBySlug[m[2]]) : indexOr(m[1] === 'movies' ? '/movies/' : '/shows/');
+      m = urlPath.match(/^\/brands\/([^/]+)\/$/);
+      if (m) {
+        const b = brands.get(m[1]);
+        const rows = b ? [...b.items.reduce((map, it) => {
+          const slug = it.look && it.look.celeb && it.look.celeb.slug;
+          if (!slug) return map;
+          const row = map.get(slug) || { slug, n: 1, all: 1 };
+          if (map.has(slug)) { row.n++; row.all++; }
+          map.set(slug, row);
+          return map;
+        }, new Map()).values()] : [];
+        return bestCeleb(rows) || indexOr('/brands/');
+      }
+      m = urlPath.match(/^\/pieces\/([^/]+)\/$/);
+      if (m) {
+        const hits = pieceHits.filter((h) => h.slug === m[1]);
+        const rows = [...hits.reduce((map, h) => {
+          const row = map.get(h.celeb) || { slug: h.celeb, n: 0, all: 0 };
+          row.n++; row.all++;
+          map.set(h.celeb, row);
+          return map;
+        }, new Map()).values()];
+        return bestCeleb(rows) || indexOr('/brands/');
+      }
+      m = urlPath.match(/^\/press-tours\/([^/]+)\/$/);
+      if (m) {
+        const titled = titlePath(titleBySlug[m[1]]);
+        if (titled) return titled;
+        const people = tourCelebs.get(m[1]);
+        const rows = people ? [...people.entries()].map(([slug, n]) => ({ slug, n, all: n })) : [];
+        return bestCeleb(rows) || indexOr('/press-tours/');
+      }
+      return '/';
+    };
+    const redirects = [];
+    for (const from of former) {
+      if (livePaths.has(from)) continue;
+      let to = targetFor(from);
+      const seen = new Set([from]);
+      while (to && !livePaths.has(to) && !seen.has(to)) { seen.add(to); to = targetFor(to); }
+      if (!to || !livePaths.has(to)) to = '/';
+      redirects.push({ from, to });
+    }
+    const desc = 'This page has moved. The outfits that were here now live on another page.';
+    for (const { from, to } of redirects) {
+      const dest = abs(to);
+      const html = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page moved</title>
+<meta name="description" content="${esc(desc)}">
+<meta http-equiv="refresh" content="0; url=${esc(dest)}">
+<link rel="canonical" href="${esc(dest)}">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p>This page has moved. <a href="${esc(dest)}">Continue to the new page</a>.</p>
+</body>
+</html>
+`;
+      const file = path.join(OUT, from, 'index.html');
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, html);
+    }
+    store.redirects = redirects;
+    fs.writeFileSync(storePath, `${JSON.stringify(store, null, 2)}\n`);
+    console.log(`Redirects: ${redirects.length} former URL(s) now point at a live page.`);
+  }
+
   const today = new Date().toLocaleDateString('en-CA');
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
