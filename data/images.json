@@ -1743,6 +1743,27 @@
       "h": 600,
       "source": "https://saint-laurent.dam.kering.com/asset/27a04e2c-fcc3-4fc9-8a03-3c32f0192011/eCom/713740Y99011000_A.jpg?v=5",
       "fetched": "2026-12-16"
+    },
+    "https://femme.la/products/paulo-slipper-coco": {
+      "image": "products/femme-la-paulo-slipper-52c8c4.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://femme.la/cdn/shop/files/paulo-slipper-coco-femme-la-2174148.jpg?v=1789091770",
+      "fetched": "2026-12-17"
+    },
+    "https://www.aquazzura.com/us_en/so-nude-sandal-105-soft-gold-snuhigs0-ssy-sog": {
+      "image": "products/aquazzura-so-nude-sandal-105-24f1a0.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://admin.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-SSY-SOG_01.jpg",
+      "fetched": "2026-12-17"
+    },
+    "https://femme.la/products/rum-pump-black": {
+      "image": "products/femme-la-rum-pump-37b9bf.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://femme.la/cdn/shop/files/rum-pump-black-femme-la-6559322.jpg?v=1789092074",
+      "fetched": "2026-12-17"
     }
   },
   "failed": {

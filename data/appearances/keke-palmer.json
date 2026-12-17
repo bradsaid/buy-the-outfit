@@ -1,0 +1,137 @@
+{
+  "celeb": "keke-palmer",
+  "appearances": [
+    {
+      "date": "2026-06-08",
+      "event": "Storytellers with Whoopi Goldberg at the Tribeca Festival",
+      "place": "New York",
+      "kind": "event",
+      "summary": "A vintage Jean Paul Gaultier black strapless midi dress with Femme LA's coco Paulo slippers.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Jean Paul Gaultier",
+          "name": "strapless midi dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://wwd.com/footwear-news/shoe-trends/keke-palmer-chanel-pumps-femme-la-mules-tribeca-festival-1239003528/",
+          "source_note": "Footwear News, June 2026",
+          "source_quote": "For the conversation, she reached into the Jean-Paul Gaultier 2000s archives for her ensemble. She wore a black strapless midi dress with a fishnet bodice panel at the waist and a cream contrast waistband.",
+          "source_where": "text",
+          "sourced_on": "2026-12-17",
+          "listed": false
+        },
+        {
+          "category": "shoes",
+          "brand": "Femme LA",
+          "name": "Paulo Slipper",
+          "color": "Coco",
+          "price": "$199 (June 2026)",
+          "product_url": "https://femme.la/products/paulo-slipper-coco",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/keke-palmer-chanel-pumps-femme-la-mules-tribeca-festival-1239003528/",
+          "source_note": "Footwear News, June 2026",
+          "source_quote": "She paired the look with the Femme Los Angeles Paulo Slipper in coco brown, which retails for $199.",
+          "source_where": "text",
+          "sourced_on": "2026-12-17",
+          "photo": true,
+          "link_status": "live",
+          "checked_on": "2026-12-17",
+          "checked_by": "human"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-07",
+      "event": "Tribeca Festival screening of The Rise and Fall of DivaGurl",
+      "place": "New York",
+      "kind": "premiere",
+      "summary": "Sergio Hudson's Topstitch Corset Denim Midi Dress with Aquazzura's So Nude Sandal 105 in soft gold.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Sergio Hudson",
+          "name": "Topstitch Corset Denim Midi Dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/keke-palmer-aquazzura-gold-sandals-divagurl-tribeca-1239000621/",
+          "source_note": "Footwear News, June 2026. The spring 2026 midi is sold out at Moda Operandi, and the brand's site sells the mini, so the dress stays unlinked.",
+          "source_quote": "She paired the Aquazzura sandals with Sergio Hudson’s Topstitch Corset Denim Midi Dress from the spring 2026 collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-17",
+          "listed": false
+        },
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "So Nude Sandal 105",
+          "color": "Soft gold",
+          "price": "$850 (June 2026)",
+          "product_url": "https://www.aquazzura.com/us_en/so-nude-sandal-105-soft-gold-snuhigs0-ssy-sog",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/keke-palmer-aquazzura-gold-sandals-divagurl-tribeca-1239000621/",
+          "source_note": "Footwear News, June 2026",
+          "source_quote": "The “I Love Boosters” star attended Tribeca NOW Presents: KeyTV’s “The Rise and Fall of DivaGurl” wearing Aquazzura’s So Nude Sandal 105 in gold.",
+          "source_where": "text",
+          "sourced_on": "2026-12-17",
+          "photo": true,
+          "link_status": "live",
+          "checked_on": "2026-12-17",
+          "checked_by": "human"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-09",
+      "event": "BET Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "summary": "A vintage Chanel fall 1993 navy minidress with Femme LA's black patent Rum pumps.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Chanel",
+          "name": "Fall 1993 minidress",
+          "color": "Navy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://wwd.com/footwear-news/shoe-trends/keke-palmer-chanel-bet-awards-2025-1237908249/",
+          "source_note": "Footwear News, June 2025. Bought from the vintage boutique Lily et Cie.",
+          "source_quote": "Palmer paired the glossy heels with a navy minidress from Chanel’s fall 1993 collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-17",
+          "listed": false
+        },
+        {
+          "category": "shoes",
+          "brand": "Femme LA",
+          "name": "Rum Pump",
+          "color": "Black",
+          "price": "$199 (June 2025)",
+          "product_url": "https://femme.la/products/rum-pump-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/keke-palmer-chanel-bet-awards-2025-1237908249/",
+          "source_note": "Footwear News, June 2025",
+          "source_quote": "She opted for Femme LA’s Rum pump, which are made of vegan leather and retail for $199.",
+          "source_where": "text",
+          "sourced_on": "2026-12-17",
+          "photo": true,
+          "link_status": "live",
+          "checked_on": "2026-12-17",
+          "checked_by": "human"
+        }
+      ]
+    }
+  ]
+}
