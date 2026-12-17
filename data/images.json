@@ -1393,6 +1393,20 @@
       "h": 600,
       "source": "https://nour-hammour.com/cdn/shop/files/SOFIE_NOIR_CLASSIQUE_PACKSHOT_2_grande.jpg?v=1789995390",
       "fetched": "2026-12-16"
+    },
+    "https://souliers-martinez.com/en-us/products/flamenca-white-leather-ballerina": {
+      "image": "products/souliers-martinez-flamenca-cecda4.jpg",
+      "w": 399,
+      "h": 600,
+      "source": "http://souliers-martinez.com/cdn/shop/files/souliers-martinez-flamenca-white-leather-women-ballerina-designer-shoes-packshot1.jpg?v=1790670454",
+      "fetched": "2026-12-17"
+    },
+    "https://planetlovingcompany.com/products/velvet-all-day-suit-trousers?country=US": {
+      "image": "products/planet-loving-company-velvet-trousers-5a263b.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "http://planetlovingcompany.com/cdn/shop/files/VelvetSuitLeaningDoorway_a4683c97-873c-435c-a2ba-613ac32c30d5.jpg?v=1787324001",
+      "fetched": "2026-12-17"
     }
   },
   "failed": {
