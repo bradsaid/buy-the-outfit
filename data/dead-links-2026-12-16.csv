@@ -1,0 +1,96 @@
+batch,n,save_as_file,page_url,image_url,status,note
+batch1,1,,https://alietteny.com/products/zee-gown,,skipped,"Product page 404 ""This store is unavailable""; no alt_urls"
+batch1,2,,https://betseyjohnson.com/products/bria01s5-pink-multi,,skipped,Redirects to homepage; site search shows no Briar slingback (appears discontinued)
+batch1,3,,https://brandonblackwood.com/products/paloma-sneaker-heel-black-mesh,,skipped,Redirects to homepage; search only shows Paloma Heel (black leather) and Paloma Boot - black mesh not found
+batch1,4,004.jpg,https://brionyraymond.com/products/jumbo-cobalt-necklace,https://brionyraymond.com/cdn/shop/files/Jumbo-Cobalt-Necklace_WG_b3e34d71-898d-496d-aef6-bac617fd4f6d.jpg?v=1740736461&width=2000,saved,White gold variant image
+batch1,5,005.jpg,https://brionyraymond.com/products/slim-sloan-diamond-ring,https://brionyraymond.com/cdn/shop/files/Diamond-Slim-Sloan-Ring-WG.jpg?v=1740747192&width=2000,saved,White gold variant image
+batch1,6,,https://danielleguiziony.com/products/knit-dual-color-miniskirt,,skipped,Redirects to /collections/skirts; product not found in site search
+batch1,7,007.jpg,https://fforme.com/products/cori-skirt-in-raspberry,https://fforme.com/cdn/shop/files/Fforme_PS27_FF00892-VI2514-516_CORI.SKIRT_RASPBERRY_GHOST_090_4e255052-cc22-4aa2-947a-2670cf108821.jpg?v=1790910738,saved,Ghost (packshot) image
+batch1,8,008.jpg,https://hyperboleaccessories.com/products/faceted-gold-hoops,https://cdn.shopify.com/s/files/1/0635/2738/7300/files/DSC05970copy_2024-05-16T21_02_03.110Z.png?v=1715893335,saved,Main product image (served as JPEG despite .png source)
+batch1,9,009.jpg,https://iamgia.com/products/lucid-pant-purple,https://iamgia.com/cdn/shop/products/GIA5314_LUCID_PANT_PURPLE.jpg?v=1664745637&width=1365,saved,Product-only shot of the pant (first gallery image is a full-outfit model photo)
+batch1,10,010.jpg,https://iamgia.com/products/lucid-top-purple,https://iamgia.com/cdn/shop/files/GIA5312_LUCID_TOP_2.jpg?v=1727928307&width=2048,saved,Main og image (model photo)
+batch1,11,,https://khaite.com/products/hilda-dress-in-black,,skipped,Redirects to homepage; product not found
+batch1,12,,https://mariamcmanus.com/products/lace-bias-skirt-in-ivory,,skipped,Redirects to homepage; product not found
+batch1,13,,https://schiaparelli.com/en/products/ju01422824999,,skipped,Redirects to homepage /en; product not found
+batch1,14,,https://schiaparelli.com/en/products/pm657500999,,skipped,404 page does not exist
+batch1,15,015.jpg,https://shopmiracleeye.com/products/jane-overall-in-marigold,https://shopmiracleeye.com/cdn/shop/products/DoRevengeNetflixShowMarigoldOveralls3.jpg?v=1663447038,saved,Main product image
+batch1,16,016.jpg,https://us.christianlouboutin.com/us_en/erozee-black-lin-black-1260293b439.html,https://us.christianlouboutin.com/media/catalog/product/1/2/1260293b439-1260293b439-main_image-ecommerce-ss26_erozee_100_patent_lining.jpg,saved,"Main packshot, black patent"
+batch1,17,017.jpg,https://us.christianlouboutin.com/us_en/iriza-blush-3130524pk1a.html,https://us.christianlouboutin.com/media/catalog/product/3/1/3130524pk1a-3130524pk1a-main_image-ecommerce-clas_iriza_100_patent.jpg,saved,"Main packshot, blush"
+batch1,18,018.jpg,https://us.christianlouboutin.com/us_en/miss-z-bianco-lin-bianco-1250916w302.html,https://us.christianlouboutin.com/media/catalog/product/1/2/1250916w302-1250916w302-main_image-ecommerce-fw25_miss_z_120_patent_lining.jpg,saved,"Main packshot, bianco"
+batch1,19,019.jpg,https://us.christianlouboutin.com/us_en/miss-z-black-lin-black-1250939b439.html,https://us.christianlouboutin.com/media/catalog/product/1/2/1250939b439-1250939b439-main_image-ecommerce-ss25_miss_z_100_patent_lining.jpg,saved,"Main packshot, black patent 100mm"
+batch1,20,,https://us.louisvuitton.com/eng-us/products/alma-trunk-pm-monogram-nvprod7150032v/M27216,,skipped,Site returned 403 Access denied (bot protection)
+batch1,21,,https://us.louisvuitton.com/eng-us/products/speedy-cargo-vibe-h34-nvprod6090079v/M12934,,skipped,Site returned 403 Access denied (bot protection)
+batch1,22,022.jpg,https://us.paristexasbrand.com/products/white-leather-bootpxnl01wvtnpbiancoottico,https://cdn.shopify.com/s/files/1/0591/1930/4835/files/PXNL01WVTNPBIANCOOTTICO_01.jpg?v=1765371218,saved,"Verified product JSON: style NADIA BOOT 105, bianco ottico"
+batch1,23,,https://www.adidas.com/us/superstar-shoes/EG4958.html,,skipped,Redirects to Superstar category listing; product page gone
+batch1,24,,https://www.alexandermcqueen.com/en-us/pr/country-check-waistcoat-857873QJAFR9101.html,,skipped,404 page not found
+batch1,25,,https://www.anthropologie.com/shop/hybrid/adina-reyter-groovy-diamond-initial-hinged-charm,,skipped,"404 ""we can't seem to find what you're looking for"" (after DataDome check passed)"
+batch2,26,,https://www.bloomingdales.com/shop/product/spanx-spanxshape-booty-boost-7-8-legging?ID=5036955,,skipped,"Page loads but Deep Cove not offered (colors: Faded Indigo, Current, Spanx Red, Very Black, Timeless Navy); site search found no Deep Cove listing"
+batch2,27,,https://www.bulgari.com/en-us/jewelry/earrings/fiorever-earrings-white-gold-356911,,skipped,Bot block: Bulgari 403 Access Denied (Akamai)
+batch2,28,,https://www.bulgari.com/en-us/jewelry/rings/fiorever-ring-white-gold-356916,,skipped,Bot block: Bulgari 403 Access Denied (Akamai)
+batch2,29,029.jpg,https://www.calzedonia.com/us/product/totally_invisible_tights_in_20_denier-LIC031.html?Z_COL_COLLD=019,https://www.calzedonia.com/on/demandware.static/-/Sites-CAL_EC_COM/default/dwcb2ccbc4/images/LIC031019-M.jpeg,saved,"Renamed product (Totally Invisible Tights in 20 Denier, item LIC031); black color swatch selected"
+batch2,30,,https://www.celine.com/en-us/celine-shop-women/handbags/camille/small-camille-16-soft-bag-in-smooth-calfskin-120693FX9.04LU.html,,skipped,Bot block: Celine 403 Access Denied (Akamai)
+batch2,31,,https://www.chanel.com/us/eyewear/p/A71780X02016S501155NOCCI/rectangle-sunglasses-black/,,skipped,"Page loaded once, then Chanel returned 403 Access Denied (Akamai) before image could be captured"
+batch2,32,,https://www.chanel.com/us/fashion/p/AS6014B23051U5763/evening-bag-strass-imitation-pearls-gold-tone-metal/,,skipped,"Dead link: redirects to /us/fashion/ homepage (boutique-only item, not sold online)"
+batch2,33,,https://www.chanel.com/us/fashion/p/AS6234B24979UA692/maxi-flapbag-tweed-mixed-fibers-gold-tone-metal/,,skipped,Dead link: 404 page not found
+batch2,34,034.jpg,https://www.chanel.com/us/fashion/p/G47606B26420UE414/mules-patent-calfskin/,"https://www.chanel.com/images/as///f_auto,q_auto:good,dpr_1.1/w_1600/-84146542.jpg",saved,Black & white patent mules
+batch2,35,035.png,https://www.chanel.com/us/fine-jewelry/p/J13039/bouton-de-camelia-ring/,"https://www.chanel.com/images/as///f_auto,q_auto:good,dpr_1.1/w_1600/-71738691.png",saved,Yellow gold default view
+batch2,36,,https://www.chanel.com/us/fine-jewelry/p/J65375/lion-solaire-de-chanel-ring/,,skipped,Dead link: redirects to fine jewelry rings category; not found
+batch2,37,037.png,https://www.chanel.com/us/watches/p/H9857/premiere-ribbon-red-watch/,"https://www.chanel.com/images/as///f_auto,q_auto:good,dpr_1.1/w_1600/-79154335.png",saved,Red strap; gold case (only colorway)
+batch2,38,,https://www.coach.com/products/chain-tabby-shoulder-bag/CY919-B4PUB.html,,skipped,Dead link: Coach page shows Black only (B4PUB color not offered); alt Belk page bot-blocked (PerimeterX press & hold failed once)
+batch2,39,039.jpg,https://www.coach.com/products/tabby-shoulder-bag-26-inspired-by-elle-fanning/CGV15.html?frp=CGV15+LHCHK,https://coach.scene7.com/is/image/Coach/cgv15_lhchk_a0?$desktopProduct$,saved,Color shown as Chalk (white)
+batch2,40,040.jpg,https://www.eckhauslatta.com/products/gossamer-skirt-obsidian,https://cdn.shopify.com/s/files/1/0691/7057/files/PF26-GOSSAMER-SKIRT-OBSIDIAN2_129ea0b3-837f-4dab-81e5-7dfeb977afcb.jpg?v=1786407120,saved,Obsidian
+batch2,41,041.jpg,https://www.eckhauslatta.com/products/gossamer-top-obsidian,https://cdn.shopify.com/s/files/1/0691/7057/files/PF26-GOSSAMER-TOP-OBSIDIAN3_7a64c52f-4a56-4ad9-a7d5-9385853e51a7.jpg?v=1786406922,saved,Obsidian
+batch2,42,,https://www.farfetch.com/shopping/women/aquazzura-70mm-francoise-pointed-toe-ankle-boots-item-31968215.aspx,,skipped,Bot block: Farfetch 403 Access Denied (Akamai)
+batch2,43,,https://www.farfetch.com/shopping/women/rosie-assoulin-halterneck-checked-midi-dress-item-34011546.aspx,,skipped,Bot block: Farfetch 403 Access Denied (Akamai)
+batch2,44,,https://www.ferragamo.com/shop/us/en/women/ready-to-wear-women/g-782706,,skipped,Dead link: HTTP 410 page not found
+batch2,45,,https://www.ferragamo.com/shop/us/en/women/ready-to-wear-women/s-782793,,skipped,Dead link: HTTP 410 page not found
+batch2,46,046.jpg,https://www.fwrd.com/product-dries-van-noten-drazero-dress-in-black/DRNF-WD28/,https://is8.fwrdassets.com/images/p/fw/p/DRNF-WD28_V1.jpg,saved,FWRD og image
+batch2,47,047.jpg,https://www.fwrd.com/product-khaite-davin-cashmere-sweater-top-in-zest/KTAH-WK168/,https://is8.fwrdassets.com/images/p/fw/p/KTAH-WK168_V1.jpg,saved,FWRD og image
+batch2,48,048.jpg,https://www.fwrd.com/product-khaite-loxley-skirt-in-toffee/KTAH-WQ56/,https://is8.fwrdassets.com/images/p/fw/p/KTAH-WQ56_V1.jpg,saved,FWRD og image
+batch2,49,049.jpg,https://www.fwrd.com/product-khaite-sue-jacket-in-toffee/KTAH-WO91/,https://is8.fwrdassets.com/images/p/fw/p/KTAH-WO91_V1.jpg,saved,FWRD og image
+batch2,50,050.jpg,https://www.fwrd.com/product-manolo-blahnik-leva-105-sandal-in-bright-red/MNIF-WZ349/,https://is8.fwrdassets.com/images/p/fw/p/MNIF-WZ349_V1.jpg,saved,FWRD og image
+batch3,51,051.png,https://www.fwrd.com/product-staud-lucca-mini-dress-in-on-the-vine-black/STAD-WD307/,https://is8.fwrdassets.com/images/p/fw/p/STAD-WD307_V1.jpg,saved,FWRD og image
+batch3,52,,https://www.harrods.com/en-us/p/000000000007721037,,skipped,Dead link: Harrods 'page can't be found'
+batch3,53,,https://www.jacquemus.com/en_us/la-robe-longue-bocciolo-longue/241DR149-1609-100.html,,skipped,Site unavailable: Jacquemus shows 'undergoing brief maintenance' (403)
+batch3,54,054.jpg,https://www.jennyyoo.com/products/lawrence,https://cdn.shopify.com/s/files/1/0012/1392/3425/files/Lawrence_1_2400x3600_b2804f8c-c294-4e87-8bd0-60d53bdf137f.jpg?v=1776199063,saved,Standard Lawrence gown (illusion side panels per description; 'customized' version not separately listed)
+batch3,55,055.jpg,https://www.loewe.com/usa/en/women/bags/amazona/small-amazona-180-bag-in-suede/A039AS0X02-0090.html,https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dwe2ab6672/images_rd/A039AS0X02/A039AS0X02-0090/A039AS0X02_0090_1F.jpg?sw=1200,saved,Colour Oro/Chocolat
+batch3,56,,https://www.loewe.com/usa/en/women/womenswear/knitwear/scarf-sweater-in-wool/S359Y14KI6-5114.html,,skipped,Dead link: Loewe 404 page cannot be found
+batch3,57,057.jpg,https://www.manoloblahnik.com/us/bb-67045.html,https://www.manoloblahnik.com/media/catalog/product/cache/0990eb17180c8a7a679bd8585f3427fc/d/e/defc74b0019fc39ec3eedd7174e633bc4d598171_designer-women-beige-suede-pointed-toe-pumps-bb_50.jpg,saved,Beige suede
+batch3,58,,https://www.mirrorpalais.com/products/amantes-long-sleeve-top-in-caramelo,,skipped,Dead link: redirects to homepage; site search 'amantes' found no match
+batch3,59,,https://www.mytheresa.com/us/en/women/aquazzura-love-struck-embellished-leather-sandals-silver-p01077839,,skipped,Mytheresa page returns HTTP 500 error; alt Farfetch bot-blocked (403 Akamai)
+batch3,60,060.jpg,https://www.mytheresa.com/us/en/women/balenciaga-duchesse-leather-pumps-black-p01159695,https://www.mytheresa.com/image/1094/1238/100/d7/P01159695.jpg,saved,Black
+batch3,61,061.jpg,https://www.mytheresa.com/us/en/women/jil-sander-virgin-wool-polo-sweater-pink-p01127595,https://www.mytheresa.com/image/1094/1238/100/b1/P01127595.jpg,saved,Pink
+batch3,62,,https://www.mytheresa.com/us/en/women/jude-haze-leather-pumps-white-p01171550,,skipped,Dead link: Mytheresa 404
+batch3,63,,https://www.mytheresa.com/us/en/women/toteme-jersey-polo-sweater-beige-p01040496,,skipped,Mytheresa page returns HTTP 500 error (twice)
+batch3,64,064.jpg,https://www.net-a-porter.com/en-us/shop/product/bottega-veneta/shoes/brogues/leather-brogues/46376663163199086,https://www.net-a-porter.com/variants/images/46376663163199086/in/w2000_q60.jpg,saved,Color: White
+batch3,65,,https://www.net-a-porter.com/en-us/shop/product/jimmy-choo/bags/tote-bags/bon-bon-velvet-bucket-bag/17428787258948701,,skipped,Dead link: NET-A-PORTER 404 not found
+batch3,66,066.jpg,https://www.net-a-porter.com/en-us/shop/product/khaite/clothing/midi-dresses/lotte-wool-and-silk-blend-midi-dress/46376663162958264,https://www.net-a-porter.com/variants/images/46376663162958264/in/w2000_q60.jpg,saved,Color: Black
+batch3,67,,https://www.net-a-porter.com/en-us/shop/product/loewe/bags/clutch-bags/flamenco-large-leather-tote/1647597338470931,,skipped,Dead link: NET-A-PORTER 404 not found
+batch3,68,,https://www.net-a-porter.com/en-us/shop/product/metier/bags/cross-body/stowaway-leather-trimmed-satin-shoulder-bag/1647597352792283,,skipped,Dead link: NET-A-PORTER 404 not found
+batch3,69,,https://www.net-a-porter.com/en-us/shop/product/saint-laurent/clothing/biker-jackets/belted-leather-jacket/1647597357891029,,skipped,Dead link: NET-A-PORTER 404 not found
+batch3,70,,https://www.net-a-porter.com/en-us/shop/product/victoria-beckham/clothing/blazers/twill-blazer/1647597357045888,,skipped,Dead link: NET-A-PORTER not found
+batch3,71,,https://www.net-a-porter.com/product/36856120585577434,,skipped,Dead link: NET-A-PORTER 404 not found
+batch3,72,072.png,https://www.nordstrom.com/s/martine-pointelle-knit-bardot-jumpsuit-with-belt/8880641,https://n.nordstrommedia.com/it/2a9b6b09-068c-43f9-9460-1a7f7facfd8f.png?w=780&h=1170&crop=pad,saved,Color: Black (page title Martine ... Jumpsuit)
+batch3,73,,https://www.nordstrom.com/s/sacai-pleated-cargo-midi-skirt/7870082,,skipped,"Color mismatch: listing only offers Black 001, no Khaki"
+batch3,74,074.jpg,https://www.nordstrom.com/s/satin-oversized-tote/8784632,https://n.nordstrommedia.com/it/a5d9f8e1-616f-49fe-b212-bf108164041e.jpeg?w=780&h=1170&crop=pad&trim=color,saved,Color: Black/Gold
+batch3,75,075.jpg,https://www.patou.com/en-us/products/halterneck-dress-bright-orange,https://cdn.shopify.com/s/files/1/0251/7260/7029/files/DR1300164217O-01_CARMEN.jpg?v=1707240227,saved,Bright Orange
+batch4,76,076.jpg,https://www.politeworldwide.com/products/utopia-hand-painted-shirt,https://www.politeworldwide.com/cdn/shop/products/polite-worldwide-hand-painted-longsleeve-01copy.jpg?v=1636576665,saved,Main og image (sold out but page live)
+batch4,77,,https://www.prada.com/us/en/p/polka-dot-silk-chiffon-shirt-dress/P3P78G_17LD_F0002_S_OOO,,skipped,Dead link: redirects to Prada US homepage
+batch4,78,078.jpg,https://www.prada.com/us/en/p/prada-bonnie-medium-leather-handbag/1BA426_2CYR_F05GU_V_MOO,https://www.prada.com/content/dam/pradabkg_products/1/1BA/1BA426/2CYRF05GU/1BA426_2CYR_F05GU_V_MOO_SLF.jpg,saved,Aviation Blue
+batch4,79,,https://www.prada.com/us/en/p/prada-re-edition-2005-re-nylon-and-saffiano-mini-bag/1N204P_R064_F0WZT,,skipped,Color mismatch: this SKU is Alabaster; no Pink colorway offered
+batch4,80,080.jpg,https://www.prada.com/us/en/p/suede-slingback-pumps/1I675O_008_F0030_F_075,https://www.prada.com/content/dam/pradabkg_products/1/1I6/1I675O/008F0030/1I675O_008_F0030_F_075_SLR.jpg,saved,Violet
+batch4,81,081.jpg,https://www.ralphlauren.com/women-footwear-shoes/pointed-leather-ballet-flat/0079581070.html,https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI818970184001_lifestyle?$rl_4x5_zoom$,saved,Black
+batch4,82,082.jpg,https://www.revolve.com/dp/JENR-WL147/,https://is8.revolveassets.com/images/p4/n/c/JENR-WL147_V1.jpg,saved,Jenny Bird Mega U Link Earrings in Gold
+batch4,83,,https://www.revolve.com/helsa-the-little-teacup-dress-in-black/dp/HLSA-WD249/,,skipped,Bot block: Revolve 403 Access Denied (Akamai)
+batch4,84,,https://www.sezane.com/us-en/product/farrow-bag/glossy-chocolate,,skipped,Bot block: Sezane 403 (DataDome) on this page
+batch4,85,085.jpg,https://www.sezane.com/us-en/product/gabin-bag/chocolate,"https://media.sezane.com/image/upload/c_fill,d_placeholder_dark.png,fl_progressive:semi,h_816,q_auto:best,w_582/qstdhleeik35qeajxgao.jpg",saved,Chocolate
+batch4,86,086.jpg,https://www.tiffany.com/jewelry/earrings/tiffany-hardwear-18k-yellow-gold-earrings-73584531.html,https://media.tiffany.com/is/image/tco/73584531_ER_MAIN1X1,saved,"HardWear Medium Link Earrings, yellow gold"
+batch4,87,,https://www.tiffany.com/jewelry/earrings/tiffany-hardwear-link-earrings-68533651,,skipped,Dead link: Tiffany 404 Page Not Found
+batch4,88,,https://www.tiffany.com/jewelry/necklaces-pendants/elsa-peretti-bean-design-necklace-70881047/,,skipped,Product mismatch: URL redirects to a jade-named URL but page shows the Rock Crystal Bean necklace (same as row 90); jade version not verified
+batch4,89,,https://www.tiffany.com/jewelry/necklaces-pendants/elsa-peretti-scorpion-necklace-74356281,,skipped,Dead link: redirects then 404 Page Not Found
+batch4,90,090.jpg,https://www.tiffany.com/jewelry/necklaces-pendants/ep-bean-sterling-silver-rock-crystal-quartz-necklaces-pendants-70881012.html,https://media.tiffany.com/is/image/tco/70881012_PDT_MAIN1X1,saved,Bean design Necklace of Rock Crystal (sterling silver)
+batch4,91,091.jpg,https://www.tiffany.com/jewelry/necklaces-pendants/tiffany-hardwear-18k-yellow-gold-necklaces-pendants-1365317471.html,https://media.tiffany.com/is/image/tcoqa/60700915_NL_MAIN1X1,saved,Page is HardWear Small Wrap (lariat-style) Necklace in yellow gold
+batch4,92,092.jpg,https://www.yoox.com/us/49992410VN/item,https://www.yoox.com/images/items/49/49992410VN_14_f.jpg?impolicy=crop&width=387&height=490,saved,Color listed as Marigold (butter yellow)
+batch4,93,,https://www.ysl.com/en-us/pr/gio-belt-in-box-leather-788067BOO0J1000.html,,skipped,Dead link: YSL 404 Page Not Found
+batch4,94,,https://www.ysl.com/en-us/pr/laced-romper-in-silk-crepe-muslin-851199Y720W5697.html,,skipped,Dead link: YSL 404 Page Not Found
+batch4,95,095.jpg,https://www.ysl.com/en-us/pr/sl-557-shade-713740Y99011000.html,https://saint-laurent.dam.kering.com/asset/27a04e2c-fcc3-4fc9-8a03-3c32f0192011/eCom/713740Y99011000_A.jpg?v=5,saved,Black
