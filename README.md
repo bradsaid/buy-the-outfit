@@ -120,7 +120,7 @@ Journey by Mediavine starts at about 5,000 sessions a month, Raptive at 25,000 p
 
 ## Share images
 
-Each show, film and actor page has a 1200x630 image for link previews and a 1000x1500 image for Pinterest. Both are drawn from the page's own data (title, swatches, brands), never photos.
+Each show, film, actor and look page has a 1200x630 image for link previews and a 1000x1500 image for Pinterest. The link preview is drawn from the page's title and color swatches. The Pinterest image uses the product photo of each piece on the page that has one, and a plain tile when none do.
 
 ```sh
 node build.js && node scripts/render-share-cards.js && node build.js

@@ -1,25 +1,31 @@
 #!/usr/bin/env node
-// Renders share images for every show, film and celebrity page from reports/share-cards.json,
+// Renders share images for every show, film, celebrity and look page from reports/share-cards.json,
 // which `node build.js` writes:
 //   src/assets/og/<key>.jpg     1200x630, used as the page's og:image (Facebook, X, iMessage…)
 //   src/assets/pins/<key>.jpg   1000x1500, a tall image for Pinterest, shown at the foot of the page
-// Uses headless Chrome and `sips` on macOS. The images are committed with the site.
+// Pins use the product photo from src/assets/products/ for each listed piece that has one.
+// Uses headless Chrome. JPEG conversion uses `sips` on macOS and ffmpeg elsewhere.
+// The images are committed with the site.
 //
 //   node build.js && node scripts/render-share-cards.js && node build.js
 //   FORCE=1 node scripts/render-share-cards.js      # re-render everything
+//   KINDS=pin node scripts/render-share-cards.js    # re-render Pinterest images only
+//   ONLY=look-some-key,celeb-some-slug              # re-render these keys
 'use strict';
 
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const crypto = require('crypto');
-const { execFileSync } = require('child_process');
+const { execFileSync, spawn } = require('child_process');
 
 const ROOT = path.join(__dirname, '..');
 const LIST = path.join(ROOT, 'reports/share-cards.json');
 const DONE = path.join(ROOT, 'reports/share-cards-rendered.json');
-const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const MAC_CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const FORCE = process.env.FORCE === '1';
+const ONLY = new Set((process.env.ONLY || '').split(',').map((s) => s.trim()).filter(Boolean));
+const KIND_FILTER = new Set((process.env.KINDS || '').split(',').map((s) => s.trim()).filter(Boolean));
 const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'));
 const host = (() => { try { return new URL(config.site_url).host; } catch { return ''; } })();
 const SIZES = { og: { dir: 'src/assets/og', w: 1200, h: 630 }, pin: { dir: 'src/assets/pins', w: 1000, h: 1500 } };
@@ -80,22 +86,57 @@ h1 { font-size: ${c.title.length > 22 ? 64 : c.title.length > 14 ? 76 : 88}px; m
 </div><div class="r"><h2>${esc(c.listHead)}</h2><ol class="rows">${c.rows.slice(0, 5).map((r) => `<li><span class="sw" style="${swatchStyle(r.sw)}"></span><span class="t"><span class="b">${esc(r.brand)}</span><span class="n">${esc(r.name)}</span></span></li>`).join('')}</ol></div></div>`;
 }
 
+// A product photo, contained (never cropped) on a light tile so the whole garment stays visible.
+function photoSrc(rel) {
+  if (!rel) return '';
+  const abs = path.join(ROOT, 'src/assets', rel);
+  return fs.existsSync(abs) ? fileUrl(abs) : '';
+}
+function pinFigure(r, photos) {
+  const src = photos ? photoSrc(r.img) : '';
+  const frame = src
+    ? `<div class="ph"><img src="${esc(src)}" alt=""></div>`
+    : `<div class="ph fallback"></div>`;
+  return `<figure>${frame}<figcaption><span class="b">${esc(r.brand)}</span><span class="n">${esc(r.name)}</span></figcaption></figure>`;
+}
 function pin(c) {
-  const rows = c.rows.slice(0, 7);
+  // pinRows is chosen in build.js from pieces that are on the page. Fall back to rows for an
+  // older share-cards.json: still no color swatch, only a neutral tile.
+  const source = (c.pinRows && c.pinRows.length ? c.pinRows : c.rows) || [];
+  const rows = source.slice(0, 6).map((r) => ({ ...r, img: photoSrc(r.img) ? r.img : null }));
+  const photos = rows.some((r) => r.img);
+  const drawn = photos ? rows.filter((r) => r.img) : rows.slice(0, 5);
+  const n = drawn.length;
+  const titleSize = c.title.length > 28 ? 64 : c.title.length > 18 ? 76 : 88;
+  const cols = !photos ? 1 : n <= 1 ? 1 : 2;
+  const rowCount = Math.max(1, Math.ceil(n / cols));
+  const body = photos
+    ? `<div class="grid n${n}" style="grid-template-columns: repeat(${cols}, minmax(0, 1fr)); grid-template-rows: repeat(${rowCount}, minmax(0, 1fr))">${drawn.map((r) => pinFigure(r, true)).join('')}</div>`
+    : `<ol class="rows">${drawn.map((r) => `<li><span class="ph fallback"></span><span class="t"><span class="b">${esc(r.brand)}</span><span class="n">${esc(r.name)}</span></span></li>`).join('')}</ol>`;
   return `<style>
 html, body, .card { width: 1000px; height: 1500px; }
-.card { padding: 72px 72px 64px; display: flex; flex-direction: column; }
+.card { padding: 64px 68px 56px; display: flex; flex-direction: column; overflow: hidden; }
 .top { display: flex; justify-content: space-between; align-items: baseline; }
-.site { font-size: 34px; }
-.eyebrow { font-size: 20px; margin-top: 64px; }
-h1 { font-size: ${c.title.length > 22 ? 84 : 100}px; margin-top: 22px; }
-.sub { font-size: 30px; line-height: 1.35; margin-top: 24px; }
-.rows { margin-top: 48px; }
-.rows li { gap: 26px; padding: ${rows.length > 6 ? 16 : 20}px 0; }
+.site { font-size: 32px; }
+.eyebrow { font-size: 18px; margin-top: 40px; }
+h1 { font-size: ${titleSize}px; margin-top: 14px; }
+.sub { font-size: 26px; line-height: 1.3; margin-top: 16px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.count { font-size: 15px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #8a8178; margin: 28px 0 0; }
+.grid { flex: 1; margin-top: 22px; display: grid; gap: 18px 20px; min-height: 0; }
+.grid figure { display: flex; flex-direction: column; height: 100%; min-height: 0; min-width: 0; margin: 0; }
+.grid.n1 figure { width: 78%; margin: 0 auto; }
+.grid .ph { flex: 1 1 auto; min-height: 0; background: #fffdf9; border: 1px solid #e4dccf; position: relative; overflow: hidden; }
+.grid .ph img { position: absolute; inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); object-fit: contain; object-position: center; }
+.grid figcaption { flex: none; padding-top: 8px; }
+.grid .b { display: block; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: ${n > 4 ? 14 : 16}px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.grid .n { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-family: 'Bodoni Moda', serif; font-size: ${n > 4 ? 24 : 28}px; line-height: 1.15; margin-top: 2px; }
+.rows { list-style: none; margin: 36px 0 0; padding: 0; }
+.rows li { display: flex; align-items: center; gap: 26px; padding: 18px 0; border-top: 1px solid #e4dccf; }
 .rows li:last-child { border-bottom: 1px solid #e4dccf; }
-.rows .sw { width: 84px; height: ${rows.length > 6 ? 84 : 96}px; }
-.rows .b { font-size: 18px; }
-.rows .n { font-size: 34px; line-height: 1.2; margin-top: 4px; }
+.rows .ph { width: 84px; height: 96px; flex: none; background: #fffdf9; border: 1px solid #e4dccf; }
+.rows .t { min-width: 0; }
+.rows .b { display: block; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rows .n { display: block; font-family: 'Bodoni Moda', serif; font-size: 32px; line-height: 1.2; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cta { margin-top: auto; display: flex; justify-content: space-between; align-items: center; background: #1b1714; color: #f7f3ec; padding: 26px 32px; }
 .cta span { font-size: 22px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
 .cta .url { color: #e4dccf; font-size: 20px; }
@@ -104,19 +145,102 @@ h1 { font-size: ${c.title.length > 22 ? 84 : 100}px; margin-top: 22px; }
   <p class="eyebrow">${esc(c.eyebrow)}</p>
   <h1>${c.titleHtml || esc(c.title)}</h1>
   ${c.sub ? `<p class="sub">${esc(c.sub)}</p>` : ''}
-  <ol class="rows">${rows.map((r) => `<li><span class="sw" style="${swatchStyle(r.sw)}"></span><span class="t"><span class="b">${esc(r.brand)}</span><span class="n">${esc(r.name)}</span></span></li>`).join('')}</ol>
+  ${c.listHead ? `<p class="count">${esc(c.listHead)}</p>` : ''}
+  ${body}
   <div class="cta"><span>${esc(c.cta || 'Where to buy every piece')}</span>${host ? `<span class="url">${esc(host)}</span>` : ''}</div>
 </div>`;
 }
 
-function main() {
+function chromeBin() {
+  if (process.env.CHROME && fs.existsSync(process.env.CHROME)) return process.env.CHROME;
+  if (fs.existsSync(MAC_CHROME)) return MAC_CHROME;
+  for (const name of ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser']) {
+    try {
+      const found = execFileSync('bash', ['-lc', `command -v ${name}`], { encoding: 'utf8' }).trim();
+      if (found) return found;
+    } catch { /* try the next name */ }
+  }
+  return null;
+}
+
+// Headless Chrome writes the PNG and, on some builds, does not exit. Wait until the file
+// stops growing, then stop the process.
+function screenshot(bin, htmlFile, png, w, h) {
+  return new Promise((resolve, reject) => {
+    try { fs.unlinkSync(png); } catch { /* no previous shot */ }
+    const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'chrome-pin-'));
+    const child = spawn(bin, [
+      '--headless=new', '--disable-gpu', '--no-sandbox', '--disable-dev-shm-usage',
+      '--no-first-run', '--disable-extensions', '--hide-scrollbars', '--allow-file-access-from-files',
+      '--force-device-scale-factor=1', `--user-data-dir=${profile}`,
+      '--virtual-time-budget=2500', `--window-size=${w},${h}`, `--screenshot=${png}`, fileUrl(htmlFile),
+    ], { stdio: 'ignore' });
+    let settled = false;
+    const finish = (err) => {
+      if (settled) return;
+      settled = true;
+      clearInterval(poll);
+      try { child.kill('SIGKILL'); } catch { /* already gone */ }
+      // Chrome can still be releasing the profile directory as it dies.
+      try { fs.rmSync(profile, { recursive: true, force: true }); } catch { /* leftover temp dir is harmless */ }
+      if (err) reject(err); else resolve();
+    };
+    const start = Date.now();
+    let last = -1, stable = 0;
+    const poll = setInterval(() => {
+      let size = 0;
+      try { size = fs.statSync(png).size; } catch { size = 0; }
+      if (size > 2000 && size === last) {
+        stable += 1;
+        if (stable >= 3) finish();
+      } else stable = 0;
+      last = size;
+      if (Date.now() - start > 20000) finish(new Error(`screenshot timed out for ${path.basename(htmlFile)}`));
+    }, 100);
+    child.on('error', finish);
+    child.on('exit', () => {
+      setTimeout(() => {
+        try { if (fs.statSync(png).size > 2000) finish(); } catch { /* poll handles a late write */ }
+      }, 150);
+    });
+  });
+}
+
+function toJpeg(png, jpg, w, h) {
+  try {
+    execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '78', '-z', String(h), String(w), png, '--out', jpg], { stdio: 'ignore' });
+    return;
+  } catch { /* linux and other hosts use ffmpeg */ }
+  execFileSync('ffmpeg', ['-y', '-i', png, '-vf', `scale=${w}:${h}`, '-q:v', '3', jpg], { stdio: 'ignore' });
+}
+
+// A pin for a page that no longer exists is removed, unless some other file still names it.
+function referencedPins(names) {
+  const keep = new Set();
+  if (!names.length) return keep;
+  const pattern = names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  let out = '';
+  try {
+    out = execFileSync('rg', ['-l', '-g', '!src/assets/pins/**', '-g', '!src/assets/og/**', '-g', '!dist/**', '-g', '!reports/**', '-g', '!node_modules/**', pattern], { cwd: ROOT, encoding: 'utf8' });
+  } catch (err) {
+    if (err.status === 1) return keep;
+    throw err;
+  }
+  const blob = out.split('\n').filter(Boolean).map((f) => fs.readFileSync(path.join(ROOT, f), 'utf8')).join('\n');
+  for (const name of names) if (blob.includes(name)) keep.add(name);
+  return keep;
+}
+
+async function main() {
   if (!fs.existsSync(LIST)) { console.log('reports/share-cards.json not found: run node build.js first.'); process.exit(1); }
-  if (!fs.existsSync(CHROME)) { console.log(`Google Chrome not found at ${CHROME}.`); process.exit(1); }
-  const cards = JSON.parse(fs.readFileSync(LIST, 'utf8'));
+  const bin = chromeBin();
+  if (!bin) { console.log('Google Chrome not found. Set CHROME to the binary, or install Chrome.'); process.exit(1); }
+  const cards = JSON.parse(fs.readFileSync(LIST, 'utf8')).filter((c) => !ONLY.size || ONLY.has(c.key));
   const done = !FORCE && fs.existsSync(DONE) ? JSON.parse(fs.readFileSync(DONE, 'utf8')) : {};
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'share-cards-'));
-  let n = 0;
+  const jobs = [];
   for (const [kind, size] of Object.entries(SIZES)) {
+    if (KIND_FILTER.size && !KIND_FILTER.has(kind)) continue;
     const outDir = path.join(ROOT, size.dir);
     fs.mkdirSync(outDir, { recursive: true });
     for (const c of cards) {
@@ -125,22 +249,57 @@ function main() {
       const id = `${kind}:${c.key}`;
       const jpg = path.join(outDir, `${c.key}.jpg`);
       if (done[id] === hash && fs.existsSync(jpg)) continue;
-      const page = path.join(tmp, `${kind}-${c.key}.html`), png = path.join(tmp, `${kind}-${c.key}.png`);
-      fs.writeFileSync(page, doc);
-      execFileSync(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files',
-        '--virtual-time-budget=2000', `--window-size=${size.w},${size.h}`, `--screenshot=${png}`, fileUrl(page)], { stdio: 'ignore' });
-      execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '78', png, '--out', jpg], { stdio: 'ignore' });
-      done[id] = hash;
-      n++;
-      if (n % 20 === 0) console.log(`  ${n} rendered…`);
+      jobs.push({ kind, size, c, doc, hash, id, jpg, outDir });
     }
-    // Remove images for pages that no longer exist.
-    const keep = new Set(cards.map((c) => `${c.key}.jpg`));
-    for (const f of fs.readdirSync(outDir)) if (f.endsWith('.jpg') && !keep.has(f)) { fs.unlinkSync(path.join(outDir, f)); delete done[`${kind}:${f.replace(/\.jpg$/, '')}`]; }
   }
+  let n = 0;
+  let failed = 0;
+  const pool = 3;
+  let next = 0;
+  async function worker() {
+    while (next < jobs.length) {
+      const job = jobs[next++];
+      const page = path.join(tmp, `${job.kind}-${job.c.key}.html`);
+      const png = path.join(tmp, `${job.kind}-${job.c.key}.png`);
+      fs.writeFileSync(page, job.doc);
+      try {
+        await screenshot(bin, page, png, job.size.w, job.size.h);
+        toJpeg(png, job.jpg, job.size.w, job.size.h);
+        done[job.id] = job.hash;
+        n++;
+        if (n % 20 === 0) {
+          fs.writeFileSync(DONE, JSON.stringify(done, null, 1));
+          console.log(`  ${n} rendered…`);
+        }
+      } catch (err) {
+        failed++;
+        console.error(`  failed ${job.id}: ${err.message}`);
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(pool, jobs.length) }, () => worker()));
+  // Pins for pages that are gone come out, unless another file still names that image.
+  // ONLY limits what is redrawn; it does not decide which leftover files to remove.
+  if (!ONLY.size) {
+    for (const [kind, size] of Object.entries(SIZES)) {
+      if (KIND_FILTER.size && !KIND_FILTER.has(kind)) continue;
+      const outDir = path.join(ROOT, size.dir);
+      const keep = new Set(JSON.parse(fs.readFileSync(LIST, 'utf8')).map((c) => `${c.key}.jpg`));
+      const extra = fs.readdirSync(outDir).filter((f) => f.endsWith('.jpg') && !keep.has(f));
+      const held = kind === 'pin' ? referencedPins(extra) : new Set();
+      for (const f of extra) {
+        if (held.has(f)) { console.log(`  kept ${f}: still referenced`); continue; }
+        fs.unlinkSync(path.join(outDir, f));
+        delete done[`${kind}:${f.replace(/\.jpg$/, '')}`];
+      }
+      if (extra.length) console.log(`Removed ${extra.length - held.size} ${kind} image(s) for pages that are gone${held.size ? `; kept ${held.size}` : ''}.`);
+    }
+  }
+  fs.mkdirSync(path.dirname(DONE), { recursive: true });
   fs.writeFileSync(DONE, JSON.stringify(done, null, 1));
   fs.rmSync(tmp, { recursive: true, force: true });
-  console.log(`${n} image(s) rendered (${cards.length} pages × 2 sizes). Run node build.js to use them.`);
+  console.log(`${n} image(s) rendered${failed ? `, ${failed} failed` : ''}. Run node build.js to use them.`);
+  if (failed) process.exit(1);
 }
 
 main();

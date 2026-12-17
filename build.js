@@ -518,7 +518,23 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
     const picked = [], cats = new Set();
     for (const it of sorted) if (picked.length < n && !cats.has(it.category)) { picked.push(it); cats.add(it.category); }
     for (const it of sorted) if (picked.length < n && !picked.includes(it)) picked.push(it);
-    return picked.map((it) => ({ brand: it.brandName, name: it.name, sw: swatchOf(it.color) }));
+    return picked.map((it) => ({ brand: it.brandName, name: it.name, sw: swatchOf(it.color), img: it.img && it.img.image ? it.img.image : null }));
+  }
+  // Pins show real product photos. Pieces here are already the ones on the page (listed:false never
+  // reaches this list). If any of them has a photo, the pin shows only those. A row with no photo
+  // is used only when none of the listed pieces has one.
+  function pinRows(items, n = 6) {
+    const ranked = cardRows(items, Math.max(n, (items || []).length));
+    const photos = ranked.filter((r) => r.img);
+    const picked = photos.length ? photos.slice(0, n) : ranked.slice(0, Math.min(5, ranked.length));
+    return picked.map(({ brand, name, img }) => ({ brand, name, img: photos.length ? img : null }));
+  }
+  // Alt text names listed pieces only. Items passed in are already the ones on the page.
+  function listedPieceAlt(items) {
+    const names = (items || []).filter((it) => it.brandName && it.name).map((it) => `${it.brandName} ${it.name}`);
+    const shown = names.slice(0, 4);
+    if (!shown.length) return '';
+    return names.length > shown.length ? `${listify(shown)}, and more` : listify(shown);
   }
   function pinBlock(card, p) {
     const pinPath = `/assets/pins/${card.key}.jpg`;
@@ -908,12 +924,16 @@ ${appearances.length ? `<section class="wrap block">
       crumbs: [{ name: 'Celebrities', path: '/celebrities/' }, { name: c.name, path: c.url }],
       shopping: true,
       lastmod: lastmodOf(c.items),
-      card: {
-        key: `celeb-${c.slug}`, eyebrow: both ? 'On screen and off' : c.titleList.length ? 'On-screen wardrobe' : 'Public appearances', title: c.name,
-        sub: `Outfits from ${celebSources(c)}, and where to buy them`,
-        listHead: `${plural(c.items.length, 'sourced piece')}`, rows: cardRows(c.items),
-        alt: `${possessive(c.name)} outfits from ${celebSources(c)}, with where to buy them`,
-      },
+      card: (() => {
+        const shown = pinRows(c.items);
+        const named = listedPieceAlt(c.items);
+        return {
+          key: `celeb-${c.slug}`, eyebrow: both ? 'On screen and off' : c.titleList.length ? 'On-screen wardrobe' : 'Public appearances', title: c.name,
+          sub: `Outfits from ${celebSources(c)}, and where to buy them`,
+          listHead: `${plural(c.items.length, 'sourced piece')}`, rows: cardRows(c.items), pinRows: shown,
+          alt: `${possessive(c.name)} outfits from ${celebSources(c)}${named ? `: ${named}` : ''}, with where to buy them`,
+        };
+      })(),
       jsonld: [collectionLd(`${possessive(c.name)} outfits`, c.url, { about: personLd(c), primaryImageOfPage: imageLd(portraitFor(c.slug)) || undefined, mainEntity: itemListLd(c.items, c.url) })],
       body: `<section class="wrap page-head${portraitFor(c.slug) ? ' has-portrait' : ''}">
   ${(() => { const p = portraitFor(c.slug); return p ? `<figure class="portrait"><img src="${u('/assets/' + p.image)}" alt="${esc(c.name)}" width="${p.w}" height="${p.h}" decoding="async"><figcaption>${credit(p)}</figcaption></figure>` : ''; })()}
@@ -972,12 +992,16 @@ ${appearances.length ? `<section class="wrap block">
       shopping: true,
       noindex: !a.indexable,
       lastmod: lastmodOf(a.items),
-      card: {
-        key: `look-${c.slug}-${a.id}`, eyebrow: a.date ? fmtDate(a.date) : 'Public appearance', title: c.name,
-        sub: `At ${ev}: what was worn, and where to buy each piece`,
-        listHead: plural(a.items.length, 'sourced piece'), rows: cardRows(a.items),
-        alt: `${c.name} at ${a.event}: ${listify(pieces)}${a.items.length > 3 ? ' and more' : ''}, with where to buy them`,
-      },
+      card: (() => {
+        const shown = pinRows(a.items);
+        const named = listedPieceAlt(a.items) || listify(pieces);
+        return {
+          key: `look-${c.slug}-${a.id}`, eyebrow: a.date ? fmtDate(a.date) : 'Public appearance', title: c.name,
+          sub: `At ${ev}: what was worn, and where to buy each piece`,
+          listHead: plural(a.items.length, 'sourced piece'), rows: cardRows(a.items), pinRows: shown,
+          alt: `${c.name} at ${a.event}: ${named}, with where to buy them`,
+        };
+      })(),
       jsonld: [collectionLd(`${c.name} at ${a.event}`, a.url, {
         about: personLd(c),
         mentions: clean({ '@type': 'Event', name: a.event, startDate: /^\d{4}-\d{2}-\d{2}$/.test(a.date || '') ? a.date : undefined, location: a.place ? { '@type': 'Place', name: a.place } : undefined }),
@@ -1031,7 +1055,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
         key: `${t.film ? 'movie' : 'show'}-${t.slug}`, eyebrow: [t.kindLabel, t.network].filter(Boolean).join(' · '),
         title: `${t.title} outfits`, titleHtml: `<em>${esc(t.title)}</em> outfits`,
         sub: `What ${listify(t.characters.map((ch) => ch.name.split(' ')[0]))} ${t.characters.length > 1 ? 'wear' : 'wears'}, and where to buy it`,
-        listHead: `${plural(t.items.length, 'sourced piece')}`, rows: cardRows(t.items),
+        listHead: `${plural(t.items.length, 'sourced piece')}`, rows: cardRows(t.items), pinRows: pinRows(t.items),
         alt: `${t.title} outfits: what ${listify(who)} ${who.length > 1 ? 'wear' : 'wears'}, and where to buy it`,
       },
       jsonld: [collectionLd(`${t.title} outfits`, t.url, { about: workLd(t), mainEntity: itemListLd(t.items, t.url) })],
