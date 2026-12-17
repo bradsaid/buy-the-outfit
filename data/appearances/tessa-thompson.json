@@ -38,7 +38,9 @@
           "link_status": "live",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Dead link: Mytheresa 404"
         },
         {
           "category": "bag",

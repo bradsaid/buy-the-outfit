@@ -68,7 +68,9 @@
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Dead link: redirects to fine jewelry rings category; not found"
         },
         {
           "category": "sunglasses",
@@ -111,7 +113,9 @@
           "checked_on": "2026-12-14",
           "checked_by": "script",
           "sourced_on": "2026-12-12",
-          "dead_checks": 1
+          "dead_checks": 1,
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Redirects to homepage; product not found"
         },
         {
           "category": "shoes",

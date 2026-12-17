@@ -138,7 +138,9 @@
           "original_publisher": null,
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
-          "checked_by": "script"
+          "checked_by": "script",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Dead link: NET-A-PORTER 404 not found"
         },
         {
           "category": "skirt",
@@ -157,7 +159,9 @@
           "original_publisher": null,
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
-          "checked_by": "script"
+          "checked_by": "script",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Dead link: Harrods 'page can't be found'"
         }
       ]
     },

@@ -144,7 +144,9 @@
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Redirects to Superstar category listing; product page gone"
         }
       ]
     },
@@ -244,7 +246,9 @@
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Dead link: NET-A-PORTER 404 not found"
         }
       ]
     }

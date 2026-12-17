@@ -5,8 +5,8 @@
   "site_url": "https://celeboutfitlist.com",
   "base_path": "",
   "cname": "celeboutfitlist.com",
-  "amazon_tag": "",
-  "_amazon_tag_note": "Create a new tracking ID for this site in Amazon Associates (and add the site to the account's website list) before launch.",
+  "amazon_tag": "celeboutfitlist-20",
+  "_amazon_tag_note": "Amazon Associates tracking ID for this site. Product links are rewritten to https://www.amazon.com/dp/ASIN?tag=celeboutfitlist-20. Amazon is allowed only for the exact product.",
   "ga4_id": "G-M4JM9X5XJV",
   "contact_email": "",
   "affiliate": {
@@ -18,7 +18,7 @@
     "awin_id": "3187358",
     "cj_pid": "101958547",
     "_skimlinks_note": "skimlinks_id pending.",
-    "_partnerize_note": "Partnerize publisher ID 1101l446197 (the camref is likely the same; confirm after joining a campaign). Partnerize links need a per-store 'template' in data/retailers.json, so add one only once a brand approves us. See README > Affiliate programs.",
+    "_partnerize_note": "Partnerize publisher ID 1101l446197. Each brand still needs its own camref in data/retailers.json. The publisher ID is not a camref, so those links stay direct until a camref is set.",
     "similar_at": [],
     "script_html": ""
   },

@@ -150,7 +150,9 @@
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "dead_checks": 1
+          "dead_checks": 1,
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Redirects to homepage; product not found"
         },
         {
           "category": "coat",

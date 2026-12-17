@@ -287,7 +287,8 @@ function build() {
       item.img = item.shop && !it.color_sold_out && it.photo !== false ? imageFor(item.shop) : null;
       item.query = similarQuery(it, it.department || dept);
       item.amazon = amazonSearch(item.query);
-      item.similarLinks = [{ label: 'Amazon', url: item.amazon }, ...linker.similar(item.query)];
+      // Amazon is only linked for the exact product (a /dp/ page), never a search for similar items.
+      item.similarLinks = linker.similar(item.query);
       const sw = swatchOf(it.color);
       item.families = sw.families;
       item.pattern = sw.pattern || patternIn(it.name) || (sw.families.length ? 'solid' : '');
@@ -1248,11 +1249,11 @@ ${epNav}</div>`,
   <h2>What the labels mean</h2>
   <dl class="legend-list">${Object.entries(STATUS).map(([k, s]) => `<div><dt><span class="badge b-${k}">${s.label}</span></dt><dd>${esc(s.long)}</dd></div>`).join('')}</dl>
   <p>Prices are what the source quoted at the time. Stock changes quickly, so the store's own page has the current price.</p>
-  <h2>“Similar on Amazon”</h2>
-  <p>Those buttons run an Amazon search for the piece's color and style. They are not the exact item, and we don't claim they are. They appear only on pieces we have no exact store link for: ones that sold out, were made for the show, or that the source didn't name closely enough to link.</p>
+  <h2>Amazon</h2>
+  <p>An Amazon link is used only for the exact product: the same brand, the same piece and the same color, sold by the brand or its official Amazon storefront. We don't link Amazon searches or similar items.</p>
   <p>The full rules are on our <a href="${u('/methods/')}">methods page</a>; fixes are listed on the <a href="${u('/corrections/')}">corrections page</a>.</p>
   <h2 id="photos">Photos</h2>
-  <p>Product photos are the brand's or store's own photo of the piece we link to, and they belong to their owners. Where we don't have one, a color chip drawn from the color the source describes stands in.</p>
+  <p>Product photos are the brand's or store's own photo of the piece we link to, and they belong to their owners. A piece with no product photo has no thumbnail.</p>
   <p>Photos of the people come from two places only. Portraits and some outfit photos are free-licensed photos from Wikimedia Commons, credited to the photographer with their license; they don't mean the person endorses this site or anything on it. Other outfits are shown with the original Instagram post (usually the person's, their stylist's, or the brand's), using Instagram's own embed: the post stays on Instagram and disappears here if it's taken down there. We don't copy screenshots, stills, red-carpet, agency or paparazzi photos.</p>
   <p>If you own a photo shown here and want it removed, tell us and we'll take it down.</p>
   <h2 id="disclosure">How the site makes money</h2>
@@ -1288,8 +1289,8 @@ ${epNav}</div>`,
   <p>When a piece sells out, it stays on the page marked “Sold out”, with searches on resale sites and a link to the brand's store. When a store page disappears, a second store selling the same piece takes its place.</p>
   <h2>Photos</h2>
   <p>Product photos are the store's or brand's own photo of the piece we link to. Photos of people are free-licensed photos from Wikimedia Commons, credited to the photographer, or Instagram posts shown with Instagram's own embed. We don't embed posts whose picture belongs to a magazine or a photo agency. For a public appearance, the post has to name the event, or a source has to tie it to the event. Nothing here shows anyone's private life: no family, children, pregnancy, vacations or homes.</p>
-  <h2>“Similar at Amazon”</h2>
-  <p>These are Amazon searches for the piece's color and style, shown only on pieces we have no exact store link for. They are not the piece worn.</p>
+  <h2>Amazon</h2>
+  <p>Amazon is linked only when the page is the exact product, in the color worn, sold by the brand or its official Amazon storefront. A search page or a similar item is not used.</p>
   <h2>Mistakes</h2>
   <p>Fixes are listed on the <a href="${u('/corrections/')}">corrections page</a>.${config.contact_email ? ` To report one, email <a href="mailto:${esc(config.contact_email)}">${esc(config.contact_email)}</a>.` : ''}</p>
 </section>`,

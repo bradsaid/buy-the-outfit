@@ -48,6 +48,7 @@ Rules:
 - **`image_source`** (rare) is a product photo address copied from the store page by hand, for stores that refuse scripts.
 - **`similar`** (optional) overrides the Amazon search text. Otherwise the build makes one from the color, style words in the name and the category.
 - **No photos of actors**: no stills, screenshots, paparazzi, agency, Instagram or red-carpet shots. Photos are the brand's or store's own product shots.
+- **Amazon** is allowed only for the exact product: the same brand, the same product and colorway, sold by the brand or its official Amazon storefront. Do not link an Amazon search or a similar item. `amazon_tag` is `celeboutfitlist-20`. Product links are `https://www.amazon.com/dp/ASIN?tag=celeboutfitlist-20`.
 - Thumbnails must be a picture of the product. Solid color or pattern thumbnails are not allowed. It must be an actual picture of the product. A piece with no product photo shows no thumbnail.
 
 `node scripts/import-research.js file.json` merges a research file shaped `{celebs, titles, looks, appearances, repairs}` into `data/`. Each look in that file names its title with a `title` slug. It never overwrites what's already on file.
@@ -72,7 +73,7 @@ A show or film needs at least 3 pieces (`MIN_TITLE_ITEMS` in `build.js`) for its
 `site.config.json` holds:
 
 - `site_name`, `tagline`, `site_url`, `base_path`, `cname`
-- `amazon_tag`: create a separate tracking ID for this site in Amazon Associates, and add the site to the account.
+- `amazon_tag`: `celeboutfitlist-20`. Added to amazon.com product links as `tag=`.
 - `ga4_id`, `contact_email`, `privacy_updated`
 - `affiliate` and `ads`: see below.
 
@@ -82,7 +83,7 @@ To change the name, edit `site_name` and run `scripts/render-og.sh` to redraw th
 
 Store links are rewritten when the site is built (`lib/affiliate.js`), so the data keeps plain store URLs. For each link the build uses the first of these that applies:
 
-1. **The store's own network.** The store is in `data/retailers.json` with a `network` (`rakuten`, `awin` or `cj`) and its `mid`, and your publisher ID for that network is in `config.affiliate` (`rakuten_id`, `awin_id`, `cj_pid`).
+1. **The store's own network.** The store is in `data/retailers.json` with a `network` (`rakuten`, `awin`, `cj` or `partnerize`) and the id that network needs (`mid`, or `camref` for Partnerize). Your publisher ID for that network is in `config.affiliate` (`rakuten_id`, `awin_id`, `cj_pid`). A missing id leaves the link as a plain store URL.
 2. **The store's `template`**, a deep link with `{url}` in it, for programs not listed above (Impact, for one).
 3. **A catch-all network.** Fill in `skimlinks_id` or `sovrn_key` and every other store link goes through it. Stores with `no_catch_all` (Zara, which has no program) are left alone.
 4. **The plain link.**
@@ -91,13 +92,13 @@ Set `"joined": false` on a store to stop linking through it. The build prints ho
 
 Where each network stands (Dec 2026):
 
-- **CJ:** publisher ID (`cj_pid`) 101958547. A store's links switch over once its `mid` is filled in.
-- **Awin:** publisher ID (`awin_id`) 3187358. Same: fill in each store's `mid` once it approves us.
-- **Rakuten:** pending. `rakuten_id` is the 11-character encrypted `id=` value from a Rakuten link code. It is not our SID (4792008), which is listed here for reference only.
-- **Partnerize:** publisher ID 1101l446197 (the camref is likely the same; confirm after joining a campaign). Partnerize has no built-in route here: each store needs its own `template` in `data/retailers.json`. Don't add one until that brand approves us.
-- **Skimlinks:** pending.
+- **CJ:** publisher ID (`cj_pid`) 101958547. A link is `https://www.anrdoezrs.net/click-<PID>-<AID>?url=<encoded>`. The advertiser AID goes in the store's `mid`. It is not filled in yet, so those links stay direct.
+- **Awin:** publisher ID (`awin_id`) 3187358. A link is `https://www.awin1.com/cread.php?awinmid=<merchant id>&awinaffid=3187358&ued=<encoded>`. The merchant id is not filled in yet.
+- **Rakuten:** `rakuten_id` stays empty. The SID is 4792008 and cannot be used as that id. Each store also needs its own MID.
+- **Partnerize:** publisher ID 1101l446197. Each brand needs its own `camref`. That is not the publisher ID, and none is filled in, so those links stay direct.
+- **Skimlinks:** pending. `skimlinks_id` stays empty.
 
-"Similar at Amazon" links are Amazon searches tagged with `amazon_tag`. Skimlinks and Sovrn don't pay on Amazon links, so the tag is still needed. To add "Similar at <store>" links, give the store a `search` template with `{q}` (check it works in a browser first) and list its key in `affiliate.similar_at`. Only Quince has a checked one so far.
+Amazon product links are not search links. To add "Similar at <store>" links, give the store a `search` template with `{q}` (check it works in a browser first) and list its key in `affiliate.similar_at`. Only Quince has a checked one so far. The audit of every store link is `data/affiliate-audit.md`.
 
 Some programs review a site only once their script is on it (Sovrn Commerce does this). Paste that script into `affiliate.script_html` and it goes into every page's `<head>`.
 

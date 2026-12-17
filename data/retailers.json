@@ -25,15 +25,23 @@
       "key": "revolve",
       "name": "Revolve",
       "domain": "revolve.com",
-      "also": [
-        "fwrd.com"
-      ],
       "network": "cj",
       "mid": "",
       "commission": "about 5% (CJ, third-party)",
       "cookie": "7 days",
       "source": "https://www.creator-hero.com/blog/revolve-affiliate-program-in-depth-review-pros-and-cons",
-      "note": "FWRD is Revolve's luxury site; confirm it is covered by the same CJ program."
+      "note": "CJ advertiser ID (AID) is not filled in, so links stay direct. Do not guess the AID."
+    },
+    {
+      "key": "fwrd",
+      "name": "FWRD",
+      "domain": "fwrd.com",
+      "network": "cj",
+      "mid": "",
+      "commission": "",
+      "cookie": "",
+      "source": "",
+      "note": "CJ advertiser ID (AID) is not filled in, so links stay direct. Do not guess the AID."
     },
     {
       "key": "shopbop",
@@ -171,12 +179,142 @@
       "key": "saks",
       "name": "Saks Fifth Avenue",
       "domain": "saksfifthavenue.com",
-      "network": "",
+      "network": "rakuten",
       "mid": "",
       "commission": "",
       "cookie": "",
       "source": "",
-      "note": "Not researched yet."
+      "note": "Rakuten. Publisher id and this store's MID are both unset, so links stay direct."
+    },
+    {
+      "key": "neiman-marcus",
+      "name": "Neiman Marcus",
+      "domain": "neimanmarcus.com",
+      "network": "rakuten",
+      "mid": "",
+      "note": "Rakuten. Publisher id and MID unset."
+    },
+    {
+      "key": "bloomingdales",
+      "name": "Bloomingdale's",
+      "domain": "bloomingdales.com",
+      "network": "rakuten",
+      "mid": "",
+      "note": "Rakuten. Publisher id and MID unset."
+    },
+    {
+      "key": "valentino",
+      "name": "Valentino",
+      "domain": "valentino.com",
+      "network": "rakuten",
+      "mid": "",
+      "note": "Rakuten. Publisher id and MID unset."
+    },
+    {
+      "key": "ysl",
+      "name": "Saint Laurent",
+      "domain": "ysl.com",
+      "network": "rakuten",
+      "mid": "",
+      "note": "Rakuten. Publisher id and MID unset."
+    },
+    {
+      "key": "jimmy-choo",
+      "name": "Jimmy Choo",
+      "domain": "jimmychoo.com",
+      "also": ["us.jimmychoo.com"],
+      "network": "rakuten",
+      "mid": "",
+      "note": "Rakuten. Publisher id and MID unset."
+    },
+    {
+      "key": "the-row",
+      "name": "The Row",
+      "domain": "therow.com",
+      "network": "rakuten",
+      "mid": "",
+      "note": "Rakuten. Publisher id and MID unset."
+    },
+    {
+      "key": "tory-burch",
+      "name": "Tory Burch",
+      "domain": "toryburch.com",
+      "network": "rakuten",
+      "mid": "",
+      "note": "Rakuten. Publisher id and MID unset."
+    },
+    {
+      "key": "moda-operandi",
+      "name": "Moda Operandi",
+      "domain": "modaoperandi.com",
+      "network": "cj",
+      "mid": "",
+      "note": "CJ advertiser ID (AID) is not filled in, so links stay direct."
+    },
+    {
+      "key": "toteme",
+      "name": "Toteme",
+      "domain": "toteme.com",
+      "network": "cj",
+      "mid": "",
+      "note": "CJ advertiser ID (AID) is not filled in, so links stay direct."
+    },
+    {
+      "key": "prada",
+      "name": "Prada",
+      "domain": "prada.com",
+      "network": "partnerize",
+      "camref": "",
+      "note": "Partnerize. Per-brand camref is not filled in, so links stay direct."
+    },
+    {
+      "key": "miu-miu",
+      "name": "Miu Miu",
+      "domain": "miumiu.com",
+      "network": "partnerize",
+      "camref": "",
+      "note": "Partnerize. Per-brand camref is not filled in, so links stay direct."
+    },
+    {
+      "key": "khaite",
+      "name": "Khaite",
+      "domain": "khaite.com",
+      "network": "partnerize",
+      "camref": "",
+      "note": "Partnerize. Per-brand camref is not filled in, so links stay direct."
+    },
+    {
+      "key": "level-shoes",
+      "name": "Level Shoes",
+      "domain": "levelshoes.com",
+      "also": ["us.levelshoes.com"],
+      "network": "partnerize",
+      "camref": "",
+      "note": "Partnerize. Per-brand camref is not filled in, so links stay direct."
+    },
+    {
+      "key": "marc-jacobs",
+      "name": "Marc Jacobs",
+      "domain": "marcjacobs.com",
+      "network": "partnerize",
+      "camref": "",
+      "note": "Partnerize. Per-brand camref is not filled in, so links stay direct."
+    },
+    {
+      "key": "aldo",
+      "name": "ALDO",
+      "domain": "aldoshoes.com",
+      "network": "partnerize",
+      "camref": "",
+      "note": "Partnerize. Per-brand camref is not filled in, so links stay direct."
+    },
+    {
+      "key": "jw-pei",
+      "name": "JW PEI",
+      "domain": "jwpei.com",
+      "network": "awin",
+      "mid": "",
+      "note": "Awin merchant ID (awinmid) is not filled in, so links stay direct."
     }
   ]
 }

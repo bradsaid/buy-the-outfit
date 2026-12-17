@@ -834,7 +834,9 @@
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Page loads but Deep Cove not offered (colors: Faded Indigo, Current, Spanx Red, Very Black, Timeless Navy); site search found no Deep Cove listing"
         }
       ]
     },
@@ -862,7 +864,9 @@
           "checked_on": "2026-12-14",
           "checked_by": "script",
           "sourced_on": "2026-12-12",
-          "link_status": "dead"
+          "link_status": "dead",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Dead link: Loewe 404 page cannot be found"
         }
       ]
     },

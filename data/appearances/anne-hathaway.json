@@ -674,7 +674,9 @@
           "checked_on": "2026-12-14",
           "checked_by": "script",
           "sourced_on": "2026-12-12",
-          "dead_checks": 1
+          "dead_checks": 1,
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Redirects to homepage /en; product not found"
         },
         {
           "category": "belt",
@@ -692,7 +694,9 @@
           "checked_on": "2026-12-14",
           "checked_by": "script",
           "sourced_on": "2026-12-12",
-          "dead_checks": 1
+          "dead_checks": 1,
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: 404 page does not exist"
         }
       ],
       "short_event": "Devil Wears Prada 2 press conference",

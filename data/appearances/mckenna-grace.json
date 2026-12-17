@@ -99,7 +99,9 @@
           "original_publisher": "Footwear News",
           "link_status": "live",
           "checked_on": "2026-12-14",
-          "checked_by": "script"
+          "checked_by": "script",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Redirects to homepage; site search shows no Briar slingback (appears discontinued)"
         }
       ]
     },

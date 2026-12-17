@@ -228,7 +228,9 @@
           "source_quote": "On Lily Collins : Saint Laurent Laced Romper ($6500), Trench Coat ($4100), shoes, and bag",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Dead link: YSL 404 Page Not Found"
         },
         {
           "category": "coat",
@@ -275,7 +277,9 @@
           "checked_on": "2026-12-14",
           "checked_by": "script",
           "sourced_on": "2026-12-12",
-          "link_status": "dead"
+          "link_status": "dead",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: 404 page not found"
         },
         {
           "category": "pants",
@@ -457,7 +461,9 @@
           "source_quote": "On Lily Collins : Saint Laurent Gio Belt ($675), Pencil Skirt ($1050), Cross-Back Bodysuit ($2200), and Lee Slingback Pumps ($1190)",
           "checked_on": "2026-12-12",
           "checked_by": "human",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Dead link: YSL 404 Page Not Found"
         },
         {
           "category": "skirt",

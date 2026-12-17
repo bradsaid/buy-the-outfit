@@ -265,7 +265,9 @@
           "link_status": "live",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Color mismatch: listing only offers Black 001, no Khaki"
         },
         {
           "category": "shirt",
@@ -403,7 +405,9 @@
           "checked_on": "2026-12-14",
           "checked_by": "script",
           "sourced_on": "2026-12-12",
-          "dead_checks": 1
+          "dead_checks": 1,
+          "listed": false,
+          "unlisted_reason": "Dead link, 2026-12-16: Redirects to homepage; search only shows Paloma Heel (black leather) and Paloma Boot - black mesh not found"
         },
         {
           "category": "top",
