@@ -1,0 +1,63 @@
+{
+  "celeb": "tate-mcrae",
+  "appearances": [
+    {
+      "date": "2026-08-30",
+      "event": "2026 U.S. Open Blue Carpet (Opening Day)",
+      "place": "USTA Billie Jean King National Tennis Center, Flushing, New York",
+      "kind": "event",
+      "summary": "Walked the U.S. Open blue carpet on opening day in Adidas Stan Smith sneakers in Cloud White/Cloud White/Green",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "Adidas",
+          "name": "Stan Smith sneakers",
+          "color": "Cloud White/Cloud White/Green",
+          "price": "$99.99 (Dec 2026)",
+          "product_url": "https://www.journeys.com/product/womens-adidas-stan-smith-athletic-shoe-cloud-white-cloud-white-green-437869",
+          "alt_urls": [],
+          "image_source": "https://images.journeys.com/images/products/1_917741_ZM.JPG",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gayle-king-tate-mcrae-shoes-2026-us-open-1239176061/",
+          "source_note": "Footwear News, Aug 31, 2026 — U.S. Open blue carpet, opening-day arrivals on Sunday",
+          "source_quote": "She stepped out in the Adidas Stan Smith sneakers, made with a supple leather upper and perforated 3-Stripes branding at the sides. She opted for the Cloud White/Cloud White/Green colorway with cotton laces.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ],
+      "celeb": "tate-mcrae"
+    },
+    {
+      "date": "2026-10-08",
+      "event": "TATE 01 Eau de Parfum Launch Party",
+      "place": "21Greene, New York",
+      "kind": "event",
+      "summary": "Attended the launch party for her TATE 01 fragrance in a head-to-toe Saint Laurent look with metallic gold Babylone sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Saint Laurent",
+          "name": "Babylone sandals",
+          "color": "Metallic Gold",
+          "price": "$840.99 (Dec 2026)",
+          "product_url": "https://www.josephstores.com/products/ysl4008-babylone-821927",
+          "alt_urls": [
+            "https://www.ysl.com/en-us/pr/babylone-sandals-in-metallic-leather-8219270NL008008.html"
+          ],
+          "image_source": "https://www.josephstores.com/cdn/shop/files/ysl9.png?v=1743196419",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/jessica-chastain-tate-mcrae-satin-dresses-gold-sandals-1239335836/",
+          "source_note": "Footwear News, Oct 9, 2026 — TATE 01 launch party at 21Greene, New York, on Thursday",
+          "source_quote": "She attended the TATE 01 Launch Party at 21Greene on Thursday in a head-to-toe Saint Laurent look. … The pop star paired the look with the also popular Saint Laurent Babylone Sandals.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ],
+      "celeb": "tate-mcrae"
+    }
+  ]
+}

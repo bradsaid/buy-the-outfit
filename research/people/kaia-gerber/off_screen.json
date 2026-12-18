@@ -1,0 +1,63 @@
+{
+  "celeb": "kaia-gerber",
+  "appearances": [
+    {
+      "date": "2025-05-14",
+      "event": "Prime Video's \"Overcompensating\" Premiere",
+      "place": "Hollywood Palladium, Los Angeles",
+      "kind": "premiere",
+      "summary": "Attended the Overcompensating premiere in black Jimmy Choo Ixia 95 patent leather pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Ixia 95 patent leather pumps",
+          "color": "Black",
+          "price": "$1,181 (Dec 2026)",
+          "product_url": "https://us.levelshoes.com/jimmy-choo-ixia-95-pumps-black-patent-leather-women-closed-pumps-pqtv6k.html",
+          "alt_urls": [
+            "https://us.jimmychoo.com/en/women/shoes/ixia-95/black-patent-leather-pumps-IXIA95PAT010003.html"
+          ],
+          "image_source": "https://assets.levelshoes.com/cdn-cgi/image/width=720,height=1008,quality=85,format=jpeg/media/catalog/product/j/0/j000163777-10003_1.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/kaia-gerber-shoe-style-evolution-photos-1239195675/",
+          "source_note": "Footwear News gallery, Kaia Gerber Shoe Style Evolution — Overcompensating premiere slide, May 14, 2025",
+          "source_quote": "She wore black Jimmy Choo Ixia 95 patent leather pumps.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ],
+      "celeb": "kaia-gerber"
+    },
+    {
+      "date": "2026-05-12",
+      "event": "Disney 2026 Upfront Red Carpet",
+      "place": "North Javits Center, New York",
+      "kind": "red carpet",
+      "summary": "Walked the Disney Upfront red carpet in black Gianvito Rossi Sofia mules",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Sofia Mules",
+          "color": "Black",
+          "price": "$945 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10155.95RIC.CRENERO.html",
+          "alt_urls": [],
+          "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw2c3c1b9f/images/large/G10155.95RIC.CRENERO_1.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/kaia-gerber-shoe-style-evolution-photos-1239195675/",
+          "source_note": "Footwear News gallery, Kaia Gerber Shoe Style Evolution — Disney 2026 Upfront red carpet slide, May 12, 2026",
+          "source_quote": "She wore the Gianvito Rossi Sofia Mules in black.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ],
+      "celeb": "kaia-gerber"
+    }
+  ]
+}

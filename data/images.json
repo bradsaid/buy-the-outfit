@@ -1862,6 +1862,34 @@
       "h": 600,
       "source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5F7/5F794D/QU6F0615/5F794D_QU6_F0615_F_DX05_SLR.jpg",
       "fetched": "2026-12-18"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10155.95RIC.CRENERO.html": {
+      "image": "products/gianvito-rossi-sofia-mules-a42a0a.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw2c3c1b9f/images/large/G10155.95RIC.CRENERO_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://us.levelshoes.com/jimmy-choo-ixia-95-pumps-black-patent-leather-women-closed-pumps-pqtv6k.html": {
+      "image": "products/jimmy-choo-ixia-95-patent-leather-pumps-cb5714.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://assets.levelshoes.com/cdn-cgi/image/width=720,height=1008,quality=85,format=jpeg/media/catalog/product/j/0/j000163777-10003_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.josephstores.com/products/ysl4008-babylone-821927": {
+      "image": "products/saint-laurent-babylone-sandals-86db49.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://www.josephstores.com/cdn/shop/files/ysl9.png?v=1743196419",
+      "fetched": "2026-12-18"
+    },
+    "https://www.journeys.com/product/womens-adidas-stan-smith-athletic-shoe-cloud-white-cloud-white-green-437869": {
+      "image": "products/adidas-stan-smith-sneakers-e58d19.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.journeys.com/images/products/1_917741_ZM.JPG",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {
