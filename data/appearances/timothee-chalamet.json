@@ -1,0 +1,66 @@
+{
+  "celeb": "timothee-chalamet",
+  "appearances": [
+    {
+      "date": "2026-04-14",
+      "event": "Warner Bros. CinemaCon photo call",
+      "place": "Las Vegas",
+      "kind": "photo call",
+      "summary": "Visvim Virgil Folk boots in brown with sand Dickies carpenter pants and a custom brown suede bomber, for the Dune: Part Three photo call.",
+      "tour": "Dune: Part Three",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Visvim",
+          "name": "Virgil Folk Boots",
+          "color": "Dark brown",
+          "price": "$1,385 (December 2026)",
+          "product_url": "https://www.endclothing.com/en-us/products/visvim-virgil-folk-boots-126202002003-dkbrown",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/timothee-chalamet-visvim-boot-dune-three-cinemacon-2026-1238916904/",
+          "source_note": "Footwear News, April 2026",
+          "source_quote": "He stepped out on the black carpet during the photo call ahead of the event wearing the Visvim Virgil Folk Boots in brown.",
+          "source_where": "text",
+          "sourced_on": "2026-12-18",
+          "photo": true,
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "human"
+        },
+        {
+          "category": "pants",
+          "brand": "Dickies",
+          "name": "Carpenter Pants",
+          "color": "Sand beige",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/timothee-chalamet-visvim-boot-dune-three-cinemacon-2026-1238916904/",
+          "source_note": "Footwear News, April 2026. The sentence names carpenter pants in sand beige and does not give a style number, so they stay unlinked.",
+          "source_quote": "The Dickies Carpenter Pants, which he wore low on his hips, were made with a sand beige color, to fit with the desert themes in the film.",
+          "source_where": "text",
+          "sourced_on": "2026-12-18",
+          "listed": false
+        },
+        {
+          "category": "jacket",
+          "brand": "Adon",
+          "name": "suede bomber",
+          "color": "Brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://wwd.com/footwear-news/shoe-trends/timothee-chalamet-visvim-boot-dune-three-cinemacon-2026-1238916904/",
+          "source_note": "Footwear News, April 2026",
+          "source_quote": "Chalamet wore a custom Adon “Taylor McNeill” suede bomber in brown, which the brand designed alongside his stylist.",
+          "source_where": "text",
+          "sourced_on": "2026-12-18",
+          "listed": false
+        }
+      ]
+    }
+  ]
+}

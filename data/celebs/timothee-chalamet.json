@@ -1,0 +1,72 @@
+{
+  "slug": "timothee-chalamet",
+  "name": "Timothée Chalamet",
+  "bio": "Timothée Chalamet broke through in Call Me by Your Name (2017) and has since led the Dune films, Wonka, A Complete Unknown, and Marty Supreme. He has been nominated for Academy Awards for Call Me by Your Name and A Complete Unknown.",
+  "bio_source": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
+  "department": "men",
+  "rank": 1,
+  "credits": [
+    {
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "type": "film",
+      "role": "Paul Atreides",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Marty Supreme",
+      "year": "2025",
+      "type": "film",
+      "network": "A24"
+    },
+    {
+      "title": "A Complete Unknown",
+      "year": "2024",
+      "type": "film",
+      "role": "Bob Dylan",
+      "network": "Searchlight Pictures"
+    },
+    {
+      "title": "Dune: Part Two",
+      "year": "2024",
+      "type": "film",
+      "role": "Paul Atreides",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Wonka",
+      "year": "2023",
+      "type": "film",
+      "role": "Willy Wonka",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Dune",
+      "year": "2021",
+      "type": "film",
+      "role": "Paul Atreides",
+      "network": "Warner Bros. Pictures"
+    },
+    {
+      "title": "Little Women",
+      "year": "2019",
+      "type": "film",
+      "role": "Theodore Laurence",
+      "network": "Sony Pictures"
+    },
+    {
+      "title": "Call Me by Your Name",
+      "year": "2017",
+      "type": "film",
+      "role": "Elio Perlman",
+      "network": "Sony Pictures Classics"
+    }
+  ],
+  "credits_source": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
+  "stylists": [
+    {
+      "name": "Taylor McNeill",
+      "source": "https://wwd.com/footwear-news/shoe-trends/timothee-chalamet-visvim-boot-dune-three-cinemacon-2026-1238916904/"
+    }
+  ]
+}

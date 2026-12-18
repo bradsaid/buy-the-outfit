@@ -1764,6 +1764,13 @@
       "h": 600,
       "source": "https://femme.la/cdn/shop/files/rum-pump-black-femme-la-6559322.jpg?v=1789092074",
       "fetched": "2026-12-17"
+    },
+    "https://www.endclothing.com/en-us/products/visvim-virgil-folk-boots-126202002003-dkbrown": {
+      "image": "products/visvim-virgil-folk-boots-7feb88.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.endclothing.com/cdn/shop/files/e9608ff590e422830ff1422ff390563026036581.jpg?v=1789308885&width=1600",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

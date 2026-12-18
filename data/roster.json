@@ -1,5 +1,5 @@
 {
-  "_note": "Build order: the 50 most popular women on screen in 2026 (research/top_50_women_2026.json, as of 2026-12-11), then the 25 most popular men (research/top_25_men_2026.json, as of 2026-12-18). node scripts/status.js shows progress. Ranks restart at 1 for men. Add people at the end.",
+  "_note": "Build order: the 50 most popular women on screen in 2026 (research/top_50_women_2026.json, as of 2026-12-11), then 25 men chosen for public looks the fashion press names exactly (research/top_25_men_2026.json, as of 2026-12-18). node scripts/status.js shows progress. Ranks restart at 1 for men.",
   "people": [
     {
       "rank": 1,
@@ -609,301 +609,293 @@
     },
     {
       "rank": 1,
-      "slug": "alan-ritchson",
-      "name": "Alan Ritchson",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb's highest-ranked man on screen in 2026, at number 3, for Reacher and Neagley.",
+      "slug": "timothee-chalamet",
+      "name": "Timothée Chalamet",
+      "fashion_fit": "high",
+      "why": "Lead of Marty Supreme and Dune: Part Three. Footwear News names the boots he wore at the CinemaCon photo call.",
       "recent_titles": [
-        "Reacher (2022–, Prime Video series)",
-        "Neagley (2026, Prime Video series)",
-        "War Machine (2026 film)"
-      ]
+        "Dune: Part Three (2026 film)",
+        "Marty Supreme (2025 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 2,
-      "slug": "tom-holland",
-      "name": "Tom Holland",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 4, and the lead of 2026's two biggest films, Spider-Man: Brand New Day and The Odyssey.",
+      "slug": "colman-domingo",
+      "name": "Colman Domingo",
+      "fashion_fit": "high",
+      "why": "A red-carpet regular. GQ and the fashion press cover his awards and Met Gala looks, which are usually custom tailoring.",
       "recent_titles": [
-        "Spider-Man: Brand New Day (2026 film)",
-        "The Odyssey (2026 film)"
-      ]
+        "The Running Man (2025 film)",
+        "Sing Sing (2024 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 3,
-      "slug": "jaafar-jackson",
-      "name": "Jaafar Jackson",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb's number 9 and a 2026 breakout, playing his uncle in Michael, one of the year's billion-dollar films.",
+      "slug": "pedro-pascal",
+      "name": "Pedro Pascal",
+      "fashion_fit": "high",
+      "why": "Star of The Last of Us and a frequent subject of Footwear News, including the Celine look at HBO's 2025 Emmy party.",
       "recent_titles": [
-        "Michael (2026 film)"
-      ]
+        "The Last of Us (2023–, HBO series)",
+        "The Fantastic Four: First Steps (2025 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 4,
-      "slug": "ryan-gosling",
-      "name": "Ryan Gosling",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 12 for Project Hail Mary, a top-ten film worldwide in 2026.",
+      "slug": "austin-butler",
+      "name": "Austin Butler",
+      "fashion_fit": "high",
+      "why": "Caught Stealing and the Dune press put him on fashion-week carpets. The pieces named so far are vintage or described only as black dress shoes.",
       "recent_titles": [
-        "Project Hail Mary (2026 film)"
-      ]
+        "Caught Stealing (2025 film)",
+        "Dune: Part Three (2026 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 5,
-      "slug": "nicholas-galitzine",
-      "name": "Nicholas Galitzine",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 13, with Masters of the Universe and The Mosquito Bowl both out in 2026.",
+      "slug": "paul-mescal",
+      "name": "Paul Mescal",
+      "fashion_fit": "high",
+      "why": "Hamnet and a Footwear News credit for black Adidas Sambas at a 2026 screening. The article does not name a colorway beyond black.",
       "recent_titles": [
-        "Masters of the Universe (2026 film)",
-        "The Mosquito Bowl (2026 film)"
-      ]
+        "Hamnet (2025 film)",
+        "The History of Sound (2025 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 6,
-      "slug": "jacob-elordi",
-      "name": "Jacob Elordi",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 20, on screen in Euphoria and Wuthering Heights.",
+      "slug": "jeremy-allen-white",
+      "name": "Jeremy Allen White",
+      "fashion_fit": "high",
+      "why": "The Bear finale and the Louis Vuitton show. Footwear News names the LV Jazz Loafer in black at the show.",
       "recent_titles": [
-        "Euphoria season 3 (2026, HBO series)",
-        "Wuthering Heights (2026 film)"
-      ]
+        "The Bear (2022–2026, FX series)",
+        "Deliver Me from Nowhere (2025 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 7,
-      "slug": "hero-fiennes-tiffin",
-      "name": "Hero Fiennes Tiffin",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 21 for Young Sherlock and Above the Below.",
+      "slug": "bad-bunny",
+      "name": "Bad Bunny",
+      "fashion_fit": "high",
+      "why": "Super Bowl LX halftime and film premieres. Footwear News names his Adidas and Saint Laurent shoes at those events.",
       "recent_titles": [
-        "Young Sherlock (2026 series)",
-        "Above the Below (2026 film)"
-      ]
+        "Caught Stealing (2025 film)",
+        "Happy Gilmore 2 (2025 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 8,
-      "slug": "brad-pitt",
-      "name": "Brad Pitt",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 26, with Heart of the Beast and The Further Mis-Adventures of Cliff Booth.",
+      "slug": "asap-rocky",
+      "name": "A$AP Rocky",
+      "fashion_fit": "high",
+      "why": "Met Gala co-chair and a GQ style pick. His public looks are mostly custom or archive, not a current retail colorway.",
       "recent_titles": [
-        "Heart of the Beast (2026 film)",
-        "The Further Mis-Adventures of Cliff Booth (2026 film)"
-      ]
+        "Highest 2 Lowest (2025 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 9,
-      "slug": "taron-egerton",
-      "name": "Taron Egerton",
-      "department": "men",
+      "slug": "travis-kelce",
+      "name": "Travis Kelce",
       "fashion_fit": "medium",
-      "why": "IMDb number 28 for Apex and Everybody Wants to F*** Me.",
+      "why": "A sideline and awards regular whose watch and clothing credits are usually a brand name without a model.",
       "recent_titles": [
-        "Apex (2026 film)",
-        "Everybody Wants to F*** Me (2026 film)"
-      ]
+        "Kansas City Chiefs (NFL)"
+      ],
+      "department": "men"
     },
     {
       "rank": 10,
-      "slug": "leonardo-dicaprio",
-      "name": "Leonardo DiCaprio",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 29 for One Battle After Another.",
+      "slug": "glen-powell",
+      "name": "Glen Powell",
+      "fashion_fit": "high",
+      "why": "Wimbledon and the Austin Grand Prix. GQ names a Stone Island jacket and chinos without style numbers.",
       "recent_titles": [
-        "One Battle After Another (2025 film)"
-      ]
+        "The Running Man (2025 film)",
+        "Twisters (2024 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 11,
-      "slug": "belmont-cameli",
-      "name": "Belmont Cameli",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 31 and a 2026 breakout, in Off Campus.",
+      "slug": "lewis-hamilton",
+      "name": "Lewis Hamilton",
+      "fashion_fit": "high",
+      "why": "A Met Gala co-chair whose paddock and carpet looks are usually custom.",
       "recent_titles": [
-        "Off Campus (2026, Prime Video series)"
-      ]
+        "Formula 1 (Mercedes)"
+      ],
+      "department": "men"
     },
     {
       "rank": 12,
-      "slug": "matt-damon",
-      "name": "Matt Damon",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 34, in The Odyssey and The Rip.",
+      "slug": "donald-glover",
+      "name": "Donald Glover",
+      "fashion_fit": "high",
+      "why": "Musician and actor whose public looks get fashion-press coverage, usually without a current style number.",
       "recent_titles": [
-        "The Odyssey (2026 film)",
-        "The Rip (2026 film)"
-      ]
+        "Mr. & Mrs. Smith (2024, Prime Video series)"
+      ],
+      "department": "men"
     },
     {
       "rank": 13,
-      "slug": "jon-bernthal",
-      "name": "Jon Bernthal",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 37, and in both Spider-Man: Brand New Day and The Odyssey, the year's two biggest films.",
+      "slug": "barry-keoghan",
+      "name": "Barry Keoghan",
+      "fashion_fit": "high",
+      "why": "IMDb's 2026 list for Peaky Blinders and Crime 101, and a regular of the fashion press.",
       "recent_titles": [
-        "Spider-Man: Brand New Day (2026 film)",
-        "The Odyssey (2026 film)",
-        "His & Hers (2026 series)"
-      ]
+        "Peaky Blinders: The Immortal Man (2026 film)",
+        "Crime 101 (2026 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 14,
-      "slug": "joel-kinnaman",
-      "name": "Joel Kinnaman",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 39 for For All Mankind and Jo Nesbø's Detective Hole.",
+      "slug": "jonathan-bailey",
+      "name": "Jonathan Bailey",
+      "fashion_fit": "high",
+      "why": "Jurassic World: Rebirth press. Footwear News names his black Maison Margiela Tabi loafers at the New York premiere.",
       "recent_titles": [
-        "For All Mankind (2019–, Apple TV series)",
-        "Jo Nesbø's Detective Hole (2026 series)"
-      ]
+        "Jurassic World: Rebirth (2025 film)",
+        "Wicked: For Good (2025 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 15,
-      "slug": "peter-claffey",
-      "name": "Peter Claffey",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 41, the lead of A Knight of the Seven Kingdoms.",
+      "slug": "andrew-garfield",
+      "name": "Andrew Garfield",
+      "fashion_fit": "medium",
+      "why": "A premiere regular. Recent credits name a brand more often than a model and a color.",
       "recent_titles": [
-        "A Knight of the Seven Kingdoms (2026, HBO series)",
-        "Bucking Fastard (2026 film)"
-      ]
+        "After the Hunt (2025 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 16,
-      "slug": "nick-robinson",
-      "name": "Nick Robinson",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 42 for Voicemails for Isabelle and Charlie Harper.",
+      "slug": "josh-oconnor",
+      "name": "Josh O'Connor",
+      "fashion_fit": "high",
+      "why": "The History of Sound and Challengers-era press. The fashion press covers him, usually without a shoppable style number.",
       "recent_titles": [
-        "Voicemails for Isabelle (2026 film)",
-        "Charlie Harper (2026 film)"
-      ]
+        "The History of Sound (2025 film)",
+        "Wake Up Dead Man (2025 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 17,
-      "slug": "jason-statham",
-      "name": "Jason Statham",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 43 for Mutiny and Shelter.",
+      "slug": "callum-turner",
+      "name": "Callum Turner",
+      "fashion_fit": "medium",
+      "why": "IMDb's 2026 list for Eternity and Rosebush Pruning.",
       "recent_titles": [
-        "Mutiny (2026 film)",
-        "Shelter (2026 film)"
-      ]
+        "Eternity (2025 film)",
+        "Rosebush Pruning (2026 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 18,
-      "slug": "jamie-campbell-bower",
-      "name": "Jamie Campbell Bower",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 46, on Stranger Things and The Lord of the Rings: The Rings of Power.",
+      "slug": "jacob-elordi",
+      "name": "Jacob Elordi",
+      "fashion_fit": "high",
+      "why": "Euphoria and the Frankenstein press tour. GQ names The Row eel loafers without a color.",
       "recent_titles": [
-        "Stranger Things 5 (2025, Netflix series)",
-        "The Lord of the Rings: The Rings of Power (2022–, Prime Video series)"
-      ]
+        "Euphoria season 3 (2026, HBO series)",
+        "Wuthering Heights (2026 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 19,
-      "slug": "josh-hartnett",
-      "name": "Josh Hartnett",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 47 for Below and Verity.",
+      "slug": "ryan-gosling",
+      "name": "Ryan Gosling",
+      "fashion_fit": "high",
+      "why": "Project Hail Mary. Footwear News only says he appeared to be wearing a pair of Dr. Martens at Comic-Con.",
       "recent_titles": [
-        "Below (2026 film)",
-        "Verity (2026 film)"
-      ]
+        "Project Hail Mary (2026 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 20,
-      "slug": "alexander-skarsgard",
-      "name": "Alexander Skarsgård",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 49 for Wicker and The Moment.",
+      "slug": "brad-pitt",
+      "name": "Brad Pitt",
+      "fashion_fit": "high",
+      "why": "IMDb number 26 in 2026 for Heart of the Beast and the Cliff Booth sequel. His carpet looks are mostly custom.",
       "recent_titles": [
-        "Wicker (2026 film)",
-        "The Moment (2026 film)"
-      ]
+        "Heart of the Beast (2026 film)",
+        "The Further Mis-Adventures of Cliff Booth (2026 film)"
+      ],
+      "department": "men"
     },
     {
       "rank": 21,
-      "slug": "tom-cruise",
-      "name": "Tom Cruise",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 52 for Digger, after Mission: Impossible - The Final Reckoning.",
+      "slug": "tyler-the-creator",
+      "name": "Tyler, the Creator",
+      "fashion_fit": "high",
+      "why": "A Golf le Fleur and Converse collaborator. The pairs the press names are usually a past drop, not a current colorway.",
       "recent_titles": [
-        "Digger (2026 film)",
-        "Mission: Impossible - The Final Reckoning (2025 film)"
-      ]
+        "Chromakopia tour"
+      ],
+      "department": "men"
     },
     {
       "rank": 22,
-      "slug": "elliot-page",
-      "name": "Elliot Page",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 55, in The Odyssey and Slo Pitch.",
+      "slug": "pharrell-williams",
+      "name": "Pharrell Williams",
+      "fashion_fit": "high",
+      "why": "Louis Vuitton menswear creative director. His own public looks are usually runway or custom.",
       "recent_titles": [
-        "The Odyssey (2026 film)",
-        "Slo Pitch (2026 series)"
-      ]
+        "Louis Vuitton menswear"
+      ],
+      "department": "men"
     },
     {
       "rank": 23,
-      "slug": "robert-pattinson",
-      "name": "Robert Pattinson",
-      "department": "men",
-      "fashion_fit": "low",
-      "why": "IMDb number 56 for Dune: Part Three and Primetime.",
+      "slug": "kendrick-lamar",
+      "name": "Kendrick Lamar",
+      "fashion_fit": "high",
+      "why": "A Super Bowl and awards regular. The outfits that get written up are usually custom.",
       "recent_titles": [
-        "Dune: Part Three (2026 film)",
-        "Primetime (2026 film)"
-      ]
+        "Grand National tour"
+      ],
+      "department": "men"
     },
     {
       "rank": 24,
-      "slug": "lewis-pullman",
-      "name": "Lewis Pullman",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 58 for Remarkably Bright Creatures and Wishful Thinking.",
+      "slug": "david-beckham",
+      "name": "David Beckham",
+      "fashion_fit": "high",
+      "why": "Tudor ambassador. The Black Bay Hodinkee spotted at Wimbledon 2025 was a one-of-one, not a retail watch.",
       "recent_titles": [
-        "Remarkably Bright Creatures (2026 film)",
-        "Wishful Thinking (2026 film)"
-      ]
+        "Wimbledon (2025)"
+      ],
+      "department": "men"
     },
     {
       "rank": 25,
-      "slug": "theo-james",
-      "name": "Theo James",
-      "department": "men",
-      "fashion_fit": "medium",
-      "why": "IMDb number 60 for The Gentlemen and The Hole.",
+      "slug": "robert-pattinson",
+      "name": "Robert Pattinson",
+      "fashion_fit": "high",
+      "why": "IMDb number 56 for Dune: Part Three and Primetime. His carpet clothes are usually Dior runway.",
       "recent_titles": [
-        "The Gentlemen (2024–, Netflix series)",
-        "The Hole (2026 film)"
-      ]
+        "Dune: Part Three (2026 film)",
+        "Primetime (2026 film)"
+      ],
+      "department": "men"
     }
   ]
 }
