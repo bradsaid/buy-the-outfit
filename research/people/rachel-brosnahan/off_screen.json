@@ -1,0 +1,33 @@
+{
+  "celeb": "rachel-brosnahan",
+  "appearances": [
+    {
+      "celeb": "rachel-brosnahan",
+      "date": "2026-06-22",
+      "event": "DC Studios' \"Supergirl\" world premiere",
+      "place": "The Plaza at 300 Ashland, Brooklyn, New York",
+      "kind": "premiere",
+      "summary": "Wore brown René Caovilla Braid platform sandals with a custom Elisabetta Franchi gown with corset lacing",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "René Caovilla",
+          "name": "Braid Platform Sandals 130",
+          "color": "Brown (Fondant)",
+          "price": "$1,162 (Dec 2026)",
+          "product_url": "https://us.levelshoes.com/ren-caovilla-braid-platform-sandals-brown-leather-women-sandals-mvayp4.html",
+          "image_source": "https://assets.levelshoes.com/media/catalog/product/c/1/c12871-130-rn01y432_1.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/rachel-brosnahan-rene-caovilla-platform-sandals-supergirl-1239026108/",
+          "source_note": "Footwear News, Jun 2026, Rachel Brosnahan at the Supergirl world premiere in Brooklyn",
+          "source_quote": "Brosnahan wore the Braid platform sandals 130 in Brown from René Caovilla’s pre-fall 2026 collection."
+        }
+      ]
+    }
+  ]
+}

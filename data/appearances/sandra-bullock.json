@@ -1,0 +1,59 @@
+{
+  "celeb": "sandra-bullock",
+  "appearances": [
+    {
+      "date": "2026-09-09",
+      "event": "SiriusXM’s Front Row with the cast of Practical Magic 2",
+      "place": "SiriusXM Studios, New York",
+      "kind": "press tour",
+      "summary": "Wore an all-black blazer look with black silk satin Giuseppe Zanotti Lena Crystal sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Giuseppe Zanotti",
+          "name": "Lena Crystal Sandal 90",
+          "color": "Black silk satin",
+          "price": "$600 (Dec 2026)",
+          "product_url": "https://www.giuseppezanotti.com/en-us/products/lena-crystal-sandal-90-e600040001",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/b07c26f56fca92e5f7b52d0c339f48a25db43a39_E600040001_A.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sandra-bullock-nicole-kidman-black-shoes-practical-magic-2-1239207033/",
+          "source_note": "Footwear News, Sandra Bullock Giuseppe Zanotti sandals at SiriusXM, September 9, 2026",
+          "source_quote": "she was joined by her “Practical Magic 2” costars for an interview on SiriusXM’s Front Row hosted by Andy Cohen in New York, switching to one of Giuseppe Zanotti’s daintier silhouettes: the luxury shoe designer’s Lena Crystal Sandal 90. The Lena style she chose is a black silk satin slingback sandal with a 90 mm stiletto heel",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "event": "Practical Magic 2 European premiere",
+      "place": "Odeon Luxe Leicester Square, London",
+      "kind": "premiere",
+      "summary": "Wore a leopard-print Givenchy fall 2026 dress with black patent Givenchy pompom T-strap heels",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Givenchy",
+          "name": "Pompom heeled sandals in patent leather and knit",
+          "color": "Black patent leather",
+          "price": "$1,790 (Dec 2026)",
+          "product_url": "https://www.givenchy.com/us/en-US/pompom-heeled-sandals-in-patent-leather-and-knit/BE30DME2KH-001.html",
+          "alt_urls": [],
+          "image_source": "https://coveti.com/wp-content/uploads/2026/11/Givenchy-Black-Pompom-Heeled-Sandals-in-Patent-Leather-and-Knit-with-Back-Pompom-Coveti.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sandra-bullock-t-strap-fall-shoe-trend-1239165479/",
+          "source_note": "Footwear News, Sandra Bullock T-strap heels at the Practical Magic 2 European premiere, London, August 26, 2026",
+          "source_quote": "She paired the trendy dress with a pair of Givenchy T-strap heels, also from Sarah Burton’s fall 2026 collection. The black patent leather high heel sandal featured a prominent, voluminous pompom and fringe trim at the heel.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

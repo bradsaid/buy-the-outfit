@@ -1,0 +1,33 @@
+{
+  "celeb": "amy-adams",
+  "appearances": [
+    {
+      "celeb": "amy-adams",
+      "date": "2026-10-14",
+      "event": "Klara and the Sun London photo call",
+      "place": "The Corinthia Hotel, London",
+      "kind": "photo call",
+      "summary": "Wore autumnal neutrals with bordeaux eel-skin Giuseppe Zanotti High Desire pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Giuseppe Zanotti",
+          "name": "High Desire Pump 105",
+          "color": "Bordeaux eel skin",
+          "price": "$1,250 (Dec 2026)",
+          "product_url": "https://www.giuseppezanotti.com/en-us/products/high-desire-pump-105-i660004002",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/656a43be5dd341547ebf634ee62dfbfce9a44cf3_I660004002_A.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/amy-adams-giuseppe-zanotti-pumps-klara-and-the-sun-london-1239346761/",
+          "source_note": "Footwear News, Amy Adams Giuseppe Zanotti pumps at the Klara and the Sun London photo call, October 14, 2026",
+          "source_quote": "Amy Adams mixed autumnal neutrals with her Co and Giuseppe Zanotti look at a London photo call on Wednesday for the upcoming film “Klara and the Sun.” She wore the luxury brand’s High Desire Pump 105, hailing from the fall 2026 lineup. The shoes are covered in bordeaux eel skin",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

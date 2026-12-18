@@ -1,0 +1,34 @@
+{
+  "celeb": "elizabeth-olsen",
+  "appearances": [
+    {
+      "date": "2026-03-06",
+      "event": "Givenchy Fall 2026 show, Paris Fashion Week",
+      "place": "Hôtel des Invalides, Paris",
+      "kind": "fashion show",
+      "summary": "Wore black Givenchy Boudoir Bow heels with a cropped gray blazer, black bra and black leather joggers",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [
+            "https://www.modaoperandi.com/women/p/givenchy/boudoir-bow-sandals/719790"
+          ],
+          "brand": "Givenchy",
+          "name": "Boudoir Bow Heeled Mules",
+          "color": "Black",
+          "price": "$1,390 (Dec 2026)",
+          "product_url": "https://www.givenchy.com/us/en-US/boudoir-heeled-mules-in-nappa-leather-with-bow/BE30B7E2H6-001.html",
+          "image_source": "https://cdn.modaoperandi.com/assets/images/products/1070846/719790/large_givenchy-black-boudoir-bow-sandals.jpg?_v=1770916301",
+          "source": "https://wwd.com/footwear-news/shoe-trends/elizabeth-olsen-givenchy-boudoir-bow-mules-paris-1238656986/",
+          "source_note": "Footwear News, Mar 2026, Elizabeth Olsen at the Givenchy fall 2026 show in Paris",
+          "source_quote": "Elizabeth Olsen returned to a shoe already in her Sarah Burton-era Givenchy rotation on Friday in Paris, wearing black Boudoir Bow heels to the house’s fall 2026 presentation at Hôtel des Invalides."
+        }
+      ]
+    }
+  ]
+}

@@ -2135,6 +2135,48 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/haze_pump_in_red-web1_7ea9ce10-c2d7-4fad-8dad-3c97603a6dd1.jpg?v=1762789013",
       "fetched": "2026-12-18"
+    },
+    "https://www.giuseppezanotti.com/en-us/products/lena-crystal-sandal-90-e600040001": {
+      "image": "products/giuseppe-zanotti-lena-crystal-sandal-90-23d431.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/b07c26f56fca92e5f7b52d0c339f48a25db43a39_E600040001_A.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.giuseppezanotti.com/en-us/products/high-desire-pump-105-i660004002": {
+      "image": "products/giuseppe-zanotti-high-desire-pump-105-683366.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/656a43be5dd341547ebf634ee62dfbfce9a44cf3_I660004002_A.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.givenchy.com/us/en-US/pompom-heeled-sandals-in-patent-leather-and-knit/BE30DME2KH-001.html": {
+      "image": "products/givenchy-pompom-heeled-sandals-in-patent-leather-and-knit-e912fc.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://coveti.com/wp-content/uploads/2026/11/Givenchy-Black-Pompom-Heeled-Sandals-in-Patent-Leather-and-Knit-with-Back-Pompom-Coveti.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://us.levelshoes.com/ren-caovilla-braid-platform-sandals-brown-leather-women-sandals-mvayp4.html": {
+      "image": "products/rene-caovilla-braid-platform-sandals-130-c2d815.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://assets.levelshoes.com/media/catalog/product/c/1/c12871-130-rn01y432_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.modaoperandi.com/women/p/roger-vivier/vivier-marlene-strass-detail-satin-sandals/671767": {
+      "image": "products/roger-vivier-strass-sandals-925d56.jpg",
+      "w": 375,
+      "h": 600,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1026755/671767/large_roger-vivier-black-vivier-marlene-strass-detail-satin-sandals.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.givenchy.com/us/en-US/boudoir-heeled-mules-in-nappa-leather-with-bow/BE30B7E2H6-001.html": {
+      "image": "products/givenchy-boudoir-bow-heeled-mules-c6e89d.jpg",
+      "w": 375,
+      "h": 600,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1070846/719790/large_givenchy-black-boudoir-bow-sandals.jpg?_v=1770916301",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

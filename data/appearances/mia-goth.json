@@ -1,0 +1,32 @@
+{
+  "celeb": "mia-goth",
+  "appearances": [
+    {
+      "date": "2026-03-15",
+      "event": "2026 Vanity Fair Oscar Party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Wore black satin Roger Vivier strass sandals with a crystal sphere heel and a custom Dior dress",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Roger Vivier",
+          "name": "Strass Sandals",
+          "color": "Black Satin",
+          "price": "$1,290 (Dec 2026)",
+          "product_url": "https://www.modaoperandi.com/women/p/roger-vivier/vivier-marlene-strass-detail-satin-sandals/671767",
+          "image_source": "https://cdn.modaoperandi.com/assets/images/products/1026755/671767/large_roger-vivier-black-vivier-marlene-strass-detail-satin-sandals.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/mia-goth-roger-vivier-crystal-heels-vanity-fair-2026-1238679540/",
+          "source_note": "Footwear News, Mar 2026, Mia Goth at the 2026 Vanity Fair Oscar Party",
+          "source_quote": "Mia Goth put the focus on the heel at the 2026 Vanity Fair Oscar Party, pairing a custom Dior dress with Roger Vivier’s black satin strass sandals in Los Angeles on Sunday night."
+        }
+      ]
+    }
+  ]
+}
