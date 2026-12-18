@@ -1,0 +1,33 @@
+{
+  "celeb": "hailey-bieber",
+  "appearances": [
+    {
+      "celeb": "hailey-bieber",
+      "date": "2025-08-05",
+      "event": "Rhode x Sephora Launch Soirée",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Vintage Valentino Spring 1997 top, Magda Butrym capri pants, and black Saint Laurent Babylone mules on stage",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Saint Laurent",
+          "name": "Babylon Mules",
+          "color": "Black",
+          "price": "$1,200 (Dec 2026)",
+          "product_url": "https://www.fwrd.com/product-saint-laurent-babylone-mule-sandal-in-nero/SLAU-WZ1548/",
+          "alt_urls": [],
+          "image_source": "https://is8.fwrdassets.com/images/p/fw/p/SLAU-WZ1548_V1.jpg",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/hailey-bieber-vintage-dior-valentino-rhode-sephora/",
+          "source_note": "Marie Claire, Aug 2025 — named in article text as Saint Laurent Babylon Mules (official model name Babylone Mule Sandal in Nero)",
+          "source_quote": "Saint Laurent Babylon Mules, which retail for $1,100, finished her on-stage set.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

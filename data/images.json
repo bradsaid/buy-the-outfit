@@ -1771,6 +1771,55 @@
       "h": 600,
       "source": "https://www.endclothing.com/cdn/shop/files/e9608ff590e422830ff1422ff390563026036581.jpg?v=1789308885&width=1600",
       "fetched": "2026-12-18"
+    },
+    "https://us.burberry.com/leather-pillar-boots-p81336961": {
+      "image": "products/burberry-leather-pillar-boots-d667d9.jpg",
+      "w": 533,
+      "h": 600,
+      "source": "https://media.assets.burberry.com/image/upload/197E6DAD-45E9-4BDD-B01B-1D098D96243D",
+      "fetched": "2026-12-18"
+    },
+    "https://www.modaoperandi.com/women/p/saint-laurent-1/ysl-cintura-ottone/735161": {
+      "image": "products/saint-laurent-cassandre-chain-belt-fcd3bf.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1084970/735161/medium_saint-laurent-1-gold-ysl-cintura-ottone.jpg?_v=1773770356",
+      "fetched": "2026-12-18"
+    },
+    "https://www.valentino.com/en-us/product-valentino-garavani-devain-small-nappa-shoulder-bag-WB0T31ABM_0NO": {
+      "image": "products/valentino-garavani-devain-small-nappa-shoulder-bag-28b995.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/e40afb45-89c4-4a1c-aeaf-9277b8eca819/ihqstx/std/500x0/Valentino-Garavani-DeVain-Small-Nappa-Shoulder-Bag?quality=80&size=35&format=auto",
+      "fetched": "2026-12-18"
+    },
+    "https://www.fwrd.com/product-saint-laurent-babylone-mule-sandal-in-nero/SLAU-WZ1548/": {
+      "image": "products/saint-laurent-babylon-mules-73b40b.jpg",
+      "w": 387,
+      "h": 580,
+      "source": "https://is8.fwrdassets.com/images/p/fw/p/SLAU-WZ1548_V1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.shopbop.com/speedcat-wns-puma/vp/v=1/1526473610.htm": {
+      "image": "products/puma-speedcat-ad044f.jpg",
+      "w": 338,
+      "h": 600,
+      "source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/pumaa/pumaa209822120a/pumaa209822120a_1726090041213_2-0.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.tiffany.com/jewelry/necklaces-pendants/tiffany-hardwear-18k-yellow-gold-necklaces-pendants-1365375981.html": {
+      "image": "products/tiffany-and-co-tiffany-hardware-graduated-chain-necklace-e1a1a8.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://media.tiffany.com/is/image/tco/60153063_NL_MAIN1X1",
+      "fetched": "2026-12-18"
+    },
+    "https://www.tiffany.com/jewelry/earrings/18k-yellow-gold-earrings-1411131821.html": {
+      "image": "products/tiffany-and-co-elsa-peretti-snake-drop-earrings-9528cd.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://media.tiffany.com/is/image/tco/60113355_ER_MAIN1X1",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

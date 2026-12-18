@@ -1,0 +1,33 @@
+{
+  "celeb": "sabrina-carpenter",
+  "appearances": [
+    {
+      "celeb": "sabrina-carpenter",
+      "date": "2026-01-17",
+      "event": "Saturday Night Live After-Party",
+      "place": "New York City",
+      "kind": "event",
+      "summary": "Black faux fur-trimmed Valentino coat, silky slip dress, white patent Christian Louboutin platform pumps, and a black Valentino Garavani DeVain Small Nappa Shoulder Bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Valentino Garavani",
+          "name": "DeVain Small Nappa Shoulder Bag",
+          "color": "Black",
+          "price": "$2,300 (Dec 2026)",
+          "product_url": "https://www.valentino.com/en-us/product-valentino-garavani-devain-small-nappa-shoulder-bag-WB0T31ABM_0NO",
+          "alt_urls": [],
+          "image_source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/e40afb45-89c4-4a1c-aeaf-9277b8eca819/ihqstx/std/500x0/Valentino-Garavani-DeVain-Small-Nappa-Shoulder-Bag?quality=80&size=35&format=auto",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/sabrina-carpenter-it-girl-coat-trends-christian-louboutin-platforms/",
+          "source_note": "Marie Claire & Footwear News, Jan 2026 — named in article text as black leather Valentino Garavani Devain Small Nappa Shoulder Bag",
+          "source_quote": "Pledging her allegiance to the fashion house, the pop star carried a black leather Valentino Garavani Devain Small Nappa Shoulder Bag, available to shop for $2,200.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "celeb": "blake-lively",
+  "appearances": [
+    {
+      "celeb": "blake-lively",
+      "date": "2024-02-11",
+      "event": "Super Bowl LVIII",
+      "place": "Las Vegas",
+      "kind": "event",
+      "summary": "Red Adidas x Balenciaga tracksuit and white cropped tank layered with 18k yellow gold Tiffany & Co. Tiffany HardWear and Elsa Peretti jewelry",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "Tiffany & Co.",
+          "name": "Tiffany Hardware graduated chain necklace",
+          "color": "18k Yellow Gold",
+          "price": "$24,900 (Dec 2026)",
+          "product_url": "https://www.tiffany.com/jewelry/necklaces-pendants/tiffany-hardwear-18k-yellow-gold-necklaces-pendants-1365375981.html",
+          "alt_urls": [],
+          "image_source": "https://media.tiffany.com/is/image/tco/60153063_NL_MAIN1X1",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/blake-lively-super-bowl-outfit/",
+          "source_note": "Marie Claire, Feb 2024 — named in article text as 18k gold Tiffany Hardware graduated chain necklace (official name: Tiffany HardWear Graduated Link Necklace in Yellow Gold)",
+          "source_quote": "The A Simple Favor star entirely accessorized in Tiffany & Co. jewelry. (Casual.) The biggest piece was an 18k gold Tiffany Hardware graduated chain necklace, followed by three coordinating bracelets from the same line.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        },
+        {
+          "category": "earrings",
+          "brand": "Tiffany & Co.",
+          "name": "Elsa Peretti snake drop earrings",
+          "color": "18k Yellow Gold",
+          "price": "$5,600 (Dec 2026)",
+          "product_url": "https://www.tiffany.com/jewelry/earrings/18k-yellow-gold-earrings-1411131821.html",
+          "alt_urls": [],
+          "image_source": "https://media.tiffany.com/is/image/tco/60113355_ER_MAIN1X1",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/blake-lively-super-bowl-outfit/",
+          "source_note": "Marie Claire, Feb 2024 — named in article text as Elsa Peretti snake drop earrings (official name: Elsa Peretti Snake Earrings in Yellow Gold)",
+          "source_quote": "Her game day earscape was also dripping in Tiffany jewels, including diamond studs and Elsa Peretti snake drop earrings.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

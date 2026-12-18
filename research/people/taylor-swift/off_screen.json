@@ -1,0 +1,51 @@
+{
+  "celeb": "taylor-swift",
+  "appearances": [
+    {
+      "celeb": "taylor-swift",
+      "date": "2026-10-03",
+      "event": "Saturday Night Live (surprise cameo)",
+      "place": "New York City",
+      "kind": "talk show",
+      "summary": "SIMKHAI plaid off-the-shoulder mini dress paired with dark brown Burberry Leather Pillar Boots and a gold Saint Laurent Cassandre Chain Belt",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Burberry",
+          "name": "Leather Pillar Boots",
+          "color": "Dark Brown",
+          "price": "$1,995 (Dec 2026)",
+          "product_url": "https://us.burberry.com/leather-pillar-boots-p81336961",
+          "alt_urls": [],
+          "image_source": "https://media.assets.burberry.com/image/upload/197E6DAD-45E9-4BDD-B01B-1D098D96243D",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/taylor-swift-simkhai-fall-plaid-dress-burberry-boots-snl/",
+          "source_note": "Marie Claire, Oct 2026 — named in article text as Burberry's Leather Pillar Boots in Dark Brown",
+          "source_quote": "Swift paired her sleek plaid dress with a pair of Burberry's Leather Pillar Boots in Dark Brown.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        },
+        {
+          "category": "belt",
+          "brand": "Saint Laurent",
+          "name": "Cassandre Chain Belt",
+          "color": "Gold",
+          "price": "$1,550 (Dec 2026)",
+          "product_url": "https://www.modaoperandi.com/women/p/saint-laurent-1/ysl-cintura-ottone/735161",
+          "alt_urls": [],
+          "image_source": "https://cdn.modaoperandi.com/assets/images/products/1084970/735161/medium_saint-laurent-1-gold-ysl-cintura-ottone.jpg?_v=1773770356",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/taylor-swift-simkhai-fall-plaid-dress-burberry-boots-snl/",
+          "source_note": "Marie Claire, Oct 2026 — named in article text as Saint Laurent Cassandre Chain Belt",
+          "source_quote": "Additional accessories included a $1,500 Saint Laurent Cassandre Chain Belt, her Cartier Love Unlimited Bracelet, and her engagement ring from Travis Kelce.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

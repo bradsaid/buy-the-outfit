@@ -1,0 +1,35 @@
+{
+  "celeb": "dua-lipa",
+  "appearances": [
+    {
+      "celeb": "dua-lipa",
+      "date": "2025-05-25",
+      "event": "Formula 1 Grand Prix of Monaco",
+      "place": "Monte-Carlo",
+      "kind": "event",
+      "summary": "Yellow cheetah-print Coperni top, black Puma jacket, black Coperni boyfriend jeans, and black-and-white Puma Speedcat sneakers",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "Puma",
+          "name": "Speedcat",
+          "color": "Black / White",
+          "price": "$100 (Dec 2026)",
+          "product_url": "https://www.shopbop.com/speedcat-wns-puma/vp/v=1/1526473610.htm",
+          "alt_urls": [
+            "https://us.puma.com/us/en/pd/speedcat-og-womens-sneakers/400986"
+          ],
+          "image_source": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/pumaa/pumaa209822120a/pumaa209822120a_1726090041213_2-0.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/fashion-features/dua-lipa-puma-speedcat-sneakers-f1-grand-prix-monaco-1237813536/",
+          "source_note": "Footwear News, May 2025 — named in article text as black Puma Speedcat sneakers with white logo and Formstrip",
+          "source_quote": "For shoes, Lipa reached for the Puma Speedcat. At the Formula 1 event, Lipa wore the shoe in black. It is a simple shoe with the Puma logo on the toe in white as well as a white Foamstrip.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}
