@@ -1820,6 +1820,48 @@
       "h": 600,
       "source": "https://media.tiffany.com/is/image/tco/60113355_ER_MAIN1X1",
       "fetched": "2026-12-18"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/elle-85/G11050.85RIC.GSVNUNU.html": {
+      "image": "products/gianvito-rossi-elle-85-heels-fccca9.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw87490007/images/large/G11050.85RIC.GSVNUNU_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.modaoperandi.com/women/p/miu-miu/decollete-2/696302": {
+      "image": "products/miu-miu-ayers-leather-pumps-891aeb.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1049250/696302/medium_miu-miu-animal-decollete-2.jpg?_v=0",
+      "fetched": "2026-12-18"
+    },
+    "https://andreawazen.com/products/carole-mule-75-white": {
+      "image": "products/andrea-wazen-carol-75-mules-5a0353.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://andreawazen.com/cdn/shop/files/carol_mule_white_cp__85738.jpg?v=1755258918",
+      "fetched": "2026-12-18"
+    },
+    "https://us.jimmychoo.com/en/women/shoes/scarlett-50/silver-vintage-metallic-leather-pumps-SCARLETT50BYKAA0009.html": {
+      "image": "products/jimmy-choo-scarlett-pumps-00f487.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://media.jimmychoo.com/image/upload/q_auto:best,f_auto,dpr_2.0,w_600,h_600,c_fit/USPROD_PRODUCT/images/original/SCARLETT50BYK_AA0009_SIDE_vg557.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB123_AN88_F0002_V_YON": {
+      "image": "products/miu-miu-arcadie-bag-cb11db.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BB/5BB123/AN88F0002/5BB123_AN88_F0002_V_YON_SLF.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.miumiu.com/us/en/p/satin-ballerinas/5F794D_QU6_F0615_F_DX05": {
+      "image": "products/miu-miu-satin-ballerina-flats-25278c.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5F7/5F794D/QU6F0615/5F794D_QU6_F0615_F_DX05_SLR.jpg",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

@@ -1,0 +1,59 @@
+{
+  "celeb": "gigi-hadid",
+  "appearances": [
+    {
+      "date": "2026-04-18",
+      "event": "12th Annual Breakthrough Prize Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "summary": "Custom white silk halter gown by David Koma paired with Andrea Wazen Carol 75 mules in white",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Andrea Wazen",
+          "name": "Carol 75 Mules",
+          "color": "White",
+          "price": "$1,075 (Dec 2026)",
+          "product_url": "https://andreawazen.com/products/carole-mule-75-white",
+          "alt_urls": [],
+          "image_source": "https://andreawazen.com/cdn/shop/files/carol_mule_white_cp__85738.jpg?v=1755258918",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/gigi-hadid-nostalgic-halter-dress-trend-red-carpet/",
+          "source_note": "Marie Claire, April 2026 — named in article text as Andrea Wazen's Carol 75 Mules in White Satin",
+          "source_quote": "For footwear, Hadid wore a pair of Andrea Wazen's Carol 75 Mules in White Satin, which feature crystal buckles and an open-toe design.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2025-03-11",
+      "event": "Miu Miu Fall 2025 Show (Paris Fashion Week arrival)",
+      "place": "Paris",
+      "kind": "fashion show",
+      "summary": "All-black Miu Miu crackled leather bomber jacket and trousers styled with a compact black Miu Miu Arcadie Bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Miu Miu",
+          "name": "Arcadie Bag",
+          "color": "Black",
+          "price": "$3,500 (Dec 2026)",
+          "product_url": "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB123_AN88_F0002_V_YON",
+          "alt_urls": [],
+          "image_source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BB/5BB123/AN88F0002/5BB123_AN88_F0002_V_YON_SLF.jpg",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/gigi-hadid-miu-miu-paris-fashion-week/",
+          "source_note": "Marie Claire, March 2025 — named in article text as Miu Miu's micro-size woven/matelassé Arcadie Bag in black",
+          "source_quote": "The supermodel finished with glove-style ballerina flats and a micro-size Arcadie Bag. ... In total, Hadid wore $9,895-worth of Miu Miu merchandise.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

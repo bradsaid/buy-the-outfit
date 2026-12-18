@@ -1,0 +1,32 @@
+{
+  "celeb": "kendall-jenner",
+  "appearances": [
+    {
+      "date": "2025-09-29",
+      "event": "Le Défilé L'Oréal Paris Runway Show (Paris Fashion Week)",
+      "place": "Paris",
+      "kind": "fashion show",
+      "summary": "Walked the L'Oréal Paris runway at Hôtel de Ville in transparent Plexi Gianvito Rossi Elle 85 mules",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Elle 85 heels",
+          "color": "Nude / Transparent",
+          "price": "$895 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/elle-85/G11050.85RIC.GSVNUNU.html",
+          "alt_urls": [],
+          "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw87490007/images/large/G11050.85RIC.GSVNUNU_1.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/kendall-jenner-gianvito-rossi-elle-mules-loreal-paris-show-1238263646/",
+          "source_note": "Footwear News, Sept 2025 — named in article text as Gianvito Rossi's Elle 85 heels with transparent Plexi upper",
+          "source_quote": "Jenner sported Gianvito Rossi’s Elle 85 heels, which created the illusion of being barefoot thanks to their refined design featuring a transparent Plexi upper.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

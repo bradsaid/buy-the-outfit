@@ -1,0 +1,32 @@
+{
+  "celeb": "kylie-jenner",
+  "appearances": [
+    {
+      "date": "2025-10-06",
+      "event": "Miu Miu Spring 2026 Show (Paris Fashion Week)",
+      "place": "Paris",
+      "kind": "fashion show",
+      "summary": "Formfitting black lace dress styled with socks and python-embossed Miu Miu Ayers leather pumps at Palais d'Iéna",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Miu Miu",
+          "name": "Ayers leather pumps",
+          "color": "Slate / Animal",
+          "price": "$1,420 (Dec 2026)",
+          "product_url": "https://www.modaoperandi.com/women/p/miu-miu/decollete-2/696302",
+          "alt_urls": [],
+          "image_source": "https://cdn.modaoperandi.com/assets/images/products/1049250/696302/medium_miu-miu-animal-decollete-2.jpg?_v=0",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/kylie-jenner-shoes-miu-miu-spring-2026-paris-1238283822/",
+          "source_note": "Footwear News, Oct 2025 — named in article text as Miu Miu's Ayers leather pumps ($1,420, 85mm heel)",
+          "source_quote": "Jenner has been turning heads during Paris Fashion Week with her ensembles, but for the Miu Miu show, held at Palais d’Iena on Monday, the makeup mogul slid into a formfitting black lace dress and the brand’s Ayers leather pumps.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

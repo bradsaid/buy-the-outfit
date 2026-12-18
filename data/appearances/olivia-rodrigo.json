@@ -1,0 +1,32 @@
+{
+  "celeb": "olivia-rodrigo",
+  "appearances": [
+    {
+      "date": "2026-05-02",
+      "event": "Saturday Night Live (musical guest performance)",
+      "place": "New York City",
+      "kind": "talk show",
+      "summary": "Vintage turquoise 1920s lace babydoll romper paired with white leg warmers and Orchid Pink Miu Miu Satin Ballerina Flats",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Miu Miu",
+          "name": "Satin Ballerina Flats",
+          "color": "Orchid Pink",
+          "price": "$1,120 (Dec 2026)",
+          "product_url": "https://www.miumiu.com/us/en/p/satin-ballerinas/5F794D_QU6_F0615_F_DX05",
+          "alt_urls": [],
+          "image_source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5F7/5F794D/QU6F0615/5F794D_QU6_F0615_F_DX05_SLR.jpg",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/olivia-rodrigo-saturday-night-live-doen-dress-babydoll-vintage/",
+          "source_note": "Marie Claire & Footwear News, May 2026 — named in article text as Miu Miu's Satin Ballerina Flats in Orchid Pink",
+          "source_quote": "The superstar accessorized her vintage babydoll with a pair of Miu Miu's Satin Ballerina Flats in Orchid Pink, which retail for $1,070.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}
