@@ -1988,6 +1988,41 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/0248/3473/6191/files/53-jimmy-choo-brigittemule100satblack.jpg",
       "fetched": "2026-12-18"
+    },
+    "https://us.levelshoes.com/jimmy-choo-moza-120-platform-sandals-gold-fabric-women-sandals-1dtzlo.html": {
+      "image": "products/jimmy-choo-moza-120-platform-sandals-fb6293.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://assets.levelshoes.com/media/catalog/product/j/0/j000184013-oo0016_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.bottegaveneta.com/en-us/andiamo-clutch-gold-741511V4P128922.html": {
+      "image": "products/bottega-veneta-andiamo-clutch-b738c4.jpg",
+      "w": 509,
+      "h": 600,
+      "source": "https://bottega-veneta.dam.kering.com/m/e5716dc70285ba8/Medium-741511V4P128922_A.jpg?v=2",
+      "fetched": "2026-12-18"
+    },
+    "https://www.casadei.com/en-us/shoes/pumps/blade-twenties-pump-1F916W120TSATIN3302.html": {
+      "image": "products/casadei-blade-twenties-pump-d1343c.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.casadei.com/on/demandware.static/-/Sites-05/default/dw8f606c11/images/zoom/1F916W120TSATIN_3302_0.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.aquazzura.com/us_en/shear-sandal-plateau-130-espresso-sshhigb0-sfe-esp": {
+      "image": "products/aquazzura-shear-sandal-plateau-130-bcca6a.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://media.aquazzura.com/media/catalog/product/S/S/SSHHIGB0-SFE-ESP_01.jpg?auto=compress",
+      "fetched": "2026-12-18"
+    },
+    "https://www.magdabutrym.com/mg-en/product/ss25-slingback-crochet-cream": {
+      "image": "products/magda-butrym-105-crochet-slingback-pumps-0d3cff.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0417/4987/2806/files/SS25_SLINGBACK_CROCHET_CREAM_01_1ad9a33f-5af3-4662-bc81-2ffa8a1ef090.jpg",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

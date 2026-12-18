@@ -1,0 +1,33 @@
+{
+  "celeb": "salma-hayek",
+  "appearances": [
+    {
+      "celeb": "salma-hayek",
+      "date": "2026-11-05",
+      "event": "2026 Women In Film Honors",
+      "place": "The Beverly Hilton, Beverly Hills, California",
+      "kind": "award show",
+      "summary": "Wore a body-hugging deep navy Bottega Veneta dress with a structured gold Bottega Veneta Andiamo clutch",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "bag",
+          "brand": "Bottega Veneta",
+          "name": "Andiamo Clutch",
+          "color": "Gold",
+          "price": "$4,100 (Dec 2026)",
+          "product_url": "https://www.bottegaveneta.com/en-us/andiamo-clutch-gold-741511V4P128922.html",
+          "image_source": "https://bottega-veneta.dam.kering.com/m/e5716dc70285ba8/Medium-741511V4P128922_A.jpg?v=2",
+          "source": "https://www.thefashionspot.com/fashion-news/981605-salma-hayek-body-hugging-dress-curves-bottega-veneta",
+          "source_note": "theFashionSpot, Nov 2026, Salma Hayek at the 2026 Women In Film Honors, Beverly Hills",
+          "source_quote": "The actor carried a structured gold Bottega Andiamo handbag featuring an intricate woven design."
+        }
+      ]
+    }
+  ]
+}

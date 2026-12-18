@@ -1,0 +1,32 @@
+{
+  "celeb": "penelope-cruz",
+  "appearances": [
+    {
+      "date": "2026-10-10",
+      "event": "BFI London Film Festival, “Bunker” gala",
+      "place": "Royal Festival Hall, London",
+      "kind": "premiere",
+      "summary": "Wore a custom pale yellow floral Chantilly lace gown by Chanel with metallic gold Jimmy Choo Moza platform sandals",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Moza 120 Platform Sandals",
+          "color": "Gold",
+          "price": "$590 (Dec 2026)",
+          "product_url": "https://us.levelshoes.com/jimmy-choo-moza-120-platform-sandals-gold-fabric-women-sandals-1dtzlo.html",
+          "image_source": "https://assets.levelshoes.com/media/catalog/product/j/0/j000184013-oo0016_1.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/metallic-shoes-trend-2026-london-film-festival-1239345424/",
+          "source_note": "Footwear News, Oct 2026, metallic shoes at the 2026 BFI London Film Festival",
+          "source_quote": "She paired the gown with the Jimmy Choo Moza platforms in metallic gold. The Moza sandal features slender straps and an adjustable ankle fastening. It is set on a 120mm stiletto heel balanced by a front platform, creating a sculpted, elongated silhouette. They retail for $1,050."
+        }
+      ]
+    }
+  ]
+}

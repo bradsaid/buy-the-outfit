@@ -1,0 +1,32 @@
+{
+  "celeb": "eva-longoria",
+  "appearances": [
+    {
+      "date": "2026-12-08",
+      "event": "Academy Women’s Luncheon Presented by Chanel",
+      "place": "Academy Museum of Motion Pictures, Los Angeles",
+      "kind": "event",
+      "summary": "Wore Carolina Herrera by Wes Gordon with powdery blush satin Casadei Blade Twenties pumps",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Casadei",
+          "name": "Blade Twenties Pump",
+          "color": "Powder (Blush)",
+          "price": "$950 (Dec 2026)",
+          "product_url": "https://www.casadei.com/en-us/shoes/pumps/blade-twenties-pump-1F916W120TSATIN3302.html",
+          "image_source": "https://www.casadei.com/on/demandware.static/-/Sites-05/default/dw8f606c11/images/zoom/1F916W120TSATIN_3302_0.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/eva-longoria-casadei-blade-pumps-academy-womens-luncheon-1239488233/",
+          "source_note": "Footwear News, Dec 2026, Eva Longoria at the Academy Women’s Luncheon Presented by Chanel",
+          "source_quote": "Longoria, who often goes for a sky-high heel on the red carpet, opted for the Casadei Blade Twenties Pump, which retails for $950. The style is one of the brand’s signature models, set on a hardened Blade heel made out of a tonal stainless steel. The heel measures 120mm, or 4.7 inches. The shoes also feature a 10mm, or 0.4-inch, concealed platform, a low-cut vamp and a razor-sharp pointed toe. Powdery blush satin lends the style a lustrous elegance."
+        }
+      ]
+    }
+  ]
+}

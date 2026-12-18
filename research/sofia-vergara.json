@@ -1,0 +1,33 @@
+{
+  "celeb": "sofia-vergara",
+  "appearances": [
+    {
+      "celeb": "sofia-vergara",
+      "date": "2026-01-20",
+      "event": "World premiere of Paris Hilton’s “Infinite Icon: A Visual Memoir”",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "summary": "Wore a monochrome brown strapless leather dress with Espresso brown Aquazzura Shear Sandal Plateau 130 mesh platform sandals",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Shear Sandal Plateau 130",
+          "color": "Espresso",
+          "price": "$1,295 (Dec 2026)",
+          "product_url": "https://www.aquazzura.com/us_en/shear-sandal-plateau-130-espresso-sshhigb0-sfe-esp",
+          "image_source": "https://media.aquazzura.com/media/catalog/product/S/S/SSHHIGB0-SFE-ESP_01.jpg?auto=compress",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sofia-vergara-aquazzura-shoes-paris-hilton-event-1238467030/",
+          "source_note": "Footwear News, Jan 2026, Sofía Vergara at the world premiere of Paris Hilton’s “Infinite Icon”",
+          "source_quote": "Vergara, who has worn Aquazzura in the past, opted for a sheer platform sandal from the brand, specifically the Shear Sandal Plateau 130. The shoes are made from see-through mesh and suede in Espresso brown, offering textural intrigue to a silhouette featuring slender ankle straps and overlapping toe straps."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "celeb": "demi-moore",
+  "appearances": [
+    {
+      "celeb": "demi-moore",
+      "date": "2026-09-13",
+      "event": "Magda Butrym Spring 2027 fashion show, New York Fashion Week",
+      "place": "The Starrett-Lehigh Building, New York City",
+      "kind": "fashion show",
+      "summary": "Wore an all-white look with cream and white Magda Butrym 105 Crochet Slingback Pumps",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Magda Butrym",
+          "name": "105 Crochet Slingback Pumps",
+          "color": "Cream",
+          "price": "$1,330 (Dec 2026)",
+          "product_url": "https://www.magdabutrym.com/mg-en/product/ss25-slingback-crochet-cream",
+          "image_source": "https://cdn.shopify.com/s/files/1/0417/4987/2806/files/SS25_SLINGBACK_CROCHET_CREAM_01_1ad9a33f-5af3-4662-bc81-2ffa8a1ef090.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/demi-moore-magda-butrym-crochet-shoes-nyfw-1239229986/",
+          "source_note": "Footwear News, Sept 2026, Demi Moore at the Magda Butrym spring 2027 show, New York Fashion Week",
+          "source_quote": "She stepped out in the Magda Butrym 105 Crochet Slingback Pumps in cream and white. The pointed-toe slingback is designed with a high V-cut vamp and elasticated back strap."
+        }
+      ]
+    }
+  ]
+}
