@@ -2023,6 +2023,48 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/0417/4987/2806/files/SS25_SLINGBACK_CROCHET_CREAM_01_1ad9a33f-5af3-4662-bc81-2ffa8a1ef090.jpg",
       "fetched": "2026-12-18"
+    },
+    "https://www.casadei.com/en-us/shoes/platforms/flora-platform-sandal--1L214L1401TIFFA9000.html": {
+      "image": "products/casadei-flora-platform-sandal-34af41.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.casadei.com/on/demandware.static/-/Sites-05/default/dweff2a326/images/zoom/1L214L1401TIFFA_9000_0.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.lesilla.com/en-us/products/uma-pump-140-mm-black-2868v090r1ppgsl001": {
+      "image": "products/le-silla-uma-platform-pumps-31cf9c.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0968/3297/9274/files/2868V090R1PPGSL001_DECO_UMA_KABIR_NERO_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.aldoshoes.com/products/forevermore-gold": {
+      "image": "products/aldo-forevermore-strappy-gold-heel-d515e0.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0911/8842/9099/files/product_14520106_forevermore_gold_710-001-053_main_sq_gy.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://us.levelshoes.com/mcqueen-lexie-slingback-pumps-black-leather-women-closed-pumps-o3mx1k": {
+      "image": "products/mcqueen-lexie-slingback-a951fb.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://assets.levelshoes.com/media/catalog/product/8/7/874557whaft1080_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.giuseppezanotti.com/en-us/products/intriigo-open-toe-90-i400013002": {
+      "image": "products/giuseppe-zanotti-intriigo-slingback-01cdff.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/7f94294dc398a3f51292fb12c36e14d7700eecd0_I400013002_A.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.giuseppezanotti.com/en-us/products/guepiere-mule-105-i600017002": {
+      "image": "products/giuseppe-zanotti-guepiere-mule-105-9c26e8.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/56f1dbc636d653191ea95ac735f227ff1c70ea45_I600017002_A.jpg",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

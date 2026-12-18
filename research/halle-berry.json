@@ -1,0 +1,33 @@
+{
+  "celeb": "halle-berry",
+  "appearances": [
+    {
+      "celeb": "halle-berry",
+      "date": "2026-05-28",
+      "event": "The Today Show",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Wore a red and black floral McQueen set with antiqued black McQueen Lexie slingback pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "McQueen",
+          "name": "Lexie Slingback",
+          "color": "Antiqued black leather",
+          "price": "$1,290 (Dec 2026)",
+          "product_url": "https://us.levelshoes.com/mcqueen-lexie-slingback-pumps-black-leather-women-closed-pumps-o3mx1k",
+          "alt_urls": [],
+          "image_source": "https://assets.levelshoes.com/media/catalog/product/8/7/874557whaft1080_1.jpg",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/lace-up-corset-pumps-trend-halle-berry/",
+          "source_note": "Marie Claire, Halle Berry pioneers the corset pumps trend, The Today Show, May 28, 2026",
+          "source_quote": "She strutted onto set in a full McQueen outfit, down to her $1,290 Lexie Slingback pumps.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

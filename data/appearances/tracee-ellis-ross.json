@@ -1,0 +1,59 @@
+{
+  "celeb": "tracee-ellis-ross",
+  "appearances": [
+    {
+      "date": "2026-10-30",
+      "event": "53rd Annual Daytime Emmy Awards",
+      "place": "Hollywood Palladium, Los Angeles",
+      "kind": "award show",
+      "summary": "Wore an all-black look with black Giuseppe Zanotti Intriigo slingback pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Giuseppe Zanotti",
+          "name": "Intriigo slingback",
+          "color": "Black patent leather",
+          "price": "$540 (Dec 2026)",
+          "product_url": "https://www.giuseppezanotti.com/en-us/products/intriigo-open-toe-90-i400013002",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/7f94294dc398a3f51292fb12c36e14d7700eecd0_I400013002_A.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/tracee-ellis-ross-giuseppe-zanotti-daytime-emmys-2026-1239394681/",
+          "source_note": "Footwear News, Tracee Ellis Ross Giuseppe Zanotti slingbacks at the Daytime Emmys, Oct 30, 2026",
+          "source_quote": "The “American Fiction” star wore black slingback Giuseppe Zanotti shoes in the Intriigo style.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-23",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Wore a menswear-inspired black and white look with black mesh Giuseppe Zanotti Guepiere mules",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Giuseppe Zanotti",
+          "name": "Guepiere Mule 105",
+          "color": "Black mesh",
+          "price": "$995 (Dec 2026)",
+          "product_url": "https://www.giuseppezanotti.com/en-us/products/guepiere-mule-105-i600017002",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/56f1dbc636d653191ea95ac735f227ff1c70ea45_I600017002_A.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/tracee-ellis-ross-giuseppe-zanotti-mesh-shoe-trend-fallon-1239029413/",
+          "source_note": "Footwear News, Tracee Ellis Ross mesh mules on Jimmy Fallon, June 23, 2026",
+          "source_quote": "She opted for a style by Giuseppe Zanotti, opting for the designer’s Guepiere Mule 105 model.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

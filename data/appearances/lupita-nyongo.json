@@ -1,0 +1,32 @@
+{
+  "celeb": "lupita-nyongo",
+  "appearances": [
+    {
+      "date": "2026-07-14",
+      "event": "The Odyssey New York premiere",
+      "place": "AMC Lincoln Square, New York",
+      "kind": "premiere",
+      "summary": "Wore a gold Nicholas Oakwell couture gown with gold Aldo Forevermore strappy sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Aldo",
+          "name": "Forevermore Strappy Gold Heel",
+          "color": "Metallic gold crinkle leather",
+          "price": "$110 (Dec 2026)",
+          "product_url": "https://www.aldoshoes.com/products/forevermore-gold",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0911/8842/9099/files/product_14520106_forevermore_gold_710-001-053_main_sq_gy.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/lupita-nyongo-aldo-shoes-odyssey-nyc-premiere-red-carpet-1239066565/",
+          "source_note": "Footwear News, Lupita Nyong'o Aldo shoes at The Odyssey New York premiere, July 14, 2026",
+          "source_quote": "The Academy Award-winning actress stepped out at the New York City premiere of her highly anticipated movie, “The Odyssey,” on Tuesday wearing Aldo’s Forevermore Strappy Gold Heel, which retails for $110.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "celeb": "kerry-washington",
+  "appearances": [
+    {
+      "date": "2026-06-17",
+      "event": "Late Night with Seth Meyers",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Wore a Brandon Maxwell look with black patent Casadei Flora platform sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Casadei",
+          "name": "Flora Platform Sandal",
+          "color": "Black patent leather",
+          "price": "$1,200 (Dec 2026)",
+          "product_url": "https://www.casadei.com/en-us/shoes/platforms/flora-platform-sandal--1L214L1401TIFFA9000.html",
+          "alt_urls": [],
+          "image_source": "https://www.casadei.com/on/demandware.static/-/Sites-05/default/dweff2a326/images/zoom/1L214L1401TIFFA_9000_0.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/kerry-washington-casadei-flora-platforms-seth-meyers-1239016404/",
+          "source_note": "Footwear News, Kerry Washington Casadei Flora platforms on Late Night with Seth Meyers, June 17, 2026",
+          "source_quote": "Washington wore Casadei’s Flora platforms for the late-night show interview. The “Imperfect Women” star’s statement shoes featured a slender ankle strap helping to lock down the lofty style. She opted for the platform in a glossy patent leather, wearing the shoes in a versatile black iteration.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-18",
+      "event": "PaleyLive: A Night with Kerry Washington, Kate Mara, and Imperfect Women",
+      "place": "The Paley Museum, New York",
+      "kind": "event",
+      "summary": "Wore a gray Jacquemus ensemble with black Le Silla Uma platform pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Le Silla",
+          "name": "Uma Platform Pumps",
+          "color": "Black patent leather",
+          "price": "$1,061 (Dec 2026)",
+          "product_url": "https://www.lesilla.com/en-us/products/uma-pump-140-mm-black-2868v090r1ppgsl001",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0968/3297/9274/files/2868V090R1PPGSL001_DECO_UMA_KABIR_NERO_1.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/kerry-washington-imperfect-women-shoe-moments-1238686530/",
+          "source_note": "Footwear News gallery, Kerry Washington's Best Shoe Moments From the Imperfect Women Press Tour, Paley Museum, March 18, 2026",
+          "source_quote": "The actress arrived for an event at The Paley Museum, wearing the Le Silla Uma platform pumps in black patent leather with a 140 mm stiletto heel.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

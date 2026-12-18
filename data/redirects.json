@@ -429,10 +429,6 @@
       "to": "/brands/"
     },
     {
-      "from": "/brands/le-silla/",
-      "to": "/celebrities/jenna-ortega/"
-    },
-    {
       "from": "/brands/lein/",
       "to": "/brands/"
     },
