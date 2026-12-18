@@ -1,0 +1,32 @@
+{
+  "celeb": "gwyneth-paltrow",
+  "appearances": [
+    {
+      "date": "2026-03-20",
+      "event": "46th Annual New York Women in Film & Television Muse Awards",
+      "place": "Cipriani 42nd Street, New York City",
+      "kind": "award show",
+      "summary": "Wore a navy Gwyn skirt suit with black creased leather Jude Date Mules",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Jude",
+          "name": "Date Mule",
+          "color": "Black Creased Leather",
+          "price": "$650 (Dec 2026)",
+          "product_url": "https://thejude.com/products/date-mule-in-black-leather?currency=USD",
+          "image_source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/DATE-MULE-IN-BLACK-CREASED-LEATHER-1web.jpg?v=1774271312",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gwyneth-paltrow-jude-date-mules-nywift-muse-awards-nyc-1238685380/",
+          "source_note": "Footwear News, Mar 2026, Gwyneth Paltrow at the NYWIFT Muse Awards",
+          "source_quote": "Gwyneth Paltrow joined the growing run of Jude Date mules on Friday, wearing the black creased leather peep-toe heels to the 46th annual New York Women in Film & Television Muse Awards at Cipriani 42nd Street in New York."
+        }
+      ]
+    }
+  ]
+}

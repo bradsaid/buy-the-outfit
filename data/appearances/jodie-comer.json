@@ -1,0 +1,32 @@
+{
+  "celeb": "jodie-comer",
+  "appearances": [
+    {
+      "date": "2026-09-02",
+      "event": "The Death of Robin Hood London photo call",
+      "place": "London",
+      "kind": "photo call",
+      "summary": "Wore a white poplin midi shirt dress with black leather Givenchy Shark Pinch knee-high boots",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Givenchy",
+          "name": "Shark Pinch boots in leather",
+          "color": "Black",
+          "price": "$2,550 (Dec 2026)",
+          "product_url": "https://www.givenchy.com/us/en-US/shark-pinch-boots-in-leather/BE703XE1J7-001.html",
+          "alt_urls": [],
+          "image_source": "https://modecraze.com/cdn/shop/files/BE703XE1J7001_2026-04-21T08-21-51.783Z.jpg?v=1797384372",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/givenchy-sarah-burton-shark-pinch-boot-1239194591/",
+          "source_note": "Footwear News, Sarah Burton's Givenchy Shark Pinch boot, September 3, 2026. Jodie Comer at the London photo call for The Death of Robin Hood.",
+          "source_quote": "Jodie Comer attended a London photo call for “The Death of Robin Hood” on Wednesday wearing a black leather knee-high leather version of the boot. Jodie Comer wearing Sarah Burton’s Shark Pinch boots as part of a Givenchy look.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

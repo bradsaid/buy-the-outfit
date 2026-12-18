@@ -2093,6 +2093,48 @@
       "h": 600,
       "source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5I0/5I013E/055F0002/5I013E_055_F0002_F_M055_SLR.jpg",
       "fetched": "2026-12-18"
+    },
+    "https://www.givenchy.com/us/en-US/shark-pinch-boots-in-leather/BE703XE1J7-001.html": {
+      "image": "products/givenchy-shark-pinch-boots-in-leather-bccdd1.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://modecraze.com/cdn/shop/files/BE703XE1J7001_2026-04-21T08-21-51.783Z.jpg?v=1797384372",
+      "fetched": "2026-12-18"
+    },
+    "https://www.bottegaveneta.com/en-us/riva-strap-sandal-black-843956V3H901000.html": {
+      "image": "products/bottega-veneta-riva-strap-sandals-4e95e6.jpg",
+      "w": 509,
+      "h": 600,
+      "source": "https://bottega-veneta.dam.kering.com/asset/0188715d-261c-4c8c-b072-a8be91e584e7/Medium/843956V3H901000_A.jpg?v=3",
+      "fetched": "2026-12-18"
+    },
+    "https://www.bottegaveneta.com/en-us/gondola-clog-alabaster-871591V2ED09117.html": {
+      "image": "products/bottega-veneta-gondola-clogs-242f8a.jpg",
+      "w": 509,
+      "h": 600,
+      "source": "https://bottega-veneta.dam.kering.com/asset/c29c75b7-efd7-4a7c-a3bd-46233121a2e5/Medium/871591V2ED09117_A.jpg?v=1",
+      "fetched": "2026-12-18"
+    },
+    "https://thejude.com/products/date-mule-in-black-leather?currency=USD": {
+      "image": "products/jude-date-mule-12a7a8.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/DATE-MULE-IN-BLACK-CREASED-LEATHER-1web.jpg?v=1774271312",
+      "fetched": "2026-12-18"
+    },
+    "https://thejude.com/products/fame-pump-in-white-brushed-leather?currency=USD": {
+      "image": "products/jude-fame-pump-6941b9.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/JUDE_FamePump_White_125copy2.jpg?v=1748853163",
+      "fetched": "2026-12-18"
+    },
+    "https://thejude.com/products/haze-pump-in-red-leather?currency=USD": {
+      "image": "products/jude-haze-pump-9d68b1.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/haze_pump_in_red-web1_7ea9ce10-c2d7-4fad-8dad-3c97603a6dd1.jpg?v=1762789013",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

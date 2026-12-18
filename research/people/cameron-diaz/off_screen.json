@@ -1,0 +1,61 @@
+{
+  "celeb": "cameron-diaz",
+  "appearances": [
+    {
+      "celeb": "cameron-diaz",
+      "date": "2026-03-31",
+      "event": "The Tonight Show Starring Jimmy Fallon",
+      "place": "New York City",
+      "kind": "talk show",
+      "summary": "Wore an oversized cream suit with red Jude Haze pumps",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Jude",
+          "name": "Haze Pump",
+          "color": "Red",
+          "price": "$650 (Dec 2026)",
+          "product_url": "https://thejude.com/products/haze-pump-in-red-leather?currency=USD",
+          "image_source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/haze_pump_in_red-web1_7ea9ce10-c2d7-4fad-8dad-3c97603a6dd1.jpg?v=1762789013",
+          "source": "https://wwd.com/footwear-news/shoe-trends/cameron-diaz-red-jude-pumps-tonight-show-1238869503/",
+          "source_note": "Footwear News, Apr 2026, Cameron Diaz on The Tonight Show Starring Jimmy Fallon",
+          "source_quote": "The actress, who has slowly made her return to the spotlight after an acting hiatus, stepped out onto the late-night show’s stage in Jude’s Haze creased pumps with an oversized cream suit that consisted of a tailored blazer and matching loose-fitting pants. The red shoes created a rich and eye-grabbing contrast thanks to their vibrant red shade."
+        }
+      ]
+    },
+    {
+      "celeb": "cameron-diaz",
+      "date": "2026-04-07",
+      "event": "SiriusXM’s “Front Row” with the cast of “Outcome”",
+      "place": "SiriusXM Studios, New York City",
+      "kind": "press tour",
+      "summary": "Wore white Jude Fame leather pumps during the “Outcome” press tour",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Jude",
+          "name": "Fame Pump",
+          "color": "White Brushed Leather",
+          "price": "$690 (Dec 2026)",
+          "product_url": "https://thejude.com/products/fame-pump-in-white-brushed-leather?currency=USD",
+          "image_source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/JUDE_FamePump_White_125copy2.jpg?v=1748853163",
+          "source": "https://wwd.com/footwear-news/shoe-trends/cameron-diaz-jude-fame-pumps-outcome-new-york-1238891997/",
+          "source_note": "Footwear News, Apr 2026, Cameron Diaz at SiriusXM’s “Front Row” for “Outcome”",
+          "source_quote": "Diaz opted for Jude’s Fame leather pump in a stark white shade, which is made from a lustrous brushed leather, and is currently trending in the footwear space."
+        }
+      ]
+    }
+  ]
+}

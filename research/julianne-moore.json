@@ -1,0 +1,61 @@
+{
+  "celeb": "julianne-moore",
+  "appearances": [
+    {
+      "celeb": "julianne-moore",
+      "date": "2026-10-21",
+      "event": "“The Debut” screening, 21st Rome Film Festival",
+      "place": "Auditorium Parco della Musica, Rome",
+      "kind": "premiere",
+      "summary": "Wore an all-black monochrome look with black Bottega Veneta Riva Strap Sandals",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Bottega Veneta",
+          "name": "Riva Strap Sandals",
+          "color": "Black",
+          "price": "$1,200 (Dec 2026)",
+          "product_url": "https://www.bottegaveneta.com/en-us/riva-strap-sandal-black-843956V3H901000.html",
+          "image_source": "https://bottega-veneta.dam.kering.com/asset/0188715d-261c-4c8c-b072-a8be91e584e7/Medium/843956V3H901000_A.jpg?v=3",
+          "source": "https://wwd.com/footwear-news/shoe-trends/jenna-ortega-julianne-moore-italian-shoes-rome-festival-1239379390/",
+          "source_note": "Footwear News, Oct 2026, Italian shoes at the 2026 Rome Film Festival",
+          "source_quote": "Moore went for an all-black monochrome look to attend “The Debut” screening at the Auditorium Parco Della Musica on Wednesday. She wore the Bottega Veneta Riva Strap Sandals for the red carpet. The strappy sandals are made in a shiny calfskin with padded tubular straps and a twisted design."
+        }
+      ]
+    },
+    {
+      "celeb": "julianne-moore",
+      "date": "2026-02",
+      "event": "Bottega Veneta Fall 2026 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "summary": "Sat front row in an all-black look with white woven Bottega Veneta Gondola clogs",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Bottega Veneta",
+          "name": "Gondola Clogs",
+          "color": "Alabaster (White)",
+          "price": "$1,700 (Dec 2026)",
+          "product_url": "https://www.bottegaveneta.com/en-us/gondola-clog-alabaster-871591V2ED09117.html",
+          "image_source": "https://bottega-veneta.dam.kering.com/asset/c29c75b7-efd7-4a7c-a3bd-46233121a2e5/Medium/871591V2ED09117_A.jpg?v=1",
+          "source": "https://wwd.com/footwear-news/shoe-trends/clogs-shoe-trend-2026-1238933841/",
+          "source_note": "Footwear News, Apr 2026, clogs trend; Julianne Moore front row at Bottega Veneta’s February show",
+          "source_quote": "Moore wore Bottega Veneta’s woven leather Gondola clogs while sitting front row at the house’s February show, choosing a white woven style to offset an all-black look and making a case for the clog after dark."
+        }
+      ]
+    }
+  ]
+}
