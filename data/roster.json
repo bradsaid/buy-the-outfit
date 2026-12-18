@@ -1,5 +1,5 @@
 {
-  "_note": "Build order: the 50 most popular women on screen in 2026 (research/top_50_women_2026.json, as of 2026-12-11), then 25 men chosen for public looks the fashion press names exactly (research/top_25_men_2026.json, as of 2026-12-18). node scripts/status.js shows progress. Ranks restart at 1 for men.",
+  "_note": "Build order: the 50 most popular women on screen in 2026 (research/top_50_women_2026.json), then 25 more women with fashion-press credits (research/next_25_women_2026.json, ranks 51-75), then 25 men (research/top_25_men_2026.json). node scripts/status.js shows progress. Men's ranks restart at 1.",
   "people": [
     {
       "rank": 1,
@@ -896,6 +896,289 @@
         "Primetime (2026 film)"
       ],
       "department": "men"
+    },
+    {
+      "rank": 51,
+      "slug": "taylor-swift",
+      "name": "Taylor Swift",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "The most-covered musician of the period. Footwear News names exact shoes at the 2026 iHeartRadio Music Awards.",
+      "recent_titles": [
+        "The Life of a Showgirl (2025 album)",
+        "iHeartRadio Music Awards (2026)"
+      ]
+    },
+    {
+      "rank": 52,
+      "slug": "sabrina-carpenter",
+      "name": "Sabrina Carpenter",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Short n' Sweet and a 2026 Coachella headliner. Footwear News names her stage and carpet shoes.",
+      "recent_titles": [
+        "Short n' Sweet tour",
+        "Coachella (2026)"
+      ]
+    },
+    {
+      "rank": 53,
+      "slug": "hailey-bieber",
+      "name": "Hailey Bieber",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Rhode founder and a front-row regular. Fashion press covers her shows and brand events.",
+      "recent_titles": [
+        "Rhode",
+        "Paris Fashion Week"
+      ]
+    },
+    {
+      "rank": 54,
+      "slug": "dua-lipa",
+      "name": "Dua Lipa",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Radical Optimism tour and 2026 festival photocalls. Footwear News names shoes at Cannes and Berlin.",
+      "recent_titles": [
+        "Radical Optimism tour",
+        "Rosebush Pruning (2026 film)"
+      ]
+    },
+    {
+      "rank": 55,
+      "slug": "kendall-jenner",
+      "name": "Kendall Jenner",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A front-row regular at the major fashion weeks.",
+      "recent_titles": [
+        "Paris and Milan fashion weeks"
+      ]
+    },
+    {
+      "rank": 56,
+      "slug": "kylie-jenner",
+      "name": "Kylie Jenner",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A front-row and Met Gala regular whose looks the fashion press covers.",
+      "recent_titles": [
+        "Met Gala",
+        "Paris Fashion Week"
+      ]
+    },
+    {
+      "rank": 57,
+      "slug": "gigi-hadid",
+      "name": "Gigi Hadid",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model on 2025-2026 runways and at the shows she attends.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 58,
+      "slug": "bella-hadid",
+      "name": "Bella Hadid",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model whose show appearances the fashion press names piece by piece.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 59,
+      "slug": "blake-lively",
+      "name": "Blake Lively",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premiere and press-tour dressing that Elle, Vogue, and Footwear News cover.",
+      "recent_titles": [
+        "It Ends with Us press"
+      ]
+    },
+    {
+      "rank": 60,
+      "slug": "olivia-rodrigo",
+      "name": "Olivia Rodrigo",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Guts tour and awards appearances the fashion press covers.",
+      "recent_titles": [
+        "Guts World Tour"
+      ]
+    },
+    {
+      "rank": 61,
+      "slug": "sofia-richie-grainge",
+      "name": "Sofia Richie Grainge",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A fashion-week and brand-event regular.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 62,
+      "slug": "kaia-gerber",
+      "name": "Kaia Gerber",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model and actress whose show and premiere shoes Footwear News names.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 63,
+      "slug": "charli-xcx",
+      "name": "Charli XCX",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Brat tour, the 2025 Met Gala, and Sundance 2026. Footwear News names the shoes.",
+      "recent_titles": [
+        "The Moment (2026 film)",
+        "Brat tour"
+      ]
+    },
+    {
+      "rank": 64,
+      "slug": "gracie-abrams",
+      "name": "Gracie Abrams",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "The Secret of Us tour and awards appearances.",
+      "recent_titles": [
+        "The Secret of Us tour"
+      ]
+    },
+    {
+      "rank": 65,
+      "slug": "tate-mcrae",
+      "name": "Tate McRae",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "So Close to What tour and awards performances.",
+      "recent_titles": [
+        "So Close to What tour"
+      ]
+    },
+    {
+      "rank": 66,
+      "slug": "ayo-edebiri",
+      "name": "Ayo Edebiri",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "After the Hunt premiere at the 2025 London Film Festival. Footwear News names the shoes.",
+      "recent_titles": [
+        "After the Hunt (2025 film)",
+        "The Bear"
+      ]
+    },
+    {
+      "rank": 67,
+      "slug": "daisy-edgar-jones",
+      "name": "Daisy Edgar-Jones",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premiere dressing the fashion press covers.",
+      "recent_titles": [
+        "On Swift Horses (2025 film)"
+      ]
+    },
+    {
+      "rank": 68,
+      "slug": "margaret-qualley",
+      "name": "Margaret Qualley",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "The Substance and Chanel show appearances. Footwear News names a Chanel slingback at the couture show.",
+      "recent_titles": [
+        "The Substance (2024 film)",
+        "Honey Don't! (2025 film)"
+      ]
+    },
+    {
+      "rank": 69,
+      "slug": "mikey-madison",
+      "name": "Mikey Madison",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Anora awards run and the 2026 Oscars. Footwear News names the sandals.",
+      "recent_titles": [
+        "Anora (2024 film)"
+      ]
+    },
+    {
+      "rank": 70,
+      "slug": "rachel-zegler",
+      "name": "Rachel Zegler",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "Premiere and awards appearances.",
+      "recent_titles": [
+        "Snow White (2025 film)"
+      ]
+    },
+    {
+      "rank": 71,
+      "slug": "emily-ratajkowski",
+      "name": "Emily Ratajkowski",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A front-row regular the fashion press photographs at shows.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 72,
+      "slug": "nicola-coughlan",
+      "name": "Nicola Coughlan",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Bridgerton press and red carpets the fashion press covers.",
+      "recent_titles": [
+        "Bridgerton"
+      ]
+    },
+    {
+      "rank": 73,
+      "slug": "billie-eilish",
+      "name": "Billie Eilish",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Hit Me Hard and Soft tour and the Grammys. Footwear News names stage and carpet shoes.",
+      "recent_titles": [
+        "Hit Me Hard and Soft tour"
+      ]
+    },
+    {
+      "rank": 74,
+      "slug": "rosalia",
+      "name": "Rosalía",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A front-row regular. Footwear News places her at the Dior spring 2026 show.",
+      "recent_titles": [
+        "Paris Fashion Week"
+      ]
+    },
+    {
+      "rank": 75,
+      "slug": "chappell-roan",
+      "name": "Chappell Roan",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "The Rise and Fall of a Midwest Princess tour and awards performances the fashion press covers.",
+      "recent_titles": [
+        "The Rise and Fall of a Midwest Princess tour"
+      ]
     }
   ]
 }

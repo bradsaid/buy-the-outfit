@@ -1,0 +1,53 @@
+{
+  "method": "The next 25 women after the existing roster of 50. Chosen for search popularity and for 2024-2026 public appearances that Vogue, Harper's Bazaar, Elle, People, Footwear News, WWD, or Who What Wear cover with a brand and, often, a product name. Anyone already in ranks 1-50 was left out. A page is built only when one of those products is a single colorway, still for sale, and has a photo from a store that answers our script.",
+  "as_of": "2026-12-18",
+  "checked_for_ranks_51_to_60": [
+    {
+      "name": "Taylor Swift",
+      "what": "Footwear News names Jimmy Choo Jenn sandals in light green satin and Aquazzura Tell Me Crystal Sandal 105 at the March 26, 2026 iHeartRadio Music Awards. The street sightings in the same gallery are paparazzi and were not used.",
+      "result": "Jimmy Choo's US site currently sells the Jenn 100 in black suede, light soft gold, and ruby red, not light green satin, and the site refused the script. The Tell Me Crystal Sandal 105 is not on Aquazzura's US site. No page."
+    },
+    {
+      "name": "Sabrina Carpenter",
+      "what": "Footwear News names the Stuart Weitzman Lucie boot in white at Coachella on April 10, 2026, Christian Louboutin Dolla Alta in black at the 2026 Met Gala, and Dior Bow slingbacks in white at the July 6, 2026 Dior couture show. The January 17 Louboutin sighting is a street photo and was not used.",
+      "result": "No live product page for the white Lucie boot, the black Dolla Alta, or the white Dior bow slingback could be opened. Stuart Weitzman refused the script. No page."
+    },
+    {
+      "name": "Dua Lipa",
+      "what": "Footwear News names Le Silla Shirley heeled sandals in metallic silver at the May 15, 2026 Cannes photocall, and Christian Louboutin Miss Z pumps at the February 14, 2026 Berlinale premiere.",
+      "result": "Le Silla sells two different Shirley sandals in metallic silver at 120 mm. The article does not say which. The Miss Z pumps have no color. No page."
+    },
+    {
+      "name": "Ayo Edebiri",
+      "what": "Footwear News names Gianvito Rossi Ribbon sandals in black at the October 2025 London Film Festival premiere of After the Hunt. She is rank 66, checked because the credit was exact.",
+      "result": "The Ribbon Stiletto 85 is sold in white and pink, both out of stock. No black Ribbon Stiletto page. Other black sandals with a ribbon buckle are different models. No page."
+    }
+  ],
+  "people": [
+    {"rank": 51, "name": "Taylor Swift", "slug": "taylor-swift", "fashion_fit": "high", "why": "The most-covered musician of the period. Footwear News names exact shoes at the 2026 iHeartRadio Music Awards.", "recent_titles": ["The Life of a Showgirl (2025 album)", "iHeartRadio Music Awards (2026)"]},
+    {"rank": 52, "name": "Sabrina Carpenter", "slug": "sabrina-carpenter", "fashion_fit": "high", "why": "Short n' Sweet and a 2026 Coachella headliner. Footwear News names her stage and carpet shoes.", "recent_titles": ["Short n' Sweet tour", "Coachella (2026)"]},
+    {"rank": 53, "name": "Hailey Bieber", "slug": "hailey-bieber", "fashion_fit": "high", "why": "Rhode founder and a front-row regular. Fashion press covers her shows and brand events.", "recent_titles": ["Rhode", "Paris Fashion Week"]},
+    {"rank": 54, "name": "Dua Lipa", "slug": "dua-lipa", "fashion_fit": "high", "why": "Radical Optimism tour and 2026 festival photocalls. Footwear News names shoes at Cannes and Berlin.", "recent_titles": ["Radical Optimism tour", "Rosebush Pruning (2026 film)"]},
+    {"rank": 55, "name": "Kendall Jenner", "slug": "kendall-jenner", "fashion_fit": "high", "why": "A front-row regular at the major fashion weeks.", "recent_titles": ["Paris and Milan fashion weeks"]},
+    {"rank": 56, "name": "Kylie Jenner", "slug": "kylie-jenner", "fashion_fit": "high", "why": "A front-row and Met Gala regular whose looks the fashion press covers.", "recent_titles": ["Met Gala", "Paris Fashion Week"]},
+    {"rank": 57, "name": "Gigi Hadid", "slug": "gigi-hadid", "fashion_fit": "high", "why": "A working model on 2025-2026 runways and at the shows she attends.", "recent_titles": ["Fashion weeks"]},
+    {"rank": 58, "name": "Bella Hadid", "slug": "bella-hadid", "fashion_fit": "high", "why": "A working model whose show appearances the fashion press names piece by piece.", "recent_titles": ["Fashion weeks"]},
+    {"rank": 59, "name": "Blake Lively", "slug": "blake-lively", "fashion_fit": "high", "why": "Premiere and press-tour dressing that Elle, Vogue, and Footwear News cover.", "recent_titles": ["It Ends with Us press"]},
+    {"rank": 60, "name": "Olivia Rodrigo", "slug": "olivia-rodrigo", "fashion_fit": "high", "why": "Guts tour and awards appearances the fashion press covers.", "recent_titles": ["Guts World Tour"]},
+    {"rank": 61, "name": "Sofia Richie Grainge", "slug": "sofia-richie-grainge", "fashion_fit": "high", "why": "A fashion-week and brand-event regular.", "recent_titles": ["Fashion weeks"]},
+    {"rank": 62, "name": "Kaia Gerber", "slug": "kaia-gerber", "fashion_fit": "high", "why": "A working model and actress whose show and premiere shoes Footwear News names.", "recent_titles": ["Fashion weeks"]},
+    {"rank": 63, "name": "Charli XCX", "slug": "charli-xcx", "fashion_fit": "high", "why": "Brat tour, the 2025 Met Gala, and Sundance 2026. Footwear News names the shoes.", "recent_titles": ["The Moment (2026 film)", "Brat tour"]},
+    {"rank": 64, "name": "Gracie Abrams", "slug": "gracie-abrams", "fashion_fit": "medium", "why": "The Secret of Us tour and awards appearances.", "recent_titles": ["The Secret of Us tour"]},
+    {"rank": 65, "name": "Tate McRae", "slug": "tate-mcrae", "fashion_fit": "medium", "why": "So Close to What tour and awards performances.", "recent_titles": ["So Close to What tour"]},
+    {"rank": 66, "name": "Ayo Edebiri", "slug": "ayo-edebiri", "fashion_fit": "high", "why": "After the Hunt premiere at the 2025 London Film Festival. Footwear News names the shoes.", "recent_titles": ["After the Hunt (2025 film)", "The Bear"]},
+    {"rank": 67, "name": "Daisy Edgar-Jones", "slug": "daisy-edgar-jones", "fashion_fit": "high", "why": "Premiere dressing the fashion press covers.", "recent_titles": ["On Swift Horses (2025 film)"]},
+    {"rank": 68, "name": "Margaret Qualley", "slug": "margaret-qualley", "fashion_fit": "high", "why": "The Substance and Chanel show appearances. Footwear News names a Chanel slingback at the couture show.", "recent_titles": ["The Substance (2024 film)", "Honey Don't! (2025 film)"]},
+    {"rank": 69, "name": "Mikey Madison", "slug": "mikey-madison", "fashion_fit": "high", "why": "Anora awards run and the 2026 Oscars. Footwear News names the sandals.", "recent_titles": ["Anora (2024 film)"]},
+    {"rank": 70, "name": "Rachel Zegler", "slug": "rachel-zegler", "fashion_fit": "medium", "why": "Premiere and awards appearances.", "recent_titles": ["Snow White (2025 film)"]},
+    {"rank": 71, "name": "Emily Ratajkowski", "slug": "emily-ratajkowski", "fashion_fit": "high", "why": "A front-row regular the fashion press photographs at shows.", "recent_titles": ["Fashion weeks"]},
+    {"rank": 72, "name": "Nicola Coughlan", "slug": "nicola-coughlan", "fashion_fit": "high", "why": "Bridgerton press and red carpets the fashion press covers.", "recent_titles": ["Bridgerton"]},
+    {"rank": 73, "name": "Billie Eilish", "slug": "billie-eilish", "fashion_fit": "high", "why": "Hit Me Hard and Soft tour and the Grammys. Footwear News names stage and carpet shoes.", "recent_titles": ["Hit Me Hard and Soft tour"]},
+    {"rank": 74, "name": "Rosalía", "slug": "rosalia", "fashion_fit": "high", "why": "A front-row regular. Footwear News places her at the Dior spring 2026 show.", "recent_titles": ["Paris Fashion Week"]},
+    {"rank": 75, "name": "Chappell Roan", "slug": "chappell-roan", "fashion_fit": "high", "why": "The Rise and Fall of a Midwest Princess tour and awards performances the fashion press covers.", "recent_titles": ["The Rise and Fall of a Midwest Princess tour"]}
+  ]
+}
