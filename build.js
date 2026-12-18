@@ -392,6 +392,11 @@ function build() {
     if (!c.items.length) warnings.push(`${c.file}: no sourced items yet; no page built`);
   }
   const liveCelebs = celebs.filter((c) => c.items.length).sort((a, b) => (a.rank || 999) - (b.rank || 999) || b.items.length - a.items.length || a.name.localeCompare(b.name));
+  const deptOf = (c) => c.department === 'men' ? 'men' : 'women';
+  const womenCelebs = liveCelebs.filter((c) => deptOf(c) === 'women');
+  const menCelebs = liveCelebs.filter((c) => deptOf(c) === 'men');
+  const deptPath = (dept) => dept === 'men' ? '/celebrities/men/' : '/celebrities/women/';
+  const deptLabel = (dept) => dept === 'men' ? 'Men' : 'Women';
   const shows = titles.filter((t) => !t.film && t.page).sort((a, b) => b.items.length - a.items.length);
   const films = titles.filter((t) => t.film && t.page).sort((a, b) => b.items.length - a.items.length);
   const allBrands = [...brands.values()].sort((a, b) => b.items.length - a.items.length || a.name.localeCompare(b.name));
@@ -567,7 +572,7 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
     if (full.length > 60) warnings.push(`title over 60 chars (${full.length}): ${full}`);
     const cr = crumbsHtml(crumbs);
     const ld = [...jsonld, cr.ld].filter(Boolean);
-    const nav = [['/celebrities/', 'Celebrities'], ['/shows/', 'Shows'], ['/movies/', 'Movies'], ['/brands/', 'Brands']];
+    const nav = [['/celebrities/women/', 'Women'], ['/celebrities/men/', 'Men'], ['/shows/', 'Shows'], ['/movies/', 'Movies'], ['/brands/', 'Brands']];
     const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -618,7 +623,9 @@ ${body}
       <p>${esc(config.tagline)}</p>
     </div>
     <nav aria-label="Footer">
-      <a href="${u('/celebrities/')}">Celebrities</a>
+      <a href="${u('/celebrities/women/')}">Women</a>
+      <a href="${u('/celebrities/men/')}">Men</a>
+      <a href="${u('/celebrities/')}">All celebrities</a>
       <a href="${u('/shows/')}">TV shows</a>
       <a href="${u('/movies/')}">Movies</a>
       <a href="${u('/brands/')}">Brands</a>
@@ -837,8 +844,12 @@ ${body}
   </div>
 </section>
 <section class="wrap block">
-  <div class="block-head"><h2>Celebrities</h2><a href="${u('/celebrities/')}">All celebrities</a></div>
-  <div class="grid">${liveCelebs.map(celebCard).join('')}</div>
+  <div class="block-head"><h2>Women</h2><a href="${u('/celebrities/women/')}">All women</a></div>
+  <div class="grid">${womenCelebs.map(celebCard).join('')}</div>
+</section>
+<section class="wrap block">
+  <div class="block-head"><h2>Men</h2><a href="${u('/celebrities/men/')}">All men</a></div>
+  ${menCelebs.length ? `<div class="grid">${menCelebs.map(celebCard).join('')}</div>` : '<p class="lede">The 2026 men are on the roster. A page appears here once a public look has a piece that is still for sale, with a product photo.</p>'}
 </section>
 ${appearances.length ? `<section class="wrap block">
   <div class="block-head"><h2>Latest appearances</h2></div>
@@ -864,13 +875,31 @@ ${appearances.length ? `<section class="wrap block">
   }
 
   // ---------- celebrities ----------
+  const deptIndex = (dept, list) => {
+    const label = deptLabel(dept);
+    const path = deptPath(dept);
+    const named = list.slice(0, 8).map((c) => c.name);
+    page({
+      path,
+      title: list.length ? `${label}: What They Wore and Where to Buy It` : `${label}: Outfits and Where to Buy Them`,
+      description: list.length
+        ? `${label}'s outfits worn by ${listify(named)}${list.length > named.length ? ' and more' : ''}, on screen and off, with sources and where to buy.`
+        : `Public appearances for the men on the 2026 roster. A person is listed here once a look has a piece still for sale, with a real product photo.`,
+      crumbs: [{ name: label, path }],
+      body: `<section class="wrap page-head"><h1>${label}</h1><p class="lede">${list.length ? 'Pick someone to see every sourced piece from their shows, films and public appearances.' : 'No men are on the site yet. Each one is added when a public appearance has a piece that is still for sale, with a photo of the product.'}</p></section>
+<section class="wrap block">${list.length ? `<div class="grid">${list.map(celebCard).join('')}</div>` : '<p class="meta-line"><a href="' + u('/celebrities/') + '">All celebrities</a></p>'}</section>`,
+    });
+  };
+  deptIndex('women', womenCelebs);
+  deptIndex('men', menCelebs);
   page({
     path: '/celebrities/',
     title: 'Celebrities: What They Wore and Where to Buy It',
-    description: `Outfits worn by ${listify(liveCelebs.slice(0, 12).map((c) => c.name))}${liveCelebs.length > 12 ? ' and more' : ''}, on screen and off, with sources and where to buy.`,
+    description: `Outfits worn by ${listify(liveCelebs.slice(0, 8).map((c) => c.name))}${liveCelebs.length > 8 ? ' and more' : ''}, on screen and off, with sources and where to buy.`,
     crumbs: [{ name: 'Celebrities', path: '/celebrities/' }],
-    body: `<section class="wrap page-head"><h1>Celebrities</h1><p class="lede">Pick someone to see every sourced piece from their shows, films and public appearances.</p></section>
-<section class="wrap block"><div class="grid">${liveCelebs.map(celebCard).join('')}</div></section>`,
+    body: `<section class="wrap page-head"><h1>Celebrities</h1><p class="lede">Pick someone to see every sourced piece from their shows, films and public appearances. <a href="${u('/celebrities/women/')}">Women</a> and <a href="${u('/celebrities/men/')}">men</a> are listed separately too.</p></section>
+<section class="wrap block"><div class="block-head"><h2>Women</h2><a href="${u('/celebrities/women/')}">All women</a></div><div class="grid">${womenCelebs.map(celebCard).join('')}</div></section>
+<section class="wrap block"><div class="block-head"><h2>Men</h2><a href="${u('/celebrities/men/')}">All men</a></div>${menCelebs.length ? `<div class="grid">${menCelebs.map(celebCard).join('')}</div>` : '<p class="lede">None of the men on the 2026 roster have a buyable piece on the site yet.</p>'}</section>`,
   });
 
   // Film and TV credits (data/celebs/<slug>.json "credits"): linked when the title has outfits here.
@@ -917,7 +946,7 @@ ${appearances.length ? `<section class="wrap block">
       path: c.url,
       title,
       description: `What ${c.name} wore in ${celebSources(c, 4)}: ${plural(c.items.length, 'piece')} with sources${tb.length ? `, from ${listify(tb.slice(0, 3).map((x) => x.b.name))} and more` : ''}, and where to buy them.`,
-      crumbs: [{ name: 'Celebrities', path: '/celebrities/' }, { name: c.name, path: c.url }],
+      crumbs: [{ name: deptLabel(deptOf(c)), path: deptPath(deptOf(c)) }, { name: c.name, path: c.url }],
       shopping: true,
       lastmod: lastmodOf(c.items),
       card: (() => {
@@ -984,7 +1013,7 @@ ${appearances.length ? `<section class="wrap block">
           if (d.length <= 160 || n === 1) return d;
         }
       })(),
-      crumbs: [{ name: 'Celebrities', path: '/celebrities/' }, { name: c.name, path: c.url }, { name: a.event, path: a.url }],
+      crumbs: [{ name: deptLabel(deptOf(c)), path: deptPath(deptOf(c)) }, { name: c.name, path: c.url }, { name: a.event, path: a.url }],
       shopping: true,
       noindex: !a.indexable,
       lastmod: lastmodOf(a.items),

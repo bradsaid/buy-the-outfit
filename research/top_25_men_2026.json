@@ -1,0 +1,245 @@
+{
+  "method": "The 25 men on screen with the strongest 2026 popularity signal, ranked the same way as research/top_50_women_2026.json. The order is IMDbPro STARmeter for 2026 (page views of IMDb's audience), skipping directors who are not on-screen stars. Where two men sat close together, 2026 worldwide box office broke the tie. Fashion fit is a label, not the rank: high means a contemporary wardrobe the fashion press has covered, medium means a contemporary role with little costume coverage, and low means the 2026 work is period, fantasy, or a superhero suit. Instagram following was not used.",
+  "as_of": "2026-12-18",
+  "sources": [
+    {
+      "what": "IMDb most popular stars of 2026, the year-end STARmeter list",
+      "url": "https://www.imdb.com/best-of/most-popular-stars/"
+    },
+    {
+      "what": "IMDb's own note on the 2026 year-end rankings, 8 December 2026",
+      "url": "https://www.imdb.com/news/ni66145832/"
+    },
+    {
+      "what": "2026 worldwide box office for Spider-Man: Brand New Day, The Odyssey, Michael, and Project Hail Mary",
+      "url": "https://flicksnpop.com/2026-highest-grossing-actors-zendaya-box-office/"
+    }
+  ],
+  "people": [
+    {
+      "rank": 1,
+      "name": "Alan Ritchson",
+      "slug": "alan-ritchson",
+      "imdb_rank": 3,
+      "why": "IMDb's highest-ranked man on screen in 2026, at number 3, for Reacher and Neagley.",
+      "recent_titles": ["Reacher (2022–, Prime Video series)", "Neagley (2026, Prime Video series)", "War Machine (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 2,
+      "name": "Tom Holland",
+      "slug": "tom-holland",
+      "imdb_rank": 4,
+      "why": "IMDb number 4, and the lead of 2026's two biggest films, Spider-Man: Brand New Day and The Odyssey.",
+      "recent_titles": ["Spider-Man: Brand New Day (2026 film)", "The Odyssey (2026 film)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 3,
+      "name": "Jaafar Jackson",
+      "slug": "jaafar-jackson",
+      "imdb_rank": 9,
+      "why": "IMDb's number 9 and a 2026 breakout, playing his uncle in Michael, one of the year's billion-dollar films.",
+      "recent_titles": ["Michael (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 4,
+      "name": "Ryan Gosling",
+      "slug": "ryan-gosling",
+      "imdb_rank": 12,
+      "why": "IMDb number 12 for Project Hail Mary, a top-ten film worldwide in 2026.",
+      "recent_titles": ["Project Hail Mary (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 5,
+      "name": "Nicholas Galitzine",
+      "slug": "nicholas-galitzine",
+      "imdb_rank": 13,
+      "why": "IMDb number 13, with Masters of the Universe and The Mosquito Bowl both out in 2026.",
+      "recent_titles": ["Masters of the Universe (2026 film)", "The Mosquito Bowl (2026 film)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 6,
+      "name": "Jacob Elordi",
+      "slug": "jacob-elordi",
+      "imdb_rank": 20,
+      "why": "IMDb number 20, on screen in Euphoria and Wuthering Heights.",
+      "recent_titles": ["Euphoria season 3 (2026, HBO series)", "Wuthering Heights (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 7,
+      "name": "Hero Fiennes Tiffin",
+      "slug": "hero-fiennes-tiffin",
+      "imdb_rank": 21,
+      "why": "IMDb number 21 for Young Sherlock and Above the Below.",
+      "recent_titles": ["Young Sherlock (2026 series)", "Above the Below (2026 film)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 8,
+      "name": "Brad Pitt",
+      "slug": "brad-pitt",
+      "imdb_rank": 26,
+      "why": "IMDb number 26, with Heart of the Beast and The Further Mis-Adventures of Cliff Booth.",
+      "recent_titles": ["Heart of the Beast (2026 film)", "The Further Mis-Adventures of Cliff Booth (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 9,
+      "name": "Taron Egerton",
+      "slug": "taron-egerton",
+      "imdb_rank": 28,
+      "why": "IMDb number 28 for Apex and Everybody Wants to F*** Me.",
+      "recent_titles": ["Apex (2026 film)", "Everybody Wants to F*** Me (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 10,
+      "name": "Leonardo DiCaprio",
+      "slug": "leonardo-dicaprio",
+      "imdb_rank": 29,
+      "why": "IMDb number 29 for One Battle After Another.",
+      "recent_titles": ["One Battle After Another (2025 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 11,
+      "name": "Belmont Cameli",
+      "slug": "belmont-cameli",
+      "imdb_rank": 31,
+      "why": "IMDb number 31 and a 2026 breakout, in Off Campus.",
+      "recent_titles": ["Off Campus (2026, Prime Video series)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 12,
+      "name": "Matt Damon",
+      "slug": "matt-damon",
+      "imdb_rank": 34,
+      "why": "IMDb number 34, in The Odyssey and The Rip.",
+      "recent_titles": ["The Odyssey (2026 film)", "The Rip (2026 film)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 13,
+      "name": "Jon Bernthal",
+      "slug": "jon-bernthal",
+      "imdb_rank": 37,
+      "why": "IMDb number 37, and in both Spider-Man: Brand New Day and The Odyssey, the year's two biggest films.",
+      "recent_titles": ["Spider-Man: Brand New Day (2026 film)", "The Odyssey (2026 film)", "His & Hers (2026 series)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 14,
+      "name": "Joel Kinnaman",
+      "slug": "joel-kinnaman",
+      "imdb_rank": 39,
+      "why": "IMDb number 39 for For All Mankind and Jo Nesbø's Detective Hole.",
+      "recent_titles": ["For All Mankind (2019–, Apple TV series)", "Jo Nesbø's Detective Hole (2026 series)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 15,
+      "name": "Peter Claffey",
+      "slug": "peter-claffey",
+      "imdb_rank": 41,
+      "why": "IMDb number 41, the lead of A Knight of the Seven Kingdoms.",
+      "recent_titles": ["A Knight of the Seven Kingdoms (2026, HBO series)", "Bucking Fastard (2026 film)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 16,
+      "name": "Nick Robinson",
+      "slug": "nick-robinson",
+      "imdb_rank": 42,
+      "why": "IMDb number 42 for Voicemails for Isabelle and Charlie Harper.",
+      "recent_titles": ["Voicemails for Isabelle (2026 film)", "Charlie Harper (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 17,
+      "name": "Jason Statham",
+      "slug": "jason-statham",
+      "imdb_rank": 43,
+      "why": "IMDb number 43 for Mutiny and Shelter.",
+      "recent_titles": ["Mutiny (2026 film)", "Shelter (2026 film)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 18,
+      "name": "Jamie Campbell Bower",
+      "slug": "jamie-campbell-bower",
+      "imdb_rank": 46,
+      "why": "IMDb number 46, on Stranger Things and The Lord of the Rings: The Rings of Power.",
+      "recent_titles": ["Stranger Things 5 (2025, Netflix series)", "The Lord of the Rings: The Rings of Power (2022–, Prime Video series)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 19,
+      "name": "Josh Hartnett",
+      "slug": "josh-hartnett",
+      "imdb_rank": 47,
+      "why": "IMDb number 47 for Below and Verity.",
+      "recent_titles": ["Below (2026 film)", "Verity (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 20,
+      "name": "Alexander Skarsgård",
+      "slug": "alexander-skarsgard",
+      "imdb_rank": 49,
+      "why": "IMDb number 49 for Wicker and The Moment.",
+      "recent_titles": ["Wicker (2026 film)", "The Moment (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 21,
+      "name": "Tom Cruise",
+      "slug": "tom-cruise",
+      "imdb_rank": 52,
+      "why": "IMDb number 52 for Digger, after Mission: Impossible - The Final Reckoning.",
+      "recent_titles": ["Digger (2026 film)", "Mission: Impossible - The Final Reckoning (2025 film)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 22,
+      "name": "Elliot Page",
+      "slug": "elliot-page",
+      "imdb_rank": 55,
+      "why": "IMDb number 55, in The Odyssey and Slo Pitch.",
+      "recent_titles": ["The Odyssey (2026 film)", "Slo Pitch (2026 series)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 23,
+      "name": "Robert Pattinson",
+      "slug": "robert-pattinson",
+      "imdb_rank": 56,
+      "why": "IMDb number 56 for Dune: Part Three and Primetime.",
+      "recent_titles": ["Dune: Part Three (2026 film)", "Primetime (2026 film)"],
+      "fashion_fit": "low"
+    },
+    {
+      "rank": 24,
+      "name": "Lewis Pullman",
+      "slug": "lewis-pullman",
+      "imdb_rank": 58,
+      "why": "IMDb number 58 for Remarkably Bright Creatures and Wishful Thinking.",
+      "recent_titles": ["Remarkably Bright Creatures (2026 film)", "Wishful Thinking (2026 film)"],
+      "fashion_fit": "medium"
+    },
+    {
+      "rank": 25,
+      "name": "Theo James",
+      "slug": "theo-james",
+      "imdb_rank": 60,
+      "why": "IMDb number 60 for The Gentlemen and The Hole.",
+      "recent_titles": ["The Gentlemen (2024–, Netflix series)", "The Hole (2026 film)"],
+      "fashion_fit": "medium"
+    }
+  ]
+}
