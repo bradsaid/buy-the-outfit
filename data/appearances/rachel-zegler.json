@@ -1,0 +1,34 @@
+{
+  "celeb": "rachel-zegler",
+  "appearances": [
+    {
+      "date": "2026-11-16",
+      "event": "The Hunger Games: Sunrise on the Reaping Premiere",
+      "place": "Alice Tully Hall, New York",
+      "kind": "premiere",
+      "summary": "Wore a strapless emerald Zuhair Murad couture gown with black suede Jimmy Choo Saeda pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Saeda pumps",
+          "color": "Black Suede",
+          "price": "$1,450 (Dec 2026)",
+          "product_url": "https://us.levelshoes.com/jimmy-choo-saeda-pumps-black-suede-women-ankle-strap-6b1tcw.html",
+          "alt_urls": [
+            "https://us.jimmychoo.com/en/women/shoes/saeda-100/black-suede-pumps-with-crystal-embellishment--SAEDA100EWA000757.html"
+          ],
+          "image_source": "https://assets.levelshoes.com/cdn-cgi/image/width=720,height=1008,quality=85,format=jpeg/media/catalog/product/j/0/j000141329-757_1.jpg",
+          "status": "confirmed",
+          "source": "https://www.thefashionspot.com/fashion-news/984327-rachel-zegler-sheer-lacy-strapless-gown-zuhair-murad-hunger-games",
+          "source_note": "The Fashion Spot, Nov 17, 2026, Sunrise on the Reaping premiere, Alice Tully Hall",
+          "source_quote": "Styled by Sarah Slutsky, Zegler paired the gown with the Jimmy Choo Saeda pumps in black.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

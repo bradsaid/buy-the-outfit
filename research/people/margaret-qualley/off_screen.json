@@ -1,0 +1,33 @@
+{
+  "celeb": "margaret-qualley",
+  "appearances": [
+    {
+      "celeb": "margaret-qualley",
+      "date": "2026-09-13",
+      "event": "Love of Your Life Premiere, Toronto International Film Festival",
+      "place": "Royal Alexandra Theatre, Toronto",
+      "kind": "premiere",
+      "summary": "Attended the Love of Your Life premiere at TIFF in black patent Gianvito Rossi Ribbon Stiletto sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Ribbon Stiletto Leather Sandals",
+          "color": "Black Patent Leather",
+          "price": "$259.99 (Dec 2026)",
+          "product_url": "https://www.bluefly.com/products/10007_1313273435",
+          "alt_urls": [],
+          "image_source": "https://www.bluefly.com/cdn/shop/files/1313273435_RLLZ_1.jpg?v=1786710836",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/2026-toronto-film-festival-celebrity-shoes-photos-1239239639/",
+          "source_note": "Footwear News gallery, Best Celebrity Shoes at the 2026 Toronto Film Festival, Love of Your Life premiere, Sept 13, 2026",
+          "source_quote": "She wore the Gianvito Rossi Ribbon Stiletto Leather Sandals in black patent leather.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

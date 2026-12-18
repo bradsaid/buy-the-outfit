@@ -1,0 +1,32 @@
+{
+  "celeb": "billie-eilish",
+  "appearances": [
+    {
+      "date": "2026-05-06",
+      "event": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D) Los Angeles Premiere",
+      "place": "Village Theatre, Los Angeles",
+      "kind": "premiere",
+      "summary": "Wore a green Prada polo layered over a white shirt and a navy pleated Prada skirt with distressed white Prada pumps and red knee-high socks",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "distressed white pumps",
+          "color": "Chalk White",
+          "price": "$1,690 (Dec 2026)",
+          "product_url": "https://www.prada.com/us/en/p/antiqued-leather-pumps/1I612O_V69_F0K74_F_A055",
+          "alt_urls": [],
+          "image_source": "https://www.prada.com/content/dam/pradabkg_products/1/1I6/1I612O/V69F0K74/1I612O_V69_F0K74_F_A055_SLR.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1200.1200.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/billie-eilish-distressed-prada-pumps-movie-premiere-1238945846/",
+          "source_note": "Footwear News, May 7, 2026, Los Angeles premiere of Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D), Village Theatre",
+          "source_quote": "The singer stepped out in a pair of white pumps from the Prada fall 2026 collection, that featured an elongated pointed toe, with intentionally distressed and scuffed detailing throughout.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

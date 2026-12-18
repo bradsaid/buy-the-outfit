@@ -1,0 +1,32 @@
+{
+  "celeb": "ayo-edebiri",
+  "appearances": [
+    {
+      "date": "2026-09-14",
+      "event": "78th Primetime Emmy Awards",
+      "place": "Peacock Theater, Los Angeles",
+      "kind": "award show",
+      "summary": "Wore a custom blue and red Chanel gown with metallic silver Aquazzura So Nude sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "So Nude Sandal",
+          "color": "Metallic Silver",
+          "price": "$850 (Dec 2026)",
+          "product_url": "https://www.aquazzura.com/us_en/so-nude-sandal-105-silver-snuhigs0-ssy-ccc",
+          "alt_urls": [],
+          "image_source": "https://media.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-SSY-CCC_01.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/tiffany-haddish-julia-garner-metallic-shoe-trend-emmys-2026-1239233940/",
+          "source_note": "Footwear News, Sept 2026, metallic shoes on the 2026 Emmy Awards red carpet",
+          "source_quote": "Ayo Edebiri also strapped her feet into some Aquazzura heels. “The Bear” star opted for the Aquazzura So Nude Sandal in a metallic silver.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

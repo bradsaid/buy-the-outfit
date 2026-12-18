@@ -1890,6 +1890,41 @@
       "h": 600,
       "source": "https://images.journeys.com/images/products/1_917741_ZM.JPG",
       "fetched": "2026-12-18"
+    },
+    "https://www.aquazzura.com/us_en/so-nude-sandal-105-silver-snuhigs0-ssy-ccc": {
+      "image": "products/aquazzura-so-nude-sandal-b255fa.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://media.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-SSY-CCC_01.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://us.levelshoes.com/ala-a-mesh-pumps-white-mesh-women-ankle-strap-7wguiw.html": {
+      "image": "products/alaia-strappy-pumps-in-mesh-57633d.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://assets.levelshoes.com/cdn-cgi/image/width=720,height=1008,quality=85,format=jpeg/media/catalog/product/a/a/aa3e1031a063010_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.bluefly.com/products/10007_1313273435": {
+      "image": "products/gianvito-rossi-ribbon-stiletto-leather-sandals-d5786b.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://www.bluefly.com/cdn/shop/files/1313273435_RLLZ_1.jpg?v=1786710836",
+      "fetched": "2026-12-18"
+    },
+    "https://us.levelshoes.com/jimmy-choo-saeda-pumps-black-suede-women-ankle-strap-6b1tcw.html": {
+      "image": "products/jimmy-choo-saeda-pumps-a7a3a2.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://assets.levelshoes.com/cdn-cgi/image/width=720,height=1008,quality=85,format=jpeg/media/catalog/product/j/0/j000141329-757_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.prada.com/us/en/p/antiqued-leather-pumps/1I612O_V69_F0K74_F_A055": {
+      "image": "products/prada-distressed-white-pumps-820a5c.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://www.prada.com/content/dam/pradabkg_products/1/1I6/1I612O/V69F0K74/1I612O_V69_F0K74_F_A055_SLR.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1200.1200.jpg",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {
