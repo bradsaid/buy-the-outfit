@@ -2065,6 +2065,34 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/56f1dbc636d653191ea95ac735f227ff1c70ea45_I600017002_A.jpg",
       "fetched": "2026-12-18"
+    },
+    "https://www.fwrd.com/product-jacquemus-les-escarpins-tourni-in-natural-black/JQUF-WZ151/": {
+      "image": "products/jacquemus-tourni-heels-38484a.jpg",
+      "w": 387,
+      "h": 580,
+      "source": "https://is8.fwrdassets.com/images/p/fw/p/JQUF-WZ151_V1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.modaoperandi.com/women/p/miu-miu/formale-decolette/656385": {
+      "image": "products/miu-miu-buckled-metallic-leather-slingback-pumps-226585.jpg",
+      "w": 375,
+      "h": 600,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1012762/656385/large_miu-miu-silver-formale-decolette.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.bluefly.com/products/10007_1313746274": {
+      "image": "products/jimmy-choo-alva-120-sandals-aa4b5c.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0248/3473/6191/files/1313746274_RLLZ_1.jpg?v=1784654580",
+      "fetched": "2026-12-18"
+    },
+    "https://www.miumiu.com/us/en/p/brushed-leather-slingbacks-with-buckles/5I013E_055_F0002_F_M055": {
+      "image": "products/miu-miu-brushed-leather-slingbacks-with-buckles-b57ca0.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5I0/5I013E/055F0002/5I013E_055_F0002_F_M055_SLR.jpg",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

@@ -1,0 +1,59 @@
+{
+  "celeb": "emma-watson",
+  "appearances": [
+    {
+      "date": "2026-12-03",
+      "event": "Chris Columbus Hollywood Walk of Fame star ceremony",
+      "place": "Hollywood Walk of Fame, Los Angeles",
+      "kind": "event",
+      "summary": "Wore a black leather midi skirt, black leather jacket and white collared shirt with black-and-white striped Jacquemus Tourni pumps",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Jacquemus",
+          "name": "Tourni Heels",
+          "color": "Natural & Black (Black-and-White Striped)",
+          "price": "$709 (Dec 2026)",
+          "product_url": "https://www.fwrd.com/product-jacquemus-les-escarpins-tourni-in-natural-black/JQUF-WZ151/",
+          "image_source": "https://is8.fwrdassets.com/images/p/fw/p/JQUF-WZ151_V1.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/emma-watson-jacquemus-heels-harry-potter-chris-columbus-1239480764/",
+          "source_note": "Footwear News, Dec 2026, Emma Watson at Chris Columbus’ Hollywood Walk of Fame star ceremony",
+          "source_quote": "For the rare public appearance, the actress opted for Jacquemus’ Tourni heels, which feature the French fashion house’s sculptural, twisted heel design. The Tourni pump features black-and-white striped embroidered faux-raffia uppers with piped edges along the top line."
+        }
+      ]
+    },
+    {
+      "date": "2025-10-06",
+      "event": "Miu Miu Spring 2026 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "summary": "Wore a brown suede jacket over a light blush pink mini shift dress with black Miu Miu brushed leather slingbacks with buckles and a black Miu Miu Arcadie bag",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Miu Miu",
+          "name": "Brushed Leather Slingbacks With Buckles",
+          "color": "Black",
+          "price": "$1,320 (Dec 2026)",
+          "product_url": "https://www.miumiu.com/us/en/p/brushed-leather-slingbacks-with-buckles/5I013E_055_F0002_F_M055",
+          "image_source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5I0/5I013E/055F0002/5I013E_055_F0002_F_M055_SLR.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/emma-watson-miu-miu-slingback-spring-2026-show-paris-1238284798/",
+          "source_note": "Footwear News, Oct 2025, Emma Watson at the Miu Miu spring 2026 show in Paris; Marie Claire identified the colorway as black",
+          "source_quote": "Emma Watson joined in on the slingback trend as she stepped out for Miu Miu’s spring 2026 show. The actress added some polish to her otherwise relaxed look with a pair of one of the brand’s most popular styles, their brushed leather slingbacks with buckles. The shoes, which retail for $1,290, have been among the most popular shoes for the brand in recent years"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "celeb": "lily-james",
+  "appearances": [
+    {
+      "celeb": "lily-james",
+      "date": "2026-11-30",
+      "event": "2026 Fashion Awards",
+      "place": "Royal Albert Hall, London",
+      "kind": "award show",
+      "summary": "Wore a custom beige linen Miu Miu minidress with silver crystal trim and feathered hem, with silver Miu Miu buckled metallic leather slingback pumps",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Miu Miu",
+          "name": "Buckled Metallic Leather Slingback Pumps",
+          "color": "Silver",
+          "price": "$1,290 (Dec 2026)",
+          "product_url": "https://www.modaoperandi.com/women/p/miu-miu/formale-decolette/656385",
+          "image_source": "https://cdn.modaoperandi.com/assets/images/products/1012762/656385/large_miu-miu-silver-formale-decolette.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/lily-james-metallic-miu-miu-slingbacks-2026-fashion-awards-1239472499/",
+          "source_note": "Footwear News, Dec 2026, Lily James at the 2026 Fashion Awards in London",
+          "source_quote": "James was outfitted in Miu Miu from head to toe for the occasion. For fans of the Prada subsidiary, her shoes were instantly recognizable as a Miu Miu design: the slingback pumps stand out thanks to three thin buckled straps arranged at different angles across the foot. Another buckle is featured on the slingback strap wrapping around the ankle, and a stiletto heel elevates the set; meanwhile, a classic pointed toe adds sharpness to the look in front. James wore a silver version of Miu Miu’s buckled slingback, though it’s been made in a variety of colors."
+        }
+      ]
+    },
+    {
+      "celeb": "lily-james",
+      "date": "2026-10-10",
+      "event": "“The Liberation” premiere, 70th BFI London Film Festival",
+      "place": "BFI Southbank, London",
+      "kind": "premiere",
+      "summary": "Wore a custom off-the-shoulder white pressed-velvet Prada gown with metallic silver Jimmy Choo Alva 120 sandals",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "alt_urls": [],
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Alva 120 Sandals",
+          "color": "Silver",
+          "price": "$624.99 (Dec 2026)",
+          "product_url": "https://www.bluefly.com/products/10007_1313746274",
+          "image_source": "https://cdn.shopify.com/s/files/1/0248/3473/6191/files/1313746274_RLLZ_1.jpg?v=1784654580",
+          "source": "https://wwd.com/footwear-news/shoe-trends/metallic-shoes-trend-2026-london-film-festival-1239345424/",
+          "source_note": "Footwear News, Oct 2026, metallic shoes at the 2026 BFI London Film Festival",
+          "source_quote": "The dress had a high slit in the back, which revealed that she was wearing the Jimmy Choo Alva sandals in metallic silver. The shoes are made with a streamlined square-toe silhouette and feature slim buckled ankle straps and rest atop 120mm stiletto heels."
+        }
+      ]
+    }
+  ]
+}
