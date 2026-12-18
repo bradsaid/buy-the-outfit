@@ -1,5 +1,5 @@
 {
-  "_note": "Build order: the 50 most popular women on screen in 2026 (research/top_50_women_2026.json), then 25 more women with fashion-press credits (research/next_25_women_2026.json, ranks 51-75), then 25 men (research/top_25_men_2026.json). node scripts/status.js shows progress. Men's ranks restart at 1.",
+  "_note": "Build order: the 50 most popular women on screen in 2026 (research/top_50_women_2026.json), then 25 men (research/top_25_men_2026.json), then 25 more women (research/next_25_women_2026.json, ranks 51-75), then 100 more women (research/next_100_women_2026.json, ranks 76-175). node scripts/status.js shows progress. Men's ranks restart at 1.",
   "people": [
     {
       "rank": 1,
@@ -1179,6 +1179,1014 @@
       "recent_titles": [
         "The Rise and Fall of a Midwest Princess tour"
       ]
+    },
+    {
+      "rank": 76,
+      "slug": "jennifer-lopez",
+      "name": "Jennifer Lopez",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres, tours, and brand events the fashion press covers piece by piece.",
+      "recent_titles": [
+        "This Is Me... Now"
+      ]
+    },
+    {
+      "rank": 77,
+      "slug": "rihanna",
+      "name": "Rihanna",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Savage X Fenty shows and public appearances the fashion press names by brand.",
+      "recent_titles": [
+        "Savage X Fenty"
+      ]
+    },
+    {
+      "rank": 78,
+      "slug": "beyonce",
+      "name": "Beyoncé",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Cowboy Carter tour and awards appearances. Footwear News and Vogue name the clothes and shoes.",
+      "recent_titles": [
+        "Cowboy Carter tour"
+      ]
+    },
+    {
+      "rank": 79,
+      "slug": "lady-gaga",
+      "name": "Lady Gaga",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Mayhem tour, premieres, and awards. Fashion press covers the stage and carpet looks.",
+      "recent_titles": [
+        "Mayhem",
+        "Joker: Folie à Deux"
+      ]
+    },
+    {
+      "rank": 80,
+      "slug": "miley-cyrus",
+      "name": "Miley Cyrus",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and premiere dressing the fashion press covers.",
+      "recent_titles": [
+        "Something Beautiful"
+      ]
+    },
+    {
+      "rank": 81,
+      "slug": "katie-holmes",
+      "name": "Katie Holmes",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Street style and fashion-week appearances the press photographs often.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 82,
+      "slug": "sarah-jessica-parker",
+      "name": "Sarah Jessica Parker",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "And Just Like That and fashion events. The press names shoes and bags.",
+      "recent_titles": [
+        "And Just Like That"
+      ]
+    },
+    {
+      "rank": 83,
+      "slug": "victoria-beckham",
+      "name": "Victoria Beckham",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Her own label's shows and front-row appearances.",
+      "recent_titles": [
+        "Victoria Beckham"
+      ]
+    },
+    {
+      "rank": 84,
+      "slug": "jessica-alba",
+      "name": "Jessica Alba",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and brand events the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 85,
+      "slug": "priyanka-chopra",
+      "name": "Priyanka Chopra",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres, the Met Gala, and fashion weeks.",
+      "recent_titles": [
+        "Met Gala",
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 86,
+      "slug": "zoe-kravitz",
+      "name": "Zoë Kravitz",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Saint Laurent appearances. Footwear News names the shoes.",
+      "recent_titles": [
+        "Blink Twice",
+        "Saint Laurent"
+      ]
+    },
+    {
+      "rank": 87,
+      "slug": "jennifer-lawrence",
+      "name": "Jennifer Lawrence",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Dior appearances the fashion press covers.",
+      "recent_titles": [
+        "Dior"
+      ]
+    },
+    {
+      "rank": 88,
+      "slug": "natalie-portman",
+      "name": "Natalie Portman",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Dior appearances. Fashion press names the gowns and shoes.",
+      "recent_titles": [
+        "Dior"
+      ]
+    },
+    {
+      "rank": 89,
+      "slug": "cate-blanchett",
+      "name": "Cate Blanchett",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres, awards, and Giorgio Armani appearances.",
+      "recent_titles": [
+        "Giorgio Armani"
+      ]
+    },
+    {
+      "rank": 90,
+      "slug": "angelina-jolie",
+      "name": "Angelina Jolie",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 91,
+      "slug": "penelope-cruz",
+      "name": "Penélope Cruz",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Chanel appearances.",
+      "recent_titles": [
+        "Chanel"
+      ]
+    },
+    {
+      "rank": 92,
+      "slug": "salma-hayek",
+      "name": "Salma Hayek",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Gucci appearances the fashion press covers.",
+      "recent_titles": [
+        "Gucci"
+      ]
+    },
+    {
+      "rank": 93,
+      "slug": "eva-longoria",
+      "name": "Eva Longoria",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Cannes and premiere dressing the fashion press covers.",
+      "recent_titles": [
+        "Cannes"
+      ]
+    },
+    {
+      "rank": 94,
+      "slug": "sofia-vergara",
+      "name": "Sofía Vergara",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 95,
+      "slug": "demi-moore",
+      "name": "Demi Moore",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "The Substance awards run and premieres. Fashion press names the looks.",
+      "recent_titles": [
+        "The Substance"
+      ]
+    },
+    {
+      "rank": 96,
+      "slug": "kerry-washington",
+      "name": "Kerry Washington",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 97,
+      "slug": "lupita-nyongo",
+      "name": "Lupita Nyong'o",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards. Fashion press names the gowns and shoes.",
+      "recent_titles": []
+    },
+    {
+      "rank": 98,
+      "slug": "viola-davis",
+      "name": "Viola Davis",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards appearances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 99,
+      "slug": "halle-berry",
+      "name": "Halle Berry",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 100,
+      "slug": "tracee-ellis-ross",
+      "name": "Tracee Ellis Ross",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and fashion events. The press names the clothes.",
+      "recent_titles": []
+    },
+    {
+      "rank": 101,
+      "slug": "emma-watson",
+      "name": "Emma Watson",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and fashion-week appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 102,
+      "slug": "keira-knightley",
+      "name": "Keira Knightley",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Chanel appearances.",
+      "recent_titles": [
+        "Chanel"
+      ]
+    },
+    {
+      "rank": 103,
+      "slug": "saoirse-ronan",
+      "name": "Saoirse Ronan",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 104,
+      "slug": "carey-mulligan",
+      "name": "Carey Mulligan",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 105,
+      "slug": "lily-james",
+      "name": "Lily James",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and fashion-week appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 106,
+      "slug": "vanessa-kirby",
+      "name": "Vanessa Kirby",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and fashion shows the press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 107,
+      "slug": "jodie-comer",
+      "name": "Jodie Comer",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 108,
+      "slug": "phoebe-dynevor",
+      "name": "Phoebe Dynevor",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Bridgerton press and fashion-week appearances.",
+      "recent_titles": [
+        "Bridgerton"
+      ]
+    },
+    {
+      "rank": 109,
+      "slug": "lily-rose-depp",
+      "name": "Lily-Rose Depp",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Chanel appearances. Footwear News names the shoes.",
+      "recent_titles": [
+        "The Idol",
+        "Chanel"
+      ]
+    },
+    {
+      "rank": 110,
+      "slug": "chloe-sevigny",
+      "name": "Chloë Sevigny",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and independent-film premieres the press covers.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 111,
+      "slug": "julianne-moore",
+      "name": "Julianne Moore",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Bottega Veneta appearances.",
+      "recent_titles": [
+        "Bottega Veneta"
+      ]
+    },
+    {
+      "rank": 112,
+      "slug": "gwyneth-paltrow",
+      "name": "Gwyneth Paltrow",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Goop events the fashion press covers.",
+      "recent_titles": [
+        "Goop"
+      ]
+    },
+    {
+      "rank": 113,
+      "slug": "cameron-diaz",
+      "name": "Cameron Diaz",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Public appearances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 114,
+      "slug": "drew-barrymore",
+      "name": "Drew Barrymore",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Talk-show and premiere appearances.",
+      "recent_titles": [
+        "The Drew Barrymore Show"
+      ]
+    },
+    {
+      "rank": 115,
+      "slug": "julia-roberts",
+      "name": "Julia Roberts",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 116,
+      "slug": "sandra-bullock",
+      "name": "Sandra Bullock",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and press tours.",
+      "recent_titles": []
+    },
+    {
+      "rank": 117,
+      "slug": "jessica-chastain",
+      "name": "Jessica Chastain",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards. Fashion press names the gowns.",
+      "recent_titles": []
+    },
+    {
+      "rank": 118,
+      "slug": "amy-adams",
+      "name": "Amy Adams",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 119,
+      "slug": "kristen-stewart",
+      "name": "Kristen Stewart",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and Chanel appearances. Footwear News names the shoes.",
+      "recent_titles": [
+        "Chanel"
+      ]
+    },
+    {
+      "rank": 120,
+      "slug": "brie-larson",
+      "name": "Brie Larson",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 121,
+      "slug": "elizabeth-olsen",
+      "name": "Elizabeth Olsen",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and press tours.",
+      "recent_titles": []
+    },
+    {
+      "rank": 122,
+      "slug": "amanda-seyfried",
+      "name": "Amanda Seyfried",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 123,
+      "slug": "rachel-brosnahan",
+      "name": "Rachel Brosnahan",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "The Marvelous Mrs. Maisel and premiere dressing.",
+      "recent_titles": [
+        "The Marvelous Mrs. Maisel"
+      ]
+    },
+    {
+      "rank": 124,
+      "slug": "emma-corrin",
+      "name": "Emma Corrin",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and fashion-week appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 125,
+      "slug": "mia-goth",
+      "name": "Mia Goth",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 126,
+      "slug": "cailee-spaeny",
+      "name": "Cailee Spaeny",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards appearances.",
+      "recent_titles": [
+        "Priscilla"
+      ]
+    },
+    {
+      "rank": 127,
+      "slug": "maika-monroe",
+      "name": "Maika Monroe",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 128,
+      "slug": "madelyn-cline",
+      "name": "Madelyn Cline",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and fashion events.",
+      "recent_titles": [
+        "Outer Banks"
+      ]
+    },
+    {
+      "rank": 129,
+      "slug": "chase-sui-wonders",
+      "name": "Chase Sui Wonders",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and fashion-week appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 130,
+      "slug": "rachel-sennott",
+      "name": "Rachel Sennott",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and press tours the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 131,
+      "slug": "joey-king",
+      "name": "Joey King",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 132,
+      "slug": "kiernan-shipka",
+      "name": "Kiernan Shipka",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and fashion-week appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 133,
+      "slug": "maude-apatow",
+      "name": "Maude Apatow",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Euphoria press and fashion events.",
+      "recent_titles": [
+        "Euphoria"
+      ]
+    },
+    {
+      "rank": 134,
+      "slug": "storm-reid",
+      "name": "Storm Reid",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and fashion-week appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 135,
+      "slug": "yara-shahidi",
+      "name": "Yara Shahidi",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and fashion events the press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 136,
+      "slug": "halle-bailey",
+      "name": "Halle Bailey",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and awards appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 137,
+      "slug": "chloe-bailey",
+      "name": "Chlöe Bailey",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and premiere dressing the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 138,
+      "slug": "tyla",
+      "name": "Tyla",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards, fashion weeks, and performances. Footwear News names the shoes.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 139,
+      "slug": "doja-cat",
+      "name": "Doja Cat",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards, fashion weeks, and performances the press covers.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 140,
+      "slug": "sza",
+      "name": "SZA",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Tour and awards appearances. Fashion press names the stage and carpet looks.",
+      "recent_titles": []
+    },
+    {
+      "rank": 141,
+      "slug": "megan-thee-stallion",
+      "name": "Megan Thee Stallion",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and performances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 142,
+      "slug": "cardi-b",
+      "name": "Cardi B",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and fashion-week appearances.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 143,
+      "slug": "doechii",
+      "name": "Doechii",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and performances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 144,
+      "slug": "karol-g",
+      "name": "Karol G",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Tour and awards appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 145,
+      "slug": "camila-cabello",
+      "name": "Camila Cabello",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and premiere appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 146,
+      "slug": "jennie-kim",
+      "name": "Jennie Kim",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and Chanel appearances. Footwear News names the shoes.",
+      "recent_titles": [
+        "Chanel",
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 147,
+      "slug": "lisa-manobal",
+      "name": "Lisa Manobal",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and Louis Vuitton appearances.",
+      "recent_titles": [
+        "Louis Vuitton",
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 148,
+      "slug": "rose",
+      "name": "Rosé",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and Saint Laurent appearances.",
+      "recent_titles": [
+        "Saint Laurent",
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 149,
+      "slug": "jisoo",
+      "name": "Jisoo",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and Dior appearances.",
+      "recent_titles": [
+        "Dior",
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 150,
+      "slug": "laufey",
+      "name": "Laufey",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Tour and awards appearances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 151,
+      "slug": "addison-rae",
+      "name": "Addison Rae",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and premiere appearances.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 152,
+      "slug": "madison-beer",
+      "name": "Madison Beer",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion events and premiere appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 153,
+      "slug": "renee-rapp",
+      "name": "Reneé Rapp",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Tour and premiere appearances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 154,
+      "slug": "kacey-musgraves",
+      "name": "Kacey Musgraves",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and tour appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 155,
+      "slug": "lainey-wilson",
+      "name": "Lainey Wilson",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and tour appearances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 156,
+      "slug": "naomi-campbell",
+      "name": "Naomi Campbell",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model and fashion-week regular.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 157,
+      "slug": "irina-shayk",
+      "name": "Irina Shayk",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model on 2025-2026 runways and at the shows she attends.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 158,
+      "slug": "vittoria-ceretti",
+      "name": "Vittoria Ceretti",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model and fashion-week regular.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 159,
+      "slug": "anok-yai",
+      "name": "Anok Yai",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model whose runway and carpet looks the press covers.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 160,
+      "slug": "alex-consani",
+      "name": "Alex Consani",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model on the major fashion-week runways.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 161,
+      "slug": "elsa-hosk",
+      "name": "Elsa Hosk",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model and fashion-week regular.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 162,
+      "slug": "rosie-huntington-whiteley",
+      "name": "Rosie Huntington-Whiteley",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and brand events the press covers.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 163,
+      "slug": "karlie-kloss",
+      "name": "Karlie Kloss",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and public appearances.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 164,
+      "slug": "ashley-graham",
+      "name": "Ashley Graham",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and brand events.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 165,
+      "slug": "paloma-elsesser",
+      "name": "Paloma Elsesser",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "A working model whose show appearances the fashion press covers.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 166,
+      "slug": "khloe-kardashian",
+      "name": "Khloé Kardashian",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion events and public appearances the press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 167,
+      "slug": "kourtney-kardashian",
+      "name": "Kourtney Kardashian",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion events and public appearances.",
+      "recent_titles": []
+    },
+    {
+      "rank": 168,
+      "slug": "kris-jenner",
+      "name": "Kris Jenner",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion events and public appearances the press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 169,
+      "slug": "paris-hilton",
+      "name": "Paris Hilton",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and brand events.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 170,
+      "slug": "nicky-hilton",
+      "name": "Nicky Hilton",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and brand events.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 171,
+      "slug": "meghan-markle",
+      "name": "Meghan Markle",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Public appearances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 172,
+      "slug": "kate-middleton",
+      "name": "Kate Middleton",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Public appearances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 173,
+      "slug": "amal-clooney",
+      "name": "Amal Clooney",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Premieres and public appearances the fashion press covers.",
+      "recent_titles": []
+    },
+    {
+      "rank": 174,
+      "slug": "serena-williams",
+      "name": "Serena Williams",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Fashion weeks and public appearances. The press names the clothes.",
+      "recent_titles": [
+        "Fashion weeks"
+      ]
+    },
+    {
+      "rank": 175,
+      "slug": "simone-biles",
+      "name": "Simone Biles",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Awards and public appearances the fashion press covers.",
+      "recent_titles": []
     }
   ]
 }
