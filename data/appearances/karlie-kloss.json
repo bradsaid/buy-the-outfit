@@ -1,0 +1,59 @@
+{
+  "celeb": "karlie-kloss",
+  "appearances": [
+    {
+      "date": "2026-10-17",
+      "event": "6th Annual Academy Museum Gala",
+      "place": "Academy Museum of Motion Pictures, Los Angeles",
+      "kind": "event",
+      "summary": "Wore a custom black Alaïa gown with black Gianvito Rossi Sofia Ballerina flats",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Sofia Ballerina flat",
+          "color": "Black",
+          "price": "$945 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/loafers-and-ballerinas/sofia-ballerina/G22489.10RIC.VITNERO.html",
+          "alt_urls": [],
+          "image_source": "https://www.gianvitorossi.com/dw/image/v2/BFQL_PRD/on/demandware.static/-/Sites-ggr-master-catalog/default/dwd50830aa/images/large/G22489.10RIC.VITNERO_1.jpg?sw=710&q=85",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/karlie-kloss-gianvito-rossi-repetto-luxury-ballet-flats-1239377662/",
+          "source_note": "Footwear News, Karlie Kloss at the 6th Annual Academy Museum Gala. Gianvito Rossi US lists the Sofia Ballerina in black calf leather, 10 mm heel, available, $945.",
+          "source_quote": "On her feet, the model opted for the Gianvito Rossi Sofia Ballerina flat in black.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-23",
+      "event": "Cannes Lions",
+      "place": "Cannes, France",
+      "kind": "event",
+      "summary": "Wore brown nubuck Jude Pirrie pumps at Cannes Lions",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jude",
+          "name": "Pirrie pumps",
+          "color": "Brown nubuck leather",
+          "price": "$590 (Dec 2026)",
+          "product_url": "https://thejude.com/products/pirrie-pump-brown-nubuck-leather?currency=USD",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/PIRRIE-PUMP-BROWN-NUBUCK--1web.jpg?v=1773229732",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/karlie-kloss-jude-haze-snakeskin-mules-1239085636/",
+          "source_note": "Footwear News, Karlie Kloss's Jude rotation, including brown nubuck Pirrie pumps at Cannes Lions. Jude's store shows the Pirrie Pump in brown nubuck leather in USD at $590, with several sizes in stock.",
+          "source_quote": "The multihyphenate has been quietly building a Jude rotation this year. At SXSW in March, Kloss styled Jude heels with a vintage Dolce & Gabbana dress. She returned to the label on June 15 in chocolate leather Haze pumps with a Tove spring 2026 look, then wore brown nubuck Pirrie pumps at Cannes Lions eight days later.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

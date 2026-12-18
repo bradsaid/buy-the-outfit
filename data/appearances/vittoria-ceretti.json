@@ -1,0 +1,32 @@
+{
+  "celeb": "vittoria-ceretti",
+  "appearances": [
+    {
+      "date": "2026-11-07",
+      "event": "LACMA Art+Film Gala 2026",
+      "place": "Los Angeles County Museum of Art, Los Angeles",
+      "kind": "event",
+      "summary": "Wore black Giuseppe Zanotti Guepiere mesh pumps with an elongated pointed toe and a custom black Gucci off-the-shoulder gown",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Giuseppe Zanotti",
+          "name": "Guepiere Pump 105",
+          "color": "Black mesh with black leather trim",
+          "price": "$995 (Dec 2026)",
+          "product_url": "https://www.giuseppezanotti.com/en-us/products/guepiere-pump-105-i660006001",
+          "image_source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/d944c4a7766119b8a3c2db58b81894660eb8a68d_I660006001_A.jpg?v=1784550589",
+          "source": "https://wwd.com/footwear-news/shoe-trends/vittoria-ceretti-giuseppe-zanotti-pumps-lacma-gala-2026-1239406534/",
+          "source_note": "Footwear News, Nov 2026, Vittoria Ceretti at the 2026 LACMA Art+Film Gala",
+          "source_quote": "She wore a classic pair of Giuseppe Zanotti Guepiere Pump 105, which featured sheer black mesh paneling with a black leather trim."
+        }
+      ]
+    }
+  ]
+}

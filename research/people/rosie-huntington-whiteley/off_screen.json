@@ -1,0 +1,33 @@
+{
+  "celeb": "rosie-huntington-whiteley",
+  "appearances": [
+    {
+      "celeb": "rosie-huntington-whiteley",
+      "date": "2026-09-29",
+      "event": "Saint Laurent spring 2027 show, Paris Fashion Week",
+      "place": "Fontaine du Trocadéro, Paris",
+      "kind": "fashion show",
+      "summary": "Wore black Saint Laurent Romy slingback pumps front row at the Saint Laurent show",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Saint Laurent",
+          "name": "Romy Slingback Pumps",
+          "color": "Black",
+          "price": "$3,600 (Dec 2026)",
+          "product_url": "https://coveti.com/product/romy-slingback-pumps-in-tpu-satin-and-patent-leather/",
+          "alt_urls": [],
+          "image_source": "https://coveti.com/wp-content/uploads/2026/10/Saint-Laurent-Romy-Slingback-Pumps-in-Tpu-Satin-and-Patent-Leather-white.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/celebrity-shoes-paris-fashion-week-spring-2027-photos-1239300546/",
+          "source_note": "Footwear News gallery, Rosie Huntington-Whiteley at the Saint Laurent spring 2027 show. Coveti lists the Saint Laurent Romy Slingback Pumps in TPU, satin and patent leather, colour Ivory and Black, in USD, shipping to the US, all sizes in stock. Moda Operandi lists the black pair as preorder only. YSL US returned 403. A separate Footwear News gallery hedged the same look as “appeared to be wearing”.",
+          "source_quote": "She wore the Saint Laurent Romy Slingback Pumps in black.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

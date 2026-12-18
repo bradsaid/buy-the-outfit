@@ -1,0 +1,33 @@
+{
+  "celeb": "ashley-graham",
+  "appearances": [
+    {
+      "celeb": "ashley-graham",
+      "date": "2026-03-05",
+      "event": "Isabel Marant fall 2026 show, Paris Fashion Week",
+      "place": "Palais de Tokyo, Paris",
+      "kind": "fashion show",
+      "summary": "Wore a leather jacket and thigh-high slit skirt with Isabel Marant gold Pafya sequin pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Isabel Marant",
+          "name": "Pafya sequin pumps",
+          "color": "Light gold",
+          "price": "$1,500 (Dec 2026)",
+          "product_url": "https://us.isabelmarant.com/products/es0079fbd3a27s12lg-pafya-pumps-light-gold",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0862/6926/4191/files/26AES0079FB-D3A27S-12LG-A.jpg?v=1781578966",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/ashley-graham-best-shoes-2026-photos-1239364156/",
+          "source_note": "Footwear News gallery, Ashley Graham at the Isabel Marant fall 2026 show in Paris. Isabel Marant US lists the Pafya Pumps in light gold, a sequin slingback pump, with size 38 in stock, $1,500.",
+          "source_quote": "Ashley Graham went for an edgy and playful style at the Isabel Marant fashion show as part of Paris Fashion Week fall 2026 held at Palais de Tokyo on March 5, 2026. She paird a leather jacket and thigh-high slit skirt with the French luxury label’s gold Pafya sequin pumps.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

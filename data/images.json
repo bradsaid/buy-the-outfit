@@ -2324,6 +2324,41 @@
       "h": 512,
       "source": "https://cdn.modaoperandi.com/assets/images/products/1032172/677559/medium_jimmy-choo-white-elsy-70.jpg?_v=0",
       "fetched": "2026-12-18"
+    },
+    "https://www.giuseppezanotti.com/en-us/products/guepiere-pump-105-i660006001": {
+      "image": "products/giuseppe-zanotti-guepiere-pump-105-a0030e.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0993/9501/0943/files/d944c4a7766119b8a3c2db58b81894660eb8a68d_I660006001_A.jpg?v=1784550589",
+      "fetched": "2026-12-18"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/loafers-and-ballerinas/sofia-ballerina/G22489.10RIC.VITNERO.html": {
+      "image": "products/gianvito-rossi-sofia-ballerina-flat-454791.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/dw/image/v2/BFQL_PRD/on/demandware.static/-/Sites-ggr-master-catalog/default/dwd50830aa/images/large/G22489.10RIC.VITNERO_1.jpg?sw=710&q=85",
+      "fetched": "2026-12-18"
+    },
+    "https://thejude.com/products/pirrie-pump-brown-nubuck-leather?currency=USD": {
+      "image": "products/jude-pirrie-pumps-48e8ba.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/PIRRIE-PUMP-BROWN-NUBUCK--1web.jpg?v=1773229732",
+      "fetched": "2026-12-18"
+    },
+    "https://us.isabelmarant.com/products/es0079fbd3a27s12lg-pafya-pumps-light-gold": {
+      "image": "products/isabel-marant-pafya-sequin-pumps-403294.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0862/6926/4191/files/26AES0079FB-D3A27S-12LG-A.jpg?v=1781578966",
+      "fetched": "2026-12-18"
+    },
+    "https://coveti.com/product/romy-slingback-pumps-in-tpu-satin-and-patent-leather/": {
+      "image": "products/saint-laurent-romy-slingback-pumps-bb30b0.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://coveti.com/wp-content/uploads/2026/10/Saint-Laurent-Romy-Slingback-Pumps-in-Tpu-Satin-and-Patent-Leather-white.jpg",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {
