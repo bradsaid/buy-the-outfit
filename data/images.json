@@ -2219,6 +2219,69 @@
       "h": 600,
       "source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5I0/5I013E/069F0D27/5I013E_069_F0D27_F_M055_SLR.jpg",
       "fetched": "2026-12-18"
+    },
+    "https://www.lesilla.com/en-us/products/futura-pump-120-mm-black-4168g100bxppnem001": {
+      "image": "products/le-silla-futura-pumps-120mm-3735de.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0968/3297/9274/files/4168G100BXPPNEM001_SCARPA_FUTURA_NEMESI_NERO_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.josephstores.com/products/clou5071-millenium-100-1260501": {
+      "image": "products/christian-louboutin-millenium-100mm-strappy-sandals-20d067.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0065/0647/9734/files/cl1_f7e59586-9c49-4217-9ca3-10e65dbef32f.png",
+      "fetched": "2026-12-18"
+    },
+    "https://www.valentino.com/en-us/product-open-toe-r%C3%A9v%C3%A9l%C3%A9-suede-pumps-105mm-WS0PG5UHG_AXH": {
+      "image": "products/valentino-open-toe-revele-pumps-105mm-36c06b.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/a6647c1d-a3e2-43ea-98f5-5cd7b7c44bc7/ihqstx/std/800x0/Open-Toe-Revele-Suede-Pumps-105Mm?quality=80&format=jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.stevemadden.com/products/morals-wheat-nubuck": {
+      "image": "products/steve-madden-morals-wheat-nubuck-bootie-1615d6.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_MORALS_WHEAT-NUBUCK_01.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.stevemadden.com/products/larina-pink-satin": {
+      "image": "products/steve-madden-larina-pink-satin-heel-091125.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_LARINA_PINK-SATIN.jpg?v=1753461709",
+      "fetched": "2026-12-18"
+    },
+    "https://www.maison-alaia.com/en-us/product/pumps-slingbacks/strappy-pumps-in-mesh-AA3E1031A063010.html": {
+      "image": "products/alaia-strappy-pumps-in-mesh-b8e7c3.jpg",
+      "w": 338,
+      "h": 600,
+      "source": "https://www.maison-alaia.com/dw/image/v2/BKHJ_PRD/on/demandware.static/-/Sites-alaia-master/default/dw5e6c818a/images/all-images/AA3E1031A063010/5v-l4m1PSW-WYcFM9mby2A_c5561306.png?sw=1000&q=90",
+      "fetched": "2026-12-18"
+    },
+    "https://www.robertocavalli.com/en-us/women/shoes/pumps/animal-print-leather-pumps-with-snake-detail--WKS009-PZS02-00504.html": {
+      "image": "products/roberto-cavalli-animal-print-leather-pumps-with-snake-detail-4829cc.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://www.robertocavalli.com/on/demandware.static/-/Sites-50/default/dwe78668a0/images/zoom/WKS009PZS0200504_ECOM_STILL.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://flordemariacollection.com/products/becky-white-peep-toe-heeled-mules": {
+      "image": "products/flor-de-maria-peep-toe-heeled-mules-ab76c9.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0060/1800/7129/files/peeptoemules.jpg?v=1783487380",
+      "fetched": "2026-12-18"
+    },
+    "https://paristexasbrand.com/products/mules-in-pvc-mirror-leather-silverpx836xpvcmtrasparente-08argento": {
+      "image": "products/paris-texas-lidia-mules-38c4a9.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0582/0481/5407/files/PX836XPVCMTRASPARENTE-08ARGENTO_1.jpg?v=1765371123",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

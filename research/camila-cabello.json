@@ -1,0 +1,33 @@
+{
+  "celeb": "camila-cabello",
+  "appearances": [
+    {
+      "celeb": "camila-cabello",
+      "date": "2026-11-12",
+      "event": "27th Annual Latin Grammy Awards",
+      "place": "MGM Grand Garden Arena, Las Vegas",
+      "kind": "award show",
+      "summary": "Presented Record of the Year in a Simone Rocha lingerie-inspired pink set with metallic silver Paris Texas Lidia mules and a rosary anklet",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Paris Texas",
+          "name": "Lidia Mules",
+          "color": "Metallic Silver",
+          "price": "$795 (Dec 2026)",
+          "product_url": "https://paristexasbrand.com/products/mules-in-pvc-mirror-leather-silverpx836xpvcmtrasparente-08argento",
+          "image_source": "https://cdn.shopify.com/s/files/1/0582/0481/5407/files/PX836XPVCMTRASPARENTE-08ARGENTO_1.jpg?v=1765371123",
+          "source": "https://wwd.com/footwear-news/shoe-trends/camila-cabello-lidia-mules-rosary-anklet-latin-grammys-1239416664/",
+          "source_note": "Footwear News, Nov 2026, Camila Cabello at the 2026 Latin Grammy Awards",
+          "source_quote": "The singer wore a two-piece, lingerie-inspired look from the Simone Rocha Spring 2027 collection and paired her outfit with a simple-but-fashionable pair of Paris Texas ’ Lidia mules."
+        }
+      ]
+    }
+  ]
+}

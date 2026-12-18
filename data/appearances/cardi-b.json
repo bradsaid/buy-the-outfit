@@ -1,0 +1,59 @@
+{
+  "celeb": "cardi-b",
+  "appearances": [
+    {
+      "date": "2026-09-25",
+      "event": "The Attico Spring 2027 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "summary": "Wore optical white Alaïa strappy mesh pumps with an archival pale pink Attico jacket and ribbon skirt",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Alaïa",
+          "name": "Strappy Pumps in Mesh",
+          "color": "Optical White",
+          "price": "$1,450 (Dec 2026)",
+          "product_url": "https://www.maison-alaia.com/en-us/product/pumps-slingbacks/strappy-pumps-in-mesh-AA3E1031A063010.html",
+          "image_source": "https://www.maison-alaia.com/dw/image/v2/BKHJ_PRD/on/demandware.static/-/Sites-alaia-master/default/dw5e6c818a/images/all-images/AA3E1031A063010/5v-l4m1PSW-WYcFM9mby2A_c5561306.png?sw=1000&q=90",
+          "source": "https://wwd.com/footwear-news/shoe-trends/cardi-b-italy-shoe-moments-milan-fashion-week-1239302992/",
+          "source_note": "Footwear News, Oct 2026, Cardi B's shoe moments during Milan Fashion Week",
+          "source_quote": "She opted for the Alaïa Strappy Pumps in mesh in the color optical white as the finishing touch for her look."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "event": "Roberto Cavalli Spring 2027 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "summary": "Sat front row in leopard-print Roberto Cavalli pumps with a gold snake detail on the heel, with a tiger-print fur-trimmed coat and fishnet tights",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Roberto Cavalli",
+          "name": "Animal-Print Leather Pumps with Snake Detail",
+          "color": "Leopard (Natural)",
+          "price": "$1,695 (Dec 2026)",
+          "product_url": "https://www.robertocavalli.com/en-us/women/shoes/pumps/animal-print-leather-pumps-with-snake-detail--WKS009-PZS02-00504.html",
+          "image_source": "https://www.robertocavalli.com/on/demandware.static/-/Sites-50/default/dwe78668a0/images/zoom/WKS009PZS0200504_ECOM_STILL.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/cardi-b-leopard-snake-pumps-roberto-cavalli-milan-1239261668/",
+          "source_note": "Footwear News, Sep 2026, Cardi B at the Roberto Cavalli spring 2027 show in Milan",
+          "source_quote": "The “Bodak Yellow” singer slipped her feet into the Roberto Cavalli animal-print leather pumps with a snake detail that climbs up the heel."
+        }
+      ]
+    }
+  ]
+}

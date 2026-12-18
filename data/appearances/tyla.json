@@ -1,0 +1,32 @@
+{
+  "celeb": "tyla",
+  "appearances": [
+    {
+      "date": "2026-05-04",
+      "event": "2026 Met Gala",
+      "place": "Metropolitan Museum of Art, New York",
+      "kind": "red carpet",
+      "summary": "Wore a custom Valentino peacock look with aquamarine open-toe Révélé pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Valentino",
+          "name": "Open Toe Révélé Pumps 105mm",
+          "color": "Aquamarine",
+          "price": "$1,100 (Dec 2026)",
+          "product_url": "https://www.valentino.com/en-us/product-open-toe-r%C3%A9v%C3%A9l%C3%A9-suede-pumps-105mm-WS0PG5UHG_AXH",
+          "alt_urls": [],
+          "image_source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/a6647c1d-a3e2-43ea-98f5-5cd7b7c44bc7/ihqstx/std/800x0/Open-Toe-Revele-Suede-Pumps-105Mm?quality=80&format=jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/tyla-met-gala-2026-valentino-shoes-1238937632/",
+          "source_note": "Footwear News, Tyla on the red carpet at the 2026 Met Gala. Valentino US lists the aquamarine Open Toe Révélé Suede Pumps 105mm as in stock.",
+          "source_quote": "The singer showed off one of Valentino Garavani’s latest shoe designs. She wore the Open Toe Révélé Pumps 105mm, opting for the aquamarine shade.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

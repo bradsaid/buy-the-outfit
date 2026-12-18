@@ -1,0 +1,33 @@
+{
+  "celeb": "megan-thee-stallion",
+  "appearances": [
+    {
+      "celeb": "megan-thee-stallion",
+      "date": "2026-06-28",
+      "event": "\"Love Island USA\" Season 8 guest appearance (episode 23)",
+      "place": "",
+      "kind": "talk show",
+      "summary": "Made a bombshell entrance on Love Island USA in pink satin Steve Madden Larina lace-up heels with a lavender bodysuit",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Steve Madden",
+          "name": "Larina Pink Satin Heel",
+          "color": "Pink Satin",
+          "price": "$119.95 (Dec 2026)",
+          "product_url": "https://www.stevemadden.com/products/larina-pink-satin",
+          "image_source": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_LARINA_PINK-SATIN.jpg?v=1753461709",
+          "source": "https://wwd.com/footwear-news/shoe-trends/celebrities-steve-madden-sza-megan-thee-stallion-1239050709/",
+          "source_note": "Footwear News, Jul 2026, celebrities wearing Steve Madden shoes",
+          "source_quote": "Megan Thee Stallion made her bombshell entrance on “Love Island USA” on episode 23 of Season Eight on Sunday wearing Steve Madden ’s bestselling Larina pink satin heel."
+        }
+      ]
+    }
+  ]
+}

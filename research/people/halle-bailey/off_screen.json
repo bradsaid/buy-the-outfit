@@ -1,0 +1,33 @@
+{
+  "celeb": "halle-bailey",
+  "appearances": [
+    {
+      "celeb": "halle-bailey",
+      "date": "2026-11-12",
+      "event": "2026 GQ Men of the Year",
+      "place": "Chateau Marmont, Los Angeles",
+      "kind": "red carpet",
+      "summary": "Wore an all-black leather coat dress with black Le Silla Futura pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Le Silla",
+          "name": "Futura Pumps 120mm",
+          "color": "Black",
+          "price": "$1,132 (Dec 2026)",
+          "product_url": "https://www.lesilla.com/en-us/products/futura-pump-120-mm-black-4168g100bxppnem001",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0968/3297/9274/files/4168G100BXPPNEM001_SCARPA_FUTURA_NEMESI_NERO_1.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/halle-bailey-le-silla-futura-pump-2026-gq-men-of-the-year-1239416105/",
+          "source_note": "Footwear News, Halle Bailey on the red carpet at the 2026 GQ Men of the Year at Chateau Marmont. Le Silla US product page is live and in stock in black semi-gloss lambskin, 120 mm.",
+          "source_quote": "She opted for the daring Le Silla Futura Pumps 120mm, which retail for $1,132, in black.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

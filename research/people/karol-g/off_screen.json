@@ -1,0 +1,33 @@
+{
+  "celeb": "karol-g",
+  "appearances": [
+    {
+      "celeb": "karol-g",
+      "date": "2026-11-12",
+      "event": "27th Annual Latin Grammy Awards",
+      "place": "MGM Grand Garden Arena, Las Vegas",
+      "kind": "award show",
+      "summary": "Wore white Flor de Maria peep-toe heeled mules with a Celia Kritharioti fall 2026 couture gown",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Flor de Maria",
+          "name": "Peep-Toe Heeled Mules",
+          "color": "White (Optic White patent)",
+          "price": "$449 (Dec 2026)",
+          "product_url": "https://flordemariacollection.com/products/becky-white-peep-toe-heeled-mules",
+          "image_source": "https://cdn.shopify.com/s/files/1/0060/1800/7129/files/peeptoemules.jpg?v=1783487380",
+          "source": "https://wwd.com/footwear-news/shoe-trends/karol-g-flor-de-maria-white-mules-2026-latin-grammy-awards-1239414872/",
+          "source_note": "Footwear News, Nov 2026, Karol G at the 2026 Latin Grammy Awards",
+          "source_quote": "The Colombian singer wore a dress from Celia Kritharioti’s fall 2026 couture collection, completing the look with the Flor de Maria peep-toe heeled mules in white."
+        }
+      ]
+    }
+  ]
+}

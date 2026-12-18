@@ -1,0 +1,33 @@
+{
+  "celeb": "sza",
+  "appearances": [
+    {
+      "celeb": "sza",
+      "date": "2026-06-28",
+      "event": "2026 BET Awards",
+      "place": "Los Angeles",
+      "kind": "award show",
+      "summary": "Wore Steve Madden Morals wheat nubuck booties with multicolored puffed pants",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Steve Madden",
+          "name": "Morals wheat nubuck bootie",
+          "color": "Wheat nubuck",
+          "price": "$169.95 (Dec 2026)",
+          "product_url": "https://www.stevemadden.com/products/morals-wheat-nubuck",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_MORALS_WHEAT-NUBUCK_01.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/celebrities-steve-madden-sza-megan-thee-stallion-1239050709/",
+          "source_note": "Footwear News, SZA at the 2026 BET Awards in Los Angeles. Steve Madden US lists the Morals wheat nubuck bootie, 4 inch heel, in stock.",
+          "source_quote": "SZA attended the BET Awards in Los Angeles on Sunday, with one of her event looks accented by Steve Madden’s Morals wheat nubuck bootie.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

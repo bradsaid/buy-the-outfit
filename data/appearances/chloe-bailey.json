@@ -1,0 +1,34 @@
+{
+  "celeb": "chloe-bailey",
+  "appearances": [
+    {
+      "date": "2026-04-02",
+      "event": "You, Me & Tuscany screening",
+      "place": "Steven Spielberg Theater, Universal Lot, Los Angeles",
+      "kind": "premiere",
+      "summary": "Wore a brown Monse draped maxidress with gold Christian Louboutin Millenium sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Millenium 100mm strappy sandals",
+          "color": "Antic gold",
+          "price": "$906.99 (Dec 2026)",
+          "product_url": "https://www.josephstores.com/products/clou5071-millenium-100-1260501",
+          "alt_urls": [
+            "https://www.bluefly.com/products/10007_1313653527"
+          ],
+          "image_source": "https://cdn.shopify.com/s/files/1/0065/0647/9734/files/cl1_f7e59586-9c49-4217-9ca3-10e65dbef32f.png",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/chloe-bailey-halle-bailey-le-silla-louboutin-los-angeles-1238873566/",
+          "source_note": "Footwear News, Chloe Bailey at the Universal Pictures screening of You, Me & Tuscany in Los Angeles. Joseph stores US lists the Millenium 100 mm in antic gold python-embossed laminated calf leather, with sizes in stock.",
+          "source_quote": "On her feet, she wore a pair of Christian Louboutin’s Millenium 100mm strappy sandals. The heels are made from gold calf leather and retail $1,295.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}
