@@ -1,0 +1,35 @@
+{
+  "celeb": "joey-king",
+  "appearances": [
+    {
+      "celeb": "joey-king",
+      "date": "2026-08-26",
+      "event": "\"Practical Magic 2\" press tour stop at BBC Radio Studios, London",
+      "place": "BBC Radio Studios, London",
+      "kind": "press tour",
+      "summary": "Wore black Gianvito Rossi Eden sandals with an all-black lace look while promoting Practical Magic 2",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [
+            "https://www.shopbop.com/eden-sandal-gianvito-rossi/vp/v=1/1567982282.htm?colorSin=2009391782"
+          ],
+          "brand": "Gianvito Rossi",
+          "name": "Eden Sandals",
+          "color": "Black",
+          "price": "$1,395 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/eden/G32807.95RIC.NAPNERO.html",
+          "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dwf78167ba/images/large/G32807.95RIC.NAPNERO_1.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/joey-king-practical-magic-2-gianvito-rossi-sandal-heels-1239164106/",
+          "source_note": "Footwear News, Aug 2026, Joey King promoting Practical Magic 2 in London",
+          "source_quote": "Joey King was spotted outside the BBC Radio Studios in London on Wednesday, where she is promoting “Practical Magic 2.” In a slight nod to method dressing, she went for a witchy vibe in an all-black lace look, paired with Gianvito Rossi Eden sandals."
+        }
+      ]
+    }
+  ]
+}

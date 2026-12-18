@@ -1,0 +1,32 @@
+{
+  "celeb": "madelyn-cline",
+  "appearances": [
+    {
+      "date": "2026-04-21",
+      "event": "Forbes 30 Under 30 Summit",
+      "place": "Phoenix",
+      "kind": "event",
+      "summary": "Wore a cheetah-print Posse minidress with black patent Paris Texas Lidia mules",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Paris Texas",
+          "name": "patent leather Lidia mules",
+          "color": "Black patent leather",
+          "price": "$745 (Dec 2026)",
+          "product_url": "https://us.paristexasbrand.com/products/black-patent-leather-mule-px1141xvn01i25nero",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0582/0481/5407/files/PX1141XVN01I25NERO_01.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/madelyn-cline-paris-texas-mules-forbes-30-under-30-summit-1238925348/",
+          "source_note": "Footwear News, Madelyn Cline Paris Texas mules at the Forbes 30 Under 30 Summit, Phoenix, April 21, 2026",
+          "source_quote": "Madelyn Cline joined a lineup of young talent at the Forbes 30 Under 30 Summit in Phoenix on Tuesday afternoon, arriving at the annual event in sleek black mules from Paris Texas alongside a cheetah print Posse minidress. The “Outer Banks” star opted for Paris Texas’ patent leather Lidia silhouette",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

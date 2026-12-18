@@ -2177,6 +2177,48 @@
       "h": 600,
       "source": "https://cdn.modaoperandi.com/assets/images/products/1070846/719790/large_givenchy-black-boudoir-bow-sandals.jpg?_v=1770916301",
       "fetched": "2026-12-18"
+    },
+    "https://www.valentino.com/en-us/product-open-toe-r%C3%A9v%C3%A9l%C3%A9-suede-pumps-105mm-WS0PG5UHG_6LP": {
+      "image": "products/valentino-open-toe-revele-suede-pumps-dfbfc0.jpg",
+      "w": 375,
+      "h": 600,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1074170/723390/valentino-black-open-toe-vg-revele-t-105-camoscio-polymeric-material-a-brass-log.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/eden/G32807.95RIC.NAPNERO.html": {
+      "image": "products/gianvito-rossi-eden-sandals-876adb.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dwf78167ba/images/large/G32807.95RIC.NAPNERO_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://andreawazen.com/products/demi-patent-105-black": {
+      "image": "products/andrea-wazen-demi-heels-e627b8.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0757/7613/1305/files/demipatentblackcp.jpg?v=1761205549",
+      "fetched": "2026-12-18"
+    },
+    "https://us.paristexasbrand.com/products/black-patent-leather-mule-px1141xvn01i25nero": {
+      "image": "products/paris-texas-patent-leather-lidia-mules-b8ab7a.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0582/0481/5407/files/PX1141XVN01I25NERO_01.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.chloe.com/en-us/p/shoes/clogs/CH26W21T1T232.html": {
+      "image": "products/chloe-talis-platform-clogs-19b42c.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.chloe.com/dw/image/v2/BLMX_PRD/on/demandware.static/-/Sites-chloe-master/default/dw5a86b181/images/all-images/CH26W21T1T232/y7EjpEwYTAiKTgIGGxECGw_6deb9e4a.jpeg?sw=1440&sfrm=png&q=90",
+      "fetched": "2026-12-18"
+    },
+    "https://www.miumiu.com/us/en/p/patent-leather-slingbacks-with-buckles/5I013E_069_F0D27_F_M055": {
+      "image": "products/miu-miu-patent-leather-slingbacks-with-buckles-b6628c.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5I0/5I013E/069F0D27/5I013E_069_F0D27_F_M055_SLR.jpg",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

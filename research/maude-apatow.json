@@ -1,0 +1,61 @@
+{
+  "celeb": "maude-apatow",
+  "appearances": [
+    {
+      "celeb": "maude-apatow",
+      "date": "2026-10-01",
+      "event": "Chloé Spring 2027 show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "summary": "Wore Chloé Talis platform clogs in brown leather in the front row",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Chloé",
+          "name": "Talis Platform Clogs",
+          "color": "Brown (Somber Brown)",
+          "price": "$1,470 (Dec 2026)",
+          "product_url": "https://www.chloe.com/en-us/p/shoes/clogs/CH26W21T1T232.html",
+          "image_source": "https://www.chloe.com/dw/image/v2/BLMX_PRD/on/demandware.static/-/Sites-chloe-master/default/dw5a86b181/images/all-images/CH26W21T1T232/y7EjpEwYTAiKTgIGGxECGw_6deb9e4a.jpeg?sw=1440&sfrm=png&q=90",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/chloe-front-row-spring-2027-celebrity-shoes-photos-1239300982/",
+          "source_note": "Footwear News, Oct 2026, celebrity front row shoes at the Chloé spring 2027 show",
+          "source_quote": "The actress and daughter of Leslie Mann and Judd Apatow wore Chloé’s Talis Platform Clogs in brown leather."
+        }
+      ]
+    },
+    {
+      "celeb": "maude-apatow",
+      "date": "2026-10-04",
+      "event": "Miu Miu Spring 2027 show, Paris Fashion Week",
+      "place": "Palais d'Iéna, Paris",
+      "kind": "fashion show",
+      "summary": "Wore burgundy Miu Miu patent leather slingbacks with buckles in the front row",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Miu Miu",
+          "name": "Patent Leather Slingbacks with Buckles",
+          "color": "Burgundy (Crimson)",
+          "price": "$1,320 (Dec 2026)",
+          "product_url": "https://www.miumiu.com/us/en/p/patent-leather-slingbacks-with-buckles/5I013E_069_F0D27_F_M055",
+          "image_source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5I0/5I013E/069F0D27/5I013E_069_F0D27_F_M055_SLR.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/miu-miu-spring-2027-front-row-shoes-photos-1239313485/",
+          "source_note": "Footwear News, Oct 2026, celebrity front row shoes at the Miu Miu spring 2027 show",
+          "source_quote": "She wore the Miu Miu Patent Leather Slingbacks with Buckles in burgundy."
+        }
+      ]
+    }
+  ]
+}
