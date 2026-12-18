@@ -1,0 +1,62 @@
+{
+  "celeb": "simone-biles",
+  "appearances": [
+    {
+      "celeb": "simone-biles",
+      "date": "2026-07-15",
+      "event": "2026 ESPY Awards",
+      "place": "David H. Koch Theater, Lincoln Center, New York",
+      "kind": "award show",
+      "summary": "Wore a champagne high-low gown with Le Silla Gwen sandals in mirrored platinum",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Le Silla",
+          "name": "Gwen sandals",
+          "color": "Platinum (mirrored effect)",
+          "price": "$990 (Dec 2026)",
+          "product_url": "https://www.lesilla.com/en-us/products/gwen-sandal-120-mm-platinum-8603m100r1ppmra907",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0968/3297/9274/files/sandalo_effetto-specchio_platino_8603m100r1ppmir907_1a.jpg?v=1773744561",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/simone-biles-sandals-espy-awards-2026-1239067754/",
+          "source_note": "Footwear News, Simone Biles at the 2026 ESPY Awards. Le Silla's US store lists the Gwen Sandal 120 mm in platinum, described as mirrored-effect material in platinum tone, $990, sizes 35 to 42 in stock. Le Silla's own celebrity page for Simone Biles links this platinum Gwen to her July 2026 ESPY Awards appearance.",
+          "source_quote": "The gymnast popped on a pair of Le Silla Gwen sandals to the event.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "celeb": "simone-biles",
+      "date": "2026-05",
+      "event": "Met Gala after-party",
+      "place": "New York",
+      "kind": "event",
+      "summary": "Wore Le Silla Lola platform sandals in black, per Le Silla",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Le Silla",
+          "name": "Lola sandal 140 mm",
+          "color": "Black",
+          "price": "$1,132 (Dec 2026)",
+          "product_url": "https://www.lesilla.com/en-us/products/lola-sandal-140-mm-black-5715q100r1ppgsl001",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0968/3297/9274/files/5715Q100R1PPGSL001_sandalo_lola_kabir_nero_1.jpg?v=1784106989",
+          "status": "confirmed",
+          "source": "https://www.lesilla.com/en-us/blogs/celebrities/simone-biles",
+          "source_note": "Le Silla's official celebrity page for Simone Biles lists 'May - 2026 MET GALA AFTER PARTY' and links the Lola Sandal 140 mm in black. Le Silla US lists that sandal in black vinyl, 140 mm heel with 40 mm platform, $1,132, most sizes in stock.",
+          "source_quote": "May - 2026 MET GALA AFTER PARTY LOLA SANDAL 140 MM",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "brand_in_link": "https://www.lesilla.com/en-us/products/lola-sandal-140-mm-black-5715q100r1ppgsl001"
+        }
+      ]
+    }
+  ]
+}

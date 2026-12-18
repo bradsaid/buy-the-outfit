@@ -1,0 +1,33 @@
+{
+  "celeb": "meghan-markle",
+  "appearances": [
+    {
+      "celeb": "meghan-markle",
+      "date": "2026-10-15",
+      "event": "Visit to Nottingham, first official joint public appearance since returning to the UK",
+      "place": "Nottingham, England",
+      "kind": "event",
+      "summary": "Wore a plum-hued ensemble with Jennifer Chamandi Lorenzo 85 pumps in vintage port nappa leather",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jennifer Chamandi",
+          "name": "Lorenzo 85 pumps",
+          "color": "Vintage port nappa",
+          "price": "$865 (Dec 2026)",
+          "product_url": "https://www.jenniferchamandi.com/products/lorenzo-85-vintage-port-nappa?currency=USD",
+          "alt_urls": [],
+          "image_source": "https://www.jenniferchamandi.com/cdn/shop/files/LORENZO_85_NAPPA_VINTAGE_PORT_1fbb4e25-76fa-4492-8b1a-40874c0a7377.jpg?v=1794575207",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/meghan-markle-jennifer-chamandi-shoes-england-1239352243/",
+          "source_note": "Footwear News, Meghan Markle in Nottingham on her and Prince Harry's first official joint public appearance since moving back to the UK. The Jennifer Chamandi site with ?currency=USD shows the Lorenzo 85 in Vintage Port Nappa at $865, with sizes 36, 36.5, 37.5 and 40.5 in stock, and offers worldwide delivery with duties included.",
+          "source_quote": "The Duchess of Sussex stepped out in the Jennifer Chamandi 85 Lorenzo pumps in the vintage port nappa leather, which complemented her plum-hued ensemble.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

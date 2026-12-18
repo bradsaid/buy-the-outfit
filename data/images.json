@@ -2359,6 +2359,55 @@
       "h": 600,
       "source": "https://coveti.com/wp-content/uploads/2026/10/Saint-Laurent-Romy-Slingback-Pumps-in-Tpu-Satin-and-Patent-Leather-white.jpg",
       "fetched": "2026-12-18"
+    },
+    "https://larroude.com/products/b-larroude-x-nicolo-inna-mule-sand-satin": {
+      "image": "products/larroude-x-nicolo-beretta-inna-mule-3eac8e.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L517-INNA-SAND-0017_1.webp?v=1778263070",
+      "fetched": "2026-12-18"
+    },
+    "https://www.jenniferchamandi.com/products/lorenzo-85-vintage-port-nappa?currency=USD": {
+      "image": "products/jennifer-chamandi-lorenzo-85-pumps-ac33a0.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.jenniferchamandi.com/cdn/shop/files/LORENZO_85_NAPPA_VINTAGE_PORT_1fbb4e25-76fa-4492-8b1a-40874c0a7377.jpg?v=1794575207",
+      "fetched": "2026-12-18"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/pumps/gianvito-85/G24580.85RIC.VITNERO.html": {
+      "image": "products/gianvito-rossi-gianvito-85-pumps-47cd1c.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/dw/image/v2/BFQL_PRD/on/demandware.static/-/Sites-ggr-master-catalog/default/dwebbb301d/images/large/G24580.85RIC.VITNERO_1.jpg?sw=710&q=85",
+      "fetched": "2026-12-18"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/pumps/gianvito-105/G28470.15RIC.NAPBIAN.html": {
+      "image": "products/gianvito-rossi-gianvito-105-pumps-3f5961.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/dw/image/v2/BFQL_PRD/on/demandware.static/-/Sites-ggr-master-catalog/default/dwb3b66ad9/images/large/G28470.15RIC.NAPBIAN_1.jpg?sw=710&q=85",
+      "fetched": "2026-12-18"
+    },
+    "https://www.lanvin.com/en-us/woman/shoes/pumps/serenade-slingback-in-leather-FWPUMP17SZNAA261000.html": {
+      "image": "products/lanvin-serenade-slingback-in-leather-7ab06a.jpg",
+      "w": 476,
+      "h": 600,
+      "source": "https://www.lanvin.com/on/demandware.static/-/Sites-57/default/dwc5845dfc/images/zoom/FWPUMP17SZNAA26_1000_1.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.lesilla.com/en-us/products/gwen-sandal-120-mm-platinum-8603m100r1ppmra907": {
+      "image": "products/le-silla-gwen-sandals-79e5e5.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0968/3297/9274/files/sandalo_effetto-specchio_platino_8603m100r1ppmir907_1a.jpg?v=1773744561",
+      "fetched": "2026-12-18"
+    },
+    "https://www.lesilla.com/en-us/products/lola-sandal-140-mm-black-5715q100r1ppgsl001": {
+      "image": "products/le-silla-lola-sandal-140-mm-cd6873.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0968/3297/9274/files/5715Q100R1PPGSL001_sandalo_lola_kabir_nero_1.jpg?v=1784106989",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

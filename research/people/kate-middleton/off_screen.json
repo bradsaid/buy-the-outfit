@@ -1,0 +1,61 @@
+{
+  "celeb": "kate-middleton",
+  "appearances": [
+    {
+      "celeb": "kate-middleton",
+      "date": "2026-10-09",
+      "event": "Visit to The Commons, Belfast",
+      "place": "Belfast, Northern Ireland",
+      "kind": "event",
+      "summary": "Wore glossy black Gianvito Rossi Gianvito 85 pumps with a green and black Emilia Wickstead plaid skirt",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Gianvito 85 pumps",
+          "color": "Black leather",
+          "price": "$850 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/pumps/gianvito-85/G24580.85RIC.VITNERO.html",
+          "alt_urls": [],
+          "image_source": "https://www.gianvitorossi.com/dw/image/v2/BFQL_PRD/on/demandware.static/-/Sites-ggr-master-catalog/default/dwebbb301d/images/large/G24580.85RIC.VITNERO_1.jpg?sw=710&q=85",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/kate-middleton-gianvito-rossi-heels-shoe-collection-ireland-1239335305/",
+          "source_note": "Footwear News, Kate Middleton's Belfast visit. Gianvito Rossi US lists the Gianvito 85 in black calf leather (VITNERO), 85 mm heel, $850, with sizes 34 to 40.5 selectable.",
+          "source_quote": "For the royal visit, she wore the Gianvito Rossi Gianvito 85 . The classic style is a pointed-toe pump that has become the shoe brand’s signature style over the years.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "celeb": "kate-middleton",
+      "date": "2026-06-13",
+      "event": "Trooping the Colour",
+      "place": "London, England",
+      "kind": "event",
+      "summary": "Wore white Gianvito Rossi Gianvito 105 pumps with a powder-blue Catherine Walker coatdress",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Gianvito 105 pumps",
+          "color": "White nappa leather",
+          "price": "$850 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/pumps/gianvito-105/G28470.15RIC.NAPBIAN.html",
+          "alt_urls": [],
+          "image_source": "https://www.gianvitorossi.com/dw/image/v2/BFQL_PRD/on/demandware.static/-/Sites-ggr-master-catalog/default/dwb3b66ad9/images/large/G28470.15RIC.NAPBIAN_1.jpg?sw=710&q=85",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/kate-middleton-gianvito-rossi-white-trooping-the-colour-1239010602/",
+          "source_note": "Footwear News, Kate Middleton at Trooping the Colour 2026. Gianvito Rossi US lists the Gianvito 105 in white nappa leather (NAPBIAN), 105 mm heel, $850, with sizes 34 to 35.5, 39.5 and 40.5 selectable.",
+          "source_quote": "True to form, while staying within the ongoing white footwear trend, the royal still kept her shoe choice traditional, returning once again her go-to luxury footwear designer, Gianvito Rossi . She opted for the Italian brand’s reliable Gianvito 105 design, which she turns to often for public appearances.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

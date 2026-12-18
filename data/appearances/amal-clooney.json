@@ -1,0 +1,32 @@
+{
+  "celeb": "amal-clooney",
+  "appearances": [
+    {
+      "date": "2026-12-12",
+      "event": "Peace & Education Award ceremony",
+      "place": "Rome, Italy",
+      "kind": "event",
+      "summary": "Wore Lanvin Serenade slingbacks in black and white with a black Lanvin pleated dress while receiving the award with George Clooney",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Lanvin",
+          "name": "Serenade Slingback in Leather",
+          "color": "Black/White",
+          "price": "$1,290 (Dec 2026)",
+          "product_url": "https://www.lanvin.com/en-us/woman/shoes/pumps/serenade-slingback-in-leather-FWPUMP17SZNAA261000.html",
+          "alt_urls": [],
+          "image_source": "https://www.lanvin.com/on/demandware.static/-/Sites-57/default/dwc5845dfc/images/zoom/FWPUMP17SZNAA26_1000_1.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/amal-clooney-lanvin-serenade-slingbacks-george-clooney-rome-1239493331/",
+          "source_note": "Footwear News, Amal and George Clooney receiving the Peace & Education Award in Rome on Dec. 12. Lanvin US lists the Serenade Slingback in Leather, colour Black/White, 10 cm heel, $1,290, with sizes 37, 38, 39 and 40 orderable.",
+          "source_quote": "Stylish as ever, Amal attended in a pair of Lanvin heels in a two-toned style. The Serenade slingback silhouette currently retails for $1,290 and comes in a black and white color scheme.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

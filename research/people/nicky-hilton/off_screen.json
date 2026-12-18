@@ -1,0 +1,33 @@
+{
+  "celeb": "nicky-hilton",
+  "appearances": [
+    {
+      "celeb": "nicky-hilton",
+      "date": "2026-12-02",
+      "event": "40th annual Footwear News Achievement Awards",
+      "place": "Cipriani 25 Broadway, New York City",
+      "kind": "award show",
+      "summary": "Presented an award in champagne-colored Larroudé x Nicolò Beretta Inna satin mules with a sculptural curved heel, with a fawn-print AQUA x Nicky Hilton skirt set",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Larroudé x Nicolò Beretta",
+          "name": "Inna Mule",
+          "color": "Sand Satin (champagne)",
+          "price": "$450 (Dec 2026)",
+          "product_url": "https://larroude.com/products/b-larroude-x-nicolo-inna-mule-sand-satin",
+          "image_source": "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L517-INNA-SAND-0017_1.webp?v=1778263070",
+          "source": "https://wwd.com/footwear-news/shoe-trends/nicky-kathy-hilton-larroude-mules-fnaa-2026-1239479005/",
+          "source_note": "Footwear News, Dec 2026, Nicky Hilton Rothschild at the 40th annual FNAAs",
+          "source_quote": "Hilton wore the Inna Mule in Sand Satin from Larroudé’s ongoing collaboration with Italian footwear designer Nicolò Beretta ."
+        }
+      ]
+    }
+  ]
+}
