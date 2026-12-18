@@ -285,10 +285,6 @@
       "to": "/brands/"
     },
     {
-      "from": "/brands/adidas/",
-      "to": "/celebrities/inde-navarrette/"
-    },
-    {
       "from": "/brands/and-daughter/",
       "to": "/celebrities/tessa-thompson/"
     },
