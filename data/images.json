@@ -1974,6 +1974,20 @@
       "h": 600,
       "source": "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/4516036206/001/s3master/4516036206001-a-mxamargsofthxsu_normal.jpg",
       "fetched": "2026-12-18"
+    },
+    "https://bordergara.com/products/sl-2605-0472": {
+      "image": "products/saint-laurent-frankie-mules-93ab2b.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0625/5352/2404/files/sl-2605-0472.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.bluefly.com/products/10087_clu-brigittemule100-satblack-parent": {
+      "image": "products/jimmy-choo-brigitte-mules-ea90dd.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0248/3473/6191/files/53-jimmy-choo-brigittemule100satblack.jpg",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

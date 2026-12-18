@@ -1,0 +1,59 @@
+{
+  "celeb": "jennifer-lawrence",
+  "appearances": [
+    {
+      "date": "2026-11-17",
+      "event": "WWD 2026 Beauty Inc Awards",
+      "place": "Lavan Midtown, New York",
+      "kind": "award show",
+      "summary": "Wore a black tuxedo jacket and white feathered miniskirt with black Jimmy Choo Brigitte mules",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Brigitte Mules",
+          "color": "Black satin",
+          "price": "$871.87 (Dec 2026)",
+          "product_url": "https://www.bluefly.com/products/10087_clu-brigittemule100-satblack-parent",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0248/3473/6191/files/53-jimmy-choo-brigittemule100satblack.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/jennifer-lawrence-jordyn-woods-shoes-2026-beauty-inc-awards-1239424559/",
+          "source_note": "Footwear News, Jennifer Lawrence and Jordyn Woods shoes at the 2026 Beauty Inc Awards, Nov 17, 2026",
+          "source_quote": "This time, she went with a structured black tuxedo jacket with a white feathered miniskirt and wore it with the Jimmy Choo Brigitte mules, also in black. The Brigitte mule features a sculpted vamp and peep toe and are set on a 100mm stiletto heel.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "event": "The Hunger Games: Sunrise on the Reaping New York premiere",
+      "place": "Alice Tully Hall, New York",
+      "kind": "premiere",
+      "summary": "Wore black silk crepe satin Gianvito Rossi Sofia 95 mules with a black silk floral embroidered coat",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Sofia 95 Mules",
+          "color": "Black silk crepe satin",
+          "price": "$945 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10155.95RIC.CRENERO.html",
+          "alt_urls": [],
+          "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw2c3c1b9f/images/large/G10155.95RIC.CRENERO_1.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/jennifer-lawrence-gianvito-rossi-mules-hunger-games-1239420216/",
+          "source_note": "Footwear News, Jennifer Lawrence Gianvito Rossi mules at the Hunger Games premiere, Nov 16, 2026",
+          "source_quote": "Lawrence wore a pair of Gianvito Rossi’s Sofia 95 mules, which feature the brand’s signature Sofia heel. Lawrence’s pair are crafted from a black silk crepe satin and are designed with an elegant round-toe and a wide toe strap on the vamp that creates the appearance of a peep-toe.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

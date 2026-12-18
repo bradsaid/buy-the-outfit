@@ -1,0 +1,33 @@
+{
+  "celeb": "zoe-kravitz",
+  "appearances": [
+    {
+      "celeb": "zoe-kravitz",
+      "date": "2026-01-11",
+      "event": "83rd Golden Globe Awards",
+      "place": "The Beverly Hilton, Beverly Hills",
+      "kind": "award show",
+      "summary": "Wore a Saint Laurent custom gown with Saint Laurent Frankie mules in purple satin crepe",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Saint Laurent",
+          "name": "Frankie Mules",
+          "color": "Purple satin crepe (Parpul)",
+          "price": "$1,320 (Dec 2026)",
+          "product_url": "https://bordergara.com/products/sl-2605-0472",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0625/5352/2404/files/sl-2605-0472.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/zoe-kravitz-best-shoe-moments-in-2026-photos-1239470230/",
+          "source_note": "Footwear News gallery, Zoe Kravitz's Best Shoe Moments in 2026, Golden Globes, Jan 11, 2026",
+          "source_quote": "She wore a Saint Laurent custom gown with the Saint Laurent Frankie Mules in purple satin crepe.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}
