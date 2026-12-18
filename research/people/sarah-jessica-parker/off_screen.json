@@ -1,0 +1,33 @@
+{
+  "celeb": "sarah-jessica-parker",
+  "appearances": [
+    {
+      "celeb": "sarah-jessica-parker",
+      "date": "2026-01-13",
+      "event": "Today With Jenna & Sheinelle",
+      "place": "New York City",
+      "kind": "talk show",
+      "summary": "Wore black patent Aquazzura Love Affair 105 pumps with a soft pink Suzannah London Lucy dress",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Love Affair Pump 105",
+          "color": "Black Patent Leather",
+          "price": "$995 (Dec 2026)",
+          "product_url": "https://www.aquazzura.com/us_en/love-affair-pump-105-black-lvahigp0-pat-000",
+          "image_source": "https://media.aquazzura.com/media/catalog/product/L/V/LVAHIGP0-PAT-000_01.jpg?auto=compress",
+          "source": "https://wwd.com/footwear-news/shoe-trends/sarah-jessica-parker-aquazzura-love-affair-pumps-today-show-1238456335/",
+          "source_note": "Footwear News, Jan 15, 2026, appearance on Today With Jenna & Sheinelle",
+          "source_quote": "Sarah Jessica Parker wore a dainty yet sultry pair of Aquazzura pumps for an appearance on the “Today” show on Tuesday. The actress paid a visit to “Today With Jenna & Sheinelle” hosts Jenna Bush Hager and Sheinelle Jones to talk about “The Librarians,” a documentary she helped produce, and her recent Carol Burnett Award win at the Golden Globes. “The Family Stone” star opted for a pair of the brand’s Love Affair 105 pumps.",
+          "alt_urls": [],
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

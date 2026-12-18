@@ -369,10 +369,6 @@
       "to": "/celebrities/sydney-sweeney/"
     },
     {
-      "from": "/brands/gabriela-hearst/",
-      "to": "/celebrities/kate-hudson/"
-    },
-    {
       "from": "/brands/giorgio-armani/",
       "to": "/celebrities/kate-hudson/"
     },
@@ -455,10 +451,6 @@
     {
       "from": "/brands/mary-katrantzou/",
       "to": "/brands/"
-    },
-    {
-      "from": "/brands/max-mara/",
-      "to": "/celebrities/scarlett-johansson/"
     },
     {
       "from": "/brands/michael-kors/",

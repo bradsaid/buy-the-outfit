@@ -1,0 +1,33 @@
+{
+  "celeb": "jessica-alba",
+  "appearances": [
+    {
+      "celeb": "jessica-alba",
+      "date": "2026-11-04",
+      "event": "Women in Film Max Mara Face of the Future Award Cocktail Reception",
+      "place": "Chateau Marmont, Los Angeles",
+      "kind": "event",
+      "summary": "Wore a taupe Max Mara knit cutout dress with the Extra-Small Margaux suede handbag in beige and Max Mara Eyewear sunglasses",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Max Mara",
+          "name": "Extra-Small Margaux Suede Handbag",
+          "color": "Beige",
+          "price": "$1,990 (Dec 2026)",
+          "product_url": "https://us.maxmara.com/p-4516036206001-mxamargsofthxsu-beige",
+          "image_source": "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/4516036206/001/s3master/4516036206001-a-mxamargsofthxsu_normal.jpg",
+          "source": "https://www.thefashionspot.com/fashion-news/982453-jessica-alba-slinky-cutout-dress-max-mara-bag-event",
+          "source_note": "theFashionSpot, Nov 2026, Max Mara Women in Film Face of the Future cocktail reception, Chateau Marmont",
+          "source_quote": "Meanwhile, the standout accessory was her Max Mara bag. She carried the Extra-Small Margaux suede handbag in beige, which retails for $1,990.",
+          "alt_urls": [],
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

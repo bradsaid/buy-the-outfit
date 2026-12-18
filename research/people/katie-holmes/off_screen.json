@@ -1,0 +1,61 @@
+{
+  "celeb": "katie-holmes",
+  "appearances": [
+    {
+      "celeb": "katie-holmes",
+      "date": "2026-10-05",
+      "event": "Gabriela Hearst Spring 2027 Show, Paris Fashion Week",
+      "place": "Paris",
+      "kind": "fashion show",
+      "summary": "Wore ivory Gabriela Hearst Edwina pumps with a black asymmetric leather midi skirt and a black ribbed turtleneck",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gabriela Hearst",
+          "name": "Edwina High Heel Stiletto Pump",
+          "color": "Ivory Nappa Leather",
+          "price": "$1,330 (Dec 2026)",
+          "product_url": "https://gabrielahearst.com/products/edwina-high-heel-stiletto-pump-ivory-leather",
+          "image_source": "https://gabrielahearst.com/cdn/shop/files/COURT_SHOES_BEIGE_PROFILE_a8601c86-0ed1-40bd-9989-90000c85d433.jpg?v=1786989808",
+          "source": "https://wwd.com/footwear-news/shoe-trends/katie-holmes-gabriela-hearst-spring-2027-shoes-jason-bard-1239312655/",
+          "source_note": "Footwear News, Oct 5, 2026, Gabriela Hearst spring 2027 show at Paris Fashion Week",
+          "source_quote": "Naturally, the “Dawson’s Creek” alum opted for a pair of classic court pumps by Gabriela Hearst for the show. She chose the designer’s Edwina high-heel stiletto pump in a clean and soft ivory napa leather.",
+          "alt_urls": [],
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "celeb": "katie-holmes",
+      "date": "2026-04-21",
+      "event": "2026 AAFA American Image Awards",
+      "place": "Gotham Hall, New York City",
+      "kind": "award show",
+      "summary": "Presented Zac Posen with his award in a custom black GapStudio tuxedo-style suit and corset top with black patent Herbert Levine Cover-up slingback pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Herbert Levine",
+          "name": "Cover-Up patent leather slingback pumps",
+          "color": "Black",
+          "price": "$739 (Dec 2026)",
+          "product_url": "https://www.unatelier.store/products/herbert-levine-cover-up-patent-leather-slingback-pumps",
+          "image_source": "https://cdn.shopify.com/s/files/1/0640/5645/9512/files/herbert-levine-cover-up-patent-leather-slingback-pumps-white-bg.png?v=1791080027",
+          "source": "https://wwd.com/footwear-news/shoe-trends/katie-holmes-herbert-levine-heels-zac-posen-aafa-awards-1238925009/",
+          "source_note": "Footwear News, Apr 22, 2026, AAFA American Image Awards 2026, Gotham Hall, New York",
+          "source_quote": "The actress was on hand to present the designer with the award, and she took the stage wearing Herbert Levine Cover-up patent leather slingback pumps, which retail for $985 at Saks Fifth Avenue.",
+          "alt_urls": [],
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

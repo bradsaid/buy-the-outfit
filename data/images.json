@@ -1946,6 +1946,34 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/0782/2131/2323/files/JASPER-NOIR-105-3.4.jpg?v=1760002650",
       "fetched": "2026-12-18"
+    },
+    "https://gabrielahearst.com/products/edwina-high-heel-stiletto-pump-ivory-leather": {
+      "image": "products/gabriela-hearst-edwina-high-heel-stiletto-pump-ab4614.jpg",
+      "w": 375,
+      "h": 600,
+      "source": "https://gabrielahearst.com/cdn/shop/files/COURT_SHOES_BEIGE_PROFILE_a8601c86-0ed1-40bd-9989-90000c85d433.jpg?v=1786989808",
+      "fetched": "2026-12-18"
+    },
+    "https://www.unatelier.store/products/herbert-levine-cover-up-patent-leather-slingback-pumps": {
+      "image": "products/herbert-levine-cover-up-patent-leather-slingback-pumps-778e80.jpg",
+      "w": 531,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0640/5645/9512/files/herbert-levine-cover-up-patent-leather-slingback-pumps-white-bg.png?v=1791080027",
+      "fetched": "2026-12-18"
+    },
+    "https://www.aquazzura.com/us_en/love-affair-pump-105-black-lvahigp0-pat-000": {
+      "image": "products/aquazzura-love-affair-pump-105-f6fbfa.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://media.aquazzura.com/media/catalog/product/L/V/LVAHIGP0-PAT-000_01.jpg?auto=compress",
+      "fetched": "2026-12-18"
+    },
+    "https://us.maxmara.com/p-4516036206001-mxamargsofthxsu-beige": {
+      "image": "products/max-mara-extra-small-margaux-suede-handbag-7d0809.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://b2c-media.maxmara.com/sys-master/m0/MM/2026/2/4516036206/001/s3master/4516036206001-a-mxamargsofthxsu_normal.jpg",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {
