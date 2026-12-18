@@ -2282,6 +2282,48 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/0582/0481/5407/files/PX836XPVCMTRASPARENTE-08ARGENTO_1.jpg?v=1765371123",
       "fetched": "2026-12-18"
+    },
+    "https://baredfootwear.com/us/products/softtail-black-leather-knee-high-boots": {
+      "image": "products/bared-footwear-softtail-black-leather-boots-e6e9ae.jpg",
+      "w": 550,
+      "h": 600,
+      "source": "https://image-proxy.baredfootwear.com/s/files/1/0322/6841/9208/files/Softtail_BlackLeather_01_3000x3273_04copy_1200x.png?v=1772075491",
+      "fetched": "2026-12-18"
+    },
+    "https://www.casadei.com/en-us/shoes/pumps/blade-twenties-pump-1F916W120TSATIN9000.html": {
+      "image": "products/casadei-blade-twenties-pumps-998b8b.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.casadei.com/on/demandware.static/-/Sites-05/default/dw73a4c84c/images/zoom/1F916W120TSATIN_9000_0.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://veza.style/products/jimmy-choo-brigitte-100-patent-leather-pumps-ruby-red": {
+      "image": "products/jimmy-choo-bridgette-patent-leather-pumps-63dc61.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0878/8538/1666/files/ss27---jimmy_20choo_20pre---brigitte100patrubyred.jpg?v=1795219486",
+      "fetched": "2026-12-18"
+    },
+    "https://coveti.com/product/ivresse-sandals-in-satin-crepe-and-crystals-lemon-green-and-peridot/": {
+      "image": "products/saint-laurent-ivresse-sandals-55e91f.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://coveti.com/wp-content/uploads/2026/10/Saint-Laurent-Ivresse-Sandals-in-Satin-Crepe-and-Crystals-Lemon-Green-and-Peridot-white.jpg",
+      "fetched": "2026-12-18"
+    },
+    "https://www.modaoperandi.com/women/p/valentino/sandal-vg-crasher-t-50-145-capretto-antique-brass-logo/706488": {
+      "image": "products/valentino-garavani-crasher-platform-sandals-f39dc4.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1058692/706488/medium_valentino-black-sandal-vg-crasher-t-50-145-capretto-antique-brass-logo.jpg?_v=0",
+      "fetched": "2026-12-18"
+    },
+    "https://www.modaoperandi.com/women/p/jimmy-choo/elsy-70/677559": {
+      "image": "products/jimmy-choo-elsy-slingback-sandals-b9f0e0.jpg",
+      "w": 320,
+      "h": 512,
+      "source": "https://cdn.modaoperandi.com/assets/images/products/1032172/677559/medium_jimmy-choo-white-elsy-70.jpg?_v=0",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

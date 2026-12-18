@@ -1,0 +1,59 @@
+{
+  "celeb": "madison-beer",
+  "appearances": [
+    {
+      "date": "2026-12-05",
+      "event": "Variety's 10th Annual Hitmakers Brunch",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Wore black Valentino Garavani Crasher platform sandals with a black Valentino virgin wool crepe mini dress",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Valentino Garavani",
+          "name": "Crasher Platform Sandals",
+          "color": "Black leather",
+          "price": "$870 (Dec 2026)",
+          "product_url": "https://www.modaoperandi.com/women/p/valentino/sandal-vg-crasher-t-50-145-capretto-antique-brass-logo/706488",
+          "image_source": "https://cdn.modaoperandi.com/assets/images/products/1058692/706488/medium_valentino-black-sandal-vg-crasher-t-50-145-capretto-antique-brass-logo.jpg?_v=0",
+          "source": "https://www.thefashionspot.com/fashion-news/991805-madison-beer-wool-micro-minidress-valentino-variety-hitmakers",
+          "source_note": "theFashionSpot, Dec 2026, Madison Beer at Variety's Hitmakers Brunch",
+          "source_quote": "Beer continued her Valentino moment with the luxury fashion house’s Crasher Platform Sandals ."
+        }
+      ]
+    },
+    {
+      "date": "2026-08-05",
+      "event": "Variety Power of Young Hollywood 2026",
+      "place": "Four Seasons Hotel Los Angeles at Beverly Hills",
+      "kind": "event",
+      "summary": "Wore white Jimmy Choo Elsy slingback sandals with a mint-green plunging Geyanna Youness micro minidress",
+      "items": [
+        {
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18",
+          "category": "shoes",
+          "alt_urls": [],
+          "brand": "Jimmy Choo",
+          "name": "Elsy Slingback Sandals",
+          "color": "White",
+          "price": "$398 (Dec 2026)",
+          "product_url": "https://www.modaoperandi.com/women/p/jimmy-choo/elsy-70/677559",
+          "image_source": "https://cdn.modaoperandi.com/assets/images/products/1032172/677559/medium_jimmy-choo-white-elsy-70.jpg?_v=0",
+          "source": "https://www.thefashionspot.com/fashion-news/965226-madison-beer-plunging-micro-minidress-geyanna-youness",
+          "source_note": "theFashionSpot, Aug 2026, Madison Beer at Variety Power of Young Hollywood 2026",
+          "source_quote": "She paired the look with white Jimmy Choo Elsy slingback sandals."
+        }
+      ]
+    }
+  ]
+}

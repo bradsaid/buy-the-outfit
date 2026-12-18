@@ -1,0 +1,32 @@
+{
+  "celeb": "rose",
+  "appearances": [
+    {
+      "date": "2026-07-13",
+      "event": "“Hope” VIP screening",
+      "place": "Seoul, South Korea",
+      "kind": "premiere",
+      "summary": "Wore flared jeans with Saint Laurent Ivresse sandals in Lemon Green & Peridot",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Saint Laurent",
+          "name": "Ivresse sandals",
+          "color": "Lemon Green & Peridot",
+          "price": "$2,490 (Dec 2026)",
+          "product_url": "https://coveti.com/product/ivresse-sandals-in-satin-crepe-and-crystals-lemon-green-and-peridot/",
+          "alt_urls": [],
+          "image_source": "https://coveti.com/wp-content/uploads/2026/10/Saint-Laurent-Ivresse-Sandals-in-Satin-Crepe-and-Crystals-Lemon-Green-and-Peridot-white.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/rose-saint-laurent-crystal-heels-seoul-1239064320/",
+          "source_note": "Footwear News, Rosé arriving at the Hope VIP screening in Seoul. Coveti lists the Saint Laurent Ivresse Sandals in Satin Crepe and Crystals, Lemon Green and Peridot, in USD, ships to the US, all sizes in stock. Price is above the $1,900 retail cited by Footwear News.",
+          "source_quote": "The Blackpink member and Saint Laurent ambassador wore the luxury house’s $1,900 Ivresse sandals in the Lemon Green & Peridot colorway.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

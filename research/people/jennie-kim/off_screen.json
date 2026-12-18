@@ -1,0 +1,61 @@
+{
+  "celeb": "jennie-kim",
+  "appearances": [
+    {
+      "celeb": "jennie-kim",
+      "date": "2026-04-23",
+      "event": "2026 Time 100 Gala",
+      "place": "Jazz at Lincoln Center, New York",
+      "kind": "event",
+      "summary": "Wore a sculptural black Schiaparelli look with black satin Casadei Blade Twenties pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Casadei",
+          "name": "Blade Twenties pumps",
+          "color": "Black satin",
+          "price": "$950 (Dec 2026)",
+          "product_url": "https://www.casadei.com/en-us/shoes/pumps/blade-twenties-pump-1F916W120TSATIN9000.html",
+          "alt_urls": [],
+          "image_source": "https://www.casadei.com/on/demandware.static/-/Sites-05/default/dw73a4c84c/images/zoom/1F916W120TSATIN_9000_0.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/blackpink-jenne-satin-heels-2026-time100-gala-1238928364/",
+          "source_note": "Footwear News, Jennie at the 2026 Time 100 Gala in New York. Casadei US lists the Blade Twenties Pump in black satin, 120 mm blade heel, as in stock.",
+          "source_quote": "The K-pop singer chose Casadei’s Blade Twenties pumps, priced at $910. As the name suggests, the silhouette is defined by a sculptural, knife-like 120mm stiletto heel",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "celeb": "jennie-kim",
+      "date": "2026-07-04",
+      "event": "Open'er Festival",
+      "place": "Gdynia, Poland",
+      "kind": "event",
+      "summary": "Performed at Open'er Festival in Bared Footwear Softtail black leather boots",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Bared Footwear",
+          "name": "Softtail black leather boots",
+          "color": "Black leather",
+          "price": "$509 (Dec 2026)",
+          "product_url": "https://baredfootwear.com/us/products/softtail-black-leather-knee-high-boots",
+          "alt_urls": [],
+          "image_source": "https://image-proxy.baredfootwear.com/s/files/1/0322/6841/9208/files/Softtail_BlackLeather_01_3000x3273_04copy_1200x.png?v=1772075491",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/jennie-best-shoe-moments-2026-photos-1239087050/",
+          "source_note": "Footwear News gallery caption, Jennie performing at Open'er Festival in Poland in July 2026. Bared Footwear US lists the Softtail Black Leather Knee High Boots at $509, marked in stock.",
+          "source_quote": "Jennie performing at Open’er Festival in Poland in July in Bared Footwear’s Softtail black leather boots.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

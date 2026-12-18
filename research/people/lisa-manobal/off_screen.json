@@ -1,0 +1,33 @@
+{
+  "celeb": "lisa-manobal",
+  "appearances": [
+    {
+      "celeb": "lisa-manobal",
+      "date": "2026-09-27",
+      "event": "2026 MTV Video Music Awards",
+      "place": "Peacock Theater, Los Angeles",
+      "kind": "award show",
+      "summary": "Wore a crimson The Attico look with red patent leather Jimmy Choo pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jimmy Choo",
+          "name": "Bridgette patent leather pumps",
+          "color": "Ruby red patent leather",
+          "price": "$770 (Dec 2026)",
+          "product_url": "https://veza.style/products/jimmy-choo-brigitte-100-patent-leather-pumps-ruby-red",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0878/8538/1666/files/ss27---jimmy_20choo_20pre---brigitte100patrubyred.jpg?v=1795219486",
+          "status": "confirmed",
+          "source": "https://wwd.com/pop-culture/celebrity-news/lisa-the-attico-quine-li-mtv-vmas-2026-red-carpet-1239282859/",
+          "source_note": "WWD, Lisa on the red carpet at the 2026 MTV VMAs. WWD spells the style “Bridgette”; the Jimmy Choo product is the Brigitte 100 ruby red patent leather pump, 100 mm heel. Veza is a US-localized USD store; sizes 38, 39 and 41 in stock. Jimmy Choo US returned 403.",
+          "source_quote": "the “Rockstar” singer donned bright cherry red patent leather pumps by Jimmy Choo. The Bridgette style featured knife-like pointed toes that transitioned into high-gloss patent leather uppers and 3- to 4-inch stiletto heels.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}
