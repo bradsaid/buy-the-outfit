@@ -1,0 +1,32 @@
+{
+  "celeb": "miley-cyrus",
+  "appearances": [
+    {
+      "date": "2026-06-04",
+      "event": "Hermès Show in Bel Air",
+      "place": "Bel Air, Los Angeles",
+      "kind": "fashion show",
+      "summary": "Sat front row at the Hermès show in Bel Air in an all-black leather look with black Hagelstam Jasper knee-high boots",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Hagelstam",
+          "name": "Jasper boots",
+          "color": "Black (Noir)",
+          "price": "$859 (Dec 2026)",
+          "product_url": "https://hagelstam.com/products/jasper-boots-noir",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0782/2131/2323/files/JASPER-NOIR-105-3.4.jpg?v=1760002650",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/miley-cyrus-hagelstam-boots-hermes-2027-cruise-show-1238997277/",
+          "source_note": "Footwear News, June 5, 2026, Hermès show in Bel Air, Los Angeles",
+          "source_quote": "the singer arrived in an all-black leather look, including a pair of edgy boots by the brand Hagelstam. Courtesy of Hagelstam. Cyrus was wearing the Jasper boots, which are available on the brand’s website for $928. The “Flowers” singer opted for a black leather knee-high style",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

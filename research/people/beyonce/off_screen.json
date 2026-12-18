@@ -1,0 +1,35 @@
+{
+  "celeb": "beyonce",
+  "appearances": [
+    {
+      "celeb": "beyonce",
+      "date": "2026-09-22",
+      "event": "Cécred Launch at Space NK",
+      "place": "London",
+      "kind": "event",
+      "summary": "Celebrated the Cécred launch at Space NK in an all-white look with silver mirrored Paris Texas Lidia slingback sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Paris Texas",
+          "name": "Lidia 105mm Leather Slingback Sandals",
+          "color": "Silver",
+          "price": "$895 (Dec 2026)",
+          "product_url": "https://kith.com/products/ptpx1950-xnpmr-slv",
+          "alt_urls": [
+            "https://us.paristexasbrand.com/products/metallic-leather-sandal-with-mirror-effect-silver-px1950xnpmr"
+          ],
+          "image_source": "https://cdn.shopify.com/s/files/1/0094/2252/files/0400026417197_SILVER.jpg?v=1776449648",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/beyonce-cecred-london-paris-texas-heels-1239256847/",
+          "source_note": "Footwear News, Sept 23, 2026, Cécred launch at Space NK, London",
+          "source_quote": "She opted for a fun version of one of Paris Texas’ most popular styles, wearing the Lidia 105mm Leather Slingback Sandals in silver, which retail for $895.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

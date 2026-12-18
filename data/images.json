@@ -1925,6 +1925,27 @@
       "h": 600,
       "source": "https://www.prada.com/content/dam/pradabkg_products/1/1I6/1I612O/V69F0K74/1I612O_V69_F0K74_F_A055_SLR.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1200.1200.jpg",
       "fetched": "2026-12-18"
+    },
+    "https://retrofete.com/products/carrie-slingback-in-groseille": {
+      "image": "products/retrofete-carrie-slingback-13fe54.jpg",
+      "w": 422,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0024/5936/9523/files/Ecommerce_Crop-CarrieSlingback_Groiselle_203_ECOMM.jpg?v=1787755194",
+      "fetched": "2026-12-18"
+    },
+    "https://kith.com/products/ptpx1950-xnpmr-slv": {
+      "image": "products/paris-texas-lidia-105mm-leather-slingback-sandals-43b5cd.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0094/2252/files/0400026417197_SILVER.jpg?v=1776449648",
+      "fetched": "2026-12-18"
+    },
+    "https://hagelstam.com/products/jasper-boots-noir": {
+      "image": "products/hagelstam-jasper-boots-f28e2c.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0782/2131/2323/files/JASPER-NOIR-105-3.4.jpg?v=1760002650",
+      "fetched": "2026-12-18"
     }
   },
   "failed": {

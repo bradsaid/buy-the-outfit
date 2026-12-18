@@ -493,10 +493,6 @@
       "to": "/celebrities/nicole-kidman/"
     },
     {
-      "from": "/brands/paris-texas/",
-      "to": "/celebrities/florence-pugh/"
-    },
-    {
       "from": "/brands/patou/",
       "to": "/celebrities/scarlett-johansson/"
     },
@@ -507,10 +503,6 @@
     {
       "from": "/brands/ralph-lauren/",
       "to": "/celebrities/zendaya/"
-    },
-    {
-      "from": "/brands/retrofete/",
-      "to": "/celebrities/zoey-deutch/"
     },
     {
       "from": "/brands/roberto-cavalli/",

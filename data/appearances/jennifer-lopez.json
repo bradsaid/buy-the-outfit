@@ -1,0 +1,32 @@
+{
+  "celeb": "jennifer-lopez",
+  "appearances": [
+    {
+      "date": "2026-11-17",
+      "event": "SiriusXM's Front Row",
+      "place": "SiriusXM Studios, New York",
+      "kind": "event",
+      "summary": "Wore a sheer Marc Jacobs spring 2027 look with burgundy tights and purple Retrofete Carrie slingback pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Retrofete",
+          "name": "Carrie Slingback",
+          "color": "Purple (Groseille)",
+          "price": "$448 (Dec 2026)",
+          "product_url": "https://retrofete.com/products/carrie-slingback-in-groseille",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0024/5936/9523/files/Ecommerce_Crop-CarrieSlingback_Groiselle_203_ECOMM.jpg?v=1787755194",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/jennifer-lopez-best-shoe-moments-2026-photos-1239079381/",
+          "source_note": "Footwear News gallery, Jennifer Lopez's Best Shoe Moments in 2026, SiriusXM Front Row, Nov 17, 2026",
+          "source_quote": "She wore the Retrofete Carrie Slingback in purple.",
+          "link_status": "live",
+          "checked_on": "2026-12-18",
+          "checked_by": "script",
+          "sourced_on": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}
