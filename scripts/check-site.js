@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Checks the built site in dist/ (run node build.js first):
 //   - every JSON-LD block parses and has @context and @type
-//   - no Offer, price, Review or AggregateRating anywhere
+//   - every Product has a USD Offer with a price and store URL; no Review or AggregateRating
 //   - WebSite only on the home page; a BreadcrumbList on every page with breadcrumbs
 //   - every Product's #anchor exists on its page; no duplicate ids on a page
 //   - <title> at most 60 characters and unique among indexed pages; a meta description on every page
@@ -16,8 +16,8 @@ const files = [];
 
 const fails = [];
 const fail = (file, msg) => fails.push(`${path.relative(DIST, file)}: ${msg}`);
-const FORBIDDEN_TYPES = /^(Offer|AggregateOffer|Review|AggregateRating|Rating)$/;
-const FORBIDDEN_KEYS = new Set(['offers', 'price', 'priceCurrency', 'lowPrice', 'highPrice', 'aggregateRating', 'review', 'reviewRating']);
+const FORBIDDEN_TYPES = /^(AggregateOffer|Review|AggregateRating|Rating)$/;
+const FORBIDDEN_KEYS = new Set(['lowPrice', 'highPrice', 'aggregateRating', 'review', 'reviewRating']);
 const titles = new Map();
 const descs = new Map();
 let blocks = 0, products = 0, indexed = 0, noindexed = 0;
@@ -70,6 +70,16 @@ for (const file of files) {
         if (!o.name) fail(file, `Product without a name at ${where}`);
         const anchor = String(o.url || '').split('#')[1];
         if (!anchor || !idSet.has(anchor)) fail(file, `Product anchor #${anchor} isn't on the page (${o.name})`);
+        if (o.image && !/^https:\/\/celeboutfitlist\.com\//.test(Array.isArray(o.image) ? o.image[0] : o.image)) fail(file, `Product image is not an absolute site URL (${o.name})`);
+        if (o.brand && (o.brand['@type'] !== 'Brand' || !o.brand.name)) fail(file, `Product brand is not a Brand (${o.name})`);
+        const offer = o.offers;
+        if (!offer || offer['@type'] !== 'Offer') fail(file, `Product without an Offer (${o.name})`);
+        else {
+          if (offer.priceCurrency !== 'USD') fail(file, `Offer priceCurrency is not USD (${o.name})`);
+          if (!/^\d+\.\d{2}$/.test(String(offer.price || ''))) fail(file, `Offer price is not a plain USD amount (${o.name})`);
+          if (!/^https:\/\/schema\.org\/(InStock|OutOfStock)$/.test(offer.availability || '')) fail(file, `Offer availability is missing (${o.name})`);
+          if (!/^https?:\/\//.test(offer.url || '')) fail(file, `Offer url is not absolute (${o.name})`);
+        }
       }
       if (o['@type'] === 'ListItem' && typeof o.position !== 'number') fail(file, `ListItem without a position at ${where}`);
       for (const [k, v] of Object.entries(o)) visit(v, `${where}.${k}`);

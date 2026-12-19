@@ -403,10 +403,8 @@ function build() {
   // A brand gets its own page once two or more pieces are on file; one piece is too thin for a page.
   for (const b of allBrands) {
     b.page = b.items.length >= 2;
-    // Indexed once it has 4+ pieces across two or more people or titles; thinner pages are noindex.
-    const people = new Set(b.items.map((i) => i.look.celeb && i.look.celeb.slug).filter(Boolean));
-    const tset = new Set(b.items.map((i) => i.look.title && i.look.title.slug).filter(Boolean));
-    b.indexable = b.items.length >= 4 && (people.size >= 2 || tset.size >= 2);
+    // Every brand page with sourced pieces is indexed and listed in the sitemap.
+    b.indexable = b.page;
   }
   const brandLink = (it) => {
     const b = it.brandSlug && brands.get(it.brandSlug);
@@ -799,8 +797,14 @@ ${body}
   const familyCounts = () => Object.entries(FAMILIES).map(([k, f]) => [k, f, allItems.filter((i) => i.families.includes(k)).length]).filter(([, , n]) => n);
 
   // ---------- structured data ----------
-  // No Offer, price, Review or AggregateRating anywhere: we don't sell, and we don't rate.
+  // Product snippets need an Offer. We quote the listed USD price and the store URL; we don't rate.
   const CTX = 'https://schema.org';
+  const priceOf = (it) => {
+    const m = String(it.price || '').replace(/,/g, '').match(/\$\s*(\d+(?:\.\d+)?)/);
+    if (!m) return null;
+    const n = Number(m[1]);
+    return Number.isFinite(n) && n > 0 ? n.toFixed(2) : null;
+  };
   const ORG = { '@type': 'Organization', '@id': abs('/#organization'), name: SITE, url: abs('/') };
   const orgRef = { '@id': ORG['@id'] };
   const clean = (o) => JSON.parse(JSON.stringify(o, (k, v) => (Array.isArray(v) && !v.length ? undefined : v))); // drops undefined fields and empty lists
@@ -810,13 +814,30 @@ ${body}
     creator: { '@type': 'Person', name: ph.artist }, creditText: `${ph.artist} via Wikimedia Commons`,
     license: ph.license_url || undefined, acquireLicensePage: ph.file_page,
   });
-  // A piece as a Product (name, brand, color, category, photo) whose URL is its place on this page.
-  const productLd = (it, pagePath) => clean({
-    '@type': 'Product', name: it.name || CATS[it.category], brand: it.brandName ? { '@type': 'Brand', name: it.brandName } : undefined,
-    color: it.color || undefined, category: CATS[it.category], image: it.img ? abs('/assets/' + it.img.image) : undefined,
-    url: `${abs(pagePath)}#${it.anchor}`,
+  // A piece as a Product when it has a numeric USD price and a store URL. Otherwise it stays a
+  // named Thing in the ItemList, so Google never sees a Product without offers.
+  const productLd = (it, pagePath) => {
+    const price = priceOf(it);
+    const shop = it.shop || (isHttp(it.product_url) ? it.product_url : null);
+    if (!price || !shop) return null;
+    return clean({
+      '@type': 'Product', name: it.name || CATS[it.category], brand: it.brandName ? { '@type': 'Brand', name: it.brandName } : undefined,
+      color: it.color || undefined, category: CATS[it.category], image: it.img ? abs('/assets/' + it.img.image) : undefined,
+      url: `${abs(pagePath)}#${it.anchor}`,
+      offers: {
+        '@type': 'Offer', priceCurrency: 'USD', price,
+        availability: it.soldOut ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
+        url: shop,
+      },
+    });
+  };
+  const itemListLd = (items, pagePath) => ({
+    '@type': 'ItemList', numberOfItems: items.length,
+    itemListElement: items.map((it, i) => ({
+      '@type': 'ListItem', position: i + 1,
+      item: productLd(it, pagePath) || clean({ '@type': 'Thing', name: [it.brandName, it.name || CATS[it.category]].filter(Boolean).join(' '), url: `${abs(pagePath)}#${it.anchor}` }),
+    })),
   });
-  const itemListLd = (items, pagePath) => ({ '@type': 'ItemList', numberOfItems: items.length, itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, item: productLd(it, pagePath) })) });
   const designerName = (d) => String(d).replace(/\s*\([^)]*\)/g, '').trim();
   const workLd = (t) => clean({
     '@type': t.film ? 'Movie' : 'TVSeries', name: t.title, url: t.page ? abs(t.url) : undefined,
@@ -1218,7 +1239,7 @@ ${epNav}</div>`,
       crumbs: [{ name: 'Brands', path: '/brands/' }, ...(b && b.page ? [{ name: b.name, path: b.url }] : []), { name: pc.name, path: pc.url }],
       shopping: true,
       lastmod: lastmodOf(pc.items),
-      jsonld: [collectionLd(full, pc.url, { about: productLd(pc.lead, pc.url), mentions: [...new Set(pc.looks.map((l) => l.celeb).filter(Boolean))].map(personLd) })],
+      jsonld: [collectionLd(full, pc.url, { about: productLd(pc.lead, pc.url) || { '@type': 'Thing', name: full }, mentions: [...new Set(pc.looks.map((l) => l.celeb).filter(Boolean))].map(personLd) })],
       body: `<section class="wrap page-head">
   <p class="eyebrow">${esc(CATS[pc.lead.category])} · worn in ${plural(pc.looks.length, 'look')}</p>
   <h1>${esc(full)}</h1>
