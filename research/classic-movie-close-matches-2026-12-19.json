@@ -1,0 +1,621 @@
+{
+  "matches": [
+    {
+      "title_slug": "mean-girls",
+      "celeb": "rachel-mcadams",
+      "item_name": "Pink Cherry Blossoms Pochette",
+      "close_match": {
+        "brand": "STAUD",
+        "name": "Ollie Bag",
+        "color": "Cherry Blossom (light pink)",
+        "price": "$250",
+        "retailer": "STAUD",
+        "product_url": "https://staud.clothing/products/ollie-bag-cherry-blossom",
+        "image_source": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_OLLIEBAG_CHERRYBLOSSOM_ECOM_1.jpg?v=1699495487"
+      }
+    },
+    {
+      "title_slug": "mean-girls",
+      "celeb": "rachel-mcadams",
+      "item_name": "Juicy warmups",
+      "close_match": {
+        "brand": "Juicy Couture",
+        "name": "OG Big Bling Velour Hoodie",
+        "color": "Heritage Pink",
+        "price": "$119",
+        "retailer": "Juicy Couture",
+        "product_url": "https://www.juicycouture.com/products/juicy-couture-og-big-bling-velour-hoodie-heritage-pink",
+        "image_source": "https://cdn.shopify.com/s/files/1/0534/0551/5937/files/110005366_HERITAGEPINK_3_35ba6c94-bbad-400b-a44e-86e8b4303896.jpg?v=1781630195"
+      }
+    },
+    {
+      "title_slug": "mean-girls",
+      "celeb": "rachel-mcadams",
+      "item_name": "\"R\" necklace",
+      "close_match": {
+        "brand": "BaubleBar",
+        "name": "Classic Gold Initial Necklace",
+        "color": "Gold plated brass",
+        "price": "$42",
+        "retailer": "BaubleBar",
+        "product_url": "https://www.baublebar.com/products/custom-fashion-initial-necklace-gold",
+        "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/123671_Group_RS_SQ_2026_e8c71910-4734-4da6-a99a-0051f86e3e61.jpg?v=1784196382"
+      }
+    },
+    {
+      "title_slug": "mean-girls",
+      "celeb": "lindsay-lohan",
+      "item_name": "Pastel plaid miniskirt",
+      "close_match": {
+        "brand": "Dolls Kill (Generation Kiss)",
+        "name": "Princess Plaid Pleated Micro Skirt",
+        "color": "Pink",
+        "price": "$49",
+        "retailer": "Dolls Kill",
+        "product_url": "https://www.dollskill.com/products/low-rise-pleated-micro-skirt",
+        "image_source": "https://cdn.shopify.com/s/files/1/0634/6335/8721/files/file_3772880f-5b3b-4d24-b552-cd59713277ec.jpg?v=1780592587"
+      }
+    },
+    {
+      "title_slug": "mean-girls",
+      "celeb": "lindsay-lohan",
+      "item_name": "Oversized pink polo shirt",
+      "close_match": {
+        "brand": "Edikted",
+        "name": "Lorie Oversized Knit Polo Sweater",
+        "color": "Light Pink",
+        "price": "$31.20",
+        "retailer": "Edikted",
+        "product_url": "https://www.edikted.com/products/s21486_light-pink",
+        "image_source": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/13_164f8be0-ec89-4ddb-96fc-4ab2f6c64610.jpg?v=1761957479"
+      }
+    },
+    {
+      "title_slug": "mean-girls",
+      "celeb": "amanda-seyfried",
+      "item_name": "Pink cardigan",
+      "close_match": {
+        "brand": "Edikted",
+        "name": "Shlo Knitted Cardigan",
+        "color": "Pink",
+        "price": "$15.60",
+        "retailer": "Edikted",
+        "product_url": "https://www.edikted.com/products/s17382_pink",
+        "image_source": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_Lookbook_09_09_202472697_219c6ef3-64a1-4895-8b0f-869f69599a11.jpg?v=1762185679"
+      }
+    },
+    {
+      "title_slug": "clueless",
+      "celeb": "alicia-silverstone",
+      "item_name": "Yellow tartan skirt set",
+      "close_match": {
+        "brand": "Peppermayo",
+        "name": "Amica Top - Butter Heritage Plaid",
+        "color": "Butter Heritage Plaid",
+        "price": "$79.95",
+        "retailer": "Peppermayo US",
+        "product_url": "https://www.peppermayo.com/products/amica-top-butter-heritage-plaid",
+        "image_source": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/AMICATOPPLAID6.jpg?v=1794367783"
+      }
+    },
+    {
+      "title_slug": "clueless",
+      "celeb": "alicia-silverstone",
+      "item_name": "Red minidress",
+      "close_match": {
+        "brand": "Princess Polly",
+        "name": "Justina Bandage Mini Dress",
+        "color": "Red",
+        "price": "$85",
+        "retailer": "Princess Polly US",
+        "product_url": "https://us.princesspolly.com/products/justina-bandage-mini-dress-red",
+        "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-ayla-us2_435b9550-8364-4a14-ae44-7633c37ab5a9.jpg?v=1762144567"
+      }
+    },
+    {
+      "title_slug": "clueless",
+      "celeb": "alicia-silverstone",
+      "item_name": "White dress",
+      "close_match": {
+        "brand": "Edikted",
+        "name": "Rowan Mini Satin Effect Slip Dress",
+        "color": "White",
+        "price": "$39",
+        "retailer": "Edikted",
+        "product_url": "https://www.edikted.com/products/s14022_white",
+        "image_source": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_lookbook_04_25_20232085.jpg?v=1762183468"
+      }
+    },
+    {
+      "title_slug": "clueless",
+      "celeb": "stacey-dash",
+      "item_name": "Floral party dress",
+      "close_match": {
+        "brand": "12th Tribe (Blue B)",
+        "name": "Donna Black And White Floral Mini Dress",
+        "color": "Black and white floral",
+        "price": "$29.60",
+        "retailer": "12th Tribe",
+        "product_url": "https://www.12thtribe.com/products/donna-black-and-white-floral-mini-dress",
+        "image_source": "https://cdn.shopify.com/s/files/1/0747/5039/files/Donna_black_and_white_floral_mini_dress_-_6_1.jpg?v=1734568303"
+      }
+    },
+    {
+      "title_slug": "clueless",
+      "celeb": "alicia-silverstone",
+      "item_name": "Pink velvet date-night dress",
+      "close_match": {
+        "brand": "Peppermayo",
+        "name": "Venus In Crushed Velvet Mini Dress",
+        "color": "Soft Pink",
+        "price": "$129.95",
+        "retailer": "Peppermayo US",
+        "product_url": "https://www.peppermayo.com/products/venus-in-crushed-velvet-mini-dress-soft-pink",
+        "image_source": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/VenusInCrushedVelvetMiniDressSoftPink2.jpg?v=1790813063"
+      }
+    },
+    {
+      "title_slug": "the-devil-wears-prada",
+      "celeb": "anne-hathaway",
+      "item_name": "Thigh-high boots (fall 2005)",
+      "close_match": {
+        "brand": "Vince Camuto",
+        "name": "Meleis Over-the-Knee Boots",
+        "color": "Black",
+        "price": "$167.40",
+        "retailer": "Zappos",
+        "product_url": "https://www.zappos.com/p/vince-camuto-meleis-over-the-knee-boots-black/product/10088407/color/3",
+        "image_source": "https://m.media-amazon.com/images/I/61xk4pSKl1L._AC_SR1840,1472_.jpg"
+      }
+    },
+    {
+      "title_slug": "the-devil-wears-prada",
+      "celeb": "anne-hathaway",
+      "item_name": "Double-breasted jacket (cruise 2005)",
+      "close_match": {
+        "brand": "Boston Proper",
+        "name": "Chic Modern Double Breasted Blazer",
+        "color": "Black",
+        "price": "$74.98",
+        "retailer": "Boston Proper",
+        "product_url": "https://www.bostonproper.com/products/chic-modern-double-breasted-blazer-black",
+        "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DF9520_SET_d9c40c8c-6ff5-4fdb-b485-bdfbad7302bf.jpg?v=1797664666"
+      }
+    },
+    {
+      "title_slug": "the-devil-wears-prada",
+      "celeb": "anne-hathaway",
+      "item_name": "Pumps",
+      "close_match": {
+        "brand": "Favorite Daughter",
+        "name": "Riley Pump",
+        "color": "Gold Leather",
+        "price": "$178.75",
+        "retailer": "Zappos",
+        "product_url": "https://www.zappos.com/p/favorite-daughter-riley-pump-shoes-gold-leather/product/10076799/color/1737",
+        "image_source": "https://m.media-amazon.com/images/I/71Hrmd0PtOL._AC_SR1840,1472_.jpg"
+      }
+    },
+    {
+      "title_slug": "the-devil-wears-prada",
+      "celeb": "meryl-streep",
+      "item_name": "Boots",
+      "close_match": {
+        "brand": "Nine West",
+        "name": "Allair Over the Knee Boots",
+        "color": "Black",
+        "price": "$179.99",
+        "retailer": "Nine West",
+        "product_url": "https://www.ninewest.com/products/allair-over-the-knee-boots-in-black",
+        "image_source": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/91902616f16eeed3d41d7dd326cf0a70069aef85.jpg?v=1772823687"
+      }
+    },
+    {
+      "title_slug": "the-devil-wears-prada",
+      "celeb": "anne-hathaway",
+      "item_name": "Newsboy cap",
+      "close_match": {
+        "brand": "Edikted",
+        "name": "Baker Boy Hat",
+        "color": "Black",
+        "price": "$12",
+        "retailer": "Edikted",
+        "product_url": "https://www.edikted.com/products/acc2258_black",
+        "image_source": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_10_29_202565795copy.jpg?v=1763640780"
+      }
+    },
+    {
+      "title_slug": "the-devil-wears-prada",
+      "celeb": "anne-hathaway",
+      "item_name": "Purse",
+      "close_match": {
+        "brand": "The Sak (sold by Boston Proper)",
+        "name": "Tess Shoulder Bag - Leather",
+        "color": "Black",
+        "price": "$139",
+        "retailer": "Boston Proper",
+        "product_url": "https://www.bostonproper.com/products/tess-shoulder-bag-leather-blackleather-black",
+        "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/1000085315_109918_M1_3000_3000_dd5ad38b-8ae2-40d4-ac60-fa425fe28268.jpg?v=1762300707"
+      }
+    },
+    {
+      "title_slug": "sex-and-the-city",
+      "celeb": "sarah-jessica-parker",
+      "item_name": "Bracelet",
+      "close_match": {
+        "brand": "BaubleBar",
+        "name": "Thalia Silver Bracelet",
+        "color": "Silver",
+        "price": "$38",
+        "retailer": "BaubleBar",
+        "product_url": "https://www.baublebar.com/products/thalia-silver-bracelet",
+        "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/139213_SS_01_SQ.jpg?v=1796655463"
+      }
+    },
+    {
+      "title_slug": "sex-and-the-city",
+      "celeb": "sarah-jessica-parker",
+      "item_name": "Gown",
+      "close_match": {
+        "brand": "Princess Polly",
+        "name": "Odela Strapless Scarf Drop Waist Maxi Dress",
+        "color": "White",
+        "price": "$119",
+        "retailer": "Princess Polly US",
+        "product_url": "https://us.princesspolly.com/products/odela-strapless-drop-waist-maxi-dress-white",
+        "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-shelby-us2_a9ea70cd-c63d-48e4-9637-15ed078bd6f5.jpg?v=1775108767"
+      }
+    },
+    {
+      "title_slug": "sex-and-the-city",
+      "celeb": "sarah-jessica-parker",
+      "item_name": "Zebra shoes",
+      "close_match": {
+        "brand": "Jessica Simpson",
+        "name": "Prizma D'Orsay Pumps",
+        "color": "Ivory/Brown Zebra",
+        "price": "$99",
+        "retailer": "Zappos",
+        "product_url": "https://www.zappos.com/p/jessica-simpson-prizma-dorsay-pumps-ivory-brown-zebra/product/9981009/color/1154337",
+        "image_source": "https://m.media-amazon.com/images/I/7111krhsWpL._AC_SR1840,1472_.jpg"
+      }
+    },
+    {
+      "title_slug": "sex-and-the-city",
+      "celeb": "kristin-davis",
+      "item_name": "Polka-dot dress",
+      "close_match": {
+        "brand": "Princess Polly",
+        "name": "Down With Love Asymmetrical Midi Dress",
+        "color": "Black / White Polka Dot",
+        "price": "$99",
+        "retailer": "Princess Polly US",
+        "product_url": "https://us.princesspolly.com/products/down-with-love-asymmetrical-midi-dress-black-white-polka",
+        "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-ali-us4.jpg?v=1778211686"
+      }
+    },
+    {
+      "title_slug": "sex-and-the-city",
+      "celeb": "kim-cattrall",
+      "item_name": "Dress",
+      "close_match": {
+        "brand": "Princess Polly",
+        "name": "Odyssa Halter Mini Dress",
+        "color": "Yellow",
+        "price": "$79",
+        "retailer": "Princess Polly US",
+        "product_url": "https://us.princesspolly.com/products/odyssa-halter-mini-dress-yellow",
+        "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-paris-us2_aa8bc7a2-3d6a-4937-b541-cd3a3ae8984b.jpg?v=1788738154"
+      }
+    },
+    {
+      "title_slug": "legally-blonde",
+      "celeb": "reese-witherspoon",
+      "item_name": "Woven-leather handbag",
+      "close_match": {
+        "brand": "JW PEI",
+        "name": "Lucia Classic Woven Top Handle Bag",
+        "color": "Pink",
+        "price": "$139",
+        "retailer": "JW PEI",
+        "product_url": "https://www.jwpei.com/products/lucia-classic-woven-top-handle-bag-pink",
+        "image_source": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/1785137284407-uo5ree59qr.jpg?v=1785211095"
+      }
+    },
+    {
+      "title_slug": "legally-blonde",
+      "celeb": "reese-witherspoon",
+      "item_name": "Pink leather outfit",
+      "close_match": {
+        "brand": "Boston Proper",
+        "name": "Meet and Greet Genuine Leather Moto",
+        "color": "Shocking Pink",
+        "price": "$350",
+        "retailer": "Boston Proper",
+        "product_url": "https://www.bostonproper.com/products/meet-and-greet-genuine-leather-moto-shocking-pink",
+        "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DS5870_SET_58b21630-4a4d-4114-89f8-93999d5a2c4f.jpg?v=1797664921"
+      }
+    },
+    {
+      "title_slug": "legally-blonde",
+      "celeb": "reese-witherspoon",
+      "item_name": "Sequined bikini",
+      "close_match": {
+        "brand": "Princess Polly",
+        "name": "Passiona Triangle Sequin Bikini Top",
+        "color": "Pink",
+        "price": "$14",
+        "retailer": "Princess Polly US",
+        "product_url": "https://us.princesspolly.com/products/passiona-triangle-sequin-bikini-top-pink",
+        "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1-modelinfo-noemie-us2_adfb52e5-3a1a-4ad1-af99-5171195ca0dd.jpg?v=1768433337"
+      }
+    },
+    {
+      "title_slug": "legally-blonde",
+      "celeb": "reese-witherspoon",
+      "item_name": "Hot-pink Jackie Kennedy ensemble",
+      "close_match": {
+        "brand": "Boston Proper",
+        "name": "Boucle Tweed Sleeveless Dress",
+        "color": "Pink Multi",
+        "price": "$99.98",
+        "retailer": "Boston Proper",
+        "product_url": "https://www.bostonproper.com/products/boucle-tweed-sleeveless-dress-pink-multi",
+        "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DN9890_SET_cec6e9aa-02cd-49b4-9970-29a3a8563a79.jpg?v=1797664795"
+      }
+    },
+    {
+      "title_slug": "13-going-on-30",
+      "celeb": "jennifer-garner",
+      "item_name": "Striped minidress",
+      "close_match": {
+        "brand": "Princess Polly",
+        "name": "Matillda Knit Mini Dress",
+        "color": "Multi Stripe",
+        "price": "$29",
+        "retailer": "Princess Polly US",
+        "product_url": "https://us.princesspolly.com/products/matillda-knit-mini-dress-multi-stripe",
+        "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-taneisha-us2_baf70d7f-34c1-4366-933d-3adc46124750.jpg?v=1782877335"
+      }
+    },
+    {
+      "title_slug": "13-going-on-30",
+      "celeb": "jennifer-garner",
+      "item_name": "Giant blue butterfly pendant",
+      "close_match": {
+        "brand": "Ettika",
+        "name": "Turquoise Butterfly Lariat",
+        "color": "Turquoise",
+        "price": "$60",
+        "retailer": "Ettika",
+        "product_url": "https://www.ettika.com/products/turquoise-butterfly-pearl-chain-lariat-necklace",
+        "image_source": "https://cdn.shopify.com/s/files/1/0591/5689/files/Ettika6617e4cc0ea1096617e4cc0eb73.924688076617e4cc0eb73.jpg?v=1762445525"
+      }
+    },
+    {
+      "title_slug": "13-going-on-30",
+      "celeb": "jennifer-garner",
+      "item_name": "Sequin Baguette bag",
+      "close_match": {
+        "brand": "Edikted",
+        "name": "Knotted Rhinestone Stud & Sequin Bag",
+        "color": "Silver",
+        "price": "$39",
+        "retailer": "Edikted",
+        "product_url": "https://www.edikted.com/products/acc2099_silver",
+        "image_source": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_Lookbook_09_23_202538990copy_643876a6-46ac-4932-aa45-9a3317dde1ac.jpg?v=1760360809"
+      }
+    },
+    {
+      "title_slug": "13-going-on-30",
+      "celeb": "jennifer-garner",
+      "item_name": "Pink slip with brown floral embroidery",
+      "close_match": {
+        "brand": "Peppermayo",
+        "name": "Beachside Slip Mini Dress",
+        "color": "Hot Pink",
+        "price": "$109.95",
+        "retailer": "Peppermayo US",
+        "product_url": "https://www.peppermayo.com/products/beachside-slip-mini-dress-hot-pink",
+        "image_source": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/BeachsideSlipMiniDressHotPink4.jpg?v=1787617788"
+      }
+    },
+    {
+      "title_slug": "13-going-on-30",
+      "celeb": "jennifer-garner",
+      "item_name": "Pink godet skirt",
+      "close_match": {
+        "brand": "White Fox Boutique",
+        "name": "The Old Days Pleated Mini Skirt",
+        "color": "Pink",
+        "price": "$18",
+        "retailer": "White Fox Boutique US",
+        "product_url": "https://www.whitefoxboutique.com/products/the-old-days-pleated-mini-skirt-pink",
+        "image_source": "https://cdn.shopify.com/s/files/1/0263/6018/4892/files/1A3F3D8D-D42F-4C65-85A1-628C5D840C2E-2.jpg?v=1739834381"
+      }
+    },
+    {
+      "title_slug": "american-psycho",
+      "celeb": "christian-bale",
+      "item_name": "Round tortoiseshell glasses",
+      "close_match": {
+        "brand": "Oliver Peoples",
+        "name": "O'Malley OV5183",
+        "color": "1552 Semi-Matte Dark Mahogany (Havana)",
+        "price": "$454",
+        "retailer": "Oliver Peoples",
+        "product_url": "https://www.oliverpeoples.com/en-us/products/0ov5183-1552",
+        "image_source": "https://cdn.shopify.com/s/files/1/0955/5748/4879/files/0OV5183__1552__P21__shad__qt_d738853a0bd1eaa1b02b99c64f5512529e0104e6151dc2a3efe94c9fb896ec8e.png?v=1796048593"
+      }
+    },
+    {
+      "title_slug": "american-psycho",
+      "celeb": "christian-bale",
+      "item_name": "Datejust 16013 with jubilee bracelet",
+      "close_match": {
+        "brand": "MVMT",
+        "name": "Odyssey II Automatic Two-Tone Noir",
+        "color": "Two-tone steel and gold, black dial",
+        "price": "$238.40",
+        "retailer": "MVMT",
+        "product_url": "https://www.mvmt.com/products/odyssey-ii-automatic-two-tone-noir-40mm-28000546",
+        "image_source": "https://cdn.shopify.com/s/files/1/0834/8654/0024/files/28000546_fr.jpg?v=1784141444"
+      }
+    },
+    {
+      "title_slug": "american-psycho",
+      "celeb": "christian-bale",
+      "item_name": "Double-breasted tuxedo",
+      "close_match": {
+        "brand": "Bonobos",
+        "name": "Empire Stretch Italian Wool Tuxedo Jacket",
+        "color": "Black Peak Lapel",
+        "price": "$650",
+        "retailer": "Bonobos",
+        "product_url": "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-jacket-black-peak-lapel-0",
+        "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-BLAZER_BSU11315SB3242_1_8447fa1a-ee4e-4e71-a3a8-91abaad9324d.jpg?v=1786019499"
+      }
+    },
+    {
+      "title_slug": "american-psycho",
+      "celeb": "christian-bale",
+      "item_name": "Pinstriped double-breasted suit",
+      "close_match": {
+        "brand": "Bonobos",
+        "name": "Jetsetter Wool Double Breasted Blazer",
+        "color": "Light Navy",
+        "price": "$297.50",
+        "retailer": "Bonobos",
+        "product_url": "https://www.bonobos.com/products/jetsetter-wool-double-breasted-blazer-light-navy-0",
+        "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SUIT_SUIT-BLAZER_BSU11721NBLH06_1_4826e034-9347-4f61-a7ac-b52008b5e72a.jpg?v=1786013908"
+      }
+    },
+    {
+      "title_slug": "crazy-rich-asians",
+      "celeb": "michelle-yeoh",
+      "item_name": "Gown",
+      "close_match": {
+        "brand": "Princess Polly",
+        "name": "Allured Strapless Maxi Dress",
+        "color": "Burgundy",
+        "price": "$99",
+        "retailer": "Princess Polly US",
+        "product_url": "https://us.princesspolly.com/products/allured-strapless-maxi-dress-burgundy",
+        "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-selina-us2_122c4e38-879d-4603-8f78-3c8073e58a6c.jpg?v=1734052228"
+      }
+    },
+    {
+      "title_slug": "crazy-rich-asians",
+      "celeb": "gemma-chan",
+      "item_name": "Pale-pink drop-waist dress with a high shawl collar",
+      "close_match": {
+        "brand": "Club L London",
+        "name": "Hadley Light-Pink Boat-Neck Maxi Dress With Drop-Waist",
+        "color": "Light Pink",
+        "price": "$240",
+        "retailer": "Club L London US",
+        "product_url": "https://www.clubllondon.us/products/hadley-light-pink-boat-neck-maxi-dress-with-drop-waist-cl137162081",
+        "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13716208106_1.jpg?v=1780066700"
+      }
+    },
+    {
+      "title_slug": "crazy-rich-asians",
+      "celeb": "gemma-chan",
+      "item_name": "Statement sunglasses",
+      "close_match": {
+        "brand": "Quay",
+        "name": "Nightfall Extra Large",
+        "color": "Black/Smoke Polarized",
+        "price": "$100",
+        "retailer": "Quay",
+        "product_url": "https://www.quayaustralia.com/products/nightfall-extra-large",
+        "image_source": "https://cdn.shopify.com/s/files/1/0898/5824/files/Quay_Nightfall_BlackSmokePol_Front_2c24dea4-5c02-4837-8d28-e10dbfce26c0.jpg?v=1762200471"
+      }
+    },
+    {
+      "title_slug": "crazy-rich-asians",
+      "celeb": "gemma-chan",
+      "item_name": "Jewel-collared gown",
+      "close_match": {
+        "brand": "Beginning Boutique",
+        "name": "Mackenna Hot Pink Strapless Maxi Dress",
+        "color": "Hot Pink",
+        "price": "$79.99",
+        "retailer": "Beginning Boutique US",
+        "product_url": "https://www.beginningboutique.com/products/mackenna-hot-pink-strapless-maxi-dress",
+        "image_source": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/Mackenna-Hot-Pink-Strapless-Maxi-Dress_20250728_NL_1.jpg?v=1788914759"
+      }
+    },
+    {
+      "title_slug": "crazy-rich-asians",
+      "celeb": "constance-wu",
+      "item_name": "Full-skirted dress with fabric rosettes",
+      "close_match": {
+        "brand": "Beginning Boutique",
+        "name": "Nadine Blue Tulle Mini Dress",
+        "color": "Blue",
+        "price": "$30",
+        "retailer": "Beginning Boutique US",
+        "product_url": "https://www.beginningboutique.com/products/nadine-blue-tulle-mini-dress",
+        "image_source": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/NadineBlueTulleMiniDress-001.jpg?v=1788914269"
+      }
+    },
+    {
+      "title_slug": "crazy-rich-asians",
+      "celeb": "awkwafina",
+      "item_name": "Dog-patterned pajama set",
+      "close_match": {
+        "brand": "Printfresh",
+        "name": "Must Love Dogs - Long PJ Set",
+        "color": "Indigo",
+        "price": "$168",
+        "retailer": "Printfresh",
+        "product_url": "https://www.printfresh.com/products/must-love-dogs-long-sleep-set-indigo",
+        "image_source": "https://cdn.shopify.com/s/files/1/1543/8719/files/PF_MustLoveDogs_Indigo_LongSet_PJ07DO-IN_01.jpg?v=1762199579"
+      }
+    }
+  ],
+  "images": {
+    "https://staud.clothing/products/ollie-bag-cherry-blossom": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_OLLIEBAG_CHERRYBLOSSOM_ECOM_1.jpg?v=1699495487",
+    "https://www.juicycouture.com/products/juicy-couture-og-big-bling-velour-hoodie-heritage-pink": "https://cdn.shopify.com/s/files/1/0534/0551/5937/files/110005366_HERITAGEPINK_3_35ba6c94-bbad-400b-a44e-86e8b4303896.jpg?v=1781630195",
+    "https://www.baublebar.com/products/custom-fashion-initial-necklace-gold": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/123671_Group_RS_SQ_2026_e8c71910-4734-4da6-a99a-0051f86e3e61.jpg?v=1784196382",
+    "https://www.dollskill.com/products/low-rise-pleated-micro-skirt": "https://cdn.shopify.com/s/files/1/0634/6335/8721/files/file_3772880f-5b3b-4d24-b552-cd59713277ec.jpg?v=1780592587",
+    "https://www.edikted.com/products/s21486_light-pink": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/13_164f8be0-ec89-4ddb-96fc-4ab2f6c64610.jpg?v=1761957479",
+    "https://www.edikted.com/products/s17382_pink": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_Lookbook_09_09_202472697_219c6ef3-64a1-4895-8b0f-869f69599a11.jpg?v=1762185679",
+    "https://www.peppermayo.com/products/amica-top-butter-heritage-plaid": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/AMICATOPPLAID6.jpg?v=1794367783",
+    "https://us.princesspolly.com/products/justina-bandage-mini-dress-red": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-ayla-us2_435b9550-8364-4a14-ae44-7633c37ab5a9.jpg?v=1762144567",
+    "https://www.edikted.com/products/s14022_white": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_lookbook_04_25_20232085.jpg?v=1762183468",
+    "https://www.12thtribe.com/products/donna-black-and-white-floral-mini-dress": "https://cdn.shopify.com/s/files/1/0747/5039/files/Donna_black_and_white_floral_mini_dress_-_6_1.jpg?v=1734568303",
+    "https://www.peppermayo.com/products/venus-in-crushed-velvet-mini-dress-soft-pink": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/VenusInCrushedVelvetMiniDressSoftPink2.jpg?v=1790813063",
+    "https://www.zappos.com/p/vince-camuto-meleis-over-the-knee-boots-black/product/10088407/color/3": "https://m.media-amazon.com/images/I/61xk4pSKl1L._AC_SR1840,1472_.jpg",
+    "https://www.bostonproper.com/products/chic-modern-double-breasted-blazer-black": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DF9520_SET_d9c40c8c-6ff5-4fdb-b485-bdfbad7302bf.jpg?v=1797664666",
+    "https://www.zappos.com/p/favorite-daughter-riley-pump-shoes-gold-leather/product/10076799/color/1737": "https://m.media-amazon.com/images/I/71Hrmd0PtOL._AC_SR1840,1472_.jpg",
+    "https://www.ninewest.com/products/allair-over-the-knee-boots-in-black": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/91902616f16eeed3d41d7dd326cf0a70069aef85.jpg?v=1772823687",
+    "https://www.edikted.com/products/acc2258_black": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_10_29_202565795copy.jpg?v=1763640780",
+    "https://www.bostonproper.com/products/tess-shoulder-bag-leather-blackleather-black": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/1000085315_109918_M1_3000_3000_dd5ad38b-8ae2-40d4-ac60-fa425fe28268.jpg?v=1762300707",
+    "https://www.baublebar.com/products/thalia-silver-bracelet": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/139213_SS_01_SQ.jpg?v=1796655463",
+    "https://us.princesspolly.com/products/odela-strapless-drop-waist-maxi-dress-white": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-shelby-us2_a9ea70cd-c63d-48e4-9637-15ed078bd6f5.jpg?v=1775108767",
+    "https://www.zappos.com/p/jessica-simpson-prizma-dorsay-pumps-ivory-brown-zebra/product/9981009/color/1154337": "https://m.media-amazon.com/images/I/7111krhsWpL._AC_SR1840,1472_.jpg",
+    "https://us.princesspolly.com/products/down-with-love-asymmetrical-midi-dress-black-white-polka": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-ali-us4.jpg?v=1778211686",
+    "https://us.princesspolly.com/products/odyssa-halter-mini-dress-yellow": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-paris-us2_aa8bc7a2-3d6a-4937-b541-cd3a3ae8984b.jpg?v=1788738154",
+    "https://www.jwpei.com/products/lucia-classic-woven-top-handle-bag-pink": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/1785137284407-uo5ree59qr.jpg?v=1785211095",
+    "https://www.bostonproper.com/products/meet-and-greet-genuine-leather-moto-shocking-pink": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DS5870_SET_58b21630-4a4d-4114-89f8-93999d5a2c4f.jpg?v=1797664921",
+    "https://us.princesspolly.com/products/passiona-triangle-sequin-bikini-top-pink": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1-modelinfo-noemie-us2_adfb52e5-3a1a-4ad1-af99-5171195ca0dd.jpg?v=1768433337",
+    "https://www.bostonproper.com/products/boucle-tweed-sleeveless-dress-pink-multi": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DN9890_SET_cec6e9aa-02cd-49b4-9970-29a3a8563a79.jpg?v=1797664795",
+    "https://us.princesspolly.com/products/matillda-knit-mini-dress-multi-stripe": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-taneisha-us2_baf70d7f-34c1-4366-933d-3adc46124750.jpg?v=1782877335",
+    "https://www.ettika.com/products/turquoise-butterfly-pearl-chain-lariat-necklace": "https://cdn.shopify.com/s/files/1/0591/5689/files/Ettika6617e4cc0ea1096617e4cc0eb73.924688076617e4cc0eb73.jpg?v=1762445525",
+    "https://www.edikted.com/products/acc2099_silver": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_Lookbook_09_23_202538990copy_643876a6-46ac-4932-aa45-9a3317dde1ac.jpg?v=1760360809",
+    "https://www.peppermayo.com/products/beachside-slip-mini-dress-hot-pink": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/BeachsideSlipMiniDressHotPink4.jpg?v=1787617788",
+    "https://www.whitefoxboutique.com/products/the-old-days-pleated-mini-skirt-pink": "https://cdn.shopify.com/s/files/1/0263/6018/4892/files/1A3F3D8D-D42F-4C65-85A1-628C5D840C2E-2.jpg?v=1739834381",
+    "https://www.oliverpeoples.com/en-us/products/0ov5183-1552": "https://cdn.shopify.com/s/files/1/0955/5748/4879/files/0OV5183__1552__P21__shad__qt_d738853a0bd1eaa1b02b99c64f5512529e0104e6151dc2a3efe94c9fb896ec8e.png?v=1796048593",
+    "https://www.mvmt.com/products/odyssey-ii-automatic-two-tone-noir-40mm-28000546": "https://cdn.shopify.com/s/files/1/0834/8654/0024/files/28000546_fr.jpg?v=1784141444",
+    "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-jacket-black-peak-lapel-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-BLAZER_BSU11315SB3242_1_8447fa1a-ee4e-4e71-a3a8-91abaad9324d.jpg?v=1786019499",
+    "https://www.bonobos.com/products/jetsetter-wool-double-breasted-blazer-light-navy-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SUIT_SUIT-BLAZER_BSU11721NBLH06_1_4826e034-9347-4f61-a7ac-b52008b5e72a.jpg?v=1786013908",
+    "https://us.princesspolly.com/products/allured-strapless-maxi-dress-burgundy": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-selina-us2_122c4e38-879d-4603-8f78-3c8073e58a6c.jpg?v=1734052228",
+    "https://www.clubllondon.us/products/hadley-light-pink-boat-neck-maxi-dress-with-drop-waist-cl137162081": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13716208106_1.jpg?v=1780066700",
+    "https://www.quayaustralia.com/products/nightfall-extra-large": "https://cdn.shopify.com/s/files/1/0898/5824/files/Quay_Nightfall_BlackSmokePol_Front_2c24dea4-5c02-4837-8d28-e10dbfce26c0.jpg?v=1762200471",
+    "https://www.beginningboutique.com/products/mackenna-hot-pink-strapless-maxi-dress": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/Mackenna-Hot-Pink-Strapless-Maxi-Dress_20250728_NL_1.jpg?v=1788914759",
+    "https://www.beginningboutique.com/products/nadine-blue-tulle-mini-dress": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/NadineBlueTulleMiniDress-001.jpg?v=1788914269",
+    "https://www.printfresh.com/products/must-love-dogs-long-sleep-set-indigo": "https://cdn.shopify.com/s/files/1/1543/8719/files/PF_MustLoveDogs_Indigo_LongSet_PJ07DO-IN_01.jpg?v=1762199579"
+  }
+}

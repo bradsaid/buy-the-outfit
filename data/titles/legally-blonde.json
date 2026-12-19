@@ -57,7 +57,16 @@
           "source": "https://www.elitedaily.com/entertainment/elle-legally-blonde-red-bag-easter-egg",
           "source_note": "Elite Daily, July 2026. Review (Dec 14): the sentence names a cherry-red woven-leather Bottega Veneta handbag and is not a link, so it stays unlinked.",
           "source_quote": "In Legally Blonde , Elle carries a cherry-red, woven-leather Bottega Veneta handbag in various scenes.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "close_match": {
+            "brand": "JW PEI",
+            "name": "Lucia Classic Woven Top Handle Bag",
+            "color": "Pink",
+            "price": "$139",
+            "retailer": "JW PEI",
+            "product_url": "https://www.jwpei.com/products/lucia-classic-woven-top-handle-bag-pink",
+            "image_source": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/1785137284407-uo5ree59qr.jpg?v=1785211095"
+          }
         }
       ]
     },
@@ -123,7 +132,16 @@
           "source_note": "The Zoe Report, July 2026, recalling the 2001 film",
           "source_quote": "When Reese Witherspoon’s Elle Woods walked into Harvard Law School in her pink leather outfit with her Chihuahua, Bruiser, tucked under her arm, there was a cultural shift.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Meet and Greet Genuine Leather Moto",
+            "color": "Shocking Pink",
+            "price": "$350",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/meet-and-greet-genuine-leather-moto-shocking-pink",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DS5870_SET_58b21630-4a4d-4114-89f8-93999d5a2c4f.jpg?v=1797664921"
+          }
         }
       ]
     },
@@ -147,7 +165,16 @@
           "source_note": "The Zoe Report, July 2026, on costume designer Sophie de Rakoff's work on the 2001 film",
           "source_quote": "Costume designer Sophie de Rakoff built Elle’s personal style so precisely that everything she wore, from her sequined bikini to her pink Playboy bunny outfit, became as recognizable as the character herself.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Passiona Triangle Sequin Bikini Top",
+            "color": "Pink",
+            "price": "$14",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/passiona-triangle-sequin-bikini-top-pink",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1-modelinfo-noemie-us2_adfb52e5-3a1a-4ad1-af99-5171195ca0dd.jpg?v=1768433337"
+          }
         }
       ]
     },
@@ -171,7 +198,16 @@
           "source_note": "Harper's Bazaar, July 2026, with costume designer Sophie de Rakoff",
           "source_quote": "The second Reese Witherspoon stepped in front of the camera donning her hot-pink Jackie Kennedy ensemble, costume designer Sophie de Rakoff knew they had found Elle Woods.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Boucle Tweed Sleeveless Dress",
+            "color": "Pink Multi",
+            "price": "$99.98",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/boucle-tweed-sleeveless-dress-pink-multi",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DN9890_SET_cec6e9aa-02cd-49b4-9970-29a3a8563a79.jpg?v=1797664795"
+          }
         }
       ]
     }

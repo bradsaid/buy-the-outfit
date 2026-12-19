@@ -30,7 +30,16 @@
           "source_note": "Coveteur, July 2025, on the designer moments in Clueless",
           "source_quote": "Whenever one thinks of Clueless, a few things immediately come to mind: Cher’s Jean Paul Gaultier yellow tartan skirt set, Dionne’s Dr. Seuss-esque hat (by New York milliner Kokin), the Chanel-inspired water bottle and cell phone holders, and a very specific name-drop (“It’s an Alaïa!”).",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Peppermayo",
+            "name": "Amica Top - Butter Heritage Plaid",
+            "color": "Butter Heritage Plaid",
+            "price": "$79.95",
+            "retailer": "Peppermayo US",
+            "product_url": "https://www.peppermayo.com/products/amica-top-butter-heritage-plaid",
+            "image_source": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/AMICATOPPLAID6.jpg?v=1794367783"
+          }
         }
       ]
     },
@@ -54,7 +63,16 @@
           "source_note": "Coveteur, July 2025",
           "source_quote": "\"Clueless\" is often remembered for its designer moments—and not just the yellow plaid Jean Paul Gaultier or the red Alaïa dress.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Justina Bandage Mini Dress",
+            "color": "Red",
+            "price": "$85",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/justina-bandage-mini-dress-red",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-ayla-us2_435b9550-8364-4a14-ae44-7633c37ab5a9.jpg?v=1762144567"
+          }
         }
       ]
     },
@@ -78,7 +96,16 @@
           "source_note": "Costume designer Mona May to Vogue, July 2020. Coveteur (July 2025) reports the dress was by Anna Sui, credited onscreen as Calvin Klein.",
           "source_quote": "This Calvin Klein dress was perfect on Alicia because it was matte. It was white, not nude, which felt better than being on the nose with a nude color.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Edikted",
+            "name": "Rowan Mini Satin Effect Slip Dress",
+            "color": "White",
+            "price": "$39",
+            "retailer": "Edikted",
+            "product_url": "https://www.edikted.com/products/s14022_white",
+            "image_source": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_lookbook_04_25_20232085.jpg?v=1762183468"
+          }
         }
       ]
     },
@@ -126,7 +153,16 @@
           "source_note": "Coveteur, July 2025",
           "source_quote": "The film also features Dolce & Gabbana (Dionne’s floral party dress), BCBG Max Azria (her collared burgundy ensemble), Comme des Garçons (Cher’s driving test look), Betsey Johnson (her pink velvet date-night dress and Amber’s pink party tulle), Paul Smith (Cher’s black sheer button-down shirt) and Calvin Klein (her red plaid set).",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "12th Tribe (Blue B)",
+            "name": "Donna Black And White Floral Mini Dress",
+            "color": "Black and white floral",
+            "price": "$29.60",
+            "retailer": "12th Tribe",
+            "product_url": "https://www.12thtribe.com/products/donna-black-and-white-floral-mini-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0747/5039/files/Donna_black_and_white_floral_mini_dress_-_6_1.jpg?v=1734568303"
+          }
         }
       ]
     },
@@ -150,7 +186,16 @@
           "source_note": "Coveteur, July 2025",
           "source_quote": "The film also features Dolce & Gabbana (Dionne’s floral party dress), BCBG Max Azria (her collared burgundy ensemble), Comme des Garçons (Cher’s driving test look), Betsey Johnson (her pink velvet date-night dress and Amber’s pink party tulle), Paul Smith (Cher’s black sheer button-down shirt) and Calvin Klein (her red plaid set).",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Peppermayo",
+            "name": "Venus In Crushed Velvet Mini Dress",
+            "color": "Soft Pink",
+            "price": "$129.95",
+            "retailer": "Peppermayo US",
+            "product_url": "https://www.peppermayo.com/products/venus-in-crushed-velvet-mini-dress-soft-pink",
+            "image_source": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/VenusInCrushedVelvetMiniDressSoftPink2.jpg?v=1790813063"
+          }
         }
       ]
     }

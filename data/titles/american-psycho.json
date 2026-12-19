@@ -30,7 +30,16 @@
           "source_note": "British GQ, April 2020. The O'Malley model name is not in this source, so it is not used and no shop link is attached.",
           "source_quote": "The specs are Oliver Peoples. The axe-sharp Bateman sports round tortoiseshell glasses by the Californian brand in Mary Harron's film adaptation, which accent his chiselled visage.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Oliver Peoples",
+            "name": "O'Malley OV5183",
+            "color": "1552 Semi-Matte Dark Mahogany (Havana)",
+            "price": "$454",
+            "retailer": "Oliver Peoples",
+            "product_url": "https://www.oliverpeoples.com/en-us/products/0ov5183-1552",
+            "image_source": "https://cdn.shopify.com/s/files/1/0955/5748/4879/files/0OV5183__1552__P21__shad__qt_d738853a0bd1eaa1b02b99c64f5512529e0104e6151dc2a3efe94c9fb896ec8e.png?v=1796048593"
+          }
         }
       ]
     },
@@ -55,7 +64,16 @@
           "source_quote": "In both the book and the film, Bateman wears a Rolex Datejust 16013 with jubilee bracelet (similar to the watch of Richard Gere in Pretty Woman).",
           "source_where": "text",
           "sourced_on": "2026-12-19",
-          "hedge_ok": "'similar' compares the watch with Richard Gere's in another film; Bateman's own watch is named directly"
+          "hedge_ok": "'similar' compares the watch with Richard Gere's in another film; Bateman's own watch is named directly",
+          "close_match": {
+            "brand": "MVMT",
+            "name": "Odyssey II Automatic Two-Tone Noir",
+            "color": "Two-tone steel and gold, black dial",
+            "price": "$238.40",
+            "retailer": "MVMT",
+            "product_url": "https://www.mvmt.com/products/odyssey-ii-automatic-two-tone-noir-40mm-28000546",
+            "image_source": "https://cdn.shopify.com/s/files/1/0834/8654/0024/files/28000546_fr.jpg?v=1784141444"
+          }
         }
       ]
     },
@@ -79,7 +97,16 @@
           "source_note": "British GQ, April 2020",
           "source_quote": "Double-breasted tuxedos were all the rage in the 1930s and the Valentino black dinner jacket worn by Bale on screen is a perfect example: his has a six-on-two button DB front and sweeping satin peak lapels that sit wide across his torso.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Empire Stretch Italian Wool Tuxedo Jacket",
+            "color": "Black Peak Lapel",
+            "price": "$650",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-jacket-black-peak-lapel-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-BLAZER_BSU11315SB3242_1_8447fa1a-ee4e-4e71-a3a8-91abaad9324d.jpg?v=1786019499"
+          }
         }
       ]
     },
@@ -103,7 +130,16 @@
           "source_note": "British GQ, April 2020, noting costume designer Isis Mussenden chose it",
           "source_quote": "In American Psycho, Bateman wears a classic charcoal pinstriped double-breasted suit: this Valentino number is boxy, has exaggerated shoulders and excessively large notch lapels.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Jetsetter Wool Double Breasted Blazer",
+            "color": "Light Navy",
+            "price": "$297.50",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/jetsetter-wool-double-breasted-blazer-light-navy-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SUIT_SUIT-BLAZER_BSU11721NBLH06_1_4826e034-9347-4f61-a7ac-b52008b5e72a.jpg?v=1786013908"
+          }
         }
       ]
     }

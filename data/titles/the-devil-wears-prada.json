@@ -30,7 +30,16 @@
           "source_note": "Footwear News, April 8, 2026, looking back at the shoes in the 2006 film",
           "source_quote": "Andy made jaws drop when she stepped out in the aforementioned Chanel boots hailing from the brand’s fall 2005 collection, a slouchy, skin-tight style with a shaft so tall her miniskirt partially covered it.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Vince Camuto",
+            "name": "Meleis Over-the-Knee Boots",
+            "color": "Black",
+            "price": "$167.40",
+            "retailer": "Zappos",
+            "product_url": "https://www.zappos.com/p/vince-camuto-meleis-over-the-knee-boots-black/product/10088407/color/3",
+            "image_source": "https://m.media-amazon.com/images/I/61xk4pSKl1L._AC_SR1840,1472_.jpg"
+          }
         },
         {
           "category": "jacket",
@@ -44,7 +53,16 @@
           "source_note": "Footwear News, April 8, 2026",
           "source_quote": "A double-breasted Chanel jacket from the 2005 Chanel cruise collection completed the look.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Chic Modern Double Breasted Blazer",
+            "color": "Black",
+            "price": "$74.98",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/chic-modern-double-breasted-blazer-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DF9520_SET_d9c40c8c-6ff5-4fdb-b485-bdfbad7302bf.jpg?v=1797664666"
+          }
         }
       ]
     },
@@ -92,7 +110,16 @@
           "source_note": "Footwear News, April 8, 2026",
           "source_quote": "This look included a pair of gold Giuseppe Zanotti pumps, which accented a green coat with animal print trim.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Favorite Daughter",
+            "name": "Riley Pump",
+            "color": "Gold Leather",
+            "price": "$178.75",
+            "retailer": "Zappos",
+            "product_url": "https://www.zappos.com/p/favorite-daughter-riley-pump-shoes-gold-leather/product/10076799/color/1737",
+            "image_source": "https://m.media-amazon.com/images/I/71Hrmd0PtOL._AC_SR1840,1472_.jpg"
+          }
         }
       ]
     },
@@ -116,7 +143,16 @@
           "source_note": "Footwear News, April 8, 2026",
           "source_quote": "Pictured above at the Runway office, Priestly wore black Christian Louboutin boots to accompany a furry red and black Izzy Camilleri coat.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Nine West",
+            "name": "Allair Over the Knee Boots",
+            "color": "Black",
+            "price": "$179.99",
+            "retailer": "Nine West",
+            "product_url": "https://www.ninewest.com/products/allair-over-the-knee-boots-in-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/91902616f16eeed3d41d7dd326cf0a70069aef85.jpg?v=1772823687"
+          }
         }
       ]
     },
@@ -140,7 +176,16 @@
           "source_note": "Footwear News, April 8, 2026",
           "source_quote": "A Chanel newsboy cap and a silver Calvin Klein purse rounded out the ensemble.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Edikted",
+            "name": "Baker Boy Hat",
+            "color": "Black",
+            "price": "$12",
+            "retailer": "Edikted",
+            "product_url": "https://www.edikted.com/products/acc2258_black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_10_29_202565795copy.jpg?v=1763640780"
+          }
         },
         {
           "category": "bag",
@@ -154,7 +199,16 @@
           "source_note": "Footwear News, April 8, 2026",
           "source_quote": "A Chanel newsboy cap and a silver Calvin Klein purse rounded out the ensemble.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "The Sak (sold by Boston Proper)",
+            "name": "Tess Shoulder Bag - Leather",
+            "color": "Black",
+            "price": "$139",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/tess-shoulder-bag-leather-blackleather-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/1000085315_109918_M1_3000_3000_dd5ad38b-8ae2-40d4-ac60-fa425fe28268.jpg?v=1762300707"
+          }
         }
       ]
     }

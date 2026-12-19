@@ -30,7 +30,16 @@
           "source_note": "Costume designer Susie DeSanto to People, April 2024",
           "source_quote": "In fact, the movie starring Jennifer Garner is more popular than ever, and the striped Versace minidress she wears as Jenna Rink in the \"Thriller\" dance scene remains one of the most recreated Halloween costumes and sought-after looks in movie history.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Matillda Knit Mini Dress",
+            "color": "Multi Stripe",
+            "price": "$29",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/matillda-knit-mini-dress-multi-stripe",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-taneisha-us2_baf70d7f-34c1-4366-933d-3adc46124750.jpg?v=1782877335"
+          }
         },
         {
           "category": "necklace",
@@ -44,7 +53,16 @@
           "source_note": "InStyle, on the iconic outfits from 13 Going on 30",
           "source_quote": "If the dress wasn't enough, the whole look included Stila lip glaze, a giant blue butterfly pendant, Lucite studded bracelet, rhinestone cocktail rings, a hot pink baguette bag, chandelier earrings, spiky buns surrounded by assorted hair clips, and blue and pink strappy heels (which DeSanto said Jennifer danced in over and over again without losing energy).",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Ettika",
+            "name": "Turquoise Butterfly Lariat",
+            "color": "Turquoise",
+            "price": "$60",
+            "retailer": "Ettika",
+            "product_url": "https://www.ettika.com/products/turquoise-butterfly-pearl-chain-lariat-necklace",
+            "image_source": "https://cdn.shopify.com/s/files/1/0591/5689/files/Ettika6617e4cc0ea1096617e4cc0eb73.924688076617e4cc0eb73.jpg?v=1762445525"
+          }
         }
       ]
     },
@@ -68,7 +86,16 @@
           "source_note": "InStyle, quoting costume designer Susie DeSanto",
           "source_quote": "The full look is a pink slip with brown floral embroidery, a brown polka-dot coat with a notched collar, chunky open-toe silver sandals, and the crème de la crème of accessories: a silver sequin Fendi baguette bag, popularized in the early 2000s by Carrie Bradshaw and Sex and the City.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Edikted",
+            "name": "Knotted Rhinestone Stud & Sequin Bag",
+            "color": "Silver",
+            "price": "$39",
+            "retailer": "Edikted",
+            "product_url": "https://www.edikted.com/products/acc2099_silver",
+            "image_source": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_Lookbook_09_23_202538990copy_643876a6-46ac-4932-aa45-9a3317dde1ac.jpg?v=1760360809"
+          }
         },
         {
           "category": "dress",
@@ -82,7 +109,16 @@
           "source_note": "InStyle",
           "source_quote": "The full look is a pink slip with brown floral embroidery, a brown polka-dot coat with a notched collar, chunky open-toe silver sandals, and the crème de la crème of accessories: a silver sequin Fendi baguette bag, popularized in the early 2000s by Carrie Bradshaw and Sex and the City.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Peppermayo",
+            "name": "Beachside Slip Mini Dress",
+            "color": "Hot Pink",
+            "price": "$109.95",
+            "retailer": "Peppermayo US",
+            "product_url": "https://www.peppermayo.com/products/beachside-slip-mini-dress-hot-pink",
+            "image_source": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/BeachsideSlipMiniDressHotPink4.jpg?v=1787617788"
+          }
         }
       ]
     },
@@ -120,7 +156,16 @@
           "source_note": "InStyle",
           "source_quote": "No matter how old you are, walking across the Brooklyn Bridge with a crush just isn’t the same if you’re not wearing a pink godet skirt and white tee that’s been embellished with a floral design and tied with a sweet pink ribbon.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "White Fox Boutique",
+            "name": "The Old Days Pleated Mini Skirt",
+            "color": "Pink",
+            "price": "$18",
+            "retailer": "White Fox Boutique US",
+            "product_url": "https://www.whitefoxboutique.com/products/the-old-days-pleated-mini-skirt-pink",
+            "image_source": "https://cdn.shopify.com/s/files/1/0263/6018/4892/files/1A3F3D8D-D42F-4C65-85A1-628C5D840C2E-2.jpg?v=1739834381"
+          }
         }
       ]
     },

@@ -73,7 +73,16 @@
           "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
           "source_quote": "Here, she accessorizes with diamond stud earrings, a yellow wallet, a Tiffany bracelet and the Dior Extreme shoe, which makes many appearances in the film.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "BaubleBar",
+            "name": "Thalia Silver Bracelet",
+            "color": "Silver",
+            "price": "$38",
+            "retailer": "BaubleBar",
+            "product_url": "https://www.baublebar.com/products/thalia-silver-bracelet",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/139213_SS_01_SQ.jpg?v=1796655463"
+          }
         }
       ]
     },
@@ -97,7 +106,16 @@
           "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!' (Glamour, 2018, calls the gown bespoke)",
           "source_quote": "Another glorious gown from the shoot is this Vivienne Westwood, which Carrie accessorizes with a dramatic bird hairpiece.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Odela Strapless Scarf Drop Waist Maxi Dress",
+            "color": "White",
+            "price": "$119",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/odela-strapless-drop-waist-maxi-dress-white",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-shelby-us2_a9ea70cd-c63d-48e4-9637-15ed078bd6f5.jpg?v=1775108767"
+          }
         }
       ]
     },
@@ -121,7 +139,16 @@
           "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
           "source_quote": "Carrie is fresh and floral in a vintage dress, Manolo Blahnik zebra shoes and a Fendi pencil case.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Jessica Simpson",
+            "name": "Prizma D'Orsay Pumps",
+            "color": "Ivory/Brown Zebra",
+            "price": "$99",
+            "retailer": "Zappos",
+            "product_url": "https://www.zappos.com/p/jessica-simpson-prizma-dorsay-pumps-ivory-brown-zebra/product/9981009/color/1154337",
+            "image_source": "https://m.media-amazon.com/images/I/7111krhsWpL._AC_SR1840,1472_.jpg"
+          }
         }
       ]
     },
@@ -145,7 +172,16 @@
           "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
           "source_quote": "And Charlotte York (Kristin Davis), wearing a sweet Oscar de la Renta polka-dot dress and pink trench coat, in a scene outside Lumi restaurant on New York's Upper East Side, \"continues to move towards even more feminine pieces,\" says Field.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Down With Love Asymmetrical Midi Dress",
+            "color": "Black / White Polka Dot",
+            "price": "$99",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/down-with-love-asymmetrical-midi-dress-black-white-polka",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-ali-us4.jpg?v=1778211686"
+          }
         }
       ]
     },
@@ -169,7 +205,16 @@
           "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
           "source_quote": "Samantha (Kim Cattrall) goes bi…coastal, that is and makes a splashy statement in a yellow Versace dress, Jimmy Choo sandals and Nancy Gonzalez handbag, which matches her pup's leash and collar, custom-made for the movie.",
           "source_where": "text",
-          "sourced_on": "2026-12-19"
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Odyssa Halter Mini Dress",
+            "color": "Yellow",
+            "price": "$79",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/odyssa-halter-mini-dress-yellow",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-paris-us2_aa8bc7a2-3d6a-4937-b541-cd3a3ae8984b.jpg?v=1788738154"
+          }
         }
       ]
     }
