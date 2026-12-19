@@ -1,0 +1,61 @@
+{
+  "celeb": "tom-holland",
+  "appearances": [
+    {
+      "date": "2026-03-18",
+      "event": "Empire State Building lighting for Spider-Man: Brand New Day promotion",
+      "short_event": "Empire State Building lighting",
+      "place": "New York",
+      "kind": "event",
+      "summary": "Wore an Acne Studios jacket and Studio Nicholson trousers with white Axel Arigato Dice Lo sneakers with grey accents",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "Axel Arigato",
+          "name": "Dice Lo Sneaker",
+          "color": "White",
+          "price": "$360 (Dec 2026)",
+          "product_url": "https://axelarigato.com/men/footwear/dice/dice-lo-white-f0002007",
+          "alt_urls": [],
+          "image_source": "https://media.occtoo.com/a5fb66f4-a21f-4b8f-97f8-f0c65eaef780/fb62d442-f8aa-54c1-b0ef-8fd23a686e8f/f0002007_productpage.png",
+          "status": "confirmed",
+          "source": "https://www.esquire.com/uk/style/fashion/a70791858/tom-holland-axel-arigatos-dice-lo/",
+          "source_note": "Esquire UK, March 19, 2026, Tom Holland at the Empire State Building lighting for Spider-Man: Brand New Day",
+          "source_quote": "wearing an Acne Studios jacket, Studio Nicholson trousers (very nice!), and his trusty Axel Arigato Dice Lo trainers. This version of the easy-to-wear shoe, featuring grey accents and a white sole",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "jacket",
+          "brand": "Acne Studios",
+          "name": "jacket",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.esquire.com/uk/style/fashion/a70791858/tom-holland-axel-arigatos-dice-lo/",
+          "source_note": "Esquire UK, March 19, 2026, Tom Holland at the Empire State Building lighting",
+          "source_quote": "wearing an Acne Studios jacket, Studio Nicholson trousers (very nice!), and his trusty Axel Arigato Dice Lo trainers.",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "pants",
+          "brand": "Studio Nicholson",
+          "name": "trousers",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.esquire.com/uk/style/fashion/a70791858/tom-holland-axel-arigatos-dice-lo/",
+          "source_note": "Esquire UK, March 19, 2026, Tom Holland at the Empire State Building lighting",
+          "source_quote": "wearing an Acne Studios jacket, Studio Nicholson trousers (very nice!), and his trusty Axel Arigato Dice Lo trainers.",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

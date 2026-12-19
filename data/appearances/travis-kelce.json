@@ -1,0 +1,32 @@
+{
+  "celeb": "travis-kelce",
+  "appearances": [
+    {
+      "date": "2025-07-11",
+      "event": "Opening round of the American Century Championship",
+      "place": "Edgewood Tahoe Golf Course, Stateline, Nevada",
+      "kind": "event",
+      "summary": "Wore Sun Day Red Pioneer Magnolia golf shoes in White/Silver for the opening round",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Sun Day Red",
+          "name": "Pioneer Magnolia golf shoes",
+          "color": "White/Silver",
+          "price": "$275 (Dec 2026)",
+          "product_url": "https://www.carlsgolfland.com/sun-day-red-pioneer-magnolia-golf-shoes-white-silver",
+          "alt_urls": [],
+          "image_source": "https://www.carlsgolfland.com/media/catalog/product/cache/2a6aa0552ad25addc14fa921d5ef0bc2/s/u/sun_day_red_pioneer_magnolia_golf_shoes_lh0022_hero.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/travis-kelce-sun-day-red-pioneer-golf-shoes-acc-tournament-1237979116/",
+          "source_note": "Footwear News, July 12, 2025, Travis Kelce at the American Century Championship.",
+          "source_quote": "The Kansas City Chiefs tight end wore the Pioneer Magnolia golf shoes by Tiger Woods' brand Sun Day Red, pairing the classic wingtip silhouette with a printed polo and charcoal trousers for his first day on the course.",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

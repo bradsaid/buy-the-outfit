@@ -898,6 +898,17 @@
       "department": "men"
     },
     {
+      "rank": 26,
+      "slug": "tom-holland",
+      "name": "Tom Holland",
+      "fashion_fit": "high",
+      "why": "Spider-Man press and premieres. Esquire names the sneakers he wears on those appearances.",
+      "recent_titles": [
+        "Spider-Man: Brand New Day (2026 film)"
+      ],
+      "department": "men"
+    },
+    {
       "rank": 51,
       "slug": "taylor-swift",
       "name": "Taylor Swift",

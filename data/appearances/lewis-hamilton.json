@@ -1,0 +1,32 @@
+{
+  "celeb": "lewis-hamilton",
+  "appearances": [
+    {
+      "date": "2026-09-23",
+      "event": "Baku paddock arrival for the Azerbaijan Grand Prix weekend",
+      "place": "Baku, Azerbaijan",
+      "kind": "event",
+      "summary": "Wore Ray-Ban RB4457D sunglasses with a glossy black frame and dark grey lenses",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Ray-Ban",
+          "name": "RB4457D Sunglasses",
+          "color": "Glossy Black / Dark Grey",
+          "price": "$128 (Dec 2026)",
+          "product_url": "https://designeroptics.com/products/ray-ban-4457d-sunglasses?variant=45732001644693",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/2807/8986/files/a1885cb673c3865cf884058e7cbd45bb.jpg?v=1738105395",
+          "status": "confirmed",
+          "source": "https://www.gq-magazine.co.uk/article/lewis-hamilton-ray-ban-2026",
+          "source_note": "British GQ, September 24, 2026, Lewis Hamilton arriving in the Baku paddock",
+          "source_quote": "They were the Ray-Ban RB4457D... Hamilton's pair had a glossy black frame and dark grey lenses",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

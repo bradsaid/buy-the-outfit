@@ -2408,6 +2408,27 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/0968/3297/9274/files/5715Q100R1PPGSL001_sandalo_lola_kabir_nero_1.jpg?v=1784106989",
       "fetched": "2026-12-18"
+    },
+    "https://axelarigato.com/men/footwear/dice/dice-lo-white-f0002007": {
+      "image": "products/axel-arigato-dice-lo-sneaker-420a4a.jpg",
+      "w": 600,
+      "h": 300,
+      "source": "https://media.occtoo.com/a5fb66f4-a21f-4b8f-97f8-f0c65eaef780/fb62d442-f8aa-54c1-b0ef-8fd23a686e8f/f0002007_productpage.png",
+      "fetched": "2026-12-19"
+    },
+    "https://www.carlsgolfland.com/sun-day-red-pioneer-magnolia-golf-shoes-white-silver": {
+      "image": "products/sun-day-red-pioneer-magnolia-golf-shoes-507037.jpg",
+      "w": 600,
+      "h": 237,
+      "source": "https://www.carlsgolfland.com/media/catalog/product/cache/2a6aa0552ad25addc14fa921d5ef0bc2/s/u/sun_day_red_pioneer_magnolia_golf_shoes_lh0022_hero.jpg",
+      "fetched": "2026-12-19"
+    },
+    "https://designeroptics.com/products/ray-ban-4457d-sunglasses?variant=45732001644693": {
+      "image": "products/ray-ban-rb4457d-sunglasses-86753a.jpg",
+      "w": 600,
+      "h": 300,
+      "source": "https://cdn.shopify.com/s/files/1/2807/8986/files/a1885cb673c3865cf884058e7cbd45bb.jpg?v=1738105395",
+      "fetched": "2026-12-19"
     }
   },
   "failed": {
