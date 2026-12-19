@@ -1,0 +1,35 @@
+{
+  "celeb": "mckenna-grace",
+  "appearances": [
+    {
+      "celeb": "mckenna-grace",
+      "date": "2026-10-26",
+      "event": "Today",
+      "place": "New York City",
+      "kind": "talk show",
+      "tour": "The Hunger Games: Sunrise on the Reaping",
+      "summary": "Wore Betsey Johnson Briar Pink Multi slingback pumps",
+      "items": [
+        {
+          "alt_urls": [],
+          "status": "identified",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19",
+          "source_where": "text",
+          "category": "shoes",
+          "brand": "Betsey Johnson",
+          "name": "Briar Pink Multi",
+          "color": "Pink Multi",
+          "price": "$129 (Dec 2026)",
+          "product_url": "https://betseyjohnson.com/products/bria01s5-pink-multi",
+          "image_source": "https://cdn.shopify.com/s/files/1/0023/7187/8977/files/BETSEY-JOHNSON_SHOES_BRIAR_PINK-MULTI-LACE-MESH-STONE_SIDE.jpg?v=1790863280",
+          "source": "https://wwd.com/footwear-news/shoe-trends/mckenna-grace-betsey-johnson-floral-slingbacks-hunger-games-1239386244/",
+          "source_note": "Footwear News, October 26, 2026, McKenna Grace on the Today show in New York",
+          "source_quote": "The archival dress was well-coordinated with Grace’s Betsey Johnson shoes, which are currently available for preorder from the brand. She wore the Briar Pink Multi slingback pumps featuring a dainty floral embellishment across the upper in vibrant hues including pink, orange and green. ... Elevated by a silver stiletto heel, the style retails for $129."
+        }
+      ]
+    }
+  ]
+}

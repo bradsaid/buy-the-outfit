@@ -61,7 +61,7 @@
     {
       "date": "2026-10-26",
       "event": "Today",
-      "place": "New York",
+      "place": "New York City",
       "kind": "talk show",
       "summary": "Aqua vintage Betsey Johnson puff-sleeve minidress with Betsey Johnson Briar floral slingback pumps",
       "items": [
@@ -85,25 +85,24 @@
         {
           "category": "shoes",
           "brand": "Betsey Johnson",
-          "name": "Briar slingback pumps",
+          "name": "Briar Pink Multi",
           "color": "Pink Multi",
           "price": "$129 (Dec 2026)",
           "product_url": "https://betseyjohnson.com/products/bria01s5-pink-multi",
           "alt_urls": [],
           "status": "identified",
-          "source": "https://www.yahoo.com/entertainment/celebrity/articles/mckenna-grace-continues-her-hunger-180456043.html",
-          "source_note": "Footwear News (Jaden Thompson), identified, Oct 2026 (read on Yahoo)",
-          "source_quote": "The archival dress was well-coordinated with Grace's Betsey Johnson shoes, which are currently available for preorder from the brand. … She wore the Briar Pink Multi slingback pumps featuring a dainty floral embellishment across the upper in vibrant hues including pink, orange and green.",
+          "source": "https://wwd.com/footwear-news/shoe-trends/mckenna-grace-betsey-johnson-floral-slingbacks-hunger-games-1239386244/",
+          "source_note": "Footwear News, October 26, 2026, McKenna Grace on the Today show in New York",
+          "source_quote": "The archival dress was well-coordinated with Grace’s Betsey Johnson shoes, which are currently available for preorder from the brand. She wore the Briar Pink Multi slingback pumps featuring a dainty floral embellishment across the upper in vibrant hues including pink, orange and green. ... Elevated by a silver stiletto heel, the style retails for $129.",
           "source_where": "text",
-          "sourced_on": "2026-12-12",
-          "original_publisher": "Footwear News",
+          "sourced_on": "2026-12-19",
           "link_status": "live",
-          "checked_on": "2026-12-14",
+          "checked_on": "2026-12-19",
           "checked_by": "script",
-          "listed": false,
-          "unlisted_reason": "Dead link, 2026-12-16: Redirects to homepage; site search shows no Briar slingback (appears discontinued)"
+          "image_source": "https://cdn.shopify.com/s/files/1/0023/7187/8977/files/BETSEY-JOHNSON_SHOES_BRIAR_PINK-MULTI-LACE-MESH-STONE_SIDE.jpg?v=1790863280"
         }
-      ]
+      ],
+      "tour": "The Hunger Games: Sunrise on the Reaping"
     },
     {
       "date": "2026-10-26",

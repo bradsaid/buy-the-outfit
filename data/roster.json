@@ -2198,6 +2198,50 @@
       "fashion_fit": "high",
       "why": "Awards and public appearances the fashion press covers.",
       "recent_titles": []
+    },
+    {
+      "rank": 176,
+      "slug": "glenn-close",
+      "name": "Glenn Close",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "Hunger Games press. Footwear News names the Dr. Martens she wore at the London photo call.",
+      "recent_titles": [
+        "The Hunger Games: Sunrise on the Reaping (2026 film)"
+      ]
+    },
+    {
+      "rank": 177,
+      "slug": "rebecca-romijn",
+      "name": "Rebecca Romijn",
+      "department": "women",
+      "fashion_fit": "medium",
+      "why": "Avengers: Doomsday premiere. Footwear News names the Rene Caovilla sandals.",
+      "recent_titles": [
+        "Avengers: Doomsday (2026 film)"
+      ]
+    },
+    {
+      "rank": 27,
+      "slug": "james-marsden",
+      "name": "James Marsden",
+      "department": "men",
+      "fashion_fit": "medium",
+      "why": "Avengers: Doomsday premiere. Footwear News names the Florsheim boots.",
+      "recent_titles": [
+        "Avengers: Doomsday (2026 film)"
+      ]
+    },
+    {
+      "rank": 28,
+      "slug": "chris-evans",
+      "name": "Chris Evans",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Avengers: Doomsday press. British GQ names the Jaeger-LeCoultre Reverso.",
+      "recent_titles": [
+        "Avengers: Doomsday (2026 film)"
+      ]
     }
   ]
 }

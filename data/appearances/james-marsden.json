@@ -1,0 +1,34 @@
+{
+  "celeb": "james-marsden",
+  "appearances": [
+    {
+      "date": "2026-12-14",
+      "event": "Avengers: Doomsday world premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "tour": "Avengers: Doomsday",
+      "summary": "Wore black leather Florsheim Midtown Plain Toe Zipper Boots",
+      "items": [
+        {
+          "alt_urls": [],
+          "status": "identified",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19",
+          "source_where": "caption",
+          "category": "boots",
+          "brand": "Florsheim",
+          "name": "Midtown Plain Toe Zipper Boot",
+          "color": "Black",
+          "price": "$150 (Dec 2026)",
+          "product_url": "https://www.florsheim.com/shop/style/12140-001.html",
+          "image_source": "https://www.florsheim.com/shop/images/w520/12140-001.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/best-celebrity-shoes-avengers-doomsday-premiere-photos-1239499206/",
+          "source_note": "Footwear News, Avengers: Doomsday premiere shoes gallery, James Marsden, December 14, 2026",
+          "source_quote": "James Marsden at the World Premiere Of Marvel Studios’ “Avengers: Doomsday” held at the Intuit Dome on Dec. 14, 2026 in Los Angeles. He wore Florsheim’s Midtown Plain Toe Zipper Boot in black leather."
+        }
+      ]
+    }
+  ]
+}

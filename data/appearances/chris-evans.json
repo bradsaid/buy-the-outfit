@@ -1,0 +1,34 @@
+{
+  "celeb": "chris-evans",
+  "appearances": [
+    {
+      "date": "2026-12-14",
+      "event": "Avengers: Doomsday world premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "tour": "Avengers: Doomsday",
+      "summary": "Wore a Jaeger-LeCoultre Reverso Tribute Duoface Small Seconds",
+      "items": [
+        {
+          "alt_urls": [],
+          "status": "identified",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19",
+          "source_where": "text",
+          "category": "watch",
+          "brand": "Jaeger-LeCoultre",
+          "name": "Reverso Tribute Duoface Small Seconds",
+          "color": "Stainless Steel / Black Dial",
+          "price": "$15,600 (Dec 2026)",
+          "product_url": "https://www.jaeger-lecoultre.com/us-en/watches/reverso/reverso-tribute/reverso-tribute-duoface-small-seconds-q398847j",
+          "image_source": "https://img.jaeger-lecoultre.com/open-graph-boxed-image-1/o-dpr-2/10a73d73817ca6de6f3d1b0d82ba77c54a6af160.jpg",
+          "source": "https://www.gq-magazine.co.uk/article/avengers-doomsday-cast-watches-18-12-26",
+          "source_note": "British GQ, December 18, 2026, watches worn by the Avengers: Doomsday cast",
+          "source_quote": "One of my fave watches from the press tour, though, is Chris Evans' Jaeger-LeCoultre Reverso Tribute Duoface Small Seconds (ref. Q398847J)."
+        }
+      ]
+    }
+  ]
+}

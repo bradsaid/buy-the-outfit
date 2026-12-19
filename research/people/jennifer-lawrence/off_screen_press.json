@@ -1,0 +1,35 @@
+{
+  "celeb": "jennifer-lawrence",
+  "appearances": [
+    {
+      "celeb": "jennifer-lawrence",
+      "date": "2026-11-16",
+      "event": "The Hunger Games: Sunrise on the Reaping New York premiere",
+      "place": "New York City",
+      "kind": "premiere",
+      "tour": "The Hunger Games: Sunrise on the Reaping",
+      "summary": "Wore black silk crepe satin Gianvito Rossi Sofia 95 mules",
+      "items": [
+        {
+          "alt_urls": [],
+          "status": "confirmed",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19",
+          "source_where": "text",
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Sofia 95 Mules",
+          "color": "Black silk crepe satin",
+          "price": "$945 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10155.95RIC.CRENERO.html",
+          "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw2c3c1b9f/images/large/G10155.95RIC.CRENERO_1.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/jennifer-lawrence-gianvito-rossi-mules-hunger-games-1239420216/",
+          "source_note": "Footwear News, November 17, 2026, Jennifer Lawrence at the Hunger Games premiere in New York",
+          "source_quote": "Lawrence wore a pair of Gianvito Rossi’s Sofia 95 mules, which feature the brand’s signature Sofia heel. ... Lawrence’s pair are crafted from a black silk crepe satin and are designed with an elegant round-toe and a wide toe strap on the vamp that creates the appearance of a peep-toe."
+        }
+      ]
+    }
+  ]
+}

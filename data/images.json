@@ -2443,6 +2443,48 @@
       "h": 600,
       "source": "https://www.mrporter.com/variants/images/46376663163070785/in/w2000_q60.jpg",
       "fetched": "2026-12-19"
+    },
+    "https://betseyjohnson.com/products/bria01s5-pink-multi": {
+      "image": "products/betsey-johnson-briar-pink-multi-b884a8.jpg",
+      "w": 468,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0023/7187/8977/files/BETSEY-JOHNSON_SHOES_BRIAR_PINK-MULTI-LACE-MESH-STONE_SIDE.jpg?v=1790863280",
+      "fetched": "2026-12-19"
+    },
+    "https://www.notre-shop.com/products/aurix-5i-derby-in-spiced-brown": {
+      "image": "products/dr-martens-aurix-5i-5f6ec2.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-DrMartens-Aurix5IDerbyinSpicedBrown-44051200-01147.jpg?v=1795469130",
+      "fetched": "2026-12-19"
+    },
+    "https://www.thebs.com/us/aime-platform-sandal-aquazzura-701168": {
+      "image": "products/aquazzura-aimee-platform-sandal-db1e3a.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://images.thebestshops.com/product_images/large/SL16042-080_01-32411d.jpg",
+      "fetched": "2026-12-19"
+    },
+    "https://www.florsheim.com/shop/style/12140-001.html": {
+      "image": "products/florsheim-midtown-plain-toe-zipper-boot-3e3017.jpg",
+      "w": 520,
+      "h": 588,
+      "source": "https://www.florsheim.com/shop/images/w520/12140-001.jpg",
+      "fetched": "2026-12-19"
+    },
+    "https://us.renecaovilla.com/us/en/shoes/sandals/cleo-black-sandal-105-black-C12538R001105V050.html": {
+      "image": "products/rene-caovilla-cleo-sandals-e5f174.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://us.renecaovilla.com/dw/image/v2/BGRP_PRD/on/demandware.static/-/Sites-46/default/dw67e0a08a/images/zoom/C12538R001105_V050_1.jpg?sw=800&sh=800&sm=fit",
+      "fetched": "2026-12-19"
+    },
+    "https://www.jaeger-lecoultre.com/us-en/watches/reverso/reverso-tribute/reverso-tribute-duoface-small-seconds-q398847j": {
+      "image": "products/jaeger-lecoultre-reverso-tribute-duoface-small-seconds-8314c3.jpg",
+      "w": 600,
+      "h": 315,
+      "source": "https://img.jaeger-lecoultre.com/open-graph-boxed-image-1/o-dpr-2/10a73d73817ca6de6f3d1b0d82ba77c54a6af160.jpg",
+      "fetched": "2026-12-19"
     }
   },
   "failed": {
@@ -2695,12 +2737,6 @@
     "https://www.revolve.com/helsa-the-little-teacup-dress-in-black/dp/HLSA-WD249/": {
       "reason": "fetch failed: The operation was aborted due to timeout",
       "label": "Helsa The Little Teacup Dress",
-      "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-16"
-    },
-    "https://betseyjohnson.com/products/bria01s5-pink-multi": {
-      "reason": "page redirected to https://betseyjohnson.com/ (product may be gone)",
-      "label": "Betsey Johnson Briar slingback pumps",
       "file": "data/appearances/mckenna-grace.json",
       "tried": "2026-12-16"
     },

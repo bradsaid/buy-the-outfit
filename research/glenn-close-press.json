@@ -1,0 +1,45 @@
+{
+  "celebs": [
+    {
+      "slug": "glenn-close",
+      "name": "Glenn Close",
+      "bio": "Glenn Close is an actress. She is known for Fatal Attraction, Dangerous Liaisons, and Damages, and she appears at premieres and press events.",
+      "bio_source": "https://en.wikipedia.org/wiki/Glenn_Close",
+      "department": "women",
+      "rank": 176,
+      "credits_source": "https://en.wikipedia.org/wiki/Glenn_Close"
+    }
+  ],
+  "appearances": [
+    {
+      "celeb": "glenn-close",
+      "date": "2026-10-28",
+      "event": "The Hunger Games: Sunrise on the Reaping London photo call",
+      "place": "London",
+      "kind": "photo call",
+      "tour": "The Hunger Games: Sunrise on the Reaping",
+      "summary": "Wore brown Dr. Martens Aurix 5i shoes",
+      "items": [
+        {
+          "alt_urls": [],
+          "status": "identified",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19",
+          "source_where": "caption",
+          "category": "shoes",
+          "brand": "Dr. Martens",
+          "name": "Aurix 5i",
+          "color": "Spiced Brown",
+          "price": "$200 (Dec 2026)",
+          "product_url": "https://www.notre-shop.com/products/aurix-5i-derby-in-spiced-brown",
+          "image_source": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-DrMartens-Aurix5IDerbyinSpicedBrown-44051200-01147.jpg?v=1795469130",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/hunger-games-sunrise-on-the-reaping-press-tour-shoes-photos-1239396755/",
+          "source_note": "Footwear News, Hunger Games press-tour shoes gallery, Glenn Close at the London photo call, October 28, 2026",
+          "source_quote": "Glenn Close at “The Hunger Games: Sunrise On The Reaping” photo call at The Corinthia Hotel on Oct. 28, 2026 in London, England. She wore the Dr. Martens Aurix 5i Spiced sneakers in brown."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "celeb": "florence-pugh",
+  "appearances": [
+    {
+      "celeb": "florence-pugh",
+      "date": "2026-12-07",
+      "event": "Avengers: Doomsday U.K. fan event",
+      "place": "London",
+      "kind": "event",
+      "tour": "Avengers: Doomsday",
+      "summary": "Wore black Aquazzura Aimée platform sandals",
+      "items": [
+        {
+          "alt_urls": [],
+          "status": "identified",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19",
+          "source_where": "text",
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Aimée platform sandal",
+          "color": "Black",
+          "price": "$536 (Dec 2026)",
+          "product_url": "https://www.thebs.com/us/aime-platform-sandal-aquazzura-701168",
+          "image_source": "https://images.thebestshops.com/product_images/large/SL16042-080_01-32411d.jpg",
+          "source": "https://wwd.com/footwear-news/shoe-trends/avengers-doomsday-fan-event-shoes-florence-pugh-aquazzura-1239484334/",
+          "source_note": "Footwear News, December 7, 2026, Florence Pugh at the Avengers: Doomsday U.K. fan event in London",
+          "source_quote": "Florence Pugh stayed true to Aquazzura for the “Avengers” moment, a brand she’s worn for many red carpet occasions. This time around, she went with the platform Aimée sandal in black, a style with slender straps across the toes and additional V-shaped straps across the foot."
+        }
+      ]
+    }
+  ]
+}
