@@ -1,3 +1,35 @@
+// Outbound shop clicks: one GA4 event per store, resale, or similar link.
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-shop]');
+    if (!a || typeof window.gtag !== 'function') return;
+    var price = a.getAttribute('data-price');
+    window.gtag('event', 'shop_click', {
+      link_kind: a.getAttribute('data-shop'),
+      celeb: a.getAttribute('data-celeb') || undefined,
+      brand: a.getAttribute('data-brand') || undefined,
+      retailer: a.getAttribute('data-retailer') || undefined,
+      price: Number(price) || undefined,
+      piece: a.getAttribute('data-piece') || undefined,
+      page_path: location.pathname,
+      transport_type: 'beacon'
+    });
+  });
+})();
+
+// Mobile header: keep search behind a toggle so the sticky bar stays one row.
+(function () {
+  var btn = document.querySelector('.search-toggle');
+  var header = document.querySelector('.site-header');
+  var input = document.getElementById('q-top');
+  if (!btn || !header) return;
+  btn.addEventListener('click', function () {
+    var open = header.classList.toggle('search-open');
+    btn.setAttribute('aria-expanded', String(open));
+    if (open && input) input.focus();
+  });
+})();
+
 // Character filter on show and film pages: show only one character's looks.
 (function () {
   var group = document.querySelector('.filters');

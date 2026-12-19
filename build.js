@@ -472,7 +472,7 @@ function build() {
     t.episodePages = eps;
     episodePages.push(...eps);
   }
-  // Press tours: appearances whose event names the project they promote ("tour"), 3+ looks.
+  // Press tours: appearances whose event names the project they promote ("tour"), 2+ looks.
   const tourMap = new Map();
   for (const a of appearances) {
     if (!a.tour) continue;
@@ -480,7 +480,7 @@ function build() {
     if (!tourMap.has(k)) tourMap.set(k, { slug: k, name: a.tour, looks: [] });
     tourMap.get(k).looks.push(a);
   }
-  const tourPages = [...tourMap.values()].filter((x) => x.looks.length >= 3).sort((a, b) => b.looks.length - a.looks.length);
+  const tourPages = [...tourMap.values()].filter((x) => x.looks.length >= 2).sort((a, b) => b.looks.length - a.looks.length);
   for (const tp of tourPages) {
     tp.url = `/press-tours/${tp.slug}/`;
     tp.looks.sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')));
@@ -509,7 +509,7 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
   const OG_IMAGE = { path: '/assets/og-default.png', w: 1200, h: 630, alt: `${SITE}: what they wore on screen and off, and where to buy it` };
   // The Amazon Associates line appears only once a tracking ID is set.
   const AMAZON_LINE = TAG ? ' As an Amazon Associate we earn from qualifying purchases.' : '';
-  const DISCLOSURE = `<p class="disclosure">Some links here are affiliate links: we may earn a commission if you buy, at no cost to you.${AMAZON_LINE} <a href="${u('/about/#disclosure')}">How this works</a></p>`;
+  const DISCLOSURE = `<p class="disclosure"><span class="disc-full">Some links here are affiliate links: we may earn a commission if you buy, at no cost to you.${AMAZON_LINE} <a href="${u('/about/#disclosure')}">How this works</a></span><span class="disc-short">Affiliate links: we may earn a commission. <a href="${u('/about/#disclosure')}">How this works</a></span></p>`;
 
   // Share cards: build lists them in reports/share-cards.json; scripts/render-share-cards.js draws them.
   const shareCards = [];
@@ -570,7 +570,7 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
     if (full.length > 60) warnings.push(`title over 60 chars (${full.length}): ${full}`);
     const cr = crumbsHtml(crumbs);
     const ld = [...jsonld, cr.ld].filter(Boolean);
-    const nav = [['/celebrities/women/', 'Women'], ['/celebrities/men/', 'Men'], ['/shows/', 'Shows'], ['/movies/', 'Movies'], ['/brands/', 'Brands']];
+    const nav = [['/celebrities/women/', 'Women'], ['/celebrities/men/', 'Men'], ['/shows/', 'Shows'], ['/movies/', 'Movies'], ['/brands/', 'Brands'], ['/press-tours/', 'Press Tours']];
     const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -604,6 +604,7 @@ ${adsHead && ads && !noindex ? adsHead + '\n' : ''}${affScript ? affScript + '\n
   <div class="wrap header-row">
     <a class="brand" href="${u('/')}">${esc(SITE)}</a>
     <nav class="main-nav" aria-label="Main">${nav.map(([href, label]) => `<a href="${u(href)}"${p.startsWith(href) ? ' aria-current="page"' : ''}>${label}</a>`).join('')}</nav>
+    <button class="search-toggle" type="button" aria-expanded="false" aria-controls="q-top">Search</button>
     <form class="header-search" action="${u('/search/')}" method="get" role="search">
       <label class="sr" for="q-top">Search</label>
       <input id="q-top" name="q" type="search" placeholder="Search actors, shows, outfits" autocomplete="off">
@@ -670,11 +671,59 @@ ${body}
     return orig && orig[0] !== pub ? `${orig[0]} via ${pub}` : pub;
   };
   const sourceLine = (it) => `${it.source_note ? `${esc(it.source_note)} ` : ''}<a class="src-link" href="${esc(it.source)}" ${EXT}>Source: ${esc(sourceName(it))}</a>`;
-  const shopLabel = (it) => {
-    if (it.shopLink.retailer) return `Shop at ${esc(it.shopLink.retailer.name)}`;
+  // Product snippets need an Offer. We quote the listed USD price and the store URL; we don't rate.
+  const priceOf = (it) => {
+    const m = String(it.price || '').replace(/,/g, '').match(/\$\s*(\d+(?:\.\d+)?)/);
+    if (!m) return null;
+    const n = Number(m[1]);
+    return Number.isFinite(n) && n > 0 ? n.toFixed(2) : null;
+  };
+  const priceShort = (it) => {
+    const p = priceOf(it);
+    if (!p) return '';
+    const n = Number(p);
+    return '$' + n.toLocaleString('en-US', { maximumFractionDigits: n % 1 ? 2 : 0 });
+  };
+  const shopRetailerName = (it) => {
+    if (it.shopLink && it.shopLink.retailer) return it.shopLink.retailer.name;
     const host = hostOf(it.shop).replace(/[^a-z0-9]/g, '');
-    const words = slugify(it.brandName).split('-').filter((w) => w.length > 3 && w !== 'and');
-    return words.length && words.some((w) => host.includes(w)) ? `Shop at ${esc(it.brandName)}` : `Shop at ${esc(hostOf(it.shop))}`;
+    const words = slugify(it.brandName || '').split('-').filter((w) => w.length > 3 && w !== 'and');
+    return words.length && words.some((w) => host.includes(w)) ? it.brandName : hostOf(it.shop);
+  };
+  const shopLabel = (it) => {
+    const price = priceShort(it);
+    return `Shop at ${esc(shopRetailerName(it))}${price ? ` · ${esc(price)}` : ''}`;
+  };
+  const shopAttrs = (it, kind, retailer) => {
+    const celeb = it.look && it.look.celeb ? it.look.celeb.slug : '';
+    const piece = [it.brandName, it.name].filter(Boolean).join(' ');
+    const price = priceOf(it);
+    return ` data-shop="${esc(kind)}" data-celeb="${esc(celeb)}" data-brand="${esc(it.brandName || '')}" data-retailer="${esc(retailer || '')}" data-price="${price ? esc(String(Number(price))) : ''}" data-piece="${esc(piece)}"`;
+  };
+  const tourPhrase = (names) => {
+    const list = listify(names);
+    return /^the\s/i.test(names[0] || '') ? list : `the ${list}`;
+  };
+  const bioParts = (bio) => {
+    const text = String(bio || '').replace(/\s+/g, ' ').trim();
+    // Split on a sentence end, not on initials such as "K.C." or "U.S."
+    const m = /(?<=[a-z0-9)\]"'])[.!?](?=\s+[A-Z])/.exec(text);
+    if (!m) return { lead: text, rest: '' };
+    return { lead: text.slice(0, m.index + 1), rest: text.slice(m.index + 1).trim() };
+  };
+  const celebHref = (c) => c && c.url && liveCelebs.some((x) => x.slug === c.slug) ? c.url : '';
+  const shopStrip = (items) => {
+    const buyable = (items || []).filter((it) => it.shop && it.shopLink);
+    if (!buyable.length) return '';
+    return `<nav class="shop-strip" aria-label="Shop these pieces">
+  <p class="shop-strip-k">Shop these pieces</p>
+  <ul>${buyable.map((it) => {
+    const name = [it.brandName, it.name].filter(Boolean).join(' ');
+    const price = priceShort(it);
+    const img = it.img ? `<img src="${u('/assets/' + it.img.image)}" alt="" width="${it.img.w || 80}" height="${it.img.h || 100}" loading="lazy" decoding="async">` : '';
+    return `<li><a href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it))}>${img}<span class="shop-strip-name">${esc(name)}</span>${price ? `<span class="shop-strip-price">${esc(price)}</span>` : ''}</a></li>`;
+  }).join('')}</ul>
+</nav>`;
   };
   // Where a look is from, in a few words: "Nobody Wants This S1E3" or "Met Gala 2026, May 4, 2026".
   const epShort = (l) => l.season != null ? ` S${l.season}${l.episode != null ? `E${l.episode}` : ''}` : '';
@@ -682,7 +731,7 @@ ${body}
   const lookWhoHtml = (l) => l.kind === 'appearance'
     ? `${esc(l.celeb.name)} at ${esc(l.event)}${l.date ? `, ${esc(fmtDate(l.date, 'short'))}` : ''}`
     : `${esc(l.celeb ? l.celeb.name : '')} as ${esc(l.character)}, <em>${esc(l.title.title)}</em>${epShort(l)}`;
-  const itemPhoto = (it) => `<a class="item-img" href="${esc(it.shopLink.url)}" ${AFF} tabindex="-1" aria-hidden="true"><img src="${u('/assets/' + it.img.image)}" alt="${esc(`${[it.brandName, it.name].filter(Boolean).join(' ')}${it.color ? ` in ${it.color}` : ''}, product photo`)}" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async"></a>`;
+  const itemPhoto = (it) => `<a class="item-img" href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it))} tabindex="-1" aria-hidden="true"><img src="${u('/assets/' + it.img.image)}" alt="${esc(`${[it.brandName, it.name].filter(Boolean).join(' ')}${it.color ? ` in ${it.color}` : ''}, product photo`)}" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async"></a>`;
   const WHERE_LABEL = { caption: 'photo caption', credit_line: 'credit line', heading: 'headline', brand: "the brand's own page", costume_designer: 'the costume designer' };
   // "Sourced Dec 12, 2026 · Link checked Dec 12, 2026": when the quote was taken, and the store link's last check.
   const datesLine = (it) => {
@@ -702,11 +751,14 @@ ${body}
     <${heading} class="item-name">${brandLink(it) ? `<span class="item-brand">${brandLink(it)}</span> ` : ''}${esc(it.name || CATS[it.category])}${id ? ` <a class="anchor" href="#${esc(id)}" aria-label="Link to this piece">#</a>` : ''}</${heading}>
     ${showLook ? `<p class="item-look"><a href="${u(look.url)}">${lookWhoHtml(look)}</a></p>` : ''}
     <p class="item-meta"><span class="badge b-${it.status}" title="${esc(st.long)}">${st.label}</span>${it.price ? ` <span class="price">${esc(it.price)}</span>` : ''}${it.shop && it.color_sold_out ? ' <span class="note">This color is sold out; the store has others.</span>' : ''}</p>
-    ${it.source_quote ? `<p class="how"><span class="how-k">How we know:</span> <q>${esc(clip(it.source_quote, 240))}</q>${WHERE_LABEL[it.source_where] ? ` <span class="how-w">(${WHERE_LABEL[it.source_where]})</span>` : ''}</p>` : ''}
-    <p class="item-source">${sourceLine(it)}</p>
-    ${datesLine(it)}
+    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it))}>${shopLabel(it)}</a>` : it.soldOut ? `<span class="btn btn-off" aria-disabled="true">Sold out</span>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : 'No current listing found'}</span>`}${it.resale.map((r) => `<a class="btn ghost" href="${esc(r.url)}" ${EXT}${shopAttrs(it, 'resale', r.label)}>Resale: ${esc(r.label)}</a>`).join('')}${it.soldOut && brandHome(it) ? `<a class="btn ghost" href="${esc(brandHome(it))}" ${EXT}${shopAttrs(it, 'resale', it.brandName)}>Shop ${esc(it.brandName)}</a>` : ''}${it.shop ? '' : it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}${shopAttrs(it, 'similar', s.label)}>Similar at ${esc(s.label)}</a>`).join('')}</p>
     ${it.piece && it.piece.items.length > 1 ? `<p class="item-also"><a href="${u(it.piece.url)}">Worn in ${it.piece.looks.length} looks</a></p>` : ''}
-    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}>${shopLabel(it)}</a>` : it.soldOut ? `<span class="btn btn-off" aria-disabled="true">Sold out</span>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : 'No current listing found'}</span>`}${it.resale.map((r) => `<a class="btn ghost" href="${esc(r.url)}" ${EXT}>Resale: ${esc(r.label)}</a>`).join('')}${it.soldOut && brandHome(it) ? `<a class="btn ghost" href="${esc(brandHome(it))}" ${EXT}>Shop ${esc(it.brandName)}</a>` : ''}${it.shop ? '' : it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}>Similar at ${esc(s.label)}</a>`).join('')}</p>
+    <details class="item-details">
+      <summary>Source &amp; details</summary>
+      ${it.source_quote ? `<p class="how"><span class="how-k">How we know:</span> <q>${esc(clip(it.source_quote, 240))}</q>${WHERE_LABEL[it.source_where] ? ` <span class="how-w">(${WHERE_LABEL[it.source_where]})</span>` : ''}</p>` : ''}
+      <p class="item-source">${sourceLine(it)}</p>
+      ${datesLine(it)}
+    </details>
   </div>
 </li>`;
   }
@@ -725,14 +777,15 @@ ${body}
     return '';
   }
 
-  function lookBlock(l, { heading = 'h3', idPrefix = '', bare = false, withName = false } = {}) {
+  function lookBlock(l, { heading = 'h3', idPrefix = '', bare = false, withName = false, linkCeleb = false, moreCeleb = false } = {}) {
     const app = l.kind === 'appearance';
     const ep = app ? appearanceMeta(l) : epLabel(l);
     const paidKinds = [l.items.some((it) => it.shop) && 'Store', TAG && l.items.some((it) => !it.shop) && 'Amazon'].filter(Boolean);
     const paid = paidKinds.length ? `${paidKinds.join(' and ')} links` : '';
+    const celebName = l.celeb ? (linkCeleb && celebHref(l.celeb) ? `<a href="${u(l.celeb.url)}">${esc(l.celeb.name)}</a>` : esc(l.celeb.name)) : '';
     const who = app
-      ? `${withName ? `${esc(l.celeb.name)} at ` : ''}${l.page && !bare ? `<a href="${u(l.url)}">${esc(l.event)}</a>` : esc(l.event)}`
-      : `${esc(l.character)}${l.celeb ? ` <span>${esc(l.celeb.name)}</span>` : ''}`;
+      ? `${withName ? `${celebName} at ` : ''}${l.page && !bare ? `<a href="${u(l.url)}">${esc(l.event)}</a>` : esc(l.event)}`
+      : `${esc(l.character)}${l.celeb ? ` <span>${celebName}</span>` : ''}`;
     return `<article class="look${app ? ' look-app' : ''}${bare ? ' look-bare' : ''}" id="${esc(idPrefix + l.id)}" data-char="${esc(slugify(l.character || ''))}">
   ${bare ? '' : `<header class="look-head">
     ${ep ? `<p class="look-ep">${l.epPage ? `<a href="${u(l.epPage.url)}">${ep}</a>` : ep}</p>` : ''}
@@ -744,6 +797,7 @@ ${body}
     const media = lookMedia(l);
     return media ? `<div class="look-body has-media">${media}${items}</div>` : items;
   })()}
+  ${moreCeleb && celebHref(l.celeb) ? `<p class="more-celeb"><a href="${u(l.celeb.url)}">More ${esc(l.celeb.name)} outfits →</a></p>` : ''}
   ${paid ? `<p class="look-disc">${paid} here may earn us a commission. <a href="${u('/about/#disclosure')}">Disclosure</a></p>` : ''}
 </article>`;
   }
@@ -797,14 +851,7 @@ ${body}
   const familyCounts = () => Object.entries(FAMILIES).map(([k, f]) => [k, f, allItems.filter((i) => i.families.includes(k)).length]).filter(([, , n]) => n);
 
   // ---------- structured data ----------
-  // Product snippets need an Offer. We quote the listed USD price and the store URL; we don't rate.
   const CTX = 'https://schema.org';
-  const priceOf = (it) => {
-    const m = String(it.price || '').replace(/,/g, '').match(/\$\s*(\d+(?:\.\d+)?)/);
-    if (!m) return null;
-    const n = Number(m[1]);
-    return Number.isFinite(n) && n > 0 ? n.toFixed(2) : null;
-  };
   const ORG = { '@type': 'Organization', '@id': abs('/#organization'), name: SITE, url: abs('/') };
   const orgRef = { '@id': ORG['@id'] };
   const clean = (o) => JSON.parse(JSON.stringify(o, (k, v) => (Array.isArray(v) && !v.length ? undefined : v))); // drops undefined fields and empty lists
@@ -963,10 +1010,15 @@ ${appearances.length ? `<section class="wrap block">
     const both = c.titleList.length && c.appearances.length;
     let title = both ? `${possessive(c.name)} Outfits, On Screen and Off` : c.titleList.length ? `${possessive(c.name)} Outfits in Shows and Movies` : `${possessive(c.name)} Outfits and Where to Buy Them`;
     if (title.length > 62) title = `${possessive(c.name)} Outfits`;
+    const hasPressTour = c.appearances.some((a) => a.tour || a.kind === 'press tour');
+    if (hasPressTour && !/press tour/i.test(title) && `${title} · Press Tour`.length <= 60) title = `${title} · Press Tour`;
+    let description = `What ${c.name} wore in ${celebSources(c, 4)}: ${plural(c.items.length, 'piece')} with sources${tb.length ? `, from ${listify(tb.slice(0, 3).map((x) => x.b.name))} and more` : ''}, and where to buy them.`;
+    if (hasPressTour && !/press tour/i.test(title) && !/press tour/i.test(description)) description = `Press tour outfits. ${description}`;
+    const bio = bioParts(c.bio);
     page({
       path: c.url,
       title,
-      description: `What ${c.name} wore in ${celebSources(c, 4)}: ${plural(c.items.length, 'piece')} with sources${tb.length ? `, from ${listify(tb.slice(0, 3).map((x) => x.b.name))} and more` : ''}, and where to buy them.`,
+      description,
       crumbs: [{ name: deptLabel(deptOf(c)), path: deptPath(deptOf(c)) }, { name: c.name, path: c.url }],
       shopping: true,
       lastmod: lastmodOf(c.items),
@@ -985,8 +1037,9 @@ ${appearances.length ? `<section class="wrap block">
   ${(() => { const p = portraitFor(c.slug); return p ? `<figure class="portrait"><img src="${u('/assets/' + p.image)}" alt="${esc(c.name)}" width="${p.w}" height="${p.h}" decoding="async"><figcaption>${credit(p)}</figcaption></figure>` : ''; })()}
   <p class="eyebrow">${both ? 'On screen and off' : c.titleList.length ? 'On-screen wardrobe' : 'Public appearances'}</p>
   <h1>${esc(possessive(c.name))} outfits</h1>
-  ${c.bio ? `<p class="lede">${esc(c.bio)}${isHttp(c.bio_source) ? ` <a class="src" href="${esc(c.bio_source)}" ${EXT}>(source)</a>` : ''}</p>` : ''}
+  ${c.bio ? `<p class="lede">${esc(bio.lead)}${isHttp(c.bio_source) ? ` <a class="src" href="${esc(c.bio_source)}" ${EXT}>(source)</a>` : ''}</p>${bio.rest ? `<details class="bio-more"><summary>More about ${esc(c.name)}</summary><p>${esc(bio.rest)}</p></details>` : ''}` : ''}
   <p class="meta-line">${statLine(c.items)}${tb.length ? ` · Most worn: ${tb.slice(0, 3).map((x) => x.b.page ? `<a href="${u(x.b.url)}">${esc(x.b.name)}</a>` : esc(x.b.name)).join(', ')}` : ''}</p>
+  ${shopStrip(c.items)}
   ${toc.length > 1 ? `<nav class="toc" aria-label="On this page">${toc.map(([id, label]) => `<a href="#${esc(id)}">${label}</a>`).join('')}</nav>` : ''}
 </section>
 <div class="wrap">${sections}${appSection}${creditsBlock(c)}</div>
@@ -1082,9 +1135,18 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
     const tb = topBrands(t.items);
     const charNames = t.characters.map((ch) => ch.name.split(' ')[0]);
     const who = t.characters.map((ch) => `${ch.celeb.name} as ${ch.name}`);
-    let seoTitle = `${t.title} Outfits: Where to Buy ${listify(charNames.map(possessive))} Clothes`;
-    if (seoTitle.length > 62) seoTitle = `${t.title} Outfits and Where to Buy Them`;
-    if (seoTitle.length > 62) seoTitle = `${t.title} Outfits`;
+    const whoHtml = t.characters.map((ch) => `${celebHref(ch.celeb) ? `<a href="${u(ch.celeb.url)}">${esc(ch.celeb.name)}</a>` : esc(ch.celeb.name)} as ${esc(ch.name)}`);
+    const starCounts = new Map();
+    for (const l of t.looks) if (l.celeb) starCounts.set(l.celeb.name, (starCounts.get(l.celeb.name) || 0) + 1);
+    const star = [...starCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0]?.[0] || '';
+    const titleCandidates = [
+      star ? `${t.title} Outfits: What ${star} Wore & Where to Buy` : '',
+      star ? `${t.title} Outfits: What ${star} Wore` : '',
+      `${t.title} Outfits and Where to Buy Them`,
+      `${t.title} Outfits`,
+    ].filter(Boolean);
+    const seoTitle = titleCandidates.find((x) => x.length <= 60) || titleCandidates[titleCandidates.length - 1];
+    const titleTour = tourPages.find((tp) => tp.slug === t.slug);
     const groups = t.film ? [{ head: null, looks: t.looks }]
       : [...t.seasons.map((s) => ({ head: `Season ${s}`, id: `season-${s}`, looks: t.looks.filter((l) => l.season === s).sort((a, b) => (a.episode ?? 99) - (b.episode ?? 99)) })),
         { head: 'Season not stated', id: 'other', looks: t.looks.filter((l) => l.season == null) }].filter((g) => g.looks.length);
@@ -1108,7 +1170,9 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
       body: `<section class="wrap page-head">
   <p class="eyebrow">${esc([t.kindLabel, t.network, t.years].filter(Boolean).join(' · '))}</p>
   <h1><em>${esc(t.title)}</em> outfits</h1>
-  <p class="lede">What ${esc(listify(who))} ${who.length > 1 ? 'wear' : 'wears'} in <em>${esc(t.title)}</em>, ${t.film ? 'scene by scene' : 'episode by episode'}, with where to buy each piece. ${designerLine(t)}</p>
+  <p class="lede">What ${listify(whoHtml)} ${who.length > 1 ? 'wear' : 'wears'} in <em>${esc(t.title)}</em>, ${t.film ? 'scene by scene' : 'episode by episode'}, with where to buy each piece. ${designerLine(t)}</p>
+  ${titleTour ? `<p class="meta-line"><a href="${u(titleTour.url)}">${esc(t.title)} press tour outfits</a></p>` : ''}
+  ${shopStrip(t.items)}
   ${t.summary ? `<p>${esc(t.summary)}</p>` : ''}
   <dl class="facts">
     <div><dt>Pieces</dt><dd>${t.items.length}</dd></div>
@@ -1121,7 +1185,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
   ${(t.episodePages || []).length ? `<p class="meta-line">Episode guides: ${t.episodePages.map((e) => `<a href="${u(e.url)}">S${e.season}E${e.episode}</a>`).join(' · ')}</p>` : ''}
   ${filters}
 </section>
-<div class="wrap">${groups.map((g) => `<section class="block"${g.id ? ` id="${g.id}"` : ''}>${g.head ? `<h2 class="group-head">${g.head}</h2>` : ''}<div class="looks">${g.looks.map((l) => lookBlock(l)).join('')}</div></section>`).join('')}</div>
+<div class="wrap">${groups.map((g) => `<section class="block"${g.id ? ` id="${g.id}"` : ''}>${g.head ? `<h2 class="group-head">${g.head}</h2>` : ''}<div class="looks">${g.looks.map((l) => lookBlock(l, { linkCeleb: true, moreCeleb: true })).join('')}</div></section>`).join('')}</div>
 <!--pin-->`,
     });
   }
@@ -1197,7 +1261,7 @@ ${epNav}</div>`,
     page({
       path: '/press-tours/',
       title: 'Press Tour Outfits',
-      description: `Every look from the ${listify(tourPages.map((x) => x.name))} press tours, with sources and where to buy each piece.`,
+      description: `Every look from ${tourPhrase(tourPages.map((x) => x.name))} press tours, with sources and where to buy each piece.`,
       crumbs: [{ name: 'Press tours', path: '/press-tours/' }],
       lastmod: lastmodOf(tourPages.flatMap((x) => x.items)),
       body: `<section class="wrap page-head"><h1>Press tours</h1><p class="lede">Premieres, press days and appearances promoting a film or show, gathered in one place.</p></section>
@@ -1209,7 +1273,7 @@ ${epNav}</div>`,
     page({
       path: tp.url,
       title: `${tp.name} Press Tour Outfits`,
-      description: `${plural(tp.looks.length, 'look')} from the ${tp.name} press tour: what ${listify(tp.people.map((c) => c.name))} wore to premieres, press days and appearances, with sources and where to buy each piece.`,
+      description: `${plural(tp.looks.length, 'look')} from ${/^the\s/i.test(tp.name) ? tp.name : `the ${tp.name}`} press tour: what ${listify(tp.people.map((c) => c.name))} wore to premieres, press days and appearances, with sources and where to buy each piece.`,
       crumbs: [{ name: 'Press tours', path: '/press-tours/' }, { name: tp.name, path: tp.url }],
       shopping: true,
       lastmod: lastmodOf(tp.items),
@@ -1218,7 +1282,8 @@ ${epNav}</div>`,
   <p class="eyebrow">Press tour</p>
   <h1><em>${esc(tp.name)}</em> press tour outfits</h1>
   <p class="lede">Premieres, press days and appearances promoting ${tt && tt.page ? `<a href="${u(tt.url)}"><em>${esc(tp.name)}</em></a>` : `<em>${esc(tp.name)}</em>`}: ${plural(tp.looks.length, 'look')} from ${tp.people.map((c) => `<a href="${u(c.url)}">${esc(c.name)}</a>`).join(', ')}, in date order.</p>
-  <p class="meta-line">${statLine(tp.items)}</p>
+  <p class="meta-line">${statLine(tp.items)}${tt && tt.page ? ` · <a href="${u(tt.url)}">${esc(tt.film ? 'Movie' : 'Show')} guide</a>` : ''}</p>
+  ${shopStrip(tp.items)}
 </section>
 <div class="wrap"><section class="block"><div class="looks">${tp.looks.map((l) => lookBlock(l, { heading: 'h2', withName: tp.people.length > 1, idPrefix: `${l.celeb.slug}-` })).join('')}</div></section></div>`,
     });
@@ -1279,6 +1344,7 @@ ${epNav}</div>`,
   <p class="eyebrow">Brand</p>
   <h1>${esc(b.name)}${byTitle.length && !offScreen ? ' on screen' : ''}</h1>
   <p class="lede">${plural(b.items.length, 'piece')} by ${esc(b.name)} worn by ${esc(listify(people.map((c) => c.name)))} in ${listify(whereHtml)}.</p>
+  ${shopStrip(b.items)}
 </section>
 <section class="wrap block"><ul class="items items-grid">${b.items.map((it) => itemCard(it, { showLook: true })).join('')}</ul></section>`,
     });

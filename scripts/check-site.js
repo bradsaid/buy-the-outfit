@@ -30,6 +30,7 @@ for (const file of files) {
   const rel = '/' + path.relative(DIST, file).replace(/index\.html$/, '').replace(/\\/g, '/');
   const isHome = rel === '/';
   const is404 = /404\.html$/.test(file);
+  if (/^\/[0-9a-f]{32}\.html$/.test(rel)) continue; // retailer verification file, not a content page
   const noindex = /<meta name="robots" content="noindex">/.test(html);
   const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
   const idSet = new Set(ids);
