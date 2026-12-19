@@ -1,0 +1,111 @@
+{
+  "slug": "american-psycho",
+  "title": "American Psycho",
+  "type": "film",
+  "years": "2000",
+  "network": "Lions Gate Films",
+  "costume_designers": [
+    "Isis Mussenden"
+  ],
+  "costume_source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+  "wikipedia": "https://en.wikipedia.org/wiki/American_Psycho_(film)",
+  "looks": [
+    {
+      "celeb": "christian-bale",
+      "character": "Patrick Bateman",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Wearing round tortoiseshell glasses",
+      "items": [
+        {
+          "category": "glasses",
+          "brand": "Oliver Peoples",
+          "name": "Round tortoiseshell glasses",
+          "color": "Tortoiseshell",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+          "source_note": "British GQ, April 2020. The O'Malley model name is not in this source, so it is not used and no shop link is attached.",
+          "source_quote": "The specs are Oliver Peoples. The axe-sharp Bateman sports round tortoiseshell glasses by the Californian brand in Mary Harron's film adaptation, which accent his chiselled visage.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "christian-bale",
+      "character": "Patrick Bateman",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Two-tone watch",
+      "items": [
+        {
+          "category": "watch",
+          "brand": "Rolex",
+          "name": "Datejust 16013 with jubilee bracelet",
+          "color": "Stainless steel and gold",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+          "source_note": "British GQ, April 2020",
+          "source_quote": "In both the book and the film, Bateman wears a Rolex Datejust 16013 with jubilee bracelet (similar to the watch of Richard Gere in Pretty Woman).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "hedge_ok": "'similar' compares the watch with Richard Gere's in another film; Bateman's own watch is named directly"
+        }
+      ]
+    },
+    {
+      "celeb": "christian-bale",
+      "character": "Patrick Bateman",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Formal evening wear",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Valentino",
+          "name": "Double-breasted tuxedo",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+          "source_note": "British GQ, April 2020",
+          "source_quote": "Double-breasted tuxedos were all the rage in the 1930s and the Valentino black dinner jacket worn by Bale on screen is a perfect example: his has a six-on-two button DB front and sweeping satin peak lapels that sit wide across his torso.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "christian-bale",
+      "character": "Patrick Bateman",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Pinstriped power suit",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Valentino",
+          "name": "Pinstriped double-breasted suit",
+          "color": "Charcoal pinstripe",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+          "source_note": "British GQ, April 2020, noting costume designer Isis Mussenden chose it",
+          "source_quote": "In American Psycho, Bateman wears a classic charcoal pinstriped double-breasted suit: this Valentino number is boxy, has exaggerated shoulders and excessively large notch lapels.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

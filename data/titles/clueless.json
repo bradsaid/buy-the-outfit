@@ -1,0 +1,158 @@
+{
+  "slug": "clueless",
+  "title": "Clueless",
+  "type": "film",
+  "years": "1995",
+  "network": "Paramount Pictures",
+  "costume_designers": [
+    "Mona May"
+  ],
+  "costume_source": "https://www.vogue.com/article/clueless-costumes-mona-may-interview",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clueless_(film)",
+  "looks": [
+    {
+      "celeb": "alicia-silverstone",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The yellow plaid suit",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Jean Paul Gaultier",
+          "name": "Yellow tartan skirt set",
+          "color": "Yellow plaid",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025, on the designer moments in Clueless",
+          "source_quote": "Whenever one thinks of Clueless, a few things immediately come to mind: Cher’s Jean Paul Gaultier yellow tartan skirt set, Dionne’s Dr. Seuss-esque hat (by New York milliner Kokin), the Chanel-inspired water bottle and cell phone holders, and a very specific name-drop (“It’s an Alaïa!”).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "alicia-silverstone",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The holiday party, where Cher's dress is called an Alaïa",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Alaïa",
+          "name": "Red minidress",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025",
+          "source_quote": "\"Clueless\" is often remembered for its designer moments—and not just the yellow plaid Jean Paul Gaultier or the red Alaïa dress.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "alicia-silverstone",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The 'naked dress' scene with her father",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Calvin Klein",
+          "name": "White dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/clueless-costumes-mona-may-interview",
+          "source_note": "Costume designer Mona May to Vogue, July 2020. Coveteur (July 2025) reports the dress was by Anna Sui, credited onscreen as Calvin Klein.",
+          "source_quote": "This Calvin Klein dress was perfect on Alicia because it was matte. It was white, not nude, which felt better than being on the nose with a nude color.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "alicia-silverstone",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Daytime plaid look",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Anna Sui",
+          "name": "Fur-trimmed pink-and-yellow plaid jacket",
+          "color": "Pink and yellow plaid",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025",
+          "source_quote": "Anna Sui’s designs also appeared throughout, including the fur-trimmed pink-and-yellow plaid jacket and yellow satin shirt Cher wears, as well as her iconic white “underwear” dress, though it was credited onscreen as Calvin Klein.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "stacey-dash",
+      "character": "Dionne Davenport",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Party scene",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Dolce & Gabbana",
+          "name": "Floral party dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025",
+          "source_quote": "The film also features Dolce & Gabbana (Dionne’s floral party dress), BCBG Max Azria (her collared burgundy ensemble), Comme des Garçons (Cher’s driving test look), Betsey Johnson (her pink velvet date-night dress and Amber’s pink party tulle), Paul Smith (Cher’s black sheer button-down shirt) and Calvin Klein (her red plaid set).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "alicia-silverstone",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Date night",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Betsey Johnson",
+          "name": "Pink velvet date-night dress",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025",
+          "source_quote": "The film also features Dolce & Gabbana (Dionne’s floral party dress), BCBG Max Azria (her collared burgundy ensemble), Comme des Garçons (Cher’s driving test look), Betsey Johnson (her pink velvet date-night dress and Amber’s pink party tulle), Paul Smith (Cher’s black sheer button-down shirt) and Calvin Klein (her red plaid set).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

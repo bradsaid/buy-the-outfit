@@ -107,6 +107,16 @@ function checkItem(it, where, seen) {
   if (it.source_where && !/^(text|caption|credit_line|heading|shop_widget|brand|costume_designer)$/.test(it.source_where)) add('ERROR', w, `source_where "${it.source_where}" is not text, caption, credit_line, heading, brand, costume_designer or shop_widget`);
   if (it.price && !/^(US)?\$\s?\d/.test(String(it.price).trim())) add('ERROR', w, `currency_not_usd: price "${it.price}"`);
   for (const u of [it.product_url, ...(it.alt_urls || [])]) if (isHttp(u) && foreignStore(u)) add('ERROR', w, `currency_not_usd: store page for another country (${u})`);
+  if (it.close_match != null) {
+    const cm = it.close_match;
+    if (!cm || typeof cm !== 'object' || Array.isArray(cm)) add('ERROR', w, 'close_match must be an object');
+    else {
+      if (!isHttp(cm.product_url) || badShop(cm.product_url)) add('ERROR', w, `close_match.product_url isn't a usable URL: ${cm.product_url}`);
+      else if (foreignStore(cm.product_url)) add('ERROR', w, `currency_not_usd: close_match store page for another country (${cm.product_url})`);
+      if (cm.price && !/^(US)?\$\s?\d/.test(String(cm.price).trim())) add('ERROR', w, `currency_not_usd: close_match price "${cm.price}"`);
+      if (it.product_url) add('WARN', w, 'close_match is ignored when the piece already has an exact product_url');
+    }
+  }
   if (it.candidate_url != null && (!isHttp(it.candidate_url) || BANNED.test(it.candidate_url))) add('ERROR', w, `candidate_url isn't a usable URL: ${it.candidate_url}`);
   if (it.candidate_url && it.candidate_url === it.product_url) add('WARN', w, 'candidate_url is the same as product_url (drop candidate_url once the link is confirmed)');
   if (it.link_status && !LINK_STATUS.has(it.link_status)) add('ERROR', w, `link_status "${it.link_status}" is not one of ${[...LINK_STATUS].join(', ')}`);

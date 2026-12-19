@@ -143,10 +143,24 @@ async function fetchCommons(title, width) {
   const tmp = path.join(os.tmpdir(), `${id}.img`);
   fs.writeFileSync(tmp, buf);
   const file = `${id}.jpg`;
-  execFileSync('sips', ['-Z', String(width), '-s', 'format', 'jpeg', '-s', 'formatOptions', '84', tmp, '--out', path.join(OUT_DIR, file)], { stdio: 'ignore' });
+  const out = path.join(OUT_DIR, file);
+  // macOS uses sips. This Linux host has no sips, so shrink with ffmpeg instead.
+  try {
+    execFileSync('sips', ['-Z', String(width), '-s', 'format', 'jpeg', '-s', 'formatOptions', '84', tmp, '--out', out], { stdio: 'ignore' });
+  } catch {
+    execFileSync('ffmpeg', ['-y', '-i', tmp, '-vf', `scale='min(${width},iw)':'min(${width},ih)':force_original_aspect_ratio=decrease`, '-q:v', '3', out], { stdio: 'ignore' });
+  }
   fs.rmSync(tmp, { force: true });
-  const dims = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', path.join(OUT_DIR, file)], { encoding: 'utf8' });
-  const w = +dims.match(/pixelWidth: (\d+)/)[1], h = +dims.match(/pixelHeight: (\d+)/)[1];
+  let w, h;
+  try {
+    const dims = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', out], { encoding: 'utf8' });
+    w = +dims.match(/pixelWidth: (\d+)/)[1];
+    h = +dims.match(/pixelHeight: (\d+)/)[1];
+  } catch {
+    const probe = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', out], { encoding: 'utf8' }).trim().split(',');
+    w = +probe[0];
+    h = +probe[1];
+  }
   return {
     image: `people/${file}`, w, h, title, file_page: ii.descriptionurl || filePage(title),
     artist: meta('Artist') || 'Unknown photographer', license, license_url: meta('LicenseUrl') || null,

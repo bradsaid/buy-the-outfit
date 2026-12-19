@@ -285,6 +285,13 @@ function build() {
       // photo: false: one store page sells several colors or metals and its photo may not show the
       // one worn (e.g. the same necklace worn in white gold in one look and yellow gold in another).
       item.img = item.shop && !it.color_sold_out && it.photo !== false ? imageFor(item.shop) : null;
+      // close_match is a labeled lookalike for a discontinued film piece. It never replaces product_url.
+      const cm = it.close_match && typeof it.close_match === 'object' ? it.close_match : null;
+      item.closeMatch = !item.shop && cm && isHttp(cm.product_url) ? cm : null;
+      item.closeShop = item.closeMatch ? item.closeMatch.product_url : null;
+      item.closeLink = item.closeShop ? linker.link(item.closeShop) : null;
+      if (item.closeMatch && !item.img) item.img = imageFor(item.closeShop);
+      item.filmPiece = !!(look.title && look.title.film);
       item.query = similarQuery(it, it.department || dept);
       item.amazon = amazonSearch(item.query);
       // Amazon is only linked for the exact product (a /dp/ page), never a search for similar items.
@@ -300,6 +307,9 @@ function build() {
       const base = `${lookKey}-${slugify(`${item.brandName} ${item.name || item.category}`)}`.slice(0, 90).replace(/-+$/, '');
       item.anchor = all.slice(0, i).some((x) => x.anchor === base) ? `${base}-${i + 1}` : base;
       return item;
+    }).sort((a, b) => {
+      const rank = (it) => it.shop ? 0 : it.closeMatch ? 1 : 2;
+      return rank(a) - rank(b);
     });
   }
 
@@ -731,7 +741,21 @@ ${body}
   const lookWhoHtml = (l) => l.kind === 'appearance'
     ? `${esc(l.celeb.name)} at ${esc(l.event)}${l.date ? `, ${esc(fmtDate(l.date, 'short'))}` : ''}`
     : `${esc(l.celeb ? l.celeb.name : '')} as ${esc(l.character)}, <em>${esc(l.title.title)}</em>${epShort(l)}`;
-  const itemPhoto = (it) => `<a class="item-img" href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it))} tabindex="-1" aria-hidden="true"><img src="${u('/assets/' + it.img.image)}" alt="${esc(`${[it.brandName, it.name].filter(Boolean).join(' ')}${it.color ? ` in ${it.color}` : ''}, product photo`)}" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async"></a>`;
+  const itemPhoto = (it) => {
+    const close = !it.shop && it.closeMatch;
+    const href = close ? it.closeLink.url : it.shopLink.url;
+    const attrs = close ? shopAttrs(it, 'close_match', it.closeMatch.retailer || hostOf(it.closeShop)) : shopAttrs(it, 'product', shopRetailerName(it));
+    const label = close ? [it.closeMatch.brand, it.closeMatch.name].filter(Boolean).join(' ') : [it.brandName, it.name].filter(Boolean).join(' ');
+    const color = close ? it.closeMatch.color : it.color;
+    return `<a class="item-img" href="${esc(href)}" ${AFF}${attrs} tabindex="-1" aria-hidden="true"><img src="${u('/assets/' + it.img.image)}" alt="${esc(`${label}${color ? ` in ${color}` : ''}, product photo`)}" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async"></a>`;
+  };
+  const closeMatchAttrs = (it) => {
+    const cm = it.closeMatch;
+    const celeb = it.look && it.look.celeb ? it.look.celeb.slug : '';
+    const piece = [cm.brand, cm.name].filter(Boolean).join(' ');
+    const price = priceOf({ price: cm.price });
+    return ` data-shop="close_match" data-celeb="${esc(celeb)}" data-brand="${esc(cm.brand || '')}" data-retailer="${esc(cm.retailer || hostOf(cm.product_url))}" data-price="${price ? esc(String(Number(price))) : ''}" data-piece="${esc(piece)}"`;
+  };
   const WHERE_LABEL = { caption: 'photo caption', credit_line: 'credit line', heading: 'headline', brand: "the brand's own page", costume_designer: 'the costume designer' };
   // "Sourced Dec 12, 2026 · Link checked Dec 12, 2026": when the quote was taken, and the store link's last check.
   const datesLine = (it) => {
@@ -750,8 +774,9 @@ ${body}
     <p class="item-kicker">${it.img ? swatch(it.color, 'dot') : ''}${esc(CATS[it.category])}${it.color ? ` · ${esc(it.color)}` : ''}</p>
     <${heading} class="item-name">${brandLink(it) ? `<span class="item-brand">${brandLink(it)}</span> ` : ''}${esc(it.name || CATS[it.category])}${id ? ` <a class="anchor" href="#${esc(id)}" aria-label="Link to this piece">#</a>` : ''}</${heading}>
     ${showLook ? `<p class="item-look"><a href="${u(look.url)}">${lookWhoHtml(look)}</a></p>` : ''}
-    <p class="item-meta"><span class="badge b-${it.status}" title="${esc(st.long)}">${st.label}</span>${it.price ? ` <span class="price">${esc(it.price)}</span>` : ''}${it.shop && it.color_sold_out ? ' <span class="note">This color is sold out; the store has others.</span>' : ''}</p>
-    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it))}>${shopLabel(it)}</a>` : it.soldOut ? `<span class="btn btn-off" aria-disabled="true">Sold out</span>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : 'No current listing found'}</span>`}${it.resale.map((r) => `<a class="btn ghost" href="${esc(r.url)}" ${EXT}${shopAttrs(it, 'resale', r.label)}>Resale: ${esc(r.label)}</a>`).join('')}${it.soldOut && brandHome(it) ? `<a class="btn ghost" href="${esc(brandHome(it))}" ${EXT}${shopAttrs(it, 'resale', it.brandName)}>Shop ${esc(it.brandName)}</a>` : ''}${it.shop ? '' : it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}${shopAttrs(it, 'similar', s.label)}>Similar at ${esc(s.label)}</a>`).join('')}</p>
+    <p class="item-meta"><span class="badge b-${it.status}" title="${esc(st.long)}">${st.label}</span>${it.closeMatch ? ' <span class="badge b-close" title="A buyable lookalike, not the exact piece worn on screen.">Close match</span>' : ''}${it.price ? ` <span class="price">${esc(it.price)}</span>` : ''}${it.shop && it.color_sold_out ? ' <span class="note">This color is sold out; the store has others.</span>' : ''}</p>
+    ${it.closeMatch ? `<p class="close-match"><span class="close-k">Get the look:</span> ${esc([it.closeMatch.brand, it.closeMatch.name].filter(Boolean).join(' '))}${it.closeMatch.color ? ` · ${esc(it.closeMatch.color)}` : ''}${it.closeMatch.price ? ` · ${esc(it.closeMatch.price)}` : ''}</p>` : ''}
+    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it))}>${shopLabel(it)}</a>` : it.closeMatch ? `<a class="btn" href="${esc(it.closeLink.url)}" ${AFF}${closeMatchAttrs(it)}>Get the look${priceShort({ price: it.closeMatch.price }) ? ` · ${esc(priceShort({ price: it.closeMatch.price }))}` : ''}</a>` : it.soldOut ? `<span class="btn btn-off" aria-disabled="true">Sold out</span>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : it.filmPiece ? 'Archival piece' : 'No current listing found'}</span>`}${it.resale.map((r) => `<a class="btn ghost" href="${esc(r.url)}" ${EXT}${shopAttrs(it, 'resale', r.label)}>Resale: ${esc(r.label)}</a>`).join('')}${it.soldOut && brandHome(it) ? `<a class="btn ghost" href="${esc(brandHome(it))}" ${EXT}${shopAttrs(it, 'resale', it.brandName)}>Shop ${esc(it.brandName)}</a>` : ''}${it.shop || it.closeMatch ? '' : it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}${shopAttrs(it, 'similar', s.label)}>Similar at ${esc(s.label)}</a>`).join('')}</p>
     ${it.piece && it.piece.items.length > 1 ? `<p class="item-also"><a href="${u(it.piece.url)}">Worn in ${it.piece.looks.length} looks</a></p>` : ''}
     <details class="item-details">
       <summary>Source &amp; details</summary>
@@ -819,8 +844,8 @@ ${body}
     if (!withImg.length) return '';
     return `<span class="thumbs">${withImg.map((it) => `<img src="${u('/assets/' + it.img.image)}" alt="" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async">`).join('')}</span>`;
   };
-  const celebCard = (c) => `<a class="card" href="${u(c.url)}">
-  ${(() => { const p = portraitFor(c.slug); return p ? `<span class="card-portrait"><img src="${u('/assets/' + p.image)}" alt="" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"></span>` : thumbRow(c.items); })()}
+  const celebCard = (c, { portraitOnly = false } = {}) => `<a class="card" href="${u(c.url)}">
+  ${(() => { const p = portraitFor(c.slug); return p ? `<span class="card-portrait"><img src="${u('/assets/' + p.image)}" alt="" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"></span>` : portraitOnly ? '' : thumbRow(c.items); })()}
   <span class="card-title">${esc(c.name)}</span>
   <span class="card-sub">${esc(cap(celebSources(c)))}</span>
   <span class="card-meta">${statLine(c.items)}</span>
@@ -898,6 +923,10 @@ ${body}
   // ---------- home ----------
   {
     const latest = titles.filter((t) => t.page).sort((a, b) => b.startYear - a.startYear || b.items.length - a.items.length).slice(0, 6);
+    // Homepage cards lead with people who have a real portrait, so the grid shows faces rather than product photos.
+    const portraitFirst = (list) => list.slice().sort((a, b) => Number(!!portraitFor(b.slug)) - Number(!!portraitFor(a.slug)));
+    const homeWomen = portraitFirst(womenCelebs);
+    const homeMen = portraitFirst(menCelebs);
     page({
       path: '/',
       title: SITE,
@@ -913,11 +942,11 @@ ${body}
 </section>
 <section class="wrap block">
   <div class="block-head"><h2>Women</h2><a href="${u('/celebrities/women/')}">All women</a></div>
-  <div class="grid">${womenCelebs.map(celebCard).join('')}</div>
+  <div class="grid">${homeWomen.map((c) => celebCard(c, { portraitOnly: true })).join('')}</div>
 </section>
 <section class="wrap block">
   <div class="block-head"><h2>Men</h2><a href="${u('/celebrities/men/')}">All men</a></div>
-  ${menCelebs.length ? `<div class="grid">${menCelebs.map(celebCard).join('')}</div>` : '<p class="lede">The 2026 men are on the roster. A page appears here once a public look has a piece that is still for sale, with a product photo.</p>'}
+  ${homeMen.length ? `<div class="grid">${homeMen.map((c) => celebCard(c, { portraitOnly: true })).join('')}</div>` : '<p class="lede">The 2026 men are on the roster. A page appears here once a public look has a piece that is still for sale, with a product photo.</p>'}
 </section>
 ${appearances.length ? `<section class="wrap block">
   <div class="block-head"><h2>Latest appearances</h2></div>
@@ -1147,6 +1176,10 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
     ].filter(Boolean);
     const seoTitle = titleCandidates.find((x) => x.length <= 60) || titleCandidates[titleCandidates.length - 1];
     const titleTour = tourPages.find((tp) => tp.slug === t.slug);
+    if (t.film) t.looks.sort((a, b) => {
+      const rank = (l) => l.items.some((it) => it.shop) ? 0 : l.items.some((it) => it.closeMatch) ? 1 : 2;
+      return rank(a) - rank(b);
+    });
     const groups = t.film ? [{ head: null, looks: t.looks }]
       : [...t.seasons.map((s) => ({ head: `Season ${s}`, id: `season-${s}`, looks: t.looks.filter((l) => l.season === s).sort((a, b) => (a.episode ?? 99) - (b.episode ?? 99)) })),
         { head: 'Season not stated', id: 'other', looks: t.looks.filter((l) => l.season == null) }].filter((g) => g.looks.length);

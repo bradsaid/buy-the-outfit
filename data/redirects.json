@@ -297,16 +297,8 @@
       "to": "/brands/"
     },
     {
-      "from": "/brands/betsey-johnson/",
-      "to": "/celebrities/mckenna-grace/"
-    },
-    {
       "from": "/brands/calvin-klein-collection/",
       "to": "/celebrities/sarah-pidgeon/"
-    },
-    {
-      "from": "/brands/calvin-klein/",
-      "to": "/brands/"
     },
     {
       "from": "/brands/calzedonia/",
@@ -346,15 +338,15 @@
     },
     {
       "from": "/brands/dior/",
-      "to": "/brands/"
+      "to": "/celebrities/sarah-jessica-parker/"
     },
     {
       "from": "/brands/dolce-and-gabbana/",
-      "to": "/brands/"
+      "to": "/celebrities/stacey-dash/"
     },
     {
       "from": "/brands/fendi/",
-      "to": "/brands/"
+      "to": "/celebrities/jennifer-garner/"
     },
     {
       "from": "/brands/ferragamo/",
@@ -382,7 +374,7 @@
     },
     {
       "from": "/brands/hermes/",
-      "to": "/brands/"
+      "to": "/celebrities/reese-witherspoon/"
     },
     {
       "from": "/brands/hoorsenbuhs/",
@@ -402,7 +394,7 @@
     },
     {
       "from": "/brands/jean-paul-gaultier/",
-      "to": "/brands/"
+      "to": "/celebrities/alicia-silverstone/"
     },
     {
       "from": "/brands/jennifer-meyer/",
@@ -546,7 +538,7 @@
     },
     {
       "from": "/brands/stella-mccartney/",
-      "to": "/brands/"
+      "to": "/celebrities/awkwafina/"
     },
     {
       "from": "/brands/stuart-weitzman/",
@@ -565,10 +557,6 @@
       "to": "/brands/"
     },
     {
-      "from": "/brands/versace/",
-      "to": "/celebrities/sydney-sweeney/"
-    },
-    {
       "from": "/brands/victoria-beckham/",
       "to": "/brands/"
     },
@@ -578,7 +566,7 @@
     },
     {
       "from": "/brands/vivienne-westwood/",
-      "to": "/brands/"
+      "to": "/celebrities/sarah-jessica-parker/"
     },
     {
       "from": "/brands/wiederhoeft/",
@@ -1195,10 +1183,6 @@
     {
       "from": "/movies/challengers/",
       "to": "/celebrities/zendaya/"
-    },
-    {
-      "from": "/movies/legally-blonde/",
-      "to": "/celebrities/reese-witherspoon/"
     },
     {
       "from": "/movies/malcolm-and-marie/",

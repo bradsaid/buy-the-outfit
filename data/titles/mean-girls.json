@@ -1,0 +1,187 @@
+{
+  "slug": "mean-girls",
+  "title": "Mean Girls",
+  "type": "film",
+  "years": "2004",
+  "network": "Paramount Pictures",
+  "costume_designers": [
+    "Mary Jane Fort"
+  ],
+  "costume_source": "https://www.nylon.com/articles/mean-girls-costumes-fashion",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mean_Girls",
+  "looks": [
+    {
+      "celeb": "rachel-mcadams",
+      "character": "Regina George",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Taking Cady shopping at the mall",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Louis Vuitton",
+          "name": "Pink Cherry Blossoms Pochette",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://people.com/renee-rapp-s-wears-similar-bag-from-mean-girls-original-8425478",
+          "source_note": "People, Jan 11, 2024, on the Louis Vuitton bag Rachel McAdams carried as Regina George in the 2004 film",
+          "source_quote": "The bag gave off similar vibes to the Pink Cherry Blossoms Pochette Louis Vuitton purse Rachel McAdams wore when she starred as Regina in the original 2004 movie. … In the movie, Regina wears the purse, which was part of a coveted collection in collaboration with Japanese artist Takeshi Murakami, when she takes Cady Heron (played by Lindsay Lohan) to go shopping at the mall.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "hedge_ok": "'similar vibes' describes Reneé Rapp's 2024 bag, not the 2004 on-screen purse, which People names directly"
+        }
+      ]
+    },
+    {
+      "celeb": "rachel-mcadams",
+      "character": "Regina George",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Slipping into her Juicy warmups as Cady rises",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Juicy Couture",
+          "name": "Juicy warmups",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.nylon.com/articles/mean-girls-costumes-fashion",
+          "source_note": "Costume designer Mary Jane Fort to Nylon, April 2014",
+          "source_quote": "When you put Cady into the mix, and she begins to surpass Regina is when it became really fun. Regina slips into her Juicy warmups which, at the time, was kind of couch potato-y.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "rachel-mcadams",
+      "character": "Regina George",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Wearing her \"R\" necklace throughout the film",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": null,
+          "name": "\"R\" necklace",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.elle.com/culture/movies-tv/a46357288/mean-girls-cast-fashion-interview-2024/",
+          "source_note": "ELLE, Jan 2024, on the original 'R' necklace referenced by the 2024 film's costume designer",
+          "source_quote": "Broecker used Regina’s half-chain, half-pearl necklace to reference the typography of the original “R” necklace worn by Rachel McAdams in the original movie.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "lindsay-lohan",
+      "character": "Cady Heron",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Fully transformed into a Plastic",
+      "items": [
+        {
+          "category": "top",
+          "brand": null,
+          "name": "Pale blue tracksuit top",
+          "color": "Pale blue",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.nylon.com/articles/mean-girls-costumes-fashion",
+          "source_note": "Costume designer Mary Jane Fort to Nylon, April 2014, naming her favorite outfit",
+          "source_quote": "My favorite outfit is the one when Cady has really transformed into a Plastic, and she has on the pale blue tracksuit top with the pastel plaid miniskirt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Pastel plaid miniskirt",
+          "color": "Pastel plaid",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.nylon.com/articles/mean-girls-costumes-fashion",
+          "source_note": "Costume designer Mary Jane Fort to Nylon, April 2014, naming her favorite outfit",
+          "source_quote": "My favorite outfit is the one when Cady has really transformed into a Plastic, and she has on the pale blue tracksuit top with the pastel plaid miniskirt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "lindsay-lohan",
+      "character": "Cady Heron",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Her first pink Wednesday, in Damian's oversized pink polo",
+      "items": [
+        {
+          "category": "polo",
+          "brand": null,
+          "name": "Oversized pink polo shirt",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/feature/mean-girls-fashion-rules-1236139331/",
+          "source_note": "WWD, on the fashion rules of the original 2004 film",
+          "source_quote": "The sartorial guidance prompted Cady to wear an oversized pink polo shirt to hang out with her new friends, who were dressed in pink cardigans with low-rise miniskirts.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "amanda-seyfried",
+      "character": "Karen Smith",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Pink Wednesday with the Plastics",
+      "items": [
+        {
+          "category": "cardigan",
+          "brand": null,
+          "name": "Pink cardigan",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/feature/mean-girls-fashion-rules-1236139331/",
+          "source_note": "WWD, on the fashion rules of the original 2004 film",
+          "source_quote": "The sartorial guidance prompted Cady to wear an oversized pink polo shirt to hang out with her new friends, who were dressed in pink cardigans with low-rise miniskirts.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Low-rise miniskirt",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/feature/mean-girls-fashion-rules-1236139331/",
+          "source_note": "WWD, on the fashion rules of the original 2004 film",
+          "source_quote": "The sartorial guidance prompted Cady to wear an oversized pink polo shirt to hang out with her new friends, who were dressed in pink cardigans with low-rise miniskirts.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

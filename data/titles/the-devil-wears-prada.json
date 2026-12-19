@@ -1,0 +1,162 @@
+{
+  "slug": "the-devil-wears-prada",
+  "title": "The Devil Wears Prada",
+  "type": "film",
+  "years": "2006",
+  "network": "20th Century Fox",
+  "costume_designers": [
+    "Patricia Field"
+  ],
+  "costume_source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Devil_Wears_Prada_(film)",
+  "looks": [
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Walking into the Runway office after her makeover, when Emily asks about the Chanel boots",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Chanel",
+          "name": "Thigh-high boots (fall 2005)",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026, looking back at the shoes in the 2006 film",
+          "source_quote": "Andy made jaws drop when she stepped out in the aforementioned Chanel boots hailing from the brand’s fall 2005 collection, a slouchy, skin-tight style with a shaft so tall her miniskirt partially covered it.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "jacket",
+          "brand": "Chanel",
+          "name": "Double-breasted jacket (cruise 2005)",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "A double-breasted Chanel jacket from the 2005 Chanel cruise collection completed the look.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Multitasking on a city street",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Christian Louboutin",
+          "name": "Knee-high boots with a slight platform",
+          "color": "Brown leather",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "In one of her many multitasking moments, here she walks down the street in a pair of Christian Louboutin brown leather knee-high boots with a slight platform.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "With a green coat with animal print trim",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Giuseppe Zanotti",
+          "name": "Pumps",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "This look included a pair of gold Giuseppe Zanotti pumps, which accented a green coat with animal print trim.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "character": "Miranda Priestly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "At the Runway office",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Christian Louboutin",
+          "name": "Boots",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "Pictured above at the Runway office, Priestly wore black Christian Louboutin boots to accompany a furry red and black Izzy Camilleri coat.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "White belted overcoat look",
+      "items": [
+        {
+          "category": "hat",
+          "brand": "Chanel",
+          "name": "Newsboy cap",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "A Chanel newsboy cap and a silver Calvin Klein purse rounded out the ensemble.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "bag",
+          "brand": "Calvin Klein",
+          "name": "Purse",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "A Chanel newsboy cap and a silver Calvin Klein purse rounded out the ensemble.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

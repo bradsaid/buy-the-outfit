@@ -1,0 +1,148 @@
+{
+  "slug": "crazy-rich-asians",
+  "title": "Crazy Rich Asians",
+  "type": "film",
+  "years": "2018",
+  "network": "Warner Bros. Pictures",
+  "costume_designers": [
+    "Mary E. Vogt"
+  ],
+  "costume_source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+  "wikipedia": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians_(film)",
+  "looks": [
+    {
+      "celeb": "michelle-yeoh",
+      "character": "Eleanor Young",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Nick's Ah Ma's annual party",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Valentino",
+          "name": "Gown",
+          "color": "Deep burgundy",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "“That was a Valentino dress that we bought in Kuala Lumpur,” Vogt says.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "gemma-chan",
+      "character": "Astrid Young Teo",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Astrid's introduction, walking into a jewelry store",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Christian Dior",
+          "name": "Pale-pink drop-waist dress with a high shawl collar",
+          "color": "Pale pink",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "Astrid confidently marches into a high-end jewelry store (where she’s about to do some serious damage), wearing statement sunglasses and a pale-pink drop-waist dress with a high shawl collar. “The dress and the glasses were both Christian Dior,” explains Vogt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Christian Dior",
+          "name": "Statement sunglasses",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "Astrid confidently marches into a high-end jewelry store (where she’s about to do some serious damage), wearing statement sunglasses and a pale-pink drop-waist dress with a high shawl collar. “The dress and the glasses were both Christian Dior,” explains Vogt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "gemma-chan",
+      "character": "Astrid Young Teo",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The wedding of the decade",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Alexander McQueen",
+          "name": "Jewel-collared gown",
+          "color": "Hot pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Vulture, Aug 2018",
+          "source_quote": "But let’s leave aside her hot-pink, jewel-collared Alexander McQueen gown (which she wears to the hot-ticket wedding) and the form-hugging, silvery Ralph Lauren number she is seen in at Ah Ma’s party, and focus on her introductory look instead.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "constance-wu",
+      "character": "Rachel Chu",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The wedding of the century",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Marchesa",
+          "name": "Full-skirted dress with fabric rosettes",
+          "color": "Light blue and white ombré",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "In the end, it was Wu who brought the full-skirted Marchesa dress with fabric rosettes to the table.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "awkwafina",
+      "character": "Peik Lin Goh",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Welcoming Rachel to her family's palace",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Stella McCartney",
+          "name": "Dog-patterned pajama set",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "She enthusiastically welcomes Rachel to her family’s hysterically gilded, tacky Trumpian palace wearing a dog-patterned pajama set with a fierce sense of humor. “[That set is by] Stella McCartney,” Vogt says with a chuckle.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

@@ -34,8 +34,7 @@
           "source": "https://www.bustle.com/entertainment/sophie-de-rakoff-legally-blonde-bunny-costume",
           "source_note": "Costume designer Sophie de Rakoff to Bustle (Oct 2023): fitted in the back room of Trashy Lingerie on La Cienega, 'because they built [the outfit] for me.'",
           "source_quote": "Legally Blonde provided a plethora of pop culture moments that would be referenced for years to come (“bend and snap”), but one scene trumps the rest for most iconic — and it included a pair of pink satin bunny ears. The look has been recreated every Halloween since like clockwork, but what viewers don’t know is that the famous ensemble first came to life in the stockroom of an intimates shop called Trashy Lingerie .",
-          "sourced_on": "2026-12-12",
-          "listed": false
+          "sourced_on": "2026-12-12"
         }
       ]
     },
@@ -58,8 +57,7 @@
           "source": "https://www.elitedaily.com/entertainment/elle-legally-blonde-red-bag-easter-egg",
           "source_note": "Elite Daily, July 2026. Review (Dec 14): the sentence names a cherry-red woven-leather Bottega Veneta handbag and is not a link, so it stays unlinked.",
           "source_quote": "In Legally Blonde , Elle carries a cherry-red, woven-leather Bottega Veneta handbag in various scenes.",
-          "sourced_on": "2026-12-12",
-          "listed": false
+          "sourced_on": "2026-12-12"
         }
       ]
     },
@@ -101,8 +99,79 @@
           "source": "https://www.vogue.com/article/legally-blonde-20th-anniversary-costume-design",
           "source_note": "Vogue, Jul 2021. Review (Dec 14): the sentence names a Birkin and gives no color or size, and it is not a link, so it stays unlinked.",
           "source_quote": "Yes, we know Elle to have worn that silver Tiffany’s heart charm necklace and a Birkin and a few more of these easily identifiable pieces.",
-          "sourced_on": "2026-12-12",
-          "listed": false
+          "sourced_on": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Elle Woods",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Walking into Harvard Law School with Bruiser under her arm",
+      "items": [
+        {
+          "category": "other",
+          "brand": null,
+          "name": "Pink leather outfit",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/elle-costume-designer",
+          "source_note": "The Zoe Report, July 2026, recalling the 2001 film",
+          "source_quote": "When Reese Witherspoon’s Elle Woods walked into Harvard Law School in her pink leather outfit with her Chihuahua, Bruiser, tucked under her arm, there was a cultural shift.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Elle Woods",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Harvard admissions video essay",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": null,
+          "name": "Sequined bikini",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/elle-costume-designer",
+          "source_note": "The Zoe Report, July 2026, on costume designer Sophie de Rakoff's work on the 2001 film",
+          "source_quote": "Costume designer Sophie de Rakoff built Elle’s personal style so precisely that everything she wore, from her sequined bikini to her pink Playboy bunny outfit, became as recognizable as the character herself.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Elle Woods",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Hot-pink Jackie Kennedy ensemble",
+      "items": [
+        {
+          "category": "set",
+          "brand": null,
+          "name": "Hot-pink Jackie Kennedy ensemble",
+          "color": "Hot pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/culture/film-tv/a71931068/elle-woods-legally-blonde-amazon-costume/",
+          "source_note": "Harper's Bazaar, July 2026, with costume designer Sophie de Rakoff",
+          "source_quote": "The second Reese Witherspoon stepped in front of the camera donning her hot-pink Jackie Kennedy ensemble, costume designer Sophie de Rakoff knew they had found Elle Woods.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
         }
       ]
     }

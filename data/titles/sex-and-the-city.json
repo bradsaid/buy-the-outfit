@@ -4,8 +4,10 @@
   "type": "film",
   "years": "2008",
   "network": "New Line Cinema",
-  "costume_designers": [],
-  "costume_source": "",
+  "costume_designers": [
+    "Patricia Field"
+  ],
+  "costume_source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
   "wikipedia": "https://en.wikipedia.org/wiki/Sex_and_the_City_(film)",
   "looks": [
     {
@@ -33,6 +35,140 @@
           "link_status": "live",
           "checked_on": "2026-12-19",
           "checked_by": "script",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "character": "Carrie Bradshaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Opening scenes, introducing labels and love",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Dior",
+          "name": "Extreme shoe",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "Here, she accessorizes with diamond stud earrings, a yellow wallet, a Tiffany bracelet and the Dior Extreme shoe, which makes many appearances in the film.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "bracelet",
+          "brand": "Tiffany & Co.",
+          "name": "Bracelet",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "Here, she accessorizes with diamond stud earrings, a yellow wallet, a Tiffany bracelet and the Dior Extreme shoe, which makes many appearances in the film.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "character": "Carrie Bradshaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Magazine shoot wedding gown",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Vivienne Westwood",
+          "name": "Gown",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!' (Glamour, 2018, calls the gown bespoke)",
+          "source_quote": "Another glorious gown from the shoot is this Vivienne Westwood, which Carrie accessorizes with a dramatic bird hairpiece.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "character": "Carrie Bradshaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Fresh and floral daytime look",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "Zebra shoes",
+          "color": "Zebra",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "Carrie is fresh and floral in a vintage dress, Manolo Blahnik zebra shoes and a Fendi pencil case.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "kristin-davis",
+      "character": "Charlotte York",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Outside Lumi restaurant",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Oscar de la Renta",
+          "name": "Polka-dot dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "And Charlotte York (Kristin Davis), wearing a sweet Oscar de la Renta polka-dot dress and pink trench coat, in a scene outside Lumi restaurant on New York's Upper East Side, \"continues to move towards even more feminine pieces,\" says Field.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "kim-cattrall",
+      "character": "Samantha Jones",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "In Los Angeles",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Versace",
+          "name": "Dress",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "Samantha (Kim Cattrall) goes bi…coastal, that is and makes a splashy statement in a yellow Versace dress, Jimmy Choo sandals and Nancy Gonzalez handbag, which matches her pup's leash and collar, custom-made for the movie.",
+          "source_where": "text",
           "sourced_on": "2026-12-19"
         }
       ]

@@ -2253,6 +2253,114 @@
       "recent_titles": [
         "2026 FIFA World Cup"
       ]
+    },
+    {
+      "rank": 179,
+      "slug": "rachel-mcadams",
+      "name": "Rachel McAdams",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Mean Girls. People names the Louis Vuitton pochette.",
+      "recent_titles": []
+    },
+    {
+      "rank": 180,
+      "slug": "lindsay-lohan",
+      "name": "Lindsay Lohan",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Mean Girls. Costume designer Mary Jane Fort names the tracksuit look.",
+      "recent_titles": []
+    },
+    {
+      "rank": 181,
+      "slug": "alicia-silverstone",
+      "name": "Alicia Silverstone",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Clueless. Coveteur names the yellow tartan set and the red Alaïa dress.",
+      "recent_titles": []
+    },
+    {
+      "rank": 182,
+      "slug": "stacey-dash",
+      "name": "Stacey Dash",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Clueless. Coveteur names the Dolce & Gabbana floral party dress.",
+      "recent_titles": []
+    },
+    {
+      "rank": 183,
+      "slug": "kristin-davis",
+      "name": "Kristin Davis",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Sex and the City. InStyle names the Oscar de la Renta polka-dot dress.",
+      "recent_titles": []
+    },
+    {
+      "rank": 184,
+      "slug": "kim-cattrall",
+      "name": "Kim Cattrall",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Sex and the City. InStyle names the yellow Versace dress.",
+      "recent_titles": []
+    },
+    {
+      "rank": 185,
+      "slug": "jennifer-garner",
+      "name": "Jennifer Garner",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "13 Going on 30. Costume designer Susie DeSanto names the Versace minidress.",
+      "recent_titles": []
+    },
+    {
+      "rank": 186,
+      "slug": "michelle-yeoh",
+      "name": "Michelle Yeoh",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Crazy Rich Asians. Costume designer Mary E. Vogt names the Valentino gown.",
+      "recent_titles": []
+    },
+    {
+      "rank": 187,
+      "slug": "gemma-chan",
+      "name": "Gemma Chan",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Crazy Rich Asians. Costume designer Mary E. Vogt names the Dior dress.",
+      "recent_titles": []
+    },
+    {
+      "rank": 188,
+      "slug": "constance-wu",
+      "name": "Constance Wu",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Crazy Rich Asians. Costume designer Mary E. Vogt names the Marchesa dress.",
+      "recent_titles": []
+    },
+    {
+      "rank": 189,
+      "slug": "awkwafina",
+      "name": "Awkwafina",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Crazy Rich Asians. Costume designer Mary E. Vogt names the Stella McCartney pajamas.",
+      "recent_titles": []
+    },
+    {
+      "rank": 29,
+      "slug": "christian-bale",
+      "name": "Christian Bale",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "American Psycho. British GQ names the Oliver Peoples glasses and the Rolex Datejust.",
+      "recent_titles": []
     }
   ]
 }

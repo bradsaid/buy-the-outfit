@@ -162,6 +162,9 @@ h1 em, h2 em { font-style: italic; }
 .b-identified { color: #6b4a12; border-color: #dcc08a; background: #faf3e3; }
 .b-custom { color: #4b3a6b; border-color: #bfb2d8; background: #f3f0f9; }
 .b-vintage { color: #5f574f; border-color: #cfc6ba; background: #f3efe8; }
+.b-close { color: #3d4a63; border-color: #b7c2d4; background: #f3f6fb; }
+.close-match { margin: .35rem 0 0; font-size: .82rem; color: var(--ink-2); }
+.close-match .close-k { font-weight: 600; color: var(--ink-3); }
 
 /* legend + prose */
 .legend dl, .legend-list { display: grid; gap: .75rem; margin: 1rem 0; }

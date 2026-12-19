@@ -1,0 +1,1263 @@
+{
+  "celebs": [
+    {
+      "slug": "rachel-mcadams",
+      "name": "Rachel McAdams",
+      "bio": "Rachel McAdams is a Canadian actress. She played Regina George in Mean Girls, and has starred in The Notebook, Wedding Crashers, Spotlight and Doctor Strange.",
+      "bio_source": "https://en.wikipedia.org/wiki/Rachel_McAdams",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Rachel_McAdams"
+    },
+    {
+      "slug": "lindsay-lohan",
+      "name": "Lindsay Lohan",
+      "bio": "Lindsay Lohan is an American actress. She played Cady Heron in Mean Girls and starred in Freaky Friday, The Parent Trap and Confessions of a Teenage Drama Queen.",
+      "bio_source": "https://en.wikipedia.org/wiki/Lindsay_Lohan",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Lindsay_Lohan"
+    },
+    {
+      "slug": "amanda-seyfried",
+      "name": "Amanda Seyfried",
+      "bio": "Amanda Seyfried is an American actress. She played Karen Smith in Mean Girls and has starred in Mamma Mia!, Les Misérables and The Dropout.",
+      "bio_source": "https://en.wikipedia.org/wiki/Amanda_Seyfried",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Amanda_Seyfried"
+    },
+    {
+      "slug": "alicia-silverstone",
+      "name": "Alicia Silverstone",
+      "bio": "Alicia Silverstone is an American actress. She played Cher Horowitz in Clueless and has starred in The Crush and Batman & Robin.",
+      "bio_source": "https://en.wikipedia.org/wiki/Alicia_Silverstone",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Alicia_Silverstone"
+    },
+    {
+      "slug": "stacey-dash",
+      "name": "Stacey Dash",
+      "bio": "Stacey Dash is an American actress. She played Dionne Davenport in Clueless and its television spin-off.",
+      "bio_source": "https://en.wikipedia.org/wiki/Stacey_Dash",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Stacey_Dash"
+    },
+    {
+      "slug": "kristin-davis",
+      "name": "Kristin Davis",
+      "bio": "Kristin Davis is an American actress. She played Charlotte York in Sex and the City, its films and And Just Like That.",
+      "bio_source": "https://en.wikipedia.org/wiki/Kristin_Davis",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Kristin_Davis"
+    },
+    {
+      "slug": "kim-cattrall",
+      "name": "Kim Cattrall",
+      "bio": "Kim Cattrall is a British-Canadian actress. She played Samantha Jones in Sex and the City and its first film.",
+      "bio_source": "https://en.wikipedia.org/wiki/Kim_Cattrall",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Kim_Cattrall"
+    },
+    {
+      "slug": "jennifer-garner",
+      "name": "Jennifer Garner",
+      "bio": "Jennifer Garner is an American actress. She played Jenna Rink in 13 Going on 30 and starred in Alias, Dallas Buyers Club and The Adam Project.",
+      "bio_source": "https://en.wikipedia.org/wiki/Jennifer_Garner",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Jennifer_Garner"
+    },
+    {
+      "slug": "christian-bale",
+      "name": "Christian Bale",
+      "bio": "Christian Bale is a British actor. He played Patrick Bateman in American Psycho and starred in The Dark Knight trilogy, The Fighter and Ford v Ferrari.",
+      "bio_source": "https://en.wikipedia.org/wiki/Christian_Bale",
+      "department": "men",
+      "credits_source": "https://en.wikipedia.org/wiki/Christian_Bale"
+    },
+    {
+      "slug": "michelle-yeoh",
+      "name": "Michelle Yeoh",
+      "bio": "Michelle Yeoh is a Malaysian actress. She played Eleanor Young in Crazy Rich Asians and won the Academy Award for Best Actress for Everything Everywhere All at Once.",
+      "bio_source": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Michelle_Yeoh"
+    },
+    {
+      "slug": "gemma-chan",
+      "name": "Gemma Chan",
+      "bio": "Gemma Chan is a British actress. She played Astrid Young Teo in Crazy Rich Asians and has starred in Captain Marvel and Eternals.",
+      "bio_source": "https://en.wikipedia.org/wiki/Gemma_Chan",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Gemma_Chan"
+    },
+    {
+      "slug": "constance-wu",
+      "name": "Constance Wu",
+      "bio": "Constance Wu is an American actress. She played Rachel Chu in Crazy Rich Asians and starred in the television series Fresh Off the Boat.",
+      "bio_source": "https://en.wikipedia.org/wiki/Constance_Wu",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Constance_Wu"
+    },
+    {
+      "slug": "awkwafina",
+      "name": "Awkwafina",
+      "bio": "Awkwafina is an American actress and rapper. She played Peik Lin Goh in Crazy Rich Asians and starred in The Farewell and Shang-Chi and the Legend of the Ten Rings.",
+      "bio_source": "https://en.wikipedia.org/wiki/Awkwafina",
+      "department": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Awkwafina"
+    }
+  ],
+  "titles": [
+    {
+      "slug": "mean-girls",
+      "title": "Mean Girls",
+      "type": "film",
+      "years": "2004",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Mary Jane Fort"
+      ],
+      "costume_source": "https://www.nylon.com/articles/mean-girls-costumes-fashion",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mean_Girls"
+    },
+    {
+      "slug": "clueless",
+      "title": "Clueless",
+      "type": "film",
+      "years": "1995",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Mona May"
+      ],
+      "costume_source": "https://www.vogue.com/article/clueless-costumes-mona-may-interview",
+      "wikipedia": "https://en.wikipedia.org/wiki/Clueless_(film)"
+    },
+    {
+      "slug": "the-devil-wears-prada",
+      "title": "The Devil Wears Prada",
+      "type": "film",
+      "years": "2006",
+      "network": "20th Century Fox",
+      "costume_designers": [
+        "Patricia Field"
+      ],
+      "costume_source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Devil_Wears_Prada_(film)"
+    },
+    {
+      "slug": "13-going-on-30",
+      "title": "13 Going on 30",
+      "type": "film",
+      "years": "2004",
+      "network": "Columbia Pictures",
+      "costume_designers": [
+        "Susie DeSanto"
+      ],
+      "costume_source": "https://people.com/13-going-on-30-wardrobe-revisited-20-years-later-costume-designer-interview-exclusive-8634320",
+      "wikipedia": "https://en.wikipedia.org/wiki/13_Going_on_30"
+    },
+    {
+      "slug": "american-psycho",
+      "title": "American Psycho",
+      "type": "film",
+      "years": "2000",
+      "network": "Lions Gate Films",
+      "costume_designers": [
+        "Isis Mussenden"
+      ],
+      "costume_source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+      "wikipedia": "https://en.wikipedia.org/wiki/American_Psycho_(film)"
+    },
+    {
+      "slug": "crazy-rich-asians",
+      "title": "Crazy Rich Asians",
+      "type": "film",
+      "years": "2018",
+      "network": "Warner Bros. Pictures",
+      "costume_designers": [
+        "Mary E. Vogt"
+      ],
+      "costume_source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians_(film)"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "rachel-mcadams",
+      "title": "mean-girls",
+      "character": "Regina George",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Taking Cady shopping at the mall",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Louis Vuitton",
+          "name": "Pink Cherry Blossoms Pochette",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://people.com/renee-rapp-s-wears-similar-bag-from-mean-girls-original-8425478",
+          "source_note": "People, Jan 11, 2024, on the Louis Vuitton bag Rachel McAdams carried as Regina George in the 2004 film",
+          "source_quote": "The bag gave off similar vibes to the Pink Cherry Blossoms Pochette Louis Vuitton purse Rachel McAdams wore when she starred as Regina in the original 2004 movie. … In the movie, Regina wears the purse, which was part of a coveted collection in collaboration with Japanese artist Takeshi Murakami, when she takes Cady Heron (played by Lindsay Lohan) to go shopping at the mall.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "hedge_ok": "'similar vibes' describes Reneé Rapp's 2024 bag, not the 2004 on-screen purse, which People names directly"
+        }
+      ]
+    },
+    {
+      "celeb": "rachel-mcadams",
+      "title": "mean-girls",
+      "character": "Regina George",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Slipping into her Juicy warmups as Cady rises",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Juicy Couture",
+          "name": "Juicy warmups",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.nylon.com/articles/mean-girls-costumes-fashion",
+          "source_note": "Costume designer Mary Jane Fort to Nylon, April 2014",
+          "source_quote": "When you put Cady into the mix, and she begins to surpass Regina is when it became really fun. Regina slips into her Juicy warmups which, at the time, was kind of couch potato-y.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "rachel-mcadams",
+      "title": "mean-girls",
+      "character": "Regina George",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Wearing her \"R\" necklace throughout the film",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": null,
+          "name": "\"R\" necklace",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.elle.com/culture/movies-tv/a46357288/mean-girls-cast-fashion-interview-2024/",
+          "source_note": "ELLE, Jan 2024, on the original 'R' necklace referenced by the 2024 film's costume designer",
+          "source_quote": "Broecker used Regina’s half-chain, half-pearl necklace to reference the typography of the original “R” necklace worn by Rachel McAdams in the original movie.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "lindsay-lohan",
+      "title": "mean-girls",
+      "character": "Cady Heron",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Fully transformed into a Plastic",
+      "items": [
+        {
+          "category": "top",
+          "brand": null,
+          "name": "Pale blue tracksuit top",
+          "color": "Pale blue",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.nylon.com/articles/mean-girls-costumes-fashion",
+          "source_note": "Costume designer Mary Jane Fort to Nylon, April 2014, naming her favorite outfit",
+          "source_quote": "My favorite outfit is the one when Cady has really transformed into a Plastic, and she has on the pale blue tracksuit top with the pastel plaid miniskirt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Pastel plaid miniskirt",
+          "color": "Pastel plaid",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.nylon.com/articles/mean-girls-costumes-fashion",
+          "source_note": "Costume designer Mary Jane Fort to Nylon, April 2014, naming her favorite outfit",
+          "source_quote": "My favorite outfit is the one when Cady has really transformed into a Plastic, and she has on the pale blue tracksuit top with the pastel plaid miniskirt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "lindsay-lohan",
+      "title": "mean-girls",
+      "character": "Cady Heron",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Her first pink Wednesday, in Damian's oversized pink polo",
+      "items": [
+        {
+          "category": "polo",
+          "brand": null,
+          "name": "Oversized pink polo shirt",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/feature/mean-girls-fashion-rules-1236139331/",
+          "source_note": "WWD, on the fashion rules of the original 2004 film",
+          "source_quote": "The sartorial guidance prompted Cady to wear an oversized pink polo shirt to hang out with her new friends, who were dressed in pink cardigans with low-rise miniskirts.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "amanda-seyfried",
+      "title": "mean-girls",
+      "character": "Karen Smith",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Pink Wednesday with the Plastics",
+      "items": [
+        {
+          "category": "cardigan",
+          "brand": null,
+          "name": "Pink cardigan",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/feature/mean-girls-fashion-rules-1236139331/",
+          "source_note": "WWD, on the fashion rules of the original 2004 film",
+          "source_quote": "The sartorial guidance prompted Cady to wear an oversized pink polo shirt to hang out with her new friends, who were dressed in pink cardigans with low-rise miniskirts.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Low-rise miniskirt",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/feature/mean-girls-fashion-rules-1236139331/",
+          "source_note": "WWD, on the fashion rules of the original 2004 film",
+          "source_quote": "The sartorial guidance prompted Cady to wear an oversized pink polo shirt to hang out with her new friends, who were dressed in pink cardigans with low-rise miniskirts.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "alicia-silverstone",
+      "title": "clueless",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The yellow plaid suit",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Jean Paul Gaultier",
+          "name": "Yellow tartan skirt set",
+          "color": "Yellow plaid",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025, on the designer moments in Clueless",
+          "source_quote": "Whenever one thinks of Clueless, a few things immediately come to mind: Cher’s Jean Paul Gaultier yellow tartan skirt set, Dionne’s Dr. Seuss-esque hat (by New York milliner Kokin), the Chanel-inspired water bottle and cell phone holders, and a very specific name-drop (“It’s an Alaïa!”).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "alicia-silverstone",
+      "title": "clueless",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The holiday party, where Cher's dress is called an Alaïa",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Alaïa",
+          "name": "Red minidress",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025",
+          "source_quote": "\"Clueless\" is often remembered for its designer moments—and not just the yellow plaid Jean Paul Gaultier or the red Alaïa dress.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "alicia-silverstone",
+      "title": "clueless",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The 'naked dress' scene with her father",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Calvin Klein",
+          "name": "White dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/clueless-costumes-mona-may-interview",
+          "source_note": "Costume designer Mona May to Vogue, July 2020. Coveteur (July 2025) reports the dress was by Anna Sui, credited onscreen as Calvin Klein.",
+          "source_quote": "This Calvin Klein dress was perfect on Alicia because it was matte. It was white, not nude, which felt better than being on the nose with a nude color.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "alicia-silverstone",
+      "title": "clueless",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Daytime plaid look",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Anna Sui",
+          "name": "Fur-trimmed pink-and-yellow plaid jacket",
+          "color": "Pink and yellow plaid",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025",
+          "source_quote": "Anna Sui’s designs also appeared throughout, including the fur-trimmed pink-and-yellow plaid jacket and yellow satin shirt Cher wears, as well as her iconic white “underwear” dress, though it was credited onscreen as Calvin Klein.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "stacey-dash",
+      "title": "clueless",
+      "character": "Dionne Davenport",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Party scene",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Dolce & Gabbana",
+          "name": "Floral party dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025",
+          "source_quote": "The film also features Dolce & Gabbana (Dionne’s floral party dress), BCBG Max Azria (her collared burgundy ensemble), Comme des Garçons (Cher’s driving test look), Betsey Johnson (her pink velvet date-night dress and Amber’s pink party tulle), Paul Smith (Cher’s black sheer button-down shirt) and Calvin Klein (her red plaid set).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "alicia-silverstone",
+      "title": "clueless",
+      "character": "Cher Horowitz",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Date night",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Betsey Johnson",
+          "name": "Pink velvet date-night dress",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
+          "source_note": "Coveteur, July 2025",
+          "source_quote": "The film also features Dolce & Gabbana (Dionne’s floral party dress), BCBG Max Azria (her collared burgundy ensemble), Comme des Garçons (Cher’s driving test look), Betsey Johnson (her pink velvet date-night dress and Amber’s pink party tulle), Paul Smith (Cher’s black sheer button-down shirt) and Calvin Klein (her red plaid set).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "title": "the-devil-wears-prada",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Walking into the Runway office after her makeover, when Emily asks about the Chanel boots",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Chanel",
+          "name": "Thigh-high boots (fall 2005)",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026, looking back at the shoes in the 2006 film",
+          "source_quote": "Andy made jaws drop when she stepped out in the aforementioned Chanel boots hailing from the brand’s fall 2005 collection, a slouchy, skin-tight style with a shaft so tall her miniskirt partially covered it.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "jacket",
+          "brand": "Chanel",
+          "name": "Double-breasted jacket (cruise 2005)",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "A double-breasted Chanel jacket from the 2005 Chanel cruise collection completed the look.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "title": "the-devil-wears-prada",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Multitasking on a city street",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Christian Louboutin",
+          "name": "Knee-high boots with a slight platform",
+          "color": "Brown leather",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "In one of her many multitasking moments, here she walks down the street in a pair of Christian Louboutin brown leather knee-high boots with a slight platform.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "title": "the-devil-wears-prada",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "With a green coat with animal print trim",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Giuseppe Zanotti",
+          "name": "Pumps",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "This look included a pair of gold Giuseppe Zanotti pumps, which accented a green coat with animal print trim.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "meryl-streep",
+      "title": "the-devil-wears-prada",
+      "character": "Miranda Priestly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "At the Runway office",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "Christian Louboutin",
+          "name": "Boots",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "Pictured above at the Runway office, Priestly wore black Christian Louboutin boots to accompany a furry red and black Izzy Camilleri coat.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "title": "the-devil-wears-prada",
+      "character": "Andy Sachs",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "White belted overcoat look",
+      "items": [
+        {
+          "category": "hat",
+          "brand": "Chanel",
+          "name": "Newsboy cap",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "A Chanel newsboy cap and a silver Calvin Klein purse rounded out the ensemble.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "bag",
+          "brand": "Calvin Klein",
+          "name": "Purse",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
+          "source_note": "Footwear News, April 8, 2026",
+          "source_quote": "A Chanel newsboy cap and a silver Calvin Klein purse rounded out the ensemble.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "title": "sex-and-the-city",
+      "character": "Carrie Bradshaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Opening scenes, introducing labels and love",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Dior",
+          "name": "Extreme shoe",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "Here, she accessorizes with diamond stud earrings, a yellow wallet, a Tiffany bracelet and the Dior Extreme shoe, which makes many appearances in the film.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "bracelet",
+          "brand": "Tiffany & Co.",
+          "name": "Bracelet",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "Here, she accessorizes with diamond stud earrings, a yellow wallet, a Tiffany bracelet and the Dior Extreme shoe, which makes many appearances in the film.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "title": "sex-and-the-city",
+      "character": "Carrie Bradshaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Magazine shoot wedding gown",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Vivienne Westwood",
+          "name": "Gown",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!' (Glamour, 2018, calls the gown bespoke)",
+          "source_quote": "Another glorious gown from the shoot is this Vivienne Westwood, which Carrie accessorizes with a dramatic bird hairpiece.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "title": "sex-and-the-city",
+      "character": "Carrie Bradshaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Fresh and floral daytime look",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "Zebra shoes",
+          "color": "Zebra",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "Carrie is fresh and floral in a vintage dress, Manolo Blahnik zebra shoes and a Fendi pencil case.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "kristin-davis",
+      "title": "sex-and-the-city",
+      "character": "Charlotte York",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Outside Lumi restaurant",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Oscar de la Renta",
+          "name": "Polka-dot dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "And Charlotte York (Kristin Davis), wearing a sweet Oscar de la Renta polka-dot dress and pink trench coat, in a scene outside Lumi restaurant on New York's Upper East Side, \"continues to move towards even more feminine pieces,\" says Field.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "kim-cattrall",
+      "title": "sex-and-the-city",
+      "character": "Samantha Jones",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "In Los Angeles",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Versace",
+          "name": "Dress",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/fashion/sex-and-citythe-movie-clothes",
+          "source_note": "InStyle, 'Sex and the City: the Movie, the Clothes!'",
+          "source_quote": "Samantha (Kim Cattrall) goes bi…coastal, that is and makes a splashy statement in a yellow Versace dress, Jimmy Choo sandals and Nancy Gonzalez handbag, which matches her pup's leash and collar, custom-made for the movie.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "title": "legally-blonde",
+      "character": "Elle Woods",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Walking into Harvard Law School with Bruiser under her arm",
+      "items": [
+        {
+          "category": "other",
+          "brand": null,
+          "name": "Pink leather outfit",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/elle-costume-designer",
+          "source_note": "The Zoe Report, July 2026, recalling the 2001 film",
+          "source_quote": "When Reese Witherspoon’s Elle Woods walked into Harvard Law School in her pink leather outfit with her Chihuahua, Bruiser, tucked under her arm, there was a cultural shift.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "title": "legally-blonde",
+      "character": "Elle Woods",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Harvard admissions video essay",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": null,
+          "name": "Sequined bikini",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.thezoereport.com/culture/elle-costume-designer",
+          "source_note": "The Zoe Report, July 2026, on costume designer Sophie de Rakoff's work on the 2001 film",
+          "source_quote": "Costume designer Sophie de Rakoff built Elle’s personal style so precisely that everything she wore, from her sequined bikini to her pink Playboy bunny outfit, became as recognizable as the character herself.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "title": "legally-blonde",
+      "character": "Elle Woods",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Hot-pink Jackie Kennedy ensemble",
+      "items": [
+        {
+          "category": "set",
+          "brand": null,
+          "name": "Hot-pink Jackie Kennedy ensemble",
+          "color": "Hot pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/culture/film-tv/a71931068/elle-woods-legally-blonde-amazon-costume/",
+          "source_note": "Harper's Bazaar, July 2026, with costume designer Sophie de Rakoff",
+          "source_quote": "The second Reese Witherspoon stepped in front of the camera donning her hot-pink Jackie Kennedy ensemble, costume designer Sophie de Rakoff knew they had found Elle Woods.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "jennifer-garner",
+      "title": "13-going-on-30",
+      "character": "Jenna Rink",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Dancing to \"Thriller\" at her first big party as a 30-year-old",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Versace",
+          "name": "Striped minidress",
+          "color": "Striped",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://people.com/13-going-on-30-wardrobe-revisited-20-years-later-costume-designer-interview-exclusive-8634320",
+          "source_note": "Costume designer Susie DeSanto to People, April 2024",
+          "source_quote": "In fact, the movie starring Jennifer Garner is more popular than ever, and the striped Versace minidress she wears as Jenna Rink in the \"Thriller\" dance scene remains one of the most recreated Halloween costumes and sought-after looks in movie history.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "necklace",
+          "brand": null,
+          "name": "Giant blue butterfly pendant",
+          "color": "Blue",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/13-going-on-30-outfits-11934493",
+          "source_note": "InStyle, on the iconic outfits from 13 Going on 30",
+          "source_quote": "If the dress wasn't enough, the whole look included Stila lip glaze, a giant blue butterfly pendant, Lucite studded bracelet, rhinestone cocktail rings, a hot pink baguette bag, chandelier earrings, spiky buns surrounded by assorted hair clips, and blue and pink strappy heels (which DeSanto said Jennifer danced in over and over again without losing energy).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "jennifer-garner",
+      "title": "13-going-on-30",
+      "character": "Jenna Rink",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Waking up as a 30-year-old",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Fendi",
+          "name": "Sequin Baguette bag",
+          "color": "Silver sequin",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/13-going-on-30-outfits-11934493",
+          "source_note": "InStyle, quoting costume designer Susie DeSanto",
+          "source_quote": "The full look is a pink slip with brown floral embroidery, a brown polka-dot coat with a notched collar, chunky open-toe silver sandals, and the crème de la crème of accessories: a silver sequin Fendi baguette bag, popularized in the early 2000s by Carrie Bradshaw and Sex and the City.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Pink slip with brown floral embroidery",
+          "color": "Pink with brown floral embroidery",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/13-going-on-30-outfits-11934493",
+          "source_note": "InStyle",
+          "source_quote": "The full look is a pink slip with brown floral embroidery, a brown polka-dot coat with a notched collar, chunky open-toe silver sandals, and the crème de la crème of accessories: a silver sequin Fendi baguette bag, popularized in the early 2000s by Carrie Bradshaw and Sex and the City.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "jennifer-garner",
+      "title": "13-going-on-30",
+      "character": "Jenna Rink",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Walking across the Brooklyn Bridge with Matt",
+      "items": [
+        {
+          "category": "top",
+          "brand": "Chloé",
+          "name": "Top",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.instyle.com/13-going-on-30-outfits-11934493",
+          "source_note": "Costume designer Susie DeSanto to InStyle",
+          "source_quote": "There was one outfit, where they walk on the Brooklyn Bridge...she’s got that beautiful Chloé top, it was such a pretty neckline on Jen.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Pink godet skirt",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/13-going-on-30-outfits-11934493",
+          "source_note": "InStyle",
+          "source_quote": "No matter how old you are, walking across the Brooklyn Bridge with a crush just isn’t the same if you’re not wearing a pink godet skirt and white tee that’s been embellished with a floral design and tied with a sweet pink ribbon.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "jennifer-garner",
+      "title": "13-going-on-30",
+      "character": "Jenna Rink",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Wedding scene (reshoot)",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Angel Sanchez",
+          "name": "Dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.instyle.com/13-going-on-30-outfits-11934493",
+          "source_note": "Costume designer Susie DeSanto to InStyle",
+          "source_quote": "“That is an Angel Sanchez dress,\" DeSanto says.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "christian-bale",
+      "title": "american-psycho",
+      "character": "Patrick Bateman",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Wearing round tortoiseshell glasses",
+      "items": [
+        {
+          "category": "glasses",
+          "brand": "Oliver Peoples",
+          "name": "Round tortoiseshell glasses",
+          "color": "Tortoiseshell",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+          "source_note": "British GQ, April 2020. The O'Malley model name is not in this source, so it is not used and no shop link is attached.",
+          "source_quote": "The specs are Oliver Peoples. The axe-sharp Bateman sports round tortoiseshell glasses by the Californian brand in Mary Harron's film adaptation, which accent his chiselled visage.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "christian-bale",
+      "title": "american-psycho",
+      "character": "Patrick Bateman",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Two-tone watch",
+      "items": [
+        {
+          "category": "watch",
+          "brand": "Rolex",
+          "name": "Datejust 16013 with jubilee bracelet",
+          "color": "Stainless steel and gold",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+          "source_note": "British GQ, April 2020",
+          "source_quote": "In both the book and the film, Bateman wears a Rolex Datejust 16013 with jubilee bracelet (similar to the watch of Richard Gere in Pretty Woman).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "hedge_ok": "'similar' compares the watch with Richard Gere's in another film; Bateman's own watch is named directly"
+        }
+      ]
+    },
+    {
+      "celeb": "christian-bale",
+      "title": "american-psycho",
+      "character": "Patrick Bateman",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Formal evening wear",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Valentino",
+          "name": "Double-breasted tuxedo",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+          "source_note": "British GQ, April 2020",
+          "source_quote": "Double-breasted tuxedos were all the rage in the 1930s and the Valentino black dinner jacket worn by Bale on screen is a perfect example: his has a six-on-two button DB front and sweeping satin peak lapels that sit wide across his torso.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "christian-bale",
+      "title": "american-psycho",
+      "character": "Patrick Bateman",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Pinstriped power suit",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Valentino",
+          "name": "Pinstriped double-breasted suit",
+          "color": "Charcoal pinstripe",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
+          "source_note": "British GQ, April 2020, noting costume designer Isis Mussenden chose it",
+          "source_quote": "In American Psycho, Bateman wears a classic charcoal pinstriped double-breasted suit: this Valentino number is boxy, has exaggerated shoulders and excessively large notch lapels.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "michelle-yeoh",
+      "title": "crazy-rich-asians",
+      "character": "Eleanor Young",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Nick's Ah Ma's annual party",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Valentino",
+          "name": "Gown",
+          "color": "Deep burgundy",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "“That was a Valentino dress that we bought in Kuala Lumpur,” Vogt says.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "gemma-chan",
+      "title": "crazy-rich-asians",
+      "character": "Astrid Young Teo",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Astrid's introduction, walking into a jewelry store",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Christian Dior",
+          "name": "Pale-pink drop-waist dress with a high shawl collar",
+          "color": "Pale pink",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "Astrid confidently marches into a high-end jewelry store (where she’s about to do some serious damage), wearing statement sunglasses and a pale-pink drop-waist dress with a high shawl collar. “The dress and the glasses were both Christian Dior,” explains Vogt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Christian Dior",
+          "name": "Statement sunglasses",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "Astrid confidently marches into a high-end jewelry store (where she’s about to do some serious damage), wearing statement sunglasses and a pale-pink drop-waist dress with a high shawl collar. “The dress and the glasses were both Christian Dior,” explains Vogt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "gemma-chan",
+      "title": "crazy-rich-asians",
+      "character": "Astrid Young Teo",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The wedding of the decade",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Alexander McQueen",
+          "name": "Jewel-collared gown",
+          "color": "Hot pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Vulture, Aug 2018",
+          "source_quote": "But let’s leave aside her hot-pink, jewel-collared Alexander McQueen gown (which she wears to the hot-ticket wedding) and the form-hugging, silvery Ralph Lauren number she is seen in at Ah Ma’s party, and focus on her introductory look instead.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "constance-wu",
+      "title": "crazy-rich-asians",
+      "character": "Rachel Chu",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The wedding of the century",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Marchesa",
+          "name": "Full-skirted dress with fabric rosettes",
+          "color": "Light blue and white ombré",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "In the end, it was Wu who brought the full-skirted Marchesa dress with fabric rosettes to the table.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "awkwafina",
+      "title": "crazy-rich-asians",
+      "character": "Peik Lin Goh",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Welcoming Rachel to her family's palace",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Stella McCartney",
+          "name": "Dog-patterned pajama set",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vulture.com/2018/08/crazy-rich-asians-costume-design-key-looks.html",
+          "source_note": "Costume designer Mary E. Vogt to Vulture, Aug 2018",
+          "source_quote": "She enthusiastically welcomes Rachel to her family’s hysterically gilded, tacky Trumpian palace wearing a dog-patterned pajama set with a fierce sense of humor. “[That set is by] Stella McCartney,” Vogt says with a chuckle.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ],
+  "generated_on": "2026-12-19"
+}

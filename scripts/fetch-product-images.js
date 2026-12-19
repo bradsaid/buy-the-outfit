@@ -217,7 +217,11 @@ async function main() {
     const groups = df.data.looks || df.data.appearances || [];
     for (const g of groups) for (const it of g.items || []) {
       if (ONLY && (g.celeb || df.data.celeb) !== ONLY) continue;
-      if (it.status === 'custom' || it.color_sold_out || it.photo === false || !isHttp(it.product_url)) continue;
+      if (it.status === 'custom' || it.color_sold_out || it.photo === false) continue;
+      if (!isHttp(it.product_url) && !(it.close_match && isHttp(it.close_match.product_url))) continue;
+      if (!isHttp(it.product_url) && it.close_match) {
+        it = { ...it, product_url: it.close_match.product_url, image_source: it.close_match.image_source || it.image_source, brand: it.close_match.brand || it.brand, name: it.close_match.name || it.name };
+      }
       const label = `${it.brand || ''} ${it.name || ''}`.trim();
       const have = store.images[it.product_url];
       if (!FORCE && have && fs.existsSync(path.join(ROOT, 'src/assets', have.image)) && (!it.image_source || have.source === it.image_source)) { used.add(it.product_url); skipped++; continue; }
