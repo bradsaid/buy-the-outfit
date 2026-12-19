@@ -1,0 +1,46 @@
+{
+  "titles": [
+    {
+      "slug": "sex-and-the-city",
+      "title": "Sex and the City",
+      "type": "film",
+      "years": "2008",
+      "network": "New Line Cinema",
+      "costume_designers": [],
+      "costume_source": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sex_and_the_City_(film)"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "sarah-jessica-parker",
+      "title": "sex-and-the-city",
+      "character": "Carrie Bradshaw",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Big proposes with the shoes instead of a ring, and she wears them at the courthouse wedding.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "Hangisi pumps",
+          "color": "Blue Satin",
+          "price": "$1,450 (Dec 2026)",
+          "product_url": "https://www.manoloblahnik.com/us/hangisi-16027.html",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0333/8892/0967/files/manolo-blahnik-shoepump-royalblu-36-hangisi-pump.jpg?v=1732225726",
+          "status": "identified",
+          "source": "https://www.vogue.com/slideshow/carrie-bradshaw-shoes",
+          "source_note": "Vogue, Carrie Bradshaw’s shoes. The Manolo Blahnik photo host refused the download, so the thumbnail is the same blue satin Hangisi 105 pump from Marissa Collections. The shop link stays on Manolo Blahnik US.",
+          "source_quote": "Perhaps this is best illustrated by her most iconic pair of shoes: the blue satin Manolo Blahnik Hangisi pumps she wears in the first Sex and the City movie.",
+          "source_where": "text",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

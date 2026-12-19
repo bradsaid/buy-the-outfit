@@ -2499,6 +2499,20 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e7bf35ed4ebe4741bc605076a87c4643.png?v=1792831821",
       "fetched": "2026-12-19"
+    },
+    "https://www.tiffany.com/jewelry/necklaces-pendants/return-to-tiffany-sterling-silver-necklaces-pendants-60128534.html": {
+      "image": "products/tiffany-and-co-return-to-tiffany-heart-tag-toggle-necklace-91f1e8.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://media.tiffany.com/is/image/tco/60128534_NL_MAIN1X1",
+      "fetched": "2026-12-19"
+    },
+    "https://www.manoloblahnik.com/us/hangisi-16027.html": {
+      "image": "products/manolo-blahnik-hangisi-pumps-0f1fe7.jpg",
+      "w": 471,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0333/8892/0967/files/manolo-blahnik-shoepump-royalblu-36-hangisi-pump.jpg?v=1732225726",
+      "fetched": "2026-12-19"
     }
   },
   "failed": {
