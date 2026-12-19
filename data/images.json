@@ -2485,6 +2485,20 @@
       "h": 315,
       "source": "https://img.jaeger-lecoultre.com/open-graph-boxed-image-1/o-dpr-2/10a73d73817ca6de6f3d1b0d82ba77c54a6af160.jpg",
       "fetched": "2026-12-19"
+    },
+    "https://www.r13.com/products/high-top-leather-platform-sneaker-w-zipper": {
+      "image": "products/r13-riot-leather-high-top-fd661e.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-riot-leather-high-top-white-leather-1141268587.jpg?v=1755018625",
+      "fetched": "2026-12-19"
+    },
+    "https://shop.simon.com/products/denim-dress-de-dra-short-fsg": {
+      "image": "products/diesel-de-dra-minidress-2aed01.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e7bf35ed4ebe4741bc605076a87c4643.png?v=1792831821",
+      "fetched": "2026-12-19"
     }
   },
   "failed": {

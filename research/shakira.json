@@ -1,0 +1,74 @@
+{
+  "celeb": "shakira",
+  "celebs": [
+    {
+      "slug": "shakira",
+      "name": "Shakira",
+      "bio": "Shakira is a singer and songwriter. She is known for Hips Don't Lie and Waka Waka, and she performs at concerts and major sports events.",
+      "bio_source": "https://en.wikipedia.org/wiki/Shakira",
+      "department": "women",
+      "rank": 178,
+      "credits_source": "https://en.wikipedia.org/wiki/Shakira"
+    }
+  ],
+  "appearances": [
+    {
+      "celeb": "shakira",
+      "date": "2026-06-11",
+      "event": "2026 FIFA World Cup Opening Ceremony",
+      "place": "Mexico City",
+      "kind": "event",
+      "summary": "Performed Dai Dai with Burna Boy in white leather R13 Riot high-top sneakers",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "R13",
+          "name": "Riot Leather High Top",
+          "color": "White Leather",
+          "price": "$1,495 (Dec 2026)",
+          "product_url": "https://www.r13.com/products/high-top-leather-platform-sneaker-w-zipper",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-riot-leather-high-top-white-leather-1141268587.jpg?v=1755018625",
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/shakira-r13-platform-sneakers-2026-fifa-world-cup-ceremony-1239005232/",
+          "source_note": "Footwear News, June 11, 2026, Shakira at the 2026 FIFA World Cup Opening Ceremony in Mexico City",
+          "source_quote": "The Colombian singer performed the track while wearing the R13 Riot leather high-top sneakers in white leather.",
+          "source_where": "text",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "shakira",
+      "date": "2026-05-14",
+      "event": "FIFA World Cup Final Halftime Show announcement at Global Citizen NOW 2026",
+      "place": "Spring Studios, New York City",
+      "kind": "event",
+      "summary": "Wore a cerulean blue Diesel De-Dra minidress",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Diesel",
+          "name": "De-Dra minidress",
+          "color": "Cerulean blue",
+          "price": "$463 (Dec 2026)",
+          "product_url": "https://shop.simon.com/products/denim-dress-de-dra-short-fsg",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e7bf35ed4ebe4741bc605076a87c4643.png?v=1792831821",
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/shakira-jeffrey-campbell-boots-fifa-world-cup-halftime-show-1238956995/",
+          "source_note": "Footwear News, May 15, 2026, Shakira at the FIFA World Cup Final Halftime Show announcement in New York",
+          "source_quote": "She committed to her jeans look in a Diesel De-Dra minidress. The dress was made in a cerulean blue shade with a concealed side hook and zip fastening.",
+          "source_where": "text",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}
