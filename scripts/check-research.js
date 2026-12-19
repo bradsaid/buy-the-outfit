@@ -136,6 +136,14 @@ const DATA = args.includes('--data');
 const SHOW_WARN = args.includes('--warnings') || !DATA;
 const onlySlug = DATA ? args.find((a) => !a.startsWith('--')) : null;
 if (DATA) {
+  for (const f of fs.readdirSync(path.join(ROOT, 'data/celebs')).filter((x) => x.endsWith('.json'))) {
+    const c = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/celebs', f), 'utf8'));
+    if (onlySlug && c.slug !== onlySlug) continue;
+    const bioWords = String(c.bio || '').trim().split(/\s+/).filter(Boolean).length;
+    if (!c.bio || bioWords < 250) add('ERROR', `celebs/${f}`, `bio is ${bioWords} words; the minimum is 250`);
+    const bioForLife = String(c.bio || '').replace(/\b(The Lost Daughter|Favorite Daughter|The Blackcoat's Daughter|Cherry Baby|Baby Guess|Girlfriends)\b/gi, ' ');
+    if (c.bio && /\b(married|divorc|husband|wife|boyfriend|girlfriend|dating|engaged|pregnan|daughter|son\b|children|bab(?:y|ies)\b|diagnos|rehab)\w*/i.test(bioForLife)) add('ERROR', `celebs/${f}`, 'bio mentions personal life');
+  }
   for (const dir of ['titles', 'appearances']) for (const f of fs.readdirSync(path.join(ROOT, 'data', dir)).filter((x) => x.endsWith('.json'))) {
     const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', dir, f), 'utf8'));
     const seen = new Map();
@@ -163,9 +171,12 @@ for (const file of DATA ? [] : args) {
 
   for (const c of r.celebs || []) {
     if (!c.slug || !c.name) add('ERROR', f, 'person without slug or name');
-    if (!c.bio || c.bio.split(/[.!?]\s/).length > 5) add('WARN', `${f} › ${c.name}`, 'bio missing or longer than 2–3 sentences');
+    const bioWords = String(c.bio || '').trim().split(/\s+/).filter(Boolean).length;
+    if (!c.bio || bioWords < 250) add('ERROR', `${f} › ${c.name}`, `bio is ${bioWords} words; the minimum is 250`);
     if (!isHttp(c.bio_source)) add('ERROR', `${f} › ${c.name}`, 'bio has no source');
-    if (c.bio && /\b(married|divorc|husband|wife|boyfriend|girlfriend|dating|engaged|pregnan|daughter|son\b|children|bab(?:y|ies)\b|diagnos|rehab)\w*/i.test(c.bio)) add('ERROR', `${f} › ${c.name}`, 'bio mentions personal life');
+    // Film titles, TV titles and brand names that contain a personal-life word.
+    const bioForLife = String(c.bio || '').replace(/\b(The Lost Daughter|Favorite Daughter|The Blackcoat's Daughter|Cherry Baby|Baby Guess|Girlfriends)\b/gi, ' ');
+    if (c.bio && /\b(married|divorc|husband|wife|boyfriend|girlfriend|dating|engaged|pregnan|daughter|son\b|children|bab(?:y|ies)\b|diagnos|rehab)\w*/i.test(bioForLife)) add('ERROR', `${f} › ${c.name}`, 'bio mentions personal life');
     if (!(c.credits || []).length) add('WARN', `${f} › ${c.name}`, 'no credits');
     else if (!isHttp(c.credits_source)) add('WARN', `${f} › ${c.name}`, 'credits have no source');
     for (const cr of c.credits || []) if (!cr.title || !cr.year || !/^(film|series)$/.test(cr.type || '')) add('WARN', `${f} › credits`, `incomplete credit: ${JSON.stringify(cr)}`);

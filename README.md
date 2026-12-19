@@ -10,7 +10,7 @@ People are built out one at a time, from the roster in `data/roster.json`. The s
 
 | Path | What it holds |
 |---|---|
-| `data/celebs/<slug>.json` | One actor: `name`, a 2–3 sentence career `bio` and its `bio_source`. No personal life. |
+| `data/celebs/<slug>.json` | One actor: `name`, a fashion `bio` of at least 250 words (plain text; blank lines start a new paragraph) and its `bio_source`. No personal life. |
 | `data/titles/<slug>.json` | One show or film: `title`, `type` (`series` or `film`), `years`, `network`, `costume_designers`, `costume_source`, and `looks`. |
 | `data/appearances/<celeb>.json` | One person's public appearances: `{celeb, appearances: [{date, event, place, kind, summary, items}]}`. An appearance with 2 or more pieces gets its own page; one with nothing buyable is left off the site. |
 | `data/images.json` | Product photos fetched from store pages (`images`, keyed by product URL) and the pages that gave none (`failed`). The photos are in `src/assets/products/`. |

@@ -3,7 +3,7 @@
 // reads data/ and src/ and writes the finished site to dist/.
 //
 // Data:
-//   data/celebs/<slug>.json       one person: name, short career bio, film and TV credits
+//   data/celebs/<slug>.json       one person: name, fashion bio of at least 250 words, film and TV credits
 //   data/titles/<slug>.json       one show or film: details, costume designers and every sourced look
 //   data/appearances/<slug>.json  one person's public appearances (premieres, red carpets, press, street)
 //   data/images.json              product photos, fetched by scripts/fetch-product-images.js
@@ -715,11 +715,13 @@ ${body}
     return /^the\s/i.test(names[0] || '') ? list : `the ${list}`;
   };
   const bioParts = (bio) => {
-    const text = String(bio || '').replace(/\s+/g, ' ').trim();
+    const paragraphs = String(bio || '').replace(/\r\n/g, '\n').split(/\n\s*\n/).map((p) => p.replace(/\s+/g, ' ').trim()).filter(Boolean);
+    const first = paragraphs[0] || '';
     // Split on a sentence end, not on initials such as "K.C." or "U.S."
-    const m = /(?<=[a-z0-9)\]"'])[.!?](?=\s+[A-Z])/.exec(text);
-    if (!m) return { lead: text, rest: '' };
-    return { lead: text.slice(0, m.index + 1), rest: text.slice(m.index + 1).trim() };
+    const m = /(?<=[a-z0-9)\]"'])[.!?](?=\s+[A-Z])/.exec(first);
+    const lead = m ? first.slice(0, m.index + 1) : first;
+    const rest = [m ? first.slice(m.index + 1).trim() : '', ...paragraphs.slice(1)].filter(Boolean);
+    return { lead, rest };
   };
   const celebHref = (c) => c && c.url && liveCelebs.some((x) => x.slug === c.slug) ? c.url : '';
   const shopStrip = (items) => {
@@ -1066,7 +1068,7 @@ ${appearances.length ? `<section class="wrap block">
   ${(() => { const p = portraitFor(c.slug); return p ? `<figure class="portrait"><img src="${u('/assets/' + p.image)}" alt="${esc(c.name)}" width="${p.w}" height="${p.h}" decoding="async"><figcaption>${credit(p)}</figcaption></figure>` : ''; })()}
   <p class="eyebrow">${both ? 'On screen and off' : c.titleList.length ? 'On-screen wardrobe' : 'Public appearances'}</p>
   <h1>${esc(possessive(c.name))} outfits</h1>
-  ${c.bio ? `<p class="lede">${esc(bio.lead)}${isHttp(c.bio_source) ? ` <a class="src" href="${esc(c.bio_source)}" ${EXT}>(source)</a>` : ''}</p>${bio.rest ? `<details class="bio-more"><summary>More about ${esc(c.name)}</summary><p>${esc(bio.rest)}</p></details>` : ''}` : ''}
+  ${c.bio ? `<p class="lede">${esc(bio.lead)}${isHttp(c.bio_source) ? ` <a class="src" href="${esc(c.bio_source)}" ${EXT}>(source)</a>` : ''}</p>${bio.rest.length ? `<details class="bio-more"><summary>More about ${esc(c.name)}</summary>${bio.rest.map((p) => `<p>${esc(p)}</p>`).join('')}</details>` : ''}` : ''}
   <p class="meta-line">${statLine(c.items)}${tb.length ? ` · Most worn: ${tb.slice(0, 3).map((x) => x.b.page ? `<a href="${u(x.b.url)}">${esc(x.b.name)}</a>` : esc(x.b.name)).join(', ')}` : ''}</p>
   ${shopStrip(c.items)}
   ${toc.length > 1 ? `<nav class="toc" aria-label="On this page">${toc.map(([id, label]) => `<a href="#${esc(id)}">${label}</a>`).join('')}</nav>` : ''}
