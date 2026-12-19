@@ -2429,6 +2429,20 @@
       "h": 300,
       "source": "https://cdn.shopify.com/s/files/1/2807/8986/files/a1885cb673c3865cf884058e7cbd45bb.jpg?v=1738105395",
       "fetched": "2026-12-19"
+    },
+    "https://www.reeds.com/tag-heuer-carrera-automatic-chronograph-seafarer-beige-opaline-dial-stainless-steel-watch-42mm-cbs2016-eb0430-plu20637765.html": {
+      "image": "products/tag-heuer-carrera-chronograph-seafarer-a8be94.jpg",
+      "w": 235,
+      "h": 235,
+      "source": "https://www.reeds.com/media/catalog/product/cache/497a82b708ed80bbd921bd11008f2bd1/2/0/20637765_1.jpg",
+      "fetched": "2026-12-19"
+    },
+    "https://www.manoloblahnik.com/us/truro-81635.html": {
+      "image": "products/manolo-blahnik-truro-loafers-226ae3.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.mrporter.com/variants/images/46376663163070785/in/w2000_q60.jpg",
+      "fetched": "2026-12-19"
     }
   },
   "failed": {

@@ -1,0 +1,32 @@
+{
+  "celeb": "jonathan-bailey",
+  "appearances": [
+    {
+      "date": "2025-11-10",
+      "event": "Wicked: For Good European premiere",
+      "place": "London",
+      "kind": "premiere",
+      "summary": "Wore brown calf leather Manolo Blahnik Truro loafers with a tonal wool look",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "Truro Loafers",
+          "color": "Brown calf leather",
+          "price": "$1,065 (Dec 2026)",
+          "product_url": "https://www.manoloblahnik.com/us/truro-81635.html",
+          "alt_urls": [],
+          "image_source": "https://www.mrporter.com/variants/images/46376663163070785/in/w2000_q60.jpg",
+          "status": "confirmed",
+          "source": "https://wwd.com/footwear-news/shoe-trends/jonathan-baileymanolo-blahnik-loafers-wicked-2-london-1238343157/",
+          "source_note": "Footwear News, November 11, 2025, Jonathan Bailey at the Wicked: For Good European premiere in London. The Manolo Blahnik photo host refused the download, so the thumbnail is the same brown Truro loafer from MR PORTER. The shop link stays on Manolo Blahnik US.",
+          "source_quote": "The actor paired Manolo Blahnik's Truro loafers with a tonal wool look... Bailey's loafers came in brown calf leather",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

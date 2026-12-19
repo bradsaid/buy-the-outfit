@@ -1,0 +1,33 @@
+{
+  "celeb": "ryan-gosling",
+  "appearances": [
+    {
+      "celeb": "ryan-gosling",
+      "date": "2026-03-09",
+      "event": "Project Hail Mary world premiere",
+      "place": "London",
+      "kind": "premiere",
+      "summary": "Wore a TAG Heuer Carrera Chronograph Seafarer with a steel case and beige opaline dial",
+      "items": [
+        {
+          "category": "watch",
+          "brand": "TAG Heuer",
+          "name": "Carrera Chronograph Seafarer",
+          "color": "Steel / Beige Opaline Dial",
+          "price": "$8,800 (Dec 2026)",
+          "product_url": "https://www.reeds.com/tag-heuer-carrera-automatic-chronograph-seafarer-beige-opaline-dial-stainless-steel-watch-42mm-cbs2016-eb0430-plu20637765.html",
+          "alt_urls": [],
+          "image_source": "https://www.reeds.com/media/catalog/product/cache/497a82b708ed80bbd921bd11008f2bd1/2/0/20637765_1.jpg",
+          "status": "confirmed",
+          "source": "https://www.esquire.com/style/mens-accessories/a70724333/ryan-gosling-tag-heuer-carrera-chronograph-seafarer-project-hail-mary-premiere/",
+          "source_note": "Esquire, March 12, 2026, Ryan Gosling at the Project Hail Mary world premiere in London",
+          "source_quote": "The actor sported a brand-new TAG Heuer Carrera Chronograph Seafarer",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}
