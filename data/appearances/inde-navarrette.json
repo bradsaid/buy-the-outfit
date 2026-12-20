@@ -120,16 +120,16 @@
           "name": "Scarlett 95 Pumps",
           "color": "Black patent",
           "price": null,
-          "product_url": "https://www.bloomingdales.com/shop/product/jimmy-choo-womens-scarlett-95-pumps?ID=5532674",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/inde-navarrette-adidas-tracksuit-windbreaker-shorts-heels/",
           "source_note": "Marie Claire, identified by name with a link to this product, Nov 2026",
           "source_quote": "Twisting her Adidas tracksuit into a more elevated, sporty-chic serve, Navarrette slipped her socks into Jimmy Choo's patent leather Scarlett 95 Pumps.",
-          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "image_key": "https://www.bloomingdales.com/shop/product/jimmy-choo-womens-scarlett-95-pumps?ID=5532674"
         },
         {
           "category": "bag",

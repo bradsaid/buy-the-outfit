@@ -1,0 +1,8 @@
+{
+  "_note": "Stores that declined Celeb Outfit List affiliate applications. product_url, close_match.product_url, and alt_urls must never point here.",
+  "stores": [
+    { "name": "Mytheresa", "domain": "mytheresa.com" },
+    { "name": "REVOLVE", "domain": "revolve.com" },
+    { "name": "Bloomingdale's", "domain": "bloomingdales.com" }
+  ]
+}

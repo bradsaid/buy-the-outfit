@@ -284,7 +284,10 @@ function build() {
       // would show the wrong color. Keep the link, drop the photo, and say so.
       // photo: false: one store page sells several colors or metals and its photo may not show the
       // one worn (e.g. the same necklace worn in white gold in one look and yellow gold in another).
-      item.img = item.shop && !it.color_sold_out && it.photo !== false ? imageFor(item.shop) : null;
+      // Photos are keyed in data/images.json by the store URL that supplied them.
+      // image_key keeps that photo after a rejected-store product_url is removed.
+      const photoOk = !it.color_sold_out && it.photo !== false;
+      item.img = photoOk ? (imageFor(it.image_key) || (item.shop ? imageFor(item.shop) : null)) : null;
       // close_match is a labeled lookalike for a discontinued film piece. It never replaces product_url.
       const cm = it.close_match && typeof it.close_match === 'object' ? it.close_match : null;
       item.closeMatch = !item.shop && cm && isHttp(cm.product_url) ? cm : null;
@@ -745,11 +748,14 @@ ${body}
     : `${esc(l.celeb ? l.celeb.name : '')} as ${esc(l.character)}, <em>${esc(l.title.title)}</em>${epShort(l)}`;
   const itemPhoto = (it) => {
     const close = !it.shop && it.closeMatch;
-    const href = close ? it.closeLink.url : it.shopLink.url;
-    const attrs = close ? shopAttrs(it, 'close_match', it.closeMatch.retailer || hostOf(it.closeShop)) : shopAttrs(it, 'product', shopRetailerName(it));
     const label = close ? [it.closeMatch.brand, it.closeMatch.name].filter(Boolean).join(' ') : [it.brandName, it.name].filter(Boolean).join(' ');
     const color = close ? it.closeMatch.color : it.color;
-    return `<a class="item-img" href="${esc(href)}" ${AFF}${attrs} tabindex="-1" aria-hidden="true"><img src="${u('/assets/' + it.img.image)}" alt="${esc(`${label}${color ? ` in ${color}` : ''}, product photo`)}" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async"></a>`;
+    const img = `<img src="${u('/assets/' + it.img.image)}" alt="${esc(`${label}${color ? ` in ${color}` : ''}, product photo`)}" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async">`;
+    // Keep the photo visible even when a rejected store link was removed and no replacement shop exists.
+    if (!it.shop && !it.closeMatch) return `<span class="item-img">${img}</span>`;
+    const href = close ? it.closeLink.url : it.shopLink.url;
+    const attrs = close ? shopAttrs(it, 'close_match', it.closeMatch.retailer || hostOf(it.closeShop)) : shopAttrs(it, 'product', shopRetailerName(it));
+    return `<a class="item-img" href="${esc(href)}" ${AFF}${attrs} tabindex="-1" aria-hidden="true">${img}</a>`;
   };
   const closeMatchAttrs = (it) => {
     const cm = it.closeMatch;

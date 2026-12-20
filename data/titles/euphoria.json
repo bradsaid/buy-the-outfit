@@ -379,7 +379,7 @@
           "name": "Scoop Neck Knit Top",
           "color": "Baby blue with lime trim",
           "price": null,
-          "product_url": "https://www.revolve.com/danielle-guizio-scoop-neck-knit-top/dp/DGUI-WS51/",
+          "product_url": null,
           "alt_urls": [
             "https://danielleguiziony.com/products/scoop-neck-knit-top"
           ],
@@ -387,10 +387,10 @@
           "source": "https://uproxx.com/style/best-euphoria-outfits-season-2-episode-7-where-to-buy/",
           "source_note": "Uproxx (Dane Rivera), Feb 23, 2022: 'To her sister's big play Cassie wore a full outfit by Danielle Guizio', a baby blue and lime-trimmed knit scoop-neck top and matching mini skirt.",
           "source_quote": "To her sister’s big play Cassie wore a full outfit by Danielle Guizio. The baby blue and lime-trimmed fit features a knit scoop neck top with a matching plaited knit mini skirt, running in an extra small to large size run.",
-          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "image_key": "https://www.revolve.com/danielle-guizio-scoop-neck-knit-top/dp/DGUI-WS51/"
         },
         {
           "category": "skirt",

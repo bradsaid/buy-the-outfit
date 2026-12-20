@@ -679,7 +679,7 @@
           "name": "Medusa '95 Tote Bag",
           "color": "Black",
           "price": null,
-          "product_url": "https://bloomingdales.com/shop/product/versace-medusa-95-medium-tote?ID=4993325",
+          "product_url": null,
           "alt_urls": [
             "https://www.versace.com/us/en/medusa-95-tote-bag-black/Variants_Bags_ToteMedusa95.html"
           ],
@@ -687,10 +687,10 @@
           "source": "https://www.thezoereport.com/culture/sydney-sweeney-snl-debut",
           "source_note": "The Zoe Report, identified; Hello! also names the Medusa '95 tote, March 2024",
           "source_quote": "While en route to a star-studded after-party (perhaps with the evening’s musical guest, Kacey Musgraves ), Sweeney swapped her TV-ready getup for a head-to-toe Versace all-black outfit, starting with a chic long-sleeve mini dress adorned with the atelier’s trademark Medusa ‘95 emblem. The Euphoria star rounded out her after-party attire with the label’s Black Medusa '95 Corset Slingback Pumps and the must-have Medusa ‘95 Tote Bag.",
-          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "image_key": "https://bloomingdales.com/shop/product/versace-medusa-95-medium-tote?ID=4993325"
         }
       ]
     }

@@ -74,16 +74,16 @@
           "name": "Wishbone 90 Heel",
           "color": "Beige",
           "price": null,
-          "product_url": "https://www.revolve.com/studio-amelia-wishbone-90-heel-in-beige/dp/SAML-WZ28/",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.eonline.com/news/1433392/millie-bobby-brown-wears-daring-sheer-fashion-to-enola-holmes-3-party",
           "source_note": "E! Online, identified, Jun 2026",
           "source_quote": "The 22-year-old completed her outfit with Studio Amelia's Wishbone 90 Heel in beige and a floral head scarf.",
-          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "image_key": "https://www.revolve.com/studio-amelia-wishbone-90-heel-in-beige/dp/SAML-WZ28/"
         },
         {
           "category": "scarf",

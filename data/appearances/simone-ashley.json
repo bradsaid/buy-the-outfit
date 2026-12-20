@@ -261,9 +261,7 @@
           "color": "Black suede",
           "price": null,
           "product_url": "https://us.jimmychoo.com/en/women/shoes/romy-85/black-suede-pointed-pumps-ROMY85SUE010003.html",
-          "alt_urls": [
-            "https://www.mytheresa.com/us/en/women/jimmy-choo-romy-85-suede-pumps-black-p00186384"
-          ],
+          "alt_urls": [],
           "status": "identified",
           "source": "https://www.yahoo.com/entertainment/simone-ashley-goes-dark-black-175659293.html",
           "source_note": "Footwear News (Mikelle Street), identified, May 2024, via Yahoo; FN gives the heel as just over three inches, which is the Romy 85 (85 mm, 3.3 in)",

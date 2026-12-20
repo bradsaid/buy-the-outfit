@@ -133,7 +133,7 @@
           "name": "Luca Dress",
           "color": "Black",
           "price": "$239 (Mar 2026)",
-          "product_url": "https://www.revolve.com/with-jean-luca-dress-in-black/dp/WITR-WD20/",
+          "product_url": null,
           "alt_urls": [
             "https://withjean.com/products/luca-dress-black"
           ],
@@ -141,10 +141,10 @@
           "source": "https://www.wmagazine.com/fashion/margot-robbie-black-mini-dress-leather-jacket-boots-los-angeles",
           "source_note": "W Magazine, identified (With Jéan's Luca dress), Mar 2026; Marie Claire also names the Luca Dress",
           "source_quote": "Stepping out at the Ready or Not 2: Here I Come screening, Robbie sported With Jéan’s Luca dress, a drop waist mini complete with a strapless silhouette and a double eyelet belt.",
-          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "image_key": "https://www.revolve.com/with-jean-luca-dress-in-black/dp/WITR-WD20/"
         },
         {
           "category": "boots",
@@ -343,7 +343,7 @@
           "name": "Love Struck Sandals",
           "color": "Silver",
           "price": null,
-          "product_url": "https://www.mytheresa.com/us/en/women/aquazzura-love-struck-embellished-leather-sandals-silver-p01077839",
+          "product_url": null,
           "alt_urls": [
             "https://www.farfetch.com/shopping/women/aquazzura-105mm-love-struck-crystal-embellished-sandals-item-31327288.aspx"
           ],
@@ -353,7 +353,6 @@
           "source_quote": "Robbie wore the Aquazzura Love Struck Sandals, which are crafted from thin strips of metallic leather in shades of silver, accented with light-catching crystals that create a mirror effect on the heels.",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "link_status": "live",
           "sourced_on": "2026-12-12"
         }
       ],

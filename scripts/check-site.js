@@ -11,6 +11,13 @@
 const fs = require('fs');
 const path = require('path');
 const DIST = path.join(__dirname, '..', 'dist');
+const REJECTED = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/rejected-stores.json'), 'utf8'));
+const rejectedHost = (u) => {
+  try {
+    const host = new URL(u, 'https://celeboutfitlist.com').hostname.replace(/^www\./, '').toLowerCase();
+    return (REJECTED.stores || []).find((s) => host === s.domain || host.endsWith(`.${s.domain}`)) || null;
+  } catch { return null; }
+};
 const files = [];
 (function walk(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (f.name.endsWith('.html')) files.push(p); } })(DIST);
 
@@ -48,7 +55,11 @@ for (const file of files) {
   else if (!desc || desc.length < 50) fail(file, 'no meta description (or under 50 characters)');
   else if (desc.length > 160) fail(file, `meta description over 160 characters (${desc.length})`);
   else if (!noindex) { if (descs.has(desc)) fail(file, `same meta description as ${descs.get(desc)}`); else descs.set(desc, rel); }
-  for (const m of html.matchAll(/<a class="item-img"[^>]*>\s*<img [^>]*>/g)) if (!/alt="[^"]{10,}"/.test(m[0])) fail(file, 'product photo without alt text');
+  for (const m of html.matchAll(/<(?:a|span) class="item-img"[^>]*>\s*<img [^>]*>/g)) if (!/alt="[^"]{10,}"/.test(m[0])) fail(file, 'product photo without alt text');
+  for (const m of html.matchAll(/\b(?:href|src)=["']([^"']+)["']/g)) {
+    const hit = rejectedHost(m[1]);
+    if (hit) fail(file, `rejected store link to ${hit.name}: ${m[1]}`);
+  }
   if (!is404) {
     if (noindex) { noindexed++; if (inSitemap.has(BASE + rel)) fail(file, 'noindex page is in the sitemap'); }
     else { indexed++; if (!inSitemap.has(BASE + rel)) fail(file, 'indexed page missing from the sitemap'); }

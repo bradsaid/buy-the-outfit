@@ -23,7 +23,7 @@
           "name": "Double-breasted blazer",
           "color": "Black",
           "price": "$2,280 (Dec 2026)",
-          "product_url": "https://www.mytheresa.com/us/en/women/gabriela-hearst-angela-wool-blazer-black-p00756123",
+          "product_url": null,
           "alt_urls": [
             "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/blazers/angela-double-breasted-wool-crepe-blazer/1647597325727990"
           ],
@@ -34,9 +34,9 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": "Harper's Bazaar UK",
-          "link_status": "live",
           "checked_on": "2026-12-14",
-          "checked_by": "script"
+          "checked_by": "script",
+          "image_key": "https://www.mytheresa.com/us/en/women/gabriela-hearst-angela-wool-blazer-black-p00756123"
         }
       ]
     },
@@ -54,7 +54,7 @@
           "name": "Link earrings",
           "color": "Gold",
           "price": null,
-          "product_url": "https://www.revolve.com/dp/JENR-WL147/",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://nz.news.yahoo.com/shop-kate-hudsons-officewear-wardrobe-160100232.html",
@@ -63,9 +63,17 @@
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": "Harper's Bazaar UK",
-          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
-          "checked_by": "script"
+          "checked_by": "script",
+          "image_key": "https://www.revolve.com/dp/JENR-WL147/",
+          "close_match": {
+            "brand": "Jenny Bird",
+            "name": "U-Link Earrings",
+            "color": "High Polish Gold",
+            "price": "$138",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0DM787KPB"
+          }
         }
       ]
     },

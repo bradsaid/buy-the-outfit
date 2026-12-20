@@ -26,8 +26,13 @@ const path = require('path');
 const { norm, hasBrand, brandAlts, missingWords, hedgedQuote, garmentMismatch, nameWordsFound } = require('./lib/names');
 const ROOT = path.join(__dirname, '..');
 const ALLOW = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/source-allowlist.json'), 'utf8'));
+const REJECTED = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/rejected-stores.json'), 'utf8'));
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, '').toLowerCase(); } catch (e) { return ''; } };
 const inList = (host, list) => list.some((d) => host === d || host.endsWith(`.${d}`));
+const rejectedStore = (u) => {
+  const host = hostOf(u);
+  return (REJECTED.stores || []).find((s) => host === s.domain || host.endsWith(`.${s.domain}`)) || null;
+};
 const LINK_STATUS = new Set(['live', 'sold_out_color', 'sold_out', 'dead', 'unchecked_blocked']);
 const CHECKED_BY = new Set(['script', 'feed', 'human']);
 // Store pages for another country: a locale in the path or host, or a shop that only charges in another currency.
@@ -72,9 +77,11 @@ function checkItem(it, where, seen) {
   if (it.name && /,\s*(worn|styled|paired|layered|teamed|with)\b/i.test(it.name)) add('WARN', w, `name carries a styling note (put it in the scene or summary): "${it.name}"`);
   if (it.product_url != null && !isHttp(it.product_url)) add('ERROR', w, `product_url isn't a URL: ${it.product_url}`);
   if (isHttp(it.product_url) && badShop(it.product_url)) add('ERROR', w, `product_url is a banned site or not an exact Amazon product page`);
+  if (isHttp(it.product_url) && rejectedStore(it.product_url)) add('ERROR', w, `rejected_store: product_url points to ${rejectedStore(it.product_url).name} (${it.product_url})`);
   if (isHttp(it.product_url) && /[?&](q|query|search|s)=|\/search\b|\/s\?/i.test(it.product_url)) add('ERROR', w, 'product_url is a search page');
   if (it.status === 'custom' && it.product_url) add('WARN', w, 'custom piece with a product_url');
   for (const a of it.alt_urls || []) if (!isHttp(a) || badShop(a)) add('ERROR', w, `bad alt_url: ${a}`);
+  for (const a of it.alt_urls || []) if (isHttp(a) && rejectedStore(a)) add('ERROR', w, `rejected_store: alt_url points to ${rejectedStore(a).name} (${a})`);
   if (it.price && !/\(\w{3,9} \d{4}\)|\d{4}\)/.test(it.price)) add('WARN', w, `price has no date: "${it.price}"`);
   if (!it.source_note) add('WARN', w, 'no source_note saying who identified it');
   // --- hard gates (Dec 2026 review)
@@ -112,6 +119,7 @@ function checkItem(it, where, seen) {
     if (!cm || typeof cm !== 'object' || Array.isArray(cm)) add('ERROR', w, 'close_match must be an object');
     else {
       if (!isHttp(cm.product_url) || badShop(cm.product_url)) add('ERROR', w, `close_match.product_url isn't a usable URL: ${cm.product_url}`);
+      else if (rejectedStore(cm.product_url)) add('ERROR', w, `rejected_store: close_match.product_url points to ${rejectedStore(cm.product_url).name} (${cm.product_url})`);
       else if (foreignStore(cm.product_url)) add('ERROR', w, `currency_not_usd: close_match store page for another country (${cm.product_url})`);
       if (cm.price && !/^(US)?\$\s?\d/.test(String(cm.price).trim())) add('ERROR', w, `currency_not_usd: close_match price "${cm.price}"`);
       if (it.product_url) add('WARN', w, 'close_match is ignored when the piece already has an exact product_url');
@@ -230,6 +238,25 @@ for (const file of DATA ? [] : args) {
     if (ph && !/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(ph)) add('ERROR', w, `not a Wikimedia Commons file page: ${ph}`);
     if (!p.account) add('WARN', w, 'no account or photographer named');
     if (p.account && /(fan|fashion_?id|outfits?of|style(file|watch)|closet|wardrobe|paparazzi|getty|backgrid|splash|shutterstock|justjared|dailymail|tmz|pagesix|hollywoodlife|perezhilton|celebrityaccess)/i.test(p.account)) add('WARN', w, `account looks like a fan, outfit-ID or agency account: ${p.account}`);
+  }
+}
+
+// Permanent guard: rejected affiliate stores must not remain as shop links in live data.
+for (const dir of ['titles', 'appearances']) {
+  const folder = path.join(ROOT, 'data', dir);
+  if (!fs.existsSync(folder)) continue;
+  for (const f of fs.readdirSync(folder).filter((x) => x.endsWith('.json'))) {
+    const d = JSON.parse(fs.readFileSync(path.join(folder, f), 'utf8'));
+    const groups = dir === 'titles' ? d.looks || [] : (Array.isArray(d) ? d : d.appearances || []);
+    for (const [i, g] of groups.entries()) {
+      for (const it of g.items || []) {
+        const w = `${dir}/${f} › item ${i + 1}`;
+        for (const [field, url] of [['product_url', it.product_url], ['close_match.product_url', it.close_match && it.close_match.product_url], ...(it.alt_urls || []).map((u) => ['alt_url', u])]) {
+          const hit = isHttp(url) && rejectedStore(url);
+          if (hit) add('ERROR', w, `rejected_store: ${field} points to ${hit.name} (${url})`);
+        }
+      }
+    }
   }
 }
 

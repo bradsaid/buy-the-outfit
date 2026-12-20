@@ -317,16 +317,16 @@
           "name": "Pointelle scalloped cotton cardigan",
           "color": "White",
           "price": null,
-          "product_url": "https://www.mytheresa.com/us/en/women/chloe-pointelle-scalloped-cotton-cardigan-white-p01167205",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.womanandhome.com/us/fashion/fashion-news/anne-hathaway-white-crochet-cardigan-and-wide-leg-trousers/",
           "source_note": "Woman & Home, identified by name with a link to this product, Aug 2026; W Magazine also names a cotton knit Chloé cardigan at ABC Studios",
           "source_quote": "Anne's exact outfit features the Chloé pointelle scalloped cotton cardigan , styled with breezy wide-leg trousers and Vivaia kitten heels for a comfortable finish.",
-          "link_status": "live",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "image_key": "https://www.mytheresa.com/us/en/women/chloe-pointelle-scalloped-cotton-cardigan-white-p01167205"
         },
         {
           "category": "pants",

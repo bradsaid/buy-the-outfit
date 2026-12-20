@@ -179,9 +179,7 @@
           "color": "Rose gold",
           "price": "$5,640 (Aug 2024)",
           "product_url": "https://us.robertocoin.com/products/petite-venetian-princess-black-amp-white-diamond-flower-drop-earrings",
-          "alt_urls": [
-            "https://www.bloomingdales.com/shop/product/roberto-coin-18k-rose-gold-venetian-princess-black-white-diamond-drop-earrings?ID=3484201"
-          ],
+          "alt_urls": [],
           "link_status": "live",
           "checked_on": "2026-12-14",
           "checked_by": "script",

@@ -43,7 +43,7 @@
           "name": "The Little Teacup Dress",
           "color": "Black",
           "price": null,
-          "product_url": "https://www.revolve.com/helsa-the-little-teacup-dress-in-black/dp/HLSA-WD249/",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/formula-1-las-vegas-grand-prix-best-dressed-celebrities-2026/",
@@ -52,7 +52,6 @@
           "source_where": "text",
           "sourced_on": "2026-12-12",
           "original_publisher": null,
-          "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script"
         }

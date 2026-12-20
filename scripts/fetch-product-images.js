@@ -273,6 +273,8 @@ async function main() {
     const allUrls = new Set();
     for (const df of files) for (const g of df.data.looks || df.data.appearances || []) for (const it of g.items || []) {
       if (isHttp(it.product_url)) allUrls.add(it.product_url);
+      if (isHttp(it.image_key)) allUrls.add(it.image_key);
+      if (it.close_match && isHttp(it.close_match.product_url)) allUrls.add(it.close_match.product_url);
       for (const a of it.alt_urls || []) allUrls.add(a);
     }
     for (const [url, im] of Object.entries(store.images)) {

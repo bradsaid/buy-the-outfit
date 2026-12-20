@@ -191,16 +191,16 @@
           "name": "Duchesse Leather Pumps",
           "color": "Black",
           "price": "$1,190 (Apr 2026)",
-          "product_url": "https://www.mytheresa.com/us/en/women/balenciaga-duchesse-leather-pumps-black-p01159695",
+          "product_url": null,
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/lily-collins-high-vamp-heel-trend-balenciaga-cut-out-dress-emily-in-paris/",
           "source_note": "Marie Claire, named in the text as Balenciaga's $1,190 Duchesse Leather Pumps in Black, Apr 2026",
           "source_quote": "An on-trend pair of high-vamp heels —Balenciaga's $1,190 Duchesse Leather Pumps in Black—complemented her dress, and for jewelry, she opted for Cartier's Love Stud Earrings and a Cartier Love Ring.",
-          "link_status": "live",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "image_key": "https://www.mytheresa.com/us/en/women/balenciaga-duchesse-leather-pumps-black-p01159695"
         }
       ],
       "instagram": "https://www.instagram.com/p/DXAgcuKlDB2/",
