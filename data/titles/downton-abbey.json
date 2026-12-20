@@ -1,0 +1,181 @@
+{
+  "slug": "downton-abbey",
+  "title": "Downton Abbey",
+  "type": "series",
+  "years": "2010–2015",
+  "network": "ITV / PBS",
+  "costume_designers": [
+    "Susannah Buxton",
+    "Caroline McCall",
+    "Anna Mary Scott Robbins"
+  ],
+  "costume_source": "https://www.townandcountrymag.com/style/fashion-trends/g29716735/best-costumes-downton-abbey-1573080493/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Downton_Abbey",
+  "looks": [
+    {
+      "celeb": "michelle-dockery",
+      "character": "Lady Mary Crawley",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Descending the grand staircase at Downton Abbey for formal evening dinner.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Red evening gown",
+          "color": "Red",
+          "status": "confirmed",
+          "source": "https://www.glamour.com/story/downton-abbey-fashion-lady-mary",
+          "source_note": "Glamour retrospective of Lady Mary Crawley's best evening gowns on Downton Abbey.",
+          "source_quote": "Making a statement in a red, waist-defining evening gown with cap sleeves and embroidered detail.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "ELLIATT",
+            "name": "Burgundy Tuloria Sash Gown",
+            "color": "Burgundy Red",
+            "price": "$288",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/burgundy-tuloria-sash-gown",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1760665_01.jpg?v=1792764495"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "michelle-dockery",
+      "character": "Lady Mary Crawley",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Heading out across the Yorkshire estate in tailored equestrian tweed.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Tweed skirt suit",
+          "color": "Brown Tweed",
+          "status": "confirmed",
+          "source": "https://www.glamour.com/story/downton-abbey-fashion-lady-mary",
+          "source_note": "Glamour feature on Lady Mary Crawley's equestrian countryside tailoring.",
+          "source_quote": "Always dressed to the nines, Lady Mary chooses a double-breasted tweed skirt suit to go riding.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Woodland Tweed Greta Blazer",
+            "color": "Woodland Tweed",
+            "price": "$348",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/woodland-tweed-greta-blazer",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1774107_01.jpg?v=1790804865"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "michelle-dockery",
+      "character": "Lady Mary Crawley",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Edwardian formalwear in the drawing room at Downton Abbey.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Lace dress",
+          "color": "Blue / Navy",
+          "status": "confirmed",
+          "source": "https://www.glamour.com/story/downton-abbey-fashion-lady-mary",
+          "source_note": "Glamour roundup of Lady Mary Crawley's early Edwardian lace gowns.",
+          "source_quote": "Befitting of the times, Lady Mary looks elegant in a corseted lace dress in blue and navy.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Hyacinth House",
+            "name": "Navy Lace Long Sleeve Adalyn Maxi Dress",
+            "color": "Navy",
+            "price": "$228",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/navy-lace-long-sleeve-adele-midi-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1741633_05.jpg?v=1792601615"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "laura-carmichael",
+      "character": "Lady Edith Crawley",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Returning from London to the Yorkshire estate in rich autumn outerwear.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Coat",
+          "color": "Chocolate Brown",
+          "status": "confirmed",
+          "source": "https://www.townandcountrymag.com/style/fashion-trends/g29716735/best-costumes-downton-abbey-1573080493/",
+          "source_note": "Town & Country gallery of the best Downton Abbey costumes.",
+          "source_quote": "Edith arrives back at Downton Abbey in a gorgeous coat, fit for fall in the English countryside.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alex Mill",
+            "name": "Long Sophia Coat",
+            "color": "Chocolate Brown",
+            "price": "$450",
+            "retailer": "Alex Mill",
+            "product_url": "https://www.alexmill.com/products/long-sophia-coat-in-chocolate",
+            "image_source": "https://cdn.shopify.com/s/files/1/0295/5521/files/WW492-2599-BIRCH-BLACK-WC044-3315-CHOCOLATE-38844.jpg?v=1758310371"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "dan-stevens",
+      "character": "Matthew Crawley",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Strolling across the Downton grounds alongside Lady Mary in classic Edwardian menswear.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Double breasted greatcoat",
+          "color": "Camel",
+          "status": "confirmed",
+          "source": "https://www.townandcountrymag.com/style/fashion-trends/g29716735/best-costumes-downton-abbey-1573080493/",
+          "source_note": "Town & Country roundup of Downton Abbey's standout period coats.",
+          "source_quote": "For a stroll around the grounds, Mary chose a simple high-waisted skirt while Matthew donned his double breasted greatcoat.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "J. PRESS",
+            "name": "Made-in-USA Camelhair Polo Coat",
+            "color": "Camel",
+            "price": "$1895",
+            "retailer": "J. Press",
+            "product_url": "https://www.jpressonline.com/products/camel-double-breasted-polo-coat",
+            "image_source": "https://cdn.shopify.com/s/files/1/2116/8679/files/2025_JPress_0717Flats_36.jpg?v=1755549883"
+          }
+        }
+      ]
+    }
+  ]
+}

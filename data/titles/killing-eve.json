@@ -1,0 +1,181 @@
+{
+  "slug": "killing-eve",
+  "title": "Killing Eve",
+  "type": "series",
+  "years": "2018–2022",
+  "network": "BBC America",
+  "costume_designers": [
+    "Phoebe de Gaye",
+    "Charlotte Mitchell",
+    "Sam Perry"
+  ],
+  "costume_source": "https://www.motionpictures.org/2018/05/costume-designer-phoebe-de-gaye-brings-killer-style-to-killing-eve/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Killing_Eve",
+  "looks": [
+    {
+      "celeb": "jodie-comer",
+      "character": "Villanelle",
+      "season": 1,
+      "episode": 2,
+      "episode_title": "I'll Deal with Him Later",
+      "scene": "Arriving at her psychiatric evaluation in Paris in voluminous bubblegum-pink tulle.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Molly Goddard",
+          "name": "Pink dress",
+          "color": "Pink",
+          "status": "confirmed",
+          "source": "https://www.motionpictures.org/2018/05/costume-designer-phoebe-de-gaye-brings-killer-style-to-killing-eve/",
+          "source_note": "Motion Picture Association interview with Season 1 costume designer Phoebe de Gaye on Villanelle's signature dress.",
+          "source_quote": "Asked to choose her favorite item from Villanelle’s wardrobe, De Gaye singles out a pink Molly Goddard dress.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Selkie",
+            "name": "The Prom Queen Cupid Dress",
+            "color": "Bubblegum Pink",
+            "price": "$323",
+            "retailer": "Selkie",
+            "product_url": "https://selkiecollection.com/products/the-bonbon-cupid-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/2413/8101/files/WEB_LETTHESUNSHINESELKIEHR78.jpg?v=1769626508"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jodie-comer",
+      "character": "Villanelle",
+      "season": 1,
+      "episode": 3,
+      "episode_title": "Don't I Know You?",
+      "scene": "Stalking Eve and Bill through the Berlin nightclub district.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Dries Van Noten",
+          "name": "Suit",
+          "color": "Floral Brocade",
+          "status": "confirmed",
+          "source": "https://www.motionpictures.org/2018/05/costume-designer-phoebe-de-gaye-brings-killer-style-to-killing-eve/",
+          "source_note": "Motion Picture Association feature on Villanelle's Berlin Dries Van Noten suiting.",
+          "source_quote": "For a night out in Berlin, Killing Eve’s Jodie Comer dons a Dries Van Noten suit.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Estate Jacquard Dalton Jacket",
+            "color": "Floral Jacquard",
+            "price": "$328",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/estate-jacquard-dalton-jacket",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1786738_01_20copy.jpg?v=1796256150"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jodie-comer",
+      "character": "Villanelle",
+      "season": 2,
+      "episode": 5,
+      "episode_title": "Smell Ya Later",
+      "scene": "Arriving to meet Eve in dramatic mourning couture with a custom lace veil.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Alexander McQueen",
+          "name": "Couture dress",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.elle.com/culture/movies-tv/g27470837/killing-eve-season-2-costumes/",
+          "source_note": "Elle interview with Season 2 costume designer Charlotte Mitchell on Villanelle's vintage Alexander McQueen mourning gown.",
+          "source_quote": "The costume designer found a rare 2012 Alexander McQueen couture dress in an online auction and immediately bought it, then created a custom veil to match.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Black Burnout Velvet Genevieve Gown",
+            "color": "Black",
+            "price": "$518",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/black-burnout-velvet-genevieve-gown",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/pyXg9ZE6Exz91Gm6k1O5kPS0TjZT3k1H-1.jpg?v=1763402828"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jodie-comer",
+      "character": "Villanelle",
+      "season": 2,
+      "episode": 6,
+      "episode_title": "I Hope You Like Missionary!",
+      "scene": "Dressing the part for MI6 training in tongue-in-cheek schoolboy tailoring.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Loewe",
+          "name": "Green striped blazer",
+          "color": "Green",
+          "status": "confirmed",
+          "source": "https://www.elle.com/culture/movies-tv/g27470837/killing-eve-season-2-costumes/",
+          "source_note": "Elle interview with Charlotte Mitchell on Villanelle's MI6 training blazer.",
+          "source_quote": "“It’s a Loewe green striped blazer and a pair of green Peter Pilotto trousers. It’s very sensible, but if you think about her sense of humor it’s almost like a schoolboy blazer.”",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Hunter Green Tweed Herringbone Leo Blazer",
+            "color": "Hunter Green",
+            "price": "$328",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/hunter-green-tweed-herringbone-leo-blazer",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1589167_01.jpg?v=1788970066"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sandra-oh",
+      "character": "Eve Polastri",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Stepping outside her crumpled workwear palette for Niko's work event.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Blue dress",
+          "color": "Cobalt Blue",
+          "status": "confirmed",
+          "source": "https://www.elle.com/culture/movies-tv/g27470837/killing-eve-season-2-costumes/",
+          "source_note": "Elle interview with Charlotte Mitchell on Eve Polastri's bold Season 2 blue dress.",
+          "source_quote": "The sleek blue dress Eve wears to Niko’s work event is the dress she bought online earlier in the season.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Cobalt Blue Sleeveless Mitchell Dress",
+            "color": "Cobalt Blue",
+            "price": "$139",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/y25330t-colbalt-blue",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1671638_01.jpg?v=1766510687"
+          }
+        }
+      ]
+    }
+  ]
+}

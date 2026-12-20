@@ -1,0 +1,213 @@
+{
+  "slug": "the-sopranos",
+  "title": "The Sopranos",
+  "type": "series",
+  "years": "1999–2007",
+  "network": "HBO",
+  "costume_designers": [
+    "Juliet Polcsa"
+  ],
+  "costume_source": "https://www.etonline.com/making-the-mob-wife-aesthetic-the-sopranos-costumer-reveals-where-those-og-looks-came-from",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Sopranos",
+  "looks": [
+    {
+      "celeb": "james-gandolfini",
+      "character": "Tony Soprano",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Tony Soprano's signature casual daywear in North Caldwell, New Jersey.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Print camp collar shirt",
+          "color": "Patterned",
+          "status": "confirmed",
+          "source": "https://www.esquire.com/uk/style/fashion/a32094543/tony-soprano-style-clothes-the-sopranos-hbo/",
+          "source_note": "Esquire UK feature on Tony Soprano's signature menswear wardrobe.",
+          "source_quote": "Tony's day-to-day wear: print camp collar shirts, knit polos, gold jewellery, pleated trousers and Gucci loafers, have all become modern menswear trends of varying popularity over the last few years.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Faherty",
+            "name": "Short-Sleeve Oasis Camp Shirt - Brown Island Medallion",
+            "color": "Brown Island Medallion",
+            "price": "$89",
+            "retailer": "Faherty",
+            "product_url": "https://fahertybrand.com/products/ss-oasis-camp-shirt-brown-island-medallion",
+            "image_source": "https://cdn.shopify.com/s/files/1/0359/8357/files/MXU2605-BIM_Ss_Oasis_Camp_Shirt_OM_FRONT_CROP_1_Web.jpg?v=1779213931"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "james-gandolfini",
+      "character": "Tony Soprano",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Paired with pressed khaki trousers for meetings at Satriale's and the Bada Bing.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gucci",
+          "name": "Loafers",
+          "color": "Black",
+          "status": "identified",
+          "source": "https://www.esquire.com/uk/style/fashion/a32094543/tony-soprano-style-clothes-the-sopranos-hbo/",
+          "source_note": "Esquire UK breakdown of Tony Soprano's everyday footwear.",
+          "source_quote": "Tony's day-to-day wear: print camp collar shirts, knit polos, gold jewellery, pleated trousers and Gucci loafers, have all become modern menswear trends of varying popularity over the last few years.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "GH Bass",
+            "name": "Men's Lincoln Bit Weejuns® Penny Loafer",
+            "color": "Black",
+            "price": "$240",
+            "retailer": "G.H. Bass",
+            "product_url": "https://www.ghbass.com/products/men-lincoln-bit-weejuns-penny-loafer-open-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14450095_lincoln_20wj_mm_black_004-001-043_main_sq_gy.jpg?v=1781671834"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "james-gandolfini",
+      "character": "Tony Soprano",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "The Sopranos",
+      "scene": "Walking down the driveway to fetch the morning newspaper and visiting the ducks in his backyard pool.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Lounge robe",
+          "color": "White",
+          "status": "confirmed",
+          "source": "https://www.esquire.com/uk/style/fashion/a32094543/tony-soprano-style-clothes-the-sopranos-hbo/",
+          "source_note": "Esquire UK appreciation of Tony Soprano's iconic driveway robe.",
+          "source_quote": "Perhaps the crumpled lounge robes, or the pressed khaki trousers and the Gucci loafers, or the myriad silky shirts, straining against his prodigious gut.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Brooklinen",
+            "name": "Super-Plush Robe",
+            "color": "White",
+            "price": "$139",
+            "retailer": "Brooklinen",
+            "product_url": "https://www.brooklinen.com/products/super-plush-robe",
+            "image_source": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_23-09_Bath_Robe_White_Flat_1x_c16809ff-2055-4153-bbef-c918024fc2b2.jpg?v=1772487507"
+          },
+          "hedge_ok": "Rhetorical essay phrasing listing Tony Soprano's signature on-screen garments, not uncertainty about the item."
+        }
+      ]
+    },
+    {
+      "celeb": "edie-falco",
+      "character": "Carmela Soprano",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Carmela's trademark layered gold jewelry worn throughout the series.",
+      "items": [
+        {
+          "category": "jewelry",
+          "brand": null,
+          "name": "Diamond cross necklace",
+          "color": "Gold",
+          "status": "confirmed",
+          "source": "https://www.etonline.com/making-the-mob-wife-aesthetic-the-sopranos-costumer-reveals-where-those-og-looks-came-from",
+          "source_note": "Entertainment Tonight interview with costume designer Juliet Polcsa on Carmela Soprano's signature necklace stack.",
+          "source_quote": "Included in her signature stack was a mesh necklace by Christian Tse and a diamond cross necklace, a near-essential of Italian-Americans.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "BaubleBar Demi-Fine",
+            "name": "Agape 14K Gold Necklace - Gold/Pavé",
+            "color": "Gold / Pavé",
+            "price": "$78",
+            "retailer": "BaubleBar",
+            "product_url": "https://www.baublebar.com/products/agape-18k-gold-necklace",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/59857_SS_01_RS_SQ_2026_fc9834d1-a1b7-48a1-b93c-81370666f814.jpg?v=1784196258"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "edie-falco",
+      "character": "Carmela Soprano",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Stepping out in New Jersey winter in the opulent fur coat gifted by Tony.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Fur coat",
+          "color": "Brown",
+          "status": "confirmed",
+          "source": "https://www.etonline.com/making-the-mob-wife-aesthetic-the-sopranos-costumer-reveals-where-those-og-looks-came-from",
+          "source_note": "Entertainment Tonight interview with Juliet Polcsa on Carmela's most-referenced winter outerwear.",
+          "source_quote": "Perhaps her most referenced accessory on TikTok these days is one she didn't actually often wear: a fur coat gifted to her from Tony.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Brown Fur Carmella Coat",
+            "color": "Brown",
+            "price": "$378",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/brown-fur-carmella-coat",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1310039_01.jpg?v=1788288910"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "drea-de-matteo",
+      "character": "Adriana La Cerva",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Adriana's bold animal-print clubwear at the Crazy Horse.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Tiger print look",
+          "color": "Animal Print",
+          "status": "confirmed",
+          "source": "https://www.usmagazine.com/stylish/news/sopranos-costume-designer-breaks-down-mob-wife-trend/",
+          "source_note": "Us Weekly report on Juliet Polcsa's breakdown of Adriana La Cerva's signature style.",
+          "source_quote": "“When I think of ‘mob wife,’ people are referencing Adriana,” she said of the character played by Drea de Matteo, who is often seen rocking tiger prints, “stripper shoes” and more.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Metallic Leopard Draped Kay Dress",
+            "color": "Metallic Leopard",
+            "price": "$198",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/metallic-leopard-draped-kay-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1768939_01.jpg?v=1793633690"
+          }
+        }
+      ]
+    }
+  ]
+}

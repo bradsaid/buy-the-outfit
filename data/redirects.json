@@ -365,10 +365,6 @@
       "to": "/brands/"
     },
     {
-      "from": "/brands/gucci/",
-      "to": "/celebrities/jude-law/"
-    },
-    {
       "from": "/brands/hermes/",
       "to": "/celebrities/reese-witherspoon/"
     },
@@ -407,14 +403,6 @@
     {
       "from": "/brands/lein/",
       "to": "/brands/"
-    },
-    {
-      "from": "/brands/levi-s/",
-      "to": "/celebrities/kate-hudson/"
-    },
-    {
-      "from": "/brands/loewe/",
-      "to": "/celebrities/sarah-pidgeon/"
     },
     {
       "from": "/brands/longchamp/",

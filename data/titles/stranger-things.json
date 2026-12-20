@@ -1,0 +1,177 @@
+{
+  "slug": "stranger-things",
+  "title": "Stranger Things",
+  "type": "series",
+  "years": "2016–2025",
+  "network": "Netflix",
+  "costume_designers": [
+    "Kimberly Adams-Galligan",
+    "Malgosia Turzanska",
+    "Amy Parris"
+  ],
+  "costume_source": "https://www.netflix.com/tudum/articles/everything-to-know-about-the-80s-fashion-of-stranger-things",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stranger_Things",
+  "looks": [
+    {
+      "celeb": "joe-keery",
+      "character": "Steve Harrington",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Steve Harrington's classic all-American 1980s denim uniform in Hawkins.",
+      "items": [
+        {
+          "category": "jeans",
+          "brand": "Levi's",
+          "name": "501 jeans",
+          "color": "Medium Indigo",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/stranger-things-season-5-costumes-11870411",
+          "source_note": "InStyle interview with Stranger Things costume designer Amy Parris on Steve Harrington's wardrobe.",
+          "source_quote": "In fact, Parris found characters like “classic, all-American” Steve Harrington (Joe Keery) especially easy to dress because his clothes, such as his signature Levi’s 501 jeans, simply “look so good on him.”",
+          "price": "$168 (Dec 2026)",
+          "product_url": "https://stagprovisions.com/products/501-original-straight-jean-found-in-cave",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0605/4293/files/LEVIFW26002_a.jpg?v=1789164465",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "millie-bobby-brown",
+      "character": "Eleven",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Eleven in athletic training mode preparing to confront Vecna in Season 5.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Cropped sweatshirt",
+          "color": "Neutral",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/stranger-things-season-5-costumes-11870411",
+          "source_note": "InStyle interview with Amy Parris on Eleven's Season 5 training outfit.",
+          "source_quote": "Parris put Brown in a cropped sweatshirt layered over a skintight henley to “show Millie’s figure,” paired with a “weird fashion moment in the ‘80s”: sweatshorts over sweatpants.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alo Yoga",
+            "name": "Extreme Cropped Pullover - Macadamia",
+            "color": "Macadamia",
+            "price": "$68",
+            "retailer": "Alo Yoga",
+            "product_url": "https://www.aloyoga.com/products/w3905r-extreme-cropped-pullover-macadamia",
+            "image_source": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3905R_04831_b1_s1_a1_m161.jpg?v=1748304002"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "millie-bobby-brown",
+      "character": "Eleven",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Eleven's one-of-a-kind vintage patterned jumpsuit from Season 3.",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": null,
+          "name": "Vintage jumpsuit",
+          "color": "Washed Black",
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/articles/everything-to-know-about-the-80s-fashion-of-stranger-things",
+          "source_note": "Netflix Tudum interview with Amy Parris on Eleven's Season 3 jumpsuit.",
+          "source_quote": "On Eleven’s legendary Season 3 jumpsuit... I’ve heard there was a fan debate online about whether or not it was an original vintage piece. I guess some people thought it was a recreation, but it’s 100% real vintage.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alex Mill",
+            "name": "Delancey Jumpsuit in Lightweight Twill",
+            "color": "Washed Black",
+            "price": "$275",
+            "retailer": "Alex Mill",
+            "product_url": "https://www.alexmill.com/products/delancey-jumpsuit-in-lightweight-twill-washed-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0295/5521/files/WX072-2826-WASHED-BLACK-73339.jpg?v=1787168389"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "natalia-dyer",
+      "character": "Nancy Wheeler",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Nancy's signature investigative outerwear nodding back to her early-season Hawkins style.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Raspberry-colored jacket",
+          "color": "Crimson",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/stranger-things-season-5-costumes-11870411",
+          "source_note": "InStyle interview with Amy Parris on Nancy Wheeler's custom Season 5 jacket.",
+          "source_quote": "Nancy’s custom-made, raspberry-colored jacket harkens back to her season 1 and 2 outfits; it’s layered over an ombre sweater vest made by a traveling knitter.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Hyacinth House",
+            "name": "Crimson & Brown Corduroy Trim Liam Chore Jacket",
+            "color": "Crimson",
+            "price": "$198",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/crimson-brown-corduroy-trim-liam-chore-jacket",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1732461_01.jpg?v=1786111176"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "maya-hawke",
+      "character": "Robin Buckley",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Robin's eclectic, comfortable off-duty tee styling in Hawkins.",
+      "items": [
+        {
+          "category": "tee",
+          "brand": null,
+          "name": "Graphic T-shirt",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/stranger-things-season-5-costumes-11870411",
+          "source_note": "InStyle interview with Amy Parris on Robin Buckley's Season 5 wardrobe.",
+          "source_quote": "She says Robin Buckley (Maya Hawke) still looks eclectic, comfortable, and androgynous, and this season, they got to experiment with graphic T-shirts, which she hasn’t worn before.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Brixton",
+            "name": "Chains Short Sleeve T-Shirt - Black",
+            "color": "Black",
+            "price": "$30",
+            "retailer": "Brixton",
+            "product_url": "https://www.brixton.com/products/chains-short-sleeve-t-shirt-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0415/3819/1512/files/slmqphwkh0vdg3fubryz.jpg?v=1769467971"
+          }
+        }
+      ]
+    }
+  ]
+}

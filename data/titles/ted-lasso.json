@@ -1,0 +1,179 @@
+{
+  "slug": "ted-lasso",
+  "title": "Ted Lasso",
+  "type": "series",
+  "years": "2020–2023",
+  "network": "Apple TV+",
+  "costume_designers": [
+    "Jacky Levy"
+  ],
+  "costume_source": "https://www.usmagazine.com/entertainment/pictures/ted-lasso-costume-designer-jacky-levy-breaks-down-every-character/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ted_Lasso",
+  "looks": [
+    {
+      "celeb": "jason-sudeikis",
+      "character": "Ted Lasso",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Coaching AFC Richmond on the touchline and strolling through Richmond Green in low-top Jordans.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jordan",
+          "name": "Jordan 1s low",
+          "color": "Carolina Blue",
+          "status": "confirmed",
+          "source": "https://people.com/style/jason-sudeikis-sneakers-ted-lasso-nike/",
+          "source_note": "People report on Jason Sudeikis wearing his personal Air Jordan 1 Low sneakers as Ted Lasso.",
+          "source_quote": "\"They're pretty beat up at this point, but my Jordan 1s, low, they're Carolina Blue,\" he said. \"I wear them a couple times throughout the show. I genuinely love those shoes.\"",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Jordan",
+            "name": "Jordan Air Jordan 1 Low OG - Black / Varsity Red / Summit White",
+            "color": "Black / Varsity Red / Summit White",
+            "price": "$155",
+            "retailer": "Kith",
+            "product_url": "https://kith.com/products/jbir0088-001",
+            "image_source": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IR0088-001_PHSRH000-2000.jpg?v=1790366529"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jason-sudeikis",
+      "character": "Ted Lasso",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Ted's reliable match-day sideline uniform at Nelson Road Stadium.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Navy sweater",
+          "color": "Navy",
+          "status": "confirmed",
+          "source": "https://www.usmagazine.com/entertainment/pictures/ted-lasso-costume-designer-jacky-levy-breaks-down-every-character/",
+          "source_note": "Us Weekly interview with costume designer Jacky Levy on Ted Lasso's match-day uniform.",
+          "source_quote": "And there are little touches, like he always has a certain outfit for match day, for when they're playing another team. He always puts on his white shirt for that under his navy sweater.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Faherty",
+            "name": "Jackson Crew Sweater - Navy Heather",
+            "color": "Navy Heather",
+            "price": "$178",
+            "retailer": "Faherty",
+            "product_url": "https://fahertybrand.com/products/jackson-crew-sweater-navy-heather",
+            "image_source": "https://cdn.shopify.com/s/files/1/0359/8357/files/MYF2420-NVH_Jackson_Crew_Sweater_OM_FULL_BODY_1_Web.jpg?v=1787859881"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "hannah-waddingham",
+      "character": "Rebecca Welton",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Running AFC Richmond from the owner's office in razor-sharp tailored suiting.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Structured blazer",
+          "color": "Navy",
+          "status": "confirmed",
+          "source": "https://www.vanityfair.com/style/photos/2021/09/ted-lasso-how-to-dress-keeley-rebecca-outfits",
+          "source_note": "Vanity Fair style guide to Rebecca Welton's office power wardrobe.",
+          "source_quote": "While we know that Emmy-nominated Hannah Waddingham’s Rebecca Welton often struggles with her confidence, her wardrobe exudes power. Bold colors, structured blazers, and stylized shift dresses dominate her days at work and at play.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Rowing Blazers x Cambridge",
+            "name": "Cambridge Diana Blazer Navy",
+            "color": "Navy",
+            "price": "$348.60",
+            "retailer": "Rowing Blazers",
+            "product_url": "https://rowingblazers.com/products/womens-cambridge-diana-blazer-navy",
+            "image_source": "https://cdn.shopify.com/s/files/1/1770/6343/files/WF26J20W04NAV-001.jpg?v=1786983858"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "juno-temple",
+      "character": "Keeley Jones",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Keeley's unmistakable PR-executive signature paired with her high ponytail.",
+      "items": [
+        {
+          "category": "jewelry",
+          "brand": null,
+          "name": "Gold hoops",
+          "color": "Gold",
+          "status": "confirmed",
+          "source": "https://www.vanityfair.com/style/photos/2021/09/ted-lasso-how-to-dress-keeley-rebecca-outfits",
+          "source_note": "Vanity Fair guide to Keeley Jones's signature accessories.",
+          "source_quote": "You can spot her signature gold hoops from a mile away, especially when paired with her tight, wavy high pony.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "BaubleBar",
+            "name": "Dalilah Earrings - 36MM",
+            "color": "Gold",
+            "price": "$38",
+            "retailer": "BaubleBar",
+            "product_url": "https://www.baublebar.com/products/daphne-earrings-medium",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/109326_G_01_RS_SQ_2026_982bc2a1-b791-40bf-b0ce-e97ac0c0568b.jpg?v=1784196291"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "brett-goldstein",
+      "character": "Roy Kent",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Roy Kent's trademark monochrome black knitwear on the pitch and in the pundit studio.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "All-black look",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.usmagazine.com/entertainment/pictures/ted-lasso-costume-designer-jacky-levy-breaks-down-every-character/",
+          "source_note": "Us Weekly interview with Jacky Levy on Roy Kent's signature all-black wardrobe.",
+          "source_quote": "It's not such a problem with Roy because Roy's always in black. I would never put somebody else all in black with him.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alex Mill",
+            "name": "Jordan Sweater in Washed Cashmere",
+            "color": "Black",
+            "price": "$328",
+            "retailer": "Alex Mill",
+            "product_url": "https://www.alexmill.com/products/jordan-sweater-in-cashmere-in-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0295/5521/files/MW018-2599-BLACK-26180.jpg?v=1768355477"
+          }
+        }
+      ]
+    }
+  ]
+}

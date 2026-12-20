@@ -1,0 +1,181 @@
+{
+  "slug": "peaky-blinders",
+  "title": "Peaky Blinders",
+  "type": "series",
+  "years": "2013–2022",
+  "network": "BBC / Netflix",
+  "costume_designers": [
+    "Stephanie Collie",
+    "Lorna Marie Mugan",
+    "Alison McCosh"
+  ],
+  "costume_source": "https://www.netflix.com/tudum/articles/peaky-blinders-costumes-designer-interview",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peaky_Blinders_(TV_series)",
+  "looks": [
+    {
+      "celeb": "cillian-murphy",
+      "character": "Thomas Shelby",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Striding through the smoky streets of Small Heath, Birmingham.",
+      "items": [
+        {
+          "category": "hat",
+          "brand": "Herbert Johnson",
+          "name": "Cap",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/articles/peaky-blinders-costumes-designer-interview",
+          "source_note": "Netflix Tudum interview with Peaky Blinders costume designer Alison McCosh on Tommy Shelby's cap.",
+          "source_quote": "What’s special about Tommy’s cap? It’s based on a real cap from that period. Ours are tweaked and fine-tuned for the camera, for Cillian. They’re not as full as they would normally be from that era. They’re all handmade at a place called Herbert Johnson.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Brixton",
+            "name": "Brood Newsboy Cap - Black",
+            "color": "Black",
+            "price": "$59",
+            "retailer": "Brixton",
+            "product_url": "https://www.brixton.com/products/brood-newsboy-cap-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0415/3819/1512/products/de5rnfjfdbrm1zqyrixr_99d86b56-040b-4e50-8887-c11766e6f45a.jpg?v=1769441823"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "cillian-murphy",
+      "character": "Thomas Shelby",
+      "season": 6,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Tommy Shelby's commanding heavy wool overcoat silhouette across Birmingham and London.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Overcoat",
+          "color": "Charcoal",
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/articles/peaky-blinders-costumes-designer-interview",
+          "source_note": "Netflix Tudum interview with Alison McCosh on the essential elements of Tommy Shelby's silhouette.",
+          "source_quote": "[Tommy’s] cap was very, very important. Having the overcoat was very important also.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Amicale",
+            "name": "Made-in-USA Charcoal Wool/Cashmere Topcoat",
+            "color": "Charcoal",
+            "price": "$1295",
+            "retailer": "J. Press",
+            "product_url": "https://www.jpressonline.com/products/3-button-fly-front-wool-coat-charcoal",
+            "image_source": "https://cdn.shopify.com/s/files/1/2116/8679/files/2025_JPress_1105Flats_05.jpg?v=1762447590"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "cillian-murphy",
+      "character": "Thomas Shelby",
+      "season": 6,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Holding court at the Garrison Tavern and Shelby Company Limited in heavy British tweed.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Tweed suiting",
+          "color": "Brown Herringbone",
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/articles/peaky-blinders-costumes-designer-interview",
+          "source_note": "Netflix Tudum breakdown of Peaky Blinders tweed tailoring.",
+          "source_quote": "Tweed — along with wool, cashmere and silk — is an essential part of fine suiting, and suiting is an essential part of the gritty organized crime universe of 1920s Birmingham, England, where the Peaky Blinders story unfolds.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Empire",
+            "name": "Made-in-Canada Light Brown Herringbone Harris Tweed Sport Coat",
+            "color": "Light Brown Herringbone",
+            "price": "$995",
+            "retailer": "J. Press",
+            "product_url": "https://www.jpressonline.com/products/made-in-canada-light-brown-herringbone-harris-tweed-sport-coat",
+            "image_source": "https://cdn.shopify.com/s/files/1/2116/8679/files/JP_FW26_Flats_Aug14_23.jpg?v=1787848813"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "cillian-murphy",
+      "character": "Thomas Shelby",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Tommy's sharp tieless white dress shirt with a starched double-round collar.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Starched shirt",
+          "color": "White",
+          "status": "confirmed",
+          "source": "https://www.gq-magazine.co.uk/fashion/article/peaky-blinders-style-season-six",
+          "source_note": "GQ UK interview with original costume designer Stephanie Collie on Tommy Shelby's collar.",
+          "source_quote": "Stephanie Collie is the costume designer who styled the opening season of the show and the person who established its much-riffed look, including the flat cap and Tommy Shelby’s Brummie gang lord starched shirt and wool-heavy uniform.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Hyde Shirt in White Pinpoint Oxford",
+            "color": "White",
+            "price": "$145",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://www.taylorstitch.com/products/hyde-in-white-pinpoint-oxford-2509",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/files/hyde-in-white-pinpoint-oxford-2509_001.jpg?v=1790611591"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "helen-mccrory",
+      "character": "Polly Gray",
+      "season": 5,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Aunt Polly commanding the Shelby family boardroom in menswear-inspired tailoring.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Suit",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.netflix.com/tudum/articles/peaky-blinders-costumes-designer-interview",
+          "source_note": "Netflix Tudum interview with Alison McCosh on Polly Gray's Season 5 Marlene Dietrich-inspired suit.",
+          "source_quote": "I see a lot of women do it also; in Season 5, we introduced a suit for Polly, and it was based on Marlene Dietrich.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alex Mill",
+            "name": "Primrose Blazer in Wool",
+            "color": "Black",
+            "price": "$395",
+            "retailer": "Alex Mill",
+            "product_url": "https://www.alexmill.com/products/primrose-blazer-in-wool-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0295/5521/files/WJ135-4038-BLACK-WP165-4038-BLACK-WS185-3964-WHITE-85244.jpg?v=1791915222"
+          }
+        }
+      ]
+    }
+  ]
+}

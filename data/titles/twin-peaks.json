@@ -1,0 +1,180 @@
+{
+  "slug": "twin-peaks",
+  "title": "Twin Peaks",
+  "type": "series",
+  "years": "1990–1991",
+  "network": "ABC",
+  "costume_designers": [
+    "Patricia Norris",
+    "Sara Markowitz"
+  ],
+  "costume_source": "https://coveteur.com/twin-peaks-fashion-inspiration",
+  "wikipedia": "https://en.wikipedia.org/wiki/Twin_Peaks",
+  "looks": [
+    {
+      "celeb": "sherilyn-fenn",
+      "character": "Audrey Horne",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Audrey Horne's signature Pacific Northwest dark-academia schoolgirl styling at the Great Northern Hotel.",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Plaid skirt",
+          "color": "Plaid",
+          "status": "confirmed",
+          "source": "https://coveteur.com/twin-peaks-fashion-inspiration",
+          "source_note": "Coveteur fashion retrospective on Audrey Horne's enduring Twin Peaks outfit formula.",
+          "source_quote": "Audrey Horne's go-to outfit formula was simple yet effective: a plaid skirt and a great knit.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Plaza Plaid Angelise Skirt",
+            "color": "Tartan Plaid",
+            "price": "$198",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/plaza-plaid-angelise-skirt",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1767709_01_20copy.jpg?v=1794235889"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sherilyn-fenn",
+      "character": "Audrey Horne",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Paired with plaid skirts and saddle shoes throughout Season 1.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Knit",
+          "color": "Grey",
+          "status": "confirmed",
+          "source": "https://coveteur.com/twin-peaks-fashion-inspiration",
+          "source_note": "Coveteur breakdown of Audrey Horne's preppy knitwear pairings.",
+          "source_quote": "Audrey Horne's go-to outfit formula was simple yet effective: a plaid skirt and a great knit.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alex Mill",
+            "name": "Elizabeth Street Cardigan in Merino Wool",
+            "color": "Heather Grey",
+            "price": "$135",
+            "retailer": "Alex Mill",
+            "product_url": "https://www.alexmill.com/products/elizabeth-street-cardigan-in-merino-wool-in-grey",
+            "image_source": "https://cdn.shopify.com/s/files/1/0295/5521/files/WW559-1665-GREY-WP167-3993-PERFECT-KHAKI-WC044-3315-DARK-NAVY-83446.jpg?v=1790886543"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "lara-flynn-boyle",
+      "character": "Donna Hayward",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Pilot",
+      "scene": "Walking down the hallway of Twin Peaks High School in layered Pacific Northwest knitwear.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Chalet sweater",
+          "color": "Taupe Multi",
+          "status": "confirmed",
+          "source": "https://coveteur.com/twin-peaks-fashion-inspiration",
+          "source_note": "Coveteur analysis of Donna Hayward's layered pilot sweater look.",
+          "source_quote": "As she walks down the hall of Twin Peaks High School, her cozy color-blocked chalet sweater paired over a plaid button up top cannot be missed.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alex Mill",
+            "name": "Charlotte Fair Isle Sweater in Wool",
+            "color": "Taupe Multi",
+            "price": "$228",
+            "retailer": "Alex Mill",
+            "product_url": "https://www.alexmill.com/products/amina-fairisle-sweater-in-wool-in-taupe",
+            "image_source": "https://cdn.shopify.com/s/files/1/0295/5521/files/WW467-2934-TAUPE-COMBO-47327.jpg?v=1760718229"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "lara-flynn-boyle",
+      "character": "Donna Hayward",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Layered over her high-school knits against the rainy Washington weather.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Green wool jacket",
+          "color": "Olive Green",
+          "status": "confirmed",
+          "source": "https://coveteur.com/twin-peaks-fashion-inspiration",
+          "source_note": "Coveteur breakdown of Donna Hayward's outerwear layering.",
+          "source_quote": "She later adds another layer to her already layered look: a green wool jacket with brown leather detailing—somewhat of a bomber and flight jacket hybrid.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Maritime Shirt Jacket in Heather Olive Wool",
+            "color": "Heather Olive",
+            "price": "$158.40",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://www.taylorstitch.com/products/maritime-shirt-jacket-in-heather-olive-wool-2610",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/files/Q426_The_Maritime_Shirt_Jacket_in_Heather_Olive_Wool_PDP_001.jpg?v=1790895686"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "kimmy-robertson",
+      "character": "Lucy Moran",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Manning the front desk at the Twin Peaks Sheriff's Department in bold patterned knits.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Aztec print cardigan",
+          "color": "Multi",
+          "status": "confirmed",
+          "source": "https://coveteur.com/twin-peaks-fashion-inspiration",
+          "source_note": "Coveteur retrospective on Lucy Moran's statement Twin Peaks knitwear.",
+          "source_quote": "Twin Peaks would not be the definitive sweater show without Lucy Moran's contributions. From more out-there to prints in both cardigan and pullover forms, she had a particular affinity for aztec prints.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Faherty",
+            "name": "Native Knitter Desert Bloom Cardigan - Midnight Bloom",
+            "color": "Midnight Bloom",
+            "price": "$348",
+            "retailer": "Faherty",
+            "product_url": "https://fahertybrand.com/products/native-knitter-desert-bloom-cardigan-midnight-bloom",
+            "image_source": "https://cdn.shopify.com/s/files/1/0359/8357/files/A_WYH2615-MBK_Native_Knitter_Desert_Bloom_Cardigan_OM_FRONT_CROP_1_Web.jpg?v=1793823349"
+          }
+        }
+      ]
+    }
+  ]
+}
