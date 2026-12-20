@@ -1,0 +1,157 @@
+{
+  "slug": "pulp-fiction",
+  "title": "Pulp Fiction",
+  "type": "film",
+  "years": "1994",
+  "network": "Miramax",
+  "costume_designers": ["Betsy Heimann"],
+  "costume_source": "https://www.vogue.com/article/pulp-fiction-costume-designer-interview",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+  "looks": [
+    {
+      "celeb": "uma-thurman",
+      "character": "Mia Wallace",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Dinner and the Twist contest at Jack Rabbit Slim's with Vincent Vega.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "White button-up shirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/pulp-fiction-perfect-outfit-30th-anniversary",
+          "source_note": "Vogue, '30 Years Ago, Pulp Fiction Gave Us the Perfect Outfit'.",
+          "source_quote": "The two wear similar outfits: Mia, a white button-up shirt with a nipped waist and oversized cuffs and collars, paired with cropped black kick-flair pants; Vincent wears a black suit and a bolo tie over a white button-down.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Sophia Button Up Poplin Shirt Pure White",
+            "color": "Pure White",
+            "price": "$70",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/sophia-button-up-poplin-shirt-pure-white",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2CG3340_SET_8f61288e-bb79-4a06-9119-70b1affcb518.jpg?v=1797664092"
+          }
+        },
+        {
+          "category": "pants",
+          "brand": null,
+          "name": "Cropped black pants",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/pulp-fiction-perfect-outfit-30th-anniversary",
+          "source_note": "Vogue, '30 Years Ago, Pulp Fiction Gave Us the Perfect Outfit'.",
+          "source_quote": "The two wear similar outfits: Mia, a white button-up shirt with a nipped waist and oversized cuffs and collars, paired with cropped black kick-flair pants; Vincent wears a black suit and a bolo tie over a white button-down.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Beyond Travel Crop Pant Jet Black",
+            "color": "Jet Black",
+            "price": "$75",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/beyond-travel-crop-pant-jet-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2CK2220_SET_b9a40ede-6fcd-43ca-aa28-13569cec7d1b.jpg?v=1797664107"
+          }
+        },
+        {
+          "category": "shoes",
+          "brand": "Chanel",
+          "name": "Gold pumps",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/pulp-fiction-costume-designer-interview",
+          "source_note": "Vogue 25th anniversary interview with costume designer Betsy Heimann.",
+          "source_quote": "Let’s pay homage to your rich husband and get you some gold Chanel pumps.” And she’s like, “Okay!",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Nine West",
+            "name": "Farella Pointy Toe Pumps",
+            "color": "Gold",
+            "price": "$84.60",
+            "retailer": "Nine West",
+            "product_url": "https://www.ninewest.com/products/farella-pointy-toe-pumps-in-gold-velvet-mesh-fnw-n-farella2-gol01",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/1fc858a25ca21bd0cb2c87966d6dd324a535076d.jpg?v=1790168650"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "john-travolta",
+      "character": "Vincent Vega",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "On the job in Los Angeles and out at Jack Rabbit Slim's.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Linen suit",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.esquire.com/uk/style/a29558457/reservoir-dogs-pulp-fictions-black-suits-history-betsy-heimann/",
+          "source_note": "Esquire UK, 'Reservoir Dogs And Pulp Fiction: The History Behind The Iconic Black Suits'.",
+          "source_quote": "In John Travolta’s case, I used linen for his suit so that he always looked kind of rumpled and messy.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Jetsetter Velvet Blazer",
+            "color": "Black",
+            "price": "$500",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/jetsetter-velvet-blazer-111-black-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SUIT_TAILORED-BLAZER_BSU12565SB6240_1.jpg?v=1789066125"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "samuel-l-jackson",
+      "character": "Jules Winnfield",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Collecting Marsellus Wallace's briefcase in a sharp black suit and short-collar white shirt.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Short-collar shirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.esquire.com/uk/style/a29558457/reservoir-dogs-pulp-fictions-black-suits-history-betsy-heimann/",
+          "source_note": "Esquire UK interview with Betsy Heimann.",
+          "source_quote": "As for Sam Jackson, I used a very short collar on his shirt and a suit that could never wrinkle, because he was more like a preacher.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Jetsetter Stretch Dress Shirt",
+            "color": "White",
+            "price": "$139",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/jetsetter-stretch-dress-shirt-white-royal-oxford-semi-spread-no-pocket-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/DRESS-SHIRT_DRESS-SHIRT_BSH00550SB8120_3_category_84127df4-97b6-47ff-b631-f42d1e0a5abd.jpg?v=1787440974"
+          }
+        }
+      ]
+    }
+  ]
+}

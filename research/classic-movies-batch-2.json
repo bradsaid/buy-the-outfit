@@ -1,0 +1,1606 @@
+{
+  "generated_on": "2026-12-19",
+  "titles": [
+    {
+      "slug": "barbie",
+      "title": "Barbie",
+      "type": "film",
+      "years": "2023",
+      "network": "Warner Bros.",
+      "costume_designers": [
+        "Jacqueline Durran"
+      ],
+      "costume_source": "https://www.vogue.com/article/barbie-costumes-jacqueline-durran",
+      "wikipedia": "https://en.wikipedia.org/wiki/Barbie_(film)",
+      "looks": [
+        {
+          "celeb": "margot-robbie",
+          "character": "Stereotypical Barbie",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Weird Barbie offers her a choice between a pink high heel and flat sandals representing the real world.",
+          "items": [
+            {
+              "category": "shoes",
+              "brand": "Birkenstock",
+              "name": "Arizona sandals",
+              "color": "Taupe Suede",
+              "price": "$155 (Dec 2026)",
+              "product_url": "https://www.birkenstock.com/us/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html",
+              "alt_urls": [],
+              "image_source": "https://www.birkenstock.com/on/demandware.static/-/Sites-master-catalog-amer/default/dw266e1229/951301/951301.jpg",
+              "link_status": "live",
+              "checked_on": "2026-12-19",
+              "checked_by": "script",
+              "status": "identified",
+              "source": "https://www.yahoo.com/lifestyle/birkenstock-riding-high-searches-soar-143114021.html",
+              "original_publisher": "Footwear News",
+              "source_note": "Footwear News (via Yahoo Lifestyle), on Birkenstock Arizona searches following Barbie.",
+              "source_quote": "Choose between staying in the perfect world of Barbieland, represented by a pair of sparkly high-heeled pink pumps, or, pick Birkenstock sandals, representing the real world to remedy Barbie's existential crisis. According to Lyst, the movie moment sparked a 110% increase on searches for Birkenstock Arizonas following its release.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "celeb": "margot-robbie",
+          "character": "Stereotypical Barbie",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Starting her Perfect Day in Barbie Land.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Pink gingham sundress",
+              "color": "Pink and White Gingham",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vogue.com/article/barbie-costumes-jacqueline-durran",
+              "source_note": "Vogue, exclusive interview with costume designer Jacqueline Durran.",
+              "source_quote": "Barbie starts her Perfect Day in a pink gingham sundress.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Beginning Boutique",
+                "name": "Raldo Pink Gingham Playsuit",
+                "color": "Pink Gingham",
+                "price": "$89.99",
+                "retailer": "Beginning Boutique US",
+                "product_url": "https://www.beginningboutique.com/products/raldo-pink-gingham-playsuit",
+                "image_source": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/Raldo-Pink-Gingham-Playsuit-1.jpg?v=1788914507"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "margot-robbie",
+          "character": "Stereotypical Barbie",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Dressing up in archival Chanel tailoring and accessories.",
+          "items": [
+            {
+              "category": "blazer",
+              "brand": "Chanel",
+              "name": "Vintage pink blazer",
+              "color": "Pink",
+              "price": null,
+              "product_url": null,
+              "status": "vintage",
+              "source": "https://www.elle.com/culture/movies-tv/a44653195/barbie-chanel-collaboration/",
+              "source_note": "Elle, 'See Every Outfit Chanel Made for Margot Robbie's Barbie Movie'.",
+              "source_quote": "While her wardrobe spanned Schiaparelli couture, Moschino, and vintage Versace, her Chanel looks included a yellow tweed suit and a vintage pink blazer (at the airport, no less).",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Boston Proper",
+                "name": "Hardware Trimmed Double Breasted Modern Blazer Foxglove",
+                "color": "Foxglove Pink",
+                "price": "$89.99",
+                "retailer": "Boston Proper",
+                "product_url": "https://www.bostonproper.com/products/hardware-trimmed-double-breasted-modern-blazer-foxglove",
+                "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DN3870_SET_7e291f69-01a6-43ea-9e51-f2294a413b55.jpg?v=1797664786"
+              }
+            },
+            {
+              "category": "bag",
+              "brand": "Chanel",
+              "name": "Bag",
+              "color": "Pink",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.popsugar.com/fashion/barbie-movie-costume-designer-interview-49231977",
+              "source_note": "PopSugar interview with Jacqueline Durran on Chanel's five looks and accessories for Barbie.",
+              "source_quote": "Chanel provided five costumes for the movie that Margot wore, including the pink dress with the necklace and bag that is obviously Chanel, along with the ski suits when they're on the snowmobile.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "JW PEI",
+                "name": "Vivian Faux Suede Quilted Shoulder Bag - Pink",
+                "color": "Pink",
+                "price": "$159",
+                "retailer": "JW PEI",
+                "product_url": "https://www.jwpei.com/products/vivian-faux-suede-quilted-shoulder-bag-pink",
+                "image_source": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/1774954569923-6w1wiueuaip.jpg?v=1775199773"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "margot-robbie",
+          "character": "Stereotypical Barbie",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Her final transformation from doll to human in a softer, bias-cut silhouette.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Yellow dress",
+              "color": "Yellow",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.popsugar.com/fashion/barbie-movie-costume-designer-interview-49231977",
+              "source_note": "PopSugar interview with Jacqueline Durran.",
+              "source_quote": "Her yellow dress in the last scene also points to her transformation from a Barbie doll to a human.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Nyomi | Lemon Satin Halter-Neck Midi-Dress",
+                "color": "Lemon Yellow",
+                "price": "$225",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/nyomi-lemon-satin-halter-neck-midi-dress-cl137688124",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13768812406_CL137688124---Nyomi---Lemon-Satin-Halter-Neck-Midi-Dress---148.jpg?v=1775830048"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "margot-robbie",
+          "character": "Stereotypical Barbie",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Opening homage to the original 1959 Barbie doll.",
+          "items": [
+            {
+              "category": "swimwear",
+              "brand": null,
+              "name": "Black-and-white striped one-piece swimsuit",
+              "color": "Black and White Stripe",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.popsugar.com/fashion/barbie-movie-costume-designer-interview-49231977",
+              "source_note": "PopSugar interview with Jacqueline Durran.",
+              "source_quote": "Above: Margot Robbie wears a re-creation of the iconic 1959 doll dressed in a black-and-white striped one-piece swimsuit, red lipstick, white sunglasses, and heels.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "celeb": "ryan-gosling",
+          "character": "Ken",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Snowmobile journey between Barbie Land and the Real World.",
+          "items": [
+            {
+              "category": "suit",
+              "brand": "Chanel",
+              "name": "Ski suit",
+              "color": "Black and White",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.popsugar.com/fashion/barbie-movie-costume-designer-interview-49231977",
+              "source_note": "PopSugar interview with costume designer Jacqueline Durran.",
+              "source_quote": "Chanel provided five costumes for the movie that Margot wore, including the pink dress with the necklace and bag that is obviously Chanel, along with the ski suits when they're on the snowmobile.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "breakfast-at-tiffanys",
+      "title": "Breakfast at Tiffany's",
+      "type": "film",
+      "years": "1961",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Edith Head",
+        "Hubert de Givenchy"
+      ],
+      "costume_source": "https://www.instyle.com/audrey-hepburn-breakfast-at-tiffanys-black-givenchy-dress-11914267",
+      "wikipedia": "https://en.wikipedia.org/wiki/Breakfast_at_Tiffany%27s_(film)",
+      "looks": [
+        {
+          "celeb": "audrey-hepburn",
+          "character": "Holly Golightly",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Opening scene strolling down Fifth Avenue outside Tiffany & Co. with coffee and a pastry.",
+          "items": [
+            {
+              "category": "sunglasses",
+              "brand": "Oliver Goldsmith",
+              "name": "Manhattan sunglasses",
+              "color": "Dark Tortoiseshell",
+              "price": "$500 (Dec 2026)",
+              "product_url": "https://us.olivergoldsmith.com/products/manhattan",
+              "alt_urls": [],
+              "image_source": "https://us.olivergoldsmith.com/cdn/shop/files/MANHATTAN2-DARKTORTOISESHELL_1.jpg?crop=center&height=1200&v=1742219118&width=1200",
+              "link_status": "live",
+              "checked_on": "2026-12-19",
+              "checked_by": "script",
+              "status": "confirmed",
+              "source": "https://us.olivergoldsmith.com/products/manhattan",
+              "source_note": "Oliver Goldsmith official US product page for the Manhattan frame.",
+              "source_quote": "Arguably one of the most famous sunglasses ever worn – The Manhattan is an exact replica of the iconic sunglasses worn by Audrey Hepburn as Holly Golightly in Truman Capote's Breakfast at Tiffany's. Originally designed by Oliver Goldsmith, this frame has gone on to inspire countless interpretations.",
+              "source_where": "brand",
+              "sourced_on": "2026-12-19"
+            },
+            {
+              "category": "dress",
+              "brand": "Givenchy",
+              "name": "Black boatneck dress",
+              "color": "Black Satin",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vogue.com/article/audrey-hepburn-breakfast-at-tiffanys-dresses-vogue-world-2025-hollywood",
+              "source_note": "Vogue, on Audrey Hepburn's Breakfast at Tiffany's Givenchy gown.",
+              "source_quote": "Holly’s now-iconic black boatneck dress hailed from Hubert de Givenchy’s fall 1960 haute couture collection.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Lavencia | Black Satin Boat Neck Maxi Dress With Back Split",
+                "color": "Black Satin",
+                "price": "$160",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/lavencia-black-satin-wide-neck-maxi-dress-cl137662001",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13766200106_ECM_HR_CL137662001---Lavencia-_-Black-Satin-Wide-Neck-Maxi-Dress-Satin-Wide-Neck-Maxi-Dress-With-Feather-Trim-_-CL138007001---Tervessa-_-Black-Satin-Wide-Neck-Cape-With_93de0e0d-468b-43b3-8127-9f5960ce4770.jpg?v=1776179390"
+              }
+            },
+            {
+              "category": "necklace",
+              "brand": "Givenchy",
+              "name": "Five-strand pearl necklace",
+              "color": "Pearl",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vogue.com/article/audrey-hepburn-breakfast-at-tiffanys-dresses-vogue-world-2025-hollywood",
+              "source_note": "Vogue, on the pearl necklace created for the opening Fifth Avenue look.",
+              "source_quote": "Givenchy also created a replica of the five-strand pearl necklace that draped across Hepburn’s collarbone.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "BaubleBar",
+                "name": "Teagan Long Pearl Necklace - Teagan Long Pearl Necklace",
+                "color": "Pearl",
+                "price": "$88",
+                "retailer": "BaubleBar",
+                "product_url": "https://www.baublebar.com/products/teagan-long-pearl-necklace",
+                "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/143607_G_03_RS_SQ_2026_09e100fb-9db8-4e55-8813-7c508376869f.jpg?v=1784196734"
+              }
+            },
+            {
+              "category": "gloves",
+              "brand": null,
+              "name": "Black opera gloves",
+              "color": "Black",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.instyle.com/audrey-hepburn-breakfast-at-tiffanys-black-givenchy-dress-11914267",
+              "source_note": "InStyle, 'All About Audrey Hepburn's Iconic Breakfast at Tiffany's Dress'.",
+              "source_quote": "The actress’s hair is swooped and swirled atop her head; her neck drips with rows of pearls; her arms are cloaked in black opera gloves, while her eyes are hidden behind oversized tortiseshell shades.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "celeb": "audrey-hepburn",
+          "character": "Holly Golightly",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Final kissing-in-the-rain alley scene searching for Cat with Paul Varjak.",
+          "items": [
+            {
+              "category": "coat",
+              "brand": null,
+              "name": "Trench coat",
+              "color": "Beige",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.harpersbazaar.com/fashion/a65875013/burberry-trench-coat/",
+              "source_note": "Harper's Bazaar, 'The Burberry Trench: A Complete History'.",
+              "source_quote": "It would be remiss to write about the trench coat’s most iconic silver screen moments without mentioning Breakfast at Tiffany’s kissing-in-the-rain scene.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Princess Polly",
+                "name": "Westwind Trench Coat Natural",
+                "color": "Natural Beige",
+                "price": "$105",
+                "retailer": "Princess Polly US",
+                "product_url": "https://us.princesspolly.com/products/westwind-trench-coat-natural",
+                "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-claire-us4_10.jpg?v=1786941011"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "audrey-hepburn",
+          "character": "Holly Golightly",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Cocktail party look in a sleeveless hot pink silk sheath with waist bow.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Hot pink cocktail dress",
+              "color": "Hot Pink",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.christies.com/en/lot/lot-4912626",
+              "source_note": "Christie's auction catalog lot for Audrey Hepburn's Breakfast at Tiffany's hot pink cocktail dress.",
+              "source_quote": "A hot pink cocktail dress worn by Audrey Hepburn as Holly Golightly in Breakfast At Tiffany's, 1961, the knee-length sleeveless dress of hot pink silk, decorated all over with fan-shaped appliqués accented with small rhinestones, with matching pink bow to the waist.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Farrah | Hot Pink High-Neck Draped Mini Dress With Sash",
+                "color": "Hot Pink",
+                "price": "$125",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/farrah-hot-pink-high-neck-draped-mini-dress-with-sash-cl136486322",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13648632206_ECM_HR_CL136486322_-_Farrah_Hot_Pink_High-Neck_Draped_Mini_Dress_With_Sash_2.jpg?v=1773850066"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pretty-woman",
+      "title": "Pretty Woman",
+      "type": "film",
+      "years": "1990",
+      "network": "Touchstone Pictures",
+      "costume_designers": [
+        "Marilyn Vance"
+      ],
+      "costume_source": "https://www.vogue.com/article/pretty-woman-35-year-anniversary-costume-design",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pretty_Woman",
+      "looks": [
+        {
+          "celeb": "julia-roberts",
+          "character": "Vivian Ward",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Attending La Traviata at the San Francisco Opera with Edward.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Off-the-shoulder red gown",
+              "color": "Red",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.elle.com/culture/movies-tv/interviews/a10996/happy-birthday-pretty-woman-437978/",
+              "source_note": "Elle interview with costume designer Marilyn Vance.",
+              "source_quote": "The woman who took Vivian from thigh-high patent boots to a floor-sweeping, off-the-shoulder red gown, Vance, a Brooklyn native who now resides in Los Angeles, not only styled the clothing you see in Pretty Woman, she also designed, selected all fabrics, and took Haute Couture care of every outfit's every single stitch.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Law of Attraction | Red Bardot Draped Split Maxi Dress",
+                "color": "Red",
+                "price": "$115",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/law-of-attraction-red-bardot-draped-split-maxi-dress-cl124662004",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL12466200404_ChatGPT_Image_Jul_23_2026_11_35_29_AM.png?v=1784880079"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "julia-roberts",
+          "character": "Vivian Ward",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Attending the polo match in Beverly Hills.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Silk brown polka-dot midi dress",
+              "color": "Brown and White Polka Dot",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vogue.com/article/pretty-woman-35-year-anniversary-costume-design",
+              "source_note": "Vogue, '35 Years Later, Pretty Woman Still Features the Most Iconic Movie-Makeover Wardrobe'.",
+              "source_quote": "The silk brown polka-dot midi dress she wears to a derby?",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Princess Polly",
+                "name": "Jorjana Maxi Dress Brown / White Polka Dot",
+                "color": "Brown / White Polka Dot",
+                "price": "$22.50",
+                "retailer": "Princess Polly US",
+                "product_url": "https://us.princesspolly.com/products/jorjana-polka-maxi-dress-brown-white",
+                "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-rino-us4_a776a0bb-d75a-4af5-8ba7-bea9d8b02cee.jpg?v=1759368780"
+              }
+            },
+            {
+              "category": "shoes",
+              "brand": "Chanel",
+              "name": "Heels",
+              "color": "White and Black",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.elle.com/culture/movies-tv/interviews/a10996/happy-birthday-pretty-woman-437978/",
+              "source_note": "Elle interview with Marilyn Vance.",
+              "source_quote": "Aside from a pair of Chanel heels and the tie Vivian wears (with nothing else) to greet Edward with when he returns to the hotel after work, Vance and her team created every last one of the iconic fashion moments in the Oscar-nominated film.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "celeb": "julia-roberts",
+          "character": "Vivian Ward",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Opening Hollywood Boulevard look when Vivian first meets Edward.",
+          "items": [
+            {
+              "category": "boots",
+              "brand": "NaNa",
+              "name": "Boots",
+              "color": "Black Patent",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vogue.com/article/pretty-woman-35-year-anniversary-costume-design",
+              "source_note": "Vogue, quoting Marilyn Vance on ordering the thigh-high boots from NaNa.",
+              "source_quote": "“The boots I did buy—I had to order them from a store called NaNa in Chelsea, England,” says Vance.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Nine West",
+                "name": "Allair Over the Knee Boots",
+                "color": "Black",
+                "price": "$179.99",
+                "retailer": "Nine West",
+                "product_url": "https://www.ninewest.com/products/allair-over-the-knee-boots-in-black",
+                "image_source": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/91902616f16eeed3d41d7dd326cf0a70069aef85.jpg?v=1772823687"
+              }
+            },
+            {
+              "category": "jacket",
+              "brand": null,
+              "name": "Oversized tuxedo jacket",
+              "color": "Red",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.elle.com/culture/movies-tv/interviews/a10996/happy-birthday-pretty-woman-437978/",
+              "source_note": "Elle interview with Marilyn Vance.",
+              "source_quote": "Well, in that first outfit of Julia's, she's wearing on oversized tuxedo jacket.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Boston Proper",
+                "name": "Beyond Travel Tailored Single Button Blazer French Kiss",
+                "color": "Red",
+                "price": "$69.99",
+                "retailer": "Boston Proper",
+                "product_url": "https://www.bostonproper.com/products/beyond-travel-tailored-single-button-blazer-french-kiss",
+                "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DL3810_SET_d2e08356-e20f-404f-ade0-ce69d3671427.jpg?v=1797664844"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "julia-roberts",
+          "character": "Vivian Ward",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "First morning shopping on Rodeo Drive.",
+          "items": [
+            {
+              "category": "shirt",
+              "brand": null,
+              "name": "Baggy white dress shirt",
+              "color": "White",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vogue.com/article/pretty-woman-35-year-anniversary-costume-design",
+              "source_note": "Vogue, '35 Years Later, Pretty Woman Still Features the Most Iconic Movie-Makeover Wardrobe'.",
+              "source_quote": "Ditto goes for the baggy white dress shirt that Vivian throws over her bodycon mini dress.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Princess Polly",
+                "name": "Lift Off Button Up Top White",
+                "color": "White",
+                "price": "$29",
+                "retailer": "Princess Polly US",
+                "product_url": "https://us.princesspolly.com/products/lift-off-button-up-top-white",
+                "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-mia-us4_f90c4091-4af5-4b32-9578-3c703c2b9861.jpg?v=1778042269"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "saltburn",
+      "title": "Saltburn",
+      "type": "film",
+      "years": "2023",
+      "network": "Amazon MGM Studios",
+      "costume_designers": [
+        "Sophie Canale"
+      ],
+      "costume_source": "https://www.vogue.com/article/saltburn-costume-design",
+      "wikipedia": "https://en.wikipedia.org/wiki/Saltburn_(film)",
+      "looks": [
+        {
+          "celeb": "jacob-elordi",
+          "character": "Felix Catton",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Oxford University campus uniform in 2006.",
+          "items": [
+            {
+              "category": "shirt",
+              "brand": "Ralph Lauren",
+              "name": "Shirt",
+              "color": "Blue",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vogue.com/article/saltburn-costume-design",
+              "source_note": "Vogue, 'How Saltburn Dressed the Rich Kids of 2006'.",
+              "source_quote": "Alongside his wardrobe filled with Ralph Lauren shirts with popped collars, Elordi’s Felix sports an eyebrow piercing at Oxford, something Fennell had to fight the producers for.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Bonobos",
+                "name": "Everyday Oxford Shirt",
+                "color": "Ocean Blue",
+                "price": "$89",
+                "retailer": "Bonobos",
+                "product_url": "https://www.bonobos.com/products/everyday-oxford-shirt-solid-ocean-blue-0",
+                "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/WOVEN-CASUAL-SHIRT_BUTTON-DOWN-WOVEN-SHIRT_BSH01759SB314B_3_category.jpg?v=1793285433"
+              }
+            },
+            {
+              "category": "jeans",
+              "brand": "Abercrombie",
+              "name": "Jeans",
+              "color": "Blue Wash",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.cosmopolitan.com/entertainment/movies/a45823323/saltburn-costume-designer-sophie-canale-interview/",
+              "source_note": "Cosmopolitan interview with Saltburn costume designer Sophie Canale.",
+              "source_quote": "Spoiler alert, Abercrombie jeans were involved.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Bonobos",
+                "name": "Gramercy Jean",
+                "color": "Astoria Blue Wash",
+                "price": "$139",
+                "retailer": "Bonobos",
+                "product_url": "https://www.bonobos.com/products/gramercy-premium-jean-astoria-blue-wash-0",
+                "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/DENIM_DENIM-JEAN_BDB11795SB6228_3_category_5d609ab6-d0db-40f5-beab-4e176d63d25b.jpg?v=1785997487"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "barry-keoghan",
+          "character": "Oliver Quick",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Formal dinner at the Catton family estate.",
+          "items": [
+            {
+              "category": "suit",
+              "brand": null,
+              "name": "Rental tuxedo",
+              "color": "Black",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vogue.com/article/saltburn-costume-design",
+              "source_note": "Vogue, 'How Saltburn Dressed the Rich Kids of 2006'.",
+              "source_quote": "But perhaps nobody reflects their station better than Oliver, who is immediately singled out for his try-hard jacket and clocked for his rental tuxedo.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Bonobos",
+                "name": "Empire Stretch Italian Wool Tuxedo Jacket",
+                "color": "Black",
+                "price": "$650",
+                "retailer": "Bonobos",
+                "product_url": "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-jacket-black-peak-lapel-0",
+                "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-BLAZER_BSU11315SB3242_1_8447fa1a-ee4e-4e71-a3a8-91abaad9324d.jpg?v=1786019499"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "rosamund-pike",
+          "character": "Lady Elspeth Catton",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Midsummer Night's Dream birthday party as Queen of the Fairies.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": "Valentino",
+              "name": "Gold dress",
+              "color": "Gold",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.cosmopolitan.com/entertainment/movies/a45823323/saltburn-costume-designer-sophie-canale-interview/",
+              "source_note": "Cosmopolitan interview with costume designer Sophie Canale.",
+              "source_quote": "This look is Valentino, and I'd love to know how you landed on this. As the Queen of the Fairies, I just felt like this dress was so strong and powerful, with such a beautiful skirt and there's something so magical about the gold.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Tulia | Gold Sequin High-Neck Maxi Dress",
+                "color": "Gold",
+                "price": "$320",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/tulia-gold-sequin-high-neck-maxi-dress-cl136680059",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_3g169.jpg?v=1762776891"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "rosamund-pike",
+          "character": "Lady Elspeth Catton",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Countryside tailoring at Saltburn.",
+          "items": [
+            {
+              "category": "jacket",
+              "brand": "Alexander McQueen",
+              "name": "Jacket",
+              "color": "Black",
+              "price": null,
+              "product_url": null,
+              "status": "vintage",
+              "source": "https://www.vogue.com/article/saltburn-costume-design",
+              "source_note": "Vogue, 'How Saltburn Dressed the Rich Kids of 2006'.",
+              "source_quote": "Fennell also lent some of her own clothing to the film, including an Alexander McQueen jacket she bought on eBay for £150 that Rosamund Pike’s character, Elspeth, wears.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Boston Proper",
+                "name": "Chic Modern Double Breasted Blazer Black",
+                "color": "Black",
+                "price": "$74.98",
+                "retailer": "Boston Proper",
+                "product_url": "https://www.bostonproper.com/products/chic-modern-double-breasted-blazer-black",
+                "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DF9520_SET_d9c40c8c-6ff5-4fdb-b485-bdfbad7302bf.jpg?v=1797664666"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "the-talented-mr-ripley",
+      "title": "The Talented Mr. Ripley",
+      "type": "film",
+      "years": "1999",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Ann Roth",
+        "Gary Jones"
+      ],
+      "costume_source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Talented_Mr._Ripley_(film)",
+      "looks": [
+        {
+          "celeb": "jude-law",
+          "character": "Dickie Greenleaf",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Italian Riviera leisurewear in Mongibello.",
+          "items": [
+            {
+              "category": "shoes",
+              "brand": "Gucci",
+              "name": "Loafers",
+              "color": "Black",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+              "source_note": "Vogue, 'A Look Back at the Sublime Summer Style of The Talented Mr. Ripley, 25 Years Later'.",
+              "source_quote": "There’s exceptional menswear, of course—louche shirting, perfectly tailored suits, Gucci loafers, and signet rings, as worn by Law’s Dickie Greenleaf and then Damon’s Tom Ripley, as he adopts his former friend’s identity.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "G.H. Bass",
+                "name": "Men's Larson Weejuns® Penny Loafer",
+                "color": "Black",
+                "price": "$195",
+                "retailer": "G.H. Bass",
+                "product_url": "https://www.ghbass.com/products/men-larson-weejuns-penny-loafer-black",
+                "image_source": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14334670_larson_20wj_mm_black_001-001-064_main_sq_gy.jpg?v=1792589843"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "jude-law",
+          "character": "Dickie Greenleaf",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Final boat trip in San Remo.",
+          "items": [
+            {
+              "category": "polo",
+              "brand": null,
+              "name": "Black polo",
+              "color": "Black",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+              "source_note": "Vogue, 25th anniversary retrospective on The Talented Mr. Ripley.",
+              "source_quote": "Dickie’s final look—a simple, slightly translucent black polo and white trousers rolled up carelessly at the ankles.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Bonobos",
+                "name": "Stretch Pique Polo",
+                "color": "Black",
+                "price": "$79",
+                "retailer": "Bonobos",
+                "product_url": "https://www.bonobos.com/products/stretch-pique-polo-black-0",
+                "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/KNIT-CASUAL-SHIRT_POLO-SHIRT_BKT05474SBK382_1_2cae5566-e8c5-4683-896a-e30fc9a9cd7e.jpg?v=1786019572"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "matt-damon",
+          "character": "Tom Ripley",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Playing piano at a New York society garden party where Herbert Greenleaf mistakes him for a Princeton graduate.",
+          "items": [
+            {
+              "category": "jacket",
+              "brand": null,
+              "name": "Princeton jacket",
+              "color": "Navy",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vogue.com/article/dress-the-part-the-talented-mr-ripley",
+              "source_note": "Vogue, 'Dress the Part: The Talented Mr. Ripley'.",
+              "source_quote": "Tom Ripley (Matt Damon), a bathroom attendant who is just getting by on his unseemly talents (forgery, lying, and impersonation), borrows a man’s Princeton jacket to play the piano at a patrician party in New York City in the late fifties.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Bonobos",
+                "name": "Italian Stealth Blazer",
+                "color": "Dark Navy",
+                "price": "$450",
+                "retailer": "Bonobos",
+                "product_url": "https://www.bonobos.com/products/stealth-blazer-dark-navy-blue-0",
+                "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/BLAZER_TAILORED-BLAZER_BBZ12573SN9515_3_category.jpg?v=1789396048"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "gwyneth-paltrow",
+          "character": "Marge Sherwood",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Grocery shopping in Mongibello.",
+          "items": [
+            {
+              "category": "skirt",
+              "brand": null,
+              "name": "Floaty printed skirt",
+              "color": "Floral Print",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+              "source_note": "Vogue, 25th anniversary retrospective on The Talented Mr. Ripley.",
+              "source_quote": "Grocery shopping in a white shirt and floaty printed skirt, accessorized with a basket bag (and a pale blue scarf tied around the hair).",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Princess Polly",
+                "name": "Dreamers Midi Skirt Multi Floral",
+                "color": "Multi Floral",
+                "price": "$59",
+                "retailer": "Princess Polly US",
+                "product_url": "https://us.princesspolly.com/products/dreamers-midi-skirt-multi-floral",
+                "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1-modelinfo-ayla-us2_f4e11faf-241c-47aa-992f-3856dfdc648c.jpg?v=1761890213"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "gwyneth-paltrow",
+          "character": "Marge Sherwood",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Traveling through Italy with Tom in a tailored blue dress and trench coat.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Belted blue dress",
+              "color": "Navy Blue",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+              "source_note": "Vogue, 25th anniversary retrospective on The Talented Mr. Ripley.",
+              "source_quote": "Marge hitches a ride with Tom in a belted blue dress, printed scarf, trench coat, top-handle bag, and sunglasses befitting an Italian movie star.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Hesperia | Navy High-Neck Maxi Dress With Draped-Detailing And Scarf",
+                "color": "Navy",
+                "price": "$185",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/hesperia-navy-high-neck-maxi-dress-with-draped-detailing-and-scarf-cl137573010",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13757301006_CL137573010_image_1.jpg?v=1770976281"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "how-to-lose-a-guy-in-10-days",
+      "title": "How to Lose a Guy in 10 Days",
+      "type": "film",
+      "years": "2003",
+      "network": "Paramount Pictures",
+      "costume_designers": [
+        "Karen Patch"
+      ],
+      "costume_source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
+      "wikipedia": "https://en.wikipedia.org/wiki/How_to_Lose_a_Guy_in_10_Days",
+      "looks": [
+        {
+          "celeb": "kate-hudson",
+          "character": "Andie Anderson",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "The DeLauer Diamonds gala where Andie descends the staircase in the yellow satin gown and Isadora necklace.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": "Carolina Herrera",
+              "name": "Yellow dress",
+              "color": "Yellow",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
+              "source_note": "Vanity Fair, 20th anniversary oral history of How to Lose a Guy in 10 Days.",
+              "source_quote": "Andie’s iconic dress, seen on the movie poster as well as in the film, was yellow because of the diamond necklace she wears during the DeLauer gala. [Karen] worked with the [Carolina] Herrera team to create something that she felt was timeless, classic, and clean.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Francoise | Lemon Cowl Neck Backless Maxi Dress With Lace Insert",
+                "color": "Lemon Yellow",
+                "price": "$145",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/francoise-lemon-cowl-neck-backless-maxi-dress-with-lace-insert-cl128401337",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_mt243.jpg?v=1736871016"
+              }
+            },
+            {
+              "category": "necklace",
+              "brand": "Harry Winston",
+              "name": "Diamond necklace",
+              "color": "Yellow Diamond",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
+              "source_note": "Vanity Fair oral history, with director Donald Petrie confirming Harry Winston provided the jewels and guards.",
+              "source_quote": "Andie’s iconic dress, seen on the movie poster as well as in the film, was yellow because of the diamond necklace she wears during the DeLauer gala. The security guards that you see on camera are real security guards [from] Harry Winston.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "BaubleBar",
+                "name": "Billie 18K Gold Tennis Necklace - 18K Gold Plated Sterling Silver",
+                "color": "Gold",
+                "price": "$165",
+                "retailer": "BaubleBar",
+                "product_url": "https://www.baublebar.com/products/bennett-18k-gold-tennis-necklace",
+                "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/137552_SS_01_RS_SQ_2026_8c807943-aad2-4dc0-87e6-a219635c616c.jpg?v=1784196622"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "kate-hudson",
+          "character": "Andie Anderson",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Arriving at Ben's apartment with the love fern.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Polka-dot dress",
+              "color": "Black and White Polka Dot",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.popsugar.com/fashion/andie-anderson-style-how-to-lose-guy-in-10-days-48345704",
+              "source_note": "PopSugar, 'Kate Hudson's Best Outfits in How to Lose a Guy in 10 Days'.",
+              "source_quote": "How adorable is Andie's breezy polka-dot dress and, of course, the infamous love fern?",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Princess Polly",
+                "name": "Down With Love Asymmetrical Midi Dress Black / White Polka Dot",
+                "color": "Black / White Polka Dot",
+                "price": "$99",
+                "retailer": "Princess Polly US",
+                "product_url": "https://us.princesspolly.com/products/down-with-love-asymmetrical-midi-dress-black-white-polka",
+                "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-ali-us4.jpg?v=1778211686"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "kate-hudson",
+          "character": "Andie Anderson",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Early-2000s daytime look in Manhattan.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Halterneck wrap dress",
+              "color": "Butter Yellow",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.popsugar.com/fashion/andie-anderson-style-how-to-lose-guy-in-10-days-48345704",
+              "source_note": "PopSugar, 'Kate Hudson's Best Outfits in How to Lose a Guy in 10 Days'.",
+              "source_quote": "Andie's halterneck wrap dress is making a major comeback this summer.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Princess Polly",
+                "name": "Morganne Halter Plunge Midi Dress Butter",
+                "color": "Butter Yellow",
+                "price": "$44.50",
+                "retailer": "Princess Polly US",
+                "product_url": "https://us.princesspolly.com/products/morganne-halter-plunge-midi-dress-butter",
+                "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-paris-us2_80ea9560-2d2d-4f69-961a-b169131b5b95.jpg?v=1773963808"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "matthew-mcconaughey",
+          "character": "Benjamin Barry",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "DeLauer Diamonds gala and iconic back-to-back poster pose.",
+          "items": [
+            {
+              "category": "suit",
+              "brand": null,
+              "name": "Classic black tux",
+              "color": "Black",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
+              "source_note": "Vanity Fair oral history, quoting Matthew McConaughey.",
+              "source_quote": "She’s in that long, elegant, yellow dress, and I’m in a classic black tux, back to back.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Bonobos",
+                "name": "Empire Stretch Italian Wool Tuxedo Pant",
+                "color": "Black",
+                "price": "$250",
+                "retailer": "Bonobos",
+                "product_url": "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-pant-black-0",
+                "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-PANT_BSB11235SB3242_1_537d1753-21c9-4a52-89f9-648d003839df.jpg?v=1786016799"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "la-la-land",
+      "title": "La La Land",
+      "type": "film",
+      "years": "2016",
+      "network": "Summit Entertainment",
+      "costume_designers": [
+        "Mary Zophres"
+      ],
+      "costume_source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
+      "wikipedia": "https://en.wikipedia.org/wiki/La_La_Land",
+      "looks": [
+        {
+          "celeb": "emma-stone",
+          "character": "Mia Dolan",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Tap-dancing with Sebastian at dusk in Griffith Park ('A Lovely Night').",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Marigold dress",
+              "color": "Marigold Yellow",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vanityfair.com/hollywood/2017/02/emma-stone-ryan-gosling-la-la-land-costumes",
+              "source_note": "Vanity Fair interview with costume designer Mary Zophres.",
+              "source_quote": "Stone unwittingly inspired another costume—the marigold dress that Mia wears to a pool party and a Griffith Park dance sequence.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Princess Polly",
+                "name": "Members Only Maxi Dress Yellow Floral",
+                "color": "Yellow Floral",
+                "price": "$99",
+                "retailer": "Princess Polly US",
+                "product_url": "https://us.princesspolly.com/products/members-only-maxi-dress-yellow-floral",
+                "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-mia-us4_e066617f-1cb6-46f6-bcc1-b3386afddd0c.jpg?v=1778047073"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "emma-stone",
+          "character": "Mia Dolan",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "First date with Sebastian at the Griffith Observatory planetarium.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "Green dress",
+              "color": "Jade Emerald Green",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vanityfair.com/hollywood/2017/02/emma-stone-ryan-gosling-la-la-land-costumes",
+              "source_note": "Vanity Fair interview with Mary Zophres.",
+              "source_quote": "“The dress Emma wears to the planetarium was in the script as green,” said Zophries. “When Damien and I spoke about it in person, we both thought the reference for her costume in the scene should be the green dress that Judy Garland wears in A Star Is Born—it’s just a beautiful jade emerald color.”",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Annie | Bottle Green Satin Bardot Maxi Dress With Split Wrap Skirt",
+                "color": "Bottle Green",
+                "price": "$100",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/annie-bottle-green-satin-bardot-maxi-dress-with-split-wrap-skirt-cl136097047",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_2_q5dhi.jpg?v=1745923170"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "emma-stone",
+          "character": "Mia Dolan",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Five years later, walking into Seb's jazz club.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": "Jason Wu",
+              "name": "Navy halter dress",
+              "color": "Navy",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
+              "source_note": "The Hollywood Reporter interview with Mary Zophres.",
+              "source_quote": "The navy halter dress she wears at the end of movie, that is the one designer dress we used, by Jason Wu.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Auburn | Navy Halter A-Line Midi Dress With Mesh Tie Back Detailing",
+                "color": "Navy",
+                "price": "$165",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/tullia-navy-cinched-waist-a-line-midi-dress-with-halter-neckline-cl138695010",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13869501006_ECM_HR_CL138695010_Auburn_Navy_7297.jpg?v=1790086883"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "emma-stone",
+          "character": "Mia Dolan",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Epilogue dream sequence dancing with Sebastian against a starry-night backdrop.",
+          "items": [
+            {
+              "category": "dress",
+              "brand": null,
+              "name": "White dress",
+              "color": "White",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vanityfair.com/hollywood/2017/02/emma-stone-ryan-gosling-la-la-land-costumes",
+              "source_note": "Vanity Fair interview with Mary Zophres.",
+              "source_quote": "“Emma’s white dress had more volume and a more complicated pattern than her other costumes,” explained Zophries.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Club L London",
+                "name": "Vicky | White High Neck Midi Dress With Puff Sleeves",
+                "color": "White",
+                "price": "$165",
+                "retailer": "Club L London US",
+                "product_url": "https://www.clubllondon.us/products/vicky-white-high-neck-midi-dress-with-puff-sleeves-cl136396005",
+                "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_tudzo.jpg?v=1751462764"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "ryan-gosling",
+          "character": "Sebastian Wilder",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Tap-dancing on Mulholland Drive in Griffith Park.",
+          "items": [
+            {
+              "category": "shoes",
+              "brand": null,
+              "name": "Two-toned shoes",
+              "color": "Black and White",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
+              "source_note": "The Hollywood Reporter interview with Mary Zophres.",
+              "source_quote": "Sebastian’s two-toned shoes really set the tone for his character, in the way that they were a bit retro but whimsical.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "G.H. Bass",
+                "name": "Men's Wilton Monogram Oxford Lace-Up",
+                "color": "Black",
+                "price": "$129.99",
+                "retailer": "G.H. Bass",
+                "product_url": "https://www.ghbass.com/products/men-wilton-monogram-oxford-lace-up-black",
+                "image_source": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14450006_wilton_mm_black_001-001-034_main_sq_gy.jpg?v=1773204652"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "emma-stone",
+          "character": "Mia Dolan",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Everyday Los Angeles outfit pairing a vintage pink A-line skirt with an H&M top.",
+          "items": [
+            {
+              "category": "top",
+              "brand": "H&M",
+              "name": "Top",
+              "color": null,
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
+              "source_note": "The Hollywood Reporter interview with Mary Zophres.",
+              "source_quote": "We did get some pieces at Playclothes, which is my favorite vintage store in Burbank, including a pink A-line skirt, paired with a top I got at H&M for $5.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pulp-fiction",
+      "title": "Pulp Fiction",
+      "type": "film",
+      "years": "1994",
+      "network": "Miramax",
+      "costume_designers": [
+        "Betsy Heimann"
+      ],
+      "costume_source": "https://www.vogue.com/article/pulp-fiction-costume-designer-interview",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+      "looks": [
+        {
+          "celeb": "uma-thurman",
+          "character": "Mia Wallace",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Dinner and the Twist contest at Jack Rabbit Slim's with Vincent Vega.",
+          "items": [
+            {
+              "category": "shirt",
+              "brand": null,
+              "name": "White button-up shirt",
+              "color": "White",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vogue.com/article/pulp-fiction-perfect-outfit-30th-anniversary",
+              "source_note": "Vogue, '30 Years Ago, Pulp Fiction Gave Us the Perfect Outfit'.",
+              "source_quote": "The two wear similar outfits: Mia, a white button-up shirt with a nipped waist and oversized cuffs and collars, paired with cropped black kick-flair pants; Vincent wears a black suit and a bolo tie over a white button-down.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Boston Proper",
+                "name": "Sophia Button Up Poplin Shirt Pure White",
+                "color": "Pure White",
+                "price": "$70",
+                "retailer": "Boston Proper",
+                "product_url": "https://www.bostonproper.com/products/sophia-button-up-poplin-shirt-pure-white",
+                "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2CG3340_SET_8f61288e-bb79-4a06-9119-70b1affcb518.jpg?v=1797664092"
+              }
+            },
+            {
+              "category": "pants",
+              "brand": null,
+              "name": "Cropped black pants",
+              "color": "Black",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.vogue.com/article/pulp-fiction-perfect-outfit-30th-anniversary",
+              "source_note": "Vogue, '30 Years Ago, Pulp Fiction Gave Us the Perfect Outfit'.",
+              "source_quote": "The two wear similar outfits: Mia, a white button-up shirt with a nipped waist and oversized cuffs and collars, paired with cropped black kick-flair pants; Vincent wears a black suit and a bolo tie over a white button-down.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Boston Proper",
+                "name": "Beyond Travel Crop Pant Jet Black",
+                "color": "Jet Black",
+                "price": "$75",
+                "retailer": "Boston Proper",
+                "product_url": "https://www.bostonproper.com/products/beyond-travel-crop-pant-jet-black",
+                "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2CK2220_SET_b9a40ede-6fcd-43ca-aa28-13569cec7d1b.jpg?v=1797664107"
+              }
+            },
+            {
+              "category": "shoes",
+              "brand": "Chanel",
+              "name": "Gold pumps",
+              "color": "Gold",
+              "price": null,
+              "product_url": null,
+              "status": "identified",
+              "source": "https://www.vogue.com/article/pulp-fiction-costume-designer-interview",
+              "source_note": "Vogue 25th anniversary interview with costume designer Betsy Heimann.",
+              "source_quote": "Let’s pay homage to your rich husband and get you some gold Chanel pumps.” And she’s like, “Okay!",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Nine West",
+                "name": "Farella Pointy Toe Pumps",
+                "color": "Gold",
+                "price": "$84.60",
+                "retailer": "Nine West",
+                "product_url": "https://www.ninewest.com/products/farella-pointy-toe-pumps-in-gold-velvet-mesh-fnw-n-farella2-gol01",
+                "image_source": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/1fc858a25ca21bd0cb2c87966d6dd324a535076d.jpg?v=1790168650"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "john-travolta",
+          "character": "Vincent Vega",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "On the job in Los Angeles and out at Jack Rabbit Slim's.",
+          "items": [
+            {
+              "category": "suit",
+              "brand": null,
+              "name": "Linen suit",
+              "color": "Black",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.esquire.com/uk/style/a29558457/reservoir-dogs-pulp-fictions-black-suits-history-betsy-heimann/",
+              "source_note": "Esquire UK, 'Reservoir Dogs And Pulp Fiction: The History Behind The Iconic Black Suits'.",
+              "source_quote": "In John Travolta’s case, I used linen for his suit so that he always looked kind of rumpled and messy.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Bonobos",
+                "name": "Jetsetter Velvet Blazer",
+                "color": "Black",
+                "price": "$500",
+                "retailer": "Bonobos",
+                "product_url": "https://www.bonobos.com/products/jetsetter-velvet-blazer-111-black-0",
+                "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SUIT_TAILORED-BLAZER_BSU12565SB6240_1.jpg?v=1789066125"
+              }
+            }
+          ]
+        },
+        {
+          "celeb": "samuel-l-jackson",
+          "character": "Jules Winnfield",
+          "season": null,
+          "episode": null,
+          "episode_title": null,
+          "scene": "Collecting Marsellus Wallace's briefcase in a sharp black suit and short-collar white shirt.",
+          "items": [
+            {
+              "category": "shirt",
+              "brand": null,
+              "name": "Short-collar shirt",
+              "color": "White",
+              "price": null,
+              "product_url": null,
+              "status": "custom",
+              "source": "https://www.esquire.com/uk/style/a29558457/reservoir-dogs-pulp-fictions-black-suits-history-betsy-heimann/",
+              "source_note": "Esquire UK interview with Betsy Heimann.",
+              "source_quote": "As for Sam Jackson, I used a very short collar on his shirt and a suit that could never wrinkle, because he was more like a preacher.",
+              "source_where": "text",
+              "sourced_on": "2026-12-19",
+              "close_match": {
+                "brand": "Bonobos",
+                "name": "Jetsetter Stretch Dress Shirt",
+                "color": "White",
+                "price": "$139",
+                "retailer": "Bonobos",
+                "product_url": "https://www.bonobos.com/products/jetsetter-stretch-dress-shirt-white-royal-oxford-semi-spread-no-pocket-0",
+                "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/DRESS-SHIRT_DRESS-SHIRT_BSH00550SB8120_3_category_84127df4-97b6-47ff-b631-f42d1e0a5abd.jpg?v=1787440974"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "new_celebs": [
+    {
+      "slug": "audrey-hepburn",
+      "name": "Audrey Hepburn",
+      "bio": "Audrey Hepburn was a British actress whose screen presence and minimalist elegance made her one of the defining figures of Golden Age Hollywood and twentieth-century fashion. Born in Brussels and trained in ballet before moving to London's West End stage, she achieved instant stardom with her Academy Award-winning performance in Roman Holiday (1953). Over the next decade she headlined Sabrina (1954), Funny Face (1957), Breakfast at Tiffany's (1961), Charade (1963), and My Fair Lady (1964), earning EGOT status across film, television, recording, and theater while establishing a visual language of clean lines and understated polish.\n\nCentral to Hepburn's enduring style legacy was her decades-long creative partnership with French couturier Hubert de Givenchy, which began during fittings for Sabrina and reached its zenith in Breakfast at Tiffany's. Together with Paramount costume chief Edith Head, Givenchy shaped a silhouette built on boatneck bodices, tailored cigarette trousers, ballet flats, and crisp sleeveless cocktail dresses that broke sharply from the hourglass glamour of the 1950s. That collaboration turned film costuming into a direct bridge between Parisian haute couture and everyday ready-to-wear.\n\nHer turn as Holly Golightly in Breakfast at Tiffany's remains one of the most cited style blueprints in cinema history. From the opening Fifth Avenue walk in a floor-length black satin gown, multi-strand pearls, black opera gloves, and dark tortoiseshell sunglasses to the rain-soaked finale in a belted beige trench coat, every look balanced playful New York bohemianism with couture precision. Decades later, auction houses, museum retrospectives, and contemporary runway collections still return to those exact proportions.\n\nOn Celeb Outfit List, Audrey Hepburn's Breakfast at Tiffany's wardrobe is documented with sourced editorial credits and shoppable matches. Featured pieces include the exact Oliver Goldsmith Manhattan tortoiseshell sunglasses still produced in Italy, the Givenchy black boatneck evening gown and five-strand pearl necklace, black opera gloves, her classic beige trench coat, and the hot pink silk cocktail dress sold at Christie's.",
+      "bio_source": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+      "department": "women",
+      "gender": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+      "rank": 180
+    },
+    {
+      "slug": "julia-roberts",
+      "name": "Julia Roberts",
+      "bio": "Julia Roberts is an American actress who became one of Hollywood's most bankable leading stars in the 1990s after her breakout roles in Mystic Pizza (1988), Steel Magnolias (1989), and the global phenomenon Pretty Woman (1990). Across a career spanning more than three decades, she won the Academy Award for Best Actress for Erin Brockovich (2000) and anchored hits including Notting Hill (1999), Runaway Bride (1999), Ocean's Eleven (2001), Closer (2004), and Eat Pray Love (2010). Her easy charisma and tailored red-carpet instincts made her a fixture on international best-dressed lists from the start of her career.\n\nIn Pretty Woman, Roberts partnered with costume designer Marilyn Vance on what fashion editors still rank as cinema's definitive makeover wardrobe. Rather than relying on off-the-rack designer loans, Vance designed and constructed nearly every piece Vivian Ward wears on screen, using silhouette, fabric, and color to chart the character's transformation across Beverly Hills. The contrast between Vivian's bold opening street look and her refined Rodeo Drive tailoring turned the film into a lasting reference point for 1990s luxury dressing.\n\nOff screen, Roberts became equally known for menswear-inspired suiting, notably wearing an oversized Giorgio Armani gray suit to the 1990 Golden Globes, as well as vintage Valentino couture on the Academy Awards red carpet. Her blend of relaxed American tailoring and classic evening glamour continues to influence modern celebrity styling, and her 1990s screen outfits remain staples of fashion retrospectives and seasonal trend cycles.\n\nOn Celeb Outfit List, Julia Roberts's Pretty Woman looks are cataloged on the film's page with verified editorial sources and shoppable close matches. Highlights include Marilyn Vance's custom off-the-shoulder red opera gown, the silk brown polka-dot polo dress paired with Chanel heels, the thigh-high patent boots ordered from NaNa in London, her oversized red tuxedo jacket, and the baggy white button-down shirt worn on Rodeo Drive.",
+      "bio_source": "https://en.wikipedia.org/wiki/Julia_Roberts",
+      "department": "women",
+      "gender": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Julia_Roberts",
+      "rank": 181
+    },
+    {
+      "slug": "barry-keoghan",
+      "name": "Barry Keoghan",
+      "bio": "Barry Keoghan is an Irish actor who rose from independent European cinema to international prominence with magnetic, off-kilter performances in The Killing of a Sacred Deer (2017), Dunkirk (2017), The Green Knight (2021), and Martin McDonagh's The Banshees of Inisherin (2022), which earned him the BAFTA Award for Best Supporting Actor and an Academy Award nomination. In 2023 he took the lead role of Oliver Quick in Emerald Fennell's psychological thriller Saltburn, cementing his status as one of his generation's most talked-about leading men.\n\nOn the red carpet and press circuit, Keoghan has embraced bold, fashion-forward menswear, frequently collaborating with luxury houses such as Burberry, Louis Vuitton, and Alexander McQueen. Whether wearing cropped military-inspired jackets, velvet evening tailoring, or sculptural knitwear at the Met Gala and awards ceremonies, he leans into sharp silhouettes and playful proportions that stand apart from conventional black-tie dressing.\n\nIn Saltburn, costume designer Sophie Canale used clothing as a sharp tool of class commentary for Keoghan's Oliver Quick. Arriving at Oxford in 2006 as a scholarship outsider, Oliver is immediately set apart by slightly stiff jackets and an ill-fitting rental tuxedo that signal his distance from the effortless aristocrats around him. As the summer unfolds at the Catton family estate, his wardrobe subtly shifts to mirror the codes of the wealthy circle he studies so closely.\n\nOn Celeb Outfit List, Barry Keoghan's Saltburn wardrobe is tracked on the film's page alongside his castmates' 2006 British aristocratic looks. Featured credits include the formal black rental tuxedo Oliver wears to dinner at the estate, sourced from Vogue's coverage of Sophie Canale's costume design and paired with a sharp modern Italian-wool tuxedo close match.",
+      "bio_source": "https://en.wikipedia.org/wiki/Barry_Keoghan",
+      "department": "men",
+      "gender": "men",
+      "credits_source": "https://en.wikipedia.org/wiki/Barry_Keoghan",
+      "rank": 182
+    },
+    {
+      "slug": "jacob-elordi",
+      "name": "Jacob Elordi",
+      "bio": "Jacob Elordi is an Australian actor who broke out as Nate Jacobs on HBO's Euphoria (2019–2026) before expanding into acclaimed film roles in Sofia Coppola's Priscilla (2023), Emerald Fennell's Saltburn (2023), and Guillermo del Toro's Frankenstein (2025). Standing over six feet tall with classic matinee-idol proportions, he quickly became one of the most closely watched menswear figures of the 2020s, drawing regular coverage from fashion editors for both his screen wardrobes and his effortless off-duty street style.\n\nOff screen, Elordi is known for a relaxed, vintage-inflected uniform built around heavyweight knitwear, cropped jackets, straight-leg denim, loafers, and an enviable rotation of luxury leather handbags from Bottega Veneta, Celine, and Louis Vuitton. A brand ambassador for Bottega Veneta and Cartier, he brings an unstudied ease to red-carpet tailoring as well, favoring wide-lapel suits, silk neckerchiefs, and minimal jewelry that nod to mid-century European cinema.\n\nAs aristocratic Oxford golden boy Felix Catton in Saltburn, Elordi embodied the casual confidence of mid-2000s British upper-class dressing. Costume designer Sophie Canale outfitted Felix in popped-collar Ralph Lauren oxfords, worn-in Abercrombie jeans, and slouchy rugby shirts that captured how inherited wealth often signals itself through deliberate nonchalance rather than formal polish. The look sparked an immediate wave of 2006 prep revivals across menswear.\n\nOn Celeb Outfit List, Jacob Elordi's Saltburn looks are documented on the film's page with verified editorial sources from Vogue and Cosmopolitan. Featured pieces include Felix's signature Ralph Lauren oxford shirts worn with popped collars at Oxford and his relaxed Abercrombie denim, each paired with shoppable modern menswear close matches. His mix of collegiate prep, relaxed tailoring, and quiet luxury accessories has made him one of contemporary menswear's most influential references.",
+      "bio_source": "https://en.wikipedia.org/wiki/Jacob_Elordi",
+      "department": "men",
+      "gender": "men",
+      "credits_source": "https://en.wikipedia.org/wiki/Jacob_Elordi",
+      "rank": 183
+    },
+    {
+      "slug": "rosamund-pike",
+      "name": "Rosamund Pike",
+      "bio": "Rosamund Pike is an English actress trained at Oxford and the National Youth Theatre whose sharp intelligence and poised screen presence have defined a wide-ranging career across film and television. After her film debut in Die Another Day (2002) and roles in Pride & Prejudice (2005) and An Education (2009), she earned an Academy Award nomination for her chilling performance as Amy Dunne in David Fincher's Gone Girl (2014). She later won a Golden Globe for I Care a Lot (2020), starred in The Wheel of Time, and drew rave reviews as Lady Elspeth Catton in Saltburn (2023).\n\nOn red carpets worldwide, Pike favors architectural couture and dramatic, sculptural silhouettes, regularly wearing Dior Haute Couture, Alexander McQueen, Givenchy, and Erdem. Her appearances at the Golden Globes, Oscars, and Cannes Film Festival frequently highlight crisp tailoring, dramatic volume, and refined monochromatic palettes, earning her a reputation as one of Britain's most adventurous yet disciplined fashion figures.\n\nIn Saltburn, Pike's wardrobe as eccentric aristocratic hostess Lady Elspeth Catton was one of the film's standout visual delights. Working with costume designer Sophie Canale and director Emerald Fennell, Pike wore a theatrical mix of bohemian luxury and razor-sharp British tailoring, blending archival designer pieces with sweeping party gowns that underscored Elspeth's glamorous detachment from the real world.\n\nOn Celeb Outfit List, Rosamund Pike's Saltburn wardrobe is profiled with verified credits from Vogue and Cosmopolitan. Highlights include the luminous gold Valentino gown Elspeth wears as Queen of the Fairies at the estate's Midsummer Night's Dream party and the vintage Alexander McQueen tailored black jacket lent from Fennell's own archive, both paired with shoppable close matches.",
+      "bio_source": "https://en.wikipedia.org/wiki/Rosamund_Pike",
+      "department": "women",
+      "gender": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Rosamund_Pike",
+      "rank": 184
+    },
+    {
+      "slug": "jude-law",
+      "name": "Jude Law",
+      "bio": "Jude Law is an English actor whose stage training and effortless screen magnetism made him an international star at the turn of the millennium. After early acclaim in Wilde (1997) and Gattaca (1997), he earned his first Academy Award nomination for playing charismatic expatriate Dickie Greenleaf in Anthony Minghella's The Talented Mr. Ripley (1999). His subsequent credits include A.I. Artificial Intelligence (2001), Road to Perdition (2002), Cold Mountain (2003), Closer (2004), The Grand Budapest Hotel (2014), and HBO's The Young Pope (2016).\n\nFew single film roles have shaped modern menswear as thoroughly as Law's turn as Dickie Greenleaf. Dressed by Oscar-nominated costume designers Ann Roth and Gary Jones, Dickie became the eternal archetype of late-1950s Italian Riviera summer style: open-collar knitted polos, crisp linen trousers rolled at the ankles, tailored resort shirts, signet rings, and supple leather loafers worn without socks. More than twenty-five years later, fashion editors and menswear designers still cite the film every summer.\n\nOff screen, Law maintains a similarly assured British-meets-continental aesthetic, pairing relaxed double-breasted tailoring, cashmere knitwear, and classic eyewear with understated ease. Over the years he has fronted campaigns for Dior Homme and Dunhill, reinforcing his long-standing association with refined European menswear.\n\nOn Celeb Outfit List, Jude Law's The Talented Mr. Ripley wardrobe is documented on the film's page with verified Vogue editorial credits and shoppable close matches. Key pieces include Dickie Greenleaf's signature Gucci loafers worn across Mongibello and Rome, as well as the sleek black polo shirt from his pivotal final boat sequence in San Remo. Together, those pieces illustrate why Ann Roth and Gary Jones earned an Academy Award nomination for their sun-drenched Italian Riviera costume work.",
+      "bio_source": "https://en.wikipedia.org/wiki/Jude_Law",
+      "department": "men",
+      "gender": "men",
+      "credits_source": "https://en.wikipedia.org/wiki/Jude_Law",
+      "rank": 185
+    },
+    {
+      "slug": "matt-damon",
+      "name": "Matt Damon",
+      "bio": "Matt Damon is an American actor, screenwriter, and producer who rose to fame after co-writing and starring in Good Will Hunting (1997), which won the Academy Award for Best Original Screenplay and earned him a Best Actor nomination. He went on to anchor some of the most acclaimed films of the past three decades, including Saving Private Ryan (1998), The Talented Mr. Ripley (1999), the Ocean's trilogy, the Jason Bourne franchise, The Departed (2006), The Martian (2015), Ford v Ferrari (2019), and Oppenheimer (2023).\n\nAcross his filmography, Damon's most fashion-forward performance remains his transformative turn as Tom Ripley in Anthony Minghella's 1999 thriller. Costume designers Ann Roth and Gary Jones charted Tom's psychological evolution through his clothes, beginning with a borrowed Princeton blazer that grants him entry into New York high society and gradually shifting toward the relaxed Italian tailoring, silk shirts, and designer loafers of the wealthy world he covets.\n\nIn public appearances and on the awards circuit, Damon favors classic American menswear: sharply cut dark tuxedos, clean navy and charcoal suiting, crisp dress shirts, and understated watches from heritage makers. His grounded, unfussy approach to formalwear reflects the timeless precision that also makes his period screen wardrobes feel believable and enduring.\n\nOn Celeb Outfit List, Matt Damon's The Talented Mr. Ripley wardrobe is highlighted on the film's page with verified Vogue sourcing. Featured credits include the iconic borrowed Princeton jacket Tom wears while playing piano at the opening Manhattan garden party, paired with a tailored navy blazer close match that captures the Ivy League silhouette. The contrast between that borrowed Ivy League jacket and his later Italian tailoring remains one of cinema's sharpest uses of costume to tell a story.",
+      "bio_source": "https://en.wikipedia.org/wiki/Matt_Damon",
+      "department": "men",
+      "gender": "men",
+      "credits_source": "https://en.wikipedia.org/wiki/Matt_Damon",
+      "rank": 186
+    },
+    {
+      "slug": "matthew-mcconaughey",
+      "name": "Matthew McConaughey",
+      "bio": "Matthew McConaughey is an American actor who broke out in Richard Linklater's Dazed and Confused (1993) before becoming one of Hollywood's defining leading men of the 2000s romantic comedy era with The Wedding Planner (2001), How to Lose a Guy in 10 Days (2003), and Failure to Launch (2006). In the 2010s he delivered a celebrated dramatic reinvention across Mud (2012), Magic Mike (2012), Dallas Buyers Club (2013)—for which he won the Academy Award for Best Actor—True Detective (2014), and Interstellar (2014).\n\nOn red carpets and in luxury campaigns, McConaughey has long favored bold Italian tailoring, particularly Dolce & Gabbana, frequently pairing three-piece tuxedos, textured velvet dinner jackets, and crisp white evening coats with effortless Southern confidence. His formalwear choices balance classic Hollywood polish with subtle western and vintage touches that have made him a standout presence at the Oscars and Emmys.\n\nIn How to Lose a Guy in 10 Days, costume designer Karen Patch dressed McConaughey's advertising executive Benjamin Barry in sleek early-2000s New York menswear that shifted seamlessly from casual motorcycle leather and fitted tees to black-tie elegance. His classic black tuxedo at the DeLauer Diamonds gala provided the crisp monochromatic counterpoint to Kate Hudson's luminous yellow gown, creating one of the most recognizable romantic comedy poster images of the decade.\n\nOn Celeb Outfit List, Matthew McConaughey's How to Lose a Guy in 10 Days formal look is documented on the film's page with verified Vanity Fair oral-history sourcing, featuring Ben's classic black tuxedo paired with a sharp Italian-wool tuxedo close match. Decades after the film's 2003 release, that black-tie pairing remains a benchmark for clean, classic early-2000s Hollywood formalwear.",
+      "bio_source": "https://en.wikipedia.org/wiki/Matthew_McConaughey",
+      "department": "men",
+      "gender": "men",
+      "credits_source": "https://en.wikipedia.org/wiki/Matthew_McConaughey",
+      "rank": 187
+    },
+    {
+      "slug": "uma-thurman",
+      "name": "Uma Thurman",
+      "bio": "Uma Thurman is an American actress and former model whose striking presence and cool minimalism made her one of the most recognizable style icons of the 1990s and 2000s. After early roles in Dangerous Liaisons (1988) and Henry & June (1990), she earned an Academy Award nomination for her unforgettable turn as Mia Wallace in Quentin Tarantino's Pulp Fiction (1994). She later reunited with Tarantino to star in Kill Bill: Volume 1 (2003) and Volume 2 (2004), and appeared in Gattaca (1997), The Producers (2005), and Dexter: Resurrection.\n\nThurman's Mia Wallace wardrobe—created by costume designer Betsy Heimann—became an instant blueprint for minimalist nineties chic. Pairing a sharply tailored white button-up shirt with exaggerated collars and cuffs, cropped black kick-flare trousers, and gold Chanel pumps, the outfit proved that high-contrast simplicity could be far more memorable than elaborate glamour. Three decades after the film's premiere, fashion editors still praise the Jack Rabbit Slim's look as one of cinema's purest outfits.\n\nOff screen, Thurman helped define minimalist red-carpet dressing in the mid-1990s, famously wearing a lavender Prada gown to the 1995 Academy Awards that ushered in a new era of understated luxury on Oscar night. She has served as a muse and campaign face for Prada, Louis Vuitton, and Givenchy, consistently gravitating toward clean tailoring, sleek evening coats, and sculptural silhouettes.\n\nOn Celeb Outfit List, Uma Thurman's Pulp Fiction wardrobe is cataloged on the film's page with verified Vogue sourcing and shoppable close matches. Featured pieces include Mia Wallace's custom white button-up shirt, cropped black trousers, and gold Chanel pumps from the iconic Jack Rabbit Slim's dance sequence. Even today, the crisp monochrome formula of oversized shirting and cropped black trousers remains one of the most imitated silhouettes in modern film fashion.",
+      "bio_source": "https://en.wikipedia.org/wiki/Uma_Thurman",
+      "department": "women",
+      "gender": "women",
+      "credits_source": "https://en.wikipedia.org/wiki/Uma_Thurman",
+      "rank": 188
+    },
+    {
+      "slug": "john-travolta",
+      "name": "John Travolta",
+      "bio": "John Travolta is an American actor and dancer whose screen performances have produced some of the most enduring costumes in popular cinema. Rising from television's Welcome Back, Kotter, he became a global phenomenon with his Academy Award-nominated turn in Saturday Night Fever (1977) and the musical blockbuster Grease (1978), before achieving a landmark career resurgence as hitman Vincent Vega in Quentin Tarantino's Pulp Fiction (1994), which earned him a second Best Actor Oscar nomination. Later hits included Get Shorty (1995), Face/Off (1997), and Hairspray (2007).\n\nAcross decades of film history, Travolta has been closely tied to iconic menswear moments—from the white three-piece polyester disco suit of Saturday Night Fever and the black leather jacket of Grease to the cool, louche black suiting of Pulp Fiction. His physicality and natural dancer's poise give tailored silhouettes an unmistakable presence on screen, turning even pared-back outfits into cultural shorthand.\n\nFor Pulp Fiction, costume designer Betsy Heimann crafted a deliberately rumpled black linen suit for Travolta's Vincent Vega, pairing it with a crisp white shirt and a narrow bolo tie so the character felt looser and more lived-in than his partner Jules. That contrast between Vincent's slightly creased linen tailoring and Mia Wallace's crisp monochrome shirt-and-trouser look helped make the Jack Rabbit Slim's Twist sequence one of the most imitated scenes in movie history.\n\nOn Celeb Outfit List, John Travolta's Pulp Fiction look is documented on the film's page with verified Esquire UK sourcing from Betsy Heimann, featuring Vincent Vega's black linen suit paired with a tailored black formal jacket close match. Alongside Mia Wallace's monochrome shirt and trousers, Vincent's relaxed black suit helped cement Pulp Fiction as an enduring reference point in 1990s menswear.",
+      "bio_source": "https://en.wikipedia.org/wiki/John_Travolta",
+      "department": "men",
+      "gender": "men",
+      "credits_source": "https://en.wikipedia.org/wiki/John_Travolta",
+      "rank": 189
+    },
+    {
+      "slug": "samuel-l-jackson",
+      "name": "Samuel L. Jackson",
+      "bio": "Samuel L. Jackson is one of the most prolific and widely recognized actors in modern film history, with more than 150 screen credits spanning independent cinema, prestige drama, and global franchises. After memorable turns in Spike Lee's Do the Right Thing (1989) and Jungle Fever (1991), he earned an Academy Award nomination and a BAFTA Award for playing philosophical hitman Jules Winnfield in Quentin Tarantino's Pulp Fiction (1994). He later starred in Jackie Brown (1997), Django Unchained (2012), The Hateful Eight (2015), and the Marvel Cinematic Universe as Nick Fury.\n\nOff screen, Jackson has cultivated one of Hollywood's most distinctive personal wardrobes, famous for his signature Kangol hats, bold eyeglasses, richly colored tailored suits, and coordinated streetwear. Whether walking the red carpet in purple velvet, houndstooth tailoring, or bespoke monochrome suiting, he treats accessories and silhouette as essential parts of his public persona.\n\nIn Pulp Fiction, costume designer Betsy Heimann gave Jules Winnfield a sharper, more preacher-like silhouette than his partner Vincent Vega. Heimann chose a black suit cut from fabric that would never wrinkle and paired it with a crisp white shirt featuring a notably short collar and slim black tie, creating an authoritative look that has become one of the most immediately recognizable suits in American cinema.\n\nOn Celeb Outfit List, Samuel L. Jackson's Pulp Fiction wardrobe is featured on the film's page with verified Esquire UK sourcing from Betsy Heimann. Highlighted credits include Jules Winnfield's crisp short-collar white dress shirt worn under his black suit, paired with a sharp white dress shirt close match. Together with Vincent Vega's linen tailoring, Jules's razor-sharp black-and-white uniform remains one of the most iconic menswear pairings in modern cinema.",
+      "bio_source": "https://en.wikipedia.org/wiki/Samuel_L._Jackson",
+      "department": "men",
+      "gender": "men",
+      "credits_source": "https://en.wikipedia.org/wiki/Samuel_L._Jackson",
+      "rank": 190
+    }
+  ],
+  "images": {
+    "https://www.birkenstock.com/us/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html": "https://www.birkenstock.com/on/demandware.static/-/Sites-master-catalog-amer/default/dw266e1229/951301/951301.jpg",
+    "https://www.beginningboutique.com/products/raldo-pink-gingham-playsuit": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/Raldo-Pink-Gingham-Playsuit-1.jpg?v=1788914507",
+    "https://www.bostonproper.com/products/hardware-trimmed-double-breasted-modern-blazer-foxglove": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DN3870_SET_7e291f69-01a6-43ea-9e51-f2294a413b55.jpg?v=1797664786",
+    "https://www.jwpei.com/products/vivian-faux-suede-quilted-shoulder-bag-pink": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/1774954569923-6w1wiueuaip.jpg?v=1775199773",
+    "https://www.clubllondon.us/products/nyomi-lemon-satin-halter-neck-midi-dress-cl137688124": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13768812406_CL137688124---Nyomi---Lemon-Satin-Halter-Neck-Midi-Dress---148.jpg?v=1775830048",
+    "https://us.olivergoldsmith.com/products/manhattan": "https://us.olivergoldsmith.com/cdn/shop/files/MANHATTAN2-DARKTORTOISESHELL_1.jpg?crop=center&height=1200&v=1742219118&width=1200",
+    "https://www.clubllondon.us/products/lavencia-black-satin-wide-neck-maxi-dress-cl137662001": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13766200106_ECM_HR_CL137662001---Lavencia-_-Black-Satin-Wide-Neck-Maxi-Dress-Satin-Wide-Neck-Maxi-Dress-With-Feather-Trim-_-CL138007001---Tervessa-_-Black-Satin-Wide-Neck-Cape-With_93de0e0d-468b-43b3-8127-9f5960ce4770.jpg?v=1776179390",
+    "https://www.baublebar.com/products/teagan-long-pearl-necklace": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/143607_G_03_RS_SQ_2026_09e100fb-9db8-4e55-8813-7c508376869f.jpg?v=1784196734",
+    "https://us.princesspolly.com/products/westwind-trench-coat-natural": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-claire-us4_10.jpg?v=1786941011",
+    "https://www.clubllondon.us/products/farrah-hot-pink-high-neck-draped-mini-dress-with-sash-cl136486322": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13648632206_ECM_HR_CL136486322_-_Farrah_Hot_Pink_High-Neck_Draped_Mini_Dress_With_Sash_2.jpg?v=1773850066",
+    "https://www.clubllondon.us/products/law-of-attraction-red-bardot-draped-split-maxi-dress-cl124662004": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL12466200404_ChatGPT_Image_Jul_23_2026_11_35_29_AM.png?v=1784880079",
+    "https://us.princesspolly.com/products/jorjana-polka-maxi-dress-brown-white": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-rino-us4_a776a0bb-d75a-4af5-8ba7-bea9d8b02cee.jpg?v=1759368780",
+    "https://www.ninewest.com/products/allair-over-the-knee-boots-in-black": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/91902616f16eeed3d41d7dd326cf0a70069aef85.jpg?v=1772823687",
+    "https://www.bostonproper.com/products/beyond-travel-tailored-single-button-blazer-french-kiss": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DL3810_SET_d2e08356-e20f-404f-ade0-ce69d3671427.jpg?v=1797664844",
+    "https://us.princesspolly.com/products/lift-off-button-up-top-white": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-mia-us4_f90c4091-4af5-4b32-9578-3c703c2b9861.jpg?v=1778042269",
+    "https://www.bonobos.com/products/everyday-oxford-shirt-solid-ocean-blue-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/WOVEN-CASUAL-SHIRT_BUTTON-DOWN-WOVEN-SHIRT_BSH01759SB314B_3_category.jpg?v=1793285433",
+    "https://www.bonobos.com/products/gramercy-premium-jean-astoria-blue-wash-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/DENIM_DENIM-JEAN_BDB11795SB6228_3_category_5d609ab6-d0db-40f5-beab-4e176d63d25b.jpg?v=1785997487",
+    "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-jacket-black-peak-lapel-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-BLAZER_BSU11315SB3242_1_8447fa1a-ee4e-4e71-a3a8-91abaad9324d.jpg?v=1786019499",
+    "https://www.clubllondon.us/products/tulia-gold-sequin-high-neck-maxi-dress-cl136680059": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_3g169.jpg?v=1762776891",
+    "https://www.bostonproper.com/products/chic-modern-double-breasted-blazer-black": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DF9520_SET_d9c40c8c-6ff5-4fdb-b485-bdfbad7302bf.jpg?v=1797664666",
+    "https://www.ghbass.com/products/men-larson-weejuns-penny-loafer-black": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14334670_larson_20wj_mm_black_001-001-064_main_sq_gy.jpg?v=1792589843",
+    "https://www.bonobos.com/products/stretch-pique-polo-black-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/KNIT-CASUAL-SHIRT_POLO-SHIRT_BKT05474SBK382_1_2cae5566-e8c5-4683-896a-e30fc9a9cd7e.jpg?v=1786019572",
+    "https://www.bonobos.com/products/stealth-blazer-dark-navy-blue-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/BLAZER_TAILORED-BLAZER_BBZ12573SN9515_3_category.jpg?v=1789396048",
+    "https://us.princesspolly.com/products/dreamers-midi-skirt-multi-floral": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1-modelinfo-ayla-us2_f4e11faf-241c-47aa-992f-3856dfdc648c.jpg?v=1761890213",
+    "https://www.clubllondon.us/products/hesperia-navy-high-neck-maxi-dress-with-draped-detailing-and-scarf-cl137573010": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13757301006_CL137573010_image_1.jpg?v=1770976281",
+    "https://www.clubllondon.us/products/francoise-lemon-cowl-neck-backless-maxi-dress-with-lace-insert-cl128401337": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_mt243.jpg?v=1736871016",
+    "https://www.baublebar.com/products/bennett-18k-gold-tennis-necklace": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/137552_SS_01_RS_SQ_2026_8c807943-aad2-4dc0-87e6-a219635c616c.jpg?v=1784196622",
+    "https://us.princesspolly.com/products/down-with-love-asymmetrical-midi-dress-black-white-polka": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-ali-us4.jpg?v=1778211686",
+    "https://us.princesspolly.com/products/morganne-halter-plunge-midi-dress-butter": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-paris-us2_80ea9560-2d2d-4f69-961a-b169131b5b95.jpg?v=1773963808",
+    "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-pant-black-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-PANT_BSB11235SB3242_1_537d1753-21c9-4a52-89f9-648d003839df.jpg?v=1786016799",
+    "https://us.princesspolly.com/products/members-only-maxi-dress-yellow-floral": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-mia-us4_e066617f-1cb6-46f6-bcc1-b3386afddd0c.jpg?v=1778047073",
+    "https://www.clubllondon.us/products/annie-bottle-green-satin-bardot-maxi-dress-with-split-wrap-skirt-cl136097047": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_2_q5dhi.jpg?v=1745923170",
+    "https://www.clubllondon.us/products/tullia-navy-cinched-waist-a-line-midi-dress-with-halter-neckline-cl138695010": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13869501006_ECM_HR_CL138695010_Auburn_Navy_7297.jpg?v=1790086883",
+    "https://www.clubllondon.us/products/vicky-white-high-neck-midi-dress-with-puff-sleeves-cl136396005": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_tudzo.jpg?v=1751462764",
+    "https://www.ghbass.com/products/men-wilton-monogram-oxford-lace-up-black": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14450006_wilton_mm_black_001-001-034_main_sq_gy.jpg?v=1773204652",
+    "https://www.bostonproper.com/products/sophia-button-up-poplin-shirt-pure-white": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2CG3340_SET_8f61288e-bb79-4a06-9119-70b1affcb518.jpg?v=1797664092",
+    "https://www.bostonproper.com/products/beyond-travel-crop-pant-jet-black": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2CK2220_SET_b9a40ede-6fcd-43ca-aa28-13569cec7d1b.jpg?v=1797664107",
+    "https://www.ninewest.com/products/farella-pointy-toe-pumps-in-gold-velvet-mesh-fnw-n-farella2-gol01": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/1fc858a25ca21bd0cb2c87966d6dd324a535076d.jpg?v=1790168650",
+    "https://www.bonobos.com/products/jetsetter-velvet-blazer-111-black-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SUIT_TAILORED-BLAZER_BSU12565SB6240_1.jpg?v=1789066125",
+    "https://www.bonobos.com/products/jetsetter-stretch-dress-shirt-white-royal-oxford-semi-spread-no-pocket-0": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/DRESS-SHIRT_DRESS-SHIRT_BSH00550SB8120_3_category_84127df4-97b6-47ff-b631-f42d1e0a5abd.jpg?v=1787440974"
+  }
+}

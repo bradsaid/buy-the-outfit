@@ -1,0 +1,167 @@
+{
+  "slug": "breakfast-at-tiffanys",
+  "title": "Breakfast at Tiffany's",
+  "type": "film",
+  "years": "1961",
+  "network": "Paramount Pictures",
+  "costume_designers": ["Edith Head", "Hubert de Givenchy"],
+  "costume_source": "https://www.instyle.com/audrey-hepburn-breakfast-at-tiffanys-black-givenchy-dress-11914267",
+  "wikipedia": "https://en.wikipedia.org/wiki/Breakfast_at_Tiffany%27s_(film)",
+  "looks": [
+    {
+      "celeb": "audrey-hepburn",
+      "character": "Holly Golightly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Opening scene strolling down Fifth Avenue outside Tiffany & Co. with coffee and a pastry.",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Oliver Goldsmith",
+          "name": "Manhattan sunglasses",
+          "color": "Dark Tortoiseshell",
+          "price": "$500 (Dec 2026)",
+          "product_url": "https://us.olivergoldsmith.com/products/manhattan",
+          "alt_urls": [],
+          "image_source": "https://us.olivergoldsmith.com/cdn/shop/files/MANHATTAN2-DARKTORTOISESHELL_1.jpg?crop=center&height=1200&v=1742219118&width=1200",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://us.olivergoldsmith.com/products/manhattan",
+          "source_note": "Oliver Goldsmith official US product page for the Manhattan frame.",
+          "source_quote": "Arguably one of the most famous sunglasses ever worn – The Manhattan is an exact replica of the iconic sunglasses worn by Audrey Hepburn as Holly Golightly in Truman Capote's Breakfast at Tiffany's. Originally designed by Oliver Goldsmith, this frame has gone on to inspire countless interpretations.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "dress",
+          "brand": "Givenchy",
+          "name": "Black boatneck dress",
+          "color": "Black Satin",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/audrey-hepburn-breakfast-at-tiffanys-dresses-vogue-world-2025-hollywood",
+          "source_note": "Vogue, on Audrey Hepburn's Breakfast at Tiffany's Givenchy gown.",
+          "source_quote": "Holly’s now-iconic black boatneck dress hailed from Hubert de Givenchy’s fall 1960 haute couture collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Lavencia | Black Satin Boat Neck Maxi Dress With Back Split",
+            "color": "Black Satin",
+            "price": "$160",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/lavencia-black-satin-wide-neck-maxi-dress-cl137662001",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13766200106_ECM_HR_CL137662001---Lavencia-_-Black-Satin-Wide-Neck-Maxi-Dress-Satin-Wide-Neck-Maxi-Dress-With-Feather-Trim-_-CL138007001---Tervessa-_-Black-Satin-Wide-Neck-Cape-With_93de0e0d-468b-43b3-8127-9f5960ce4770.jpg?v=1776179390"
+          }
+        },
+        {
+          "category": "necklace",
+          "brand": "Givenchy",
+          "name": "Five-strand pearl necklace",
+          "color": "Pearl",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/audrey-hepburn-breakfast-at-tiffanys-dresses-vogue-world-2025-hollywood",
+          "source_note": "Vogue, on the pearl necklace created for the opening Fifth Avenue look.",
+          "source_quote": "Givenchy also created a replica of the five-strand pearl necklace that draped across Hepburn’s collarbone.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "BaubleBar",
+            "name": "Teagan Long Pearl Necklace - Teagan Long Pearl Necklace",
+            "color": "Pearl",
+            "price": "$88",
+            "retailer": "BaubleBar",
+            "product_url": "https://www.baublebar.com/products/teagan-long-pearl-necklace",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/143607_G_03_RS_SQ_2026_09e100fb-9db8-4e55-8813-7c508376869f.jpg?v=1784196734"
+          }
+        },
+        {
+          "category": "gloves",
+          "brand": null,
+          "name": "Black opera gloves",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/audrey-hepburn-breakfast-at-tiffanys-black-givenchy-dress-11914267",
+          "source_note": "InStyle, 'All About Audrey Hepburn's Iconic Breakfast at Tiffany's Dress'.",
+          "source_quote": "The actress’s hair is swooped and swirled atop her head; her neck drips with rows of pearls; her arms are cloaked in black opera gloves, while her eyes are hidden behind oversized tortiseshell shades.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "audrey-hepburn",
+      "character": "Holly Golightly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Final kissing-in-the-rain alley scene searching for Cat with Paul Varjak.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Trench coat",
+          "color": "Beige",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.harpersbazaar.com/fashion/a65875013/burberry-trench-coat/",
+          "source_note": "Harper's Bazaar, 'The Burberry Trench: A Complete History'.",
+          "source_quote": "It would be remiss to write about the trench coat’s most iconic silver screen moments without mentioning Breakfast at Tiffany’s kissing-in-the-rain scene.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Westwind Trench Coat Natural",
+            "color": "Natural Beige",
+            "price": "$105",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/westwind-trench-coat-natural",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-claire-us4_10.jpg?v=1786941011"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "audrey-hepburn",
+      "character": "Holly Golightly",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Cocktail party look in a sleeveless hot pink silk sheath with waist bow.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Hot pink cocktail dress",
+          "color": "Hot Pink",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.christies.com/en/lot/lot-4912626",
+          "source_note": "Christie's auction catalog lot for Audrey Hepburn's Breakfast at Tiffany's hot pink cocktail dress.",
+          "source_quote": "A hot pink cocktail dress worn by Audrey Hepburn as Holly Golightly in Breakfast At Tiffany's, 1961, the knee-length sleeveless dress of hot pink silk, decorated all over with fan-shaped appliqués accented with small rhinestones, with matching pink bow to the waist.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Farrah | Hot Pink High-Neck Draped Mini Dress With Sash",
+            "color": "Hot Pink",
+            "price": "$125",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/farrah-hot-pink-high-neck-draped-mini-dress-with-sash-cl136486322",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13648632206_ECM_HR_CL136486322_-_Farrah_Hot_Pink_High-Neck_Draped_Mini_Dress_With_Sash_2.jpg?v=1773850066"
+          }
+        }
+      ]
+    }
+  ]
+}

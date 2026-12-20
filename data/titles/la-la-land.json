@@ -1,0 +1,201 @@
+{
+  "slug": "la-la-land",
+  "title": "La La Land",
+  "type": "film",
+  "years": "2016",
+  "network": "Summit Entertainment",
+  "costume_designers": ["Mary Zophres"],
+  "costume_source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
+  "wikipedia": "https://en.wikipedia.org/wiki/La_La_Land",
+  "looks": [
+    {
+      "celeb": "emma-stone",
+      "character": "Mia Dolan",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Tap-dancing with Sebastian at dusk in Griffith Park ('A Lovely Night').",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Marigold dress",
+          "color": "Marigold Yellow",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vanityfair.com/hollywood/2017/02/emma-stone-ryan-gosling-la-la-land-costumes",
+          "source_note": "Vanity Fair interview with costume designer Mary Zophres.",
+          "source_quote": "Stone unwittingly inspired another costume—the marigold dress that Mia wears to a pool party and a Griffith Park dance sequence.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Members Only Maxi Dress Yellow Floral",
+            "color": "Yellow Floral",
+            "price": "$99",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/members-only-maxi-dress-yellow-floral",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-mia-us4_e066617f-1cb6-46f6-bcc1-b3386afddd0c.jpg?v=1778047073"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "character": "Mia Dolan",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "First date with Sebastian at the Griffith Observatory planetarium.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Green dress",
+          "color": "Jade Emerald Green",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vanityfair.com/hollywood/2017/02/emma-stone-ryan-gosling-la-la-land-costumes",
+          "source_note": "Vanity Fair interview with Mary Zophres.",
+          "source_quote": "“The dress Emma wears to the planetarium was in the script as green,” said Zophries. “When Damien and I spoke about it in person, we both thought the reference for her costume in the scene should be the green dress that Judy Garland wears in A Star Is Born—it’s just a beautiful jade emerald color.”",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Annie | Bottle Green Satin Bardot Maxi Dress With Split Wrap Skirt",
+            "color": "Bottle Green",
+            "price": "$100",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/annie-bottle-green-satin-bardot-maxi-dress-with-split-wrap-skirt-cl136097047",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_2_q5dhi.jpg?v=1745923170"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "character": "Mia Dolan",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Five years later, walking into Seb's jazz club.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Jason Wu",
+          "name": "Navy halter dress",
+          "color": "Navy",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
+          "source_note": "The Hollywood Reporter interview with Mary Zophres.",
+          "source_quote": "The navy halter dress she wears at the end of movie, that is the one designer dress we used, by Jason Wu.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Auburn | Navy Halter A-Line Midi Dress With Mesh Tie Back Detailing",
+            "color": "Navy",
+            "price": "$165",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/tullia-navy-cinched-waist-a-line-midi-dress-with-halter-neckline-cl138695010",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13869501006_ECM_HR_CL138695010_Auburn_Navy_7297.jpg?v=1790086883"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "character": "Mia Dolan",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Epilogue dream sequence dancing with Sebastian against a starry-night backdrop.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "White dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vanityfair.com/hollywood/2017/02/emma-stone-ryan-gosling-la-la-land-costumes",
+          "source_note": "Vanity Fair interview with Mary Zophres.",
+          "source_quote": "“Emma’s white dress had more volume and a more complicated pattern than her other costumes,” explained Zophries.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Vicky | White High Neck Midi Dress With Puff Sleeves",
+            "color": "White",
+            "price": "$165",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/vicky-white-high-neck-midi-dress-with-puff-sleeves-cl136396005",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_tudzo.jpg?v=1751462764"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "ryan-gosling",
+      "character": "Sebastian Wilder",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Tap-dancing on Mulholland Drive in Griffith Park.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": null,
+          "name": "Two-toned shoes",
+          "color": "Black and White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
+          "source_note": "The Hollywood Reporter interview with Mary Zophres.",
+          "source_quote": "Sebastian’s two-toned shoes really set the tone for his character, in the way that they were a bit retro but whimsical.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "G.H. Bass",
+            "name": "Men's Wilton Monogram Oxford Lace-Up",
+            "color": "Black",
+            "price": "$129.99",
+            "retailer": "G.H. Bass",
+            "product_url": "https://www.ghbass.com/products/men-wilton-monogram-oxford-lace-up-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14450006_wilton_mm_black_001-001-034_main_sq_gy.jpg?v=1773204652"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "character": "Mia Dolan",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Everyday Los Angeles outfit pairing a vintage pink A-line skirt with an H&M top.",
+      "items": [
+        {
+          "category": "top",
+          "brand": "H&M",
+          "name": "Top",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
+          "source_note": "The Hollywood Reporter interview with Mary Zophres.",
+          "source_quote": "We did get some pieces at Playclothes, which is my favorite vintage store in Burbank, including a pink A-line skirt, paired with a top I got at H&M for $5.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

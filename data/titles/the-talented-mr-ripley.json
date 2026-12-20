@@ -1,0 +1,177 @@
+{
+  "slug": "the-talented-mr-ripley",
+  "title": "The Talented Mr. Ripley",
+  "type": "film",
+  "years": "1999",
+  "network": "Paramount Pictures",
+  "costume_designers": ["Ann Roth", "Gary Jones"],
+  "costume_source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Talented_Mr._Ripley_(film)",
+  "looks": [
+    {
+      "celeb": "jude-law",
+      "character": "Dickie Greenleaf",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Italian Riviera leisurewear in Mongibello.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gucci",
+          "name": "Loafers",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+          "source_note": "Vogue, 'A Look Back at the Sublime Summer Style of The Talented Mr. Ripley, 25 Years Later'.",
+          "source_quote": "There’s exceptional menswear, of course—louche shirting, perfectly tailored suits, Gucci loafers, and signet rings, as worn by Law’s Dickie Greenleaf and then Damon’s Tom Ripley, as he adopts his former friend’s identity.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "G.H. Bass",
+            "name": "Men's Larson Weejuns® Penny Loafer",
+            "color": "Black",
+            "price": "$195",
+            "retailer": "G.H. Bass",
+            "product_url": "https://www.ghbass.com/products/men-larson-weejuns-penny-loafer-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14334670_larson_20wj_mm_black_001-001-064_main_sq_gy.jpg?v=1792589843"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jude-law",
+      "character": "Dickie Greenleaf",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Final boat trip in San Remo.",
+      "items": [
+        {
+          "category": "polo",
+          "brand": null,
+          "name": "Black polo",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+          "source_note": "Vogue, 25th anniversary retrospective on The Talented Mr. Ripley.",
+          "source_quote": "Dickie’s final look—a simple, slightly translucent black polo and white trousers rolled up carelessly at the ankles.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Stretch Pique Polo",
+            "color": "Black",
+            "price": "$79",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/stretch-pique-polo-black-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/KNIT-CASUAL-SHIRT_POLO-SHIRT_BKT05474SBK382_1_2cae5566-e8c5-4683-896a-e30fc9a9cd7e.jpg?v=1786019572"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "matt-damon",
+      "character": "Tom Ripley",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Playing piano at a New York society garden party where Herbert Greenleaf mistakes him for a Princeton graduate.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Princeton jacket",
+          "color": "Navy",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/dress-the-part-the-talented-mr-ripley",
+          "source_note": "Vogue, 'Dress the Part: The Talented Mr. Ripley'.",
+          "source_quote": "Tom Ripley (Matt Damon), a bathroom attendant who is just getting by on his unseemly talents (forgery, lying, and impersonation), borrows a man’s Princeton jacket to play the piano at a patrician party in New York City in the late fifties.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Italian Stealth Blazer",
+            "color": "Dark Navy",
+            "price": "$450",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/stealth-blazer-dark-navy-blue-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/BLAZER_TAILORED-BLAZER_BBZ12573SN9515_3_category.jpg?v=1789396048"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "gwyneth-paltrow",
+      "character": "Marge Sherwood",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Grocery shopping in Mongibello.",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Floaty printed skirt",
+          "color": "Floral Print",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+          "source_note": "Vogue, 25th anniversary retrospective on The Talented Mr. Ripley.",
+          "source_quote": "Grocery shopping in a white shirt and floaty printed skirt, accessorized with a basket bag (and a pale blue scarf tied around the hair).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Dreamers Midi Skirt Multi Floral",
+            "color": "Multi Floral",
+            "price": "$59",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/dreamers-midi-skirt-multi-floral",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1-modelinfo-ayla-us2_f4e11faf-241c-47aa-992f-3856dfdc648c.jpg?v=1761890213"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "gwyneth-paltrow",
+      "character": "Marge Sherwood",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Traveling through Italy with Tom in a tailored blue dress and trench coat.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Belted blue dress",
+          "color": "Navy Blue",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/slideshow/sublime-summer-style-of-the-talented-mr-ripley-25-years-later",
+          "source_note": "Vogue, 25th anniversary retrospective on The Talented Mr. Ripley.",
+          "source_quote": "Marge hitches a ride with Tom in a belted blue dress, printed scarf, trench coat, top-handle bag, and sunglasses befitting an Italian movie star.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Hesperia | Navy High-Neck Maxi Dress With Draped-Detailing And Scarf",
+            "color": "Navy",
+            "price": "$185",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/hesperia-navy-high-neck-maxi-dress-with-draped-detailing-and-scarf-cl137573010",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13757301006_CL137573010_image_1.jpg?v=1770976281"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "slug": "saltburn",
+  "title": "Saltburn",
+  "type": "film",
+  "years": "2023",
+  "network": "Amazon MGM Studios",
+  "costume_designers": ["Sophie Canale"],
+  "costume_source": "https://www.vogue.com/article/saltburn-costume-design",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saltburn_(film)",
+  "looks": [
+    {
+      "celeb": "jacob-elordi",
+      "character": "Felix Catton",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Oxford University campus uniform in 2006.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": "Ralph Lauren",
+          "name": "Shirt",
+          "color": "Blue",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/saltburn-costume-design",
+          "source_note": "Vogue, 'How Saltburn Dressed the Rich Kids of 2006'.",
+          "source_quote": "Alongside his wardrobe filled with Ralph Lauren shirts with popped collars, Elordi’s Felix sports an eyebrow piercing at Oxford, something Fennell had to fight the producers for.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Everyday Oxford Shirt",
+            "color": "Ocean Blue",
+            "price": "$89",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/everyday-oxford-shirt-solid-ocean-blue-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/WOVEN-CASUAL-SHIRT_BUTTON-DOWN-WOVEN-SHIRT_BSH01759SB314B_3_category.jpg?v=1793285433"
+          }
+        },
+        {
+          "category": "jeans",
+          "brand": "Abercrombie",
+          "name": "Jeans",
+          "color": "Blue Wash",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.cosmopolitan.com/entertainment/movies/a45823323/saltburn-costume-designer-sophie-canale-interview/",
+          "source_note": "Cosmopolitan interview with Saltburn costume designer Sophie Canale.",
+          "source_quote": "Spoiler alert, Abercrombie jeans were involved.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Gramercy Jean",
+            "color": "Astoria Blue Wash",
+            "price": "$139",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/gramercy-premium-jean-astoria-blue-wash-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/DENIM_DENIM-JEAN_BDB11795SB6228_3_category_5d609ab6-d0db-40f5-beab-4e176d63d25b.jpg?v=1785997487"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "barry-keoghan",
+      "character": "Oliver Quick",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Formal dinner at the Catton family estate.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Rental tuxedo",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/saltburn-costume-design",
+          "source_note": "Vogue, 'How Saltburn Dressed the Rich Kids of 2006'.",
+          "source_quote": "But perhaps nobody reflects their station better than Oliver, who is immediately singled out for his try-hard jacket and clocked for his rental tuxedo.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Empire Stretch Italian Wool Tuxedo Jacket",
+            "color": "Black",
+            "price": "$650",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-jacket-black-peak-lapel-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-BLAZER_BSU11315SB3242_1_8447fa1a-ee4e-4e71-a3a8-91abaad9324d.jpg?v=1786019499"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "rosamund-pike",
+      "character": "Lady Elspeth Catton",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Midsummer Night's Dream birthday party as Queen of the Fairies.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Valentino",
+          "name": "Gold dress",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.cosmopolitan.com/entertainment/movies/a45823323/saltburn-costume-designer-sophie-canale-interview/",
+          "source_note": "Cosmopolitan interview with costume designer Sophie Canale.",
+          "source_quote": "This look is Valentino, and I'd love to know how you landed on this. As the Queen of the Fairies, I just felt like this dress was so strong and powerful, with such a beautiful skirt and there's something so magical about the gold.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Tulia | Gold Sequin High-Neck Maxi Dress",
+            "color": "Gold",
+            "price": "$320",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/tulia-gold-sequin-high-neck-maxi-dress-cl136680059",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_3g169.jpg?v=1762776891"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "rosamund-pike",
+      "character": "Lady Elspeth Catton",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Countryside tailoring at Saltburn.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Alexander McQueen",
+          "name": "Jacket",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.vogue.com/article/saltburn-costume-design",
+          "source_note": "Vogue, 'How Saltburn Dressed the Rich Kids of 2006'.",
+          "source_quote": "Fennell also lent some of her own clothing to the film, including an Alexander McQueen jacket she bought on eBay for £150 that Rosamund Pike’s character, Elspeth, wears.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Chic Modern Double Breasted Blazer Black",
+            "color": "Black",
+            "price": "$74.98",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/chic-modern-double-breasted-blazer-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DF9520_SET_d9c40c8c-6ff5-4fdb-b485-bdfbad7302bf.jpg?v=1797664666"
+          }
+        }
+      ]
+    }
+  ]
+}

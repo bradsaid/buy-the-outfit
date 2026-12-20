@@ -306,7 +306,7 @@
     },
     {
       "from": "/brands/carolina-herrera/",
-      "to": "/brands/"
+      "to": "/celebrities/kate-hudson/"
     },
     {
       "from": "/brands/chopard/",
@@ -370,7 +370,7 @@
     },
     {
       "from": "/brands/gucci/",
-      "to": "/brands/"
+      "to": "/celebrities/jude-law/"
     },
     {
       "from": "/brands/hermes/",
@@ -475,10 +475,6 @@
     {
       "from": "/brands/rabanne/",
       "to": "/celebrities/anne-hathaway/"
-    },
-    {
-      "from": "/brands/ralph-lauren/",
-      "to": "/celebrities/zendaya/"
     },
     {
       "from": "/brands/roberto-cavalli/",

@@ -1,0 +1,212 @@
+{
+  "slug": "barbie",
+  "title": "Barbie",
+  "type": "film",
+  "years": "2023",
+  "network": "Warner Bros.",
+  "costume_designers": ["Jacqueline Durran"],
+  "costume_source": "https://www.vogue.com/article/barbie-costumes-jacqueline-durran",
+  "wikipedia": "https://en.wikipedia.org/wiki/Barbie_(film)",
+  "looks": [
+    {
+      "celeb": "margot-robbie",
+      "character": "Stereotypical Barbie",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Weird Barbie offers her a choice between a pink high heel and flat sandals representing the real world.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Birkenstock",
+          "name": "Arizona sandals",
+          "color": "Taupe Suede",
+          "price": "$155 (Dec 2026)",
+          "product_url": "https://www.birkenstock.com/us/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html",
+          "alt_urls": [],
+          "image_source": "https://www.birkenstock.com/on/demandware.static/-/Sites-master-catalog-amer/default/dw266e1229/951301/951301.jpg",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.yahoo.com/lifestyle/birkenstock-riding-high-searches-soar-143114021.html",
+          "original_publisher": "Footwear News",
+          "source_note": "Footwear News (via Yahoo Lifestyle), on Birkenstock Arizona searches following Barbie.",
+          "source_quote": "Choose between staying in the perfect world of Barbieland, represented by a pair of sparkly high-heeled pink pumps, or, pick Birkenstock sandals, representing the real world to remedy Barbie's existential crisis. According to Lyst, the movie moment sparked a 110% increase on searches for Birkenstock Arizonas following its release.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "character": "Stereotypical Barbie",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Starting her Perfect Day in Barbie Land.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Pink gingham sundress",
+          "color": "Pink and White Gingham",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/barbie-costumes-jacqueline-durran",
+          "source_note": "Vogue, exclusive interview with costume designer Jacqueline Durran.",
+          "source_quote": "Barbie starts her Perfect Day in a pink gingham sundress.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Beginning Boutique",
+            "name": "Raldo Pink Gingham Playsuit",
+            "color": "Pink Gingham",
+            "price": "$89.99",
+            "retailer": "Beginning Boutique US",
+            "product_url": "https://www.beginningboutique.com/products/raldo-pink-gingham-playsuit",
+            "image_source": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/Raldo-Pink-Gingham-Playsuit-1.jpg?v=1788914507"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "character": "Stereotypical Barbie",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Dressing up in archival Chanel tailoring and accessories.",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Chanel",
+          "name": "Vintage pink blazer",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.elle.com/culture/movies-tv/a44653195/barbie-chanel-collaboration/",
+          "source_note": "Elle, 'See Every Outfit Chanel Made for Margot Robbie's Barbie Movie'.",
+          "source_quote": "While her wardrobe spanned Schiaparelli couture, Moschino, and vintage Versace, her Chanel looks included a yellow tweed suit and a vintage pink blazer (at the airport, no less).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Hardware Trimmed Double Breasted Modern Blazer Foxglove",
+            "color": "Foxglove Pink",
+            "price": "$89.99",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/hardware-trimmed-double-breasted-modern-blazer-foxglove",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DN3870_SET_7e291f69-01a6-43ea-9e51-f2294a413b55.jpg?v=1797664786"
+          }
+        },
+        {
+          "category": "bag",
+          "brand": "Chanel",
+          "name": "Bag",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.popsugar.com/fashion/barbie-movie-costume-designer-interview-49231977",
+          "source_note": "PopSugar interview with Jacqueline Durran on Chanel's five looks and accessories for Barbie.",
+          "source_quote": "Chanel provided five costumes for the movie that Margot wore, including the pink dress with the necklace and bag that is obviously Chanel, along with the ski suits when they're on the snowmobile.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "JW PEI",
+            "name": "Vivian Faux Suede Quilted Shoulder Bag - Pink",
+            "color": "Pink",
+            "price": "$159",
+            "retailer": "JW PEI",
+            "product_url": "https://www.jwpei.com/products/vivian-faux-suede-quilted-shoulder-bag-pink",
+            "image_source": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/1774954569923-6w1wiueuaip.jpg?v=1775199773"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "character": "Stereotypical Barbie",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Her final transformation from doll to human in a softer, bias-cut silhouette.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Yellow dress",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.popsugar.com/fashion/barbie-movie-costume-designer-interview-49231977",
+          "source_note": "PopSugar interview with Jacqueline Durran.",
+          "source_quote": "Her yellow dress in the last scene also points to her transformation from a Barbie doll to a human.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Nyomi | Lemon Satin Halter-Neck Midi-Dress",
+            "color": "Lemon Yellow",
+            "price": "$225",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/nyomi-lemon-satin-halter-neck-midi-dress-cl137688124",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13768812406_CL137688124---Nyomi---Lemon-Satin-Halter-Neck-Midi-Dress---148.jpg?v=1775830048"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "margot-robbie",
+      "character": "Stereotypical Barbie",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Opening homage to the original 1959 Barbie doll.",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": null,
+          "name": "Black-and-white striped one-piece swimsuit",
+          "color": "Black and White Stripe",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.popsugar.com/fashion/barbie-movie-costume-designer-interview-49231977",
+          "source_note": "PopSugar interview with Jacqueline Durran.",
+          "source_quote": "Above: Margot Robbie wears a re-creation of the iconic 1959 doll dressed in a black-and-white striped one-piece swimsuit, red lipstick, white sunglasses, and heels.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "ryan-gosling",
+      "character": "Ken",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Snowmobile journey between Barbie Land and the Real World.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Chanel",
+          "name": "Ski suit",
+          "color": "Black and White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.popsugar.com/fashion/barbie-movie-costume-designer-interview-49231977",
+          "source_note": "PopSugar interview with costume designer Jacqueline Durran.",
+          "source_quote": "Chanel provided five costumes for the movie that Margot wore, including the pink dress with the necklace and bag that is obviously Chanel, along with the ski suits when they're on the snowmobile.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

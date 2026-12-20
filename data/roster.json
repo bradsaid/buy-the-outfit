@@ -2361,6 +2361,78 @@
       "fashion_fit": "high",
       "why": "American Psycho. British GQ names the Oliver Peoples glasses and the Rolex Datejust.",
       "recent_titles": []
+    },
+    {
+      "rank": 190,
+      "slug": "audrey-hepburn",
+      "name": "Audrey Hepburn",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Audrey Hepburn classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 191,
+      "slug": "rosamund-pike",
+      "name": "Rosamund Pike",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Rosamund Pike classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 30,
+      "slug": "jude-law",
+      "name": "Jude Law",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Jude Law classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 31,
+      "slug": "matt-damon",
+      "name": "Matt Damon",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Matt Damon classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 32,
+      "slug": "matthew-mcconaughey",
+      "name": "Matthew McConaughey",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Matthew McConaughey classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 192,
+      "slug": "uma-thurman",
+      "name": "Uma Thurman",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Uma Thurman classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 33,
+      "slug": "john-travolta",
+      "name": "John Travolta",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "John Travolta classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 34,
+      "slug": "samuel-l-jackson",
+      "name": "Samuel L. Jackson",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Samuel L. Jackson classic movie wardrobe.",
+      "recent_titles": []
     }
   ]
 }

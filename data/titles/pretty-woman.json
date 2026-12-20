@@ -1,0 +1,181 @@
+{
+  "slug": "pretty-woman",
+  "title": "Pretty Woman",
+  "type": "film",
+  "years": "1990",
+  "network": "Touchstone Pictures",
+  "costume_designers": ["Marilyn Vance"],
+  "costume_source": "https://www.vogue.com/article/pretty-woman-35-year-anniversary-costume-design",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pretty_Woman",
+  "looks": [
+    {
+      "celeb": "julia-roberts",
+      "character": "Vivian Ward",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Attending La Traviata at the San Francisco Opera with Edward.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Off-the-shoulder red gown",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.elle.com/culture/movies-tv/interviews/a10996/happy-birthday-pretty-woman-437978/",
+          "source_note": "Elle interview with costume designer Marilyn Vance.",
+          "source_quote": "The woman who took Vivian from thigh-high patent boots to a floor-sweeping, off-the-shoulder red gown, Vance, a Brooklyn native who now resides in Los Angeles, not only styled the clothing you see in Pretty Woman, she also designed, selected all fabrics, and took Haute Couture care of every outfit's every single stitch.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Law of Attraction | Red Bardot Draped Split Maxi Dress",
+            "color": "Red",
+            "price": "$115",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/law-of-attraction-red-bardot-draped-split-maxi-dress-cl124662004",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL12466200404_ChatGPT_Image_Jul_23_2026_11_35_29_AM.png?v=1784880079"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "julia-roberts",
+      "character": "Vivian Ward",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Attending the polo match in Beverly Hills.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Silk brown polka-dot midi dress",
+          "color": "Brown and White Polka Dot",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/pretty-woman-35-year-anniversary-costume-design",
+          "source_note": "Vogue, '35 Years Later, Pretty Woman Still Features the Most Iconic Movie-Makeover Wardrobe'.",
+          "source_quote": "The silk brown polka-dot midi dress she wears to a derby?",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Jorjana Maxi Dress Brown / White Polka Dot",
+            "color": "Brown / White Polka Dot",
+            "price": "$22.50",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/jorjana-polka-maxi-dress-brown-white",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-rino-us4_a776a0bb-d75a-4af5-8ba7-bea9d8b02cee.jpg?v=1759368780"
+          }
+        },
+        {
+          "category": "shoes",
+          "brand": "Chanel",
+          "name": "Heels",
+          "color": "White and Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.elle.com/culture/movies-tv/interviews/a10996/happy-birthday-pretty-woman-437978/",
+          "source_note": "Elle interview with Marilyn Vance.",
+          "source_quote": "Aside from a pair of Chanel heels and the tie Vivian wears (with nothing else) to greet Edward with when he returns to the hotel after work, Vance and her team created every last one of the iconic fashion moments in the Oscar-nominated film.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "julia-roberts",
+      "character": "Vivian Ward",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Opening Hollywood Boulevard look when Vivian first meets Edward.",
+      "items": [
+        {
+          "category": "boots",
+          "brand": "NaNa",
+          "name": "Boots",
+          "color": "Black Patent",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/pretty-woman-35-year-anniversary-costume-design",
+          "source_note": "Vogue, quoting Marilyn Vance on ordering the thigh-high boots from NaNa.",
+          "source_quote": "“The boots I did buy—I had to order them from a store called NaNa in Chelsea, England,” says Vance.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Nine West",
+            "name": "Allair Over the Knee Boots",
+            "color": "Black",
+            "price": "$179.99",
+            "retailer": "Nine West",
+            "product_url": "https://www.ninewest.com/products/allair-over-the-knee-boots-in-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/91902616f16eeed3d41d7dd326cf0a70069aef85.jpg?v=1772823687"
+          }
+        },
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Oversized tuxedo jacket",
+          "color": "Red",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.elle.com/culture/movies-tv/interviews/a10996/happy-birthday-pretty-woman-437978/",
+          "source_note": "Elle interview with Marilyn Vance.",
+          "source_quote": "Well, in that first outfit of Julia's, she's wearing on oversized tuxedo jacket.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Beyond Travel Tailored Single Button Blazer French Kiss",
+            "color": "Red",
+            "price": "$69.99",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/beyond-travel-tailored-single-button-blazer-french-kiss",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DL3810_SET_d2e08356-e20f-404f-ade0-ce69d3671427.jpg?v=1797664844"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "julia-roberts",
+      "character": "Vivian Ward",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "First morning shopping on Rodeo Drive.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Baggy white dress shirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/pretty-woman-35-year-anniversary-costume-design",
+          "source_note": "Vogue, '35 Years Later, Pretty Woman Still Features the Most Iconic Movie-Makeover Wardrobe'.",
+          "source_quote": "Ditto goes for the baggy white dress shirt that Vivian throws over her bodycon mini dress.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Lift Off Button Up Top White",
+            "color": "White",
+            "price": "$29",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/lift-off-button-up-top-white",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-mia-us4_f90c4091-4af5-4b32-9578-3c703c2b9861.jpg?v=1778042269"
+          }
+        }
+      ]
+    }
+  ]
+}

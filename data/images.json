@@ -2800,6 +2800,251 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/1543/8719/files/PF_MustLoveDogs_Indigo_LongSet_PJ07DO-IN_01.jpg?v=1762199579",
       "fetched": "2026-12-19"
+    },
+    "https://www.birkenstock.com/us/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html": {
+      "image": "products/birkenstock-arizona-sandals-d7fba9.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.birkenstock.com/on/demandware.static/-/Sites-master-catalog-amer/default/dw266e1229/951301/951301.jpg",
+      "fetched": "2026-12-19"
+    },
+    "https://www.beginningboutique.com/products/raldo-pink-gingham-playsuit": {
+      "image": "products/beginning-boutique-raldo-pink-gingham-playsuit-21373b.jpg",
+      "w": 387,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/Raldo-Pink-Gingham-Playsuit-1.jpg?v=1788914507",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bostonproper.com/products/hardware-trimmed-double-breasted-modern-blazer-foxglove": {
+      "image": "products/boston-proper-hardware-trimmed-double-breasted-modern-blazer-f14a8f.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DN3870_SET_7e291f69-01a6-43ea-9e51-f2294a413b55.jpg?v=1797664786",
+      "fetched": "2026-12-19"
+    },
+    "https://www.jwpei.com/products/vivian-faux-suede-quilted-shoulder-bag-pink": {
+      "image": "products/jw-pei-vivian-faux-suede-quilted-shoulder-bag-pink-c81798.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/1774954569923-6w1wiueuaip.jpg?v=1775199773",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/nyomi-lemon-satin-halter-neck-midi-dress-cl137688124": {
+      "image": "products/club-l-london-nyomi-lemon-satin-halter-neck-midi-dress-1797cf.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13768812406_CL137688124---Nyomi---Lemon-Satin-Halter-Neck-Midi-Dress---148.jpg?v=1775830048",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/lavencia-black-satin-wide-neck-maxi-dress-cl137662001": {
+      "image": "products/club-l-london-lavencia-black-satin-boat-neck-maxi-dress-with-22072a.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13766200106_ECM_HR_CL137662001---Lavencia-_-Black-Satin-Wide-Neck-Maxi-Dress-Satin-Wide-Neck-Maxi-Dress-With-Feather-Trim-_-CL138007001---Tervessa-_-Black-Satin-Wide-Neck-Cape-With_93de0e0d-468b-43b3-8127-9f5960ce4770.jpg?v=1776179390",
+      "fetched": "2026-12-19"
+    },
+    "https://www.baublebar.com/products/teagan-long-pearl-necklace": {
+      "image": "products/baublebar-teagan-long-pearl-necklace-teagan-long-pearl-neckl-072222.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/143607_G_03_RS_SQ_2026_09e100fb-9db8-4e55-8813-7c508376869f.jpg?v=1784196734",
+      "fetched": "2026-12-19"
+    },
+    "https://us.princesspolly.com/products/westwind-trench-coat-natural": {
+      "image": "products/princess-polly-westwind-trench-coat-natural-33daf4.jpg",
+      "w": 443,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-claire-us4_10.jpg?v=1786941011",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/farrah-hot-pink-high-neck-draped-mini-dress-with-sash-cl136486322": {
+      "image": "products/club-l-london-farrah-hot-pink-high-neck-draped-mini-dress-wi-8fbee2.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13648632206_ECM_HR_CL136486322_-_Farrah_Hot_Pink_High-Neck_Draped_Mini_Dress_With_Sash_2.jpg?v=1773850066",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/law-of-attraction-red-bardot-draped-split-maxi-dress-cl124662004": {
+      "image": "products/club-l-london-law-of-attraction-red-bardot-draped-split-maxi-6036ef.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL12466200404_ChatGPT_Image_Jul_23_2026_11_35_29_AM.png?v=1784880079",
+      "fetched": "2026-12-19"
+    },
+    "https://us.princesspolly.com/products/jorjana-polka-maxi-dress-brown-white": {
+      "image": "products/princess-polly-jorjana-maxi-dress-brown-white-polka-dot-a7f4cf.jpg",
+      "w": 443,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-rino-us4_a776a0bb-d75a-4af5-8ba7-bea9d8b02cee.jpg?v=1759368780",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bostonproper.com/products/beyond-travel-tailored-single-button-blazer-french-kiss": {
+      "image": "products/boston-proper-beyond-travel-tailored-single-button-blazer-fr-e6aca8.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DL3810_SET_d2e08356-e20f-404f-ade0-ce69d3671427.jpg?v=1797664844",
+      "fetched": "2026-12-19"
+    },
+    "https://us.princesspolly.com/products/lift-off-button-up-top-white": {
+      "image": "products/princess-polly-lift-off-button-up-top-white-fe3d53.jpg",
+      "w": 443,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-mia-us4_f90c4091-4af5-4b32-9578-3c703c2b9861.jpg?v=1778042269",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bonobos.com/products/everyday-oxford-shirt-solid-ocean-blue-0": {
+      "image": "products/bonobos-everyday-oxford-shirt-98256d.jpg",
+      "w": 397,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/WOVEN-CASUAL-SHIRT_BUTTON-DOWN-WOVEN-SHIRT_BSH01759SB314B_3_category.jpg?v=1793285433",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bonobos.com/products/gramercy-premium-jean-astoria-blue-wash-0": {
+      "image": "products/bonobos-gramercy-jean-be56ec.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/DENIM_DENIM-JEAN_BDB11795SB6228_3_category_5d609ab6-d0db-40f5-beab-4e176d63d25b.jpg?v=1785997487",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/tulia-gold-sequin-high-neck-maxi-dress-cl136680059": {
+      "image": "products/club-l-london-tulia-gold-sequin-high-neck-maxi-dress-5c887d.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_3g169.jpg?v=1762776891",
+      "fetched": "2026-12-19"
+    },
+    "https://www.ghbass.com/products/men-larson-weejuns-penny-loafer-black": {
+      "image": "products/g-h-bass-men-s-larson-weejuns-penny-loafer-2ad69b.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14334670_larson_20wj_mm_black_001-001-064_main_sq_gy.jpg?v=1792589843",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bonobos.com/products/stretch-pique-polo-black-0": {
+      "image": "products/bonobos-stretch-pique-polo-72197e.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/KNIT-CASUAL-SHIRT_POLO-SHIRT_BKT05474SBK382_1_2cae5566-e8c5-4683-896a-e30fc9a9cd7e.jpg?v=1786019572",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bonobos.com/products/stealth-blazer-dark-navy-blue-0": {
+      "image": "products/bonobos-italian-stealth-blazer-2d9440.jpg",
+      "w": 397,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/BLAZER_TAILORED-BLAZER_BBZ12573SN9515_3_category.jpg?v=1789396048",
+      "fetched": "2026-12-19"
+    },
+    "https://us.princesspolly.com/products/dreamers-midi-skirt-multi-floral": {
+      "image": "products/princess-polly-dreamers-midi-skirt-multi-floral-e38358.jpg",
+      "w": 443,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/1-modelinfo-ayla-us2_f4e11faf-241c-47aa-992f-3856dfdc648c.jpg?v=1761890213",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/hesperia-navy-high-neck-maxi-dress-with-draped-detailing-and-scarf-cl137573010": {
+      "image": "products/club-l-london-hesperia-navy-high-neck-maxi-dress-with-draped-b76cdb.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13757301006_CL137573010_image_1.jpg?v=1770976281",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/francoise-lemon-cowl-neck-backless-maxi-dress-with-lace-insert-cl128401337": {
+      "image": "products/club-l-london-francoise-lemon-cowl-neck-backless-maxi-dress--9bacde.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_mt243.jpg?v=1736871016",
+      "fetched": "2026-12-19"
+    },
+    "https://www.baublebar.com/products/bennett-18k-gold-tennis-necklace": {
+      "image": "products/baublebar-billie-18k-gold-tennis-necklace-18k-gold-plated-st-d6b197.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/137552_SS_01_RS_SQ_2026_8c807943-aad2-4dc0-87e6-a219635c616c.jpg?v=1784196622",
+      "fetched": "2026-12-19"
+    },
+    "https://us.princesspolly.com/products/morganne-halter-plunge-midi-dress-butter": {
+      "image": "products/princess-polly-morganne-halter-plunge-midi-dress-butter-2c9d4e.jpg",
+      "w": 443,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-paris-us2_80ea9560-2d2d-4f69-961a-b169131b5b95.jpg?v=1773963808",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-pant-black-0": {
+      "image": "products/bonobos-empire-stretch-italian-wool-tuxedo-pant-ad9094.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-PANT_BSB11235SB3242_1_537d1753-21c9-4a52-89f9-648d003839df.jpg?v=1786016799",
+      "fetched": "2026-12-19"
+    },
+    "https://us.princesspolly.com/products/members-only-maxi-dress-yellow-floral": {
+      "image": "products/princess-polly-members-only-maxi-dress-yellow-floral-4231b5.jpg",
+      "w": 443,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-mia-us4_e066617f-1cb6-46f6-bcc1-b3386afddd0c.jpg?v=1778047073",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/annie-bottle-green-satin-bardot-maxi-dress-with-split-wrap-skirt-cl136097047": {
+      "image": "products/club-l-london-annie-bottle-green-satin-bardot-maxi-dress-wit-015577.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_2_q5dhi.jpg?v=1745923170",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/tullia-navy-cinched-waist-a-line-midi-dress-with-halter-neckline-cl138695010": {
+      "image": "products/club-l-london-auburn-navy-halter-a-line-midi-dress-with-mesh-b515bf.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13869501006_ECM_HR_CL138695010_Auburn_Navy_7297.jpg?v=1790086883",
+      "fetched": "2026-12-19"
+    },
+    "https://www.clubllondon.us/products/vicky-white-high-neck-midi-dress-with-puff-sleeves-cl136396005": {
+      "image": "products/club-l-london-vicky-white-high-neck-midi-dress-with-puff-sle-6ce18f.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_tudzo.jpg?v=1751462764",
+      "fetched": "2026-12-19"
+    },
+    "https://www.ghbass.com/products/men-wilton-monogram-oxford-lace-up-black": {
+      "image": "products/g-h-bass-men-s-wilton-monogram-oxford-lace-up-c9584f.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14450006_wilton_mm_black_001-001-034_main_sq_gy.jpg?v=1773204652",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bostonproper.com/products/sophia-button-up-poplin-shirt-pure-white": {
+      "image": "products/boston-proper-sophia-button-up-poplin-shirt-pure-white-e6670a.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2CG3340_SET_8f61288e-bb79-4a06-9119-70b1affcb518.jpg?v=1797664092",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bostonproper.com/products/beyond-travel-crop-pant-jet-black": {
+      "image": "products/boston-proper-beyond-travel-crop-pant-jet-black-d8168b.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2CK2220_SET_b9a40ede-6fcd-43ca-aa28-13569cec7d1b.jpg?v=1797664107",
+      "fetched": "2026-12-19"
+    },
+    "https://www.ninewest.com/products/farella-pointy-toe-pumps-in-gold-velvet-mesh-fnw-n-farella2-gol01": {
+      "image": "products/nine-west-farella-pointy-toe-pumps-80f915.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/1fc858a25ca21bd0cb2c87966d6dd324a535076d.jpg?v=1790168650",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bonobos.com/products/jetsetter-velvet-blazer-111-black-0": {
+      "image": "products/bonobos-jetsetter-velvet-blazer-2f8f6b.jpg",
+      "w": 397,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SUIT_TAILORED-BLAZER_BSU12565SB6240_1.jpg?v=1789066125",
+      "fetched": "2026-12-19"
+    },
+    "https://www.bonobos.com/products/jetsetter-stretch-dress-shirt-white-royal-oxford-semi-spread-no-pocket-0": {
+      "image": "products/bonobos-jetsetter-stretch-dress-shirt-7b43bf.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/DRESS-SHIRT_DRESS-SHIRT_BSH00550SB8120_3_category_84127df4-97b6-47ff-b631-f42d1e0a5abd.jpg?v=1787440974",
+      "fetched": "2026-12-19"
     }
   },
   "failed": {

@@ -1,0 +1,167 @@
+{
+  "slug": "how-to-lose-a-guy-in-10-days",
+  "title": "How to Lose a Guy in 10 Days",
+  "type": "film",
+  "years": "2003",
+  "network": "Paramount Pictures",
+  "costume_designers": ["Karen Patch"],
+  "costume_source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
+  "wikipedia": "https://en.wikipedia.org/wiki/How_to_Lose_a_Guy_in_10_Days",
+  "looks": [
+    {
+      "celeb": "kate-hudson",
+      "character": "Andie Anderson",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The DeLauer Diamonds gala where Andie descends the staircase in the yellow satin gown and Isadora necklace.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Carolina Herrera",
+          "name": "Yellow dress",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
+          "source_note": "Vanity Fair, 20th anniversary oral history of How to Lose a Guy in 10 Days.",
+          "source_quote": "Andie’s iconic dress, seen on the movie poster as well as in the film, was yellow because of the diamond necklace she wears during the DeLauer gala. [Karen] worked with the [Carolina] Herrera team to create something that she felt was timeless, classic, and clean.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Francoise | Lemon Cowl Neck Backless Maxi Dress With Lace Insert",
+            "color": "Lemon Yellow",
+            "price": "$145",
+            "retailer": "Club L London US",
+            "product_url": "https://www.clubllondon.us/products/francoise-lemon-cowl-neck-backless-maxi-dress-with-lace-insert-cl128401337",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_0_mt243.jpg?v=1736871016"
+          }
+        },
+        {
+          "category": "necklace",
+          "brand": "Harry Winston",
+          "name": "Diamond necklace",
+          "color": "Yellow Diamond",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
+          "source_note": "Vanity Fair oral history, with director Donald Petrie confirming Harry Winston provided the jewels and guards.",
+          "source_quote": "Andie’s iconic dress, seen on the movie poster as well as in the film, was yellow because of the diamond necklace she wears during the DeLauer gala. The security guards that you see on camera are real security guards [from] Harry Winston.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "BaubleBar",
+            "name": "Billie 18K Gold Tennis Necklace - 18K Gold Plated Sterling Silver",
+            "color": "Gold",
+            "price": "$165",
+            "retailer": "BaubleBar",
+            "product_url": "https://www.baublebar.com/products/bennett-18k-gold-tennis-necklace",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/137552_SS_01_RS_SQ_2026_8c807943-aad2-4dc0-87e6-a219635c616c.jpg?v=1784196622"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "character": "Andie Anderson",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Arriving at Ben's apartment with the love fern.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Polka-dot dress",
+          "color": "Black and White Polka Dot",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.popsugar.com/fashion/andie-anderson-style-how-to-lose-guy-in-10-days-48345704",
+          "source_note": "PopSugar, 'Kate Hudson's Best Outfits in How to Lose a Guy in 10 Days'.",
+          "source_quote": "How adorable is Andie's breezy polka-dot dress and, of course, the infamous love fern?",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Down With Love Asymmetrical Midi Dress Black / White Polka Dot",
+            "color": "Black / White Polka Dot",
+            "price": "$99",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/down-with-love-asymmetrical-midi-dress-black-white-polka",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-ali-us4.jpg?v=1778211686"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "character": "Andie Anderson",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Early-2000s daytime look in Manhattan.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Halterneck wrap dress",
+          "color": "Butter Yellow",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.popsugar.com/fashion/andie-anderson-style-how-to-lose-guy-in-10-days-48345704",
+          "source_note": "PopSugar, 'Kate Hudson's Best Outfits in How to Lose a Guy in 10 Days'.",
+          "source_quote": "Andie's halterneck wrap dress is making a major comeback this summer.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Morganne Halter Plunge Midi Dress Butter",
+            "color": "Butter Yellow",
+            "price": "$44.50",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/morganne-halter-plunge-midi-dress-butter",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-paris-us2_80ea9560-2d2d-4f69-961a-b169131b5b95.jpg?v=1773963808"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "matthew-mcconaughey",
+      "character": "Benjamin Barry",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "DeLauer Diamonds gala and iconic back-to-back poster pose.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Classic black tux",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
+          "source_note": "Vanity Fair oral history, quoting Matthew McConaughey.",
+          "source_quote": "She’s in that long, elegant, yellow dress, and I’m in a classic black tux, back to back.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Empire Stretch Italian Wool Tuxedo Pant",
+            "color": "Black",
+            "price": "$250",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-pant-black-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-PANT_BSB11235SB3242_1_537d1753-21c9-4a52-89f9-648d003839df.jpg?v=1786016799"
+          }
+        }
+      ]
+    }
+  ]
+}
