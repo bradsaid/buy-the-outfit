@@ -69,9 +69,11 @@ for (const file of files) {
       if (o['@type'] === 'Product') {
         products++;
         if (!o.name) fail(file, `Product without a name at ${where}`);
+        if (!o.description || !String(o.description).trim()) fail(file, `Product without a description (${o.name})`);
         const anchor = String(o.url || '').split('#')[1];
         if (!anchor || !idSet.has(anchor)) fail(file, `Product anchor #${anchor} isn't on the page (${o.name})`);
-        if (o.image && !/^https:\/\/celeboutfitlist\.com\//.test(Array.isArray(o.image) ? o.image[0] : o.image)) fail(file, `Product image is not an absolute site URL (${o.name})`);
+        if (!o.image) fail(file, `Product without an image (${o.name})`);
+        else if (!/^https:\/\/celeboutfitlist\.com\//.test(Array.isArray(o.image) ? o.image[0] : o.image)) fail(file, `Product image is not an absolute site URL (${o.name})`);
         if (o.brand && (o.brand['@type'] !== 'Brand' || !o.brand.name)) fail(file, `Product brand is not a Brand (${o.name})`);
         const offer = o.offers;
         if (!offer || offer['@type'] !== 'Offer') fail(file, `Product without an Offer (${o.name})`);

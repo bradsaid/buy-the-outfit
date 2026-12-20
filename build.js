@@ -888,15 +888,22 @@ ${body}
     creator: { '@type': 'Person', name: ph.artist }, creditText: `${ph.artist} via Wikimedia Commons`,
     license: ph.license_url || undefined, acquireLicensePage: ph.file_page,
   });
-  // A piece as a Product when it has a numeric USD price and a store URL. Otherwise it stays a
-  // named Thing in the ItemList, so Google never sees a Product without offers.
+  // A piece as a Product when it has a numeric USD price, a store URL, and a local product photo.
+  // Otherwise it stays a named Thing in the ItemList, so Google never sees a Product without
+  // offers or an image. Description is a plain factual line, never HTML.
+  const productDescription = (it) => {
+    const raw = String(it.note || '').trim() || [it.color, it.brandName, it.name || CATS[it.category]].filter(Boolean).join(' ');
+    return raw.replace(/<[^>]+>/g, ' ').replace(/[*_`#]+/g, ' ').replace(/\s+/g, ' ').trim();
+  };
   const productLd = (it, pagePath) => {
     const price = priceOf(it);
     const shop = it.shop || (isHttp(it.product_url) ? it.product_url : null);
-    if (!price || !shop) return null;
+    if (!price || !shop || !it.img) return null;
+    const description = productDescription(it);
     return clean({
       '@type': 'Product', name: it.name || CATS[it.category], brand: it.brandName ? { '@type': 'Brand', name: it.brandName } : undefined,
-      color: it.color || undefined, category: CATS[it.category], image: it.img ? abs('/assets/' + it.img.image) : undefined,
+      description: description || undefined,
+      color: it.color || undefined, category: CATS[it.category], image: abs('/assets/' + it.img.image),
       url: `${abs(pagePath)}#${it.anchor}`,
       offers: {
         '@type': 'Offer', priceCurrency: 'USD', price,
