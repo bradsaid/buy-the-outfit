@@ -1,0 +1,173 @@
+{
+  "slug": "the-crown",
+  "title": "The Crown",
+  "type": "series",
+  "years": "2016–2023",
+  "network": "Netflix",
+  "costume_designers": [
+    "Michele Clapton",
+    "Jane Petrie",
+    "Amy Roberts"
+  ],
+  "costume_source": "https://www.harpersbazaar.com/culture/film-tv/a46117580/the-crown-season-six-costume-design-interview/",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Crown_(TV_series)",
+  "looks": [
+    {
+      "celeb": "emma-corrin",
+      "character": "Princess Diana",
+      "season": 4,
+      "episode": 3,
+      "episode_title": "Fairytale",
+      "scene": "Attending a polo match during her engagement in Season 4.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "Warm & Wonderful",
+          "name": "Sheep sweater",
+          "color": "Diana Red",
+          "price": "$328 (Dec 2026)",
+          "product_url": "https://rowingblazers.com/products/womens-wool-sheep-sweater-wwfw23w1502",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/1770/6343/files/WWFW23W1502RED-39.jpg?v=1789418680",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://www.townandcountrymag.com/style/fashion-trends/a34679716/princess-diana-the-crown-season-4-outfits/",
+          "source_note": "Town & Country breakdown of Princess Diana's Season 4 outfits and the Rowing Blazers x Warm & Wonderful official re-edition.",
+          "source_quote": "Recreate this look with Rowing Blazers' sheep sweater (a recreation of the Warm & Wonderful original she wore in 1979)",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "emma-corrin",
+      "character": "Princess Diana",
+      "season": 4,
+      "episode": 2,
+      "episode_title": "The Balmoral Test",
+      "scene": "Country estate outing with the royal family at Balmoral.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Barbour",
+          "name": "Signature jacket",
+          "color": "Sage",
+          "price": "$415 (Dec 2026)",
+          "product_url": "https://tnuck.com/products/sage-beadnell-wax-jacket",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/807424_01_ebedd64f-6ba0-4650-adf1-290e39aa19ec.jpg?v=1789753528",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.townandcountrymag.com/style/fashion-trends/a34679716/princess-diana-the-crown-season-4-outfits/",
+          "source_note": "Town & Country guide to Diana's Balmoral country look in Season 4 of The Crown.",
+          "source_quote": "Prepare for your (hopefully less stressful) outing with a signature Barbour jacket, black jeans, boots to bear the elements",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "elizabeth-debicki",
+      "character": "Princess Diana",
+      "season": 5,
+      "episode": 5,
+      "episode_title": "The Way Ahead",
+      "scene": "Arriving at the Serpentine Gallery gala in London.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Revenge Dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.harpersbazaar.com/fashion/a41995614/diana-revenge-dress-the-crown/",
+          "source_note": "Harper's Bazaar analysis of The Crown Season 5's line-for-line recreation of Diana's Revenge Dress.",
+          "source_quote": "Her role in this episode is boiled down to her most infamous look of all: the Revenge Dress. On The Crown, the dress is well executed, as a nearly line-for-line copy.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Adrietta Long Sleeve Off Shoulder Mini Dress",
+            "color": "Black",
+            "price": "$75",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/adrietta-long-sleeve-off-shoulder-mini-dress-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-milla-us2_4a01ae62-a275-4480-ba4b-7555501b15d7.jpg?v=1790830461"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-corrin",
+      "character": "Princess Diana",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Early London Sloane Ranger outings before the royal wedding.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Cashmere sweater",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.townandcountrymag.com/style/fashion-trends/a34679716/princess-diana-the-crown-season-4-outfits/",
+          "source_note": "Town & Country breakdown of young Diana's early-1980s Sloane Ranger knitwear in Season 4 of The Crown.",
+          "source_quote": "Recreate her early days with a frilly blouse, cashmere sweater, and floral skirt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Naadam",
+            "name": "The Original Cashmere Crewneck Sweater Women's",
+            "color": "Black",
+            "price": "$98",
+            "retailer": "Naadam",
+            "product_url": "https://www.naadam.co/products/the-original-sweater-womens",
+            "image_source": "https://cdn.shopify.com/s/files/1/0313/7821/files/The_Original_Cashmere_Sweater_Womens__CO__Black_3267.jpg?v=1770844090"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "elizabeth-debicki",
+      "character": "Princess Diana",
+      "season": 6,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Off-duty London appearances in Season 6.",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": null,
+          "name": "Boxy 1990s blazer",
+          "color": "Houndstooth Multi",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.harpersbazaar.com/culture/film-tv/a46117580/the-crown-season-six-costume-design-interview/",
+          "source_note": "Harper's Bazaar interview with The Crown Season 6 costume department on Diana's tailoring.",
+          "source_quote": "There are many familiar looks we know and love: Diana's scoop-back bathing suits and boxy 1990s blazers",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Veronica Beard",
+            "name": "Miller Houndstooth Dickey Jacket",
+            "color": "Rust Navy Multi",
+            "price": "$559",
+            "retailer": "Veronica Beard",
+            "product_url": "https://veronicabeard.com/products/miller-houndstooth-dickey-jacket-rust-navy-multi",
+            "image_source": "https://cdn.shopify.com/s/files/1/0089/4432/0612/files/2608_26FA0248_RUST_NAVY_MULTI_01.jpg?v=1794494029"
+          }
+        }
+      ]
+    }
+  ]
+}

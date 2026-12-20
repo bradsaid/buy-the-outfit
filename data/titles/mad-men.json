@@ -1,0 +1,179 @@
+{
+  "slug": "mad-men",
+  "title": "Mad Men",
+  "type": "series",
+  "years": "2007–2015",
+  "network": "AMC",
+  "costume_designers": [
+    "Janie Bryant"
+  ],
+  "costume_source": "https://www.vanityfair.com/hollywood/2013/04/mad-men-costume-design",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mad_Men",
+  "looks": [
+    {
+      "celeb": "jessica-pare",
+      "character": "Megan Draper",
+      "season": 5,
+      "episode": 1,
+      "episode_title": "A Little Kiss",
+      "scene": "Performing 'Zou Bisou Bisou' at Don Draper's surprise 40th birthday party.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Black Zou Bisou minidress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.hollywoodreporter.com/news/general-news/mad-men-costume-designer-jessica-pares-zou-bisou-minidress-black-lace-lingerie-304828/",
+          "source_note": "The Hollywood Reporter interview with costume designer Janie Bryant on Megan Draper's Season 5 premiere look.",
+          "source_quote": "It's unclear who was more shocked when Megan Draper (Jessica Pare) – in a sexy black minidress — performed \"Zou Bisou\" during the Season 5 premiere of Mad Men",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Black Mini Delaney Dress",
+            "color": "Black",
+            "price": "$148",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/black-mini-delaney-dress-1",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/993154_01_copy.jpg?v=1774988176"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "christina-hendricks",
+      "character": "Joan Harris",
+      "season": 7,
+      "episode": 13,
+      "episode_title": "The Milk and Honey Route",
+      "scene": "Confronting McCann Erickson executive Jim Hobart over her partnership stake.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Emerald green fitted dress",
+          "color": "Emerald Green",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.elle.com/fashion/a64791233/mad-men-women-costumes/",
+          "source_note": "ELLE retrospective on Janie Bryant's Mad Men costumes for Joan Harris.",
+          "source_quote": "During this exchange, she's wearing an emerald green ensemble and gold jewelry, which essentially scream, \"Show me the money.\" After the deed is done, she walks into the office with her newly-minted status and partnership stake, wearing yet another money-hued look—a fitted dress, adorned with a gold brooch",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Hyacinth House",
+            "name": "Emerald Green Eliza Midi Dress",
+            "color": "Emerald Green",
+            "price": "$134",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/emerald-green-eliza-midi-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/VvoNoQ6JOnFBXptvEp8NWGzfCOJs3rsn-1.jpg?v=1748641107"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "elisabeth-moss",
+      "character": "Peggy Olson",
+      "season": 7,
+      "episode": 12,
+      "episode_title": "Lost Horizon",
+      "scene": "Strutting down the hallway of McCann Erickson carrying the Hokusai painting.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Mod mixed-print minidress",
+          "color": "Black and Cream",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.elle.com/fashion/a64791233/mad-men-women-costumes/",
+          "source_note": "ELLE feature on Peggy Olson's iconic McCann Erickson entrance.",
+          "source_quote": "Sporting a mod mixed-print minidress that has since been cemented in the Meme Hall of Fame, Peggy embraces the change in environment as best as she can.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Noir Crochet Tile Jeanine Shift Dress",
+            "color": "Black",
+            "price": "$139",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/noir-eyelet-tile-jeanine-shift-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1697945_01.jpg?v=1776354891"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "elisabeth-moss",
+      "character": "Peggy Olson",
+      "season": 7,
+      "episode": 12,
+      "episode_title": "Lost Horizon",
+      "scene": "Walking into her new McCann Erickson office with a cigarette and artwork.",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": null,
+          "name": "Dark sunglasses",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.elle.com/fashion/a64791233/mad-men-women-costumes/",
+          "source_note": "ELLE breakdown of Peggy Olson's Season 7 McCann entrance.",
+          "source_quote": "She enters this new phase of life with unabashed boldness, complete with dark sunglasses, a cigarette dangling from her mouth just so, and sexually explicit artwork in tow",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Ray-Ban",
+            "name": "Black Wayfarer Ease Sunglasses",
+            "color": "Black",
+            "price": "$191",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/black-wayfarer-ease-sunglasses",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/76284_02.jpg?v=1797445462"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jon-hamm",
+      "character": "Don Draper",
+      "season": 7,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Pitching clients on Madison Avenue in his signature tailored armor.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Gray suit",
+          "color": "Heathered Grey",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vanityfair.com/hollywood/2015/04/mad-men-last-season-fashion",
+          "source_note": "Vanity Fair interview with costume designer Janie Bryant on Don Draper's signature gray suits.",
+          "source_quote": "\"I like the idea of Don being rooted in these gray suits,\" Bryant told VF Hollywood on a recent phone call. \"For me, I always go back to the gray suit because that is Don's armor from himself and from the world.\"",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "State and Liberty",
+            "name": "Athletic Fit Stretch Blazer",
+            "color": "Heathered Grey",
+            "price": "$480",
+            "retailer": "State and Liberty",
+            "product_url": "https://www.stateandliberty.com/products/athletic-fit-stretch-blazer-heathered-grey",
+            "image_source": "https://cdn.shopify.com/s/files/1/0692/4255/files/state-liberty-athletic-fit-stretch-blazer-heathered-grey-2_d9baf653-fbb9-4f2e-9fd3-1be8590b1bba.jpg?v=1776095865"
+          }
+        }
+      ]
+    }
+  ]
+}

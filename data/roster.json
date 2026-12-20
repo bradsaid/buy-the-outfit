@@ -2577,6 +2577,105 @@
       "fashion_fit": "high",
       "why": "Daniel Craig classic movie wardrobe.",
       "recent_titles": []
+    },
+    {
+      "rank": 201,
+      "slug": "leighton-meester",
+      "name": "Leighton Meester",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Leighton Meester iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 202,
+      "slug": "sarah-snook",
+      "name": "Sarah Snook",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Sarah Snook iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 203,
+      "slug": "jeremy-strong",
+      "name": "Jeremy Strong",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Jeremy Strong iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 208,
+      "slug": "jon-hamm",
+      "name": "Jon Hamm",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Jon Hamm iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 209,
+      "slug": "christina-hendricks",
+      "name": "Christina Hendricks",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Christina Hendricks iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 210,
+      "slug": "elisabeth-moss",
+      "name": "Elisabeth Moss",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Elisabeth Moss iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 211,
+      "slug": "jessica-pare",
+      "name": "Jessica Paré",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Jessica Paré iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 212,
+      "slug": "catherine-ohara",
+      "name": "Catherine O'Hara",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Catherine O'Hara iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 213,
+      "slug": "dan-levy",
+      "name": "Dan Levy",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Dan Levy iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 214,
+      "slug": "lauren-graham",
+      "name": "Lauren Graham",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Lauren Graham iconic TV wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 215,
+      "slug": "alexis-bledel",
+      "name": "Alexis Bledel",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Alexis Bledel iconic TV wardrobe.",
+      "recent_titles": []
     }
   ]
 }

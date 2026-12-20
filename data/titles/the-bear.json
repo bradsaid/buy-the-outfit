@@ -1,0 +1,205 @@
+{
+  "slug": "the-bear",
+  "title": "The Bear",
+  "type": "series",
+  "years": "2022–present",
+  "network": "FX / Hulu",
+  "costume_designers": [
+    "Cristina Spiridakis",
+    "Courtney Wheeler"
+  ],
+  "costume_source": "https://www.esquire.com/entertainment/tv/a44496237/the-bear-clothing-where-to-buy-costume-designer-interview/",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Bear_(TV_series)",
+  "looks": [
+    {
+      "celeb": "jeremy-allen-white",
+      "character": "Carmen \"Carmy\" Berzatto",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "System",
+      "scene": "Running the kitchen line at The Original Beef of Chicagoland.",
+      "items": [
+        {
+          "category": "tee",
+          "brand": "Merz b. Schwanen",
+          "name": "White t-shirt",
+          "color": "White",
+          "price": "$120 (Dec 2026)",
+          "product_url": "https://www.merzbschwanen.com/products/mens-loopwheeled-t-shirt-7-2oz-sq-yd-classic-fit-4",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0904/5468/8068/files/215_01_10_Ludwig.jpg?v=1761149512",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://www.esquire.com/uk/style/fashion/a41494934/how-to-buy-bear-the-bear-white-t-shirt/",
+          "source_note": "Esquire UK confirmation from Season 1 costume designer Cristina Spiridakis on Carmy's white tee.",
+          "source_quote": "Cristina Spiridakis, costume designer for the eight-parter, has since confirmed on several occasions that the t-shirt worth rhapsodising about hails from Merz b. Schwanen",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "jeremy-allen-white",
+      "character": "Carmen \"Carmy\" Berzatto",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Everyday kitchen uniform worn throughout Chicago service.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Birkenstock",
+          "name": "Birkenstocks",
+          "color": "Brown Suede",
+          "price": "$154.95 (Dec 2026)",
+          "product_url": "https://www.birkenstock.com/us/boston-suede-leather/boston-summer-suedeleather-0-eva-u.html",
+          "alt_urls": [],
+          "image_source": "https://www.birkenstock.com/on/demandware.static/-/Sites-master-catalog-amer/default/dw4ebdb463/1031676/1031676.jpg",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://www.esquire.com/entertainment/tv/a44496237/the-bear-clothing-where-to-buy-costume-designer-interview/",
+          "source_note": "Esquire feature with costume designer Courtney Wheeler on Carmy's signature kitchen uniform.",
+          "source_quote": "Jeremy walked into the fitting and it's literally just white T-shirts and black work pants and Birkenstocks.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "jeremy-allen-white",
+      "character": "Carmen \"Carmy\" Berzatto",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Prepping and running service in the kitchen.",
+      "items": [
+        {
+          "category": "pants",
+          "brand": "Dickies",
+          "name": "Workwear pants",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.esquire.com/entertainment/tv/a44496237/the-bear-clothing-where-to-buy-costume-designer-interview/",
+          "source_note": "Esquire feature with costume designer Courtney Wheeler on Carmy's workwear staples.",
+          "source_quote": "And then he was wearing the Carhartt Work In Progress pants, and then he had Dickies. He would flip between those brands, but he also had a couple different workwear pants.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Chore Pant in Coal Chipped Canvas",
+            "color": "Coal",
+            "price": "$118.40",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://www.taylorstitch.com/products/chore-pant-in-coal-chipped-canvas-2408",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/files/chore-pant-in-coal-chipped-canvas-2408_001.jpg?v=1790611213"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jeremy-allen-white",
+      "character": "Carmen \"Carmy\" Berzatto",
+      "season": 3,
+      "episode": 9,
+      "episode_title": "Apologies",
+      "scene": "Walking through Chicago in Season 3.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "RRL",
+          "name": "Cotton Deck Jacket",
+          "color": "Olive",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.esquire.com/style/mens-fashion/a61535393/jeremy-allen-white-the-bear-ralph-lauren-jacket/",
+          "source_note": "Esquire identification of Carmy's Season 3 RRL Cotton Deck Jacket.",
+          "source_quote": "And in season 3, the Bear himself did not disappoint—Carmy donned the Cotton Deck Jacket by RRL—Ralph's line of extra-Americana-y, heritage-inspired clothing—and I haven't stopped thinking about it since.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Field Jacket in Burnt Olive Ripstop",
+            "color": "Burnt Olive",
+            "price": "$238",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://www.taylorstitch.com/products/field-jacket-in-burnt-olive-ripstop-2612",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/files/Q426_The_Field_Jacket_in_Burnt_Olive_Ripstop_PDP_001.jpg?v=1791821331"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jeremy-allen-white",
+      "character": "Carmen \"Carmy\" Berzatto",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Off-duty around Chicago in Season 2.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "NN07",
+          "name": "Patchwork jacket",
+          "color": "Navy",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.esquire.com/style/mens-fashion/a61535393/jeremy-allen-white-the-bear-ralph-lauren-jacket/",
+          "source_note": "Esquire roundup of Carmy's menswear grails across The Bear.",
+          "source_quote": "In seasons past, Carmy has given us some truly unparalleled finds. Merz b. Schwanen, a coveted (and very much sold out) patchwork jacket by NN07, and some vintage 1950s Levi's that'll run you about 2,500 bucks.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Corridor",
+            "name": "Misha Overshirt",
+            "color": "Navy",
+            "price": "$295",
+            "retailer": "Corridor",
+            "product_url": "https://corridornyc.com/products/misha-overshirt-navy",
+            "image_source": "https://cdn.shopify.com/s/files/1/0732/9117/files/Misha_Overshirt_-_Navy_151.jpg?v=1772472260"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "ayo-edebiri",
+      "character": "Sydney Adamu",
+      "season": 2,
+      "episode": 10,
+      "episode_title": "The Bear",
+      "scene": "Opening night after Carmy gifts Sydney her custom chef coat.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Thom Browne",
+          "name": "Custom chef coat",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.esquire.com/entertainment/tv/a44496237/the-bear-clothing-where-to-buy-costume-designer-interview/",
+          "source_note": "Esquire interview with costume designer Courtney Wheeler on Sydney's custom Thom Browne chef coat.",
+          "source_quote": "Everything from the custom Thom Browne chef coat Carmy gifts Sydney to the $2,500 waistband of the 1950s Levi's Carmy wears around his kitchen comes from Wheeler and her team diving into the characters' histories",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Veronica Beard",
+            "name": "Battista Dickey Jacket",
+            "color": "Dove White",
+            "price": "$698",
+            "retailer": "Veronica Beard",
+            "product_url": "https://veronicabeard.com/products/battista-dickey-jacket-dove",
+            "image_source": "https://cdn.shopify.com/s/files/1/0089/4432/0612/files/2512SU01810379_DOVE_01.jpg?v=1762556328"
+          }
+        }
+      ]
+    }
+  ]
+}

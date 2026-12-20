@@ -1,0 +1,181 @@
+{
+  "slug": "bridgerton",
+  "title": "Bridgerton",
+  "type": "series",
+  "years": "2020–present",
+  "network": "Netflix",
+  "costume_designers": [
+    "Ellen Mirojnick",
+    "Sophie Canale",
+    "John Glaser"
+  ],
+  "costume_source": "https://www.harpersbazaar.com/culture/film-tv/a35061153/bridgerton-costumes-interview/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bridgerton",
+  "looks": [
+    {
+      "celeb": "phoebe-dynevor",
+      "character": "Daphne Bridgerton",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Attending Regency London balls during her debut social season.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Pastel empire waist dress",
+          "color": "Pastel Blue",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.harpersbazaar.com/culture/film-tv/a35061153/bridgerton-costumes-interview/",
+          "source_note": "Harper's Bazaar interview with Season 1 costume designer Ellen Mirojnick on Daphne's 104 custom Regency looks.",
+          "source_quote": "The end product is a resplendent, lavish wardrobe full of empire waist dresses in sweet pastels with delicate embroidery",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Selkie",
+            "name": "The Matisse Blue Silk Satin Antoinette Gown",
+            "color": "Matisse Blue",
+            "price": "$799",
+            "retailer": "Selkie",
+            "product_url": "https://www.selkiecollection.com/products/the-matisse-blue-silk-satin-lumiere-antoinette-gown",
+            "image_source": "https://cdn.shopify.com/s/files/1/2413/8101/files/LR_1MATISSE2026SELKIE193.jpg?v=1787694907"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "phoebe-dynevor",
+      "character": "Daphne Bridgerton",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Diamond of the First Water",
+      "scene": "Presented before Queen Charlotte at the opening social ball.",
+      "items": [
+        {
+          "category": "jewelry",
+          "brand": "Swarovski",
+          "name": "Archive crystal tiara",
+          "color": "Crystal",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.harpersbazaar.com/culture/film-tv/a35061153/bridgerton-costumes-interview/",
+          "source_note": "Harper's Bazaar report with Ellen Mirojnick on sourcing the principal cast's tiaras.",
+          "source_quote": "The tiaras were sourced in Italy and the U.K., and the principals' tiaras came from the Swarovski Archive.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Jennifer Behr",
+            "name": "Czarina Crystal Headband",
+            "color": "Crystal",
+            "price": "$450",
+            "retailer": "Jennifer Behr",
+            "product_url": "https://www.jenniferbehr.com/products/czarina-headband-crystal",
+            "image_source": "https://cdn.shopify.com/s/files/1/0431/9543/3119/files/77BC5-crystal-web-1_67f791e6-f3c8-457f-b2b6-eed47938f80a.jpg?v=1697755709"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "phoebe-dynevor",
+      "character": "Daphne Bridgerton",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Garden promenades and evening balls in Mayfair.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Floral silk puff-sleeve gown",
+          "color": "Pastel Floral",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/bridgerton-costumes",
+          "source_note": "Vogue interview with Ellen Mirojnick on Bridgerton's signature silhouettes.",
+          "source_quote": "There are silk gowns rendered in ice-cream pastels, acid-bright florals, acres of ruffles, rhinestone-encrusted puff sleeves and wigs that could rival Marie Antoinette's.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Hyacinth House",
+            "name": "Blue Floral Rachel Maxi Dress",
+            "color": "Blue Floral",
+            "price": "$149",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/blue-floral-rachel-maxi-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1681219_05.jpg?v=1773344355"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "simone-ashley",
+      "character": "Kate Sharma",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Making her Season 2 Regency debut at Aubrey Hall and London balls.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Jewel-tone empire-line dress",
+          "color": "Plum Jewel Tone",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.harpersbazaar.com/culture/film-tv/a39467332/bridgerton-season-two-costumes/",
+          "source_note": "Harper's Bazaar interview with Season 2 costume designer Sophie Canale on Kate Sharma's palette.",
+          "source_quote": "The jewel-tone color palettes of Kate Sharma's costumes are important, and all the family's jewelry is Indian inspired. Even though they're in empire-line dresses, there are still elements of their heritage throughout.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Plum Dupioni Esme Dress",
+            "color": "Plum",
+            "price": "$248",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/plum-dupioni-esme-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1745821_01.jpg?v=1787584443"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "nicola-coughlan",
+      "character": "Penelope Featherington",
+      "season": 3,
+      "episode": 1,
+      "episode_title": "Out of the Shadows",
+      "scene": "Making her dramatic makeover entrance at the Four Seasons Ball.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Teal floral-beaded ball gown",
+          "color": "Teal Green",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.elle.com/culture/movies-tv/a60896472/bridgerton-season-3-costumes-penelope-cressida-details/",
+          "source_note": "ELLE interview with Season 3 costume designer John Glaser on Penelope's Four Seasons Ball reveal.",
+          "source_quote": "Standing at the top of the stairs in a captivating teal gown with delicate floral beading and a whole lot of iridescent shimmer, Penelope gets a She's All That- inspired entrance at the Four Seasons Ball in the premiere episode.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Pomander Place",
+            "name": "Green Velvet Kenzo Dress",
+            "color": "Emerald Green",
+            "price": "$148",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/green-velvet-kenzo-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1764812_01.jpg?v=1791901856"
+          }
+        }
+      ]
+    }
+  ]
+}

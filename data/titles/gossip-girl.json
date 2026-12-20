@@ -1,0 +1,179 @@
+{
+  "slug": "gossip-girl",
+  "title": "Gossip Girl",
+  "type": "series",
+  "years": "2007–2012",
+  "network": "The CW",
+  "costume_designers": [
+    "Eric Daman"
+  ],
+  "costume_source": "https://www.marieclaire.com/culture/news/a29496/gossip-girl-costume-designer-interview/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gossip_Girl",
+  "looks": [
+    {
+      "celeb": "leighton-meester",
+      "character": "Blair Waldorf",
+      "season": 6,
+      "episode": 10,
+      "episode_title": "New York, I Love You XOXO",
+      "scene": "Marrying Chuck Bass in Central Park in the series finale.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Elie Saab",
+          "name": "Light blue lace gown",
+          "color": "Light Blue",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.instyle.com/news/gossip-girl-blair-waldorfs-wedding-dress-elie-saab",
+          "source_note": "InStyle report on Blair Waldorf's Central Park wedding dress in the series finale.",
+          "source_quote": "The couple married in Central Park with the bride dressed in a light blue lace Elie Saab gown from the designer's spring 2012 couture collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Blue Floral Lace Collier Dress",
+            "color": "Light Blue",
+            "price": "$158",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/blue-floral-lace-collier-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1642036_01.jpg?v=1765579394"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "leighton-meester",
+      "character": "Blair Waldorf",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Signature Upper East Side preppy look on the Met steps.",
+      "items": [
+        {
+          "category": "accessory",
+          "brand": null,
+          "name": "Headband",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/culture/news/a29496/gossip-girl-costume-designer-interview/",
+          "source_note": "Costume designer Eric Daman to Marie Claire on Blair Waldorf's iconic headbands.",
+          "source_quote": "Blair's Headband Was a Symbolic Tiara \"It was iconic to Blair. Wonder Woman has her gold cuffs, Blair has her headbands.\"",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Jennifer Behr",
+            "name": "Tori Headband in Satin",
+            "color": "Black",
+            "price": "$188",
+            "retailer": "Jennifer Behr",
+            "product_url": "https://www.jenniferbehr.com/products/tori-headband-in-satin-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0431/9543/3119/files/15BA3-black-web-1_d8f888af-5409-46e1-b0e9-348708b97d36.jpg?v=1706902290"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "blake-lively",
+      "character": "Serena van der Woodsen",
+      "season": 6,
+      "episode": 10,
+      "episode_title": "New York, I Love You XOXO",
+      "scene": "Walking down the aisle in the series finale flash-forward.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Georges Chakra",
+          "name": "Metallic gold strapless tulle gown",
+          "color": "White and Gold",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.elle.com/uk/fashion/celebrity-style/articles/g5328/blake-lively-weds-in-gold-georges-chakra/",
+          "source_note": "ELLE UK exclusive interview with designer Georges Chakra on Serena's gold wedding gown.",
+          "source_quote": "Blakes character Serena van der Woodsen steps up to the altar in the dramatic strapless tulle gown designed last year by the Lebanese couture designer. Speaking exclusively to ELLE, Georges said; 'her character has that effortless chic ability to break the rules and ditch your regular white wedding gown and make metallic gold accents acceptable and cool for a bride.'",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tuckernuck",
+            "name": "Golden Age Brocade Dominique Gown",
+            "color": "Gold",
+            "price": "$278",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/golden-age-brocade-dominique-gown",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1767623_01.jpg?v=1792158991"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "blake-lively",
+      "character": "Serena van der Woodsen",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Attending an Upper East Side evening party.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Marchesa",
+          "name": "Mini dress",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.glamour.com/story/gossip-girl-party-dresses-for-winter-holiday-parties",
+          "source_note": "Glamour roundup of Serena and Blair's signature Gossip Girl party dresses.",
+          "source_quote": "party dresses and stiletto heels. Mini and maxi, these dresses will make deciding what to wear to every holiday party on your calendar just a little bit easier. Serena totally rocks this Marchesa mini.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Beginning Boutique",
+            "name": "Fran Gold Sequin Contrast Party Mini Dress",
+            "color": "Gold",
+            "price": "$129.99",
+            "retailer": "Beginning Boutique",
+            "product_url": "https://www.beginningboutique.com/products/fran-gold-sequin-contrast-party-mini-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/Fran-Gold-Mini-Dress_20250811_NL_1.jpg?v=1788914784"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "leighton-meester",
+      "character": "Blair Waldorf",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Attending an Upper East Side society cocktail party.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Luisa Beccaria",
+          "name": "Metallic lace tea-length dress",
+          "color": "Metallic Blush",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.glamour.com/story/gossip-girl-party-dresses-for-winter-holiday-parties",
+          "source_note": "Glamour breakdown of Blair Waldorf's party dresses on Gossip Girl.",
+          "source_quote": "Blair's Luisa Beccaria lace dress is ladylike in its tea length waist-defining silhouette but its metallic sheen keeps it youthful.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "LoveShackFancy",
+            "name": "Vittoria Satin and Lace Midi Dress",
+            "color": "Antiqued Blush",
+            "price": "$795",
+            "retailer": "LoveShackFancy",
+            "product_url": "https://www.loveshackfancy.com/products/vittoria-dress-d3236-3669",
+            "image_source": "https://cdn.shopify.com/s/files/1/0181/8457/files/ANTIQUED_BLUSH20260917_FA26_D3A_Ecomm_SKomarovski_VITTORIADRESS-ANTIQUEDBLUSH-D3236-3669_040.jpg?v=1790609976"
+          }
+        }
+      ]
+    }
+  ]
+}

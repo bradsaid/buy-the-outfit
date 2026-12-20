@@ -1,0 +1,180 @@
+{
+  "slug": "gilmore-girls",
+  "title": "Gilmore Girls",
+  "type": "series",
+  "years": "2000–2007",
+  "network": "The WB / The CW",
+  "costume_designers": [
+    "Brenda Maben",
+    "Valerie Campbell"
+  ],
+  "costume_source": "https://www.whowhatwear.com/fashion/fall/gilmore-girls-inspired-fall-outfits",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gilmore_Girls",
+  "looks": [
+    {
+      "celeb": "alexis-bledel",
+      "character": "Rory Gilmore",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Pilot",
+      "scene": "Walking through Stars Hollow in the opening episode.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Oversized cable knit sweater",
+          "color": "Snow Cream",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.instyle.com/rory-gilmore-quince-organic-cotton-cropped-cable-sweater-11834083",
+          "source_note": "InStyle feature on Rory Gilmore's iconic pilot episode cable-knit sweater.",
+          "source_quote": "In one of the first scenes where we meet Rory, she's practically swimming in an oversized cable knit sweater, paired with jeans and black boots",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alex Mill",
+            "name": "River Cable Rollneck in Alpaca",
+            "color": "Snow",
+            "price": "$228",
+            "retailer": "Alex Mill",
+            "product_url": "https://www.alexmill.com/products/river-cable-rollneck-in-alpaca-in-snow",
+            "image_source": "https://cdn.shopify.com/s/files/1/0295/5521/files/MW294-2926-SNOW-83943.jpg?v=1790973426"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "alexis-bledel",
+      "character": "Rory Gilmore",
+      "season": 1,
+      "episode": 2,
+      "episode_title": "The Lorelais' First Day at Chilton",
+      "scene": "Attending Chilton Preparatory School in her signature uniform.",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Blue plaid skirt",
+          "color": "Plaid",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.bustle.com/style/gilmore-girls-outfits-peak-early-2000s",
+          "source_note": "Bustle retrospective on Rory Gilmore's Chilton uniform across Seasons 1 through 3.",
+          "source_quote": "Though her uniform was styled with everything from sweater vests to blazers, the iconic blue plaid skirt was her most-often worn look throughout the first three seasons.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Solenza Mini Skirt",
+            "color": "Brown Check",
+            "price": "$49",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/solenza-mini-skirt-brown-check",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-charlie-us4.jpg?v=1795050011"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "lauren-graham",
+      "character": "Lorelai Gilmore",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Strolling through Stars Hollow in cold New England weather.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Iconic pink coat",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/gilmore-girls-sherpa-truck-jackets",
+          "source_note": "Who What Wear feature on Lorelai Gilmore's signature Stars Hollow outerwear.",
+          "source_quote": "While Lorelai had her iconic pink coat, both Gilmore girls frequently relied on the ultimate autumn-to-winter hero: the sherpa trucker jacket.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "LoveShackFancy",
+            "name": "Katniss Faux Fur Collar Wool Coat",
+            "color": "Rosetta Kiss Pink",
+            "price": "$1,495",
+            "retailer": "LoveShackFancy",
+            "product_url": "https://www.loveshackfancy.com/products/katniss-jacket-lj912-3805",
+            "image_source": "https://cdn.shopify.com/s/files/1/0181/8457/files/20261017_RE27_D1_Ecomm_SKomarovski_KATNISSJACKET-ROSETTAKISS-LJ912-3805_149_44a4d3c5-7e6e-4d36-9c4e-9d17c3d6ba8d.jpg?v=1793297233"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "lauren-graham",
+      "character": "Lorelai Gilmore",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Grabbing coffee at Luke's Diner on crisp autumn mornings.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Sherpa trucker jacket",
+          "color": "Latte Multi",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.whowhatwear.com/fashion/celebrity-style/gilmore-girls-sherpa-truck-jackets",
+          "source_note": "Who What Wear feature on Lorelai and Rory's autumn sherpa trucker jackets.",
+          "source_quote": "While Lorelai had her iconic pink coat, both Gilmore girls frequently relied on the ultimate autumn-to-winter hero: the sherpa trucker jacket.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Marine Layer",
+            "name": "Dara Sherpa Jacket",
+            "color": "Latte Multi Stripe",
+            "price": "$178",
+            "retailer": "Marine Layer",
+            "product_url": "https://www.marinelayer.com/products/dara-sherpa-jacket",
+            "image_source": "https://cdn.shopify.com/s/files/1/0831/9103/files/H2_W_Dara_Sherpa_Jacket_Latte_Multi_Stripe-15603-Final-Final-Web.jpg?v=1793305228"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "lauren-graham",
+      "character": "Lorelai Gilmore",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Everyday Stars Hollow look mixing fitted tees and leather outerwear.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Leather jacket",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.whowhatwear.com/fashion/fall/gilmore-girls-inspired-fall-outfits",
+          "source_note": "Who What Wear guide to Lorelai Gilmore's signature fall staples.",
+          "source_quote": "Lorelai, meanwhile, is a little more playful and trend-aware, mixing fitted tees, leather jackets, flirty dresses, and statement accessories into her everyday rotation.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Jaxton Faux Leather Jacket",
+            "color": "Black",
+            "price": "$109",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/jaxton-faux-leather-jacket-bold-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/2-modelinfo-claire-us4_955c866d-2082-4733-8f5a-e2df41f1347d.jpg?v=1767671817"
+          }
+        }
+      ]
+    }
+  ]
+}

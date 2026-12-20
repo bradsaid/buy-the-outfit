@@ -1,0 +1,179 @@
+{
+  "slug": "succession",
+  "title": "Succession",
+  "type": "series",
+  "years": "2018–2023",
+  "network": "HBO",
+  "costume_designers": [
+    "Michelle Matland"
+  ],
+  "costume_source": "https://www.vogue.com/article/succession-costume-designer-season-4-interview",
+  "wikipedia": "https://en.wikipedia.org/wiki/Succession_(TV_series)",
+  "looks": [
+    {
+      "celeb": "jeremy-strong",
+      "character": "Kendall Roy",
+      "season": 4,
+      "episode": 9,
+      "episode_title": "Church and State",
+      "scene": "Arriving at Logan Roy's funeral in Manhattan.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Loro Piana",
+          "name": "Savile cashmere blend overcoat",
+          "color": "Charcoal Herringbone",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.esquire.com/style/mens-fashion/a43963172/kendall-roy-succession-funeral-loro-piana-coat/",
+          "source_note": "Esquire identification of Kendall Roy's Loro Piana overcoat in Season 4, Episode 9.",
+          "source_quote": "Kendall Roy wears the Loro Piana Savile Cashmere Blend Overcoat in Season 4, Episode 9 of Succession.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Corridor",
+            "name": "Herringbone Raglan Overcoat",
+            "color": "Charcoal",
+            "price": "$895",
+            "retailer": "Corridor",
+            "product_url": "https://corridornyc.com/products/herringbone-raglan-charcoal",
+            "image_source": "https://cdn.shopify.com/s/files/1/0732/9117/files/CORRIDOR_AW260840_2be41fa9-d7ca-4cdd-bd05-4b1b8320ac61.jpg?v=1792768941"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-snook",
+      "character": "Shiv Roy",
+      "season": 4,
+      "episode": 5,
+      "episode_title": "Kill List",
+      "scene": "Negotiating with Lukas Matsson at the GoJo summit in Norway.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Mackage",
+          "name": "Belted trench coat",
+          "color": "Khaki",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vanityfair.com/hollywood/2023/05/succession-season-four-fashion",
+          "source_note": "Vanity Fair interview with costume designer Michelle Matland on Season 4 fashion.",
+          "source_quote": "This season, when the Waystar team made a last-minute trek to Norway for the GoJo summit, Matland figured that Shiv wouldn't have had time to properly pack—and put her in a belted Mackage trench coat with Dorito-orange puffer lining.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Jenni Kayne",
+            "name": "McCall Trench Coat",
+            "color": "British Khaki",
+            "price": "$397.50",
+            "retailer": "Jenni Kayne",
+            "product_url": "https://www.jennikayne.com/products/mccall-trench-coat-british-khaki",
+            "image_source": "https://cdn.shopify.com/s/files/1/0565/1234/8333/files/Mccall-Trench-Coat_BritishKhaki.jpg?v=1788115769"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-snook",
+      "character": "Shiv Roy",
+      "season": 4,
+      "episode": 1,
+      "episode_title": "The Munsters",
+      "scene": "Navigating the early Waystar deal negotiations in Season 4.",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Max Mara",
+          "name": "Max Mara separates",
+          "color": "Neutral",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/succession-costume-designer-season-4-interview",
+          "source_note": "Vogue interview with costume designer Michelle Matland on Shiv's Season 4 wardrobe.",
+          "source_quote": "Shiv's uncertainty about her future was writ large in her slightly crumpled Max Mara separates long before she was revealed to be four months pregnant.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Veronica Beard",
+            "name": "Miller Dickey Jacket",
+            "color": "Cypress",
+            "price": "$798",
+            "retailer": "Veronica Beard",
+            "product_url": "https://veronicabeard.com/products/miller-dickey-jacket-cypress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0089/4432/0612/files/2612_27RE0194_CYPRESS_01.jpg?v=1797374955"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-snook",
+      "character": "Shiv Roy",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Reclaiming boardroom power in the final stretch of Season 4.",
+      "items": [
+        {
+          "category": "set",
+          "brand": "Alexander McQueen",
+          "name": "McQueen two-piece",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/succession-costume-designer-season-4-interview",
+          "source_note": "Vogue interview with Michelle Matland on Shiv Roy's late-season suiting.",
+          "source_quote": "In the last few episodes, though, she seems to be getting her mojo back somewhat, in her McQueen two-pieces and Ralph Lauren jumpsuits.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Veronica Beard",
+            "name": "Theron Tweed Dickey Jacket",
+            "color": "Black Gunmetal",
+            "price": "$509",
+            "retailer": "Veronica Beard",
+            "product_url": "https://veronicabeard.com/products/theron-tweed-dickey-jacket-black-gunmetal",
+            "image_source": "https://cdn.shopify.com/s/files/1/0089/4432/0612/files/2610_26FA0319_BLACK_GUNMETAL_01.jpg?v=1788365395"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jeremy-strong",
+      "character": "Kendall Roy",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Leading Waystar Royco executive meetings in Manhattan.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Tom Ford",
+          "name": "Suede bomber jacket",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/succession-costume-designer-season-4-interview",
+          "source_note": "Vogue interview with Succession costume designer Michelle Matland on Kendall Roy's Tom Ford wardrobe.",
+          "source_quote": "he also finds comfort in those things: the Loro Piana cashmere baseball cap, the Tom Ford jumper and suede bomber jacket.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Corridor",
+            "name": "Twill Blazer",
+            "color": "Black",
+            "price": "$325",
+            "retailer": "Corridor",
+            "product_url": "https://corridornyc.com/products/twill-blazer-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0732/9117/files/CORRIDOR-AW26-TwillBlazer-Black.jpg?v=1789665681"
+          }
+        }
+      ]
+    }
+  ]
+}

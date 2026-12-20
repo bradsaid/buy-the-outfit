@@ -405,10 +405,6 @@
       "to": "/brands/"
     },
     {
-      "from": "/brands/lanvin/",
-      "to": "/celebrities/amal-clooney/"
-    },
-    {
       "from": "/brands/lein/",
       "to": "/brands/"
     },
@@ -538,7 +534,7 @@
     },
     {
       "from": "/brands/tom-ford/",
-      "to": "/brands/"
+      "to": "/celebrities/jeremy-strong/"
     },
     {
       "from": "/brands/vaquera/",
