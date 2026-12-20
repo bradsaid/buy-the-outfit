@@ -1,0 +1,175 @@
+{
+  "slug": "seinfeld",
+  "title": "Seinfeld",
+  "type": "series",
+  "years": "1989–1998",
+  "network": "NBC",
+  "costume_designers": [
+    "Charmaine Simmons"
+  ],
+  "costume_source": "https://www.complex.com/style/a/angelos/seinfelds-best-fashion-moments",
+  "wikipedia": "https://en.wikipedia.org/wiki/Seinfeld",
+  "looks": [
+    {
+      "celeb": "jerry-seinfeld",
+      "character": "Jerry Seinfeld",
+      "season": 2,
+      "episode": 3,
+      "episode_title": "The Jacket",
+      "scene": "Jerry wears his prized brown suede bomber jacket out to dinner with Elaine and her father.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Brown suede bomber",
+          "color": "Brown",
+          "status": "confirmed",
+          "source": "https://www.complex.com/style/a/angelos/seinfelds-best-fashion-moments",
+          "source_note": "Complex retrospective on Seinfeld's greatest fashion moments.",
+          "source_quote": "Jerry loves his brown suede bomber, but for some reason it has this wack and/or dope candystripe lining.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Bomber Jacket in Sierra Suede",
+            "color": "Sierra Suede",
+            "price": "$798",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://taylorstitch.com/products/bomber-jacket-in-sierra-suede-2208",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/products/instock_m_q322_Bomber_Sierra_suede_001.jpg?v=1797379951&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jerry-seinfeld",
+      "character": "Jerry Seinfeld",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Jerry's signature 1990s normcore rotation pairing light-wash denim with Nike cross-training sneakers.",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "Nike",
+          "name": "Air Trainer sneakers",
+          "color": "White/Royal Blue",
+          "status": "confirmed",
+          "source": "https://www.complex.com/sneakers/a/gary-warnett/seinfeld-nikes",
+          "source_note": "Complex footwear guide to Jerry Seinfeld's Nike sneakers across the series.",
+          "source_quote": "Over the course of the Seinfeld television show, Jerry wore his fair share of Nike bangers and obscure white on white trainers. This is another more technical Air Trainer pick that gets a small amount of screen time.",
+          "price": "$119 (Dec 2026)",
+          "product_url": "https://extrabutterny.com/products/nike-mens-air-trainer-huarache-shoes-iq0615-600",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0236/4333/files/IQ0615-600-1.jpg?v=1769211503",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "julia-louis-dreyfus",
+      "character": "Elaine Benes",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Elaine's quintessential early-1990s Manhattan daywear at Monk's Café and Jerry's apartment.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Floral midi dress",
+          "color": "Floral",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/julia-louis-dreyfus-iconic-looks-seinfeld-veep",
+          "source_note": "Vogue interview with Julia Louis-Dreyfus revisiting Elaine Benes's signature Seinfeld wardrobe.",
+          "source_quote": "The character who was most famous for her killer quips has now become a veritable '90s style icon in her own right, spawning armies of women in floral midi dresses, lace-up oxfords, and white bobby socks.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Rails",
+            "name": "AUDRINA DRESS - MIDNIGHT MEADOW FLORAL",
+            "color": "Midnight Meadow Floral",
+            "price": "$238",
+            "retailer": "Rails",
+            "product_url": "https://rails.com/products/audrina-dress-midnight-meadow-floral",
+            "image_source": "https://cdn.shopify.com/s/files/1/0167/1180/files/AUDRINA-MIDNIGHT-MEADOW-FLORAL-1.jpg?v=1752090041&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "julia-louis-dreyfus",
+      "character": "Elaine Benes",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Paired with white bobby socks and oversized blazers as part of Elaine's defining '90s uniform.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": null,
+          "name": "Lace-up oxfords",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/julia-louis-dreyfus-iconic-looks-seinfeld-veep",
+          "source_note": "Vogue interview with Julia Louis-Dreyfus revisiting Elaine Benes's signature Seinfeld wardrobe.",
+          "source_quote": "The character who was most famous for her killer quips has now become a veritable '90s style icon in her own right, spawning armies of women in floral midi dresses, lace-up oxfords, and white bobby socks.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Thursday Boot Co.",
+            "name": "Renegade | Black",
+            "color": "Black Leather",
+            "price": "$148",
+            "retailer": "Thursday Boot Co.",
+            "product_url": "https://thursdayboots.com/products/womens-renegade-lug-sole-shoe-black-leather",
+            "image_source": "https://cdn.shopify.com/s/files/1/0419/1525/files/1024x1024-Women_s-Renegade-Black-101923-3.4.jpg?v=1698092265"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "michael-richards",
+      "character": "Cosmo Kramer",
+      "season": 8,
+      "episode": 20,
+      "episode_title": "The Millennium",
+      "scene": "Kramer bursts through Jerry's apartment door wearing his cult-favorite vintage nautical lobster shirt.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Vintage nautical short-sleeve lobster shirt",
+          "color": "Patterned",
+          "status": "vintage",
+          "source": "https://www.complex.com/style/a/angelos/seinfelds-best-fashion-moments",
+          "source_note": "Complex retrospective on Cosmo Kramer's vintage patterned shirts on Seinfeld.",
+          "source_quote": "\"The Millennium\" also contains another of my all-time favorite items: Kramer's lobster shirt. Cosmo's vintage spots must be so under the radar that Josh Kissi isn't even onto them. Dude stays laced in vintage nautical short sleeve numbers menswear heads would pay, like, at least $180 for.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Reyn Spooner",
+            "name": "NEWPORT SAILOR",
+            "color": "Red Nautical Print",
+            "price": "$96",
+            "retailer": "Reyn Spooner",
+            "product_url": "https://reynspooner.com/products/newport-sailor",
+            "image_source": "https://cdn.shopify.com/s/files/1/0825/7991/files/M708412526_RED_1_ed94ab44-2b04-48db-bcc4-a5ebfc1b62c1.jpg?v=1779129544"
+          }
+        }
+      ]
+    }
+  ]
+}

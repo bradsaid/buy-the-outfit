@@ -1,0 +1,175 @@
+{
+  "slug": "the-fresh-prince-of-bel-air",
+  "title": "The Fresh Prince of Bel-Air",
+  "type": "series",
+  "years": "1990–1996",
+  "network": "NBC",
+  "costume_designers": [
+    "Judy Evans"
+  ],
+  "costume_source": "https://www.complex.com/style/a/brandon-edler/the-fresh-princes-25-greatest-outfits",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air",
+  "looks": [
+    {
+      "celeb": "will-smith",
+      "character": "Will Smith",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "The Fresh Prince Project",
+      "scene": "Will arrives at the Banks mansion in Bel-Air wearing Air Jordan Vs that made television sneaker history.",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "Jordan",
+          "name": "Air Jordan Vs",
+          "color": "Black/Multi",
+          "status": "confirmed",
+          "source": "https://www.complex.com/style/a/brandon-edler/the-fresh-princes-25-greatest-outfits",
+          "source_note": "Complex ranking of Will Smith's greatest outfits on The Fresh Prince of Bel-Air.",
+          "source_quote": "Will Smith started a cult-like following and made rocking vibrant colors and Jordans a must for everyone regardless of economic or social status. As soon as he pulls up to Bel-Air his lime green and yellow tee, matching cap, and Jordan Vs are far from the sartorial ways of the upscale community where his extended family stays.",
+          "price": "$215 (Dec 2026)",
+          "product_url": "https://lapstoneandhammer.com/products/hq7978_001",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0852/0048/files/HQ7978-001_1.jpg?v=1791818162",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "will-smith",
+      "character": "Will Smith",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Will layers bold color-blocked streetwear over a bright tee and denim in Bel-Air.",
+      "items": [
+        {
+          "category": "vest",
+          "brand": null,
+          "name": "Multi-colored vest",
+          "color": "Multi",
+          "status": "confirmed",
+          "source": "https://www.complex.com/style/a/brandon-edler/the-fresh-princes-25-greatest-outfits",
+          "source_note": "Complex ranking of Will Smith's greatest outfits on The Fresh Prince of Bel-Air.",
+          "source_quote": "Clothes getting weirder — as the show progressed Will still continued to push things with his fashion sense, donning crazier patterns and color mixtures including this multi-colored vest layered over an orange tee and paired with \"Cardinal\" Jordan VIIs.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Cotopaxi",
+            "name": "Fuego Down Vest - Men's",
+            "color": "Colorblock Multi",
+            "price": "$195",
+            "retailer": "Cotopaxi",
+            "product_url": "https://cotopaxi.com/products/fuego-down-vest-mens-redesign",
+            "image_source": "https://cdn.shopify.com/s/files/1/0281/7544/files/f26-m-fuego-down-vest-mineral-stripes-01-r.png?v=1787610653"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "will-smith",
+      "character": "Will Smith",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "The Fresh Prince Project",
+      "scene": "Will's neon-striped arrival tee that immediately contrasted his Philadelphia streetwear with Bel-Air prep.",
+      "items": [
+        {
+          "category": "tee",
+          "brand": null,
+          "name": "Lime green and yellow striped tee",
+          "color": "Striped",
+          "status": "confirmed",
+          "source": "https://www.complex.com/style/a/brandon-edler/the-fresh-princes-25-greatest-outfits",
+          "source_note": "Complex ranking of Will Smith's greatest outfits on The Fresh Prince of Bel-Air.",
+          "source_quote": "Will kicks off the show making a fashion statement from the jump — as soon as he pulls up to Bel-Air his lime green and yellow tee, matching cap, and Jordan Vs are far from the sartorial ways of the upscale community where his extended family stays.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Faherty",
+            "name": "Sunwashed Regenerative Tee - Bermuda Sail Stripe",
+            "color": "Bermuda Sail Stripe",
+            "price": "$24",
+            "retailer": "Faherty",
+            "product_url": "https://fahertybrand.com/products/sunwashed-tee-bermuda-sail-stripe",
+            "image_source": "https://cdn.shopify.com/s/files/1/0359/8357/files/SP26-Faherty-Mens-MKS2517-MUD-SunwashedTee-BermudaSailStripe_OM_WS_2529_Web.jpg?v=1773352667&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "karyn-parsons",
+      "character": "Hilary Banks",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Hilary's signature upscale Beverly Hills prep look in the Banks living room.",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Red-and-black tartan skirt",
+          "color": "Red/Black Tartan",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/hilary-banks-style",
+          "source_note": "Vogue tribute to Hilary Banks's iconic 1990s luxury prep wardrobe.",
+          "source_quote": "Season one of Fresh Prince gave me the look that I think of most when I put together my own bougie and busty preppy looks: a two-piece red-and-black tartan skirt set with gold-trimmed accents and a matching hat.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Rails",
+            "name": "VISTA SKIRT - HIGHLAND PLAID",
+            "color": "Highland Plaid",
+            "price": "$198",
+            "retailer": "Rails",
+            "product_url": "https://rails.com/products/vista-skirt-highland-plaid",
+            "image_source": "https://cdn.shopify.com/s/files/1/0167/1180/files/VISTA-HIGHLAND-PLAID_3_917-216C-12090_5fb46378-8afc-4a4f-b788-833e35dd3ae4.jpg?v=1788539447"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "karyn-parsons",
+      "character": "Hilary Banks",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "The Fresh Prince Project",
+      "scene": "Hilary's unforgettable series introduction asking her father for $300 for a new statement hat.",
+      "items": [
+        {
+          "category": "hat",
+          "brand": null,
+          "name": "Hat",
+          "color": "Dark Olive",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/hilary-banks-style",
+          "source_note": "Vogue tribute to Hilary Banks's iconic 1990s luxury prep wardrobe.",
+          "source_quote": "\"Dad, I need $300—I need a new hat.\" These are the first words Hilary Banks (portrayed by actor, author, and producer Karyn Parsons) says when she comes onto the screen of The Fresh Prince of Bel-Air, which premiered 20 years ago last month.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Gigi Pip",
+            "name": "Dakota Wide Brim Hat",
+            "color": "Dark Olive",
+            "price": "$129",
+            "retailer": "Gigi Pip",
+            "product_url": "https://gigipip.com/products/dakota-triangle-crown",
+            "image_source": "https://cdn.shopify.com/s/files/1/0431/5161/files/felt-hats-dark-green-xs-55-dakota-triangle-crown-41434583728259.jpg?v=1762441085"
+          }
+        }
+      ]
+    }
+  ]
+}

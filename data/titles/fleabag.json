@@ -1,0 +1,179 @@
+{
+  "slug": "fleabag",
+  "title": "Fleabag",
+  "type": "series",
+  "years": "2016–2019",
+  "network": "BBC Three / Prime Video",
+  "costume_designers": [
+    "Ray Holman"
+  ],
+  "costume_source": "https://www.harpersbazaar.com/uk/fashion/a30013525/phoebe-waller-bridge-fleabag-jumpsuit/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fleabag",
+  "looks": [
+    {
+      "celeb": "phoebe-waller-bridge",
+      "character": "Fleabag",
+      "season": 2,
+      "episode": 1,
+      "episode_title": "Episode 1",
+      "scene": "Fleabag wears her viral black keyhole jumpsuit to the tense family dinner where she first meets the Priest.",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": "Love",
+          "name": "Black keyhole wide-leg jumpsuit",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.harpersbazaar.com/uk/fashion/a30013525/phoebe-waller-bridge-fleabag-jumpsuit/",
+          "source_note": "Harper's Bazaar UK report on Phoebe Waller-Bridge's iconic Season 2 black jumpsuit.",
+          "source_quote": "The actress, writer and director wore that black jumpsuit in the first episode of season two during a dramatic family dinner, where she meets the hot priest for the first time. The flattering £38 style, by British label Love, featured a keyhole cut out, high neckline and wide leg trousers - and naturally, Waller-Bridge wanted to keep it for herself.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Norma Kamali",
+            "name": "LONG SLEEVE TURTLE JUMPSUIT",
+            "color": "Black",
+            "price": "$185",
+            "retailer": "Norma Kamali",
+            "product_url": "https://normakamali.com/products/long-sleeve-turtle-jumpsuit-black-kk329jpl072001",
+            "image_source": "https://cdn.shopify.com/s/files/1/0325/5782/6181/files/4-17-23nk05169.jpg?v=1682703662"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "phoebe-waller-bridge",
+      "character": "Fleabag",
+      "season": 2,
+      "episode": 6,
+      "episode_title": "Episode 6",
+      "scene": "Fleabag attends her father's wedding in the series finale wearing a slinky red dress.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Reformation",
+          "name": "Red dress",
+          "color": "Red",
+          "status": "confirmed",
+          "source": "https://graziadaily.co.uk/fashion/shopping/fleabag-black-jumpsuit-red-dress/",
+          "source_note": "Grazia UK feature on the Fleabag wardrobe effect and Lyst search surge.",
+          "source_quote": "Online fashion search engine Lyst announced that, since the final episode of Fleabag, in which she wears a red Reformation dress, it has seen a 38 per cent increase in searches for red dresses.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Hill House Home",
+            "name": "The Margot Mini Dress - Red",
+            "color": "Red",
+            "price": "$129",
+            "retailer": "Hill House Home",
+            "product_url": "https://hillhousehome.com/products/the-margot-mini-dress-red",
+            "image_source": "https://cdn.shopify.com/s/files/1/0932/1794/files/MargotMiniDress_Red34547.jpg?v=1775491166&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "phoebe-waller-bridge",
+      "character": "Fleabag",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Fleabag's everyday London uniform anchored by a cinched black trench coat and red lipstick.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Trench",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.elle.com/it/moda/tendenze/a71910405/phoebe-waller-bridge-con-fleabag-ci-ha-lasciato-uno-dei-guardaroba-piu-influenti-degli-ultimi-anni/",
+          "source_note": "Elle feature analyzing Phoebe Waller-Bridge's enduring Fleabag wardrobe.",
+          "source_quote": "Fleabag è un concentrato di anarchia, desiderio e femminismo imperfetto racchiuso in un trench nero dalla vita stretta, un caschetto alla Mitford e un rossetto rosso acceso.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Norma Kamali",
+            "name": "DOUBLE BREASTED TRENCH",
+            "color": "Black",
+            "price": "$300",
+            "retailer": "Norma Kamali",
+            "product_url": "https://normakamali.com/products/double-breasted-trench-to-knee-black-st2234lv025001",
+            "image_source": "https://cdn.shopify.com/s/files/1/0325/5782/6181/files/1-29-25f25nk02059.jpg?v=1750187637"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sian-clifford",
+      "character": "Claire",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Claire's sharp, tightly composed green dress paired with her infamous Season 2 haircut.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Green dress",
+          "color": "Green",
+          "status": "confirmed",
+          "source": "https://www.cosmopolitan.com/uk/entertainment/a29644331/fleabag-halloween-costumes-cast/",
+          "source_note": "Cosmopolitan UK feature on Claire's most recognizable Fleabag outfit.",
+          "source_quote": "Journalist James Besanvalle's costume caught the attention of Sian Clifford - who plays the older sister Claire in the hit show - as he debuted his look online. James' outfit was complete with a green dress and Claire's lop-sided haircut.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Rails",
+            "name": "CRESSIA DRESS - IVY",
+            "color": "Ivy Green",
+            "price": "$268",
+            "retailer": "Rails",
+            "product_url": "https://rails.com/products/cressia-dress-ivy",
+            "image_source": "https://cdn.shopify.com/s/files/1/0167/1180/files/CRESSIA-IVY_1_924-171G-4697.jpg?v=1780383635&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "andrew-scott",
+      "character": "The Priest",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Off-duty moments outside the church where the Priest layers a black leather jacket over his clerical look.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Leather jacket",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/culture/a27511588/fleabag-season-2-hot-priest-andrew-scott/",
+          "source_note": "Marie Claire feature on Andrew Scott's Season 2 character styling.",
+          "source_quote": "He smokes, wears a leather jacket, and drinks gin and tonic from cans.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Thursday Boot Co.",
+            "name": "Keanu Jacket | Black",
+            "color": "Black",
+            "price": "$360",
+            "retailer": "Thursday Boot Co.",
+            "product_url": "https://thursdayboots.com/products/mens-keanu-leather-jacket-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0419/1525/files/1024x1024-Mens-Keanu-Black-010924-1.jpg?v=1705095642"
+          }
+        }
+      ]
+    }
+  ]
+}

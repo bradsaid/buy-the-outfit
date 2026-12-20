@@ -1,0 +1,180 @@
+{
+  "slug": "miami-vice",
+  "title": "Miami Vice",
+  "type": "series",
+  "years": "1984–1989",
+  "network": "NBC",
+  "costume_designers": [
+    "Jodie Tillen",
+    "Bambi Breakstone"
+  ],
+  "costume_source": "https://www.hollywoodreporter.com/lifestyle/style/miami-vice-michael-mann-costume-designers-interview-menswear-1235961920/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Miami_Vice",
+  "looks": [
+    {
+      "celeb": "don-johnson",
+      "character": "Sonny Crockett",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Sonny Crockett cruises Miami in his Ferrari wearing black Ray-Ban Wayfarer sunglasses.",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Ray-Ban",
+          "name": "Wayfarer sunglasses",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/im-ready-for-a-wayfarers-renaissance",
+          "source_note": "Vogue feature on the cultural history of Ray-Ban Wayfarer sunglasses on Miami Vice.",
+          "source_quote": "When it comes to sunglasses trends, this decade has been spent oscillating between micro frames and face-swallowing lenses. But in 1982, Ray-Ban signed a $50,000 yearly product placement deal, ensuring that the brand—including the now-ubiquitous frames—would appear in films and television. \"In 1983, when Tom Cruise wore a pair in the movie Risky Business, Wayfarer's U.S. sales soared to 360,000,\" Fortune reported in 1987. \"In 1984 (the debut of television's Miami Vice in which Don Johnson donned them), they reached 720,000.\"",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Shady Rays",
+            "name": "Classic Original - Blackout Polarized",
+            "color": "Blackout",
+            "price": "$48",
+            "retailer": "Shady Rays",
+            "product_url": "https://shadyrays.com/products/classic-original-blackout-polarized",
+            "image_source": "https://cdn.shopify.com/s/files/1/0350/5401/products/01_985b8fe2-872a-4b0c-8090-39c36d478861.jpg?v=1762198137"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "don-johnson",
+      "character": "Sonny Crockett",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Crockett's defining unstructured pastel and light-toned jacket worn over a T-shirt on undercover patrol.",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": null,
+          "name": "Unstructured jacket",
+          "color": "Tan/Light Neutral",
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/lifestyle/style/miami-vice-michael-mann-costume-designers-interview-menswear-1235961920/",
+          "source_note": "The Hollywood Reporter 40th anniversary oral history with Michael Mann and Miami Vice costume designers.",
+          "source_quote": "MANN I particularly liked Armani: the notion of T-shirts underneath unstructured jackets. Not necessarily wearing socks. Things that evoke that sense of this unique city.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "State and Liberty",
+            "name": "Athletic Fit Stretch Blazer - Solid Tan",
+            "color": "Solid Tan",
+            "price": "$550",
+            "retailer": "State and Liberty",
+            "product_url": "https://stateandliberty.com/products/athletic-fit-stretch-blazer-solid-tan",
+            "image_source": "https://cdn.shopify.com/s/files/1/0692/4255/files/state-liberty-suit-solid-tan-2_349b6f4d-6686-42f0-8558-d2534eeb3f76.jpg?v=1779297682&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "don-johnson",
+      "character": "Sonny Crockett",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Layered beneath Crockett's relaxed Italian tailoring to channel 1980s Miami Art Deco pastels.",
+      "items": [
+        {
+          "category": "tee",
+          "brand": null,
+          "name": "Mint green T-shirt",
+          "color": "Sage/Mint Green",
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/lifestyle/style/miami-vice-michael-mann-costume-designers-interview-menswear-1235961920/",
+          "source_note": "The Hollywood Reporter interview with Miami Vice Season 2 costume designer Bambi Breakstone.",
+          "source_quote": "If I found mint green T-shirts, I put him in mint green T-shirts.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Organic Cotton Tee in Sage",
+            "color": "Sage",
+            "price": "$55",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://taylorstitch.com/products/organic-cotton-tee-in-sage-2304",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/files/organic-cotton-tee-in-sage-2304_001.jpg?v=1790611989&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "don-johnson",
+      "character": "Sonny Crockett",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Crockett's signature casual undercover uniform pairing cuffed jackets with tees or henleys.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Henley",
+          "color": "Vintage White",
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/lifestyle/style/miami-vice-michael-mann-costume-designers-interview-menswear-1235961920/",
+          "source_note": "The Hollywood Reporter 40th anniversary feature on Sonny Crockett's signature menswear.",
+          "source_quote": "Plus, Ferrari-driving Crockett's recognizable aesthetic — jackets, with cuffed sleeves, tees or henleys and no socks — was actually a character cue.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Organic Cotton Henley in Vintage White Waffle",
+            "color": "Vintage White",
+            "price": "$90",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://taylorstitch.com/products/organic-cotton-waffle-henley-in-vintage-white-2410",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/files/Q426_TheOrganicCottonHenley-VintageWhiteWaffle_PDP_001.jpg?v=1794612632&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "philip-michael-thomas",
+      "character": "Ricardo Tubbs",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "New York detective Ricardo Tubbs contrasts Crockett's pastels with sharp European double-breasted tailoring.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Hugo Boss",
+          "name": "Double-breasted dark suit",
+          "color": "Black",
+          "status": "identified",
+          "source": "https://www.hollywoodreporter.com/lifestyle/style/miami-vice-michael-mann-costume-designers-interview-menswear-1235961920/",
+          "source_note": "The Hollywood Reporter 40th anniversary feature on Ricardo Tubbs's signature tailoring.",
+          "source_quote": "Sonny Crockett, played by Don Johnson, was known for his jackets paired with tees or henleys, while Ricardo Tubbs (Philip Michael Thomas) wore rakish double-breasted dark suits, often from Hugo Boss or Cerruti.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "State and Liberty",
+            "name": "Athletic Fit Stretch Tuxedo Jacket - Double Breasted Solid Black with Peak Lapel",
+            "color": "Solid Black",
+            "price": "$550",
+            "retailer": "State and Liberty",
+            "product_url": "https://stateandliberty.com/products/athletic-fit-stretch-tuxedo-jacket-double-breasted-solid-black-with-peak-lapel",
+            "image_source": "https://cdn.shopify.com/s/files/1/0692/4255/files/athletic-fit-suiting-double-breasted-solid-black-with-peak-lapel-001-v2-shopify.jpg?v=1794839805"
+          }
+        }
+      ]
+    }
+  ]
+}

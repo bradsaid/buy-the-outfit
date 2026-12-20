@@ -1,0 +1,213 @@
+{
+  "slug": "and-just-like-that",
+  "title": "And Just Like That...",
+  "type": "series",
+  "years": "2021–2025",
+  "network": "HBO Max / Max",
+  "costume_designers": [
+    "Molly Rogers",
+    "Danny Santiago"
+  ],
+  "costume_source": "https://www.vogue.com/article/unpacking-carrie-bradshaw-final-outfit-and-just-like-that",
+  "wikipedia": "https://en.wikipedia.org/wiki/And_Just_Like_That...",
+  "looks": [
+    {
+      "celeb": "sarah-jessica-parker",
+      "character": "Carrie Bradshaw",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Hello It's Me",
+      "scene": "Carrie steps back onto Manhattan streets in the series premiere wearing her iconic royal blue Manolo Blahnik Hangisi pumps.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Manolo Blahnik",
+          "name": "Royal blue Hangisi pumps",
+          "color": "Royal Blue",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/and-just-like-that-looks-8722012",
+          "source_note": "InStyle roundup of the most memorable looks from And Just Like That...",
+          "source_quote": "Rather, the protagonist's royal blue Manolo Hangisis, a shoe arguably made world-famous by the show. Carrie is seen in her wedding shoe in the first season's premiere episode.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Badgley Mischka",
+            "name": "Autumn Ankle Strap Kitten Heel Pumps",
+            "color": "Cobalt Blue",
+            "price": "$118.80",
+            "retailer": "Badgley Mischka",
+            "product_url": "https://badgleymischka.com/products/autumn-ankle-strap-kitten-heel-pumps",
+            "image_source": "https://cdn.shopify.com/s/files/1/0655/3727/8018/files/MP7534-BLUSAT-1__24551.1766774106.1280.1280.jpg?v=1775258147"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "character": "Carrie Bradshaw",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Carrie revives her most famous Sex and the City accessory with a sparkling purple sequined Fendi Baguette.",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Fendi",
+          "name": "Sequined Baguette purse",
+          "color": "Purple/Sequin",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/and-just-like-that-looks-8722012",
+          "source_note": "InStyle breakdown of archival callbacks in And Just Like That...",
+          "source_quote": "We can't mention easter eggs without talking about the Fendi Baguette, which the show helped put on the map for a generation of luxury shoppers. In tandem with the release of AJLT and Carrie's sparkling purple purse, as seen in season 1.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Steve Madden",
+            "name": "AVANT BAG SEQUIN",
+            "color": "White Sequin",
+            "price": "$54.99",
+            "retailer": "Steve Madden",
+            "product_url": "https://stevemadden.com/products/bavant-sequin",
+            "image_source": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_HANDBAGS_BAVANT_SEQUIN_01_58c7beb5-2e12-4703-80cf-f961d7fc8cad.jpg?v=1769709353"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "character": "Carrie Bradshaw",
+      "season": 3,
+      "episode": 1,
+      "episode_title": "Outlook Good",
+      "scene": "The Season 3 trailer opens with a close-up of Carrie striding across hardwood floors in vibrant metallic platform heels.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Terry de Havilland",
+          "name": "Zia platform heels",
+          "color": "Orange/Pink Metallic",
+          "status": "confirmed",
+          "source": "https://www.cosmopolitan.com/uk/fashion/celebrity/a64905877/carrie-bradshaw-outfits-and-just-like-that-season-3/",
+          "source_note": "Cosmopolitan UK guide to Carrie Bradshaw's Season 3 footwear on And Just Like That...",
+          "source_quote": "The shoes in question are, of course, Terry de Havilland's Zia Platform Heel, possessing all of the British brand's signature design details.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Larroudé",
+            "name": "Jasmine Sandal Powder Blue and Green Satin",
+            "color": "Powder Blue & Green Satin",
+            "price": "$113",
+            "retailer": "Larroudé",
+            "product_url": "https://larroude.com/products/blue-jasmine-sandal-powder-and-green-satin",
+            "image_source": "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L458-JASM-POWD-2755_1.webp?v=1772560637"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "character": "Carrie Bradshaw",
+      "season": 3,
+      "episode": 12,
+      "episode_title": "Party of One",
+      "scene": "Carrie dances alone in her Gramercy Park townhouse in the series finale wearing a voluminous cranberry Molly Goddard skirt.",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": "Molly Goddard",
+          "name": "Cranberry below-the-knee skirt",
+          "color": "Cranberry",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/unpacking-carrie-bradshaw-final-outfit-and-just-like-that",
+          "source_note": "Vogue interview with costume designers Molly Rogers and Danny Santiago unpacking Carrie's final outfit.",
+          "source_quote": "This approach resulted in a below-the-knee skirt by Molly Goddard, which Rogers saw on the runway during London Fashion Week. \"It was in this cranberry color, and because the last episode is [set on] Thanksgiving, I thought we should build an outfit around this color.\"",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Rails",
+            "name": "ROMINA SKIRT - WINE",
+            "color": "Wine",
+            "price": "$228",
+            "retailer": "Rails",
+            "product_url": "https://rails.com/products/romina-skirt-wine",
+            "image_source": "https://cdn.shopify.com/s/files/1/0167/1180/files/ROMINA-WINE_1_924-214B-12162.jpg?v=1790300223&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-jessica-parker",
+      "character": "Carrie Bradshaw",
+      "season": 3,
+      "episode": 12,
+      "episode_title": "Party of One",
+      "scene": "Carrie finishes her Thanksgiving finale ensemble with a brown leather Vivienne Westwood purse.",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Vivienne Westwood",
+          "name": "Brown leather purse",
+          "color": "Brown",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/unpacking-carrie-bradshaw-final-outfit-and-just-like-that",
+          "source_note": "Vogue breakdown of Carrie Bradshaw's series finale accessories.",
+          "source_quote": "The brown leather purse was courtesy of Vivienne Westwood—one of Carrie's favorite and most-worn labels—while the fuchsia heels were from SJP Collection, a nod to the leading lady's former shoe brand.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "JW PEI",
+            "name": "Hana Medium Tote Bag - Dark Brown",
+            "color": "Dark Brown",
+            "price": "$139",
+            "retailer": "JW PEI",
+            "product_url": "https://jwpei.com/products/hana-medium-tote-bag-dark-brown",
+            "image_source": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/JH306B04-34-FRONT.jpg?v=1752236774"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "kristin-davis",
+      "character": "Charlotte York Goldenblatt",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Charlotte embraces her Upper East Side art-gallery advisor chapter in a crisp Brandon Maxwell shirt dress.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Brandon Maxwell",
+          "name": "Shirt dress",
+          "color": "Blue Stripe",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/and-just-like-that-looks-8722012",
+          "source_note": "InStyle roundup of Charlotte York Goldenblatt's standout Season 2 looks.",
+          "source_quote": "Charlotte's polished and whimsical Upper East Side mom-turned-gallery advisor style is on full display in season 2, particularly in this Brandon Maxwell shirt dress and Lulu Guinness basket weave bag ensemble.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Hill House Home",
+            "name": "The Mira Dress -  Coln Ticking Stripe Dusty Blue",
+            "color": "Ticking Stripe Dusty Blue",
+            "price": "$99",
+            "retailer": "Hill House Home",
+            "product_url": "https://hillhousehome.com/products/the-mira-dress-anne-stripe-dusty-blue",
+            "image_source": "https://cdn.shopify.com/s/files/1/0932/1794/files/TheMiraDress_AnneStripe_DustyBlue16902.jpg?v=1785423003"
+          }
+        }
+      ]
+    }
+  ]
+}

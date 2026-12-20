@@ -1,0 +1,179 @@
+{
+  "slug": "buffy-the-vampire-slayer",
+  "title": "Buffy the Vampire Slayer",
+  "type": "series",
+  "years": "1997–2003",
+  "network": "The WB / UPN",
+  "costume_designers": [
+    "Cynthia Bergstrom"
+  ],
+  "costume_source": "https://www.vogue.com/article/buffy-the-vampire-slayer-25-year-anniversary",
+  "wikipedia": "https://en.wikipedia.org/wiki/Buffy_the_Vampire_Slayer",
+  "looks": [
+    {
+      "celeb": "sarah-michelle-gellar",
+      "character": "Buffy Summers",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Buffy's quintessential late-'90s patrolling staple in Sunnydale cemeteries.",
+      "items": [
+        {
+          "category": "pants",
+          "brand": null,
+          "name": "Black leather pants",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/buffy-the-vampire-slayer-25-year-anniversary",
+          "source_note": "Vogue 25th anniversary retrospective on Buffy the Vampire Slayer's lasting fashion influence.",
+          "source_quote": "As a prolific wearer of black leather trousers and jackets, there were plenty of edgy pieces on the runway that would fit right in with Buffy's rocker-chic wardrobe.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Good American",
+            "name": "GOOD CLASSIC BOOTCUT FAUX LEATHER PANTS | BLACK001",
+            "color": "Black",
+            "price": "$159.99",
+            "retailer": "Good American",
+            "product_url": "https://goodamerican.com/products/good-classic-bootcut-faux-leather-pants-black001",
+            "image_source": "https://cdn.shopify.com/s/files/1/1381/0415/files/251010_01_GFD437-K001_0037.jpg?v=1762384045"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-michelle-gellar",
+      "character": "Buffy Summers",
+      "season": 1,
+      "episode": 12,
+      "episode_title": "Prophecy Girl",
+      "scene": "Buffy layers a black leather jacket over her white prom dress to face the Master with a crossbow.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Leather jacket",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.nylon.com/fashion/buffy-the-vampire-slayer-outfits-fashion-style",
+          "source_note": "NYLON feature on Buffy the Vampire Slayer's leather-heavy fashion aesthetic.",
+          "source_quote": "One of the quintessential Buffy looks features her simple white empire-waist prom dress paired with a leather jacket and the ultimate accessory: a crossbow.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Thursday Boot Co.",
+            "name": "Motorcycle Jacket | Black",
+            "color": "Black Leather",
+            "price": "$399",
+            "retailer": "Thursday Boot Co.",
+            "product_url": "https://thursdayboots.com/products/womens-motorcycle-jacket-black-leather",
+            "image_source": "https://cdn.shopify.com/s/files/1/0419/1525/files/1024x1024-Women-MotoJacket-Black-101923-1.jpg?v=1744230687"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-michelle-gellar",
+      "character": "Buffy Summers",
+      "season": 1,
+      "episode": 12,
+      "episode_title": "Prophecy Girl",
+      "scene": "Buffy's iconic white empire-waist prom dress worn to the Sunnydale High Spring Fling and final battle.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "White empire-waist prom dress",
+          "color": "White",
+          "status": "confirmed",
+          "source": "https://www.nylon.com/fashion/buffy-the-vampire-slayer-outfits-fashion-style",
+          "source_note": "NYLON feature on Buffy the Vampire Slayer's most iconic outfits.",
+          "source_quote": "One of the quintessential Buffy looks features her simple white empire-waist prom dress paired with a leather jacket and the ultimate accessory: a crossbow.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Badgley Mischka",
+            "name": "Luxe Satin & Sparkle Slip Dress in Bridal White",
+            "color": "Bridal White",
+            "price": "$88",
+            "retailer": "Badgley Mischka",
+            "product_url": "https://badgleymischka.com/products/luxe-satin-sparkle-slip-dress-in-bridal-white",
+            "image_source": "https://cdn.shopify.com/s/files/1/0655/3727/8018/files/BML137-BDLWHT-1__39364.1760047613.1280.1280.jpg?v=1769206340"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-michelle-gellar",
+      "character": "Buffy Summers",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Buffy's signature footwear paired with sleek camis and leather trousers for nightly patrols.",
+      "items": [
+        {
+          "category": "boots",
+          "brand": null,
+          "name": "Ankle boots",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/buffy-the-vampire-slayer-25-year-anniversary",
+          "source_note": "Vogue 25th anniversary feature on Buffy Summers's signature wardrobe.",
+          "source_quote": "She'll drive stakes through the hearts of her fanged enemies while wearing badass leather pants, sleek camis, and butt-kicking ankle boots.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Dolce Vita",
+            "name": "KARLIE BOOTIES BLACK LEATHER",
+            "color": "Black Leather",
+            "price": "$180",
+            "retailer": "Dolce Vita",
+            "product_url": "https://dolcevita.com/products/karlie-booties-black-leather",
+            "image_source": "https://cdn.shopify.com/s/files/1/0037/3807/5202/files/DOLCEVITA-BOOT_KARLIE_BLACKLEATHER-02_c7509e53-26a9-4159-a9e4-a62aab548964.jpg?v=1786458428"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "alyson-hannigan",
+      "character": "Willow Rosenberg",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Willow's soft, bookish Sunnydale High style featuring whimsical patterned knits.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Novelty print sweater",
+          "color": "Pink Multi",
+          "status": "confirmed",
+          "source": "https://www.nylon.com/fashion/buffy-the-vampire-slayer-outfits-fashion-style",
+          "source_note": "NYLON feature on the ensemble cast costuming of Buffy the Vampire Slayer.",
+          "source_quote": "Buffy's sweetly nerdy friend Willow (Alyson Hannigan) has a collection of novelty print sweaters and overalls that embody the softer, more twee side of the '90s.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alex Mill",
+            "name": "Charlotte Fair Isle Sweater in Wool",
+            "color": "Pink Fair Isle",
+            "price": "$228",
+            "retailer": "Alex Mill",
+            "product_url": "https://alexmill.com/products/charolette-fairisle-sweater-in-wool-in-pink",
+            "image_source": "https://cdn.shopify.com/s/files/1/0295/5521/files/WW467-2934-PINK-85608.jpg?v=1790971625"
+          }
+        }
+      ]
+    }
+  ]
+}

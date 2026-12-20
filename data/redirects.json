@@ -341,10 +341,6 @@
       "to": "/celebrities/sarah-jessica-parker/"
     },
     {
-      "from": "/brands/fendi/",
-      "to": "/celebrities/jennifer-garner/"
-    },
-    {
       "from": "/brands/ferragamo/",
       "to": "/celebrities/dakota-johnson/"
     },
@@ -434,7 +430,7 @@
     },
     {
       "from": "/brands/nike/",
-      "to": "/brands/"
+      "to": "/celebrities/jerry-seinfeld/"
     },
     {
       "from": "/brands/nili-lotan/",
@@ -535,10 +531,6 @@
     {
       "from": "/brands/vivaia/",
       "to": "/celebrities/kristen-bell/"
-    },
-    {
-      "from": "/brands/vivienne-westwood/",
-      "to": "/celebrities/sarah-jessica-parker/"
     },
     {
       "from": "/brands/wiederhoeft/",

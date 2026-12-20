@@ -1,0 +1,175 @@
+{
+  "slug": "insecure",
+  "title": "Insecure",
+  "type": "series",
+  "years": "2016–2021",
+  "network": "HBO",
+  "costume_designers": [
+    "Shiona Turini"
+  ],
+  "costume_source": "https://www.harpersbazaar.com/culture/film-tv/a38052489/shiona-turini-insecure-season-5-fashion-interview/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Insecure_(TV_series)",
+  "looks": [
+    {
+      "celeb": "issa-rae",
+      "character": "Issa Dee",
+      "season": 5,
+      "episode": 1,
+      "episode_title": "Reunited, Okay?!",
+      "scene": "Issa carries her signature Telfar Shopping Bag to her Stanford college reunion.",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Telfar",
+          "name": "Bag",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.popsugar.com/fashion/insecure-season-five-costumes-48550946",
+          "source_note": "POPSUGAR breakdown of Insecure Season 5 costumes by Shiona Turini.",
+          "source_quote": "Issa topped wide-leg denim with a Stanford sweatshirt and a Telfar bag.",
+          "price": "$100 (Dec 2026)",
+          "product_url": "https://shop.telfar.net/products/small-shopping-bag-black",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0880/7204/files/TELFAR-SMALL-BLACK-SHOPPING-BAG-FRONT.jpg?v=1701756573",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "issa-rae",
+      "character": "Issa Dee",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Issa wears a statement printed jacket by Nigerian designer Lisa Folawiyo when crossing paths with Lawrence and Condola.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Lisa Folawiyo",
+          "name": "Printed yellow jacket",
+          "color": "Multi Print",
+          "status": "confirmed",
+          "source": "https://www.bustle.com/p/shiona-turinis-favorite-insecure-season-4-looks-the-messages-behind-them-22992784",
+          "source_note": "Bustle interview with Insecure costume designer Shiona Turini on Season 4's standout looks.",
+          "source_quote": "For her more elevated moments, the Lisa Folawiyo jacket she dons when bumping into Lawrence and Condola is chef's kiss.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "FARM Rio",
+            "name": "Pietra Dura Tapestry Cropped Puffer Jacket",
+            "color": "Tapestry Multi",
+            "price": "$420",
+            "retailer": "FARM Rio",
+            "product_url": "https://farmrio.com/products/pietra-dura-tapestry-cropped-puffer-jacket",
+            "image_source": "https://cdn.shopify.com/s/files/1/0077/6673/6963/files/farm-rio-pietra-dura-tapestry-cropped-puffer-jacket_373669.jpg?v=1792721147"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "issa-rae",
+      "character": "Issa Dee",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Issa's warm rust jumpsuit chosen by Shiona Turini to visually contrast with Molly's cooler palette.",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": null,
+          "name": "Rust jumpsuit",
+          "color": "Rust/Brown",
+          "status": "confirmed",
+          "source": "https://www.bustle.com/p/shiona-turinis-favorite-insecure-season-4-looks-the-messages-behind-them-22992784",
+          "source_note": "Bustle interview with Insecure costume designer Shiona Turini on Season 4 color storytelling.",
+          "source_quote": "Whenever Issa was in something warm like her rust jumpsuit, Molly would be in cooler tones such as the teal Max Mara set.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Norma Kamali",
+            "name": "TURTLE KENNY JUMPSUIT",
+            "color": "Foxtrot Brown",
+            "price": "$295",
+            "retailer": "Norma Kamali",
+            "product_url": "https://normakamali.com/products/turtle-kenny-jumpsuit-foxtrot-kk426jplw04702",
+            "image_source": "https://cdn.shopify.com/s/files/1/0325/5782/6181/files/5-18-26res26nk02103.jpg?v=1790173660"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "yvonne-orji",
+      "character": "Molly Carter",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Molly brings sharp, fashion-forward tailoring to Thanksgiving dinner in a deconstructed blazer.",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "Monse",
+          "name": "Deconstructed blazer",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.bustle.com/p/shiona-turinis-favorite-insecure-season-4-looks-the-messages-behind-them-22992784",
+          "source_note": "Bustle interview with Insecure costume designer Shiona Turini on Molly Carter's wardrobe.",
+          "source_quote": "Not to be forgotten, the deconstructed blazer by Monse, which she wears to Thanksgiving dinner, is really a personality piece for Molly: professional and sexy.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Good American",
+            "name": "THE RELAXED BLAZER | BLACK",
+            "color": "Black",
+            "price": "$248",
+            "retailer": "Good American",
+            "product_url": "https://goodamerican.com/products/the-relaxed-blazer-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/1381/0415/files/261029_13_WS27WJA006-BLCK_3999.jpg?v=1797541335&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "yvonne-orji",
+      "character": "Molly Carter",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Molly's resort-ready backless knit dress worn on her couples getaway with Andrew.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Cult Gaia",
+          "name": "Backless knit dress",
+          "color": "Coral",
+          "status": "custom",
+          "source": "https://www.bustle.com/p/shiona-turinis-favorite-insecure-season-4-looks-the-messages-behind-them-22992784",
+          "source_note": "Bustle interview with Insecure costume designer Shiona Turini on Molly's custom Cult Gaia knit dress.",
+          "source_quote": "My all-time favorite is the backless knit Cult Gaia dress, which we dyed and customized for her.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Cult Gaia",
+            "name": "KATARA KNIT DRESS - BLACK",
+            "color": "Black",
+            "price": "$378",
+            "retailer": "Cult Gaia",
+            "product_url": "https://cultgaia.com/products/katara-knit-dress-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0336/7793/files/260120_DR_CG_SP_HS26_RESHT_28_KATARA_KNIT_DRESS_BLK_0002_WEBBED.jpg?v=1769209470"
+          }
+        }
+      ]
+    }
+  ]
+}

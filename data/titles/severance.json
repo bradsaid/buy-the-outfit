@@ -1,0 +1,179 @@
+{
+  "slug": "severance",
+  "title": "Severance",
+  "type": "series",
+  "years": "2022–present",
+  "network": "Apple TV+",
+  "costume_designers": [
+    "Sarah Edwards"
+  ],
+  "costume_source": "https://www.vogue.com/article/the-soulless-corporate-style-of-severance",
+  "wikipedia": "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+  "looks": [
+    {
+      "celeb": "adam-scott",
+      "character": "Mark S.",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Mark S. walks the fluorescent corridors of Lumon's severed floor in a stark, timeless two-button dark suit.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Brioni",
+          "name": "Two-button dark suit",
+          "color": "Navy",
+          "status": "custom",
+          "source": "https://www.vogue.com/article/the-soulless-corporate-style-of-severance",
+          "source_note": "Vogue interview with Severance costume designer Sarah Edwards on Lumon's strict corporate dress code.",
+          "source_quote": "The suits worn by Mark S. (Adam Scott), on the other hand, are a custom crafted by Brioni to match Edwards's specific vision. \"They were really good about it. It's a two-button suit with a single vent— nobody had a single vent suit,\" Edwards says.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "State and Liberty",
+            "name": "Athletic Fit Stretch Suit - Navy",
+            "color": "Navy",
+            "price": "$595",
+            "retailer": "State and Liberty",
+            "product_url": "https://stateandliberty.com/products/navy-stretch-suit",
+            "image_source": "https://cdn.shopify.com/s/files/1/0692/4255/files/state-liberty-athletic-fit-stretch-suit-navy-5_f90b7a5b-14ef-4f5b-b85d-455b6a95c8f2.jpg?v=1776086106"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "adam-scott",
+      "character": "Mark S.",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Mark's Lumon-approved Macrodata Refinement uniform built around crisp white and light blue dress shirts.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "White dress shirt",
+          "color": "White",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/the-soulless-corporate-style-of-severance",
+          "source_note": "Vogue interview with Severance costume designer Sarah Edwards on the Lumon handbook.",
+          "source_quote": "Men could wear white or light blue shirts and dark suits in navy, black, gray, or taupe, she figured, while women could wear skirts or dresses with pantyhose and sensible heels.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "State and Liberty",
+            "name": "\"The Springer\" Solid White",
+            "color": "Solid White",
+            "price": "$105",
+            "retailer": "State and Liberty",
+            "product_url": "https://stateandliberty.com/products/the-springer-solid-white",
+            "image_source": "https://cdn.shopify.com/s/files/1/0692/4255/files/state-liberty-athletic-fit-stretch-dress-shirt-springer-1_e618c0d2-a295-4af1-b6a5-0a382683186f.jpg?v=1775739999&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "britt-lower",
+      "character": "Helly R.",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Helly R.'s tailored blue knee-length skirt custom-built by the Severance wardrobe department.",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Blue knee-length skirt",
+          "color": "Navy Blue",
+          "status": "custom",
+          "source": "https://www.vogue.com/article/the-soulless-corporate-style-of-severance",
+          "source_note": "Vogue interview with Severance costume designer Sarah Edwards on custom Lumon separates.",
+          "source_quote": "So Severance has its own tailor shop to create pieces such as Helly R's blue knee-length skirts.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Rails",
+            "name": "ANYA SKIRT - NAVY",
+            "color": "Navy",
+            "price": "$198",
+            "retailer": "Rails",
+            "product_url": "https://rails.com/products/anya-skirt-navy",
+            "image_source": "https://cdn.shopify.com/s/files/1/0167/1180/files/ANYA-NAVY-1.jpg?v=1752092357&width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "britt-lower",
+      "character": "Helly R.",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Helly R. removes her sensible tan leather heel on the severed floor, revealing the scrubbed-out brand label.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": null,
+          "name": "Tan leather heel",
+          "color": "Tan",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/the-soulless-corporate-style-of-severance",
+          "source_note": "Vogue feature on Severance's label-free severed floor wardrobe rules.",
+          "source_quote": "In one episode, Helly R. (played by Britt Lower) can be seen taking off a tan leather heel, the brand name of which had been scrubbed from the insole.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Dolce Vita",
+            "name": "KOKO HEELS TAN LEATHER",
+            "color": "Tan Leather",
+            "price": "$135",
+            "retailer": "Dolce Vita",
+            "product_url": "https://dolcevita.com/products/koko-heels-tan-leather",
+            "image_source": "https://cdn.shopify.com/s/files/1/0037/3807/5202/files/DOLCEVITA-HEEL_KOKO_TANLEATHER-02_0f85d08d-7371-4fd3-af3c-7f02e8930f15.jpg?v=1787264613"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "tramell-tillman",
+      "character": "Seth Milchick",
+      "season": 2,
+      "episode": 1,
+      "episode_title": "Hello, Ms. Cobel",
+      "scene": "Newly promoted floor manager Seth Milchick signals his darker authority in a sleek royal blue turtleneck.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Royal blue turtleneck",
+          "color": "Royal Blue",
+          "status": "confirmed",
+          "source": "https://www.esquire.com/uk/style/fashion/a64780749/tramell-tillman-becoming-a-new-menswear-icon/",
+          "source_note": "Esquire UK profile on Tramell Tillman's Season 2 Severance wardrobe shift.",
+          "source_quote": "Instead of the usual short-sleeved shirt and tie, Mr Milcheck greets Mark (Adam Scott) in a royal blue turtleneck. It's the first indicator that something has changed around here.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Marston Sweater in Marine Yak Wool",
+            "color": "Marine Blue",
+            "price": "$238",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://taylorstitch.com/products/marston-sweater-in-marine-yak-wool-2611",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/files/Q426_The_Marston_Sweater_in_Marine_Yak_Wool_PDP_001.jpg?v=1791819433&width=1000"
+          }
+        }
+      ]
+    }
+  ]
+}
