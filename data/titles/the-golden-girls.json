@@ -1,0 +1,179 @@
+{
+  "slug": "the-golden-girls",
+  "title": "The Golden Girls",
+  "type": "series",
+  "years": "1985–1992",
+  "network": "NBC",
+  "costume_designers": [
+    "Judy Evans"
+  ],
+  "costume_source": "https://www.instyle.com/fashion/golden-girls-tv-show-fashion-best-outfits",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Golden_Girls",
+  "looks": [
+    {
+      "celeb": "betty-white",
+      "character": "Rose Nylund",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Rose brings timeless Miami resort ease to the lanai in a breezy printed blue maxi dress.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Printed blue maxi dress",
+          "color": "Blue Floral",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/fashion/golden-girls-tv-show-fashion-best-outfits",
+          "source_note": "InStyle fashion retrospective on the best outfits from The Golden Girls.",
+          "source_quote": "If this printed blue maxi dress popped up on Shopbop, Net-A-Porter, or even Zara, I wouldn't blink an eye — I'd just add to cart.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Farm Rio",
+            "name": "Dark Blue Maira Floral Short Sleeve Maxi Dress",
+            "color": "Dark Blue Floral",
+            "price": "$165",
+            "retailer": "Farm Rio",
+            "product_url": "https://farmrio.com/products/maira-floral-dark-blue-short-sleeve-maxi-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0077/6673/6963/files/348374_01.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "betty-white",
+      "character": "Rose Nylund",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Rose pairs one of her signature printed cardigans with a vibrant sunshine-yellow dress.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Vibrant yellow dress",
+          "color": "Yellow",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/fashion/golden-girls-tv-show-fashion-best-outfits",
+          "source_note": "InStyle fashion retrospective on the best outfits from The Golden Girls.",
+          "source_quote": "Long before Katie Holmes became the Cardigan Queen, Rose Nylund (AKA Betty White's character) wowed viewers with this printed choice, which was styled with a vibrant yellow dress.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Ulla Johnson",
+            "name": "Idra Lace Applique Dress - Dandelion",
+            "color": "Dandelion",
+            "price": "$640",
+            "retailer": "Ulla Johnson",
+            "product_url": "https://ullajohnson.com/products/idra-sl-lace-applique-dress-dandelion",
+            "image_source": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_IdraSLLaceAppliqueDress_DANDELION_SP260118_01_MAIN.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "rue-mcclanahan",
+      "character": "Blanche Devereaux",
+      "season": 4,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Ever the Miami glamour icon, Blanche dresses up for an evening out in a sparkling sequined coordinating set.",
+      "items": [
+        {
+          "category": "set",
+          "brand": null,
+          "name": "Sequined coordinating set",
+          "color": "White Sequin",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/fashion/golden-girls-tv-show-fashion-best-outfits",
+          "source_note": "InStyle fashion retrospective on the best outfits from The Golden Girls.",
+          "source_quote": "While some might see a sequined coordinating set and embellished earrings as \"too much,\" Blanche Devereaux was the type to pile on all the sparkle.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Show Me Your Mumu",
+            "name": "Last Call Top ~ White Celestial Sequins",
+            "color": "White Celestial Sequins",
+            "price": "$298",
+            "retailer": "Show Me Your Mumu",
+            "product_url": "https://showmeyourmumu.com/products/last-call-top-white-celestial-sequins",
+            "image_source": "https://cdn.shopify.com/s/files/1/2203/5897/files/DSC_2418_2b2c74d5-3fbf-4c71-a4ca-f4a8739fe3de.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "estelle-getty",
+      "character": "Sophia Petrillo",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Sophia never leaves the Miami house without her unmistakable structured wicker handbag.",
+      "items": [
+        {
+          "category": "bag",
+          "brand": null,
+          "name": "Wicker purse",
+          "color": "Natural Rattan",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/fashion/golden-girls-tv-show-fashion-best-outfits",
+          "source_note": "InStyle fashion retrospective on the best outfits from The Golden Girls.",
+          "source_quote": "In this photo, I can't stop focusing on Sophia's wicker purse on the floor, which features a beaded handle.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "JW PEI",
+            "name": "Elise Natural Rattan Weaving  Handbag - Brown Rattan",
+            "color": "Brown Rattan",
+            "price": "$139",
+            "retailer": "JW PEI",
+            "product_url": "https://jwpei.com/products/elise-natural-rattan-weaving-handbag-brown-rattan",
+            "image_source": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/2T47-34-FRONT_100c21ec-a21a-42f9-97c6-fb802f850eb9.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "bea-arthur",
+      "character": "Dorothy Zbornak",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Dorothy defines 1980s architectural Miami elegance in her signature fitted turtleneck layered beneath draped separates.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Turtleneck",
+          "color": "Burgundy",
+          "status": "confirmed",
+          "source": "https://www.instyle.com/fashion/golden-girls-tv-show-fashion-best-outfits",
+          "source_note": "InStyle fashion retrospective on the best outfits from The Golden Girls.",
+          "source_quote": "For instance, Dorothy seemed to like structure and enjoyed a good turtleneck, while Rose was drawn to sweet and feminine styles.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "NAKED Cashmere",
+            "name": "RUMER FITTED CASHMERE TURTLENECK - CABERNET",
+            "color": "Cabernet",
+            "price": "$235",
+            "retailer": "NAKED Cashmere",
+            "product_url": "https://nakedcashmere.com/products/rumer-featherweight-turtleneck-cabernet",
+            "image_source": "https://cdn.shopify.com/s/files/1/2075/9127/files/N20276_RUMER_CABERNET_1_fef4cb46-2076-40b1-b92d-d53c1dacd492.jpg?width=1000"
+          }
+        }
+      ]
+    }
+  ]
+}

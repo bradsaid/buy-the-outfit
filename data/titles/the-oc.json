@@ -1,0 +1,179 @@
+{
+  "slug": "the-oc",
+  "title": "The O.C.",
+  "type": "series",
+  "years": "2003–2007",
+  "network": "Fox",
+  "costume_designers": [
+    "Alexandra Welker"
+  ],
+  "costume_source": "https://www.vogue.com/article/the-oc-fashion-17-thoughts-i-had",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_O.C.",
+  "looks": [
+    {
+      "celeb": "mischa-barton",
+      "character": "Marissa Cooper",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Marissa visits the Newport carnival in an early-2000s pleated denim mini skirt paired with a red tank and striped cardigan.",
+      "items": [
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Pleated denim mini skirt",
+          "color": "Blue Denim",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/the-oc-fashion-17-thoughts-i-had",
+          "source_note": "Vogue retrospective revisiting the fashion of The O.C.",
+          "source_quote": "I love this saucy look Marissa is wearing to the carnival, too. A pleated denim mini skirt, red tank, and rainbow-striped cardigan? So cute.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "MOTHER",
+            "name": "The Racer Vagabond Mini Fray - Hard Stop Honey",
+            "color": "Hard Stop Honey",
+            "price": "$99",
+            "retailer": "MOTHER",
+            "product_url": "https://motherdenim.com/products/the-racer-vagabond-mini-fray-hard-stop-honey",
+            "image_source": "https://cdn.shopify.com/s/files/1/2094/5935/files/91424-2008-HPH_VW-A-FullBodyFront_46777.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "mischa-barton",
+      "character": "Marissa Cooper",
+      "season": 3,
+      "episode": 23,
+      "episode_title": "The Party Favor",
+      "scene": "Marissa attends Harbor School's senior prom in a strapless babydoll Chanel dress from the spring 2006 collection.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Chanel",
+          "name": "Strapless babydoll dress",
+          "color": "Green",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/the-oc-fashion-17-thoughts-i-had",
+          "source_note": "Vogue retrospective revisiting the fashion of The O.C.",
+          "source_quote": "For Marissa, it’s a casual Chanel dress from the spring 2006 collection. The strapless, babydoll silhouette feels a little dated now, but I do love the giant flower at the bust.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "STAUD",
+            "name": "Nia Dress | Sprout",
+            "color": "Sprout",
+            "price": "$297",
+            "retailer": "STAUD",
+            "product_url": "https://staud.clothing/products/nia-dress-sprout",
+            "image_source": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435246497965_nia-dress-sprout_65b470c5-8319-4851-bc87-344a5d21b919.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "rachel-bilson",
+      "character": "Summer Roberts",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Premiere",
+      "scene": "Summer walks the charity fashion show runway in Newport Beach wearing a bold Pucci-inspired printed mini dress.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Printed mini dress",
+          "color": "Multi",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/the-oc-fashion-17-thoughts-i-had",
+          "source_note": "Vogue retrospective revisiting the fashion of The O.C.",
+          "source_quote": "In this episode, Summer is walking in a charity fashion show. She’s wearing a Pucci-esque mini dress that is both so 2000s and very now.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Ramy Brook",
+            "name": "Gianni Printed One Shoulder Mini Dress",
+            "color": "Multi Print",
+            "price": "$495",
+            "retailer": "Ramy Brook",
+            "product_url": "https://ramybrook.com/products/gianni-printed-one-shoulder-mini-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0189/4465/5424/files/rtw_2026_November_1_A11263008_GIANNI-DRESS_BLACK-MULTI_02.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "adam-brody",
+      "character": "Seth Cohen",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Seth's signature Newport indie-nerd uniform built around graphic striped crewneck sweaters and layered tees.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Graphic striped sweater",
+          "color": "Charcoal Stripe",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/the-oc-fashion-17-thoughts-i-had",
+          "source_note": "Vogue retrospective revisiting the fashion of The O.C.",
+          "source_quote": "Where Ryan wears tight tees to show off his muscles, Seth wears graphic striped sweaters, or comic book tees with long-sleeved shirts underneath them.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Lodge Sweater in Charcoal Stripe",
+            "color": "Charcoal Stripe",
+            "price": "$117.60",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://www.taylorstitch.com/products/lodge-sweater-in-charcoal-stripe-2308",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/files/instock_m_q323_The_Lodge_Sweater_Charcoal_Stripe_001.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "ben-mckenzie",
+      "character": "Ryan Atwood",
+      "season": 1,
+      "episode": 1,
+      "episode_title": "Premiere",
+      "scene": "Ryan meets Marissa outside the Cohen driveway in Chino-meets-Newport outerwear: a dark bomber jacket layered over a hoodie and white tee.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Bomber jacket",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.vogue.com/article/the-oc-fashion-17-thoughts-i-had",
+          "source_note": "Vogue retrospective revisiting the fashion of The O.C.",
+          "source_quote": "I’m watching the scene where Marissa first meets Ryan in season one, episode one. He’s smoking a cig outside wearing a white V-neck tee, and a bomber jacket with a hoodie underneath.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "State and Liberty",
+            "name": "Mid-Weight Sweater Bomber - Black",
+            "color": "Black",
+            "price": "$250",
+            "retailer": "State and Liberty",
+            "product_url": "https://stateandliberty.com/products/mid-weight-sweater-bomber-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0692/4255/files/state-liberty-sweater-midweight-bomber-black-4_a172a332-6f77-49bc-b52b-aeb7d81cd83f.jpg?width=1000"
+          }
+        }
+      ]
+    }
+  ]
+}

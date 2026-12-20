@@ -1,0 +1,179 @@
+{
+  "slug": "new-girl",
+  "title": "New Girl",
+  "type": "series",
+  "years": "2011–2018",
+  "network": "Fox",
+  "costume_designers": [
+    "Debra McGuire"
+  ],
+  "costume_source": "https://www.hollywoodreporter.com/tv/tv-news/new-girls-wardrobe-room-699429/",
+  "wikipedia": "https://en.wikipedia.org/wiki/New_Girl",
+  "looks": [
+    {
+      "celeb": "zooey-deschanel",
+      "character": "Jessica Day",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Jess wears a tailored Kate Spade wool coat selected by costume designer Debra McGuire that Zooey Deschanel loved enough to buy for herself.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Kate Spade",
+          "name": "Coat",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/tv/tv-news/new-girls-wardrobe-room-699429/",
+          "source_note": "The Hollywood Reporter tour of New Girl's wardrobe room with costume designer Debra McGuire.",
+          "source_quote": "And speaking to their compatible taste, the She & Him vocalist liked one of McGuire’s picks, a Kate Spade coat, so much she went out to buy it for herself, since castmembers aren’t allowed to take any costume pieces home.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Soia & Kyo",
+            "name": "FABIANNE-C",
+            "color": "Black",
+            "price": "$675",
+            "retailer": "Soia & Kyo",
+            "product_url": "https://soiakyo.com/products/fabianne-c",
+            "image_source": "https://cdn.shopify.com/s/files/1/0610/3649/5042/files/FABIANNE-C_BLACK_0.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "zooey-deschanel",
+      "character": "Jessica Day",
+      "season": 3,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Jess finishes her vintage-inspired Los Angeles loft looks with her go-to pair of classic ballet flats.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Kate Spade",
+          "name": "Classic ballet flats",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/tv/tv-news/new-girls-wardrobe-room-699429/",
+          "source_note": "The Hollywood Reporter tour of New Girl's wardrobe room with costume designer Debra McGuire.",
+          "source_quote": "On the show, the actress typically slips into a classy pair of flats from J. Crew or Kate Spade.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Steve Madden",
+            "name": "ELEVE BLACK LEATHER",
+            "color": "Black Leather",
+            "price": "$99.95",
+            "retailer": "Steve Madden",
+            "product_url": "https://stevemadden.com/products/eleve-black-leather",
+            "image_source": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_ELEVE_BLACK-LEATHER01.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "zooey-deschanel",
+      "character": "Jessica Day",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Jess channels retro British schoolteacher charm in a crisp belted houndstooth dress.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Houndstooth dress",
+          "color": "Black/White",
+          "status": "confirmed",
+          "source": "https://www.bustle.com/articles/90284-7-new-girl-inspired-fashion-items-because-nothing-says-summer-like-jessica-days-kooky-style",
+          "source_note": "Bustle breakdown of Jessica Day's signature outfits on New Girl.",
+          "source_quote": "For the fashion savvy, houndstooth is worn patterned across an entire garment such as Jess' houndstooth dress.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "ModCloth",
+            "name": "Houndstooth and Nail Dress",
+            "color": "Black/White Houndstooth",
+            "price": "$51.49",
+            "retailer": "ModCloth",
+            "product_url": "https://modcloth.com/products/contrast-collar-keyhole-belted-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0559/0604/2027/files/208638_BKIHT_HP_5.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "zooey-deschanel",
+      "character": "Jessica Day",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Jess brightens up the loft in a sunny lemon yellow cardigan layered over a fit-and-flare dress.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Lemon yellow cardigan",
+          "color": "Yellow",
+          "status": "confirmed",
+          "source": "https://www.bustle.com/articles/90284-7-new-girl-inspired-fashion-items-because-nothing-says-summer-like-jessica-days-kooky-style",
+          "source_note": "Bustle breakdown of Jessica Day's signature outfits on New Girl.",
+          "source_quote": "Jess is often seen wearing cardigans that add a cutesy Sandy vibe to her outfits. Here she's pictured in a lemon yellow cardigan, which is a perfect shade for summer.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Autumn Cashmere",
+            "name": "4 Ply V-Neck Cardigan W/ Honeycomb Sleeve in Buttercup",
+            "color": "Buttercup",
+            "price": "$395",
+            "retailer": "Autumn Cashmere",
+            "product_url": "https://autumncashmere.com/products/4-ply-v-neck-cardigan-w-honeycomb-sleeve-in-buttercup",
+            "image_source": "https://cdn.shopify.com/s/files/1/0208/0312/5297/files/R14511_4PlyVNeckCardiganW_HoneycombSleeve_Buttercup_Front.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "zooey-deschanel",
+      "character": "Jessica Day",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Jess leans into her signature twee wardrobe in a preppy polka-dot dress.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Girly vintage dress",
+          "color": "Green Polka Dot",
+          "status": "confirmed",
+          "source": "https://www.bustle.com/articles/90284-7-new-girl-inspired-fashion-items-because-nothing-says-summer-like-jessica-days-kooky-style",
+          "source_note": "Bustle breakdown of Jessica Day's vintage-inspired outfits on New Girl.",
+          "source_quote": "Jess rocks an array of quirky styles from girly, vintage dresses to Elvis costumes.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Christy Dawn",
+            "name": "The Dawn Dress | Green Petunia Dot",
+            "color": "Green Petunia Dot",
+            "price": "$228",
+            "retailer": "Christy Dawn",
+            "product_url": "https://christydawn.com/products/the-dawn-dress-green-petunia-dot",
+            "image_source": "https://cdn.shopify.com/s/files/1/1132/5272/files/DAWN_082526_FALL_2810_COVER.jpg?width=1000"
+          }
+        }
+      ]
+    }
+  ]
+}

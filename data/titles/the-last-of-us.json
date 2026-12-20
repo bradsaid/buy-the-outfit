@@ -1,0 +1,176 @@
+{
+  "slug": "the-last-of-us",
+  "title": "The Last of Us",
+  "type": "series",
+  "years": "2023–present",
+  "network": "HBO",
+  "costume_designers": [
+    "Cynthia Ann Summers",
+    "Ann Foley"
+  ],
+  "costume_source": "https://www.gq-magazine.co.uk/article/the-last-of-us-pedro-pascal-dad-fits",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)",
+  "looks": [
+    {
+      "celeb": "pedro-pascal",
+      "character": "Joel Miller",
+      "season": 1,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Joel treks across post-apocalyptic America and later patrols Jackson, Wyoming in his weathered Flint and Tinder flannel-lined waxed trucker jacket.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": "Flint and Tinder",
+          "name": "Flannel-Lined Waxed Trucker Jacket",
+          "color": "Field Tan",
+          "status": "confirmed",
+          "source": "https://www.esquire.com/style/mens-fashion/a42535800/the-last-of-us-pedro-pascal-jacket",
+          "source_note": "Esquire menswear guide identifying Joel Miller's Flint and Tinder waxed trucker jacket.",
+          "source_quote": "Yep: Flint and Tinder’s hard-wearing, made-in-the-USA waxed trucker jacket. Crafted from 7oz sailcloth by Martexin and lined with flannel, it’s Joel’s go-to piece of outerwear.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Filson",
+            "name": "Dry Wax Short Field Jacket - Dark Brown Tan",
+            "color": "Dark Brown Tan",
+            "price": "$299",
+            "retailer": "Filson",
+            "product_url": "https://filson.com/products/dry-wax-short-field-jacket-dark-brown-tan",
+            "image_source": "https://cdn.shopify.com/s/files/1/0657/0557/4552/files/de307a16cd835e93e8f8d12996c07bb77d312e88474a3ef8888997927d237597.png?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "pedro-pascal",
+      "character": "Joel Miller",
+      "season": 2,
+      "episode": 1,
+      "episode_title": "Future Days",
+      "scene": "Five years into life in Jackson, Joel replaces his duct-taped Season 1 footwear with a fresh pair of rugged leather work boots.",
+      "items": [
+        {
+          "category": "boots",
+          "brand": null,
+          "name": "Leather work boots",
+          "color": "Brown",
+          "status": "confirmed",
+          "source": "https://www.gq-magazine.co.uk/article/the-last-of-us-pedro-pascal-dad-fits",
+          "source_note": "British GQ interview with The Last of Us Season 2 costume designer Ann Foley.",
+          "source_quote": "He does get new work boots, she notes, as his previous pair were wrapped in duct tape by the end of season one, so it's fair to assume that they would've become unwearable in the half-decade since.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "HELM Boots",
+            "name": "The Hollis Teak",
+            "color": "Teak",
+            "price": "$318",
+            "retailer": "HELM Boots",
+            "product_url": "https://helmboots.com/products/hollis-teak",
+            "image_source": "https://cdn.shopify.com/s/files/1/0048/2912/files/helm-boots-the-hollis-teak-30236197683262.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "bella-ramsey",
+      "character": "Ellie Williams",
+      "season": 2,
+      "episode": 6,
+      "episode_title": "The Price",
+      "scene": "Before leaving Jackson for Seattle, Ellie wears her signature hand-doodled Converse high-top sneakers.",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "Converse",
+          "name": "Converse sneakers",
+          "color": "Black/Egret",
+          "status": "confirmed",
+          "source": "https://www.motionpictures.org/2025/05/from-converse-to-converts-how-costume-designer-ann-foley-went-dark-for-the-last-of-us/",
+          "source_note": "The Credits (MPA) interview with The Last of Us Season 2 costume designer Ann Foley.",
+          "source_quote": "Along the way Ellie switches from Converse sneakers to hiking boots. Ellie has to give up the Converse because they would not be practical for her to wear on the journey to Seattle.",
+          "price": "$90 (Dec 2026)",
+          "product_url": "https://www.lapstoneandhammer.com/products/162050c_black",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0852/0048/products/LHCnvrseChuck70HiBlkEgrt-1.jpg?width=1000",
+          "link_status": "live",
+          "checked_on": "2026-12-20",
+          "checked_by": "script",
+          "source_where": "text",
+          "sourced_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "celeb": "bella-ramsey",
+      "character": "Ellie Williams",
+      "season": 2,
+      "episode": 6,
+      "episode_title": "The Price",
+      "scene": "In the birthday flashback episode, fifteen-year-old Ellie wakes up wearing a bright striped T-shirt before her palette darkens.",
+      "items": [
+        {
+          "category": "top",
+          "brand": null,
+          "name": "Yellow T-shirt with stripes",
+          "color": "Yellow Stripe",
+          "status": "confirmed",
+          "source": "https://www.motionpictures.org/2025/05/from-converse-to-converts-how-costume-designer-ann-foley-went-dark-for-the-last-of-us/",
+          "source_note": "The Credits (MPA) interview with The Last of Us Season 2 costume designer Ann Foley.",
+          "source_quote": "When Ellie wakes up the morning of her fifteenth birthday, you see her in a yellow T-shirt with stripes.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Outerknown",
+            "name": "The Big Heavy Mariner Tee",
+            "color": "Washed Black Stripe",
+            "price": "$98",
+            "retailer": "Outerknown",
+            "product_url": "https://outerknown.com/products/the-big-heavy-mariner-tee-washed-black-stripe",
+            "image_source": "https://cdn.shopify.com/s/files/1/2445/4975/files/FW26_Female_PDP_4267.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "bella-ramsey",
+      "character": "Ellie Williams",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Setting out on the grueling trek to Seattle, Ellie trades her canvas sneakers for rugged waterproof hiking boots.",
+      "items": [
+        {
+          "category": "boots",
+          "brand": null,
+          "name": "Hiking boots",
+          "color": "Brown",
+          "status": "confirmed",
+          "source": "https://www.motionpictures.org/2025/05/from-converse-to-converts-how-costume-designer-ann-foley-went-dark-for-the-last-of-us/",
+          "source_note": "The Credits (MPA) interview with The Last of Us Season 2 costume designer Ann Foley.",
+          "source_quote": "Along the way Ellie switches from Converse sneakers to hiking boots.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Oboz Footwear",
+            "name": "Women's Sawtooth II Mid Waterproof Hiking Boot",
+            "color": "Brindle/Tradewinds Blue",
+            "price": "$190",
+            "retailer": "Oboz Footwear",
+            "product_url": "https://obozfootwear.com/products/womens-sawtooth-ii-mid-waterproof",
+            "image_source": "https://cdn.shopify.com/s/files/1/0653/4768/2388/files/W_Sawtooth-II-Mid-B-DRY_BrindleTradewindsBlue_side.jpg?width=1000"
+          }
+        }
+      ]
+    }
+  ]
+}

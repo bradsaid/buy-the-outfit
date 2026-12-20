@@ -1,0 +1,175 @@
+{
+  "slug": "abbott-elementary",
+  "title": "Abbott Elementary",
+  "type": "series",
+  "years": "2021–present",
+  "network": "ABC",
+  "costume_designers": [
+    "Susan Michalek"
+  ],
+  "costume_source": "https://variety.com/2022/tv/news/abbott-elementary-costume-designer-susan-michalek-1235230545/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abbott_Elementary",
+  "looks": [
+    {
+      "celeb": "quinta-brunson",
+      "character": "Janine Teagues",
+      "season": 1,
+      "episode": 5,
+      "episode_title": "Student Transfer",
+      "scene": "Janine brings joyful color into her second-grade classroom in a vibrant striped puff-sleeve midi dress by Yevu.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Yevu",
+          "name": "Puff Sleeve Midi Dress",
+          "color": "Multi Stripe",
+          "status": "confirmed",
+          "source": "https://variety.com/2022/tv/news/abbott-elementary-costume-designer-susan-michalek-1235230545/",
+          "source_note": "Variety interview with Abbott Elementary costume designer Susan Michalek.",
+          "source_quote": "The dress Janine wears, titled “Puff Sleeve Midi Dress” in the pattern “Ice Cream” is listed at $260. ... The almost-neon striped dress Janine wears in Episode 5, “Student Transfer,” is from Yevu, a small brand based in Accra, Ghana that aims to sustainably employ women.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "MILLE",
+            "name": "Victoria Dress in Harbor Stripe",
+            "color": "Harbor Stripe",
+            "price": "$318",
+            "retailer": "MILLE",
+            "product_url": "https://shopmille.com/products/victoria-dress-in-harbor-stripe",
+            "image_source": "https://cdn.shopify.com/s/files/1/0034/8692/files/mille-clothing-victoria-dress-in-harbor-stripe-victoria-dress-in-harbor-stripe-1233120090.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "quinta-brunson",
+      "character": "Janine Teagues",
+      "season": 1,
+      "episode": 4,
+      "episode_title": "New Tech",
+      "scene": "During an emotional hallway heart-to-heart with Barbara Howard, Janine wears a coral Zara dress cinched with her infamous jelly bean belt.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Zara",
+          "name": "Coral dress",
+          "color": "Coral",
+          "status": "confirmed",
+          "source": "https://variety.com/2022/tv/news/abbott-elementary-costume-designer-susan-michalek-1235230545/",
+          "source_note": "Variety interview with Abbott Elementary costume designer Susan Michalek.",
+          "source_quote": "They aren’t real jelly beans — the belt and the dress she wears with it are from Zara — but the costume is a good representation of how enthusiastic Janine is, even when it’s too much for others.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "MISA Los Angeles",
+            "name": "LORNA DRESS",
+            "color": "Terra Ceramic",
+            "price": "$156",
+            "retailer": "MISA Los Angeles",
+            "product_url": "https://misalosangeles.com/products/lorna-dress-terra-ceramic",
+            "image_source": "https://cdn.shopify.com/s/files/1/1310/3549/files/LPDR97110_LP028_1_JS.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "janelle-james",
+      "character": "Ava Coleman",
+      "season": 2,
+      "episode": 19,
+      "episode_title": "Festival",
+      "scene": "Returning from a surprise job interview, Principal Ava commands the Abbott hallways in a sharp double-breasted black L'Agence blazer.",
+      "items": [
+        {
+          "category": "blazer",
+          "brand": "L'Agence",
+          "name": "Double-breasted blazer",
+          "color": "Black",
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/tv/tv-features/abbott-elementary-janelle-james-costume-designer-principal-coleman-1235508555/",
+          "source_note": "The Hollywood Reporter breakdown of Principal Ava's wardrobe with Janelle James and costume designer Susan Michalek.",
+          "source_quote": "“It’s the first time she’s in a skirt suit — the first time she looks this official,” confirms Michalek, who interpreted the scripted directive of “dressed to the nines” with a buttoned-up double-breasted L’Agence blazer, a chain-link pattern blouse by Nili Lotan and a skirt by Theory.",
+          "price": "$725 (Dec 2026)",
+          "product_url": "https://lagence.com/products/kyomi-double-breasted-blazer-black-black",
+          "alt_urls": [],
+          "image_source": "https://cdn.shopify.com/s/files/1/0054/3952/0871/files/10172NGX_BLBL_1.jpg?width=1000",
+          "link_status": "live",
+          "checked_on": "2026-12-20",
+          "checked_by": "script",
+          "source_where": "text",
+          "sourced_on": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "celeb": "janelle-james",
+      "character": "Ava Coleman",
+      "season": 2,
+      "episode": 9,
+      "episode_title": "Sick Day",
+      "scene": "Filling in for a sick Janine during a substitute shortage, Ava steps up to story time in a polished navy knit Reiss dress.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Reiss",
+          "name": "Navy knit dress",
+          "color": "Navy",
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/tv/tv-features/abbott-elementary-janelle-james-costume-designer-principal-coleman-1235508555/",
+          "source_note": "The Hollywood Reporter breakdown of Principal Ava's wardrobe with Janelle James and costume designer Susan Michalek.",
+          "source_quote": "Luckily, she’s wearing a knockout, but polished, knit dress in an authoritative navy, which takes her through a day of self-discovery. ... “Anytime she’s being ‘responsible,’ she gets a little bit more put together,” says James, who happily kept the Reiss dress.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "SIMKHAI",
+            "name": "Genna Knit Midi Dress",
+            "color": "Navy",
+            "price": "$545",
+            "retailer": "SIMKHAI",
+            "product_url": "https://simkhai.com/products/genna-knit-midi-dress-1",
+            "image_source": "https://cdn.shopify.com/s/files/1/0112/9442/files/425-1020-K-Flat.jpg?width=1000"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "tyler-james-williams",
+      "character": "Gregory Eddie",
+      "season": 1,
+      "episode": 8,
+      "episode_title": "Work Family",
+      "scene": "Loosening up to dance with his students at the school assembly, Gregory trades his stiff shirt and tie for a fitted collared sweater.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "H&M",
+          "name": "Fitted collared sweater",
+          "color": "Brown",
+          "status": "confirmed",
+          "source": "https://variety.com/2022/tv/news/abbott-elementary-costume-designer-susan-michalek-1235230545/",
+          "source_note": "Variety interview with Abbott Elementary costume designer Susan Michalek.",
+          "source_quote": "Gregory’s Lightweight Sweater and Pants from H&M (Episode 8). Gregory is dressed in a comfy — but still fitted and collared — sweater, with brown pants that stick to his business casual repertoire but allow him a wide range of motion.",
+          "price": null,
+          "product_url": null,
+          "source_where": "text",
+          "sourced_on": "2026-12-20",
+          "close_match": {
+            "brand": "Taylor Stitch",
+            "name": "The Miles Sweater Polo in Espresso Merino",
+            "color": "Espresso Merino",
+            "price": "$238",
+            "retailer": "Taylor Stitch",
+            "product_url": "https://www.taylorstitch.com/products/miles-sweater-polo-in-espresso-merino-2610",
+            "image_source": "https://cdn.shopify.com/s/files/1/0070/1922/files/Q426_TheMilesSweaterPolo-EspressoMerino_PDP_001.jpg?width=1000"
+          }
+        }
+      ]
+    }
+  ]
+}
