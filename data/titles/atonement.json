@@ -1,0 +1,170 @@
+{
+  "slug": "atonement",
+  "title": "Atonement",
+  "type": "film",
+  "years": "2007",
+  "network": "Focus Features",
+  "costume_designers": [
+    "Jacqueline Durran"
+  ],
+  "costume_source": "https://www.vogue.com/article/keira-knightley-emerald-green-slip-dress-atonement",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atonement_(2007_film)",
+  "looks": [
+    {
+      "celeb": "keira-knightley",
+      "character": "Cecilia Tallis",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "The Tallis estate dinner and library scene with Robbie Turner.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Emerald-green silk slip dress",
+          "color": "Emerald Green",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/keira-knightley-emerald-green-slip-dress-atonement",
+          "source_note": "Vogue, feature on Jacqueline Durran's emerald-green silk slip dress for Atonement.",
+          "source_quote": "Nearly two decades after Atonement arrived in theaters, Keira Knightley's emerald-green slip dress remains one of cinema's most coveted costumes. Still, Durran and her team spent hours painstakingly creating Knightley's '30s-inspired silk dress, which had to have \"movement at the hem\" and a low back.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Annie Bottle Green Satin Bardot Maxi Dress",
+            "color": "Bottle Green",
+            "price": "$100",
+            "retailer": "Club L London US",
+            "product_url": "https://clubllondon.us/products/annie-bottle-green-satin-bardot-maxi-dress-with-split-wrap-skirt-cl136097047",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_2_q5dhi.jpg?v=1745923170"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "saoirse-ronan",
+      "character": "Briony Tallis",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Summer afternoon at the Tallis country house in 1935.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Cream organza dress",
+          "color": "Cream",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/keira-knightley-emerald-green-slip-dress-atonement",
+          "source_note": "Vogue, quoting costume designer Jacqueline Durran at British Vogue's Forces of Fashion.",
+          "source_quote": "In fact, the costume designer revealed during British Vogue's Forces of Fashion event in 2024 that the dress wasn't even Wright's favorite look from the film—that was the cream organza dress worn by a young Saoirse Ronan as Briony Tallis.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Petal & Pup",
+            "name": "Aileen Midi Dress",
+            "color": "Cream",
+            "price": "$99",
+            "retailer": "Petal & Pup",
+            "product_url": "https://petalandpup.com/products/aileen-midi-dress-cream",
+            "image_source": "https://cdn.shopify.com/s/files/1/0266/8855/3034/files/petal-and-pup-usa-dresses-aileen-midi-dress-cream-1180819767.jpg?v=1780544726"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "keira-knightley",
+      "character": "Cecilia Tallis",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Diving into the Tallis estate fountain on a sweltering 1935 afternoon.",
+      "items": [
+        {
+          "category": "swimwear",
+          "brand": null,
+          "name": "Retro swimsuit",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.elle.com/culture/movies-tv/g8319/best-swimsuits-in-movies/",
+          "source_note": "Elle, ranking of the 40 best swimsuit moments in movie history.",
+          "source_quote": "40 of the Best Swimsuit Moments in Movie History. We're still thinking about Keira Knightley's retro look in Atonement.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Marysia",
+            "name": "Coconut Riviera Maillot One Piece",
+            "color": "Coconut White",
+            "price": "$369",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/coconut-riviera-maillot-one-piece",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1702191_01.jpg?v=1782137767"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "keira-knightley",
+      "character": "Cecilia Tallis",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Reuniting with Robbie Turner in wartime London during World War II.",
+      "items": [
+        {
+          "category": "uniform",
+          "brand": null,
+          "name": "Mid-war wool nurse look",
+          "color": "Dark Wool",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.refinery29.com/en-gb/atonement-style-keira-knightley-fashion",
+          "source_note": "Refinery29, analysis of Keira Knightley's 1930s and 1940s wardrobe arc in Atonement.",
+          "source_quote": "She transforms, like a butterfly in reverse, from silken-gowned debutante to a sullied-cotton disgraced woman and, finally, as a wool-shrouded nurse in mid-war London.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Belted Trench Luxe Wool Coat",
+            "color": "Chocolate Torte",
+            "price": "$159",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/belted-trench-luxe-wool-coat-chocolate-torte",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DP6680_SET_3add70f2-9220-4a0f-9854-2b022212522a.jpg?v=1797664852"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "keira-knightley",
+      "character": "Cecilia Tallis",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Working on the hospital ward in mid-war London.",
+      "items": [
+        {
+          "category": "uniform",
+          "brand": null,
+          "name": "Nurse uniform and apron",
+          "color": "Blue and White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.refinery29.com/en-gb/atonement-style-keira-knightley-fashion",
+          "source_note": "Refinery29, analysis of Keira Knightley's 1930s and 1940s wardrobe arc in Atonement.",
+          "source_quote": "She transforms, like a butterfly in reverse, from silken-gowned debutante to a sullied-cotton disgraced woman and, finally, as a wool-shrouded nurse in mid-war London. Despite having been ravaged by loss and desperation, she remains, even in ill-fitting uniforms and bloodied aprons, elegant, refined and strong.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

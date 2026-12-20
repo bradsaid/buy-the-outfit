@@ -1,0 +1,192 @@
+{
+  "slug": "cruel-intentions",
+  "title": "Cruel Intentions",
+  "type": "film",
+  "years": "1999",
+  "network": "Columbia Pictures",
+  "costume_designers": [
+    "Denise Wingate"
+  ],
+  "costume_source": "https://www.vogue.com/article/cruel-intentions-20th-anniversary-iconic-90s-fashion",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cruel_Intentions",
+  "looks": [
+    {
+      "celeb": "sarah-michelle-gellar",
+      "character": "Kathryn Merteuil",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Making her devious wager with Sebastian in her parents' Upper East Side townhouse.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Dolce & Gabbana",
+          "name": "Sleek black suit",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.vogue.com/article/cruel-intentions-kathryn-fashion-sarah-michelle-gellar",
+          "source_note": "Vogue, 25th-anniversary retrospective on Kathryn Merteuil's wardrobe.",
+          "source_quote": "One of her best looks in the film is worn while making her devious wager with Sebastian: She sports a sleek black Dolce & Gabbana suit with a custom skintight corset underneath.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "LUFIAN",
+            "name": "Women's Double Breasted Blazer",
+            "color": "Black",
+            "price": "$156",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/lufian-womens-double-breasted-blazer/2264447",
+            "image_source": "https://n.nordstrommedia.com/it/60e9fb58-067c-4f6e-8491-c30eadfdbd94.jpeg"
+          }
+        },
+        {
+          "category": "top",
+          "brand": null,
+          "name": "Skintight black corset",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/cruel-intentions-kathryn-fashion-sarah-michelle-gellar",
+          "source_note": "Vogue, 25th-anniversary retrospective on Kathryn Merteuil's wardrobe.",
+          "source_quote": "She sports a sleek black Dolce & Gabbana suit with a custom skintight corset underneath.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "LEAU",
+            "name": "Sphynx Satin Corset Top",
+            "color": "Black",
+            "price": "$120",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/sphynx-satin-corset-top/8566688",
+            "image_source": "https://n.nordstrommedia.com/it/e117d87c-7a32-4cbb-b3dd-ae5e98976f72.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "sarah-michelle-gellar",
+      "character": "Kathryn Merteuil",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Relaxing in her ornate blue-walled Upper East Side bedroom.",
+      "items": [
+        {
+          "category": "top",
+          "brand": null,
+          "name": "Sheer icy blue top",
+          "color": "Icy Blue",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/cruel-intentions-kathryn-fashion-sarah-michelle-gellar",
+          "source_note": "Vogue, 25th-anniversary retrospective on Kathryn Merteuil's wardrobe.",
+          "source_quote": "My favorite outfit is the sheer icy blue top and leather skirt she wears in her bedroom, which—for some reason—has deep blue walls with ornate crown moldings.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Allegra K",
+            "name": "Allegra K Women's Summer Short Flare Sleeve Deep V Neck Sheer Floral Blouse Light Blue X-S",
+            "color": "Light Blue",
+            "price": "$20.50",
+            "retailer": "Target",
+            "product_url": "https://www.target.com/p/allegra-k-women-s-summer-short-flare-sleeve-deep-v-neck-sheer-floral-blouse-light-blue-x-small/-/A-92726497",
+            "image_source": "https://target.scene7.com/is/image/Target/GUEST_94d1a654-3a62-4157-8c0e-00f792583a6f"
+          }
+        },
+        {
+          "category": "skirt",
+          "brand": null,
+          "name": "Leather skirt",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/cruel-intentions-kathryn-fashion-sarah-michelle-gellar",
+          "source_note": "Vogue, 25th-anniversary retrospective on Kathryn Merteuil's wardrobe.",
+          "source_quote": "My favorite outfit is the sheer icy blue top and leather skirt she wears in her bedroom, which—for some reason—has deep blue walls with ornate crown moldings.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "CAMI NYC",
+            "name": "Cillian Genuine Leather Embossed Mini Skirt Black",
+            "color": "Black",
+            "price": "$375",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/cami-nyc-cillian-leather-mini-skirt/9240400",
+            "image_source": "https://n.nordstrommedia.com/it/8ba4b7ec-f518-40de-9923-d467084ed4f0.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "ryan-phillippe",
+      "character": "Sebastian Valmont",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Scheming around Manhattan in minimalist late-90s luxury tailoring.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "Prada",
+          "name": "Turtleneck",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.vogue.com/article/cruel-intentions-20th-anniversary-iconic-90s-fashion",
+          "source_note": "Vogue, 20th-anniversary feature on Denise Wingate's Cruel Intentions costumes.",
+          "source_quote": "Likewise, Sebastian’s turtlenecks came courtesy of Prada but the rimless glasses were Phillipe’s personal choice.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "John Smedley",
+            "name": "Richard Turtleneck Merino Wool Sweater",
+            "color": "Black",
+            "price": "$385",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/john-smedley-richard-turtleneck-merino-wool-sweater/7044380",
+            "image_source": "https://n.nordstrommedia.com/it/34231c7f-6df6-4ede-b2fa-687fd1e4d75e.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "reese-witherspoon",
+      "character": "Annette Hargrove",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Arriving on Manhattan's Upper East Side in preppy pastel knitwear.",
+      "items": [
+        {
+          "category": "cardigan",
+          "brand": "J.Crew",
+          "name": "Preppy pastel cardigan",
+          "color": "Pastel Pink",
+          "price": null,
+          "product_url": null,
+          "status": "vintage",
+          "source": "https://www.vogue.com/article/cruel-intentions-20th-anniversary-iconic-90s-fashion",
+          "source_note": "Vogue, 20th-anniversary feature on Denise Wingate's Cruel Intentions costumes.",
+          "source_quote": "Reese Witherspoon’s virginal Annette and Selma Blair’s delightfully dippy freshman Cecile both sport pastel tones and preppy J.Crew cardigans to underscore their innocence.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Jennie Liu",
+            "name": "Classic Cashmere Cardigan Sweater",
+            "color": "Pastel Pink",
+            "price": "$179",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/classic-cashmere-cardigan-sweater/2283688",
+            "image_source": "https://n.nordstrommedia.com/it/cdadb2d2-2655-48de-bfef-a2e1d1e95027.jpeg"
+          }
+        }
+      ]
+    }
+  ]
+}

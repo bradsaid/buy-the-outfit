@@ -1,0 +1,156 @@
+{
+  "slug": "top-gun",
+  "title": "Top Gun",
+  "type": "film",
+  "years": "1986",
+  "network": "Paramount Pictures",
+  "costume_designers": [
+    "Bobbie Read",
+    "James Tyson"
+  ],
+  "costume_source": "https://www.gq-magazine.co.uk/fashion/article/tom-cruise-sunglasses-aviators-top-gun",
+  "wikipedia": "https://en.wikipedia.org/wiki/Top_Gun",
+  "looks": [
+    {
+      "celeb": "tom-cruise",
+      "character": "Lt. Pete 'Maverick' Mitchell",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Riding his Kawasaki Ninja past the Miramar flight line in his signature pilot kit.",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Ray-Ban",
+          "name": "Aviator sunglasses",
+          "color": "Arista Gold / G-15 Green",
+          "price": "$118.19 (Dec 2026)",
+          "product_url": "https://www.beyondstyle.us/prod/rayban-aviator-classic-green-classic-g15-unisex-sunglasses-rb3025-l0205-58?id=jomashop_RB3025_L0205_58",
+          "alt_urls": [],
+          "image_source": "https://5thave-img-cdn.santasmartnetwork.com/pf/457565e7-15ba-3d55-8d05-50336a4c0f54.jpg?x-oss-process=style/s75",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "confirmed",
+          "source": "https://www.thedailybeast.com/will-top-gun-maverick-revive-our-lust-for-aviator-sunglasses",
+          "source_note": "The Daily Beast, on Tom Cruise's Ray-Ban Aviator sunglasses in Top Gun.",
+          "source_quote": "Cruise is just as bare-chested as the rest, clad only in blue jeans and his character’s distinctive, Ray-Ban Aviator sunglasses",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Oversized pilot's jacket",
+          "color": "Dark Brown",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.esquire.com/uk/style/a40018851/top-gun-maverick-style/",
+          "source_note": "Esquire UK, on Top Gun's enduring 1986 pilot's jacket.",
+          "source_quote": "Cruise pops the collar of an oversized pilot's jacket.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Quince",
+            "name": "Shearling Collar Leather Flight Jacket",
+            "color": "Dark Brown",
+            "price": "$250",
+            "retailer": "Quince",
+            "product_url": "https://www.quince.com/men/100-leather-flight-jacket-with-shearling-collar",
+            "image_source": "https://images.quince.com/GYiAZR4ogGPxiWVx8Nroi/9904b41d7819635c2cd598b188162620/M-JKT-54-TBLK-01_EDITED.jpg?fm=webP&q=90&w=1600"
+          }
+        },
+        {
+          "category": "tee",
+          "brand": null,
+          "name": "Crisp white T-shirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vanityfair.com/style/photos/2022/05/17-top-gun-inspired-items-you-need-to-fulfill-your-aviation-style-mission",
+          "source_note": "Vanity Fair, on the signature Top Gun wardrobe essentials.",
+          "source_quote": "From jumpsuits and aviators to bomber jackets, I.D. tags, and crisp white T-shirts, emulating Top Gun’s looks has never truly gone out of style.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Sunspel",
+            "name": "Heavyweight Supima® Cotton T-Shirt",
+            "color": "White",
+            "price": "$135",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/sunspel-heavyweight-supima-cotton-t-shirt/7905981",
+            "image_source": "https://n.nordstrommedia.com/it/d4ea44e9-3ee8-4283-a560-9931e32f8b8e.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "tom-cruise",
+      "character": "Lt. Pete 'Maverick' Mitchell",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Walking the tarmac at Fighter Weapons School in naval aviation gear.",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": null,
+          "name": "Standard-issue US Navy jumpsuit",
+          "color": "Olive Green",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.esquire.com/uk/style/a40018851/top-gun-maverick-style/",
+          "source_note": "Esquire UK, on Top Gun's standard-issue US Navy jumpsuits.",
+          "source_quote": "Even the young bucks under his tutelage, though garbed in the standard issue jumpsuits of the US navy, look undeniably Eighties. It's Top Gun that made it so.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Unpublished",
+            "name": "Janna Long Sleeve Cotton Utility Jumpsuit",
+            "color": "Olive Green",
+            "price": "$174",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/janna-long-sleeve-cotton-utility-jumpsuit/8867459",
+            "image_source": "https://n.nordstrommedia.com/it/4932dc44-29c1-467d-8450-00a7ef2155f2.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "tom-cruise",
+      "character": "Lt. Pete 'Maverick' Mitchell",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Playing beach volleyball in Miramar with Goose, Iceman, and Slider.",
+      "items": [
+        {
+          "category": "jeans",
+          "brand": null,
+          "name": "Blue jeans",
+          "color": "Medium Blue",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.thedailybeast.com/will-top-gun-maverick-revive-our-lust-for-aviator-sunglasses",
+          "source_note": "The Daily Beast, on Maverick's beach-scene denim and aviators.",
+          "source_quote": "Cruise is just as bare-chested as the rest, clad only in blue jeans and his character’s distinctive, Ray-Ban Aviator sunglasses",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Goodfellow & Co",
+            "name": "Men's Big & Tall Straight Fit Jeans - Goodfellow & Co™ Medium Blue 44x34",
+            "color": "Medium Wash Blue",
+            "price": "$19.60",
+            "retailer": "Target",
+            "product_url": "https://www.target.com/p/men-39-s-big-38-tall-straight-fit-jeans-goodfellow-38-co-8482-medium-blue-44x34/-/A-93011622",
+            "image_source": "https://target.scene7.com/is/image/Target/GUEST_7323a0a7-2cee-48d2-a86b-bccef165fda0"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -2433,6 +2433,150 @@
       "fashion_fit": "high",
       "why": "Samuel L. Jackson classic movie wardrobe.",
       "recent_titles": []
+    },
+    {
+      "rank": 193,
+      "slug": "sarah-michelle-gellar",
+      "name": "Sarah Michelle Gellar",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Sarah Michelle Gellar classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 35,
+      "slug": "ryan-phillippe",
+      "name": "Ryan Phillippe",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Ryan Phillippe classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 194,
+      "slug": "julia-stiles",
+      "name": "Julia Stiles",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Julia Stiles classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 195,
+      "slug": "larisa-oleynik",
+      "name": "Larisa Oleynik",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Larisa Oleynik classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 36,
+      "slug": "keanu-reeves",
+      "name": "Keanu Reeves",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Keanu Reeves classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 196,
+      "slug": "carrie-anne-moss",
+      "name": "Carrie-Anne Moss",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Carrie-Anne Moss classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 37,
+      "slug": "al-pacino",
+      "name": "Al Pacino",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Al Pacino classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 38,
+      "slug": "tom-cruise",
+      "name": "Tom Cruise",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Tom Cruise classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 39,
+      "slug": "matthew-broderick",
+      "name": "Matthew Broderick",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Matthew Broderick classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 40,
+      "slug": "alan-ruck",
+      "name": "Alan Ruck",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Alan Ruck classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 41,
+      "slug": "leonardo-dicaprio",
+      "name": "Leonardo DiCaprio",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Leonardo DiCaprio classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 197,
+      "slug": "elizabeth-debicki",
+      "name": "Elizabeth Debicki",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Elizabeth Debicki classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 198,
+      "slug": "christine-baranski",
+      "name": "Christine Baranski",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Christine Baranski classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 199,
+      "slug": "toni-collette",
+      "name": "Toni Collette",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Toni Collette classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 200,
+      "slug": "jamie-lee-curtis",
+      "name": "Jamie Lee Curtis",
+      "department": "women",
+      "fashion_fit": "high",
+      "why": "Jamie Lee Curtis classic movie wardrobe.",
+      "recent_titles": []
+    },
+    {
+      "rank": 42,
+      "slug": "daniel-craig",
+      "name": "Daniel Craig",
+      "department": "men",
+      "fashion_fit": "high",
+      "why": "Daniel Craig classic movie wardrobe.",
+      "recent_titles": []
     }
   ]
 }

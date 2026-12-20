@@ -1,0 +1,181 @@
+{
+  "slug": "black-swan",
+  "title": "Black Swan",
+  "type": "film",
+  "years": "2010",
+  "network": "Fox Searchlight Pictures",
+  "costume_designers": [
+    "Amy Westcott",
+    "Kate Mulleavy",
+    "Laura Mulleavy"
+  ],
+  "costume_source": "https://wwd.com/fashion-news/fashion-features/kate-and-laura-mulleavys-swan-song-3394183/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Black_Swan_(film)",
+  "looks": [
+    {
+      "celeb": "natalie-portman",
+      "character": "Nina Sayers",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Performing Odile, the Black Swan, during the climactic Swan Lake debut.",
+      "items": [
+        {
+          "category": "costume",
+          "brand": "Rodarte",
+          "name": "Black Swan feathered tutu",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vanityfair.com/hollywood/2011/01/from-sketch-to-still-the-visual-history-of-rodarte-in-black-swan",
+          "source_note": "Vanity Fair, visual history of Rodarte's ballet costumes for Black Swan.",
+          "source_quote": "Odile, the Black Swan. Second, Kate and Laura Mulleavy of Rodarte. If the costume designers' trendsetting knitwear, puff-pastry tutus, and sequined/feathered/beaded bodices, do not earn the film a costume design Oscar, then the Academy really is full of old men.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Palace Black Bardot Mini Dress With Feather Trim",
+            "color": "Black",
+            "price": "$255",
+            "retailer": "Club L London US",
+            "product_url": "https://clubllondon.us/products/palace-black-bardot-mini-dress-with-feather-trim-cl135161002",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/uploaded_image_6_mrfh3.jpg?v=1731429317"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "natalie-portman",
+      "character": "Nina Sayers",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Dancing Odette, the White Swan, in the New York City Ballet's Swan Lake.",
+      "items": [
+        {
+          "category": "costume",
+          "brand": "Rodarte",
+          "name": "Odette white angora pancake tutu",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://wwd.com/fashion-news/fashion-features/kate-and-laura-mulleavys-swan-song-3394183/",
+          "source_note": "WWD, exclusive interview with Rodarte designers Kate and Laura Mulleavy.",
+          "source_quote": "By now, the world knows that Rodarte designers Kate and Laura Mulleavy are getting their big movie break Friday when Darren Aronofsky's \"Black Swan\" hits theaters. Odette dons a flat pancake tutu covered in broken white angora.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Palace White Bardot Mini Dress With Feather Trim",
+            "color": "White",
+            "price": "$255",
+            "retailer": "Club L London US",
+            "product_url": "https://clubllondon.us/products/palace-white-bardot-mini-dress-with-feather-trim-cl135161005",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13516100506_2.jpg?v=1792592058"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "natalie-portman",
+      "character": "Nina Sayers",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Introduced as the company's new prima ballerina at the Lincoln Center gala.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Rodarte",
+          "name": "Silk tulle-and-chiffon gown",
+          "color": "Ivory Blush",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://wwd.com/fashion-news/fashion-features/kate-and-laura-mulleavys-swan-song-3394183/",
+          "source_note": "WWD, interview with Rodarte designers Kate and Laura Mulleavy.",
+          "source_quote": "Rodarte designers Kate and Laura Mulleavy... as well as the silk tulle-and-chiffon gown Portman wears for a scene in which her character, Nina Sayers, is introduced as the prima ballerina.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Olivia Cream Asymmetric-Neck Maxi Dress",
+            "color": "Cream",
+            "price": "$185",
+            "retailer": "Club L London US",
+            "product_url": "https://clubllondon.us/products/olivia-cream-asymmetric-neck-maxi-dress-with-ruched-detailing-asymmetric-hem-cl136821028",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13682102806_CL136821028_image_1.jpg?v=1770905892"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "natalie-portman",
+      "character": "Nina Sayers",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Rehearsing in the Lincoln Center dance studio.",
+      "items": [
+        {
+          "category": "cardigan",
+          "brand": "Rodarte",
+          "name": "Gray knitwear shawl and leotard",
+          "color": "Heather Gray",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://wwd.com/fashion-news/fashion-features/kate-and-laura-mulleavys-swan-song-3394183/",
+          "source_note": "WWD, interview with Rodarte designers Kate and Laura Mulleavy.",
+          "source_quote": "Rodarte designers Kate and Laura Mulleavy... In addition to the more theatrical ensembles within the \"Swan Lake\" production in the film, the Mulleavys designed the various knitwear worn throughout the film — gray leotards, shawls, leg- and armwarmers.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Daelan Wrap Knit Cardigan",
+            "color": "Grey Marle",
+            "price": "$75",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/daelan-wrap-knit-cardigan-grey-marle",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-lulu-us4_5b023122-9e83-421f-8dfa-eb381b28a869.jpg?v=1769686413"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "natalie-portman",
+      "character": "Nina Sayers",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Wearing the Black Swan metal headpiece onstage.",
+      "items": [
+        {
+          "category": "accessory",
+          "brand": "Rodarte",
+          "name": "Burnt-copper Black Swan metal headpiece",
+          "color": "Blackened Metal",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vanityfair.com/hollywood/2011/01/from-sketch-to-still-the-visual-history-of-rodarte-in-black-swan",
+          "source_note": "Vanity Fair, visual history of Rodarte's costumes for Black Swan.",
+          "source_quote": "Kate and Laura Mulleavy of Rodarte... For the characters Rothbart and the Black Swan's metal headpieces, the designers worked with burnt copper.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Jennifer Behr",
+            "name": "Emelina Headband in Black Crystal",
+            "color": "Black Crystal",
+            "price": "$698",
+            "retailer": "Jennifer Behr",
+            "product_url": "https://www.jenniferbehr.com/products/emelina-headband-black-crystal",
+            "image_source": "https://cdn.shopify.com/s/files/1/0431/9543/3119/files/77BB35-black-crystal-web-1.webp?v=1792019043"
+          }
+        }
+      ]
+    }
+  ]
+}

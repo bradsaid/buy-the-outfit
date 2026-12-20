@@ -1,0 +1,212 @@
+{
+  "slug": "poor-things",
+  "title": "Poor Things",
+  "type": "film",
+  "years": "2023",
+  "network": "Searchlight Pictures",
+  "costume_designers": [
+    "Holly Waddington"
+  ],
+  "costume_source": "https://www.vogue.com/slideshow/poor-things-costume-designer-holly-waddington-interview",
+  "wikipedia": "https://en.wikipedia.org/wiki/Poor_Things_(film)",
+  "looks": [
+    {
+      "celeb": "emma-stone",
+      "character": "Bella Baxter",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Wandering out in Lisbon after a siesta in her mismatched Victorian wardrobe.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Blouse and knickers",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://variety.com/2023/artisans/features/poor-things-emma-stone-knickers-condom-coat-costume-arc-1235784223/",
+          "source_note": "Variety, interview with Oscar-winning costume designer Holly Waddington.",
+          "source_quote": "She'd be wearing the blouse and nothing on the bottom half. Maybe just a pair of knickers, says Waddington.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Beginning Boutique",
+            "name": "Amelina Cream Button Up Organza Top",
+            "color": "Cream",
+            "price": "$69.99",
+            "retailer": "Beginning Boutique US",
+            "product_url": "https://www.beginningboutique.com/products/amelina-cream-button-up-organza-top",
+            "image_source": "https://cdn.shopify.com/s/files/1/0077/9327/9033/files/Amelina-Cream-Button-Up-Organza-Top-20260615-1.jpg?v=1788915319"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "character": "Bella Baxter",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Boarding the Mediterranean cruise ship with Duncan Wedderburn.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Yellow cape",
+          "color": "Yellow",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://variety.com/2023/artisans/features/poor-things-emma-stone-knickers-condom-coat-costume-arc-1235784223/",
+          "source_note": "Variety, interview with costume designer Holly Waddington.",
+          "source_quote": "When Bella and Duncan board a cruise ship, Bella \"wears this big yellow cape, it's very discordant, but it felt right for where she's at,\" Waddington says.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Premiere Lemon Boat-Neck Maxi Dress With Cape-Sleeves",
+            "color": "Lemon Yellow",
+            "price": "$165",
+            "retailer": "Club L London US",
+            "product_url": "https://clubllondon.us/products/premiere-lemon-boat-neck-maxi-dress-with-cape-sleeves-and-open-back-cl137161121",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13716112104_ECM_HR-CL137161121---Premiere---Lemon-Boat-Neck-Maxi-Dress-With-Cape-Sleeves-And-Open-Back-05.jpg?v=1773672406"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "character": "Bella Baxter",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Exploring Lisbon on her Grand Tour.",
+      "items": [
+        {
+          "category": "boots",
+          "brand": null,
+          "name": "Courrèges 1960s white boots",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.harpersbazaar.com/culture/film-tv/a46076903/poor-things-costume-interview-2023/",
+          "source_note": "Harper's Bazaar, interview with costume designer Holly Waddington.",
+          "source_quote": "The little white boots Bella wears are from André Courrèges's 1960's space-age stuff.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Nine West",
+            "name": "Carson Ankle Booties in White Leather",
+            "color": "White Leather",
+            "price": "$119.99",
+            "retailer": "Nine West",
+            "product_url": "https://ninewest.com/products/carson-ankle-booties-in-white-leather-fnw-n-carson-ivo01",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/3737/7324/files/2f2f8fd9abc2e27499540d9a4c1255ba8489918a.jpg?v=1784815530"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "character": "Bella Baxter",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Arriving in snowy Paris at the start of her brothel chapter.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Latex coat",
+          "color": "Cream Translucent",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/slideshow/poor-things-costume-designer-holly-waddington-interview",
+          "source_note": "Vogue, exclusive slideshow interview with costume designer Holly Waddington.",
+          "source_quote": "When she first gets to Paris and she and Duncan are broke, she puts on this latex, cheese-slice-colored thing. The \"condom coat\" spells the beginning of her brothel era.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Westwind Trench Coat",
+            "color": "Natural",
+            "price": "$105",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/westwind-trench-coat-natural",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-claire-us4_10.jpg?v=1786941011"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "character": "Bella Baxter",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Attending socialist meetings in Paris during her dark academia phase.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Dark academia coat",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/slideshow/poor-things-costume-designer-holly-waddington-interview",
+          "source_note": "Vogue, interview with costume designer Holly Waddington.",
+          "source_quote": "Her dark academia look hints at her next phase. During her time at the brothel, Bella continues her study of philosophy and begins attending socialist meetings in a dark coat and boots.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Faux Wool Maxi Coat with Notch Collar",
+            "color": "Black",
+            "price": "$220",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/faux-wool-maxi-coat-with-notch-collar-and-studs-black",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DP9020_SET_3911de55-e5ba-4378-9c2c-04698091affc.jpg?v=1797664841"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "emma-stone",
+      "character": "Bella Baxter",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Early London scenes inside Dr. Godwin Baxter's townhouse.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Ruffled puff-sleeved babydoll dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/slideshow/poor-things-costume-designer-holly-waddington-interview",
+          "source_note": "Vogue, interview with costume designer Holly Waddington.",
+          "source_quote": "She's effectively a toddler, learning to walk and talk in a series of elaborately ruffled, puff-sleeved babydoll dresses, Victorian bloomers, and nightgowns.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Princess Polly",
+            "name": "Bethanne Babydoll Mini Dress",
+            "color": "White",
+            "price": "$75",
+            "retailer": "Princess Polly US",
+            "product_url": "https://us.princesspolly.com/products/bethanne-babydoll-mini-dress-white",
+            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-summer-us2_393d9633-c484-4688-9048-f2c95e290ad8.jpg?v=1758601616"
+          }
+        }
+      ]
+    }
+  ]
+}

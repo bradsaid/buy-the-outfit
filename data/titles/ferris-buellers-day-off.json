@@ -1,0 +1,188 @@
+{
+  "slug": "ferris-buellers-day-off",
+  "title": "Ferris Bueller's Day Off",
+  "type": "film",
+  "years": "1986",
+  "network": "Paramount Pictures",
+  "costume_designers": [
+    "Marilyn Vance"
+  ],
+  "costume_source": "https://www.cinemablend.com/new/Where-Ferris-Bueller-Two-Most-Iconic-Looks-Came-From-116747.html",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ferris_Bueller%27s_Day_Off",
+  "looks": [
+    {
+      "celeb": "matthew-broderick",
+      "character": "Ferris Bueller",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Calling Cameron from home in his laid-back suburban slacker outfit.",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": null,
+          "name": "Well-worn Chucks",
+          "color": "Black / White",
+          "price": "$64.99 (Dec 2026)",
+          "product_url": "https://www.journeys.com/product/Converse-Chuck-Taylor-All-Star-Hi-Sneaker-Black-398564",
+          "alt_urls": [],
+          "image_source": "https://images.journeys.com/images/products/1_5122_FS.JPG",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.esquire.com/style/mens-fashion/a32621313/ferris-bueller-mens-style/",
+          "source_note": "Esquire, breakdown of Ferris Bueller's Day Off menswear.",
+          "source_quote": "a boldly-printed camp collar shirt, heavily-cuffed pinstriped suit pants, a thick pair of cream-colored ragg socks, and some well-worn Chucks.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "matthew-broderick",
+      "character": "Ferris Bueller",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Touring Chicago and hijacking the Von Steuben Day parade float to sing 'Twist and Shout'.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Grey, black, and white patterned jacket",
+          "color": "Grey / Black / White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.cinemablend.com/new/Where-Ferris-Bueller-Two-Most-Iconic-Looks-Came-From-116747.html",
+          "source_note": "CinemaBlend, interview with costume designer Marilyn Vance.",
+          "source_quote": "So I made him a little bit of everything - the jacket that he’s wearing, the grey, the black and the white and the way it was put together, it was very unique to his personality.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "BILLIONAIRE",
+            "name": "Jacquard Crocodile Pattern Wool Bomber Jacket Men",
+            "color": "Black / Grey Jacquard",
+            "price": "$1,215",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/jacquard-crocodile-pattern-wool-bomber-j/2235257",
+            "image_source": "https://n.nordstrommedia.com/it/b46fa2de-fe82-4a79-b7f4-2a43641c6144.jpeg"
+          }
+        },
+        {
+          "category": "vest",
+          "brand": null,
+          "name": "Leopard-print cardigan vest",
+          "color": "Patterned Grey / Taupe",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.esquire.com/style/mens-fashion/a32621313/ferris-bueller-mens-style/",
+          "source_note": "Esquire, breakdown of Ferris Bueller's parade float look.",
+          "source_quote": "And who doesn't remember the first time they saw Broderick gyrating mid-parade to the dulcet tones of The Beatles' \"Twist and Shout,\" decked out in a low slung, leopard-print cardigan vest, voluminous pleated trousers, and a pair of white bucks",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Lemaire",
+            "name": "Jacquard Wool Blend Sweater Vest",
+            "color": "Patterned Grey",
+            "price": "$399",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/lemaire-v-neck-jacquard-vest/9062496",
+            "image_source": "https://n.nordstrommedia.com/it/4400c79b-cb81-458f-8a29-72b5a792b380.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "matthew-broderick",
+      "character": "Ferris Bueller",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Pulling up outside Shermer High School in the red Ferrari to spring Sloane from class.",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": null,
+          "name": "Clubmaster sunglasses",
+          "color": "Tortoise / Gold",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.esquire.com/style/mens-fashion/a32621313/ferris-bueller-mens-style/",
+          "source_note": "Esquire, breakdown of Ferris Bueller's disguise outside school.",
+          "source_quote": "When he pulls up in a fire-engine red Ferrari to snag his girlfriend from school he's wearing a bucket hat, a pair of heavily-tinted clubmaster sunglasses, and a tan mac coat thrown on over a suit",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Ray-Ban",
+            "name": "Ray-Ban Tortoise & Gold Clubmaster Classic Sunglasses",
+            "color": "Tortoise / Gold",
+            "price": "$122",
+            "retailer": "Rancher Gears",
+            "product_url": "https://www.ranchergears.com/product/ray-ban-tortoise-gold-clubmaster-classic-sunglasses/",
+            "image_source": "https://www.ranchergears.com/wp-content/uploads/2026/10/1793264151/ray-ban-tortoise-gold-clubmaster-classic-sunglasses.webp"
+          }
+        },
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Tan mac coat",
+          "color": "Tan",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.esquire.com/style/mens-fashion/a32621313/ferris-bueller-mens-style/",
+          "source_note": "Esquire, breakdown of Ferris Bueller's disguise outside school.",
+          "source_quote": "When he pulls up in a fire-engine red Ferrari to snag his girlfriend from school he's wearing a bucket hat, a pair of heavily-tinted clubmaster sunglasses, and a tan mac coat thrown on over a suit",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Lars Amadeus",
+            "name": "Lars Amadeus Men's Belted Double Breasted Windbreaker Trench Coat Khaki Small",
+            "color": "Tan Khaki",
+            "price": "$44.27",
+            "retailer": "Target",
+            "product_url": "https://www.target.com/p/lars-amadeus-men-s-belted-double-breasted-windbreaker-trench-coat-khaki-small/-/A-1000525154",
+            "image_source": "https://target.scene7.com/is/image/Target/GUEST_d17ec76a-0208-4ae1-9f81-876ac9554f59"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "alan-ruck",
+      "character": "Cameron Frye",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Exploring downtown Chicago, the Art Institute, and Wrigley Field with Ferris and Sloane.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": null,
+          "name": "Classic penny loafers",
+          "color": "Tan Suede",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.esquire.com/style/mens-fashion/a32621313/ferris-bueller-mens-style/",
+          "source_note": "Esquire, breakdown of Cameron Frye's downtown Chicago outfit.",
+          "source_quote": "Cameron comes through in what might be the best damn outfit of the movie: a red Gordie Howe hockey jersey, a clashing plaid newsboy cap, and perfectly-cut chinos cuffed to reveal white socks and pair of classic penny loafers.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "G.H.BASS",
+            "name": "Larson Weejuns® Penny Loafer",
+            "color": "Tan Suede",
+            "price": "$195",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/ghbass-larson-weejuns-penny-loafer-men/8935459",
+            "image_source": "https://n.nordstrommedia.com/it/c17c6605-37e3-40a3-b6a0-1de0982c1dcd.jpeg"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -341,10 +341,6 @@
       "to": "/celebrities/sarah-jessica-parker/"
     },
     {
-      "from": "/brands/dolce-and-gabbana/",
-      "to": "/celebrities/stacey-dash/"
-    },
-    {
       "from": "/brands/fendi/",
       "to": "/celebrities/jennifer-garner/"
     },
@@ -389,10 +385,6 @@
       "to": "/celebrities/ashley-graham/"
     },
     {
-      "from": "/brands/j-crew/",
-      "to": "/celebrities/sarah-pidgeon/"
-    },
-    {
       "from": "/brands/jean-paul-gaultier/",
       "to": "/celebrities/alicia-silverstone/"
     },
@@ -422,7 +414,7 @@
     },
     {
       "from": "/brands/levi-s/",
-      "to": "/brands/"
+      "to": "/celebrities/kate-hudson/"
     },
     {
       "from": "/brands/loewe/",

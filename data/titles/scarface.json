@@ -1,0 +1,212 @@
+{
+  "slug": "scarface",
+  "title": "Scarface",
+  "type": "film",
+  "years": "1983",
+  "network": "Universal Pictures",
+  "costume_designers": [
+    "Patricia Norris"
+  ],
+  "costume_source": "https://graziamagazine.com/us/articles/michelle-pfeiffer-scarface-dress-history/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scarface_(1983_film)",
+  "looks": [
+    {
+      "celeb": "michelle-pfeiffer",
+      "character": "Elvira Hancock",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Descending the glass elevator at Frank Lopez's Miami mansion.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Teal satin halter gown",
+          "color": "Teal",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://graziamagazine.com/us/articles/michelle-pfeiffer-scarface-dress-history/",
+          "source_note": "Grazia USA, on Patricia Norris's 1930s-inspired teal satin gown for Michelle Pfeiffer.",
+          "source_quote": "Elvira’s gown flows in a cool shade of teal, held at the neck by a halter edged in rhinestones.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Froxima",
+            "name": "Women's Satin Halter Dress, High Neck Backless Maxi Formal Gown",
+            "color": "Teal",
+            "price": "$49.99",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0H5VZ5RMZ",
+            "image_source": "https://m.media-amazon.com/images/I/61tIjffrGDL._AC_SL1500_.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "michelle-pfeiffer",
+      "character": "Elvira Hancock",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Commanding Miami rooms in crisp 1980s monochrome tailoring.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "White power suit",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.instyle.com/michelle-pfeiffer-updated-scarface-white-power-suit-8551043",
+          "source_note": "InStyle, on Elvira Hancock's signature white power suit in Scarface.",
+          "source_quote": "For the occasion, Pfeiffer made a rare red carpet appearance and delivered an updated take on Elvira's white power suit in the film.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "INSPIRE CHIC",
+            "name": "INSPIRE CHIC Women's Double Breasted Notched Lapel 3/4 Sleeve Contrast Trim Fully Lined Fo",
+            "color": "White",
+            "price": "$45.99",
+            "retailer": "Target",
+            "product_url": "https://www.target.com/p/hobemty-women-double-breasted-notched-lapel-3-4-sleeve-contrast-trim-fully-lined-formal-work-office-suit-jacket-blazer-small-white/-/A-1004400713",
+            "image_source": "https://target.scene7.com/is/image/Target/GUEST_e3d46e30-0071-4051-a514-64f0308ab0bc"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "michelle-pfeiffer",
+      "character": "Elvira Hancock",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Dancing at the Babylon Club in shimmering bias-cut silk.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Liquid slip dress",
+          "color": "Champagne",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/brian-de-palma-movie-fashion-elvira-hancock",
+          "source_note": "Vogue, on Michelle Pfeiffer's liquid slip dresses in Brian De Palma's Scarface.",
+          "source_quote": "Take Michelle Pfeiffer as Elvira, Tony Montana’s high-gloss love interest in Scarface, with her liquid slip dresses (very Spring ’16) and gleaming blonde bob.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Oh Pretty",
+            "name": "Alba Satin Slip Midi Dress",
+            "color": "Ivory Champagne",
+            "price": "$289",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/alba-satin-slip-midi-dress/2437553",
+            "image_source": "https://n.nordstrommedia.com/it/7322b592-22f4-4980-be64-7c83fc88990f.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "al-pacino",
+      "character": "Tony Montana",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Arriving in Miami in his opening-act tropical camp-collar shirt.",
+      "items": [
+        {
+          "category": "shirt",
+          "brand": null,
+          "name": "Floral shirt",
+          "color": "Blue Floral",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.complex.com/style/a/james-harris/scarface-style-moments",
+          "source_note": "Complex, 'The Best Style Moments in Scarface'.",
+          "source_quote": "In the first shot we see of the film's protagonist, Tony Montana is rocking a fresh floral shirt that would command attention today.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "COOFANDY",
+            "name": "COOFANDY Mens Hawaiian Shirt Short Sleeve Floral Button Down Shirts Tropical Summer Beach ",
+            "color": "Light Blue Floral",
+            "price": "$59.99",
+            "retailer": "COOFANDY",
+            "product_url": "https://www.coofandy-store.com/product/coofandy-mens-hawaiian-shirt-short-sleeve-floral-button-down-shirts-tropical-summer-beach-shirts-camp-collar-shirtblue-frangipani/",
+            "image_source": "https://cdn.coofandy-store.com/cdn/10015/2026/05/03/main-COOFANDY-Mens-Hawaiian-Shirt-Short-Sleeve-Floral-Button-Down-Shirts-Tropical-Summer-Beach-Shirts-Camp-Collar-ShirtBlue-Frangipani-1384225-105194.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "al-pacino",
+      "character": "Tony Montana",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Visiting his mother and sister in Miami after rising through the underworld.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Clean white suit",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.complex.com/style/a/james-harris/scarface-style-moments",
+          "source_note": "Complex, 'The Best Style Moments in Scarface'.",
+          "source_quote": "When he goes to reconnect with his mother and sister, Tony puts on a suit that speaks to the success he's found. What he doesn't realize is that his mother will resent the means he's utilized, and his clean white suit speaks volumes about his day job.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "BILLIONAIRE",
+            "name": "Blazer Tailored Fit Jacquard Animalier Print Men",
+            "color": "Off White",
+            "price": "$1,215",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/billionaire-blazer-men/9322848",
+            "image_source": "https://n.nordstrommedia.com/it/fb287d01-9a3f-4e68-8ddb-27f4dca40a5e.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "al-pacino",
+      "character": "Tony Montana",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Wooing Elvira Hancock poolside in bold 1980s tailoring.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Pinstriped double-breasted suit",
+          "color": "Black Pinstripe",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.complex.com/style/a/james-harris/scarface-style-moments",
+          "source_note": "Complex, 'The Best Style Moments in Scarface'.",
+          "source_quote": "However, Tony and his pinstriped double-breasted suit, along with an honest plea to Elvira Hancock, wins her over and eventually makes her his.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "DSQUARED2",
+            "name": "Pinstripe Dan Double Breasted Blazer",
+            "color": "Black Pinstripe",
+            "price": "$850",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/pinstripe-dan-double-breasted-blazer/2497778",
+            "image_source": "https://n.nordstrommedia.com/it/5e9bd61d-c1c1-4e09-98dd-323132e31eba.jpeg"
+          }
+        }
+      ]
+    }
+  ]
+}

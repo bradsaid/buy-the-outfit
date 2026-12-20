@@ -1,0 +1,149 @@
+{
+  "slug": "the-matrix",
+  "title": "The Matrix",
+  "type": "film",
+  "years": "1999",
+  "network": "Warner Bros.",
+  "costume_designers": [
+    "Kym Barrett"
+  ],
+  "costume_source": "https://www.vogue.com/article/the-matrix-25-year-anniversary-leather-coats",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Matrix",
+  "looks": [
+    {
+      "celeb": "keanu-reeves",
+      "character": "Neo",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Entering the Matrix for the lobby rescue mission in his signature cyber-goth uniform.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Floor-length leather trench coat",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.gq-magazine.co.uk/gallery/keanu-reeves-sunglasses-the-matrix",
+          "source_note": "British GQ, feature on Kym Barrett's costumes for Keanu Reeves in The Matrix.",
+          "source_quote": "We could go on for days about his floor-length leather trench coats and those utilitarian combat boots, but the shades have endured appeal.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Alpine Swiss",
+            "name": "Alpine Swiss Zach Men’s Wool Blend Overcoat – Knee-Length Trench Coat, Runs Large for Laye",
+            "color": "Black",
+            "price": "$69.99",
+            "retailer": "Target",
+            "product_url": "https://www.target.com/p/alpine-swiss-zach-mens-wool-trench-coat-knee-length-overcoat-black-sml/-/A-87906149",
+            "image_source": "https://target.scene7.com/is/image/Target/GUEST_e7d51717-34be-4caf-8f96-24add91eb036"
+          }
+        },
+        {
+          "category": "sunglasses",
+          "brand": null,
+          "name": "Oval sunglasses",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.gq-magazine.co.uk/gallery/keanu-reeves-sunglasses-the-matrix",
+          "source_note": "British GQ, feature on Keanu Reeves's minimalist oval shades in The Matrix.",
+          "source_quote": "The eyewear was a major déjà vu moment, transporting us right back to 20 years ago when Reeves set the benchmark for the ultimate statement accessory with his oval sunglasses in The Matrix.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "DIESEL®",
+            "name": "DL3009U 55mm Oval Sunglasses",
+            "color": "Black",
+            "price": "$211",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/dl3009u-55mm-oval-sunglasses/8729747",
+            "image_source": "https://n.nordstrommedia.com/it/2772d367-a7b2-4b03-8efa-9476111b296d.jpeg"
+          }
+        },
+        {
+          "category": "boots",
+          "brand": null,
+          "name": "Utilitarian combat boots",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.gq-magazine.co.uk/gallery/keanu-reeves-sunglasses-the-matrix",
+          "source_note": "British GQ, feature on Kym Barrett's costumes for Keanu Reeves in The Matrix.",
+          "source_quote": "We could go on for days about his floor-length leather trench coats and those utilitarian combat boots, but the shades have endured appeal.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Dr. Martens",
+            "name": "Dr. Martens 1460 8-Eye Hardware Boot - Black",
+            "color": "Black",
+            "price": "$179.99",
+            "retailer": "Journeys",
+            "product_url": "https://www.journeys.com/product/dr-martens-1460-8-eye-hardware-boot-black-570021",
+            "image_source": "https://images.journeys.com/images/products/1_823510_FS.JPG"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "carrie-anne-moss",
+      "character": "Trinity",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Leading Neo through the Matrix in high-shine black outerwear and sleek tailoring.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Black patent trench coat",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/kaia-gerber-halloween-trinity-the-matrix",
+          "source_note": "Vogue, on Trinity's iconic black patent trench coat from The Matrix.",
+          "source_quote": "Gerber nailed Trinity’s style, sporting a black patent trench coat with matching boots and dark, tinted shades (don’t forget the slicked-back hair!).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Koton",
+            "name": "Belted Double-breasted Faux Leather Trench Coat",
+            "color": "Black",
+            "price": "$159.99",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/belted-double-breasted-faux-leather-tren/2276438",
+            "image_source": "https://n.nordstrommedia.com/it/039f465b-77ce-4094-b41e-4bf91ad3dd16.jpeg"
+          }
+        },
+        {
+          "category": "jumpsuit",
+          "brand": null,
+          "name": "Slick black catsuit",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.harpersbazaar.com/culture/art-books-music/a38568190/past-meets-present-in-the-matrix-resurrections-costume-design/",
+          "source_note": "Harper's Bazaar, on The Matrix's signature slick black catsuit costume design.",
+          "source_quote": "At that moment, a SWAT team kicks down a door to find a character seated facing a wall in a slick black catsuit—and anyone familiar with The Matrix universe",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Heroine Sport",
+            "name": "Glow Faux Leather Jumpsuit",
+            "color": "Black",
+            "price": "$168",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/glow-faux-leather-jumpsuit/8496270",
+            "image_source": "https://n.nordstrommedia.com/it/a446f462-47af-4cdf-83c2-ae54da349526.jpeg"
+          }
+        }
+      ]
+    }
+  ]
+}

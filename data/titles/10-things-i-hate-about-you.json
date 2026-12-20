@@ -1,0 +1,198 @@
+{
+  "slug": "10-things-i-hate-about-you",
+  "title": "10 Things I Hate About You",
+  "type": "film",
+  "years": "1999",
+  "network": "Touchstone Pictures",
+  "costume_designers": [
+    "Kimberly A. Tillman"
+  ],
+  "costume_source": "https://www.vogue.com/article/10-things-i-hate-about-you-25th-anniversary",
+  "wikipedia": "https://en.wikipedia.org/wiki/10_Things_I_Hate_About_You",
+  "looks": [
+    {
+      "celeb": "larisa-oleynik",
+      "character": "Bianca Stratford",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Walking the halls of Padua High School in quintessential late-90s footwear.",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Doc Marten",
+          "name": "Mary-Janes",
+          "color": "Black",
+          "price": "$209.95 (Dec 2026)",
+          "product_url": "https://sold.supply/products/footwear/dr-martens/8065/footwear/boots/12916001--dr-martens-wmns-8065-smooth-leather-mary-jane-black",
+          "alt_urls": [],
+          "image_source": "https://sold.supply/img?sku=12916001&i=0",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.vogue.com/article/10-things-i-hate-about-you-25th-anniversary",
+          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion.",
+          "source_quote": "Rewatching it and coming face to face with Kat’s black wedge flip flops and Bianca’s Doc Marten Mary-Janes is a shock to the system",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "celeb": "julia-stiles",
+      "character": "Kat Stratford",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Hanging out at Padua High and local rock clubs in her signature grunge wardrobe.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Leather biker jacket",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/10-things-i-hate-about-you-25th-anniversary",
+          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion.",
+          "source_quote": "The elder sister’s dark wardrobe underscores her doom-and-gloom personality, from her camo-printed tank top, to her leather biker jacket.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "FURNIQ UK",
+            "name": "Leather Moto Biker Jacket",
+            "color": "Black",
+            "price": "$340",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/charlotte-leather-jacket/8741699",
+            "image_source": "https://n.nordstrommedia.com/it/c411093f-7062-4d0c-9a28-7703e0ea6e60.jpeg"
+          }
+        },
+        {
+          "category": "top",
+          "brand": null,
+          "name": "Camo-printed tank top",
+          "color": "Camo",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/10-things-i-hate-about-you-25th-anniversary",
+          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion.",
+          "source_quote": "The elder sister’s dark wardrobe underscores her doom-and-gloom personality, from her camo-printed tank top, to her leather biker jacket.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Hipster",
+            "name": "Corteiz Guerillaz Womens Tank Top Crtz Ribbed Sleeveless Vest Digi Camo",
+            "color": "Camo",
+            "price": "$49",
+            "retailer": "Hipsters Buy",
+            "product_url": "https://hipstersbuy.com/products/corteiz-guerillaz-womens-tank-top-crtz-ribbed-sleeveless-vest-digi-camo",
+            "image_source": "https://ueeshop.ly200-cdn.com/u_file/UPBC/UPBC974/2411/22/products/f3edcefdcc.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "julia-stiles",
+      "character": "Kat Stratford",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Attending the Padua High prom with Patrick Verona.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Indigo prom dress",
+          "color": "Indigo",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/10-things-i-hate-about-you-25th-anniversary",
+          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion.",
+          "source_quote": "Even though Kat spends most of the movie a cynic, the costuming still managed to break through her tough exterior and show off her soft spot with her classic prom dress: an indigo number with a matching shawl and a string of pearls.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "MEROKEETY",
+            "name": "MEROKEETY Women's Satin Wedding Guest Formal Midi Maxi Dress with Cape",
+            "color": "Navy Indigo",
+            "price": "$54.99",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0HJCG7TVX",
+            "image_source": "https://m.media-amazon.com/images/I/61U-HfyNy1L._AC_SL1500_.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "larisa-oleynik",
+      "character": "Bianca Stratford",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Stealing the spotlight at Padua High prom in a daring pink tulle ensemble.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Two-piece pink prom dress",
+          "color": "Pink",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/10-things-i-hate-about-you-25th-anniversary",
+          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion.",
+          "source_quote": "Her two-piece prom dress—a pink taffeta boatneck top with a balletic pink tulle skirt—was daring, even by 1999’s standards.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "PHILIPP PLEIN",
+            "name": "Tulle Maxi Dress Open Back Butterfly Tattoo Women",
+            "color": "Blush Pink",
+            "price": "$389",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/tulle-maxi-dress-open-back-butterfly-tattoo-women/9206126",
+            "image_source": "https://n.nordstrommedia.com/it/b3374d08-925b-4e30-8ba2-2c67e063f639.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "larisa-oleynik",
+      "character": "Bianca Stratford",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Hanging out with Cameron and friends in sunny late-90s florals.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Floral spaghetti strap dress",
+          "color": "Floral",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/10-things-i-hate-about-you-25th-anniversary",
+          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion.",
+          "source_quote": "While Bianca is totally in line with the ’90s aesthetics, from her butterfly baby tee to her floral spaghetti strap dress, she’s also not afraid to take a fashion risk.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "24seven Comfort Apparel",
+            "name": "Womens Essential Floral Print Spaghetti Strap Smocked A-Line Pocket Mini Dress",
+            "color": "Pink Floral",
+            "price": "$31.49",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/womens-essential-floral-print-spaghetti-strap-smocked-a-line-pocket-mini-dress/9039887",
+            "image_source": "https://n.nordstrommedia.com/it/181c81c3-43dc-41bd-8563-0d0a040bdda3.jpeg"
+          }
+        }
+      ]
+    }
+  ]
+}

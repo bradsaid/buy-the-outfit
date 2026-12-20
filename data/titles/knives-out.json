@@ -1,0 +1,212 @@
+{
+  "slug": "knives-out",
+  "title": "Knives Out",
+  "type": "film",
+  "years": "2019",
+  "network": "Lionsgate",
+  "costume_designers": [
+    "Jenny Eagan"
+  ],
+  "costume_source": "https://www.hollywoodreporter.com/news/general-news/how-knives-costume-designer-chose-chris-evans-perfect-sweater-1257525/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Knives_Out",
+  "looks": [
+    {
+      "celeb": "chris-evans",
+      "character": "Hugh Ransom Drysdale",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Arriving at the Thrombey estate for the reading of Harlan's will.",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": null,
+          "name": "Distressed white Aran cable-knit sweater",
+          "color": "Cream White",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.hollywoodreporter.com/news/general-news/how-knives-costume-designer-chose-chris-evans-perfect-sweater-1257525/",
+          "source_note": "The Hollywood Reporter, interview with Knives Out costume designer Jenny Eagan.",
+          "source_quote": "She and Evans chose the Aran cable-knit sweater during a fitting so rushed that she doesn't know the brand, just that it worked perfectly for his character Ransom. A particularly cozy white knit sweater that Chris Evans wears onscreen.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Bonobos",
+            "name": "Merino Cable Sweater",
+            "color": "Winter White",
+            "price": "$69",
+            "retailer": "Bonobos",
+            "product_url": "https://www.bonobos.com/products/merino-cable-sweater-winter-white-0",
+            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SWEATER_CREWNECK-SWEATER_BST01160NW2905_1_82c960a4-ea74-41fc-8034-50fbe629eaca.jpg?v=1787519808"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "chris-evans",
+      "character": "Hugh Ransom Drysdale",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Pulling up to the Thrombey mansion in his BMW with the family dogs.",
+      "items": [
+        {
+          "category": "coat",
+          "brand": "Theory",
+          "name": "Tan cashmere coat",
+          "color": "Tan",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/news/general-news/how-knives-costume-designer-chose-chris-evans-perfect-sweater-1257525/",
+          "source_note": "The Hollywood Reporter, interview with costume designer Jenny Eagan.",
+          "source_quote": "She says that was especially the case with Evans' tan cashmere coat from New York brand Theory. \"He put it on and it was like, 'Wow,'\" she says.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "State and Liberty",
+            "name": "3 Button Overcoat in Tan Herringbone",
+            "color": "Tan Herringbone",
+            "price": "$495",
+            "retailer": "State and Liberty",
+            "product_url": "https://stateandliberty.com/products/3-button-overcoat-tan-herringbone",
+            "image_source": "https://cdn.shopify.com/s/files/1/0692/4255/files/state-liberty-athletic-fit-overcoat-tan-3-button-3_1a8fbced-6a34-4259-8631-8d5f73c7151d.jpg?v=1772631778"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "chris-evans",
+      "character": "Hugh Ransom Drysdale",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Walking into the Thrombey family estate layered over his tan coat.",
+      "items": [
+        {
+          "category": "scarf",
+          "brand": "Drake's",
+          "name": "Fall 2018 autumnal scarf",
+          "color": "Autumnal Multi",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/news/general-news/how-knives-costume-designer-chose-chris-evans-perfect-sweater-1257525/",
+          "source_note": "The Hollywood Reporter, interview with costume designer Jenny Eagan.",
+          "source_quote": "She found scarves in more autumnal colors that appeared more expensive. \"I found this one and on the day, I said, 'What about a scarf?'\" It's from Drake's Fall 2018 collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "GANNI",
+            "name": "Multicolour Compact Wool Scarf Mini Checks",
+            "color": "Brown Multi Check",
+            "price": "$125",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/multicolour-compact-wool-scarf-mini-checks",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1737258_02.jpg?v=1789155079"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "toni-collette",
+      "character": "Joni Thrombey",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Interviewing with Detective Benoit Blanc at the Thrombey mansion.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Zimmermann",
+          "name": "Natural organic look",
+          "color": "Floral Print",
+          "price": null,
+          "product_url": null,
+          "status": "confirmed",
+          "source": "https://www.hollywoodreporter.com/news/general-news/how-knives-costume-designer-chose-chris-evans-perfect-sweater-1257525/",
+          "source_note": "The Hollywood Reporter, interview with costume designer Jenny Eagan.",
+          "source_quote": "While Eagan and Johnson put Collette, who plays hippie character Joni, in natural and organic looks (often from Australian label Zimmermann) to convey her chill personality.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Hyacinth House",
+            "name": "Poppy Trellis Floral Cordelia Maxi Dress",
+            "color": "Poppy Floral",
+            "price": "$85",
+            "retailer": "Tuckernuck",
+            "product_url": "https://tnuck.com/products/poppy-trellis-floral-cordelia-maxi-dress",
+            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1687262_01.jpg?v=1787244960"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "jamie-lee-curtis",
+      "character": "Linda Drysdale",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Commanding the room during the Thrombey family interrogation.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Matching silk set and suit",
+          "color": "Bright Pink",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.bustle.com/p/knives-out-is-the-seasons-best-ensemble-film-the-breakout-star-is-the-sweaters-19406735",
+          "source_note": "Bustle, breakdown of the Thrombey family's wardrobes in Knives Out.",
+          "source_quote": "On the Jamie Lee Curtis-led side of the family, her character Linda tends to prefer matching silk sets and suits.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Hardware Trimmed Double Breasted Modern Blazer",
+            "color": "Foxglove Pink",
+            "price": "$89.99",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/hardware-trimmed-double-breasted-modern-blazer-foxglove",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DN3870_SET_7e291f69-01a6-43ea-9e51-f2294a413b55.jpg?v=1797664786"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "daniel-craig",
+      "character": "Benoit Blanc",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Investigating Harlan Thrombey's murder inside the Massachusetts estate.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": null,
+          "name": "Custom detective suit with collared shirt and tucked-in tie",
+          "color": "Tan Tweed",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.bustle.com/p/knives-out-is-the-seasons-best-ensemble-film-the-breakout-star-is-the-sweaters-19406735",
+          "source_note": "Bustle, breakdown of Benoit Blanc's signature tailoring in Knives Out.",
+          "source_quote": "The death of mystery writer Harlan Thrombey (Christopher Plummer) is the catalyst to a whodunnit that lures in detective Benoit Blanc (Craig), who has more of a penchant for tucked in ties and collared shirts, which helpfully distinguishes him from Family Sweater.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "State and Liberty",
+            "name": "Athletic Fit Stretch Suit in Textured Tan Windowpane",
+            "color": "Textured Tan",
+            "price": "$695",
+            "retailer": "State and Liberty",
+            "product_url": "https://stateandliberty.com/products/athletic-fit-stretch-suit-textured-tan-with-olive-windowpane",
+            "image_source": "https://cdn.shopify.com/s/files/1/0692/4255/files/textured-tan-with-olive-windowpane-0004-shopify_3586aee6-e3b7-4343-8412-db0f63a5caee.jpg?v=1792152818"
+          }
+        }
+      ]
+    }
+  ]
+}

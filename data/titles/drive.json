@@ -1,0 +1,149 @@
+{
+  "slug": "drive",
+  "title": "Drive",
+  "type": "film",
+  "years": "2011",
+  "network": "FilmDistrict",
+  "costume_designers": [
+    "Erin Benach"
+  ],
+  "costume_source": "https://www.hollywoodreporter.com/news/general-news/ryan-gosling-had-13-scorpion-238717/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Drive_(2011_film)",
+  "looks": [
+    {
+      "celeb": "ryan-gosling",
+      "character": "Driver",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Cruising Los Angeles at night in his signature embroidered satin outerwear and getaway kit.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "White satin scorpion jacket",
+          "color": "Ivory White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.hollywoodreporter.com/news/general-news/ryan-gosling-had-13-scorpion-238717/",
+          "source_note": "The Hollywood Reporter, on Erin Benach's 13 custom scorpion jackets for Ryan Gosling in Drive.",
+          "source_quote": "On of Drive’s most prominent images was a very unique white satin jacket with a scorpion embroidered on the back.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Jacket Field",
+            "name": "Satin Quilted Bomber White Jacket Men by for Sale",
+            "color": "Ivory White",
+            "price": "$169.99",
+            "retailer": "Jacket Field",
+            "product_url": "https://jacketfield.com/mens-satin-quilted-bomber-white-jacket/",
+            "image_source": "https://jacketfield.com/wp-content/uploads/2025/10/2-White-Satin-Bomber-Jacket-For-Men-Quilted-Style.webp"
+          }
+        },
+        {
+          "category": "gloves",
+          "brand": "Gaspar",
+          "name": "Chocolate brown driving gloves",
+          "color": "Chocolate Brown",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://timeandtidewatches.com/hollywood-fake-watches-rolex-patek-kill-bill-drive/",
+          "source_note": "Time+Tide Watches, breakdown of Ryan Gosling's Drive wardrobe.",
+          "source_quote": "But every element of Gosling’s get-up was deconstructed by eagle-eyed fashionistas determined to identify everything from his low-rise Acne jeans to his chocolate brown driving gloves (made by an LA brand called Gaspar apparently).",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Fratelli Orsini Everyday",
+            "name": "Fratelli Orsini Men's Umberto Touchscreen Lambskin Driving Gloves, Brown",
+            "color": "Chocolate Brown",
+            "price": "$169",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B00E6FOZCO",
+            "image_source": "https://m.media-amazon.com/images/I/51FmfuKw8sL._AC_SL1200_.jpg"
+          }
+        },
+        {
+          "category": "jeans",
+          "brand": "Acne Studios",
+          "name": "Low-rise jeans",
+          "color": "Dark Indigo",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://timeandtidewatches.com/hollywood-fake-watches-rolex-patek-kill-bill-drive/",
+          "source_note": "Time+Tide Watches, breakdown of Ryan Gosling's Drive wardrobe.",
+          "source_quote": "But every element of Gosling’s get-up was deconstructed by eagle-eyed fashionistas determined to identify everything from his low-rise Acne jeans to his chocolate brown driving gloves",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Dapper Boi",
+            "name": "Slim-straight, Premium Indigo Stretch Jeans",
+            "color": "Dark Indigo",
+            "price": "$89",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/slim-straight-premium-indigo-stretch-jeans/8313885",
+            "image_source": "https://n.nordstrommedia.com/it/32ca32fc-19f8-4c62-ac60-15645c7bc025.png"
+          }
+        },
+        {
+          "category": "watch",
+          "brand": "Patek Philippe",
+          "name": "Watch with brown leather strap",
+          "color": "Silver / Brown Leather",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://timeandtidewatches.com/hollywood-fake-watches-rolex-patek-kill-bill-drive/",
+          "source_note": "Time+Tide Watches, breakdown of Ryan Gosling's custom Patek Philippe watch in Drive.",
+          "source_quote": "The watch is a vintage-looking Patek Philippe with a stainless steel case, a sub-dial at 6 o’clock and a brown leather strap.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "G Star",
+            "name": "Constructed - 43mm, Gray Dial, Brown Leather Strap Watch",
+            "color": "Brown Leather / Gray Dial",
+            "price": "$155",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/constructed-43mm-gray-dial-brown-lea/2278338",
+            "image_source": "https://n.nordstrommedia.com/it/db758005-1832-41d1-b197-0c7932204a4f.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "ryan-gosling",
+      "character": "Driver",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Reviving the classic Harrington silhouette across Los Angeles streets.",
+      "items": [
+        {
+          "category": "jacket",
+          "brand": null,
+          "name": "Charmeuse Harrington jacket",
+          "color": "Beige",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.esquire.com/uk/style/a40742198/ryan-gosling-gucci-jacket-new-york-city-drive/",
+          "source_note": "Esquire UK, retrospective on Drive's enduring influence on the Harrington jacket.",
+          "source_quote": "So sharp it is that Drive convinced several men to take the charmeuse Harrington jacket IRL, scorpion and all, oblivious to the fact that they were cosplaying as an actual murderer.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Mazeys UK",
+            "name": "Mens Camel Beige Retro Mod Classic Harrington Jacket",
+            "color": "Camel Beige",
+            "price": "$34.99",
+            "retailer": "Mazeys US",
+            "product_url": "https://us-mazeys.glopalstore.com/products/mens-camel-beige-retro-mod-classic-harrington-jacket?utm_campaign=pr_r&utm_source=www.mazeys.co.uk&utm_medium=wi_proxy&utm_content=en_US&glReturnTo=https%3A%2F%2Fwww.mazeys.co.uk%2Fproducts%2Fmens-camel-beige-retro-mod-classic-harrington-jacket%3Fwi%3Dproxy",
+            "image_source": "https://www.mazeys.co.uk/cdn/shop/products/HAJACHAMEL2.png?v=1615481031&width=890"
+          }
+        }
+      ]
+    }
+  ]
+}

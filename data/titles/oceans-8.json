@@ -1,0 +1,212 @@
+{
+  "slug": "oceans-8",
+  "title": "Ocean's 8",
+  "type": "film",
+  "years": "2018",
+  "network": "Warner Bros.",
+  "costume_designers": [
+    "Sarah Edwards"
+  ],
+  "costume_source": "https://www.hollywoodreporter.com/movies/movie-news/oceans-8-costume-designer-talks-wardrobing-rihanna-cate-blanchett-fashionable-film-1095775/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ocean%27s_8",
+  "looks": [
+    {
+      "celeb": "sandra-bullock",
+      "character": "Debbie Ocean",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Orchestrating the Met Gala jewelry heist on the red carpet.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Alberta Ferretti",
+          "name": "Black and gold sea-life motif gown",
+          "color": "Black and Gold",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.hollywoodreporter.com/movies/movie-news/oceans-8-costume-designer-talks-wardrobing-rihanna-cate-blanchett-fashionable-film-1095775/",
+          "source_note": "The Hollywood Reporter, interview with Ocean's 8 costume designer Sarah Edwards.",
+          "source_quote": "For the main event, Edwards tapped Met Gala organizer Vogue magazine for help in asking fashion design houses to make custom looks for each character, putting Bullock in an Alberta Ferretti black and gold sea-life motif gown.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Galaxy Black Sequin High Neck Long Sleeve Maxi Dress",
+            "color": "Black",
+            "price": "$330",
+            "retailer": "Club L London US",
+            "product_url": "https://clubllondon.us/products/galaxy-black-sequin-turtle-neck-long-sleeve-maxi-dressclcl135031002",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13503100206_16Nov.jpg?v=1796894757"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "cate-blanchett",
+      "character": "Lou Miller",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Arriving at the Met Gala to execute the heist.",
+      "items": [
+        {
+          "category": "jumpsuit",
+          "brand": "Givenchy",
+          "name": "Green sequin jumpsuit",
+          "color": "Emerald Green",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.hollywoodreporter.com/movies/movie-news/oceans-8-costume-designer-talks-wardrobing-rihanna-cate-blanchett-fashionable-film-1095775/",
+          "source_note": "The Hollywood Reporter, interview with costume designer Sarah Edwards.",
+          "source_quote": "For the main event, Edwards tapped Met Gala organizer Vogue magazine for help in asking fashion design houses to make custom looks for each character, putting Bullock in an Alberta Ferretti black and gold sea-life motif gown, Blanchett in a Givenchy green sequin jumpsuit.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Clemence Green Plunge-Neck Jumpsuit",
+            "color": "Green",
+            "price": "$140",
+            "retailer": "Club L London US",
+            "product_url": "https://clubllondon.us/products/clemence-green-plunge-neck-jumpsuit-cl137527037",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13752703706_ECM_HR_CL137527037---Clemence-_-Green-Plunge-Neck-Jumpsuit-0.jpg?v=1781787341"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "cate-blanchett",
+      "character": "Lou Miller",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Planning the heist with Debbie Ocean around New York City.",
+      "items": [
+        {
+          "category": "suit",
+          "brand": "Burberry",
+          "name": "Androgynous velvet suit",
+          "color": "Deep Jewel Tone",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.hollywoodreporter.com/movies/movie-news/oceans-8-costume-designer-talks-wardrobing-rihanna-cate-blanchett-fashionable-film-1095775/",
+          "source_note": "The Hollywood Reporter, interview with costume designer Sarah Edwards.",
+          "source_quote": "\"We tried to translate Keith Richards into a female character,\" notes Edwards, who tapped Burberry to design velvet suits for Blanchett's androgynous glam look, peppering in Saint Laurent ties and vintage furs.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Boston Proper",
+            "name": "Ultimate Velvet Double Breasted Shaped Blazer",
+            "color": "Navy",
+            "price": "$150",
+            "retailer": "Boston Proper",
+            "product_url": "https://www.bostonproper.com/products/ultimate-velvet-double-breasted-shaped-blazer-navy",
+            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DP1930_SET_91e95044-00d5-4dba-ac53-d6644bc9c470.jpg?v=1797664850"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Daphne Kluger",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Ascending the Met Gala stairs as the unwitting target of the heist.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Valentino",
+          "name": "Hot pink cape gown",
+          "color": "Hot Pink",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.hollywoodreporter.com/movies/movie-news/oceans-8-costume-designer-talks-wardrobing-rihanna-cate-blanchett-fashionable-film-1095775/",
+          "source_note": "The Hollywood Reporter, interview with costume designer Sarah Edwards.",
+          "source_quote": "Putting Bullock in an Alberta Ferretti black and gold sea-life motif gown, Blanchett in a Givenchy green sequin jumpsuit, Hathaway in a hot pink Valentino cape gown.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Wanting More Pink Satin Cape Maxi Dress With Oversized Bow",
+            "color": "Pink",
+            "price": "$485",
+            "retailer": "Club L London US",
+            "product_url": "https://clubllondon.us/products/wanting-more-pink-satin-cape-maxi-dress-with-oversized-bow-cl134831008",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/WB_HR_CL134831008-WantingMorePinkSatinCapeMaxiDressWithOversizedBow6.jpg?v=1730386475"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "anne-hathaway",
+      "character": "Daphne Kluger",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Wearing the $150 million heist target on the Met Gala red carpet.",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "Cartier",
+          "name": "Jeanne Toussaint diamond necklace",
+          "color": "White Diamond and Platinum",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.hollywoodreporter.com/movies/movie-news/oceans-8-necklace-by-cartier-plays-starring-role-film-1114957/",
+          "source_note": "The Hollywood Reporter, feature on Cartier's custom Jeanne Toussaint necklace for Ocean's 8.",
+          "source_quote": "Cartier crafted the diamond necklace at the center of the plot of the film 'Ocean's 8,' naming it the Jeanne Toussaint, after the woman who served as Cartier's creative director in the 1930s.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "BaubleBar",
+            "name": "Lexi Crystal Collar Necklace",
+            "color": "Silver",
+            "price": "$48",
+            "retailer": "BaubleBar",
+            "product_url": "https://www.baublebar.com/products/lexi-crystal-collar-necklace-silver",
+            "image_source": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/151133_SS_01_RS_SQ_2026_9d91c80e-3731-4535-931f-2ed15f1f9177.jpg?v=1784196735"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "rihanna",
+      "character": "Nine Ball",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Making a glamorous Met Gala appearance during the heist.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Zac Posen",
+          "name": "Wasp-waist red ball gown",
+          "color": "Crimson Red",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.hollywoodreporter.com/movies/movie-news/oceans-8-costume-designer-talks-wardrobing-rihanna-cate-blanchett-fashionable-film-1095775/",
+          "source_note": "The Hollywood Reporter, interview with costume designer Sarah Edwards.",
+          "source_quote": "Bonham Carter in a floral Dolce & Gabbana dress and crown, Rihanna in a wasp-waist red Zac Posen ball gown.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Club L London",
+            "name": "Wanting More Red Satin Cape Maxi Dress With Oversized Bow",
+            "color": "Red",
+            "price": "$485",
+            "retailer": "Club L London US",
+            "product_url": "https://clubllondon.us/products/wanting-more-red-satin-cape-maxi-dress-with-oversized-bow-cl134832004",
+            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13483200406_3.jpg?v=1792603009"
+          }
+        }
+      ]
+    }
+  ]
+}

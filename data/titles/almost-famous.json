@@ -1,0 +1,188 @@
+{
+  "slug": "almost-famous",
+  "title": "Almost Famous",
+  "type": "film",
+  "years": "2000",
+  "network": "DreamWorks Pictures",
+  "costume_designers": [
+    "Betsy Heimann"
+  ],
+  "costume_source": "https://www.vogue.com/article/almost-famous-penny-lane-coat-costume-designer",
+  "wikipedia": "https://en.wikipedia.org/wiki/Almost_Famous",
+  "looks": [
+    {
+      "celeb": "kate-hudson",
+      "character": "Penny Lane",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Following Stillwater on tour across 1973 America in her signature shearling-trimmed coat and vintage denim.",
+      "items": [
+        {
+          "category": "jeans",
+          "brand": "Levi's",
+          "name": "501 jeans",
+          "color": "Light Blue Denim",
+          "price": "$22.50 (Dec 2026)",
+          "product_url": "https://www.amazon.com/dp/B0C9NVG4LX",
+          "alt_urls": [],
+          "image_source": "https://m.media-amazon.com/images/I/51QADIw-scL._AC_SL1000_.jpg",
+          "link_status": "live",
+          "checked_on": "2026-12-19",
+          "checked_by": "script",
+          "status": "vintage",
+          "source": "https://www.vogue.com/article/almost-famous-penny-lane-fashion-best-looks",
+          "source_note": "Vogue, 25th-anniversary retrospective on Penny Lane's five wardrobe essentials.",
+          "source_quote": "Among the treasures she discovered for Hudson to wear? Penny Lane’s jeans, which are all original Levi’s 501s.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19"
+        },
+        {
+          "category": "coat",
+          "brand": null,
+          "name": "Shearling-trimmed coat",
+          "color": "Brown Suede / Cream Shearling",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/almost-famous-penny-lane-coat-costume-designer",
+          "source_note": "Vogue, interview with costume designer Betsy Heimann on Penny Lane's iconic coat.",
+          "source_quote": "More than two decades later, Penny Lane’s groovy wardrobe, brought to life by costume designer Betsy Heimann (also known for her work on Pulp Fiction), remains a highlight—especially the long shearling-trimmed coat that she wears.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "BP.",
+            "name": "Faux Fur Trim Faux Suede Coat",
+            "color": "Brown Faux Suede",
+            "price": "$99.50",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/bp-faux-suede-penny-lane-coat/9132598",
+            "image_source": "https://n.nordstrommedia.com/it/d2fae762-def2-4a24-b05a-3cb5280bc676.jpeg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "character": "Penny Lane",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Watching Stillwater's first concert backstage with the Band Aids.",
+      "items": [
+        {
+          "category": "top",
+          "brand": null,
+          "name": "Lacy crop top",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/almost-famous-penny-lane-fashion-best-looks",
+          "source_note": "Vogue, 25th-anniversary retrospective on Penny Lane's five wardrobe essentials.",
+          "source_quote": "The most memorable crop tops in the film? The lacy one that Hudson wears at Stillwater’s first concert and an embroidered one that Heimann actually made by cutting up an old tablecloth.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "YesFashion",
+            "name": "Women’s Sheer Floral Lace V-Neck Tie Front Cropped Top White",
+            "color": "White",
+            "price": "$34.99",
+            "retailer": "Target",
+            "product_url": "https://www.target.com/p/women-s-sheer-floral-lace-v-neck-tie-front-cropped-top-white/-/A-1014103460",
+            "image_source": "https://target.scene7.com/is/image/Target/GUEST_c68abfc5-8cfd-4b15-8d48-656b63d88e20"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "character": "Penny Lane",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Learning that Russell traded her to Humble Pie during the band's hotel poker game.",
+      "items": [
+        {
+          "category": "top",
+          "brand": null,
+          "name": "Sheer cream blouse",
+          "color": "Cream",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/almost-famous-penny-lane-fashion-best-looks",
+          "source_note": "Vogue, 25th-anniversary retrospective on Penny Lane's five wardrobe essentials.",
+          "source_quote": "during the scene in which she finds out that Russell (Billy Crudup) has traded her to Humble Pie for $50 and a case of Heineken, she’s wearing a sheer cream blouse.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Tenopuli",
+            "name": "Women Vintage Ruffle Chiffon Blouse Tiered Bell Sleeve Sheer Crop Shirt Summer Boho Flowy ",
+            "color": "Cream",
+            "price": "$14.99",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0GYF1WHJC",
+            "image_source": "https://m.media-amazon.com/images/I/61Rz7yL+KvL._AC_SL1500_.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "celeb": "kate-hudson",
+      "character": "Penny Lane",
+      "season": null,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Heading to the airport for Morocco in an Audrey Hepburn-inspired finale look.",
+      "items": [
+        {
+          "category": "dress",
+          "brand": null,
+          "name": "Little black dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "status": "custom",
+          "source": "https://www.vogue.com/article/almost-famous-penny-lane-fashion-best-looks",
+          "source_note": "Vogue, 25th-anniversary retrospective on Penny Lane's five wardrobe essentials.",
+          "source_quote": "Most notably, when she’s at the airport, she wears dark sunglasses and a little black dress—a look that Heimann deliberately chose to recall Audrey Hepburn, Penny Lane’s next alter-ego.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Frances Valentine",
+            "name": "Sleeveless Diplomat Mini Dress - Black",
+            "color": "Black",
+            "price": "$278",
+            "retailer": "Nordstrom",
+            "product_url": "https://www.nordstrom.com/s/diplomat-mini-dress-sleeveless/9274278",
+            "image_source": "https://n.nordstrommedia.com/it/be62137b-26df-4753-8f55-7c12cbee2da6.jpeg"
+          }
+        },
+        {
+          "category": "sunglasses",
+          "brand": null,
+          "name": "Dark sunglasses",
+          "color": "Black / Tortoise",
+          "price": null,
+          "product_url": null,
+          "status": "identified",
+          "source": "https://www.vogue.com/article/almost-famous-penny-lane-fashion-best-looks",
+          "source_note": "Vogue, 25th-anniversary retrospective on Penny Lane's five wardrobe essentials.",
+          "source_quote": "Most notably, when she’s at the airport, she wears dark sunglasses and a little black dress—a look that Heimann deliberately chose to recall Audrey Hepburn, Penny Lane’s next alter-ego.",
+          "source_where": "text",
+          "sourced_on": "2026-12-19",
+          "close_match": {
+            "brand": "Islander Eyes",
+            "name": "Islander Eyes Maldives Polarized Sunglasses for Men and Women 2 Pairs Oversized Round Blac",
+            "color": "Black / Tortoise",
+            "price": "$43.98",
+            "retailer": "Target",
+            "product_url": "https://www.target.com/p/islander-eyes-maldives-polarized-sunglasses-for-men-and-women-2-pairs-oversized-round-black-tortoise-frames-w-green-mirror-lenses/-/A-1007795000",
+            "image_source": "https://target.scene7.com/is/image/Target/GUEST_0962b5be-358c-4be4-a1cd-8b391688ff57"
+          }
+        }
+      ]
+    }
+  ]
+}
