@@ -1,20 +1,26 @@
-// Outbound shop clicks: one GA4 event per store, resale, or similar link.
+// Outbound shop clicks: one GA4 affiliate_click per exact, close-match, resale, or similar link.
+// Beacon transport keeps target=_blank and middle-clicks from waiting on analytics.
 (function () {
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[data-shop]');
-    if (!a || typeof window.gtag !== 'function') return;
-    var price = a.getAttribute('data-price');
-    window.gtag('event', 'shop_click', {
-      link_kind: a.getAttribute('data-shop'),
-      celeb: a.getAttribute('data-celeb') || undefined,
-      brand: a.getAttribute('data-brand') || undefined,
-      retailer: a.getAttribute('data-retailer') || undefined,
-      price: Number(price) || undefined,
-      piece: a.getAttribute('data-piece') || undefined,
-      page_path: location.pathname,
-      transport_type: 'beacon'
-    });
-  });
+  function track(e) {
+    try {
+      if (e.type === 'click' && e.button !== 0) return;
+      if (e.type === 'auxclick' && e.button !== 1) return;
+      var a = e.target && e.target.closest && e.target.closest('a[data-shop]');
+      if (!a || typeof window.gtag !== 'function') return;
+      window.gtag('event', 'affiliate_click', {
+        retailer: a.getAttribute('data-retailer') || undefined,
+        item_name: a.getAttribute('data-item-name') || a.getAttribute('data-piece') || undefined,
+        item_brand: a.getAttribute('data-item-brand') || a.getAttribute('data-brand') || undefined,
+        link_type: a.getAttribute('data-shop') || undefined,
+        link_url: a.href || a.getAttribute('href') || undefined,
+        page_path: location.pathname,
+        is_affiliate: a.getAttribute('data-affiliate') === 'true',
+        transport_type: 'beacon'
+      });
+    } catch (err) {}
+  }
+  document.addEventListener('click', track);
+  document.addEventListener('auxclick', track);
 })();
 
 // Mobile header: keep search behind a toggle so the sticky bar stays one row.

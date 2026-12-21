@@ -102,7 +102,22 @@ for (const file of files) {
   if (types.includes('WebSite') && !isHome) fail(file, 'WebSite outside the home page');
   if (isHome && !types.includes('WebSite')) fail(file, 'home page has no WebSite');
   if (/class="crumbs"/.test(html) && !types.includes('BreadcrumbList')) fail(file, 'breadcrumbs without a BreadcrumbList');
+  for (const m of html.matchAll(/<a\b[^>]*\bdata-shop="[^"]+"[^>]*>/g)) {
+    const tag = m[0];
+    if (!/\bdata-shop="(exact|close_match|resale|similar)"/.test(tag)) fail(file, `shop link has unknown data-shop: ${tag.slice(0, 120)}`);
+    if (!/\bdata-retailer="[^"]+"/.test(tag)) fail(file, 'shop link missing data-retailer');
+    if (!/\bdata-item-name="/.test(tag)) fail(file, 'shop link missing data-item-name');
+    if (!/\bdata-item-brand="/.test(tag)) fail(file, 'shop link missing data-item-brand');
+    if (!/\bdata-affiliate="(true|false)"/.test(tag)) fail(file, 'shop link missing data-affiliate');
+  }
+  for (const m of html.matchAll(/<a\b[^>]*rel="sponsored nofollow noopener"[^>]*>/g)) {
+    if (!/\bdata-shop="/.test(m[0])) fail(file, 'sponsored shop link missing data-shop tracking attributes');
+  }
 }
+const appJs = fs.existsSync(path.join(DIST, 'assets/app.js')) ? fs.readFileSync(path.join(DIST, 'assets/app.js'), 'utf8') : '';
+if (!/gtag\('event',\s*'affiliate_click'/.test(appJs)) fails.push('assets/app.js: missing affiliate_click event');
+if (!/transport_type:\s*'beacon'/.test(appJs)) fails.push('assets/app.js: affiliate clicks must use beacon transport');
+if (!/addEventListener\('auxclick'/.test(appJs)) fails.push('assets/app.js: missing middle-click (auxclick) tracking');
 console.log(`${files.length} pages: ${indexed} indexed, ${noindexed} noindex. ${blocks} JSON-LD blocks, ${products} products. ${titles.size} unique titles among indexed pages.`);
 if (fails.length) { console.log(`${fails.length} problem(s):`); for (const f of fails.slice(0, 80)) console.log(`  ${f}`); if (fails.length > 80) console.log(`  … and ${fails.length - 80} more`); process.exit(1); }
 console.log('All checks passed.');

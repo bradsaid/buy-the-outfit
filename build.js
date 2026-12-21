@@ -707,11 +707,27 @@ ${body}
     const price = priceShort(it);
     return `Shop at ${esc(shopRetailerName(it))}${price ? ` · ${esc(price)}` : ''}`;
   };
-  const shopAttrs = (it, kind, retailer) => {
+  // GA4 retailer key: amazon, nordstrom, bergdorfgoodman. Prefer the store host, not an affiliate hop.
+  const retailerKey = (url, name) => {
+    const host = hostOf(url || '').toLowerCase();
+    const hop = /(?:^|\.)(awin1\.com|linksynergy\.com|anrdoezrs\.net|jdoqocy\.com|prf\.hn|skimresources\.com|viglink\.com)$/;
+    if (host && !hop.test(host)) {
+      const parts = host.split('.').filter(Boolean);
+      let core = parts.length >= 2 ? parts[parts.length - 2] : parts[0];
+      if ((core === 'co' || core === 'com' || core === 'net' || core === 'org') && parts.length >= 3) core = parts[parts.length - 3];
+      const key = String(core || '').replace(/[^a-z0-9]/g, '');
+      if (key) return key;
+    }
+    return String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+  };
+  const shopAttrs = (it, kind, retailer, shopUrl, affiliate, itemName, itemBrand) => {
     const celeb = it.look && it.look.celeb ? it.look.celeb.slug : '';
-    const piece = [it.brandName, it.name].filter(Boolean).join(' ');
-    const price = priceOf(it);
-    return ` data-shop="${esc(kind)}" data-celeb="${esc(celeb)}" data-brand="${esc(it.brandName || '')}" data-retailer="${esc(retailer || '')}" data-price="${price ? esc(String(Number(price))) : ''}" data-piece="${esc(piece)}"`;
+    const brand = itemBrand != null ? itemBrand : (it.brandName || '');
+    const name = itemName != null ? itemName : (it.name || '');
+    const piece = [brand, name].filter(Boolean).join(' ');
+    const price = priceOf(kind === 'close_match' && it.closeMatch ? { price: it.closeMatch.price } : it);
+    const linkType = kind === 'product' ? 'exact' : kind;
+    return ` data-shop="${esc(linkType)}" data-celeb="${esc(celeb)}" data-brand="${esc(brand)}" data-retailer="${esc(retailerKey(shopUrl, retailer))}" data-price="${price ? esc(String(Number(price))) : ''}" data-piece="${esc(piece)}" data-item-name="${esc(name)}" data-item-brand="${esc(brand)}" data-affiliate="${affiliate ? 'true' : 'false'}"`;
   };
   const tourPhrase = (names) => {
     const list = listify(names);
@@ -736,7 +752,7 @@ ${body}
     const name = [it.brandName, it.name].filter(Boolean).join(' ');
     const price = priceShort(it);
     const img = it.img ? `<img src="${u('/assets/' + it.img.image)}" alt="" width="${it.img.w || 80}" height="${it.img.h || 100}" loading="lazy" decoding="async">` : '';
-    return `<li><a href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it))}>${img}<span class="shop-strip-name">${esc(name)}</span>${price ? `<span class="shop-strip-price">${esc(price)}</span>` : ''}</a></li>`;
+    return `<li><a href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it), it.shop, !!(it.shopLink && it.shopLink.via), it.name, it.brandName)}>${img}<span class="shop-strip-name">${esc(name)}</span>${price ? `<span class="shop-strip-price">${esc(price)}</span>` : ''}</a></li>`;
   }).join('')}</ul>
 </nav>`;
   };
@@ -754,15 +770,10 @@ ${body}
     // Keep the photo visible even when a rejected store link was removed and no replacement shop exists.
     if (!it.shop && !it.closeMatch) return `<span class="item-img">${img}</span>`;
     const href = close ? it.closeLink.url : it.shopLink.url;
-    const attrs = close ? shopAttrs(it, 'close_match', it.closeMatch.retailer || hostOf(it.closeShop)) : shopAttrs(it, 'product', shopRetailerName(it));
+    const attrs = close
+      ? shopAttrs(it, 'close_match', it.closeMatch.retailer || hostOf(it.closeShop), it.closeShop, !!(it.closeLink && it.closeLink.via), it.closeMatch.name, it.closeMatch.brand)
+      : shopAttrs(it, 'product', shopRetailerName(it), it.shop, !!(it.shopLink && it.shopLink.via), it.name, it.brandName);
     return `<a class="item-img" href="${esc(href)}" ${AFF}${attrs} tabindex="-1" aria-hidden="true">${img}</a>`;
-  };
-  const closeMatchAttrs = (it) => {
-    const cm = it.closeMatch;
-    const celeb = it.look && it.look.celeb ? it.look.celeb.slug : '';
-    const piece = [cm.brand, cm.name].filter(Boolean).join(' ');
-    const price = priceOf({ price: cm.price });
-    return ` data-shop="close_match" data-celeb="${esc(celeb)}" data-brand="${esc(cm.brand || '')}" data-retailer="${esc(cm.retailer || hostOf(cm.product_url))}" data-price="${price ? esc(String(Number(price))) : ''}" data-piece="${esc(piece)}"`;
   };
   const WHERE_LABEL = { caption: 'photo caption', credit_line: 'credit line', heading: 'headline', brand: "the brand's own page", costume_designer: 'the costume designer' };
   // "Sourced Dec 12, 2026 · Link checked Dec 12, 2026": when the quote was taken, and the store link's last check.
@@ -784,7 +795,7 @@ ${body}
     ${showLook ? `<p class="item-look"><a href="${u(look.url)}">${lookWhoHtml(look)}</a></p>` : ''}
     <p class="item-meta"><span class="badge b-${it.status}" title="${esc(st.long)}">${st.label}</span>${it.closeMatch ? ' <span class="badge b-close" title="A buyable lookalike, not the exact piece worn on screen.">Close match</span>' : ''}${it.price ? ` <span class="price">${esc(it.price)}</span>` : ''}${it.shop && it.color_sold_out ? ' <span class="note">This color is sold out; the store has others.</span>' : ''}</p>
     ${it.closeMatch ? `<p class="close-match"><span class="close-k">Get the look:</span> ${esc([it.closeMatch.brand, it.closeMatch.name].filter(Boolean).join(' '))}${it.closeMatch.color ? ` · ${esc(it.closeMatch.color)}` : ''}${it.closeMatch.price ? ` · ${esc(it.closeMatch.price)}` : ''}</p>` : ''}
-    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it))}>${shopLabel(it)}</a>` : it.closeMatch ? `<a class="btn" href="${esc(it.closeLink.url)}" ${AFF}${closeMatchAttrs(it)}>Get the look${priceShort({ price: it.closeMatch.price }) ? ` · ${esc(priceShort({ price: it.closeMatch.price }))}` : ''}</a>` : it.soldOut ? `<span class="btn btn-off" aria-disabled="true">Sold out</span>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : it.filmPiece ? 'Archival piece' : 'No current listing found'}</span>`}${it.resale.map((r) => `<a class="btn ghost" href="${esc(r.url)}" ${EXT}${shopAttrs(it, 'resale', r.label)}>Resale: ${esc(r.label)}</a>`).join('')}${it.soldOut && brandHome(it) ? `<a class="btn ghost" href="${esc(brandHome(it))}" ${EXT}${shopAttrs(it, 'resale', it.brandName)}>Shop ${esc(it.brandName)}</a>` : ''}${it.shop || it.closeMatch ? '' : it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}${shopAttrs(it, 'similar', s.label)}>Similar at ${esc(s.label)}</a>`).join('')}</p>
+    <p class="item-shop">${it.shop ? `<a class="btn" href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it), it.shop, !!(it.shopLink && it.shopLink.via), it.name, it.brandName)}>${shopLabel(it)}</a>` : it.closeMatch ? `<a class="btn" href="${esc(it.closeLink.url)}" ${AFF}${shopAttrs(it, 'close_match', it.closeMatch.retailer || hostOf(it.closeShop), it.closeShop, !!(it.closeLink && it.closeLink.via), it.closeMatch.name, it.closeMatch.brand)}>Get the look${priceShort({ price: it.closeMatch.price }) ? ` · ${esc(priceShort({ price: it.closeMatch.price }))}` : ''}</a>` : it.soldOut ? `<span class="btn btn-off" aria-disabled="true">Sold out</span>` : `<span class="na">${it.status === 'custom' ? 'Not sold' : it.filmPiece ? 'Archival piece' : 'No current listing found'}</span>`}${it.resale.map((r) => `<a class="btn ghost" href="${esc(r.url)}" ${EXT}${shopAttrs(it, 'resale', r.label, r.url, false, it.name, it.brandName)}>Resale: ${esc(r.label)}</a>`).join('')}${it.soldOut && brandHome(it) ? `<a class="btn ghost" href="${esc(brandHome(it))}" ${EXT}${shopAttrs(it, 'resale', it.brandName, brandHome(it), false, it.name, it.brandName)}>Shop ${esc(it.brandName)}</a>` : ''}${it.shop || it.closeMatch ? '' : it.similarLinks.map((s) => `<a class="btn ghost" href="${esc(s.url)}" ${AFF}${shopAttrs(it, 'similar', s.label, s.url, !!s.via, it.name, it.brandName)}>Similar at ${esc(s.label)}</a>`).join('')}</p>
     ${it.piece && it.piece.items.length > 1 ? `<p class="item-also"><a href="${u(it.piece.url)}">Worn in ${it.piece.looks.length} looks</a></p>` : ''}
     <details class="item-details">
       <summary>Source &amp; details</summary>
