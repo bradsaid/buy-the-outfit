@@ -1,0 +1,32 @@
+{
+  "celeb": "winston-duke",
+  "appearances": [
+    {
+      "date": "2026-12-14",
+      "event": "Avengers: Doomsday World Premiere",
+      "place": "Intuit Dome, Los Angeles",
+      "kind": "premiere",
+      "summary": "Christian Louboutin Chambelimoc leather loafers",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Chambelimoc loafers",
+          "color": "Black calf leather",
+          "price": "$1,290 (Dec 2026)",
+          "product_url": "https://www.neimanmarcus.com/p/christian-louboutin-mens-chambelimoc-loafers-prod278640200",
+          "alt_urls": [],
+          "image_source": "https://media.neimanmarcus.com/f_auto,q_auto:low,ar_4:5,c_fill,dpr_2.0,w_456/01/nm_4877507_100106_m",
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/gallery/best-celebrity-shoes-avengers-doomsday-premiere-photos-1239499206/",
+          "source_note": "Footwear News / WWD gallery, identified, Dec 2026; Duke wore the Chambelimoc loafers at the Avengers: Doomsday premiere.",
+          "source_quote": "Duke wore Christian Louboutin chambelimoc leather loafers.",
+          "source_where": "text",
+          "sourced_on": "2026-12-21",
+          "original_publisher": "Footwear News",
+          "retailer": "Neiman Marcus"
+        }
+      ]
+    }
+  ]
+}

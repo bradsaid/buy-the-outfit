@@ -3471,6 +3471,48 @@
       "date": "2015-09-11",
       "restrictions": null,
       "fetched": "2026-12-20"
+    },
+    "https://commons.wikimedia.org/wiki/File:FM_and_Alan_Cumming_in_NY-4_(cropped).jpg": {
+      "image": "people/fm-and-alan-cumming-in-ny-4-cropped-307cb6.jpg",
+      "w": 449,
+      "h": 600,
+      "title": "File:FM and Alan Cumming in NY-4 (cropped).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:FM_and_Alan_Cumming_in_NY-4_(cropped).jpg",
+      "artist": "Scottish Government",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "description": "FM and Alan Cumming in NY-4",
+      "date": "2025-04-06",
+      "restrictions": null,
+      "fetched": "2026-12-21"
+    },
+    "https://commons.wikimedia.org/wiki/File:Monica_Barbaro.jpg": {
+      "image": "people/monica-barbaro-2fe4b4.jpg",
+      "w": 500,
+      "h": 600,
+      "title": "File:Monica Barbaro.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Monica_Barbaro.jpg",
+      "artist": "Amy Martin Photography",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Monica Barbaro at The Complete Unknown premiere, London 2025",
+      "date": "2025-01-14",
+      "restrictions": null,
+      "fetched": "2026-12-21"
+    },
+    "https://commons.wikimedia.org/wiki/File:Winston_duke_(49562238976).jpg": {
+      "image": "people/winston-duke-49562238976-88fe1d.jpg",
+      "w": 414,
+      "h": 600,
+      "title": "File:Winston duke (49562238976).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Winston_duke_(49562238976).jpg",
+      "artist": "Zach Catanzareti Photo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "description": "Daytona Speekweeks, 2020",
+      "date": "2020-02-20",
+      "restrictions": null,
+      "fetched": "2026-12-21"
     }
   },
   "portraits": {
@@ -3717,7 +3759,10 @@
     "tyler-james-williams": "https://commons.wikimedia.org/wiki/File:Tyler_James_Williams_at_Televerse_2026.jpg",
     "zazie-beetz": "https://commons.wikimedia.org/wiki/File:Zazie_Beetz-4134.jpg",
     "zooey-deschanel": "https://commons.wikimedia.org/wiki/File:Zooey_Deschanel_-_Song_Sung_Blue.jpg",
-    "donald-glover": "https://commons.wikimedia.org/wiki/File:Donald_Glover_TIFF_2015.jpg"
+    "donald-glover": "https://commons.wikimedia.org/wiki/File:Donald_Glover_TIFF_2015.jpg",
+    "alan-cumming": "https://commons.wikimedia.org/wiki/File:FM_and_Alan_Cumming_in_NY-4_(cropped).jpg",
+    "monica-barbaro": "https://commons.wikimedia.org/wiki/File:Monica_Barbaro.jpg",
+    "winston-duke": "https://commons.wikimedia.org/wiki/File:Winston_duke_(49562238976).jpg"
   },
   "instagram": {
     "https://www.instagram.com/p/DQXjymMkgCZ/": {

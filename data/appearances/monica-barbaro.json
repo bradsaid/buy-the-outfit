@@ -1,0 +1,32 @@
+{
+  "celeb": "monica-barbaro",
+  "appearances": [
+    {
+      "date": "2026-12-17",
+      "event": "Today Show",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Black satin Paris Texas Lidia slingback pumps for Artificial press",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Paris Texas",
+          "name": "Lidia Slingbacks",
+          "color": "Black satin",
+          "price": "$795 (Dec 2026)",
+          "product_url": "https://us.paristexasbrand.com/products/slingbacks-in-black-satin-px913xtsat600nero",
+          "alt_urls": [],
+          "image_source": "https://us.paristexasbrand.com/cdn/shop/files/PX913XTSAT600NERO_1.jpg?v=1765371180&width=1920",
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/monica-barbaro-paris-texas-lidia-slingback-artificial-press-1239505427/",
+          "source_note": "Footwear News / WWD, identified, Dec 2026; Barbaro wore the black satin Lidia slingbacks on the Today show.",
+          "source_quote": "For one look, Barbaro opted for the Paris Texas Lidia Slingbacks, crafted in lustrous black satin, which she wore on Thursday for an appearance on the \"Today\" show.",
+          "source_where": "text",
+          "sourced_on": "2026-12-21",
+          "original_publisher": "Footwear News",
+          "retailer": "Paris Texas"
+        }
+      ]
+    }
+  ]
+}

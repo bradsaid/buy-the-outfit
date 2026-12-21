@@ -4781,6 +4781,48 @@
       "h": 600,
       "source": "https://cdn.shopify.com/s/files/1/2075/9127/files/N20276_RUMER_CABERNET_1_fef4cb46-2076-40b1-b92d-d53c1dacd492.jpg?width=1000",
       "fetched": "2026-12-20"
+    },
+    "https://www.bergdorfgoodman.com/p/christian-louboutin-so-kate-120-pate-prod205600515": {
+      "image": "products/christian-louboutin-so-kate-pumps-e74936.jpg",
+      "w": 429,
+      "h": 600,
+      "source": "https://media.bergdorfgoodman.com/f_auto,q_auto/01/bg_878680_100106_m",
+      "fetched": "2026-12-21"
+    },
+    "https://www.fwrd.com/product-jude-mixer-sandal-in-silver-metallic-leather/JUDF-WZ27/": {
+      "image": "products/jude-mixer-sandal-f8d6d6.jpg",
+      "w": 387,
+      "h": 580,
+      "source": "https://is8.fwrdassets.com/images/p/fw/p/JUDF-WZ27_V1.jpg",
+      "fetched": "2026-12-21"
+    },
+    "https://us.paristexasbrand.com/products/slingbacks-in-black-satin-px913xtsat600nero": {
+      "image": "products/paris-texas-lidia-slingbacks-49d919.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://us.paristexasbrand.com/cdn/shop/files/PX913XTSAT600NERO_1.jpg?v=1765371180&width=1920",
+      "fetched": "2026-12-21"
+    },
+    "https://www.giuseppezanotti.com/en-us/products/gz-dafne-105-sandal-90-i500017001": {
+      "image": "products/giuseppe-zanotti-dafne-sandals-9da840.jpg",
+      "w": 450,
+      "h": 600,
+      "source": "https://www.giuseppezanotti.com/cdn/shop/files/1987aa50fe139c78cb7dc139c55e815c6b69c00c_I500017001_A.jpg?v=1794324240",
+      "fetched": "2026-12-21"
+    },
+    "https://www.neimanmarcus.com/p/christian-louboutin-mens-chambelimoc-loafers-prod278640200": {
+      "image": "products/christian-louboutin-chambelimoc-loafers-e5198e.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://media.neimanmarcus.com/f_auto,q_auto:low,ar_4:5,c_fill,dpr_2.0,w_456/01/nm_4877507_100106_m",
+      "fetched": "2026-12-21"
+    },
+    "https://www.zappos.com/p/unisex-dr-martens-1b99-quad/product/9926050": {
+      "image": "products/dr-martens-1b99-quad-boots-b3a50c.jpg",
+      "w": 514,
+      "h": 600,
+      "source": "https://m.media-amazon.com/images/I/71KouNcSgjL._SX700_.jpg",
+      "fetched": "2026-12-21"
     }
   },
   "failed": {

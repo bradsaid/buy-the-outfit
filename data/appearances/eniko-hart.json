@@ -1,0 +1,32 @@
+{
+  "celeb": "eniko-hart",
+  "appearances": [
+    {
+      "date": "2026-12-16",
+      "event": "Jumanji: Open World World Premiere",
+      "place": "TCL Chinese Theatre, Hollywood",
+      "kind": "premiere",
+      "summary": "Leopard-print ensemble with black satin Giuseppe Zanotti Dafne sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Giuseppe Zanotti",
+          "name": "Dafne sandals",
+          "color": "Black satin",
+          "price": "$2,995 (Dec 2026)",
+          "product_url": "https://www.giuseppezanotti.com/en-us/products/gz-dafne-105-sandal-90-i500017001",
+          "alt_urls": [],
+          "image_source": "https://www.giuseppezanotti.com/cdn/shop/files/1987aa50fe139c78cb7dc139c55e815c6b69c00c_I500017001_A.jpg?v=1794324240",
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/eniko-hart-giuseppe-zanotti-heels-jumanji-premiere-1239503368/",
+          "source_note": "Footwear News / WWD, identified, Dec 2026; Hart wore the black satin Dafne sandals at the Jumanji: Open World premiere.",
+          "source_quote": "Eniko Hart went heavy on the gold jewelry, right down to her Giuseppe Zanotti heels, for the world premiere of \"Jumanji: Open World\" on Wednesday. Hart sported the Italian footwear designer's Dafne sandals, a black satin style that retails for $2,995 and takes its design inspiration from a collier necklace.",
+          "source_where": "text",
+          "sourced_on": "2026-12-21",
+          "original_publisher": "Footwear News",
+          "retailer": "Giuseppe Zanotti"
+        }
+      ]
+    }
+  ]
+}

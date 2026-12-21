@@ -2,6 +2,34 @@
   "celeb": "anya-taylor-joy",
   "appearances": [
     {
+      "date": "2026-12-17",
+      "event": "Good Morning America",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Pistachio green leather dress with silver metallic Jude Mixer sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jude",
+          "name": "Mixer Sandal",
+          "color": "Silver Metallic Leather",
+          "price": "$485 (Dec 2026)",
+          "product_url": "https://www.fwrd.com/product-jude-mixer-sandal-in-silver-metallic-leather/JUDF-WZ27/",
+          "alt_urls": [],
+          "image_source": "https://is8.fwrdassets.com/images/p/fw/p/JUDF-WZ27_V1.jpg",
+          "status": "identified",
+          "source": "https://wwd.com/footwear-news/shoe-trends/anya-taylor-joy-jude-sandals-dune-press-1239503328/",
+          "source_note": "Footwear News / WWD, identified, Dec 2026; Taylor-Joy wore the silver Mixer sandal on Good Morning America.",
+          "source_quote": "Taylor-Joy modeled Jude's dainty Mixer sandal, a silhouette she's reached for before during this press run, with a green leather dress.",
+          "source_where": "text",
+          "sourced_on": "2026-12-21",
+          "original_publisher": "Footwear News",
+          "retailer": "FWRD"
+        }
+      ],
+      "tour": "Dune: Part Three"
+    },
+    {
       "date": "2026-12-07",
       "event": "Dune: Part Three Paris premiere",
       "place": "Le Grand Rex, Paris",
