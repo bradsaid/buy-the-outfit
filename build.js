@@ -1068,7 +1068,7 @@ ${appearances.length ? `<section class="wrap block">
 </section>` : '';
     const toc = [...c.titleList.map((t) => [t.slug, `<em>${esc(t.title)}</em>`]), ...(c.appearances.length ? [['appearances', 'Public appearances']] : []), ...((c.credits || []).length ? [['film-and-tv', 'Film and TV']] : [])];
     const both = c.titleList.length && c.appearances.length;
-    let title = both ? `${possessive(c.name)} Outfits, On Screen and Off` : c.titleList.length ? `${possessive(c.name)} Outfits in Shows and Movies` : `${possessive(c.name)} Outfits and Where to Buy Them`;
+    let title = both ? `${possessive(c.name)} Outfits, On Screen and Off` : c.titleList.length ? `${possessive(c.name)} Outfits in Shows and Movies` : `${possessive(c.name)} Outfits${buyTail(c.items, " and Where to Buy Them", " and How to Get the Look")}`;
     if (title.length > 62) title = `${possessive(c.name)} Outfits`;
     const hasPressTour = c.appearances.some((a) => a.tour || a.kind === 'press tour');
     if (hasPressTour && !/press tour/i.test(title) && `${title} · Press Tour`.length <= 60) title = `${title} · Press Tour`;
@@ -1199,10 +1199,12 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
     const starCounts = new Map();
     for (const l of t.looks) if (l.celeb) starCounts.set(l.celeb.name, (starCounts.get(l.celeb.name) || 0) + 1);
     const star = [...starCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0]?.[0] || '';
+    // A title promises a store only when the page links one for a piece itself.
+    const titleBuy = buyTail(t.items, 'exact', 'close');
     const titleCandidates = [
-      star ? `${t.title} Outfits: What ${star} Wore & Where to Buy` : '',
+      star && titleBuy ? `${t.title} Outfits: What ${star} Wore & ${titleBuy === 'exact' ? 'Where to Buy' : 'How to Get the Look'}` : '',
       star ? `${t.title} Outfits: What ${star} Wore` : '',
-      `${t.title} Outfits and Where to Buy Them`,
+      titleBuy ? `${t.title} Outfits and ${titleBuy === 'exact' ? 'Where to Buy Them' : 'How to Get the Look'}` : '',
       `${t.title} Outfits`,
     ].filter(Boolean);
     const seoTitle = titleCandidates.find((x) => x.length <= 60) || titleCandidates[titleCandidates.length - 1];
@@ -1358,7 +1360,7 @@ ${epNav}</div>`,
     const full = [pc.brandName, pc.name].filter(Boolean).join(' ');
     const people = [...new Set(pc.looks.map((l) => l.celeb && l.celeb.name).filter(Boolean))];
     const b = pc.lead.brandSlug && brands.get(pc.lead.brandSlug);
-    let title = `${full}: Who Wore It and Where to Buy`;
+    let title = `${full}: Who Wore It${buyTail(pc.items, " and Where to Buy", " and How to Get the Look")}`;
     if (title.length > 60) title = `${full}: Who Wore It`;
     if (title.length > 60) title = full;
     page({
