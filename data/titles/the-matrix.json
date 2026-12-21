@@ -27,19 +27,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.gq-magazine.co.uk/gallery/keanu-reeves-sunglasses-the-matrix",
-          "source_note": "British GQ, feature on Kym Barrett's costumes for Keanu Reeves in The Matrix.",
+          "source_note": "British GQ, feature on Kym Barrett's costumes for Keanu Reeves in The Matrix. Review (Dec 21): close match removed (Alpine Swiss Alpine Swiss Zach Men’s Wool Blend Overcoat – Knee-Length Trench Co): a knee-length wool overcoat is not a floor-length leather trench.",
           "source_quote": "We could go on for days about his floor-length leather trench coats and those utilitarian combat boots, but the shades have endured appeal.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Alpine Swiss",
-            "name": "Alpine Swiss Zach Men’s Wool Blend Overcoat – Knee-Length Trench Coat, Runs Large for Laye",
-            "color": "Black",
-            "price": "$69.99",
-            "retailer": "Target",
-            "product_url": "https://www.target.com/p/alpine-swiss-zach-mens-wool-trench-coat-knee-length-overcoat-black-sml/-/A-87906149",
-            "image_source": "https://target.scene7.com/is/image/Target/GUEST_e7d51717-34be-4caf-8f96-24add91eb036"
-          }
+          "sourced_on": "2026-12-19"
         },
         {
           "category": "sunglasses",

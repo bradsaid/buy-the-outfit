@@ -130,15 +130,8 @@
           "source_quote": "5 A Tanya Look: Flowy Kaftan.",
           "source_where": "text",
           "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Tnuck Beach",
-            "name": "Framboise Floral Long Sleeve Salty Paloma Caftan",
-            "color": "Framboise Floral",
-            "price": "$89",
-            "retailer": "Tuckernuck",
-            "product_url": "https://tnuck.com/products/framboise-floral-long-sleeve-salty-paloma-caftan",
-            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1673741_01.jpg?v=1773241184"
-          }
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The quote on file is assembled from a listicle heading and a product card, not a sentence in the article."
         }
       ]
     },
@@ -163,15 +156,8 @@
           "source_quote": "3 A Sun Hat: Woven Straw Sun Hat.",
           "source_where": "text",
           "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Toucan Hats",
-            "name": "Exclusive Ivory Wide Brim Sun Hat",
-            "color": "Ivory",
-            "price": "$68",
-            "retailer": "Tuckernuck",
-            "product_url": "https://tnuck.com/products/exclusive-ivory-wide-brim-sun-hat",
-            "image_source": "https://cdn.shopify.com/s/files/1/0630/4999/0366/files/71943_02_cd2db891-329a-4f31-aa15-8275e48e07fc.jpg?v=1778695923"
-          }
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The quote on file is assembled from a product card, and the article does not tie a sun hat to the character."
         }
       ]
     }

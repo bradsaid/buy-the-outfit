@@ -60,19 +60,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://variety.com/2023/artisans/features/poor-things-emma-stone-knickers-condom-coat-costume-arc-1235784223/",
-          "source_note": "Variety, interview with costume designer Holly Waddington.",
+          "source_note": "Variety, interview with costume designer Holly Waddington. Review (Dec 21): close match removed (Club L London Premiere Lemon Boat-Neck Maxi Dress With Cape-Sleeves): a dress is not a cape.",
           "source_quote": "When Bella and Duncan board a cruise ship, Bella \"wears this big yellow cape, it's very discordant, but it felt right for where she's at,\" Waddington says.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Club L London",
-            "name": "Premiere Lemon Boat-Neck Maxi Dress With Cape-Sleeves",
-            "color": "Lemon Yellow",
-            "price": "$165",
-            "retailer": "Club L London US",
-            "product_url": "https://clubllondon.us/products/premiere-lemon-boat-neck-maxi-dress-with-cape-sleeves-and-open-back-cl137161121",
-            "image_source": "https://cdn.shopify.com/s/files/1/0249/0413/8798/files/CL13716112104_ECM_HR-CL137161121---Premiere---Lemon-Boat-Neck-Maxi-Dress-With-Cape-Sleeves-And-Open-Back-05.jpg?v=1773672406"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },
@@ -126,19 +117,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.vogue.com/slideshow/poor-things-costume-designer-holly-waddington-interview",
-          "source_note": "Vogue, exclusive slideshow interview with costume designer Holly Waddington.",
+          "source_note": "Vogue, exclusive slideshow interview with costume designer Holly Waddington. Review (Dec 21): close match removed (Princess Polly Westwind Trench Coat): a beige cotton trench is not close to a translucent latex coat.",
           "source_quote": "When she first gets to Paris and she and Duncan are broke, she puts on this latex, cheese-slice-colored thing. The \"condom coat\" spells the beginning of her brothel era.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Princess Polly",
-            "name": "Westwind Trench Coat",
-            "color": "Natural",
-            "price": "$105",
-            "retailer": "Princess Polly US",
-            "product_url": "https://us.princesspolly.com/products/westwind-trench-coat-natural",
-            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-claire-us4_10.jpg?v=1786941011"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

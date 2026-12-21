@@ -61,19 +61,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.bustle.com/style/gilmore-girls-outfits-peak-early-2000s",
-          "source_note": "Bustle retrospective on Rory Gilmore's Chilton uniform across Seasons 1 through 3.",
+          "source_note": "Bustle retrospective on Rory Gilmore's Chilton uniform across Seasons 1 through 3. Review (Dec 21): close match removed (Princess Polly Solenza Mini Skirt): brown check, not the blue plaid worn.",
           "source_quote": "Though her uniform was styled with everything from sweater vests to blazers, the iconic blue plaid skirt was her most-often worn look throughout the first three seasons.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Princess Polly",
-            "name": "Solenza Mini Skirt",
-            "color": "Brown Check",
-            "price": "$49",
-            "retailer": "Princess Polly US",
-            "product_url": "https://us.princesspolly.com/products/solenza-mini-skirt-brown-check",
-            "image_source": "https://cdn.shopify.com/s/files/1/0061/8627/0804/files/0-modelinfo-charlie-us4.jpg?v=1795050011"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },
@@ -127,19 +118,10 @@
           "product_url": null,
           "status": "vintage",
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/gilmore-girls-sherpa-truck-jackets",
-          "source_note": "Who What Wear feature on Lorelai and Rory's autumn sherpa trucker jackets.",
+          "source_note": "Who What Wear feature on Lorelai and Rory's autumn sherpa trucker jackets. Review (Dec 21): close match removed (Marine Layer Dara Sherpa Jacket): the link lands on the store homepage.",
           "source_quote": "While Lorelai had her iconic pink coat, both Gilmore girls frequently relied on the ultimate autumn-to-winter hero: the sherpa trucker jacket.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Marine Layer",
-            "name": "Dara Sherpa Jacket",
-            "color": "Latte Multi Stripe",
-            "price": "$178",
-            "retailer": "Marine Layer",
-            "product_url": "https://www.marinelayer.com/products/dara-sherpa-jacket",
-            "image_source": "https://cdn.shopify.com/s/files/1/0831/9103/files/H2_W_Dara_Sherpa_Jacket_Latte_Multi_Stripe-15603-Final-Final-Web.jpg?v=1793305228"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

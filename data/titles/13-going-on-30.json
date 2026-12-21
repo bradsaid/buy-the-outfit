@@ -106,19 +106,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.instyle.com/13-going-on-30-outfits-11934493",
-          "source_note": "InStyle",
+          "source_note": "InStyle. Review (Dec 21): close match removed (Peppermayo Beachside Slip Mini Dress): the link is the Australian store, priced in AUD.",
           "source_quote": "The full look is a pink slip with brown floral embroidery, a brown polka-dot coat with a notched collar, chunky open-toe silver sandals, and the crème de la crème of accessories: a silver sequin Fendi baguette bag, popularized in the early 2000s by Carrie Bradshaw and Sex and the City.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Peppermayo",
-            "name": "Beachside Slip Mini Dress",
-            "color": "Hot Pink",
-            "price": "$109.95",
-            "retailer": "Peppermayo US",
-            "product_url": "https://www.peppermayo.com/products/beachside-slip-mini-dress-hot-pink",
-            "image_source": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/BeachsideSlipMiniDressHotPink4.jpg?v=1787617788"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

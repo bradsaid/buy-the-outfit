@@ -27,19 +27,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
-          "source_note": "Coveteur, July 2025, on the designer moments in Clueless",
+          "source_note": "Coveteur, July 2025, on the designer moments in Clueless. Review (Dec 21): close match removed (Peppermayo Amica Top - Butter Heritage Plaid): the link is the Australian store, priced in AUD, and it is a top for a skirt set.",
           "source_quote": "Whenever one thinks of Clueless, a few things immediately come to mind: Cher’s Jean Paul Gaultier yellow tartan skirt set, Dionne’s Dr. Seuss-esque hat (by New York milliner Kokin), the Chanel-inspired water bottle and cell phone holders, and a very specific name-drop (“It’s an Alaïa!”).",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Peppermayo",
-            "name": "Amica Top - Butter Heritage Plaid",
-            "color": "Butter Heritage Plaid",
-            "price": "$79.95",
-            "retailer": "Peppermayo US",
-            "product_url": "https://www.peppermayo.com/products/amica-top-butter-heritage-plaid",
-            "image_source": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/AMICATOPPLAID6.jpg?v=1794367783"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },
@@ -183,19 +174,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://coveteur.com/clueless-fashion-costume-designer-mona-may",
-          "source_note": "Coveteur, July 2025",
+          "source_note": "Coveteur, July 2025. Review (Dec 21): close match removed (Peppermayo Venus In Crushed Velvet Mini Dress): the link is the Australian store, priced in AUD.",
           "source_quote": "The film also features Dolce & Gabbana (Dionne’s floral party dress), BCBG Max Azria (her collared burgundy ensemble), Comme des Garçons (Cher’s driving test look), Betsey Johnson (her pink velvet date-night dress and Amber’s pink party tulle), Paul Smith (Cher’s black sheer button-down shirt) and Calvin Klein (her red plaid set).",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Peppermayo",
-            "name": "Venus In Crushed Velvet Mini Dress",
-            "color": "Soft Pink",
-            "price": "$129.95",
-            "retailer": "Peppermayo US",
-            "product_url": "https://www.peppermayo.com/products/venus-in-crushed-velvet-mini-dress-soft-pink",
-            "image_source": "https://cdn.shopify.com/s/files/1/0498/7800/7976/files/VenusInCrushedVelvetMiniDressSoftPink2.jpg?v=1790813063"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     }

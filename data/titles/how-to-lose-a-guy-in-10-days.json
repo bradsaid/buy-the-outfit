@@ -4,7 +4,9 @@
   "type": "film",
   "years": "2003",
   "network": "Paramount Pictures",
-  "costume_designers": ["Karen Patch"],
+  "costume_designers": [
+    "Karen Patch"
+  ],
   "costume_source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
   "wikipedia": "https://en.wikipedia.org/wiki/How_to_Lose_a_Guy_in_10_Days",
   "looks": [
@@ -147,19 +149,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.vanityfair.com/hollywood/2023/02/how-to-lose-a-guy-in-10-days-oral-history",
-          "source_note": "Vanity Fair oral history, quoting Matthew McConaughey.",
+          "source_note": "Vanity Fair oral history, quoting Matthew McConaughey. Review (Dec 21): close match removed (Bonobos Empire Stretch Italian Wool Tuxedo Pant): tuxedo pants alone are not a tux.",
           "source_quote": "She’s in that long, elegant, yellow dress, and I’m in a classic black tux, back to back.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Bonobos",
-            "name": "Empire Stretch Italian Wool Tuxedo Pant",
-            "color": "Black",
-            "price": "$250",
-            "retailer": "Bonobos",
-            "product_url": "https://www.bonobos.com/products/empire-stretch-italian-wool-tuxedo-pant-black-0",
-            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/TUXEDO_TUXEDO-PANT_BSB11235SB3242_1_537d1753-21c9-4a52-89f9-648d003839df.jpg?v=1786016799"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     }

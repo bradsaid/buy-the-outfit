@@ -25,21 +25,12 @@
           "color": "Carolina Blue",
           "status": "confirmed",
           "source": "https://people.com/style/jason-sudeikis-sneakers-ted-lasso-nike/",
-          "source_note": "People report on Jason Sudeikis wearing his personal Air Jordan 1 Low sneakers as Ted Lasso.",
+          "source_note": "People report on Jason Sudeikis wearing his personal Air Jordan 1 Low sneakers as Ted Lasso. Review (Dec 21): close match removed (Jordan Jordan Air Jordan 1 Low OG - Black / Varsity Red / Summit White): black and red, not the Carolina blue worn.",
           "source_quote": "\"They're pretty beat up at this point, but my Jordan 1s, low, they're Carolina Blue,\" he said. \"I wear them a couple times throughout the show. I genuinely love those shoes.\"",
           "price": null,
           "product_url": null,
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Jordan",
-            "name": "Jordan Air Jordan 1 Low OG - Black / Varsity Red / Summit White",
-            "color": "Black / Varsity Red / Summit White",
-            "price": "$155",
-            "retailer": "Kith",
-            "product_url": "https://kith.com/products/jbir0088-001",
-            "image_source": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IR0088-001_PHSRH000-2000.jpg?v=1790366529"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

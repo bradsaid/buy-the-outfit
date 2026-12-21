@@ -120,21 +120,12 @@
           "color": "Yellow Stripe",
           "status": "confirmed",
           "source": "https://www.motionpictures.org/2025/05/from-converse-to-converts-how-costume-designer-ann-foley-went-dark-for-the-last-of-us/",
-          "source_note": "The Credits (MPA) interview with The Last of Us Season 2 costume designer Ann Foley.",
+          "source_note": "The Credits (MPA) interview with The Last of Us Season 2 costume designer Ann Foley. Review (Dec 21): close match removed (Outerknown The Big Heavy Mariner Tee): black stripe, not the yellow worn.",
           "source_quote": "When Ellie wakes up the morning of her fifteenth birthday, you see her in a yellow T-shirt with stripes.",
           "price": null,
           "product_url": null,
           "source_where": "text",
-          "sourced_on": "2026-12-20",
-          "close_match": {
-            "brand": "Outerknown",
-            "name": "The Big Heavy Mariner Tee",
-            "color": "Washed Black Stripe",
-            "price": "$98",
-            "retailer": "Outerknown",
-            "product_url": "https://outerknown.com/products/the-big-heavy-mariner-tee-washed-black-stripe",
-            "image_source": "https://cdn.shopify.com/s/files/1/2445/4975/files/FW26_Female_PDP_4267.jpg?width=1000"
-          }
+          "sourced_on": "2026-12-20"
         }
       ]
     },

@@ -126,19 +126,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.refinery29.com/en-gb/atonement-style-keira-knightley-fashion",
-          "source_note": "Refinery29, analysis of Keira Knightley's 1930s and 1940s wardrobe arc in Atonement.",
+          "source_note": "Refinery29, analysis of Keira Knightley's 1930s and 1940s wardrobe arc in Atonement. Review (Dec 21): close match removed (Boston Proper Belted Trench Luxe Wool Coat): a trench coat is not close to a nurse uniform.",
           "source_quote": "She transforms, like a butterfly in reverse, from silken-gowned debutante to a sullied-cotton disgraced woman and, finally, as a wool-shrouded nurse in mid-war London.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Boston Proper",
-            "name": "Belted Trench Luxe Wool Coat",
-            "color": "Chocolate Torte",
-            "price": "$159",
-            "retailer": "Boston Proper",
-            "product_url": "https://www.bostonproper.com/products/belted-trench-luxe-wool-coat-chocolate-torte",
-            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/2DP6680_SET_3add70f2-9220-4a0f-9854-2b022212522a.jpg?v=1797664852"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

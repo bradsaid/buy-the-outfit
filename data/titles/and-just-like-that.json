@@ -59,21 +59,12 @@
           "color": "Purple/Sequin",
           "status": "confirmed",
           "source": "https://www.instyle.com/and-just-like-that-looks-8722012",
-          "source_note": "InStyle breakdown of archival callbacks in And Just Like That...",
+          "source_note": "InStyle breakdown of archival callbacks in And Just Like That... Review (Dec 21): close match removed (Steve Madden AVANT BAG SEQUIN): white, not the purple worn.",
           "source_quote": "We can't mention easter eggs without talking about the Fendi Baguette, which the show helped put on the map for a generation of luxury shoppers. In tandem with the release of AJLT and Carrie's sparkling purple purse, as seen in season 1.",
           "price": null,
           "product_url": null,
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Steve Madden",
-            "name": "AVANT BAG SEQUIN",
-            "color": "White Sequin",
-            "price": "$54.99",
-            "retailer": "Steve Madden",
-            "product_url": "https://stevemadden.com/products/bavant-sequin",
-            "image_source": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_HANDBAGS_BAVANT_SEQUIN_01_58c7beb5-2e12-4703-80cf-f961d7fc8cad.jpg?v=1769709353"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },
@@ -92,21 +83,12 @@
           "color": "Orange/Pink Metallic",
           "status": "confirmed",
           "source": "https://www.cosmopolitan.com/uk/fashion/celebrity/a64905877/carrie-bradshaw-outfits-and-just-like-that-season-3/",
-          "source_note": "Cosmopolitan UK guide to Carrie Bradshaw's Season 3 footwear on And Just Like That...",
+          "source_note": "Cosmopolitan UK guide to Carrie Bradshaw's Season 3 footwear on And Just Like That... Review (Dec 21): close match removed (Larroudé Jasmine Sandal Powder Blue and Green Satin): a blue and green satin sandal is not close to an orange and pink metallic platform.",
           "source_quote": "The shoes in question are, of course, Terry de Havilland's Zia Platform Heel, possessing all of the British brand's signature design details.",
           "price": null,
           "product_url": null,
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Larroudé",
-            "name": "Jasmine Sandal Powder Blue and Green Satin",
-            "color": "Powder Blue & Green Satin",
-            "price": "$113",
-            "retailer": "Larroudé",
-            "product_url": "https://larroude.com/products/blue-jasmine-sandal-powder-and-green-satin",
-            "image_source": "https://cdn.shopify.com/s/files/1/0425/9810/5254/files/L458-JASM-POWD-2755_1.webp?v=1772560637"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

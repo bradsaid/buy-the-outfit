@@ -111,19 +111,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.esquire.com/style/mens-fashion/a32621313/ferris-bueller-mens-style/",
-          "source_note": "Esquire, breakdown of Ferris Bueller's disguise outside school.",
+          "source_note": "Esquire, breakdown of Ferris Bueller's disguise outside school. Review (Dec 21): close match removed (Ray-Ban Ray-Ban Tortoise & Gold Clubmaster Classic Sunglasses): the store is a riding-tack shop selling Ray-Bans at half price.",
           "source_quote": "When he pulls up in a fire-engine red Ferrari to snag his girlfriend from school he's wearing a bucket hat, a pair of heavily-tinted clubmaster sunglasses, and a tan mac coat thrown on over a suit",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Ray-Ban",
-            "name": "Ray-Ban Tortoise & Gold Clubmaster Classic Sunglasses",
-            "color": "Tortoise / Gold",
-            "price": "$122",
-            "retailer": "Rancher Gears",
-            "product_url": "https://www.ranchergears.com/product/ray-ban-tortoise-gold-clubmaster-classic-sunglasses/",
-            "image_source": "https://www.ranchergears.com/wp-content/uploads/2026/10/1793264151/ray-ban-tortoise-gold-clubmaster-classic-sunglasses.webp"
-          }
+          "sourced_on": "2026-12-19"
         },
         {
           "category": "coat",

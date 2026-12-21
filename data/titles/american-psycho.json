@@ -127,19 +127,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.gq-magazine.co.uk/fashion/article/american-psycho-patrick-bateman-style",
-          "source_note": "British GQ, April 2020, noting costume designer Isis Mussenden chose it",
+          "source_note": "British GQ, April 2020, noting costume designer Isis Mussenden chose it. Review (Dec 21): close match removed (Bonobos Jetsetter Wool Double Breasted Blazer): a light navy blazer is not close to a charcoal pinstripe suit.",
           "source_quote": "In American Psycho, Bateman wears a classic charcoal pinstriped double-breasted suit: this Valentino number is boxy, has exaggerated shoulders and excessively large notch lapels.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Bonobos",
-            "name": "Jetsetter Wool Double Breasted Blazer",
-            "color": "Light Navy",
-            "price": "$297.50",
-            "retailer": "Bonobos",
-            "product_url": "https://www.bonobos.com/products/jetsetter-wool-double-breasted-blazer-light-navy-0",
-            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SUIT_SUIT-BLAZER_BSU11721NBLH06_1_4826e034-9347-4f61-a7ac-b52008b5e72a.jpg?v=1786013908"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     }

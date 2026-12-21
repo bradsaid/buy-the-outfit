@@ -78,19 +78,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.vogue.com/article/10-things-i-hate-about-you-25th-anniversary",
-          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion.",
+          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion. Review (Dec 21): close match removed (Hipster Corteiz Guerillaz Womens Tank Top Crtz Ribbed Sleeveless Vest Digi Camo): the store is a replica reseller.",
           "source_quote": "The elder sister’s dark wardrobe underscores her doom-and-gloom personality, from her camo-printed tank top, to her leather biker jacket.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Hipster",
-            "name": "Corteiz Guerillaz Womens Tank Top Crtz Ribbed Sleeveless Vest Digi Camo",
-            "color": "Camo",
-            "price": "$49",
-            "retailer": "Hipsters Buy",
-            "product_url": "https://hipstersbuy.com/products/corteiz-guerillaz-womens-tank-top-crtz-ribbed-sleeveless-vest-digi-camo",
-            "image_source": "https://ueeshop.ly200-cdn.com/u_file/UPBC/UPBC974/2411/22/products/f3edcefdcc.jpg"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },
@@ -144,19 +135,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.vogue.com/article/10-things-i-hate-about-you-25th-anniversary",
-          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion.",
+          "source_note": "Vogue, 25th-anniversary retrospective on 10 Things I Hate About You fashion. Review (Dec 21): close match removed (PHILIPP PLEIN Tulle Maxi Dress Open Back Butterfly Tattoo Women): a tulle maxi with a tattoo print is not close to a two-piece pink prom dress.",
           "source_quote": "Her two-piece prom dress—a pink taffeta boatneck top with a balletic pink tulle skirt—was daring, even by 1999’s standards.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "PHILIPP PLEIN",
-            "name": "Tulle Maxi Dress Open Back Butterfly Tattoo Women",
-            "color": "Blush Pink",
-            "price": "$389",
-            "retailer": "Nordstrom",
-            "product_url": "https://www.nordstrom.com/s/tulle-maxi-dress-open-back-butterfly-tattoo-women/9206126",
-            "image_source": "https://n.nordstrommedia.com/it/b3374d08-925b-4e30-8ba2-2c67e063f639.jpeg"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

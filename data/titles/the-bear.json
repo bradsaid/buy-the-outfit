@@ -184,19 +184,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.esquire.com/entertainment/tv/a44496237/the-bear-clothing-where-to-buy-costume-designer-interview/",
-          "source_note": "Esquire interview with costume designer Courtney Wheeler on Sydney's custom Thom Browne chef coat.",
+          "source_note": "Esquire interview with costume designer Courtney Wheeler on Sydney's custom Thom Browne chef coat. Review (Dec 21): close match removed (Veronica Beard Battista Dickey Jacket): a women's blazer is not a chef coat.",
           "source_quote": "Everything from the custom Thom Browne chef coat Carmy gifts Sydney to the $2,500 waistband of the 1950s Levi's Carmy wears around his kitchen comes from Wheeler and her team diving into the characters' histories",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Veronica Beard",
-            "name": "Battista Dickey Jacket",
-            "color": "Dove White",
-            "price": "$698",
-            "retailer": "Veronica Beard",
-            "product_url": "https://veronicabeard.com/products/battista-dickey-jacket-dove",
-            "image_source": "https://cdn.shopify.com/s/files/1/0089/4432/0612/files/2512SU01810379_DOVE_01.jpg?v=1762556328"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     }

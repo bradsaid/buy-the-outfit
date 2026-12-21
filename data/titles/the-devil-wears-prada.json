@@ -196,19 +196,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/the-devil-wears-prada-2006-shoes-chanel-boots-1238891946/",
-          "source_note": "Footwear News, April 8, 2026",
+          "source_note": "Footwear News, April 8, 2026. Review (Dec 21): close match removed (The Sak (sold by Boston Proper) Tess Shoulder Bag - Leather): black, not the silver worn.",
           "source_quote": "A Chanel newsboy cap and a silver Calvin Klein purse rounded out the ensemble.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "The Sak (sold by Boston Proper)",
-            "name": "Tess Shoulder Bag - Leather",
-            "color": "Black",
-            "price": "$139",
-            "retailer": "Boston Proper",
-            "product_url": "https://www.bostonproper.com/products/tess-shoulder-bag-leather-blackleather-black",
-            "image_source": "https://cdn.shopify.com/s/files/1/0529/6072/3110/files/1000085315_109918_M1_3000_3000_dd5ad38b-8ae2-40d4-ac60-fa425fe28268.jpg?v=1762300707"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     }

@@ -135,19 +135,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.thedailybeast.com/will-top-gun-maverick-revive-our-lust-for-aviator-sunglasses",
-          "source_note": "The Daily Beast, on Maverick's beach-scene denim and aviators.",
+          "source_note": "The Daily Beast, on Maverick's beach-scene denim and aviators. Review (Dec 21): close match removed (Goodfellow & Co Men's Big & Tall Straight Fit Jeans - Goodfellow & Co™ Medium Bl): a Big & Tall size listing.",
           "source_quote": "Cruise is just as bare-chested as the rest, clad only in blue jeans and his character’s distinctive, Ray-Ban Aviator sunglasses",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Goodfellow & Co",
-            "name": "Men's Big & Tall Straight Fit Jeans - Goodfellow & Co™ Medium Blue 44x34",
-            "color": "Medium Wash Blue",
-            "price": "$19.60",
-            "retailer": "Target",
-            "product_url": "https://www.target.com/p/men-39-s-big-38-tall-straight-fit-jeans-goodfellow-38-co-8482-medium-blue-44x34/-/A-93011622",
-            "image_source": "https://target.scene7.com/is/image/Target/GUEST_7323a0a7-2cee-48d2-a86b-bccef165fda0"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     }

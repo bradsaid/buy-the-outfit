@@ -290,7 +290,8 @@
     "/celebrities/rebecca-romijn/",
     "/celebrities/rosie-huntington-whiteley/",
     "/celebrities/salma-hayek/",
-    "/pieces/gianvito-rossi-sofia-95-mules/"
+    "/pieces/gianvito-rossi-sofia-95-mules/",
+    "/celebrities/christine-baranski/"
   ],
   "redirects": [
     {
@@ -1360,6 +1361,10 @@
     {
       "from": "/pieces/gianvito-rossi-sofia-95-mules/",
       "to": "/celebrities/jennifer-lawrence/"
+    },
+    {
+      "from": "/celebrities/christine-baranski/",
+      "to": "/movies/mamma-mia/"
     }
   ]
 }

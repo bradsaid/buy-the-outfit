@@ -4,7 +4,9 @@
   "type": "film",
   "years": "1994",
   "network": "Miramax",
-  "costume_designers": ["Betsy Heimann"],
+  "costume_designers": [
+    "Betsy Heimann"
+  ],
   "costume_source": "https://www.vogue.com/article/pulp-fiction-costume-designer-interview",
   "wikipedia": "https://en.wikipedia.org/wiki/Pulp_Fiction",
   "looks": [
@@ -104,19 +106,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.esquire.com/uk/style/a29558457/reservoir-dogs-pulp-fictions-black-suits-history-betsy-heimann/",
-          "source_note": "Esquire UK, 'Reservoir Dogs And Pulp Fiction: The History Behind The Iconic Black Suits'.",
+          "source_note": "Esquire UK, 'Reservoir Dogs And Pulp Fiction: The History Behind The Iconic Black Suits'. Review (Dec 21): close match removed (Bonobos Jetsetter Velvet Blazer): a velvet blazer is not a linen suit.",
           "source_quote": "In John Travolta’s case, I used linen for his suit so that he always looked kind of rumpled and messy.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Bonobos",
-            "name": "Jetsetter Velvet Blazer",
-            "color": "Black",
-            "price": "$500",
-            "retailer": "Bonobos",
-            "product_url": "https://www.bonobos.com/products/jetsetter-velvet-blazer-111-black-0",
-            "image_source": "https://cdn.shopify.com/s/files/1/0769/3215/3585/files/SUIT_TAILORED-BLAZER_BSU12565SB6240_1.jpg?v=1789066125"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

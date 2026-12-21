@@ -27,19 +27,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.hollywoodreporter.com/news/general-news/ryan-gosling-had-13-scorpion-238717/",
-          "source_note": "The Hollywood Reporter, on Erin Benach's 13 custom scorpion jackets for Ryan Gosling in Drive.",
+          "source_note": "The Hollywood Reporter, on Erin Benach's 13 custom scorpion jackets for Ryan Gosling in Drive. Review (Dec 21): close match removed (Jacket Field Satin Quilted Bomber White Jacket Men by for Sale): the store is a film-replica seller.",
           "source_quote": "On of Drive’s most prominent images was a very unique white satin jacket with a scorpion embroidered on the back.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Jacket Field",
-            "name": "Satin Quilted Bomber White Jacket Men by for Sale",
-            "color": "Ivory White",
-            "price": "$169.99",
-            "retailer": "Jacket Field",
-            "product_url": "https://jacketfield.com/mens-satin-quilted-bomber-white-jacket/",
-            "image_source": "https://jacketfield.com/wp-content/uploads/2025/10/2-White-Satin-Bomber-Jacket-For-Men-Quilted-Style.webp"
-          }
+          "sourced_on": "2026-12-19"
         },
         {
           "category": "gloves",
@@ -129,19 +120,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.esquire.com/uk/style/a40742198/ryan-gosling-gucci-jacket-new-york-city-drive/",
-          "source_note": "Esquire UK, retrospective on Drive's enduring influence on the Harrington jacket.",
+          "source_note": "Esquire UK, retrospective on Drive's enduring influence on the Harrington jacket. Review (Dec 21): close match removed (Mazeys UK Mens Camel Beige Retro Mod Classic Harrington Jacket): the link is a UK store reached through a proxy.",
           "source_quote": "So sharp it is that Drive convinced several men to take the charmeuse Harrington jacket IRL, scorpion and all, oblivious to the fact that they were cosplaying as an actual murderer.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Mazeys UK",
-            "name": "Mens Camel Beige Retro Mod Classic Harrington Jacket",
-            "color": "Camel Beige",
-            "price": "$34.99",
-            "retailer": "Mazeys US",
-            "product_url": "https://us-mazeys.glopalstore.com/products/mens-camel-beige-retro-mod-classic-harrington-jacket?utm_campaign=pr_r&utm_source=www.mazeys.co.uk&utm_medium=wi_proxy&utm_content=en_US&glReturnTo=https%3A%2F%2Fwww.mazeys.co.uk%2Fproducts%2Fmens-camel-beige-retro-mod-classic-harrington-jacket%3Fwi%3Dproxy",
-            "image_source": "https://www.mazeys.co.uk/cdn/shop/products/HAJACHAMEL2.png?v=1615481031&width=890"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     }

@@ -53,21 +53,12 @@
           "color": "Multi Print",
           "status": "confirmed",
           "source": "https://www.bustle.com/p/shiona-turinis-favorite-insecure-season-4-looks-the-messages-behind-them-22992784",
-          "source_note": "Bustle interview with Insecure costume designer Shiona Turini on Season 4's standout looks.",
+          "source_note": "Bustle interview with Insecure costume designer Shiona Turini on Season 4's standout looks. Review (Dec 21): close match removed (FARM Rio Pietra Dura Tapestry Cropped Puffer Jacket): a tapestry puffer is not close to a printed yellow jacket.",
           "source_quote": "For her more elevated moments, the Lisa Folawiyo jacket she dons when bumping into Lawrence and Condola is chef's kiss.",
           "price": null,
           "product_url": null,
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "FARM Rio",
-            "name": "Pietra Dura Tapestry Cropped Puffer Jacket",
-            "color": "Tapestry Multi",
-            "price": "$420",
-            "retailer": "FARM Rio",
-            "product_url": "https://farmrio.com/products/pietra-dura-tapestry-cropped-puffer-jacket",
-            "image_source": "https://cdn.shopify.com/s/files/1/0077/6673/6963/files/farm-rio-pietra-dura-tapestry-cropped-puffer-jacket_373669.jpg?v=1792721147"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },
@@ -152,21 +143,12 @@
           "color": "Coral",
           "status": "custom",
           "source": "https://www.bustle.com/p/shiona-turinis-favorite-insecure-season-4-looks-the-messages-behind-them-22992784",
-          "source_note": "Bustle interview with Insecure costume designer Shiona Turini on Molly's custom Cult Gaia knit dress.",
+          "source_note": "Bustle interview with Insecure costume designer Shiona Turini on Molly's custom Cult Gaia knit dress. Review (Dec 21): close match removed (Cult Gaia KATARA KNIT DRESS - BLACK): black, not the coral worn.",
           "source_quote": "My all-time favorite is the backless knit Cult Gaia dress, which we dyed and customized for her.",
           "price": null,
           "product_url": null,
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Cult Gaia",
-            "name": "KATARA KNIT DRESS - BLACK",
-            "color": "Black",
-            "price": "$378",
-            "retailer": "Cult Gaia",
-            "product_url": "https://cultgaia.com/products/katara-knit-dress-black",
-            "image_source": "https://cdn.shopify.com/s/files/1/0336/7793/files/260120_DR_CG_SP_HS26_RESHT_28_KATARA_KNIT_DRESS_BLK_0002_WEBBED.jpg?v=1769209470"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     }

@@ -4,7 +4,9 @@
   "type": "film",
   "years": "2016",
   "network": "Summit Entertainment",
-  "costume_designers": ["Mary Zophres"],
+  "costume_designers": [
+    "Mary Zophres"
+  ],
   "costume_source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
   "wikipedia": "https://en.wikipedia.org/wiki/La_La_Land",
   "looks": [
@@ -157,19 +159,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.hollywoodreporter.com/news/general-news/la-la-land-costume-designer-explains-retro-realistic-look-film-951231/",
-          "source_note": "The Hollywood Reporter interview with Mary Zophres.",
+          "source_note": "The Hollywood Reporter interview with Mary Zophres. Review (Dec 21): close match removed (G.H. Bass Men's Wilton Monogram Oxford Lace-Up): all black, not the two-toned shoes worn.",
           "source_quote": "Sebastian’s two-toned shoes really set the tone for his character, in the way that they were a bit retro but whimsical.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "G.H. Bass",
-            "name": "Men's Wilton Monogram Oxford Lace-Up",
-            "color": "Black",
-            "price": "$129.99",
-            "retailer": "G.H. Bass",
-            "product_url": "https://www.ghbass.com/products/men-wilton-monogram-oxford-lace-up-black",
-            "image_source": "https://cdn.shopify.com/s/files/1/0975/3129/8160/files/product_14450006_wilton_mm_black_001-001-034_main_sq_gy.jpg?v=1773204652"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

@@ -60,19 +60,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://graziamagazine.com/articles/julia-roberts-notting-hill-outfits/",
-          "source_note": "Grazia, retrospective on Julia Roberts's Notting Hill outfits.",
+          "source_note": "Grazia, retrospective on Julia Roberts's Notting Hill outfits. Review (Dec 21): close match removed (Jennifer Behr Crystal Voilette Pillbox Beret): a crystal veil pillbox is not close to a floppy black beret.",
           "source_quote": "It's Scott's 'American girl in London' silhouettes, lived-in approach to dressing and romantic aptitude that's enshrined the fictional actress' sartorial legacy. (Her floppy beret! Straight from a Helmut Lang store knits! Orange juice-stained white tee!)",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Jennifer Behr",
-            "name": "Crystal Voilette Pillbox Beret",
-            "color": "Black Crystal",
-            "price": "$698",
-            "retailer": "Jennifer Behr",
-            "product_url": "https://www.jenniferbehr.com/products/crystal-voilette-pillbox-beret-black-crystal",
-            "image_source": "https://cdn.shopify.com/s/files/1/0431/9543/3119/files/94XB2-black-crystal-web-01.webp?v=1788375787"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

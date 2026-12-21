@@ -91,21 +91,12 @@
           "color": "Black",
           "status": "confirmed",
           "source": "https://www.vogue.com/article/fran-drescher-the-nanny-moschino-todd-oldham",
-          "source_note": "Vogue fashion retrospective on Fran Fine's wardrobe on The Nanny.",
+          "source_note": "Vogue fashion retrospective on Fran Fine's wardrobe on The Nanny. Review (Dec 21): close match removed (Naadam Featherweight Cashmere Turtleneck): ivory, not the black worn.",
           "source_quote": "Even after years of hopping onto Mr. Sheffield’s desk in a sleek combo of turtleneck, thigh-grazing mini, opaque tights, and over-the-knee boots, it turns out she was more a part of the family than not.",
           "price": null,
           "product_url": null,
           "source_where": "text",
-          "sourced_on": "2026-12-20",
-          "close_match": {
-            "brand": "Naadam",
-            "name": "Featherweight Cashmere Turtleneck",
-            "color": "Ivory",
-            "price": "$158",
-            "retailer": "Naadam",
-            "product_url": "https://naadam.co/products/featherweight-cashmere-turtleneck",
-            "image_source": "https://cdn.shopify.com/s/files/1/0313/7821/files/Featherweight_Cashmere_Turtleneck_Sweater_White_021.jpg?width=1000"
-          }
+          "sourced_on": "2026-12-20"
         }
       ]
     },

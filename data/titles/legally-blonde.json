@@ -55,18 +55,9 @@
           "product_url": null,
           "status": "identified",
           "source": "https://www.elitedaily.com/entertainment/elle-legally-blonde-red-bag-easter-egg",
-          "source_note": "Elite Daily, July 2026. Review (Dec 14): the sentence names a cherry-red woven-leather Bottega Veneta handbag and is not a link, so it stays unlinked.",
+          "source_note": "Elite Daily, July 2026. Review (Dec 14): the sentence names a cherry-red woven-leather Bottega Veneta handbag and is not a link, so it stays unlinked. Review (Dec 21): close match removed (JW PEI Lucia Classic Woven Top Handle Bag): pink, not the cherry red worn.",
           "source_quote": "In Legally Blonde , Elle carries a cherry-red, woven-leather Bottega Veneta handbag in various scenes.",
-          "sourced_on": "2026-12-12",
-          "close_match": {
-            "brand": "JW PEI",
-            "name": "Lucia Classic Woven Top Handle Bag",
-            "color": "Pink",
-            "price": "$139",
-            "retailer": "JW PEI",
-            "product_url": "https://www.jwpei.com/products/lucia-classic-woven-top-handle-bag-pink",
-            "image_source": "https://cdn.shopify.com/s/files/1/0150/6292/5412/files/1785137284407-uo5ree59qr.jpg?v=1785211095"
-          }
+          "sourced_on": "2026-12-12"
         }
       ]
     },

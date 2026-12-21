@@ -159,19 +159,10 @@
           "product_url": null,
           "status": "confirmed",
           "source": "https://www.vogue.com/article/succession-costume-designer-season-4-interview",
-          "source_note": "Vogue interview with Succession costume designer Michelle Matland on Kendall Roy's Tom Ford wardrobe.",
+          "source_note": "Vogue interview with Succession costume designer Michelle Matland on Kendall Roy's Tom Ford wardrobe. Review (Dec 21): close match removed (Corridor Twill Blazer): a twill blazer is not a suede bomber.",
           "source_quote": "he also finds comfort in those things: the Loro Piana cashmere baseball cap, the Tom Ford jumper and suede bomber jacket.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Corridor",
-            "name": "Twill Blazer",
-            "color": "Black",
-            "price": "$325",
-            "retailer": "Corridor",
-            "product_url": "https://corridornyc.com/products/twill-blazer-black",
-            "image_source": "https://cdn.shopify.com/s/files/1/0732/9117/files/CORRIDOR-AW26-TwillBlazer-Black.jpg?v=1789665681"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     }

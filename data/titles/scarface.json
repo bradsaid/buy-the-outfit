@@ -159,19 +159,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.complex.com/style/a/james-harris/scarface-style-moments",
-          "source_note": "Complex, 'The Best Style Moments in Scarface'.",
+          "source_note": "Complex, 'The Best Style Moments in Scarface'. Review (Dec 21): close match removed (BILLIONAIRE Blazer Tailored Fit Jacquard Animalier Print Men): an animal-print jacquard blazer is not a clean white suit.",
           "source_quote": "When he goes to reconnect with his mother and sister, Tony puts on a suit that speaks to the success he's found. What he doesn't realize is that his mother will resent the means he's utilized, and his clean white suit speaks volumes about his day job.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "BILLIONAIRE",
-            "name": "Blazer Tailored Fit Jacquard Animalier Print Men",
-            "color": "Off White",
-            "price": "$1,215",
-            "retailer": "Nordstrom",
-            "product_url": "https://www.nordstrom.com/s/billionaire-blazer-men/9322848",
-            "image_source": "https://n.nordstrommedia.com/it/fb287d01-9a3f-4e68-8ddb-27f4dca40a5e.jpeg"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

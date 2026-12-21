@@ -125,21 +125,12 @@
           "color": "Black",
           "status": "confirmed",
           "source": "https://www.motionpictures.org/2023/06/atlanta-and-p-valley-costume-designer-tiffany-hasbournes-singular-style/",
-          "source_note": "The Credits (MPA) interview with Atlanta costume designer Tiffany Hasbourne.",
+          "source_note": "The Credits (MPA) interview with Atlanta costume designer Tiffany Hasbourne. Review (Dec 21): close match removed (Air Jordan Air Jordan Mens Graphic Tee): a Jordan graphic tee is not a New Jack City T-shirt.",
           "source_quote": "In the episode with Paper Boi, where he goes to his farm, he has a New Jack City t-shirt with Nino Brown on it.",
           "price": null,
           "product_url": null,
           "source_where": "text",
-          "sourced_on": "2026-12-20",
-          "close_match": {
-            "brand": "Air Jordan",
-            "name": "Air Jordan Mens Graphic Tee",
-            "color": "Black",
-            "price": "$24",
-            "retailer": "Extra Butter",
-            "product_url": "https://extrabutterny.com/products/air-jordan-mens-graphic-tee-iq0547-045",
-            "image_source": "https://cdn.shopify.com/s/files/1/0236/4333/files/IQ0547-045-1.jpg?width=1000"
-          }
+          "sourced_on": "2026-12-20"
         }
       ]
     },

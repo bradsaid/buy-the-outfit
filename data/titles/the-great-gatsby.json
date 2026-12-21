@@ -27,19 +27,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://wwd.com/fashion-news/fashion-features/feature/roaring-chic-6913607-334390/",
-          "source_note": "WWD, feature interview with Miuccia Prada and costume designer Catherine Martin.",
+          "source_note": "WWD, feature interview with Miuccia Prada and costume designer Catherine Martin. Review (Dec 21): close match removed (Unique Vintage 1920s Black Beaded Fringe Sleeve Nadine Flapper Dress): black, not the crystal and silver worn.",
           "source_quote": "These included the \"chandelier dress\" from Prada spring 2010, which Martin ultimately chose as Daisy's party dress.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Unique Vintage",
-            "name": "1920s Black Beaded Fringe Sleeve Nadine Flapper Dress",
-            "color": "Black",
-            "price": "$108",
-            "retailer": "Unique Vintage",
-            "product_url": "https://www.unique-vintage.com/products/unique-vintage-1920s-black-beaded-fringe-sleeve-nadine-flapper-dress",
-            "image_source": "https://cdn.shopify.com/s/files/1/2714/9310/files/96494_1.JPG?v=1762453788"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },
