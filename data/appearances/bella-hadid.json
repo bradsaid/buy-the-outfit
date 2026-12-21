@@ -13,18 +13,19 @@
           "brand": "Jimmy Choo",
           "name": "Scarlett pumps",
           "color": "Silver Metallic",
-          "price": "$575 (Dec 2026)",
-          "product_url": "https://us.jimmychoo.com/en/women/shoes/scarlett-50/silver-vintage-metallic-leather-pumps-SCARLETT50BYKAA0009.html",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://us.jimmychoo.com/en/women/shoes/scarlett-50/silver-vintage-metallic-leather-pumps-SCARLETT50BYKAA0009.html",
           "alt_urls": [],
-          "image_source": "https://media.jimmychoo.com/image/upload/q_auto:best,f_auto,dpr_2.0,w_600,h_600,c_fit/USPROD_PRODUCT/images/original/SCARLETT50BYK_AA0009_SIDE_vg557.jpg",
-          "status": "confirmed",
+          "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/bella-hadid-galliano-dress-cannes-jimmy-choo-pumps-orebella-1237792108/",
-          "source_note": "Footwear News, May 2025 — named in article text as Jimmy Choo's shining metallic Scarlett pumps",
+          "source_note": "Footwear News, May 2025 — named in article text as Jimmy Choo's shining metallic Scarlett pumps. Review (Dec 21): The source says \"Scarlett\" pumps with no heel height or finish; the Scarlett 50 in silver vintage metallic was our pick. Link kept as a candidate.",
           "source_quote": "For the evening, Hadid wore two separate looks that she accessorized with the same pair of Jimmy Choo pumps. The brand’s shining metallic “Scarlett” shoes have a pointed-toe silhouette with a lace-up vamp and bow detail that creates a corset-like design.",
-          "link_status": "live",
           "checked_on": "2026-12-18",
           "checked_by": "script",
-          "sourced_on": "2026-12-18"
+          "sourced_on": "2026-12-18",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source says \"Scarlett\" pumps with no heel height or finish; the Scarlett 50 in silver vintage metallic was our pick."
         }
       ]
     }

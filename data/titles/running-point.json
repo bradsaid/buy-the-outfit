@@ -329,7 +329,7 @@
           "alt_urls": [],
           "status": "confirmed",
           "source": "https://hyperboleaccessories.com/pages/as-seen-on-celebrities",
-          "source_note": "Hyperbole Accessories (the maker), its own \"As Seen On Celebrities\" page and product page, Dec 2026; no scene or episode given",
+          "source_note": "Hyperbole Accessories (the maker), its own \"As Seen On Celebrities\" page and product page, Dec 2026; no scene or episode given. Review (Dec 21): The brand's own page image is a screenshot of the show, not a product photo, so the photo is off.",
           "source_quote": "Dew Drop Necklace - As Seen On Kate Hudson in Running Point on Netflix",
           "source_where": "brand",
           "sourced_on": "2026-12-13",
@@ -337,7 +337,8 @@
           "brand_in_link": "https://hyperboleaccessories.com/products/dew-drop-necklace-as-seen-on-kate-hudson",
           "link_status": "live",
           "checked_on": "2026-12-14",
-          "checked_by": "script"
+          "checked_by": "script",
+          "photo": false
         }
       ]
     },

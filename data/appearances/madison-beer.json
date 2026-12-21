@@ -36,8 +36,7 @@
       "summary": "Wore white Jimmy Choo Elsy slingback sandals with a mint-green plunging Geyanna Youness micro minidress",
       "items": [
         {
-          "status": "confirmed",
-          "link_status": "live",
+          "status": "identified",
           "checked_on": "2026-12-18",
           "checked_by": "script",
           "sourced_on": "2026-12-18",
@@ -46,12 +45,14 @@
           "brand": "Jimmy Choo",
           "name": "Elsy Slingback Sandals",
           "color": "White",
-          "price": "$398 (Dec 2026)",
-          "product_url": "https://www.modaoperandi.com/women/p/jimmy-choo/elsy-70/677559",
-          "image_source": "https://cdn.modaoperandi.com/assets/images/products/1032172/677559/medium_jimmy-choo-white-elsy-70.jpg?_v=0",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.modaoperandi.com/women/p/jimmy-choo/elsy-70/677559",
           "source": "https://www.thefashionspot.com/fashion-news/965226-madison-beer-plunging-micro-minidress-geyanna-youness",
-          "source_note": "theFashionSpot, Aug 2026, Madison Beer at Variety Power of Young Hollywood 2026",
-          "source_quote": "She paired the look with white Jimmy Choo Elsy slingback sandals."
+          "source_note": "theFashionSpot, Aug 2026, Madison Beer at Variety Power of Young Hollywood 2026. Review (Dec 21): The source says \"Elsy slingback sandals\" with no heel height; the Elsy 70 was our pick. Link kept as a candidate.",
+          "source_quote": "She paired the look with white Jimmy Choo Elsy slingback sandals.",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source says \"Elsy slingback sandals\" with no heel height; the Elsy 70 was our pick."
         }
       ]
     }

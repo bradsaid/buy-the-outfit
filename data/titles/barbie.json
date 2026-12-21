@@ -4,7 +4,9 @@
   "type": "film",
   "years": "2023",
   "network": "Warner Bros.",
-  "costume_designers": ["Jacqueline Durran"],
+  "costume_designers": [
+    "Jacqueline Durran"
+  ],
   "costume_source": "https://www.vogue.com/article/barbie-costumes-jacqueline-durran",
   "wikipedia": "https://en.wikipedia.org/wiki/Barbie_(film)",
   "looks": [
@@ -21,17 +23,16 @@
           "brand": "Birkenstock",
           "name": "Arizona sandals",
           "color": "Taupe Suede",
-          "price": "$155 (Dec 2026)",
-          "product_url": "https://www.birkenstock.com/us/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.birkenstock.com/us/arizona-soft-footbed-suede-leather/arizona-core-suedeleather-softfootbed-eva-u_46.html",
           "alt_urls": [],
-          "image_source": "https://www.birkenstock.com/on/demandware.static/-/Sites-master-catalog-amer/default/dw266e1229/951301/951301.jpg",
-          "link_status": "live",
           "checked_on": "2026-12-19",
           "checked_by": "script",
           "status": "identified",
           "source": "https://www.yahoo.com/lifestyle/birkenstock-riding-high-searches-soar-143114021.html",
           "original_publisher": "Footwear News",
-          "source_note": "Footwear News (via Yahoo Lifestyle), on Birkenstock Arizona searches following Barbie.",
+          "source_note": "Footwear News (via Yahoo Lifestyle), on Birkenstock Arizona searches following Barbie. Review (Dec 21): The source names Birkenstock Arizonas but no footbed, material or color; those were our pick. Link kept as a candidate.",
           "source_quote": "Choose between staying in the perfect world of Barbieland, represented by a pair of sparkly high-heeled pink pumps, or, pick Birkenstock sandals, representing the real world to remedy Barbie's existential crisis. According to Lyst, the movie moment sparked a 110% increase on searches for Birkenstock Arizonas following its release.",
           "source_where": "text",
           "sourced_on": "2026-12-19"

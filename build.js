@@ -1423,7 +1423,7 @@ ${epNav}</div>`,
   <p>For shows and films, mostly from costume designers, who often talk through their work in interviews with fashion and entertainment outlets. For premieres, red carpets and other appearances, from stylists, the brands' own posts and announcements, and established fashion magazines. We also use studio and network press material. We don't copy identifications from other outfit-ID sites, and we don't guess from photos.</p>
   <h2>What the labels mean</h2>
   <dl class="legend-list">${Object.entries(STATUS).map(([k, s]) => `<div><dt><span class="badge b-${k}">${s.label}</span></dt><dd>${esc(s.long)}</dd></div>`).join('')}</dl>
-  <p>Prices are what the source quoted at the time. Stock changes quickly, so the store's own page has the current price.</p>
+  <p>Prices are what the source quoted or what the linked store listed in the month shown. Stock changes quickly, so the store's own page has the current price.</p>
   <h2>Amazon</h2>
   <p>An Amazon link is used only for the exact product: the same brand, the same piece and the same color, sold by the brand or its official Amazon storefront. We don't link Amazon searches or similar items.</p>
   <p>The full rules are on our <a href="${u('/methods/')}">methods page</a>; fixes are listed on the <a href="${u('/corrections/')}">corrections page</a>.</p>
@@ -1456,7 +1456,7 @@ ${epNav}</div>`,
   <h2>The quote behind every piece</h2>
   <p>Each piece shows the sentence from its source that names it, under “How we know”, with a link to the source. That sentence has to name the brand, the model and the kind of garment we list. Wording that hedges (“appeared to be wearing”, “a similar style”) doesn't count, and neither does a name that appears only in a shopping box or product carousel, because outlets fill those with lookalikes.</p>
   <h2>Exact links only</h2>
-  <p>We link a store only when the source names the exact piece. If a source says “a Khaite python belt” without naming the model, we list a python belt by Khaite, with no store link. Store links go to US pages, and prices are in US dollars, as quoted by the source or the brand, with the month.</p>
+  <p>We link a store only when the source names the exact piece. If a source says “a Khaite python belt” without naming the model, we list a python belt by Khaite, with no store link. Store links go to US pages, and prices are in US dollars, as quoted by the source or listed by the store we link, with the month.</p>
   <h2>What the labels mean</h2>
   <dl class="legend-list">${Object.entries(STATUS).map(([k, st]) => `<div><dt><span class="badge b-${k}">${st.label}</span></dt><dd>${esc(st.long)}</dd></div>`).join('')}</dl>
   <h2>Dates and link checks</h2>

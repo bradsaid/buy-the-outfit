@@ -9,8 +9,7 @@
       "summary": "Wore a body-hugging deep navy Bottega Veneta dress with a structured gold Bottega Veneta Andiamo clutch",
       "items": [
         {
-          "status": "confirmed",
-          "link_status": "live",
+          "status": "identified",
           "checked_on": "2026-12-18",
           "checked_by": "script",
           "sourced_on": "2026-12-18",
@@ -19,12 +18,14 @@
           "brand": "Bottega Veneta",
           "name": "Andiamo Clutch",
           "color": "Gold",
-          "price": "$4,100 (Dec 2026)",
-          "product_url": "https://www.bottegaveneta.com/en-us/andiamo-clutch-gold-741511V4P128922.html",
-          "image_source": "https://bottega-veneta.dam.kering.com/m/e5716dc70285ba8/Medium-741511V4P128922_A.jpg?v=2",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.bottegaveneta.com/en-us/andiamo-clutch-gold-741511V4P128922.html",
           "source": "https://www.thefashionspot.com/fashion-news/981605-salma-hayek-body-hugging-dress-curves-bottega-veneta",
-          "source_note": "theFashionSpot, Nov 2026, Salma Hayek at the 2026 Women In Film Honors, Beverly Hills",
-          "source_quote": "The actor carried a structured gold Bottega Andiamo handbag featuring an intricate woven design."
+          "source_note": "theFashionSpot, Nov 2026, Salma Hayek at the 2026 Women In Film Honors, Beverly Hills. Review (Dec 21): The source says \"Andiamo handbag\"; the Andiamo Clutch was our pick among several Andiamo bags. Link kept as a candidate.",
+          "source_quote": "The actor carried a structured gold Bottega Andiamo handbag featuring an intricate woven design.",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source says \"Andiamo handbag\"; the Andiamo Clutch was our pick among several Andiamo bags."
         }
       ]
     }

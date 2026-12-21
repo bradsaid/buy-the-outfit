@@ -13,18 +13,19 @@
           "brand": "Gianvito Rossi",
           "name": "Sofia Mules",
           "color": "Black",
-          "price": "$945 (Dec 2026)",
-          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10155.95RIC.CRENERO.html",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10155.95RIC.CRENERO.html",
           "alt_urls": [],
-          "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw2c3c1b9f/images/large/G10155.95RIC.CRENERO_1.jpg",
-          "status": "confirmed",
+          "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/gallery/kaia-gerber-shoe-style-evolution-photos-1239195675/",
-          "source_note": "Footwear News gallery, Kaia Gerber Shoe Style Evolution — Disney 2026 Upfront red carpet slide, May 12, 2026",
+          "source_note": "Footwear News gallery, Kaia Gerber Shoe Style Evolution — Disney 2026 Upfront red carpet slide, May 12, 2026. Review (Dec 21): The source says \"Sofia Mules in black\" with no heel height or material; the Sofia 95 in crepe satin was our pick. Link kept as a candidate.",
           "source_quote": "She wore the Gianvito Rossi Sofia Mules in black.",
-          "link_status": "live",
           "checked_on": "2026-12-18",
           "checked_by": "script",
-          "sourced_on": "2026-12-18"
+          "sourced_on": "2026-12-18",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source says \"Sofia Mules in black\" with no heel height or material; the Sofia 95 in crepe satin was our pick."
         }
       ]
     },

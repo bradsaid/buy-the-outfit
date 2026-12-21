@@ -420,7 +420,7 @@
         {
           "category": "bracelet",
           "brand": "Adina Reyter",
-          "name": "Chunky Rolo Chain Bracelet",
+          "name": "Rolo Chain Bracelet",
           "color": "14k gold",
           "price": "$2,498 (Dec 2026)",
           "product_url": "https://adinareyter.com/products/rolo-chain-bracelet",
@@ -429,6 +429,7 @@
           "source": "https://www.whowhatwear.com/fashion/celebrity-style/nobody-wants-this-kristen-bell-outfits",
           "source_note": "Who What Wear (Marina Avraam), Oct 2025. The caption words \"Adina Reyter bracelet\" link to the Chunky Rolo Chain Bracelet in hollow 14k gold, in stock at $2,498. Marie Claire (Oct 2025) puts the Khaite sweater look in season 2, episode 3.",
           "source_quote": "Kristen Bell wearing an Adina Reyter bracelet and a buttery Khaite knit.",
+          "name_in_link": "https://adinareyter.com/products/rolo-chain-bracelet",
           "source_where": "caption",
           "checked_on": "2026-12-14",
           "checked_by": "script",

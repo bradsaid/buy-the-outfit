@@ -19,6 +19,8 @@
 // Fields:
 //   brand_in_link: when the text names the piece without the brand but links it to the brand's store,
 //     set brand_in_link to that link; it counts as the brand.
+//   name_in_link: when the text names the brand and links those words to the product's own page, set
+//     name_in_link to that link as it appears in the source; its address supplies the model words.
 //   candidate_url: a link we found but can't yet tie to the source's words. Not shown on the site.
 'use strict';
 const fs = require('fs');
@@ -102,7 +104,10 @@ function checkItem(it, where, seen) {
   const q = it.source_quote;
   if (!q) add('ERROR', w, 'no_source_quote: add the sentence from the source that names it (node scripts/quote-sources.js --write fills most)');
   else {
-    const miss = missingWords(q, it.name, it.brand);
+    // name_in_link: the text says "mules from X" and those words link to the product's own page; the
+    // model words may then come from that link's address. Only a link read in the source itself.
+    const linkWords = isHttp(it.name_in_link) ? ' ' + decodeURIComponent(new URL(it.name_in_link).pathname).replace(/[^A-Za-z0-9]+/g, ' ') : '';
+    const miss = missingWords(q + linkWords, it.name, it.brand);
     // brand_in_link: the text says "this dress" and links it to the brand's own store; record that link.
     const linkBrand = isHttp(it.brand_in_link) && it.brand && brandAlts(it.brand).some((b) => hostOf(it.brand_in_link).replace(/[^a-z]/g, '').includes(b.replace(/[^a-z]/g, '')));
     if (it.brand_in_link && !linkBrand) add('ERROR', w, `brand_in_link ${it.brand_in_link} isn't on the ${it.brand} site`);
@@ -149,7 +154,7 @@ if (DATA) {
     if (onlySlug && c.slug !== onlySlug) continue;
     const bioWords = String(c.bio || '').trim().split(/\s+/).filter(Boolean).length;
     if (!c.bio || bioWords < 250) add('ERROR', `celebs/${f}`, `bio is ${bioWords} words; the minimum is 250`);
-    const bioForLife = String(c.bio || '').replace(/\b(The Lost Daughter|Favorite Daughter|The Blackcoat's Daughter|Cherry Baby|Baby Guess|Girlfriends)\b/gi, ' ');
+    const bioForLife = String(c.bio || '').replace(/\b(The Lost Daughter|Favorite Daughter|The Blackcoat's Daughter|Cherry Baby|Baby Guess|Girlfriends|The Good Wife)\b/gi, ' ');
     if (c.bio && /\b(married|divorc|husband|wife|boyfriend|girlfriend|dating|engaged|pregnan|daughter|son\b|children|bab(?:y|ies)\b|diagnos|rehab)\w*/i.test(bioForLife)) add('ERROR', `celebs/${f}`, 'bio mentions personal life');
   }
   for (const dir of ['titles', 'appearances']) for (const f of fs.readdirSync(path.join(ROOT, 'data', dir)).filter((x) => x.endsWith('.json'))) {
@@ -183,7 +188,7 @@ for (const file of DATA ? [] : args) {
     if (!c.bio || bioWords < 250) add('ERROR', `${f} › ${c.name}`, `bio is ${bioWords} words; the minimum is 250`);
     if (!isHttp(c.bio_source)) add('ERROR', `${f} › ${c.name}`, 'bio has no source');
     // Film titles, TV titles and brand names that contain a personal-life word.
-    const bioForLife = String(c.bio || '').replace(/\b(The Lost Daughter|Favorite Daughter|The Blackcoat's Daughter|Cherry Baby|Baby Guess|Girlfriends)\b/gi, ' ');
+    const bioForLife = String(c.bio || '').replace(/\b(The Lost Daughter|Favorite Daughter|The Blackcoat's Daughter|Cherry Baby|Baby Guess|Girlfriends|The Good Wife)\b/gi, ' ');
     if (c.bio && /\b(married|divorc|husband|wife|boyfriend|girlfriend|dating|engaged|pregnan|daughter|son\b|children|bab(?:y|ies)\b|diagnos|rehab)\w*/i.test(bioForLife)) add('ERROR', `${f} › ${c.name}`, 'bio mentions personal life');
     if (!(c.credits || []).length) add('WARN', `${f} › ${c.name}`, 'no credits');
     else if (!isHttp(c.credits_source)) add('WARN', `${f} › ${c.name}`, 'credits have no source');

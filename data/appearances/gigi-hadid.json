@@ -40,18 +40,19 @@
           "brand": "Miu Miu",
           "name": "Arcadie Bag",
           "color": "Black",
-          "price": "$3,500 (Dec 2026)",
-          "product_url": "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB123_AN88_F0002_V_YON",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.miumiu.com/us/en/p/arcadie-matelasse-nappa-leather-bag/5BB123_AN88_F0002_V_YON",
           "alt_urls": [],
-          "image_source": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BB/5BB123/AN88F0002/5BB123_AN88_F0002_V_YON_SLF.jpg",
           "status": "confirmed",
           "source": "https://www.marieclaire.com/fashion/gigi-hadid-miu-miu-paris-fashion-week/",
-          "source_note": "Marie Claire, March 2025 — named in article text as Miu Miu's micro-size woven/matelassé Arcadie Bag in black",
+          "source_note": "Marie Claire, March 2025 — named in article text as Miu Miu's micro-size woven/matelassé Arcadie Bag in black. Review (Dec 21): Marie Claire says \"micro-size\" and links the mini bag (5BP088, $2,500); the page on file was the larger 5BB123 ($3,500). Link kept as a candidate.",
           "source_quote": "The supermodel finished with glove-style ballerina flats and a micro-size Arcadie Bag. ... In total, Hadid wore $9,895-worth of Miu Miu merchandise.",
-          "link_status": "live",
           "checked_on": "2026-12-18",
           "checked_by": "script",
-          "sourced_on": "2026-12-18"
+          "sourced_on": "2026-12-18",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: Marie Claire says \"micro-size\" and links the mini bag (5BP088, $2,500); the page on file was the larger 5BB123 ($3,500)."
         }
       ]
     }

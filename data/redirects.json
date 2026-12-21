@@ -277,7 +277,20 @@
     "/shows/the-morning-show/alex-levy/",
     "/shows/the-morning-show/bradley-jackson/",
     "/shows/the-white-lotus/",
-    "/shows/wednesday/"
+    "/shows/wednesday/",
+    "/brands/andrea-wazen/",
+    "/brands/dr-martens/",
+    "/celebrities/alan-cumming/",
+    "/celebrities/bella-hadid/",
+    "/celebrities/billie-eilish/",
+    "/celebrities/blake-lively/super-bowl-lviii-2024/",
+    "/celebrities/kiernan-shipka/",
+    "/celebrities/mia-goth/",
+    "/celebrities/rachel-zegler/",
+    "/celebrities/rebecca-romijn/",
+    "/celebrities/rosie-huntington-whiteley/",
+    "/celebrities/salma-hayek/",
+    "/pieces/gianvito-rossi-sofia-95-mules/"
   ],
   "redirects": [
     {
@@ -450,7 +463,7 @@
     },
     {
       "from": "/brands/roger-vivier/",
-      "to": "/celebrities/mia-goth/"
+      "to": "/brands/"
     },
     {
       "from": "/brands/sa-su-phi/",
@@ -1295,6 +1308,58 @@
     {
       "from": "/shows/wednesday/",
       "to": "/celebrities/jenna-ortega/"
+    },
+    {
+      "from": "/brands/andrea-wazen/",
+      "to": "/celebrities/gigi-hadid/"
+    },
+    {
+      "from": "/brands/dr-martens/",
+      "to": "/celebrities/glenn-close/"
+    },
+    {
+      "from": "/celebrities/alan-cumming/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/bella-hadid/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/billie-eilish/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/blake-lively/super-bowl-lviii-2024/",
+      "to": "/celebrities/blake-lively/"
+    },
+    {
+      "from": "/celebrities/kiernan-shipka/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/mia-goth/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/rachel-zegler/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/rebecca-romijn/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/rosie-huntington-whiteley/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/celebrities/salma-hayek/",
+      "to": "/celebrities/"
+    },
+    {
+      "from": "/pieces/gianvito-rossi-sofia-95-mules/",
+      "to": "/celebrities/jennifer-lawrence/"
     }
   ]
 }

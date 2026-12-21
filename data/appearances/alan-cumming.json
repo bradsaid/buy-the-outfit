@@ -13,19 +13,21 @@
           "brand": "Dr. Martens",
           "name": "1B99 Quad boots",
           "color": "Black leather",
-          "price": "$249.99 (Dec 2026)",
-          "product_url": "https://www.zappos.com/p/unisex-dr-martens-1b99-quad/product/9926050",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.zappos.com/p/unisex-dr-martens-1b99-quad/product/9926050",
           "alt_urls": [],
-          "image_source": "https://m.media-amazon.com/images/I/71KouNcSgjL._SX700_.jpg",
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/gallery/best-celebrity-shoes-avengers-doomsday-premiere-photos-1239499206/",
-          "source_note": "Footwear News / WWD gallery, identified, Dec 2026; Cumming wore the 1B99 Quad boots at the Avengers: Doomsday premiere.",
+          "source_note": "Footwear News / WWD gallery, identified, Dec 2026; Cumming wore the 1B99 Quad boots at the Avengers: Doomsday premiere. Review (Dec 21): The source hedges (\"He appeared to be wearing\"), which is not an identification. Link kept as a candidate.",
           "source_quote": "He appeared to be wearing the Dr. Martens 1B99 Quad mid-calf lace-up boots in black, featuring a 14-eyelet profile, a thick platform sole and yellow welt stitching.",
           "source_where": "text",
           "sourced_on": "2026-12-21",
           "original_publisher": "Footwear News",
           "hedge_ok": "The Footwear News gallery caption names the Dr. Martens 1B99 Quad boots; the hedge is the caption's identification wording.",
-          "retailer": "Zappos"
+          "retailer": "Zappos",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source hedges (\"He appeared to be wearing\"), which is not an identification."
         }
       ]
     }

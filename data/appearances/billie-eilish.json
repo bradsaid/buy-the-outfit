@@ -13,18 +13,19 @@
           "brand": "Prada",
           "name": "distressed white pumps",
           "color": "Chalk White",
-          "price": "$1,690 (Dec 2026)",
-          "product_url": "https://www.prada.com/us/en/p/antiqued-leather-pumps/1I612O_V69_F0K74_F_A055",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.prada.com/us/en/p/antiqued-leather-pumps/1I612O_V69_F0K74_F_A055",
           "alt_urls": [],
-          "image_source": "https://www.prada.com/content/dam/pradabkg_products/1/1I6/1I612O/V69F0K74/1I612O_V69_F0K74_F_A055_SLR.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1200.1200.jpg",
-          "status": "confirmed",
+          "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/billie-eilish-distressed-prada-pumps-movie-premiere-1238945846/",
-          "source_note": "Footwear News, May 7, 2026, Los Angeles premiere of Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D), Village Theatre",
+          "source_note": "Footwear News, May 7, 2026, Los Angeles premiere of Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D), Village Theatre. Review (Dec 21): The source says only \"white pumps from the Prada fall 2026 collection\" and names no model. Link kept as a candidate.",
           "source_quote": "The singer stepped out in a pair of white pumps from the Prada fall 2026 collection, that featured an elongated pointed toe, with intentionally distressed and scuffed detailing throughout.",
-          "link_status": "live",
           "checked_on": "2026-12-18",
           "checked_by": "script",
-          "sourced_on": "2026-12-18"
+          "sourced_on": "2026-12-18",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source says only \"white pumps from the Prada fall 2026 collection\" and names no model."
         }
       ]
     }

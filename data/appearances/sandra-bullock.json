@@ -40,18 +40,19 @@
           "brand": "Givenchy",
           "name": "Pompom heeled sandals in patent leather and knit",
           "color": "Black patent leather",
-          "price": "$1,790 (Dec 2026)",
-          "product_url": "https://www.givenchy.com/us/en-US/pompom-heeled-sandals-in-patent-leather-and-knit/BE30DME2KH-001.html",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.givenchy.com/us/en-US/pompom-heeled-sandals-in-patent-leather-and-knit/BE30DME2KH-001.html",
           "alt_urls": [],
-          "image_source": "https://coveti.com/wp-content/uploads/2026/11/Givenchy-Black-Pompom-Heeled-Sandals-in-Patent-Leather-and-Knit-with-Back-Pompom-Coveti.jpg",
-          "status": "confirmed",
+          "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/sandra-bullock-t-strap-fall-shoe-trend-1239165479/",
-          "source_note": "Footwear News, Sandra Bullock T-strap heels at the Practical Magic 2 European premiere, London, August 26, 2026",
+          "source_note": "Footwear News, Sandra Bullock T-strap heels at the Practical Magic 2 European premiere, London, August 26, 2026. Review (Dec 21): The source says only \"Givenchy T-strap heels\" and names no model. Link kept as a candidate.",
           "source_quote": "She paired the trendy dress with a pair of Givenchy T-strap heels, also from Sarah Burton’s fall 2026 collection. The black patent leather high heel sandal featured a prominent, voluminous pompom and fringe trim at the heel.",
-          "link_status": "live",
           "checked_on": "2026-12-18",
           "checked_by": "script",
-          "sourced_on": "2026-12-18"
+          "sourced_on": "2026-12-18",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source says only \"Givenchy T-strap heels\" and names no model."
         }
       ]
     }

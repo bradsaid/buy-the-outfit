@@ -9,8 +9,7 @@
       "summary": "Wore pointed-toe black Andrea Wazen Demi heels with a Rodarte plaid and lace two-piece",
       "items": [
         {
-          "status": "confirmed",
-          "link_status": "live",
+          "status": "identified",
           "checked_on": "2026-12-18",
           "checked_by": "script",
           "sourced_on": "2026-12-18",
@@ -19,12 +18,14 @@
           "brand": "Andrea Wazen",
           "name": "Demi Heels",
           "color": "Black Patent",
-          "price": "$370 (Dec 2026)",
-          "product_url": "https://andreawazen.com/products/demi-patent-105-black",
-          "image_source": "https://cdn.shopify.com/s/files/1/0757/7613/1305/files/demipatentblackcp.jpg?v=1761205549",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://andreawazen.com/products/demi-patent-105-black",
           "source": "https://www.thefashionspot.com/fashion-news/966004-kiernan-shipka-tiny-see-through-lace-top-rodarte-idiots-premiere",
-          "source_note": "theFashionSpot, Aug 2026, Kiernan Shipka at the Idiots premiere in Los Angeles",
-          "source_quote": "Shipka finished the look with pointed-toe black Andrea Wazen Demi heels."
+          "source_note": "theFashionSpot, Aug 2026, Kiernan Shipka at the Idiots premiere in Los Angeles. Review (Dec 21): The source says \"Demi heels\" with no material or heel height; the Demi patent 105 was our pick. Link kept as a candidate.",
+          "source_quote": "Shipka finished the look with pointed-toe black Andrea Wazen Demi heels.",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source says \"Demi heels\" with no material or heel height; the Demi patent 105 was our pick."
         }
       ]
     }

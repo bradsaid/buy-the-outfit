@@ -12,7 +12,6 @@
         {
           "alt_urls": [],
           "status": "identified",
-          "link_status": "live",
           "checked_on": "2026-12-19",
           "checked_by": "script",
           "sourced_on": "2026-12-19",
@@ -21,12 +20,14 @@
           "brand": "René Caovilla",
           "name": "Cleo sandals",
           "color": "Black",
-          "price": "$1,870 (Dec 2026)",
-          "product_url": "https://us.renecaovilla.com/us/en/shoes/sandals/cleo-black-sandal-105-black-C12538R001105V050.html",
-          "image_source": "https://us.renecaovilla.com/dw/image/v2/BGRP_PRD/on/demandware.static/-/Sites-46/default/dw67e0a08a/images/zoom/C12538R001105_V050_1.jpg?sw=800&sh=800&sm=fit",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://us.renecaovilla.com/us/en/shoes/sandals/cleo-black-sandal-105-black-C12538R001105V050.html",
           "source": "https://wwd.com/footwear-news/shoe-trends/gallery/best-celebrity-shoes-avengers-doomsday-premiere-photos-1239499206/",
-          "source_note": "Footwear News, Avengers: Doomsday premiere shoes gallery, Rebecca Romijn, December 14, 2026",
-          "source_quote": "Rebecca Romijn at the World Premiere Of Marvel Studios’ “Avengers: Doomsday” held at the Intuit Dome on Dec. 14, 2026 in Los Angeles. She wore Rene Caovilla Cleo sandals in black."
+          "source_note": "Footwear News, Avengers: Doomsday premiere shoes gallery, Rebecca Romijn, December 14, 2026. Review (Dec 21): The source names the Cleo with no heel height; the 105 mm was our pick. Link kept as a candidate.",
+          "source_quote": "Rebecca Romijn at the World Premiere Of Marvel Studios’ “Avengers: Doomsday” held at the Intuit Dome on Dec. 14, 2026 in Los Angeles. She wore Rene Caovilla Cleo sandals in black.",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source names the Cleo with no heel height; the 105 mm was our pick."
         }
       ]
     }

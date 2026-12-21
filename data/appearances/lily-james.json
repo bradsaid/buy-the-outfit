@@ -9,8 +9,7 @@
       "summary": "Wore a custom beige linen Miu Miu minidress with silver crystal trim and feathered hem, with silver Miu Miu buckled metallic leather slingback pumps",
       "items": [
         {
-          "status": "confirmed",
-          "link_status": "live",
+          "status": "identified",
           "checked_on": "2026-12-18",
           "checked_by": "script",
           "sourced_on": "2026-12-18",
@@ -19,12 +18,14 @@
           "brand": "Miu Miu",
           "name": "Buckled Metallic Leather Slingback Pumps",
           "color": "Silver",
-          "price": "$1,290 (Dec 2026)",
-          "product_url": "https://www.modaoperandi.com/women/p/miu-miu/formale-decolette/656385",
-          "image_source": "https://cdn.modaoperandi.com/assets/images/products/1012762/656385/large_miu-miu-silver-formale-decolette.jpg",
+          "price": null,
+          "product_url": null,
+          "candidate_url": "https://www.modaoperandi.com/women/p/miu-miu/formale-decolette/656385",
           "source": "https://wwd.com/footwear-news/shoe-trends/lily-james-metallic-miu-miu-slingbacks-2026-fashion-awards-1239472499/",
-          "source_note": "Footwear News, Dec 2026, Lily James at the 2026 Fashion Awards in London",
-          "source_quote": "James was outfitted in Miu Miu from head to toe for the occasion. For fans of the Prada subsidiary, her shoes were instantly recognizable as a Miu Miu design: the slingback pumps stand out thanks to three thin buckled straps arranged at different angles across the foot. Another buckle is featured on the slingback strap wrapping around the ankle, and a stiletto heel elevates the set; meanwhile, a classic pointed toe adds sharpness to the look in front. James wore a silver version of Miu Miu’s buckled slingback, though it’s been made in a variety of colors."
+          "source_note": "Footwear News, Dec 2026, Lily James at the 2026 Fashion Awards in London. Review (Dec 21): The source says only \"buckled slingback\" and names no model. Link kept as a candidate.",
+          "source_quote": "James was outfitted in Miu Miu from head to toe for the occasion. For fans of the Prada subsidiary, her shoes were instantly recognizable as a Miu Miu design: the slingback pumps stand out thanks to three thin buckled straps arranged at different angles across the foot. Another buckle is featured on the slingback strap wrapping around the ankle, and a stiletto heel elevates the set; meanwhile, a classic pointed toe adds sharpness to the look in front. James wore a silver version of Miu Miu’s buckled slingback, though it’s been made in a variety of colors.",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: The source says only \"buckled slingback\" and names no model."
         }
       ]
     },
