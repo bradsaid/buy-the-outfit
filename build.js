@@ -530,13 +530,14 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
   function cardRows(items, n = 7) {
     // Prefer confirmed, shoppable pieces with a known color and a specific name (not just "Jacket").
     const score = (it) => (it.status === 'confirmed' ? 0 : it.status === 'identified' ? 0.6 : 1.5) + (it.shop ? 0 : 0.4)
-      + (it.color ? 0 : 1) + (String(it.name).trim().split(/\s+/).length < 2 ? 1 : 0) + (/\(/.test(it.name) ? 0.3 : 0);
-    const sorted = items.filter((it) => it.brandName && it.name).slice().sort((a, b) => score(a) - score(b));
+      + (it.color ? 0 : 1) + (String(it.name).trim().split(/\s+/).length < 2 ? 1 : 0) + (/\(/.test(it.name) ? 0.3 : 0) + (it.brandName ? 0 : 2);
+    // A piece with no known brand still fills a row (after the branded ones), so a page of unbranded pieces has a card that lists them.
+    const sorted = items.filter((it) => it.name).slice().sort((a, b) => score(a) - score(b));
     const picked = [], cats = new Set();
     for (const it of sorted) if (picked.length < n && !cats.has(it.category)) { picked.push(it); cats.add(it.category); }
     for (const it of sorted) if (picked.length < n && !picked.includes(it)) picked.push(it);
     // A close-match photo shows the lookalike, so the pin must caption it as the lookalike, not as the piece worn.
-    return picked.map((it) => ({ brand: it.brandName, name: it.name, sw: swatchOf(it.color), img: it.img && it.img.image ? it.img.image : null,
+    return picked.map((it) => ({ brand: it.brandName || "", name: it.name, sw: swatchOf(it.color), img: it.img && it.img.image ? it.img.image : null,
       close: it.imgIsClose && it.closeMatch ? { brand: it.closeMatch.brand || it.closeMatch.retailer || "", name: it.closeMatch.name || "" } : null }));
   }
   // Pins show real product photos. Pieces here are already the ones on the page (listed:false never
@@ -1071,7 +1072,7 @@ ${appearances.length ? `<section class="wrap block">
     if (title.length > 62) title = `${possessive(c.name)} Outfits`;
     const hasPressTour = c.appearances.some((a) => a.tour || a.kind === 'press tour');
     if (hasPressTour && !/press tour/i.test(title) && `${title} · Press Tour`.length <= 60) title = `${title} · Press Tour`;
-    let description = `What ${c.name} wore in ${celebSources(c, 4)}: ${plural(c.items.length, 'piece')} with sources${tb.length ? `, from ${listify(tb.slice(0, 3).map((x) => x.b.name))} and more` : ''}, and where to buy them.`;
+    let description = `What ${c.name} wore in ${celebSources(c, 4)}: ${plural(c.items.length, 'piece')} with sources${tb.length ? `, from ${listify(tb.slice(0, 3).map((x) => x.b.name))} and more` : ''}${buyTail(c.items, ', and where to buy them', ', and close matches to get the look')}.`;
     if (hasPressTour && !/press tour/i.test(title) && !/press tour/i.test(description)) description = `Press tour outfits. ${description}`;
     const bio = bioParts(c.bio);
     page({
@@ -1139,7 +1140,7 @@ ${appearances.length ? `<section class="wrap block">
       title,
       description: (() => {
         // Up to 3 pieces, fewer if the description would run past 160 characters.
-        const tail = a.buyable ? 'with sources and where to buy each piece' : 'with the source for each piece';
+        const tail = a.buyable ? 'with sources and where to buy each piece' : a.items.some((it) => it.closeShop) ? 'with the source for each piece and close matches to get the look' : 'with the source for each piece';
         const when = a.date ? ` (${fmtDate(a.date)})` : '';
         for (let n = Math.min(3, pieces.length); n >= 1; n--) {
           const d = `What ${c.name} wore to ${a.event}${when}: ${listify(pieces.slice(0, n))}${a.items.length > n ? ' and more' : ''}, ${tail}.`;
@@ -1233,7 +1234,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
       body: `<section class="wrap page-head">
   <p class="eyebrow">${esc([t.kindLabel, t.network, t.years].filter(Boolean).join(' · '))}</p>
   <h1><em>${esc(t.title)}</em> outfits</h1>
-  <p class="lede">What ${listify(whoHtml)} ${who.length > 1 ? 'wear' : 'wears'} in <em>${esc(t.title)}</em>, ${t.film ? 'scene by scene' : 'episode by episode'}, with where to buy each piece. ${designerLine(t)}</p>
+  <p class="lede">What ${listify(whoHtml)} ${who.length > 1 ? 'wear' : 'wears'} in <em>${esc(t.title)}</em>, ${t.film ? 'scene by scene' : 'episode by episode'}${buyTail(t.items, ', with where to buy each piece', ', with close matches to get the look')}. ${designerLine(t)}</p>
   ${titleTour ? `<p class="meta-line"><a href="${u(titleTour.url)}">${esc(t.title)} press tour outfits</a></p>` : ''}
   ${shopStrip(t.items)}
   ${t.summary ? `<p>${esc(t.summary)}</p>` : ''}
@@ -1268,7 +1269,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
     page({
       path: ch.url,
       title,
-      description: `Every sourced piece ${ch.celeb.name} wears as ${ch.name} in ${t.title}: ${plural(ch.items.length, 'piece')}${topBrands(ch.items).length ? ` from ${listify(topBrands(ch.items).slice(0, 3).map((x) => x.b.name))} and more` : ''}, with where to buy each.`,
+      description: `Every sourced piece ${ch.celeb.name} wears as ${ch.name} in ${t.title}: ${plural(ch.items.length, 'piece')}${topBrands(ch.items).length ? ` from ${listify(topBrands(ch.items).slice(0, 3).map((x) => x.b.name))} and more` : ''}${buyTail(ch.items, ', with where to buy each', ', with close matches to get the look')}.`,
       crumbs: [{ name: t.film ? 'Movies' : 'TV Shows', path: t.film ? '/movies/' : '/shows/' }, { name: t.title, path: t.url }, { name: ch.name, path: ch.url }],
       shopping: true,
       lastmod: lastmodOf(ch.items),
@@ -1292,7 +1293,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
     page({
       path: e.url,
       title: `${t.title} Season ${e.season} Episode ${e.episode} Outfits`.length <= 60 ? `${t.title} Season ${e.season} Episode ${e.episode} Outfits` : `${t.title} S${e.season}E${e.episode} Outfits`,
-      description: `What ${listify(chars)} ${chars.length > 1 ? 'wear' : 'wears'} in ${t.title} season ${e.season}, episode ${e.episode}${e.episode_title ? ` ("${e.episode_title}")` : ''}: ${plural(e.items.length, 'sourced piece')}, with where to buy each.`,
+      description: `What ${listify(chars)} ${chars.length > 1 ? 'wear' : 'wears'} in ${t.title} season ${e.season}, episode ${e.episode}${e.episode_title ? ` ("${e.episode_title}")` : ''}: ${plural(e.items.length, 'sourced piece')}${buyTail(e.items, ', with where to buy each', ', with close matches to get the look')}.`,
       crumbs: [{ name: 'TV Shows', path: '/shows/' }, { name: t.title, path: t.url }, { name: `Season ${e.season}, Episode ${e.episode}`, path: e.url }],
       shopping: true,
       lastmod: lastmodOf(e.items),
@@ -1307,7 +1308,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
       body: `<section class="wrap page-head">
   <p class="eyebrow">${esc(t.title)} · ${esc(epLabel(e.looks[0]) || '')}</p>
   <h1><em>${esc(t.title)}</em> season ${e.season}, episode ${e.episode} outfits</h1>
-  <p class="lede">${plural(e.items.length, 'piece')} worn by ${esc(listify(e.looks.map((l) => l.celeb ? `${l.celeb.name} as ${l.character}` : l.character).filter((x, i, a) => a.indexOf(x) === i)))} in this episode, each with its source and where to buy it.</p>
+  <p class="lede">${plural(e.items.length, 'piece')} worn by ${esc(listify(e.looks.map((l) => l.celeb ? `${l.celeb.name} as ${l.character}` : l.character).filter((x, i, a) => a.indexOf(x) === i)))} in this episode, each with its source${buyTail(e.items, " and where to buy it", " and a close match where we found one")}.</p>
   <p class="meta-line">${statLine(e.items)}</p>
   ${epNav}
 </section>
@@ -1336,7 +1337,7 @@ ${epNav}</div>`,
     page({
       path: tp.url,
       title: `${tp.name} Press Tour Outfits`,
-      description: `${plural(tp.looks.length, 'look')} from ${/^the\s/i.test(tp.name) ? tp.name : `the ${tp.name}`} press tour: what ${listify(tp.people.map((c) => c.name))} wore to premieres, press days and appearances, with sources and where to buy each piece.`,
+      description: `${plural(tp.looks.length, 'look')} from ${/^the\s/i.test(tp.name) ? tp.name : `the ${tp.name}`} press tour: what ${listify(tp.people.map((c) => c.name))} wore to premieres, press days and appearances, with sources${buyTail(tp.items, " and where to buy each piece", " and close matches to get the look")}.`,
       crumbs: [{ name: 'Press tours', path: '/press-tours/' }, { name: tp.name, path: tp.url }],
       shopping: true,
       lastmod: lastmodOf(tp.items),
@@ -1397,7 +1398,7 @@ ${epNav}</div>`,
     page({
       path: b.url,
       title: byTitle.length && !offScreen ? `${b.name} On Screen: Pieces Worn in TV and Film` : `${b.name}: Pieces Worn by Celebrities`,
-      description: `${plural(b.items.length, `${b.name} piece`)} worn by ${listify(people.map((c) => c.name))} in ${listify(where)}, with sources and where to buy.`,
+      description: `${plural(b.items.length, `${b.name} piece`)} worn by ${listify(people.map((c) => c.name))} in ${listify(where)}, with sources${buyTail(b.items, " and where to buy", " and close matches")}.`,
       crumbs: [{ name: 'Brands', path: '/brands/' }, { name: b.name, path: b.url }],
       shopping: true,
       noindex: !b.indexable,
