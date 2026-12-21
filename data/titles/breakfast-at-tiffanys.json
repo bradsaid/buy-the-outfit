@@ -4,7 +4,10 @@
   "type": "film",
   "years": "1961",
   "network": "Paramount Pictures",
-  "costume_designers": ["Edith Head", "Hubert de Givenchy"],
+  "costume_designers": [
+    "Edith Head",
+    "Hubert de Givenchy"
+  ],
   "costume_source": "https://www.instyle.com/audrey-hepburn-breakfast-at-tiffanys-black-givenchy-dress-11914267",
   "wikipedia": "https://en.wikipedia.org/wiki/Breakfast_at_Tiffany%27s_(film)",
   "looks": [
@@ -20,7 +23,7 @@
           "category": "sunglasses",
           "brand": "Oliver Goldsmith",
           "name": "Manhattan sunglasses",
-          "color": "Dark Tortoiseshell",
+          "color": null,
           "price": "$500 (Dec 2026)",
           "product_url": "https://us.olivergoldsmith.com/products/manhattan",
           "alt_urls": [],
@@ -39,7 +42,7 @@
           "category": "dress",
           "brand": "Givenchy",
           "name": "Black boatneck dress",
-          "color": "Black Satin",
+          "color": "Black",
           "price": null,
           "product_url": null,
           "status": "custom",
@@ -109,7 +112,7 @@
           "category": "coat",
           "brand": null,
           "name": "Trench coat",
-          "color": "Beige",
+          "color": null,
           "price": null,
           "product_url": null,
           "status": "identified",

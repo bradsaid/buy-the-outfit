@@ -542,6 +542,8 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
   // Pins show real product photos. Pieces here are already the ones on the page (listed:false never
   // reaches this list). If any of them has a photo, the pin shows only those. A row with no photo
   // is used only when none of the listed pieces has one.
+  // What a card may promise: a store for the piece itself, a close match, or neither.
+  const buyTail = (items, exact, look) => ((items || []).some((it) => it.shop) ? exact : (items || []).some((it) => it.closeShop) ? look : "");
   function pinRows(items, n = 6) {
     const ranked = cardRows(items, Math.max(n, (items || []).length));
     const photos = ranked.filter((r) => r.img);
@@ -1084,9 +1086,9 @@ ${appearances.length ? `<section class="wrap block">
         const named = listedPieceAlt(c.items);
         return {
           key: `celeb-${c.slug}`, eyebrow: both ? 'On screen and off' : c.titleList.length ? 'On-screen wardrobe' : 'Public appearances', title: c.name,
-          sub: `Outfits from ${celebSources(c)}, and where to buy them`,
+          sub: `Outfits from ${celebSources(c)}${buyTail(c.items, ", and where to buy them", ", and how to get the look")}`,
           listHead: `${plural(c.items.length, 'sourced piece')}`, rows: cardRows(c.items), pinRows: shown,
-          alt: `${possessive(c.name)} outfits from ${celebSources(c)}${named ? `: ${named}` : ''}, with where to buy them`,
+          alt: `${possessive(c.name)} outfits from ${celebSources(c)}${named ? `: ${named}` : ''}${buyTail(c.items, ", with where to buy them", ", with close matches to get the look")}`,
         };
       })(),
       jsonld: [collectionLd(`${possessive(c.name)} outfits`, c.url, { about: personLd(c), primaryImageOfPage: imageLd(portraitFor(c.slug)) || undefined, mainEntity: itemListLd(c.items, c.url) })],
@@ -1153,9 +1155,9 @@ ${appearances.length ? `<section class="wrap block">
         const named = listedPieceAlt(a.items) || listify(pieces);
         return {
           key: `look-${c.slug}-${a.id}`, eyebrow: a.date ? fmtDate(a.date) : 'Public appearance', title: c.name,
-          sub: `At ${ev}: what was worn, and where to buy each piece`,
+          sub: `At ${ev}: what was worn${buyTail(a.items, ", and where to buy each piece", ", and how to get the look")}`,
           listHead: plural(a.items.length, 'sourced piece'), rows: cardRows(a.items), pinRows: shown,
-          alt: `${c.name} at ${a.event}: ${named}, with where to buy them`,
+          alt: `${c.name} at ${a.event}: ${named}${buyTail(a.items, ", with where to buy them", ", with close matches to get the look")}`,
         };
       })(),
       jsonld: [collectionLd(`${c.name} at ${a.event}`, a.url, {
@@ -1223,9 +1225,9 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
       card: {
         key: `${t.film ? 'movie' : 'show'}-${t.slug}`, eyebrow: [t.kindLabel, t.network].filter(Boolean).join(' · '),
         title: `${t.title} outfits`, titleHtml: `<em>${esc(t.title)}</em> outfits`,
-        sub: `What ${listify(t.characters.map((ch) => ch.name.split(' ')[0]))} ${t.characters.length > 1 ? 'wear' : 'wears'}, and where to buy it`,
+        sub: `What ${listify(t.characters.map((ch) => ch.name.split(' ')[0]))} ${t.characters.length > 1 ? 'wear' : 'wears'}${buyTail(t.items, ", and where to buy it", ", and how to get the look")}`,
         listHead: `${plural(t.items.length, 'sourced piece')}`, rows: cardRows(t.items), pinRows: pinRows(t.items),
-        alt: `${t.title} outfits: what ${listify(who)} ${who.length > 1 ? 'wear' : 'wears'}, and where to buy it`,
+        alt: `${t.title} outfits: what ${listify(who)} ${who.length > 1 ? 'wear' : 'wears'}${buyTail(t.items, ", and where to buy it", ", with close matches to get the look")}`,
       },
       jsonld: [collectionLd(`${t.title} outfits`, t.url, { about: workLd(t), mainEntity: itemListLd(t.items, t.url) })],
       body: `<section class="wrap page-head">
