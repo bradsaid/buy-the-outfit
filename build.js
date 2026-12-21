@@ -293,7 +293,7 @@ function build() {
       item.closeMatch = !item.shop && cm && isHttp(cm.product_url) ? cm : null;
       item.closeShop = item.closeMatch ? item.closeMatch.product_url : null;
       item.closeLink = item.closeShop ? linker.link(item.closeShop) : null;
-      if (item.closeMatch && !item.img) item.img = imageFor(item.closeShop);
+      if (item.closeMatch && !item.img) { item.img = imageFor(item.closeShop); item.imgIsClose = !!item.img; }
       item.filmPiece = !!(look.title && look.title.film);
       item.query = similarQuery(it, it.department || dept);
       item.amazon = amazonSearch(item.query);
@@ -535,7 +535,9 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
     const picked = [], cats = new Set();
     for (const it of sorted) if (picked.length < n && !cats.has(it.category)) { picked.push(it); cats.add(it.category); }
     for (const it of sorted) if (picked.length < n && !picked.includes(it)) picked.push(it);
-    return picked.map((it) => ({ brand: it.brandName, name: it.name, sw: swatchOf(it.color), img: it.img && it.img.image ? it.img.image : null }));
+    // A close-match photo shows the lookalike, so the pin must caption it as the lookalike, not as the piece worn.
+    return picked.map((it) => ({ brand: it.brandName, name: it.name, sw: swatchOf(it.color), img: it.img && it.img.image ? it.img.image : null,
+      close: it.imgIsClose && it.closeMatch ? { brand: it.closeMatch.brand || it.closeMatch.retailer || "", name: it.closeMatch.name || "" } : null }));
   }
   // Pins show real product photos. Pieces here are already the ones on the page (listed:false never
   // reaches this list). If any of them has a photo, the pin shows only those. A row with no photo
@@ -544,7 +546,7 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
     const ranked = cardRows(items, Math.max(n, (items || []).length));
     const photos = ranked.filter((r) => r.img);
     const picked = photos.length ? photos.slice(0, n) : ranked.slice(0, Math.min(5, ranked.length));
-    return picked.map(({ brand, name, img }) => ({ brand, name, img: photos.length ? img : null }));
+    return picked.map(({ brand, name, img, close }) => ({ brand, name, img: photos.length ? img : null, ...(photos.length && close ? { close } : {}) }));
   }
   // Alt text names listed pieces only. Items passed in are already the ones on the page.
   function listedPieceAlt(items) {

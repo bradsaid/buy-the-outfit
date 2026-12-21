@@ -95,6 +95,8 @@ function photoSrc(rel) {
 function pinFigure(r) {
   const src = photoSrc(r.img);
   if (!src) return '';
+  // A close-match photo is captioned with the lookalike's own brand and name, and says what it stands in for.
+  if (r.close) return `<figure><div class="ph"><img src="${esc(src)}" alt=""><span class="cm">Close match</span></div><figcaption><span class="b">${esc(r.close.brand)}</span><span class="n">${esc(r.close.name)}</span><span class="for">For ${esc([r.brand, r.name].filter(Boolean).join(" "))}</span></figcaption></figure>`;
   return `<figure><div class="ph"><img src="${esc(src)}" alt=""></div><figcaption><span class="b">${esc(r.brand)}</span><span class="n">${esc(r.name)}</span></figcaption></figure>`;
 }
 function pin(c) {
@@ -126,6 +128,9 @@ h1 { font-size: ${titleSize}px; margin-top: 14px; }
 .grid .ph { flex: 1 1 auto; min-height: 0; background: #fffdf9; border: 1px solid #e4dccf; position: relative; overflow: hidden; }
 .grid .ph img { position: absolute; inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); object-fit: contain; object-position: center; }
 .grid figcaption { flex: none; padding-top: 8px; }
+.grid .cm { position: absolute; left: 0; top: 0; background: #1b1714; color: #f6f1ea; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 6px 10px; }
+.grid .for { display: block; font-size: 15px; color: #6b635b; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.grid figure:has(.cm) .n { -webkit-line-clamp: 1; }
 .grid .b { display: block; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: ${n > 4 ? 14 : 16}px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .grid .n { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-family: 'Bodoni Moda', serif; font-size: ${n > 4 ? 24 : 28}px; line-height: 1.15; margin-top: 2px; }
 .rows { list-style: none; margin: 36px 0 0; padding: 0; }
@@ -145,7 +150,7 @@ h1 { font-size: ${titleSize}px; margin-top: 14px; }
   ${c.sub ? `<p class="sub">${esc(c.sub)}</p>` : ''}
   ${c.listHead ? `<p class="count">${esc(c.listHead)}</p>` : ''}
   ${body}
-  <div class="cta"><span>${esc(c.cta || 'Where to buy every piece')}</span>${host ? `<span class="url">${esc(host)}</span>` : ''}</div>
+  <div class="cta"><span>${esc(c.cta || (drawn.length && drawn.every((r) => r.close) ? 'Get the look' : 'Where to buy every piece'))}</span>${host ? `<span class="url">${esc(host)}</span>` : ''}</div>
 </div>`;
 }
 
