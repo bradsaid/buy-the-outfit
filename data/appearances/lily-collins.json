@@ -327,16 +327,18 @@
           "name": "Flamenca",
           "color": "White leather",
           "price": null,
-          "product_url": "https://souliers-martinez.com/en-us/products/flamenca-white-leather-ballerina",
-          "link_status": "live",
+          "product_url": null,
+          "candidate_url": "https://souliers-martinez.com/en-us/products/flamenca-white-leather-ballerina",
           "checked_on": "2026-12-12",
           "checked_by": "human",
           "alt_urls": [],
           "status": "identified",
           "source": "https://wwd.com/footwear-news/shoe-trends/lily-collins-souliers-martinez-ballet-flats-wimbledon-1237979310/",
-          "source_note": "Footwear News, identified as the white leather Souliers Martinez Flamenca Mary Janes, Jul 2025; Marie Claire (Jun 2026) links the white Flamenca flats in its text",
+          "source_note": "Footwear News, identified as the white leather Souliers Martinez Flamenca Mary Janes, Jul 2025; Marie Claire (Jun 2026) links the white Flamenca flats in its text. Review (Dec 21): Souliers Martinez is on the list of stores that do not sell in US dollars, and its page answered 429 twice on Dec 21, so the currency of the /en-us/ page could not be confirmed. Link kept as a candidate.",
           "source_quote": "A closer look at Lily Collin’s Souliers Martinez Flamenca Ballerina Flats worn at Wimbledon on Sunday.",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "listed": false,
+          "unlisted_reason": "Review 2026-12-21: Souliers Martinez is on the list of stores that do not sell in US dollars, and its page answered 429 twice on Dec 21, so the currency of the /en-us/ page could not be confirmed."
         },
         {
           "category": "dress",
