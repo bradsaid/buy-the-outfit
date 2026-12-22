@@ -21,6 +21,8 @@
 //     set brand_in_link to that link; it counts as the brand.
 //   name_in_link: when the text names the brand and links those words to the product's own page, set
 //     name_in_link to that link as it appears in the source; its address supplies the model words.
+//   amazon_seller: who sells the piece on its Amazon page (the brand or its official storefront), as a person read it there.
+//     Needed for any Amazon product_url or alt_url unless the source itself links that Amazon page (name_in_link).
 //   candidate_url: a link we found but can't yet tie to the source's words. Not shown on the site.
 'use strict';
 const fs = require('fs');
@@ -119,6 +121,10 @@ function checkItem(it, where, seen) {
   if (it.source_where && !/^(text|caption|credit_line|heading|shop_widget|brand|costume_designer)$/.test(it.source_where)) add('ERROR', w, `source_where "${it.source_where}" is not text, caption, credit_line, heading, brand, costume_designer or shop_widget`);
   if (it.price && !/^(US)?\$\s?\d/.test(String(it.price).trim())) add('ERROR', w, `currency_not_usd: price "${it.price}"`);
   for (const u of [it.product_url, ...(it.alt_urls || [])]) if (isHttp(u) && foreignStore(u)) add('ERROR', w, `currency_not_usd: store page for another country (${u})`);
+  // Amazon: only the exact product, sold by the brand or its official storefront. Either the source itself links
+  // that Amazon page (name_in_link) or amazon_seller records who sells it, as read on the page by a person.
+  for (const a of [it.product_url, ...(it.alt_urls || [])]) if (isHttp(a) && /amazon\./i.test(a) && !it.amazon_seller && !(isHttp(it.name_in_link) && /amazon\./i.test(it.name_in_link))) add('ERROR', w, `amazon_unverified: ${a} has no amazon_seller and is not the source's own link`);
+  if (it.close_match && isHttp(it.close_match.product_url) && /amazon\.|amzn\./i.test(it.close_match.product_url)) add('ERROR', w, `amazon_similar: a close match can't be an Amazon page (${it.close_match.product_url})`);
   if (it.close_match != null) {
     const cm = it.close_match;
     if (!cm || typeof cm !== 'object' || Array.isArray(cm)) add('ERROR', w, 'close_match must be an object');

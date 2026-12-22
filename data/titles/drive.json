@@ -41,19 +41,10 @@
           "product_url": null,
           "status": "identified",
           "source": "https://timeandtidewatches.com/hollywood-fake-watches-rolex-patek-kill-bill-drive/",
-          "source_note": "Time+Tide Watches, breakdown of Ryan Gosling's Drive wardrobe.",
+          "source_note": "Time+Tide Watches, breakdown of Ryan Gosling's Drive wardrobe. Review (Dec 21): Amazon close match removed (Fratelli Orsini Everyday Fratelli Orsini Men's Umberto Touch): Amazon is linked only for the exact product, never a similar item.",
           "source_quote": "But every element of Gosling’s get-up was deconstructed by eagle-eyed fashionistas determined to identify everything from his low-rise Acne jeans to his chocolate brown driving gloves (made by an LA brand called Gaspar apparently).",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Fratelli Orsini Everyday",
-            "name": "Fratelli Orsini Men's Umberto Touchscreen Lambskin Driving Gloves, Brown",
-            "color": "Chocolate Brown",
-            "price": "$169",
-            "retailer": "Amazon",
-            "product_url": "https://www.amazon.com/dp/B00E6FOZCO",
-            "image_source": "https://m.media-amazon.com/images/I/51FmfuKw8sL._AC_SL1200_.jpg"
-          }
+          "sourced_on": "2026-12-19"
         },
         {
           "category": "jeans",

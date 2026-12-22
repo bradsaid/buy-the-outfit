@@ -25,22 +25,20 @@
           "brand": "Coach",
           "name": "Empire 34 bag",
           "color": "Black",
-          "price": "$450 (Dec 2026)",
-          "product_url": "https://www.amazon.com/dp/B0DNKMQJP3",
+          "price": null,
+          "product_url": "https://www.coach.com/products/empire-carryall-bag-34/CCM57-B4%2FBK.html",
           "alt_urls": [
-            "https://www.coach.com/products/empire-carryall-bag-34/CCM57-B4%2FBK.html",
             "https://www.fwrd.com/product-coach-glazed-leather-empire-carryall-34-bag-in-black/COAH-WY54/"
           ],
           "status": "identified",
           "source": "https://www.grazia.my/fashion/the-devil-wears-prada-2-is-finally-here-heres-all-the-exact-outfits/",
-          "source_note": "Grazia (Hitanshi Kamdar), May 2026: Coach Empire Carryall 34 with the black Khaite maxi; Marie Claire (Aug 2025) and Harper's Bazaar (Aug 2025) also name Coach's glazed-leather Empire Carryall",
+          "source_note": "Grazia (Hitanshi Kamdar), May 2026: Coach Empire Carryall 34 with the black Khaite maxi; Marie Claire (Aug 2025) and Harper's Bazaar (Aug 2025) also name Coach's glazed-leather Empire Carryall. Review (Dec 21): the Amazon listing B0DNKMQJP3 was the shop link with no record of who sells it or its color, so the link is Coach's own page again (coach.com answered 403 to our script).",
           "source_quote": "Presumably dressed for a funeral, Hathaway sported a pintucked maxi from Khaite, styled with tailored black coat, slingback heels and the Coach Empire Caryall 34 bag.",
-          "checked_on": "2026-12-20",
-          "checked_by": "human",
+          "checked_on": "2026-12-21",
+          "checked_by": "script",
           "sourced_on": "2026-12-12",
           "image_key": "https://www.bloomingdales.com/shop/product/coach-glazed-empire-34-medium-leather-carryall-top-handle-bag?ID=5430903",
-          "link_status": "live",
-          "retailer": "Amazon"
+          "link_status": "unchecked_blocked"
         },
         {
           "category": "dress",

@@ -58,22 +58,14 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://nz.news.yahoo.com/shop-kate-hudsons-officewear-wardrobe-160100232.html",
-          "source_note": "Harper's Bazaar UK (Hannah Thompson, via Yahoo NZ), identified, Mar 2025; the text links this Revolve listing (item JENR-WL147) under the heading \"The gold earrings\"",
+          "source_note": "Harper's Bazaar UK (Hannah Thompson, via Yahoo NZ), identified, Mar 2025; the text links this Revolve listing (item JENR-WL147) under the heading \"The gold earrings\". Review (Dec 21): Amazon close match removed (Jenny Bird U-Link Earrings): Amazon is linked only for the exact product, never a similar item.",
           "source_quote": "Isla displays a covetable array of jewellery throughout the series, and this pair of large link earrings by Jenny Bird is a sleek staple, with the character wearing them with multiple outfits in episode one.",
           "source_where": "text",
           "sourced_on": "2026-12-13",
           "original_publisher": "Harper's Bazaar UK",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "image_key": "https://www.revolve.com/dp/JENR-WL147/",
-          "close_match": {
-            "brand": "Jenny Bird",
-            "name": "U-Link Earrings",
-            "color": "High Polish Gold",
-            "price": "$138",
-            "retailer": "Amazon",
-            "product_url": "https://www.amazon.com/dp/B0DM787KPB"
-          }
+          "image_key": "https://www.revolve.com/dp/JENR-WL147/"
         }
       ]
     },

@@ -1,6 +1,6 @@
 # Celeb Outfit List (celeboutfitlist.com)
 
-A static site listing what actors wore in their TV shows, films and public appearances. Every piece links its source, carries a label for how sure the identification is, and links to a store (or a "similar on Amazon" search), with the store's own product photo.
+A static site listing what actors wore in their TV shows, films and public appearances. Every piece links its source, carries a label for how sure the identification is, and links to a store when the source names the exact piece, with the store's own product photo.
 
 People are built out one at a time, from the roster in `data/roster.json`. The steps, briefs and lessons so far are in [docs/PROCESS.md](docs/PROCESS.md).
 
@@ -46,9 +46,9 @@ Rules:
 - **`alt_urls`** lists the same piece at other stores. The photo script tries them when the main store refuses, and the first that works becomes the shop link.
 - **`color_sold_out: true`** means the store still sells the piece, but not in the color worn: the link stays, the photo is hidden and the card says so.
 - **`image_source`** (rare) is a product photo address copied from the store page by hand, for stores that refuse scripts.
-- **`similar`** (optional) overrides the Amazon search text. Otherwise the build makes one from the color, style words in the name and the category.
+- **`similar`** (optional) overrides the search text on the private review page (`reports/data-review.html`). Otherwise the build makes one from the color, style words in the name and the category. The site itself never shows an Amazon search.
 - **No photos of actors**: no stills, screenshots, paparazzi, agency, Instagram or red-carpet shots. Photos are the brand's or store's own product shots.
-- **Amazon** is allowed only for the exact product: the same brand, the same product and colorway, sold by the brand or its official Amazon storefront. Do not link an Amazon search or a similar item. `amazon_tag` is `celeboutfitlist-20`. Product links are `https://www.amazon.com/dp/ASIN?tag=celeboutfitlist-20`.
+- **Amazon** is allowed only for the exact product: the same brand, the same product and colorway, sold by the brand or its official Amazon storefront. Do not link an Amazon search or a similar item, and never use Amazon as a close match. An Amazon link needs `amazon_seller` (who sells it, read on the page by a person) unless the source itself links that Amazon page; `check-research` enforces both. `amazon_tag` is `celeboutfitlist-20`. Product links are `https://www.amazon.com/dp/ASIN?tag=celeboutfitlist-20`.
 - Thumbnails must be a picture of the product. Solid color or pattern thumbnails are not allowed. It must be an actual picture of the product. A piece with no product photo shows no thumbnail.
 
 `node scripts/import-research.js file.json` merges a research file shaped `{celebs, titles, looks, appearances, repairs}` into `data/`. Each look in that file names its title with a `title` slug. It never overwrites what's already on file.

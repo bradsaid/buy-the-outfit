@@ -110,19 +110,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://www.vogue.com/article/almost-famous-penny-lane-fashion-best-looks",
-          "source_note": "Vogue, 25th-anniversary retrospective on Penny Lane's five wardrobe essentials.",
+          "source_note": "Vogue, 25th-anniversary retrospective on Penny Lane's five wardrobe essentials. Review (Dec 21): Amazon close match removed (Tenopuli Women Vintage Ruffle Chiffon Blouse Tiered Bell Sle): Amazon is linked only for the exact product, never a similar item.",
           "source_quote": "during the scene in which she finds out that Russell (Billy Crudup) has traded her to Humble Pie for $50 and a case of Heineken, she’s wearing a sheer cream blouse.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Tenopuli",
-            "name": "Women Vintage Ruffle Chiffon Blouse Tiered Bell Sleeve Sheer Crop Shirt Summer Boho Flowy ",
-            "color": "Cream",
-            "price": "$14.99",
-            "retailer": "Amazon",
-            "product_url": "https://www.amazon.com/dp/B0GYF1WHJC",
-            "image_source": "https://m.media-amazon.com/images/I/61Rz7yL+KvL._AC_SL1500_.jpg"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },

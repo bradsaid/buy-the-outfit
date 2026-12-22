@@ -829,7 +829,9 @@ ${body}
   function lookBlock(l, { heading = 'h3', idPrefix = '', bare = false, withName = false, linkCeleb = false, moreCeleb = false } = {}) {
     const app = l.kind === 'appearance';
     const ep = app ? appearanceMeta(l) : epLabel(l);
-    const paidKinds = [l.items.some((it) => it.shop) && 'Store', TAG && l.items.some((it) => !it.shop) && 'Amazon'].filter(Boolean);
+    const onAmazon = (x) => /(^|\.)amazon\.com$/.test(hostOf(x || ''));
+    const shops = l.items.flatMap((it) => [it.shop, it.closeShop]).filter(Boolean);
+    const paidKinds = [shops.some((x) => !onAmazon(x)) && 'Store', TAG && shops.some(onAmazon) && 'Amazon'].filter(Boolean);
     const paid = paidKinds.length ? `${paidKinds.join(' and ')} links` : '';
     const celebName = l.celeb ? (linkCeleb && celebHref(l.celeb) ? `<a href="${u(l.celeb.url)}">${esc(l.celeb.name)}</a>` : esc(l.celeb.name)) : '';
     const who = app

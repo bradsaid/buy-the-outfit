@@ -27,19 +27,10 @@
           "product_url": null,
           "status": "custom",
           "source": "https://graziamagazine.com/us/articles/michelle-pfeiffer-scarface-dress-history/",
-          "source_note": "Grazia USA, on Patricia Norris's 1930s-inspired teal satin gown for Michelle Pfeiffer.",
+          "source_note": "Grazia USA, on Patricia Norris's 1930s-inspired teal satin gown for Michelle Pfeiffer. Review (Dec 21): Amazon close match removed (Froxima Women's Satin Halter Dress, High Neck Backless Maxi ): Amazon is linked only for the exact product, never a similar item.",
           "source_quote": "Elvira’s gown flows in a cool shade of teal, held at the neck by a halter edged in rhinestones.",
           "source_where": "text",
-          "sourced_on": "2026-12-19",
-          "close_match": {
-            "brand": "Froxima",
-            "name": "Women's Satin Halter Dress, High Neck Backless Maxi Formal Gown",
-            "color": "Teal",
-            "price": "$49.99",
-            "retailer": "Amazon",
-            "product_url": "https://www.amazon.com/dp/B0H5VZ5RMZ",
-            "image_source": "https://m.media-amazon.com/images/I/61tIjffrGDL._AC_SL1500_.jpg"
-          }
+          "sourced_on": "2026-12-19"
         }
       ]
     },
