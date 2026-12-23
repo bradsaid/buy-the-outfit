@@ -219,6 +219,8 @@ async function main() {
       if (ONLY && (g.celeb || df.data.celeb) !== ONLY) continue;
       if (it.status === 'custom' || it.color_sold_out || it.photo === false) continue;
       if (!isHttp(it.product_url) && !(it.close_match && isHttp(it.close_match.product_url))) continue;
+      // Amazon pages are never loaded by script.
+      if (/(^|\.)(amazon\.[a-z.]+|amzn\.to)$/i.test(new URL(isHttp(it.product_url) ? it.product_url : it.close_match.product_url).hostname)) continue;
       if (!isHttp(it.product_url) && it.close_match) {
         it = { ...it, product_url: it.close_match.product_url, image_source: it.close_match.image_source || it.image_source, brand: it.close_match.brand || it.brand, name: it.close_match.name || it.name };
       }

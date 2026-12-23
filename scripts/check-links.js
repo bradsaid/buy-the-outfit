@@ -38,7 +38,8 @@ const links = [];
 const pieces = [];
 const add = (it, what, file) => {
   if (it.product_url) pieces.push({ it, what, file });
-  for (const url of [it.product_url, ...(it.alt_urls || [])]) if (url) links.push({ kind: 'store', url, what });
+  // Amazon pages are never loaded by script.
+  for (const url of [it.product_url, ...(it.alt_urls || [])]) if (url && !/^https?:\/\/([^/]+\.)?(amazon\.[a-z.]+|amzn\.to)\//i.test(url)) links.push({ kind: 'store', url, what });
   if (it.source && !storesOnly) links.push({ kind: 'source', url: it.source, what });
 };
 for (const f of files) {

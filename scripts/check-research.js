@@ -124,7 +124,13 @@ function checkItem(it, where, seen) {
   // Amazon: only the exact product, sold by the brand or its official storefront. Either the source itself links
   // that Amazon page (name_in_link) or amazon_seller records who sells it, as read on the page by a person.
   for (const a of [it.product_url, ...(it.alt_urls || [])]) if (isHttp(a) && /amazon\./i.test(a) && !it.amazon_seller && !(isHttp(it.name_in_link) && /amazon\./i.test(it.name_in_link))) add('ERROR', w, `amazon_unverified: ${a} has no amazon_seller and is not the source's own link`);
-  if (it.close_match && isHttp(it.close_match.product_url) && /amazon\.|amzn\./i.test(it.close_match.product_url)) add('ERROR', w, `amazon_similar: a close match can't be an Amazon page (${it.close_match.product_url})`);
+  // An Amazon close match (owner, Dec 23, 2026): a product page, opened by a person, with no price or photo copied by hand.
+  if (it.close_match && isHttp(it.close_match.product_url) && /amazon\.|amzn\./i.test(it.close_match.product_url)) {
+    const acm = it.close_match;
+    if (!/^https:\/\/www\.amazon\.com\/(?:[^/?#]+\/)?dp\/[A-Z0-9]{10}(?:[/?#]|$)/.test(acm.product_url)) add('ERROR', w, `amazon_close_match: not an amazon.com /dp/ product page (${acm.product_url})`);
+    if (acm.checked_by !== 'human' || !/^\d{4}-\d{2}-\d{2}$/.test(acm.checked_on || '')) add('ERROR', w, 'amazon_close_match: needs checked_by "human" and checked_on (a person opened the page and saw it in stock)');
+    if (acm.price || acm.image_source) add('ERROR', w, 'amazon_close_match: no price and no image_source on an Amazon close match');
+  }
   if (it.close_match != null) {
     const cm = it.close_match;
     if (!cm || typeof cm !== 'object' || Array.isArray(cm)) add('ERROR', w, 'close_match must be an object');
