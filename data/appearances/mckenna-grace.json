@@ -467,7 +467,7 @@
       "event": "Formula 1 Miami Grand Prix 2026",
       "place": "Miami",
       "kind": "event",
-      "summary": "Muted green Cult Gaia mini dress with floral cut-outs and a lavender Kate Spade New York Loop Glazed Crossbody bag",
+      "summary": "Muted green Cult Gaia mini dress with floral cut-outs and a lavender Kate Spade New York Loop Shoulder Bag",
       "items": [
         {
           "category": "dress",
@@ -490,22 +490,20 @@
         {
           "category": "bag",
           "brand": "Kate Spade New York",
-          "name": "Loop Glazed Crossbody Bag",
+          "name": "Loop Shoulder Bag",
           "color": "Lavender",
           "price": null,
-          "product_url": "https://www.katespade.com/products/loop-glazed-crossbody/KN333.html",
+          "product_url": null,
+          "candidate_url": "https://www.katespade.com/products/loop-glazed-leather-shoulder-bag/KN293-501.html",
           "alt_urls": [],
           "photo": false,
           "status": "identified",
-          "source": "https://www.marieclaire.com/fashion/celebrity-style/formula-1-miami-grand-prix-best-dressed-2026/",
-          "source_note": "Marie Claire (Meguire Hennes), identified, May 2026",
-          "source_quote": "Between the mini's floral cut-outs and her lavender accessories—including her Kate Spade New York Loop Glazed Crossbody Bag—you'd think Grace was filming a Scooby Doo scene right then and there.",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/summer-bag-color-trends/",
+          "source_note": "Marie Claire, identified, July 2026. Review (Dec 22): Marie Claire’s May 2026 best-dressed list called this the Loop Glazed Crossbody Bag; its later bag-trends story names the Loop Shoulder Bag and calls it her exact style. Kate Spade sells a Loop Shoulder Bag (KM487) and a Loop Glazed Leather Shoulder Bag (KN293), and the text does not say which, so the link is held as a candidate.",
+          "source_quote": "Her Loop Shoulder Bag from Kate Spade New York sampled Daphne's signature lavender shade.",
           "source_where": "text",
-          "sourced_on": "2026-12-12",
-          "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-14",
-          "checked_by": "script"
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
         }
       ]
     },
@@ -514,27 +512,25 @@
       "event": "Celebrity Friends for F1 Miami Grand Prix Qualifying Race, hosted by Raising Cane's",
       "place": "Miami",
       "kind": "event",
-      "summary": "White vest crop top with a matching asymmetrical skirt, chunky heeled sandals and a light purple Kate Spade New York Loop Glazed Crossbody bag",
+      "summary": "White vest crop top with a matching asymmetrical skirt, chunky heeled sandals and a light purple Kate Spade New York Loop Shoulder Bag",
       "items": [
         {
           "category": "bag",
           "brand": "Kate Spade New York",
-          "name": "Loop Glazed Crossbody Bag",
-          "color": "Light purple",
+          "name": "Loop Shoulder Bag",
+          "color": "Lavender",
           "price": null,
-          "product_url": "https://www.katespade.com/products/loop-glazed-crossbody/KN333.html",
+          "product_url": null,
+          "candidate_url": "https://www.katespade.com/products/loop-glazed-leather-shoulder-bag/KN293-501.html",
           "alt_urls": [],
           "photo": false,
           "status": "identified",
-          "source": "https://www.marieclaire.com/fashion/celebrity-style/formula-1-miami-grand-prix-best-dressed-2026/",
-          "source_note": "Marie Claire (Meguire Hennes), identified, May 2026",
-          "source_quote": "The Scooby Doo star added a pop of Daphne-inspired color to her outfit with a light purple Kate Spade New York Loop Glazed Crossbody Bag.",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/summer-bag-color-trends/",
+          "source_note": "Marie Claire, identified, July 2026. Review (Dec 22): Marie Claire’s May 2026 best-dressed list called this the Loop Glazed Crossbody Bag; its later bag-trends story names the Loop Shoulder Bag and calls it her exact style. Kate Spade sells a Loop Shoulder Bag (KM487) and a Loop Glazed Leather Shoulder Bag (KN293), and the text does not say which, so the link is held as a candidate.",
+          "source_quote": "Her Loop Shoulder Bag from Kate Spade New York sampled Daphne's signature lavender shade.",
           "source_where": "text",
-          "sourced_on": "2026-12-12",
-          "original_publisher": null,
-          "link_status": "unchecked_blocked",
-          "checked_on": "2026-12-14",
-          "checked_by": "script"
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
         }
       ],
       "instagram": "https://www.instagram.com/p/DX5OhDLm10U/",
