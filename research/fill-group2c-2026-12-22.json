@@ -1,0 +1,62 @@
+{
+  "appearances": [
+    {
+      "celeb": "teyana-taylor",
+      "date": "2025-11",
+      "event": "ELLE Women in Hollywood 2025",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Gold René Caovilla Juniper sandals with a 105 mm heel",
+      "items": [
+        {
+          "price": "$1,610 (Dec 2026)",
+          "alt_urls": [],
+          "status": "identified",
+          "source_where": "caption",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "category": "shoes",
+          "brand": "René Caovilla",
+          "name": "Juniper Metal Gold Sandal 105",
+          "color": "Gold",
+          "product_url": "https://us.renecaovilla.com/us/en/shoes/sandals/juniper-metal-gold-sandal-105-gold-C11628NA01105L002.html",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/teyana-taylors-best-shoe-moments-203947437.html",
+          "source_note": "Footwear News (Yahoo copy), identified by name, Nov 2025",
+          "source_quote": "Taylor attended this year's Elle's Women In Hollywood event wearing Rene Caovilla Juniper 105 metal gold sandal."
+        }
+      ]
+    },
+    {
+      "celeb": "teyana-taylor",
+      "date": "2025-08",
+      "event": "SiriusXM Studios visit",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Black and metallic silver Nike Air Max Muse sneakers for a SiriusXM Studios visit",
+      "items": [
+        {
+          "price": "$170 (Dec 2026)",
+          "alt_urls": [],
+          "status": "identified",
+          "source_where": "caption",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "category": "sneakers",
+          "brand": "Nike",
+          "name": "Air Max Muse",
+          "color": "Black/Metallic Silver",
+          "product_url": "https://www.nike.com/t/air-max-muse-womens-shoes-KhZbA2U4/FV1920-001",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/teyana-taylors-best-shoe-moments-203947437.html",
+          "source_note": "Footwear News (Yahoo copy), identified by name, Nov 2025",
+          "source_quote": "Taylor showed off her strong sneaker game, making an appearance on SiriusXM Studios in August wearing Nike Women's exclusive Air Max Muse shoe in the black and metallic silver colorway."
+        }
+      ]
+    }
+  ]
+}

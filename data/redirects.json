@@ -439,10 +439,6 @@
       "to": "/brands/"
     },
     {
-      "from": "/brands/nike/",
-      "to": "/celebrities/jerry-seinfeld/"
-    },
-    {
       "from": "/brands/nili-lotan/",
       "to": "/celebrities/dakota-johnson/"
     },
@@ -1132,10 +1128,6 @@
     },
     {
       "from": "/celebrities/teyana-taylor/saint-laurent-grammys-after-party-bar-marmont-2026/",
-      "to": "/celebrities/teyana-taylor/"
-    },
-    {
-      "from": "/celebrities/teyana-taylor/the-rip-new-york-premiere-2026/",
       "to": "/celebrities/teyana-taylor/"
     },
     {

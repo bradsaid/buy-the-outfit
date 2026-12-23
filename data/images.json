@@ -4571,6 +4571,20 @@
       "h": 600,
       "source": "https://admin.aquazzura.com/media/catalog/product/V/L/VLEHIGBR-TST-FFF_02.jpg",
       "fetched": "2026-12-22"
+    },
+    "https://us.renecaovilla.com/us/en/shoes/sandals/juniper-metal-gold-sandal-105-gold-C11628NA01105L002.html": {
+      "image": "products/rene-caovilla-juniper-metal-gold-sandal-105-35d03d.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://us.renecaovilla.com/dw/image/v2/BGRP_PRD/on/demandware.static/-/Sites-46/default/dwc8d1669b/images/zoom/C11628NA01105_L002_1.jpg?sw=600&sh=900&sm=fit",
+      "fetched": "2026-12-22"
+    },
+    "https://www.nike.com/t/air-max-muse-womens-shoes-KhZbA2U4/FV1920-001": {
+      "image": "products/nike-air-max-muse-31f99e.jpg",
+      "w": 320,
+      "h": 400,
+      "source": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/fc2ad289-e55b-4a23-ae27-ca4c7eb850e6/WMNS+NIKE+AIR+MAX+MUSE.png",
+      "fetched": "2026-12-22"
     }
   },
   "failed": {
