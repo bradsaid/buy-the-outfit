@@ -118,7 +118,16 @@
           "source_note": "Marie Claire, Aug 2026. Review (Dec 14): the sentence names the Banks Trousers and is not a link. The product page appears only in the shop card, so the trousers stay unlinked.",
           "source_quote": "Both the Lein Alexandra Top and the Banks Trousers are available for pre-order, but they won't reach your doorstep until the end of November.",
           "sourced_on": "2026-12-12",
-          "listed": false
+          "close_match": {
+            "brand": "Calvin Klein",
+            "name": "Classic Fit Straight Leg Lux Suit Pants",
+            "color": "Jet Black",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B00ESXF1F4",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "necklace",

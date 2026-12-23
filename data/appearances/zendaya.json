@@ -258,7 +258,16 @@
           "source_note": "The Zoe Report, Jul 2026. Review (Dec 14): the sentence names black trousers from Coach’s Fall 2026 collection and is not a link. It names no style, so the trousers stay unlinked.",
           "source_quote": "Later on, the actress was sharply suited in a red collared shirt and black trousers from Coach’s Fall 2026 collection while in Shanghai.",
           "sourced_on": "2026-12-12",
-          "listed": false
+          "close_match": {
+            "brand": "Calvin Klein",
+            "name": "Classic Fit Straight Leg Lux Suit Pants",
+            "color": "Jet Black",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B00ESXF1F4",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "tie",

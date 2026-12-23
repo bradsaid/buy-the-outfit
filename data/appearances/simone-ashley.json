@@ -144,7 +144,17 @@
           "name_in_link": "https://www.gianvitorossi.com/us_en/woman/shoes/pumps/gianvito-105/G28470.15RIC.NAPNERO_34.html",
           "source_where": "text",
           "sourced_on": "2026-12-13",
-          "original_publisher": "Harper's Bazaar"
+          "original_publisher": "Harper's Bazaar",
+          "close_match": {
+            "brand": "Nine West",
+            "name": "Tatiana Pump",
+            "color": "Black Leather",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B00E0EU7DW",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         }
       ]
     },

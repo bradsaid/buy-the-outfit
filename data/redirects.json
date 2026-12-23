@@ -404,7 +404,7 @@
     },
     {
       "from": "/brands/lein/",
-      "to": "/brands/"
+      "to": "/celebrities/anne-hathaway/"
     },
     {
       "from": "/brands/longchamp/",
@@ -556,10 +556,6 @@
     },
     {
       "from": "/celebrities/anne-hathaway/disney-legends-awards-d23-2026/",
-      "to": "/celebrities/anne-hathaway/"
-    },
-    {
-      "from": "/celebrities/anne-hathaway/jimmy-kimmel-live-2026/",
       "to": "/celebrities/anne-hathaway/"
     },
     {
@@ -1120,10 +1116,6 @@
     },
     {
       "from": "/celebrities/zendaya/spider-man-brand-new-day-shanghai-press-day-first-look-2026/",
-      "to": "/celebrities/zendaya/"
-    },
-    {
-      "from": "/celebrities/zendaya/spider-man-brand-new-day-shanghai-press-day-second-look-2026/",
       "to": "/celebrities/zendaya/"
     },
     {

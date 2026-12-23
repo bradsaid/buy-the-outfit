@@ -594,7 +594,17 @@
           "original_publisher": null,
           "link_status": "live",
           "checked_on": "2026-12-14",
-          "checked_by": "script"
+          "checked_by": "script",
+          "close_match": {
+            "brand": "Nine West",
+            "name": "Cook Knee High Boot",
+            "color": "Black Leather",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0FFC72H7J",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "bag",
