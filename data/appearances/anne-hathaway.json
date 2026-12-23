@@ -553,10 +553,19 @@
           "alt_urls": [],
           "status": "identified",
           "source": "https://www.marieclaire.com/fashion/celebrity-style/anne-hathaway-jw-pei-bag-bulgari-diamond-necklace/",
-          "source_note": "Marie Claire, Apr 2026. Review (Dec 14): the sentence names JW Pei's Lucia Handbag and is not a link. Lucia Classic Top Handle Bag appears only in the shop card, so the bag stays unlinked.",
+          "source_note": "Marie Claire, Apr 2026. Review (Dec 14): the sentence names JW Pei's Lucia Handbag and is not a link. Lucia Classic Top Handle Bag appears only in the shop card, so the bag stays unlinked. Dec 23: the owner opened the Amazon page for the Lucia Classic in black (in stock, sold by JW PEI Store US); it is shown as a close match because the article does not say which Lucia she carried.",
           "source_quote": "For a stop by The Late Show With Stephen Colbert, Hathaway made her vintage pull a lot more relatable by accessorizing it with L.A. label JW Pei's Lucia Handbag.",
           "sourced_on": "2026-12-12",
-          "listed": false
+          "close_match": {
+            "brand": "JW PEI",
+            "name": "Lucia Classic Top Handle Bag",
+            "color": "Black",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0DKJQNZY2",
+            "amazon_seller": "JW PEI Store US",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "necklace",

@@ -120,19 +120,21 @@
           "brand": "Vivaia",
           "name": "Rita knitted mid-heel boots",
           "color": "Chocolate brown",
-          "price": "$239 (Oct 2025)",
-          "product_url": "https://www.vivaia.com/item/small-square-toe-mid-heeled-boots-rita-p_10032170.html",
-          "alt_urls": [],
+          "price": null,
+          "product_url": "https://www.amazon.com/dp/B0FMWXRRVJ",
+          "alt_urls": [
+            "https://www.vivaia.com/item/small-square-toe-mid-heeled-boots-rita-p_10032170.html"
+          ],
           "photo": false,
           "status": "identified",
           "source": "https://www.hellomagazine.com/shopping/863324/kristen-bell-vivaia-sock-boots",
-          "source_note": "Hello!, identified in the article text with a link to the Rita boots, Oct 2025; Marie Claire and Woman & Home also name Vivaia's convertible knit boots at this outing",
+          "source_note": "Hello!, identified in the article text with a link to the Rita boots, Oct 2025; Marie Claire and Woman & Home also name Vivaia's convertible knit boots at this outing. Dec 23: the owner opened the Amazon page (Dark Chocolate selectable, in stock, sold by VIVAIA Collection); the page opens on black, so the color has to be picked there.",
           "source_quote": "Her chocolate brown overcoat was perfectly complemented by a pair of knitted boots from Vivaia in the same shade. … The boots, named the 'Rita', are handily a mid-heel height (4.5cm / 1.77inches)",
-          "checked_on": "2026-12-14",
-          "checked_by": "script",
-          "dead_checks": 1,
+          "checked_on": "2026-12-23",
+          "checked_by": "human",
           "sourced_on": "2026-12-12",
-          "link_status": "unchecked_blocked"
+          "link_status": "live",
+          "amazon_seller": "VIVAIA Collection"
         },
         {
           "category": "bag",

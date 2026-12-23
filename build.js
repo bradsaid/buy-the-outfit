@@ -706,6 +706,7 @@ ${body}
   };
   const shopRetailerName = (it) => {
     if (it.shopLink && it.shopLink.retailer) return it.shopLink.retailer.name;
+    if (/(^|\.)amazon\.com$/.test(hostOf(it.shop))) return 'Amazon';
     const host = hostOf(it.shop).replace(/[^a-z0-9]/g, '');
     const words = slugify(it.brandName || '').split('-').filter((w) => w.length > 3 && w !== 'and');
     return words.length && words.some((w) => host.includes(w)) ? it.brandName : hostOf(it.shop);

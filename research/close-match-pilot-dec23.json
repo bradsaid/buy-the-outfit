@@ -1,0 +1,260 @@
+[
+ {
+  "celeb": "zendaya",
+  "date": "2026-12-14",
+  "event": "Late Night with Seth Meyers",
+  "worn": {
+   "brand": "Christian Louboutin",
+   "name": "So Kate",
+   "color": "Black patent leather",
+   "price": "$950 (Dec 2026)"
+  },
+  "close_match": {
+   "brand": "Steve Madden",
+   "name": "Dynasty",
+   "color": "Black Patent",
+   "price": "$129",
+   "retailer": "Zappos",
+   "product_url": "https://www.zappos.com/p/steve-madden-dynasty-black-patent/product/10089622/color/89",
+   "image_source": "https://m.media-amazon.com/images/I/61t3TCk0c-L._SX700_.jpg",
+   "opened_on": "2026-12-23",
+   "in_stock": true
+  },
+  "why": "Same kind of shoe: a black patent, pointed-toe, slip-on stiletto pump with a low-cut vamp (photo checked); differs in heel height (4 1/4 in listed, lower than the So Kate), no red sole, and only sizes 7.5, 8 and 10 were in stock.",
+  "confidence": "strong"
+ },
+ {
+  "celeb": "zendaya",
+  "date": "2026-12-13",
+  "event": "Dune: Part Three Q&A, New York",
+  "worn": {
+   "brand": "Zimmermann",
+   "name": "Valiant Draped Leather Top",
+   "color": "Chocolate",
+   "price": "$1,875 (Dec 2026)"
+  },
+  "close_match": null,
+  "why": "No honest close match: no chocolate draped faux-leather top was found on a store that would answer, and the source gives no neckline or sleeve detail to match against.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "zendaya",
+  "date": "2026-12-13",
+  "event": "Dune: Part Three Q&A, New York",
+  "worn": {
+   "brand": "Zimmermann",
+   "name": "Valiant Draped Leather Flare",
+   "color": "Chocolate",
+   "price": "$2,400 (Dec 2026)"
+  },
+  "close_match": null,
+  "why": "No honest close match: the brown faux-leather trousers I could open were wide-leg, cropped-flare leggings or a five-pocket jean-style bootcut, none a full-length draped flare.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "mckenna-grace",
+  "date": "2026-11-16",
+  "event": "Sunrise on the Reaping New York premiere",
+  "worn": {
+   "brand": "Pamella Roland",
+   "name": "Gown",
+   "color": null,
+   "price": null
+  },
+  "close_match": null,
+  "why": "No honest close match: a custom gown described only by its Mockingjay-style wings; not attempted.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "mckenna-grace",
+  "date": "2026-11-10",
+  "event": "Cultured magazine dinner, Los Angeles",
+  "worn": {
+   "brand": "Annie's Ibiza",
+   "name": "Romantic mini dress",
+   "color": "Black",
+   "price": "$1,990 (Nov 2026)"
+  },
+  "close_match": null,
+  "why": "No honest close match: a sheer, all-over embellished black mini with a matching choker has no like-for-like under $300 on the stores that answered.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "mckenna-grace",
+  "date": "2026-11",
+  "event": "Formula 1 Las Vegas Grand Prix 2026",
+  "worn": {
+   "brand": "Helsa",
+   "name": "The Little Teacup Dress",
+   "color": "Black",
+   "price": null
+  },
+  "close_match": null,
+  "why": "No honest close match looked up: the only stores likely to carry a corset mini of this kind (Revolve, Lulus) did not answer; the Helsa dress itself may cost little enough to link directly, which a person should check.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "florence-pugh",
+  "date": "2026-12-14",
+  "event": "Avengers: Doomsday world premiere",
+  "worn": {
+   "brand": "Andrea Wazen",
+   "name": "Loulou Platform 140",
+   "color": "Black satin",
+   "price": "$1,075 (Dec 2026)"
+  },
+  "close_match": null,
+  "why": "No honest close match: the black satin sandals I opened lacked the platform (Steve Madden Bougie, Badgley Mischka Rosalia) and the platforms were patent or block-heeled (Schutz Azira, Jessica Simpson Telxia); none had black satin, platform, stiletto and a crystal buckle together.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "florence-pugh",
+  "date": "2026-12-14",
+  "event": "Avengers: Doomsday world premiere",
+  "worn": {
+   "brand": "Dolce & Gabbana",
+   "name": "Bustier-style sleeveless midi dress",
+   "color": "Black",
+   "price": null
+  },
+  "close_match": null,
+  "why": "No honest close match: the source gives only 'bustier-style sleeveless midi, black', and every store with plain black bustier midis (Lulus, House of CB, Revolve, Nordstrom) blocked requests; Abercrombie's corset midi was not offered in black.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "florence-pugh",
+  "date": "2026-12-14",
+  "event": "Avengers: Doomsday world premiere",
+  "worn": {
+   "brand": "Dolce & Gabbana",
+   "name": "Ruffled robe",
+   "color": "Canary yellow",
+   "price": null
+  },
+  "close_match": null,
+  "why": "No honest close match: a canary-yellow ruffled couture robe; not attempted.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "elle-fanning",
+  "date": "2026-10-28",
+  "event": "Sunrise on the Reaping UK fan screening",
+  "worn": {
+   "brand": "Aquazzura",
+   "name": "Voile Pump 105",
+   "color": "Powder pink",
+   "price": "$1,130 (Dec 2026)"
+  },
+  "close_match": null,
+  "why": "No honest close match: no powder-pink tulle-and-satin closed pump found; the nearest (Sam Edelman Bianka Sling Mesh, Primrose Pink) is a slingback and Sam Edelman Hazel Mesh was only in ivory.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "elle-fanning",
+  "date": "2026-10-28",
+  "event": "Sunrise on the Reaping UK fan screening",
+  "worn": {
+   "brand": "Robert Wun",
+   "name": "Haute Couture gown",
+   "color": "Pale pink",
+   "price": null
+  },
+  "close_match": null,
+  "why": "No honest close match: a haute couture gown; not attempted.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "elle-fanning",
+  "date": "2026-09-09",
+  "event": "Coach Spring 2027 show, New York Fashion Week",
+  "worn": {
+   "brand": "Coach",
+   "name": "Tabby",
+   "color": "White",
+   "price": null
+  },
+  "close_match": null,
+  "why": "No honest close match: a studded Coach Tabby is defined by its Coach hardware, so a cheaper lookalike would be a logo/design copy; the source does not say which size or model of Tabby.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "dakota-johnson",
+  "date": "2026-12-05",
+  "event": "Variety Hitmakers 2026",
+  "worn": {
+   "brand": "Valentino",
+   "name": "Chenille and Shearling Coat",
+   "color": "Yellow leopard print",
+   "price": "$8,500 (Dec 2026)"
+  },
+  "close_match": null,
+  "why": "No honest close match: a floor-length yellow leopard chenille coat with shearling cuffs has no like-for-like under $300.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "dakota-johnson",
+  "date": "2026-12-05",
+  "event": "Variety Hitmakers 2026",
+  "worn": {
+   "brand": "Khaite",
+   "name": "Ryden Pant",
+   "color": "Black velvet",
+   "price": "$1,280 (Dec 2026)"
+  },
+  "close_match": {
+   "brand": "Lauren Ralph Lauren",
+   "name": "Stretch Velvet Straight Pants",
+   "color": "Black Velvet",
+   "price": "$175.50",
+   "retailer": "Zappos",
+   "product_url": "https://www.zappos.com/p/lauren-ralph-lauren-stretch-velvet-straight-pants-black-velvet/product/10089375/color/113",
+   "image_source": "https://m.media-amazon.com/images/I/61tNKFgSCCL._SX700_.jpg",
+   "opened_on": "2026-12-23",
+   "in_stock": true
+  },
+  "why": "Same kind of pant: black stretch-velvet, full-length, straight leg; differs in having belt loops, a zip fly and four pockets where stores describe the Ryden as a clean darted, pocketless, back-zip pant, the rise is not stated, it was on sale from $195, and only sizes 10 and 12 were in stock.",
+  "confidence": "fair"
+ },
+ {
+  "celeb": "dakota-johnson",
+  "date": "2026-12-05",
+  "event": "Variety Hitmakers 2026",
+  "worn": {
+   "brand": "Valentino",
+   "name": "Rockstud Accents Leather Sandals",
+   "color": "Black",
+   "price": null
+  },
+  "close_match": null,
+  "why": "No honest close match: Rockstud studs are a signature design, so a studded lookalike would be a design copy, and the source gives no heel or strap detail.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "ariana-grande",
+  "date": "2026-11-10",
+  "event": "Focker In-Law press junket",
+  "worn": {
+   "brand": "Nour Hammour",
+   "name": "Sofie Shearling Jacket",
+   "color": "Black",
+   "price": "$2,290 (Nov 2026)"
+  },
+  "close_match": null,
+  "why": "No honest close match: the black faux-leather jackets I opened had a long-hair brown faux-fur lapel (Avec Les Filles) or a cream sherpa collar on a boxy bomber (Levi's), neither a close-fitting cropped jacket with shearling at collar and cuffs.",
+  "confidence": "none"
+ },
+ {
+  "celeb": "ariana-grande",
+  "date": "2026-11-10",
+  "event": "Focker In-Law press junket",
+  "worn": {
+   "brand": "The Row",
+   "name": "Parker Bag",
+   "color": "Black",
+   "price": "$3,100 (Nov 2026)"
+  },
+  "close_match": null,
+  "why": "No honest close match: stores disagree on whether the Parker is a trapeze tote or a top-handle shoulder bag, and nothing similar and verifiable turned up under $300.",
+  "confidence": "none"
+ }
+]

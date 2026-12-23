@@ -1,0 +1,880 @@
+[
+  {
+    "file": "data/appearances/timothee-chalamet.json",
+    "celeb": "timothee-chalamet",
+    "date": "2026-04-14",
+    "event": "Warner Bros. CinemaCon photo call",
+    "worn": {
+      "category": "pants",
+      "brand": "Dickies",
+      "name": "Carpenter Pants",
+      "color": "Sand beige",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Dickies",
+      "name": "Dickies Relaxed Fit Duck Cotton Jeans (Relaxed Fit Straight-Leg Duck Carpenter Jean)",
+      "color": "Desert Sand",
+      "product_url": "https://www.amazon.com/Dickies-mens-Relaxed-Straight-leg-Carpenter/dp/B0FZF41R5L",
+      "result_says": "Title names Desert Sand, 32W x 30L. Snippet: 100% cotton duck, relaxed fit, hammer loop, dual tool pockets. No price shown. Sibling listing B000N8TKP0 is \"Rinsed Desert Sand\"."
+    },
+    "why": "Same brand and same garment type (Dickies carpenter pant) in a sand colour; the exact Dickies model he wore is not named in the source, so this is the brand's own carpenter pant, not a confirmed exact.",
+    "confidence": "strong",
+    "person_must_check": "Desert Sand is the selected colour and reads as sand beige; it is a men's carpenter cut with hammer loop; sizes in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/anne-hathaway.json",
+    "celeb": "anne-hathaway",
+    "date": "2026-04-15",
+    "event": "The Late Show with Stephen Colbert",
+    "worn": {
+      "category": "bag",
+      "brand": "JW Pei",
+      "name": "Lucia Classic Top Handle Bag",
+      "color": "Black",
+      "price": "$99 (Apr 2026)"
+    },
+    "candidate": {
+      "brand": "JW PEI",
+      "name": "JW PEI Women's Lucia Classic Top Handbag - Black",
+      "color": "Black",
+      "product_url": "https://www.amazon.com/JW-PEI-Womens-Classic-Handbag/dp/B0DKJQTDF3",
+      "result_says": "Title names JW PEI Lucia Classic, Black. Snippet: faux leather, gold hardware, detachable strap, about 10.24\" W x 6.5\" H. No price shown. A separate \"Jet Black\" listing (B0HH5DVS4G) was reported unavailable."
+    },
+    "why": "This appears to be the same brand and model she carried (JW Pei Lucia), so it may be the exact piece rather than a close match; treat as exact only after checking.",
+    "confidence": "strong",
+    "person_must_check": "It is the Lucia Classic Top Handle in black sold by JW PEI's own Amazon store; if so, link it as the piece itself, not as a close match; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/dakota-johnson.json",
+    "celeb": "dakota-johnson",
+    "date": "2026-09-17",
+    "event": "Verity press tour, New York",
+    "worn": {
+      "category": "jeans",
+      "brand": "Levi's",
+      "name": "Ripped jeans",
+      "color": "Light wash",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Levi's",
+      "name": "Levi's Women's Premium 501 Original Fit Jeans, (New) Light Indigo Destructed",
+      "color": "Light Indigo Destructed",
+      "product_url": "https://www.amazon.com/Levis-Premium-Original-Destructed-Regular/dp/B09N5YJN1M",
+      "result_says": "Title names Light Indigo Destructed, 25 Regular. Snippet: mid rise, straight leg, 100% cotton no stretch. No price shown."
+    },
+    "why": "Same brand, light wash and ripped as described; the source does not name which Levi's model she wore, so the 501 is an assumption of type only.",
+    "confidence": "strong",
+    "person_must_check": "The wash is light and visibly ripped; the colour/size picker has more than one size; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/kim-kardashian.json",
+    "celeb": "kim-kardashian",
+    "date": "2026-10-24",
+    "event": "All's Fair season 2 world premiere, Rome Film Festival",
+    "worn": {
+      "category": "shoes",
+      "brand": "Christian Louboutin",
+      "name": "La Pigalle",
+      "color": "Black patent",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Sam Edelman",
+      "name": "Sam Edelman Women's Hazel Pump, Black Patent Leather",
+      "color": "Black Patent Leather",
+      "product_url": "https://www.amazon.com/Sam-Edelman-Womens-Patent-Leather/dp/B0DDXL9MYH",
+      "result_says": "Title names Black Patent Leather, size 5. Snippet: pointed toe, stiletto heel about 3.75 in, slip-on. No price shown."
+    },
+    "why": "Black patent pointed-toe stiletto pump for a black patent pointed-toe pump; heel is about 95 mm versus the taller La Pigalle, and no red sole.",
+    "confidence": "strong",
+    "person_must_check": "Black Patent is selectable in a normal size run; pointed toe and slim heel; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/kate-middleton.json",
+    "celeb": "kate-middleton",
+    "date": "2026-10-09",
+    "event": "Visit to The Commons, Belfast",
+    "worn": {
+      "category": "shoes",
+      "brand": "Gianvito Rossi",
+      "name": "Gianvito 85 pumps",
+      "color": "Black leather",
+      "price": "$850 (Dec 2026)"
+    },
+    "candidate": {
+      "brand": "Calvin Klein",
+      "name": "Calvin Klein Women's Gayle Pump, Black Leather",
+      "color": "Black Leather",
+      "product_url": "https://www.amazon.com/Calvin-Klein-Womens-Gayle-Leather/dp/B091DJ71M7",
+      "result_says": "Result title was only \"Amazon.com\"; URL slug reads Calvin-Klein-Womens-Gayle-Leather. Snippet: colourway \"Black Leather 001\", pointy toe, leather upper, slip-on, 3.27 in heel (another Gayle listing says 4 in). No price shown."
+    },
+    "why": "Black leather pointed-toe pump with a 3.27 in (about 83 mm) heel, very close to the 85 mm Gianvito 85; a mid-market shoe, not the same last.",
+    "confidence": "strong",
+    "person_must_check": "The colour on the page is Black Leather (not patent or suede); heel is the roughly 3.25 in version; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/elle-fanning.json",
+    "celeb": "elle-fanning",
+    "date": "2026-03",
+    "event": "Margo's Got Money Troubles press day",
+    "worn": {
+      "category": "shoes",
+      "brand": "Alexandre Birman",
+      "name": "Tita Pump 85",
+      "color": "Black patent",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Calvin Klein",
+      "name": "Calvin Klein Women's Gayle Pump, Black Patent",
+      "color": "Black Patent",
+      "product_url": "https://www.amazon.com/Calvin-Klein-Womens-Gayle-Patent/dp/B091DFGGWC",
+      "result_says": "Title names Black Patent, size 7.5. Snippet for the Gayle line: pointed toe, slip-on, 3.27 in heel. No price shown."
+    },
+    "why": "Black patent pump at roughly the same 85 mm heel as the Tita Pump 85; the source does not describe the Tita's toe shape, so toe shape is unchecked.",
+    "confidence": "strong",
+    "person_must_check": "Black Patent is selectable; compare the toe shape with a photo of the Alexandre Birman Tita; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/kate-middleton.json",
+    "celeb": "kate-middleton",
+    "date": "2026-03-09",
+    "event": "Commonwealth Day Service 2026",
+    "worn": {
+      "category": "shoes",
+      "brand": "Gianvito Rossi",
+      "name": "Gianvito 105 Pumps",
+      "color": "Navy blue suede",
+      "price": "$850 (Dec 2026)"
+    },
+    "candidate": {
+      "brand": "Sam Edelman",
+      "name": "Sam Edelman Women's Hazel Pointed Toe Pump, Baltic Navy",
+      "color": "Baltic Navy",
+      "product_url": "https://www.amazon.com/Sam-Edelman-Womens-Hazel-Pointed/dp/B0D2TKF38R",
+      "result_says": "Result title was only \"Amazon.com\". Snippet: Color Baltic Navy, material fabric suede, pointed toe, stiletto heel 3.75 in, slip-on. A second listing (https://www.amazon.com/Sam-Edelman-Hazel-Womens-Heels/dp/B0F74TBH37) is titled Navy Suede size 6 M at $69.99."
+    },
+    "why": "Navy suede pointed-toe stiletto pump for a navy suede pointed-toe pump; heel about 95 mm versus 105 mm.",
+    "confidence": "strong",
+    "person_must_check": "Baltic Navy is actually suede (snippets disagreed: one field said leather); colour is a true navy; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/kate-middleton.json",
+    "celeb": "kate-middleton",
+    "date": "2026-06-13",
+    "event": "Trooping the Colour",
+    "worn": {
+      "category": "shoes",
+      "brand": "Gianvito Rossi",
+      "name": "Gianvito 105 pumps",
+      "color": "White nappa leather",
+      "price": "$850 (Dec 2026)"
+    },
+    "candidate": {
+      "brand": "Sam Edelman",
+      "name": "Sam Edelman Women's Hazel Pump, Bright White",
+      "color": "Bright White (Dress Nappa Leather)",
+      "product_url": "https://www.amazon.com/Sam-Edelman-Womens-Hazel-Bright/dp/B01N02OP8L",
+      "result_says": "Result title was only \"Amazon.com\"; URL slug reads Womens-Hazel-Bright. Snippet: \"Bright White Dress Nappa Leather\", heel about 3 3/4 in, leather outsole; prices across listings about $40 to $150; some reviews mention peeling."
+    },
+    "why": "White nappa leather pointed-toe stiletto pump for a white nappa pointed-toe pump; heel about 95 mm versus 105 mm.",
+    "confidence": "strong",
+    "person_must_check": "This ASIN is the Bright White leather Hazel (not the Circus NY line, not patent); in stock in several sizes. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/zendaya.json",
+    "celeb": "zendaya",
+    "date": "2026-06-17",
+    "event": "Spider-Man: Brand New Day fan event, Amsterdam",
+    "worn": {
+      "category": "shoes",
+      "brand": "Christian Louboutin",
+      "name": "So Kate pumps",
+      "color": "White",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Sam Edelman",
+      "name": "Sam Edelman Women's Hazel Pump, Bright White",
+      "color": "Bright White (Dress Nappa Leather)",
+      "product_url": "https://www.amazon.com/Sam-Edelman-Womens-Hazel-Bright/dp/B01N02OP8L",
+      "result_says": "Same listing as proposed for Kate Middleton's white Gianvito 105. Result title was only \"Amazon.com\". Snippet: Bright White Dress Nappa Leather, pointed toe, stiletto about 3 3/4 in."
+    },
+    "why": "Stark white pointed-toe slim-stiletto pump for the same; lower heel than a So Kate and no red sole.",
+    "confidence": "strong",
+    "person_must_check": "Bright White leather is selectable; pointed toe, thin heel; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/jessie-buckley.json",
+    "celeb": "jessie-buckley",
+    "date": "2026-03-03",
+    "event": "The Bride! New York premiere",
+    "worn": {
+      "category": "top",
+      "brand": "Chanel",
+      "name": "Fitted turtleneck",
+      "color": "Black",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Amazon Essentials",
+      "name": "Amazon Essentials Women's Slim-Fit Layering Long Sleeve Stretchy Knit Rib Turtleneck Top, Pack of 2, Black",
+      "color": "Black",
+      "product_url": "https://www.amazon.com/Amazon-Essentials-Slim-Fit-Turtleneck-Available/dp/B0BKLGDV3D",
+      "result_says": "Title names Slim-Fit, Black, pack of 2. Snippet: 53% cotton, 35% modal/tencel, 12% elastane, machine washable. No price shown."
+    },
+    "why": "Fitted black turtleneck for a fitted black turtleneck; it is a ribbed layering top sold as a 2-pack, so plainer than a Chanel knit.",
+    "confidence": "strong",
+    "person_must_check": "Pack option that is black/black (or a single black) exists; fit is close to the body; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/elle-fanning.json",
+    "celeb": "elle-fanning",
+    "date": "2026-09-09",
+    "event": "Coach Spring 2027 show, New York Fashion Week",
+    "worn": {
+      "category": "hat",
+      "brand": "Coach",
+      "name": "Beret",
+      "color": "Black",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Kangol",
+      "name": "Kangol Anglobasque Beret Black",
+      "color": "Black",
+      "product_url": "https://www.amazon.com/Kangol-Anglobasque-Beret-Heritage-Collection/dp/B01H5KK5BG",
+      "result_says": "Title names Black. Snippet: 100% wool, polyester lining, stiffened sweatband, 10 in crown. No price shown. Kangol Modelaine beret (B074VF1SCJ) was reported unavailable."
+    },
+    "why": "Plain black wool beret for a black beret; the Coach one may carry Coach hardware or leather trim that this does not.",
+    "confidence": "strong",
+    "person_must_check": "Black is selected and the size offered is sensible; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/tessa-thompson.json",
+    "celeb": "tessa-thompson",
+    "date": "2026-03-02",
+    "event": "New York Theatre Workshop Benefit Gala 2026",
+    "worn": {
+      "category": "pants",
+      "brand": "Kallmeyer",
+      "name": "Wide-leg trousers",
+      "color": "Black",
+      "price": null
+    },
+    "candidate": {
+      "brand": "The Drop",
+      "name": "The Drop Women's Standard Nancy Pleat Front Wide Leg Trouser, Black",
+      "color": "Black",
+      "product_url": "https://www.amazon.com/Drop-Womens-Nancy-Pleat-Trouser/dp/B0DYK4ZSQK",
+      "result_says": "Title names Wide Leg Trouser, Black, M. Snippet: 68% polyester, 28% viscose, 4% elastane, lined, pleat front, zip fly. No price shown."
+    },
+    "why": "Black tailored wide-leg trouser for black wide-leg trousers; the pleat front is this product's detail, not something the source states about the Kallmeyer pair.",
+    "confidence": "strong",
+    "person_must_check": "Black is selectable; leg is genuinely wide and full length; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/dakota-johnson.json",
+    "celeb": "dakota-johnson",
+    "date": "2026-12-05",
+    "event": "Variety Hitmakers 2026",
+    "worn": {
+      "category": "pants",
+      "brand": "Khaite",
+      "name": "Ryden Pant",
+      "color": "Black velvet",
+      "price": "$1,280 (Dec 2026)"
+    },
+    "candidate": {
+      "brand": "Calvin Klein",
+      "name": "Calvin Klein Womens Whitney Velvet High-Rise Wide Leg Pants Black",
+      "color": "Black",
+      "product_url": "https://www.amazon.com/Calvin-Klein-Womens-Whitney-High-Rise/dp/B0DMV6VZ3B",
+      "result_says": "Title names Velvet, Wide Leg, Black, size 12. Snippet: 90% polyester 10% spandex; $23.99 on this size, $38.99 on others; each size is a separate listing (8: B0DJV6719B, 4: B0DNRT7VHZ, 14: B0DMV7YJ8P \"only 4 left\")."
+    },
+    "why": "Black velvet trousers for black velvet trousers; the source does not state the Khaite Ryden's leg shape, so wide-leg is unverified against the original.",
+    "confidence": "strong",
+    "person_must_check": "Whether the page lets the reader pick a size or is a one-size listing (it looked split by size, likely a third-party seller); compare leg shape with a photo of the look; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/selena-gomez.json",
+    "celeb": "selena-gomez",
+    "date": "2026-11-19",
+    "event": "Jimmy Kimmel Live! (arrival)",
+    "worn": {
+      "category": "shoes",
+      "brand": "Saint Laurent",
+      "name": "Goya Satin Slingback Pumps",
+      "color": "Black",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Jewel Badgley Mischka",
+      "name": "Jewel Badgley Mischka Ellery Pointed Toe Slingback",
+      "color": "Black (per snippet; not in result title)",
+      "product_url": "https://www.amazon.com/Jewel-Badgley-Mischka-Pointed-Slingback/dp/B0DXD7VZW5",
+      "result_says": "Result title was only \"Amazon.com\"; URL slug reads Jewel-Badgley-Mischka-Pointed-Slingback. Snippet: black pointed-toe slingback pump, fabric satin, stiletto heel, buckle closure, style JW5616. No price shown."
+    },
+    "why": "Black satin pointed-toe slingback pump for a black satin slingback pump; any bow or ornament on either shoe is unchecked.",
+    "confidence": "strong",
+    "person_must_check": "Black satin is selectable; note any crystal or bow ornament that the Saint Laurent Goya does not have; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/olivia-wilde.json",
+    "celeb": "olivia-wilde",
+    "date": "2026-06-15",
+    "event": "Late Night with Seth Meyers",
+    "worn": {
+      "category": "sneakers",
+      "brand": "Onitsuka Tiger",
+      "name": "Mexico 66 trainers",
+      "color": "Black and white",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Onitsuka Tiger",
+      "name": "Onitsuka Tiger Mexico 66 Black White Unisex Trainers",
+      "color": "Black / White",
+      "product_url": "https://www.amazon.com/Onitsuka-Tiger-Mexico-Unisex-Trainers/dp/B089M5W42M",
+      "result_says": "Result title was only \"Amazon.com\"; snippet gives the title above, style DL408, leather upper, rubber sole. Listing metadata looked odd (a \"Subject Character: Barbie\" field), suggesting a third-party seller. A second listing (B0HK9D9WJ2, 1183A349.101 white with black stripes) was reported currently unavailable."
+    },
+    "why": "Same brand and model she wore (Mexico 66 in black and white), so potentially the exact shoe; listing quality is doubtful and which colour is the base is not confirmed.",
+    "confidence": "fair",
+    "person_must_check": "Seller is legitimate and the shoe is genuine Onitsuka Tiger; colourway matches her pair (which colour is the upper, which the stripes); in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/tessa-thompson.json",
+    "celeb": "tessa-thompson",
+    "date": "2026-06-01",
+    "event": "The Fear of 13 press day, ABC Studios",
+    "worn": {
+      "category": "shoes",
+      "brand": "Jude",
+      "name": "Haze Leather Pumps",
+      "color": "White",
+      "price": "$620 (Jun 2026)"
+    },
+    "candidate": {
+      "brand": "Calvin Klein",
+      "name": "Calvin Klein Women's Gayle Pump, White Leather",
+      "color": "White Leather",
+      "product_url": "https://www.amazon.com/Calvin-Klein-Womens-Gayle-Leather/dp/B08SW4BQR2",
+      "result_says": "Result title was only \"Amazon.com\". Snippet: white leather, pointed toe, slip-on, 3.27 in heel; size 6 at $61.11 (list $109), 3.7 stars from 7 ratings; one review says runs large."
+    },
+    "why": "White leather pump for white leather pumps; the source gives no shape details for the Jude Haze, so toe and heel are unverified.",
+    "confidence": "fair",
+    "person_must_check": "Compare toe shape and heel with a photo of the Jude Haze pump; White Leather is selectable beyond size 6; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/michelle-pfeiffer.json",
+    "celeb": "michelle-pfeiffer",
+    "date": "2026-04",
+    "event": "SiriusXM Front Row, Margo's Got Money Troubles cast",
+    "worn": {
+      "category": "shoes",
+      "brand": "Manolo Blahnik",
+      "name": "Pumps",
+      "color": "Nude",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Sam Edelman",
+      "name": "Sam Edelman Women's Hazel Pump, Beige Blush Patent Leather",
+      "color": "Beige Blush Patent Leather",
+      "product_url": "https://www.amazon.com/Sam-Edelman-Womens-Patent-Leather/dp/B0DDX8VRS5",
+      "result_says": "Title names Beige Blush Patent Leather, 7.5. Snippet: pointed toe, stiletto; a reviewer says \"a little lighter than expected but close to skin tone\". Other Hazel beiges exist (Soft Beige, Beige, French Sand)."
+    },
+    "why": "Nude pump for nude pumps; this one is patent and pointed, while the source says only \"nude Manolo Blahnik pumps\", so finish and shape are unverified.",
+    "confidence": "fair",
+    "person_must_check": "Whether a non-patent nude (leather or suede) Hazel suits her pair better; compare with a photo; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/sarah-pidgeon.json",
+    "celeb": "sarah-pidgeon",
+    "date": "2026-04-29",
+    "event": "Love Story FYC screening",
+    "worn": {
+      "category": "shoes",
+      "brand": "Givenchy",
+      "name": "Pointed-toe pumps",
+      "color": "Glossy red",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Calvin Klein",
+      "name": "Calvin Klein Gayle Pump Crimson Red",
+      "color": "Crimson Red",
+      "product_url": "https://www.amazon.com/Calvin-Klein-Womens-Gayle-Crimson/dp/B08QR2CHK2",
+      "result_says": "Title names Crimson Red, 6.5 M. Snippet: classic pointed toe dress pump, 4 inch heel; material not stated. A Dark Red Suede Gayle also exists. No red patent Hazel or Gayle was found by name."
+    },
+    "why": "Red pointed-toe pump for glossy red pointed-toe pumps; the search results do not confirm this red is patent/glossy.",
+    "confidence": "fair",
+    "person_must_check": "The finish is glossy patent (reject if matte leather or suede); red is bright, not burgundy; more than one size; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/sarah-pidgeon.json",
+    "celeb": "sarah-pidgeon",
+    "date": "2026-04-29",
+    "event": "Love Story cast at ABC Studios",
+    "worn": {
+      "category": "jacket",
+      "brand": "Zoe Gustavia Anna Whalen",
+      "name": "Leather jacket",
+      "color": "Red",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Levi's",
+      "name": "Levi's Women's Faux Leather Asymmetrical Moto Jacket, Deep Red",
+      "color": "Deep Red",
+      "product_url": "https://us.amazon.com/Levis-Womens-Leather-Jacket-Regular/dp/B0CT4K31KV",
+      "result_says": "Title names Deep Red, 1X. Snippet: asymmetrical front zip, snap-down lapels, two zip pockets, 100% polyurethane, water resistant. No price shown. NOTE: the only result for this ASIN was on the us.amazon.com host; URL recorded exactly as returned."
+    },
+    "why": "Red (faux) leather jacket for a red leather jacket; the source does not say hers was a moto cut, and \"Deep Red\" may be darker than hers.",
+    "confidence": "fair",
+    "person_must_check": "The page also opens on www.amazon.com; standard sizes (not only plus 1X) are offered in Deep Red; shade and cut resemble her jacket; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/ariana-grande.json",
+    "celeb": "ariana-grande",
+    "date": "2026-11-10",
+    "event": "Focker In-Law press junket",
+    "worn": {
+      "category": "jacket",
+      "brand": "Nour Hammour",
+      "name": "Sofie Shearling Jacket",
+      "color": "Black",
+      "price": "$2,290 (Nov 2026)"
+    },
+    "candidate": {
+      "brand": "Levi's",
+      "name": "Levi's Women's Faux Shearling Moto Coat, Black",
+      "color": "Black",
+      "product_url": "https://www.amazon.com/Levis-Womens-Faux-Shearling-Moto/dp/B0C76J3RBC",
+      "result_says": "Title names Faux Shearling Moto Coat, Black, XL. Snippet: oversized, full sherpa interior, removable belt at hem; listing suggests sizing down. No price shown."
+    },
+    "why": "Black faux shearling jacket for a black shearling jacket; the source does not describe the Sofie's cut, and this one is faux and oversized.",
+    "confidence": "fair",
+    "person_must_check": "Length and collar resemble the Nour Hammour Sofie in the photo; black with black (not cream) lining if hers was all black; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/zoey-deutch.json",
+    "celeb": "zoey-deutch",
+    "date": "2026-06-10",
+    "event": "Gail Daughtry and the Celebrity Sex Pass premiere, Tribeca Festival",
+    "worn": {
+      "category": "bag",
+      "brand": "Hunting Season",
+      "name": "Opera Clutch in Satin",
+      "color": "Black",
+      "price": "$795 (Jun 2026)"
+    },
+    "candidate": {
+      "brand": "Jessica McClintock",
+      "name": "Jessica McClintock Katie Satin Clutch, Black",
+      "color": "Black",
+      "product_url": "https://www.amazon.com/Jessica-McClintock-Katie-Satin-Clutch/dp/B06XHV389V",
+      "result_says": "Title names Satin Clutch, Black. Snippet: magnetic closure, removable crossbody strap. No price shown. Other black satin options from the same brand: Blaire frame clutch (B06XHRQSG9), Chloe (B095ZCV9TR, rhinestone trim)."
+    },
+    "why": "Black satin clutch for a black satin clutch; the shape of the Hunting Season Opera clutch is not described in the source, so shape is unverified.",
+    "confidence": "fair",
+    "person_must_check": "Shape versus the Opera Clutch (pick the plainest of the three McClintock styles that fits); no rhinestone trim; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/tom-holland.json",
+    "celeb": "tom-holland",
+    "date": "2026-03-18",
+    "event": "Empire State Building lighting for Spider-Man: Brand New Day promotion",
+    "worn": {
+      "category": "sneakers",
+      "brand": "Axel Arigato",
+      "name": "Dice Lo Sneaker",
+      "color": "White",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Cole Haan",
+      "name": "Cole Haan Men's GrandPro Tennis Sneaker",
+      "color": "White (per snippet; not in result title)",
+      "product_url": "https://www.amazon.com/Cole-Haan-Grandpro-Tennis-Sneaker/dp/B01DOBGXG6",
+      "result_says": "Result title was only \"Amazon.com\". Snippet for the GrandPro Tennis family: white, style C22584, leather upper, $129.95 (list $150), multiple widths."
+    },
+    "why": "Minimal white leather low-top for a minimal white leather low-top; his pair had grey accents, which is not confirmed here.",
+    "confidence": "fair",
+    "person_must_check": "This ASIN defaults to or offers white (ideally white with a grey heel tab); men's sizing; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/emily-blunt.json",
+    "celeb": "emily-blunt",
+    "date": "2026-04-16",
+    "event": "The Devil Wears Prada 2 press tour",
+    "worn": {
+      "category": "sneakers",
+      "brand": "Axel Arigato",
+      "name": "Dice T-Toe Sneakers",
+      "color": "White",
+      "price": "$255 (Apr 2026)"
+    },
+    "candidate": {
+      "brand": "Cole Haan",
+      "name": "Cole Haan Women's GrandPro Tennis Leather Lace OX Fashion Sneaker",
+      "color": "Optic White/Optic White (must be selected)",
+      "product_url": "https://www.amazon.com/Cole-Haan-GrandPro-Leather-OX/dp/B01A8HIPRO",
+      "result_says": "Result title was only \"Amazon.com\". Snippet: Optic White/Optic White colourway exists, leather upper, rubber sole."
+    },
+    "why": "Plain white leather court sneaker for a white leather court sneaker; the Dice T-Toe has a T-shaped toe overlay that this does not.",
+    "confidence": "fair",
+    "person_must_check": "Optic White/Optic White is selectable from this page; leather (not knit) upper; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/mckenna-grace.json",
+    "celeb": "mckenna-grace",
+    "date": "2026-05-03",
+    "event": "Formula 1 Miami Grand Prix 2026",
+    "worn": {
+      "category": "bag",
+      "brand": "Kate Spade New York",
+      "name": "Loop Shoulder Bag",
+      "color": "Lavender",
+      "price": null
+    },
+    "candidate": {
+      "brand": "kate spade new york",
+      "name": "kate spade new york Loop Pebbled Leather Large Shoulder Bag",
+      "color": "not stated in result",
+      "product_url": "https://www.amazon.com/kate-spade-new-york-Shoulder/dp/B0GQP2RDC4",
+      "result_says": "Title names the Loop Pebbled Leather Large Shoulder Bag; no colour or price in the result. The only Kate Spade result naming a lavender was the LIV Small Flap Crossbody, \"Lavender Cream\", $348 (B0DWMPZBKY), a different shape."
+    },
+    "why": "Same brand and same model line she carried (Kate Spade Loop shoulder bag), so the designer's own product; lavender is not confirmed, and \"Large\" may be a different size from hers.",
+    "confidence": "fair",
+    "person_must_check": "A lavender/lilac colour is offered and in stock; size matches hers; if no lavender, drop this candidate. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/meryl-streep.json",
+    "celeb": "meryl-streep",
+    "date": "2026-03-30",
+    "event": "The Devil Wears Prada 2 Mexico City premiere",
+    "worn": {
+      "category": "shoes",
+      "brand": "Sole Bliss",
+      "name": "Riviera",
+      "color": "Black Suede",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Vince Camuto",
+      "name": "Vince Camuto Women's Aliandry Peep Toe Pump",
+      "color": "not stated in result (black suede must be confirmed)",
+      "product_url": "https://www.amazon.com/Vince-Camuto-Womens-Aliandry-Peep/dp/B0FCMTBLRH",
+      "result_says": "Title names Peep Toe Pump. Snippets across Aliandry listings: outer material suede on one, Black Satin on another; stiletto heel about 3.7 in. No price shown."
+    },
+    "why": "Peep-toe pump for a black suede peep-toe pump; black suede is not confirmed for this listing and the heel is likely higher and thinner than the comfort-focused Sole Bliss Riviera.",
+    "confidence": "fair",
+    "person_must_check": "Black Suede is a selectable colour; heel height versus her pair; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/zendaya.json",
+    "celeb": "zendaya",
+    "date": "2026-07",
+    "event": "Spider-Man: Brand New Day Shanghai press day, first look",
+    "worn": {
+      "category": "shoes",
+      "brand": "Khaite",
+      "name": "Miles loafers",
+      "color": "Black",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Sam Edelman",
+      "name": "Sam Edelman Women's Loraine Loafer",
+      "color": "Black Leather (must be confirmed)",
+      "product_url": "https://www.amazon.com/Sam-Edelman-Womens-Loraine-Leather/dp/B07R622JPJ",
+      "result_says": "Result title was only \"Amazon.com\". Snippet for the black leather Loraine: 100% leather upper, 0.5 in heel, slip-on, horsebit ornament. Black Patent versions are separate listings (e.g. B0DDXG9PKH, list price $150)."
+    },
+    "why": "Black leather flat loafer for black loafers; the Loraine has a metal horsebit, which the source does not mention on the Khaite Miles.",
+    "confidence": "fair",
+    "person_must_check": "Whether the Khaite Miles has hardware; if hers is plain, this bit loafer is a weaker match; Black Leather selectable; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/anne-hathaway.json",
+    "celeb": "anne-hathaway",
+    "date": "2026-07",
+    "event": "The Odyssey press, leaving ABC Studios",
+    "worn": {
+      "category": "pants",
+      "brand": "La Ligne",
+      "name": "Wide-leg pants",
+      "color": "White",
+      "price": null
+    },
+    "candidate": {
+      "brand": "Amazon Essentials",
+      "name": "Amazon Essentials Women's Linen Blend Drawstring Wide Leg Pant",
+      "color": "Bright White (must be selected)",
+      "product_url": "https://www.amazon.com/Amazon-Essentials-Womens-Linen-Drawstring/dp/B08PQV97NB",
+      "result_says": "Title names Linen Blend Drawstring Wide Leg Pant. Snippet: 55% linen 45% cotton, relaxed fit, drawstring waist; a \"Bright White\" variant is titled on a sibling page; a past sale price of $16.07 (usual $24.80) was mentioned."
+    },
+    "why": "White wide-leg trousers for white wide-leg trousers; this is a casual drawstring linen pant, less tailored than the La Ligne pair.",
+    "confidence": "fair",
+    "person_must_check": "Bright White is selectable; fabric is not see-through in reviews; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/lily-collins.json",
+    "celeb": "lily-collins",
+    "date": "2026-05-11",
+    "event": "The King's Trust 50th anniversary celebration",
+    "worn": {
+      "category": "shoes",
+      "brand": "Jimmy Choo",
+      "name": "Jenn 100",
+      "color": "Gold Metallic Nappa",
+      "price": "$925 (May 2026)"
+    },
+    "candidate": {
+      "brand": "Nine West",
+      "name": "Nine West Women's Maskil Heeled Sandal",
+      "color": "Gold 710 (per snippet)",
+      "product_url": "https://www.amazon.com/Nine-West-Womens-Maskil-Heeled/dp/B0CMYGTZ1J",
+      "result_says": "Result title was only \"Amazon.com\"; URL slug reads Nine-West-Womens-Maskil-Heeled. Snippet: Maskil2 in \"Gold 710\", barely-there straps that adjust around the ankle, skinny heel 4.09 in. No price shown."
+    },
+    "why": "Minimal gold strappy stiletto sandal at about the same 100 mm heel as the Jenn 100; whether this gold is a metallic finish, and the strap layout, are not confirmed.",
+    "confidence": "fair",
+    "person_must_check": "Gold is metallic leather-look (not glitter or rhinestone); strap layout resembles the Jimmy Choo Jenn; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/lily-collins.json",
+    "celeb": "lily-collins",
+    "date": "2026-12-10",
+    "event": "Emily in Paris final season screening and Q&A, Paley Museum",
+    "worn": {
+      "category": "shoes",
+      "brand": "Gianvito Rossi",
+      "name": "Sofia mules",
+      "color": "Silver",
+      "price": "$945 (Dec 2026)"
+    },
+    "candidate": {
+      "brand": "Schutz",
+      "name": "Schutz Women's Renee Mule Sandal",
+      "color": "Prata (silver) (per snippet)",
+      "product_url": "https://www.amazon.com/SCHUTZ-Womens-Renee-Mule-Sandal/dp/B0FGGG7FGX",
+      "result_says": "Result title was only \"Amazon.com\". Snippet: metallic-finish mule, knotted vamp, open toe, stiletto heel 3 in / 75 mm, colour Prata. Schutz Inez mule in Platina was reported unavailable."
+    },
+    "why": "Silver metallic heeled mule for silver mules; the knotted vamp is this shoe's own detail, and the source gives no shape details for the Gianvito Rossi Sofia, so the resemblance is unverified. Schutz is mid-priced, not cheap.",
+    "confidence": "fair",
+    "person_must_check": "Compare with a photo of the Sofia mule (toe open or closed, vamp shape); price is low enough to count as affordable; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/hannah-waddingham.json",
+    "celeb": "hannah-waddingham",
+    "date": "2026-07-27",
+    "event": "Ted Lasso season 4 premiere",
+    "worn": {
+      "category": "shoes",
+      "brand": "Aquazzura",
+      "name": "So Nude Sandal 105",
+      "color": "Powder pink nappa leather",
+      "price": "$850 (Jul 2026)"
+    },
+    "candidate": {
+      "brand": "Sam Edelman",
+      "name": "Sam Edelman Women's Gemmie Ankle Strap Heel",
+      "color": "not stated in result (a blush/nude exists per reviews)",
+      "product_url": "https://www.amazon.com/Sam-Edelman-Womens-Gemmie-Ankle/dp/B0D2TJRTTM",
+      "result_says": "Result title was only \"Amazon.com\". Snippet: sleek stiletto heel, adjustable ankle strap; outer material listed as leather, suede, synthetic; reviewers say it \"looks nude but is actually blush pink\"."
+    },
+    "why": "Minimal stiletto ankle-strap sandal in a pink-nude for a minimalist two-strap pink-nude sandal; a two-strap layout is not confirmed by the results.",
+    "confidence": "fair",
+    "person_must_check": "It has one toe strap and one ankle strap only; the nude/blush colour is selectable; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/jodie-comer.json",
+    "celeb": "jodie-comer",
+    "date": "2026-09-02",
+    "event": "The Death of Robin Hood London photo call",
+    "worn": {
+      "category": "shoes",
+      "brand": "Givenchy",
+      "name": "Shark Pinch boots in leather",
+      "color": "Black",
+      "price": "$2,550 (Dec 2026)"
+    },
+    "candidate": {
+      "brand": "Steve Madden",
+      "name": "Steve Madden Women's Smith Knee High Boot",
+      "color": "Black Leather (per snippet)",
+      "product_url": "https://www.amazon.com/Steve-Madden-Womens-Smith-Knee/dp/B0CLS9HF3X",
+      "result_says": "Result title was only \"Amazon.com\". Snippet: foldover knee high boot, 4 inch stiletto heel, pointed toe, leather upper, black leather."
+    },
+    "why": "Black leather knee-high boot for a black leather knee-high boot; the fold-over shaft and stiletto are this boot's details, and the Givenchy Shark Pinch's shape is not described in the source.",
+    "confidence": "fair",
+    "person_must_check": "Compare shaft and heel with a photo of the Shark Pinch boot; black leather selectable; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/meryl-streep.json",
+    "celeb": "meryl-streep",
+    "date": "2026-03-30",
+    "event": "The Devil Wears Prada 2 Mexico City press conference",
+    "worn": {
+      "category": "shoes",
+      "brand": "ALDO",
+      "name": "Amilie",
+      "color": "Red",
+      "price": null
+    },
+    "candidate": {
+      "brand": "ALDO",
+      "name": "ALDO Women's Stessysling Slingback Pumps",
+      "color": "not stated in result (red must be confirmed)",
+      "product_url": "https://www.amazon.com/Womens-Slingback-Stessysling-Pumps-ALDO/dp/B0FBS238TJ",
+      "result_says": "Result title was only \"Amazon.com\". Snippet: 4 in stiletto heel, pointed toe, slingback strap; no colour named. Outside Amazon, ALDO's Amilie is described as a slingback stiletto and was found only in light yellow."
+    },
+    "why": "Same brand (ALDO) and same type as the Amilie (pointed slingback stiletto), a different model; no red version was confirmed, and no red Amilie was found on Amazon.",
+    "confidence": "fair",
+    "person_must_check": "A red colour is offered; if not, drop this candidate; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/florence-pugh.json",
+    "celeb": "florence-pugh",
+    "date": "2026-12-14",
+    "event": "Avengers: Doomsday world premiere",
+    "worn": {
+      "category": "shoes",
+      "brand": "Andrea Wazen",
+      "name": "Loulou Platform 140",
+      "color": "Black satin",
+      "price": "$1,075 (Dec 2026)"
+    },
+    "candidate": {
+      "brand": "Jewel Badgley Mischka",
+      "name": "Jewel Badgley Mischka Women's Paola Heeled Sandal (style JW5808)",
+      "color": "Black Satin (per snippet)",
+      "product_url": "https://www.amazon.com/Jewel-Badgley-Mischka-Womens-Heeled/dp/B0FNPFPTZ6",
+      "result_says": "Result title was only \"Amazon.com\" and the URL slug does not name the model; the search summary described a Paola in Black Satin with platform heel, ankle strap and buckle closure, and this was the first result. No crystals mentioned. The mapping of the Paola to this ASIN is my best reading, not certain."
+    },
+    "why": "Black satin platform ankle-strap sandal for a black satin platform sandal; no crystal buckle is confirmed and the platform is likely lower than the 140 mm Loulou.",
+    "confidence": "fair",
+    "person_must_check": "This ASIN really is the Paola platform in Black Satin (other results on the same search: Veda B0DX523C8Q or B0FCVKZDG4); buckle has some sparkle; in stock. Confirm it is in stock and sold/shipped by Amazon or the brand, not a single-size third-party listing."
+  },
+  {
+    "file": "data/appearances/maude-apatow.json",
+    "celeb": "maude-apatow",
+    "date": "2026-10-04",
+    "event": "Miu Miu Spring 2027 show, Paris Fashion Week",
+    "worn": {
+      "category": "shoes",
+      "brand": "Miu Miu",
+      "name": "Patent Leather Slingbacks with Buckles",
+      "color": "Burgundy (Crimson)",
+      "price": "$1,320 (Dec 2026)"
+    },
+    "candidate": null,
+    "why": "No honest match. Searched Sam Edelman Bianka and Nine West slingbacks: Bianka patent came up only in black with a kitten heel, Nine West Veroni slingback only in burgundy suede; the burgundy patent buckled slingbacks returned were all no-name brands.",
+    "confidence": "none",
+    "person_must_check": "Nothing to check; leave this piece without a close match unless a person finds one by hand."
+  },
+  {
+    "file": "data/appearances/maude-apatow.json",
+    "celeb": "maude-apatow",
+    "date": "2026-10-01",
+    "event": "Chloé Spring 2027 show, Paris Fashion Week",
+    "worn": {
+      "category": "shoes",
+      "brand": "Chloé",
+      "name": "Talis Platform Clogs",
+      "color": "Brown (Somber Brown)",
+      "price": "$1,470 (Dec 2026)"
+    },
+    "candidate": null,
+    "why": "No honest match. A \"Steve Madden Bowe Clog Brown Leather\" appeared only on a search page with no product URL; the studded brown platform clogs with product pages were no-name brands.",
+    "confidence": "none",
+    "person_must_check": "Nothing to check; leave this piece without a close match unless a person finds one by hand."
+  },
+  {
+    "file": "data/appearances/maya-hawke.json",
+    "celeb": "maya-hawke",
+    "date": "2026-09-22",
+    "event": "Prada Spring/Summer 2027 show, Milan Fashion Week",
+    "worn": {
+      "category": "shoes",
+      "brand": "Prada",
+      "name": "Suede slingback pumps",
+      "color": "Violet",
+      "price": null
+    },
+    "candidate": null,
+    "why": "No honest match. No purple suede slingback from an established brand; nearest was Nine West Arlene in Dark Purple Suede, which is a kitten-heel pump, not a slingback.",
+    "confidence": "none",
+    "person_must_check": "Nothing to check; leave this piece without a close match unless a person finds one by hand."
+  },
+  {
+    "file": "data/appearances/meryl-streep.json",
+    "celeb": "meryl-streep",
+    "date": "2026-03-30",
+    "event": "The Devil Wears Prada 2 Mexico City press conference",
+    "worn": {
+      "category": "sunglasses",
+      "brand": "Emmanuelle Khanh",
+      "name": "Cat-eye sunglasses",
+      "color": "Red",
+      "price": null
+    },
+    "candidate": null,
+    "why": "No honest match. No red-framed cat-eye from Quay, Le Specs, Guess or Ray-Ban appeared; results were black and tortoise frames only.",
+    "confidence": "none",
+    "person_must_check": "Nothing to check; leave this piece without a close match unless a person finds one by hand."
+  },
+  {
+    "file": "data/appearances/dakota-johnson.json",
+    "celeb": "dakota-johnson",
+    "date": "2026-10-03",
+    "event": "Saturday Night Live, monologue",
+    "worn": {
+      "category": "shoes",
+      "brand": "Giuseppe Zanotti",
+      "name": "Intriigo Mule 90",
+      "color": "Red patent leather",
+      "price": "$850 (Dec 2026)"
+    },
+    "candidate": null,
+    "why": "No honest match. No red patent mule from an established brand; nearest were Steve Madden Isha (red patent, but a slingback sandal) and Santi (dark red patent sandal), neither a mule.",
+    "confidence": "none",
+    "person_must_check": "Nothing to check; leave this piece without a close match unless a person finds one by hand."
+  },
+  {
+    "file": "data/appearances/tyla.json",
+    "celeb": "tyla",
+    "date": "2026-04-29",
+    "event": "Billboard Women in Music 2026",
+    "worn": {
+      "category": "shoes",
+      "brand": "Gianvito Rossi",
+      "name": "Cher slingback sandals",
+      "color": "Metallic silver",
+      "price": "$945 (Dec 2026)"
+    },
+    "candidate": null,
+    "why": "No honest match. No silver-trimmed clear PVC slingback sandal from an established brand; Steve Madden Bergen is a clear pointed slingback pump with no silver, the silver/clear sandals returned were no-name.",
+    "confidence": "none",
+    "person_must_check": "Nothing to check; leave this piece without a close match unless a person finds one by hand."
+  },
+  {
+    "file": "data/appearances/kate-hudson.json",
+    "celeb": "kate-hudson",
+    "date": "2026-04-21",
+    "event": "SiriusXM, Running Point season 2 press",
+    "worn": {
+      "category": "shoes",
+      "brand": "Jude",
+      "name": "Fame Croc-Effect Leather Pumps",
+      "color": "Navy",
+      "price": null
+    },
+    "candidate": null,
+    "why": "No honest match. No navy croc-embossed pointed pump found; Nine West had navy smooth leather or croc in other colours, and a Lauren Ralph Lauren Lanette croc pump was mentioned without a product URL.",
+    "confidence": "none",
+    "person_must_check": "Nothing to check; leave this piece without a close match unless a person finds one by hand."
+  }
+]

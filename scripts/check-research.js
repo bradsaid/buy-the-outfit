@@ -124,6 +124,7 @@ function checkItem(it, where, seen) {
   // Amazon: only the exact product, sold by the brand or its official storefront. Either the source itself links
   // that Amazon page (name_in_link) or amazon_seller records who sells it, as read on the page by a person.
   for (const a of [it.product_url, ...(it.alt_urls || [])]) if (isHttp(a) && /amazon\./i.test(a) && !it.amazon_seller && !(isHttp(it.name_in_link) && /amazon\./i.test(it.name_in_link))) add('ERROR', w, `amazon_unverified: ${a} has no amazon_seller and is not the source's own link`);
+  if (isHttp(it.product_url) && /amazon\./i.test(it.product_url) && it.price) add('ERROR', w, 'amazon_price: no price on a piece whose shop link is Amazon (Amazon\'s program terms)');
   // An Amazon close match (owner, Dec 23, 2026): a product page, opened by a person, with no price or photo copied by hand.
   if (it.close_match && isHttp(it.close_match.product_url) && /amazon\.|amzn\./i.test(it.close_match.product_url)) {
     const acm = it.close_match;
