@@ -117,6 +117,85 @@
           "sourced_on": "2026-12-12"
         }
       ]
+    },
+    {
+      "date": "2025-01-28",
+      "event": "The Kelly Clarkson Show, You're Cordially Invited press tour",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Crimson Lafayette 148 New York pantsuit under a black 'S Max Mara wrap coat, with Carolina Herrera T-bar heels and a cherry Cuyana Ola bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Cuyana",
+          "name": "Ola Bag",
+          "color": "Cherry",
+          "price": "$498 (Dec 2026)",
+          "product_url": "https://cuyana.com/products/ola-bag?variant=49358199554363",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/reese-witherspoon-just-carried-trend-182727718.html",
+          "source_note": "Town & Country (Sophie Dweck), identified, Jan 2025; read in AOL's copy",
+          "source_quote": "Yesterday, the Academy Award-winning actress—who has been in New York City promoting her latest film, You're Cordially Invited—was spotted leaving the Kelly Clarkson Show studios in Midtown carrying Cuyana's recently-released Ola bag in stunning cherry shade.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Town & Country",
+          "name_in_link": "https://cuyana.com/products/ola-bag",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "coat",
+          "brand": "'S Max Mara",
+          "name": "Wrap coat",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/reese-witherspoon-just-carried-trend-182727718.html",
+          "source_note": "Town & Country (Sophie Dweck), identified, Jan 2025; read in AOL's copy",
+          "source_quote": "Witherspoon paired the artistic accessory perfectly with a black wrap coat from 'S Max Mara's Spring/Summer 2025 collection over a chic crimson pantsuit from Lafayette New York 148, matching T-bar Mary-Jane heels from CH by Carolina Herrera, and rectangular glasses.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Town & Country",
+          "candidate_url": "https://us.maxmara.com/p-9011085106013-elisa-black"
+        },
+        {
+          "category": "suit",
+          "brand": "Lafayette 148 New York",
+          "name": "Pantsuit",
+          "color": "Crimson",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/reese-witherspoon-just-carried-trend-182727718.html",
+          "source_note": "Town & Country (Sophie Dweck), identified, Jan 2025; read in AOL's copy",
+          "source_quote": "Witherspoon paired the artistic accessory perfectly with a black wrap coat from 'S Max Mara's Spring/Summer 2025 collection over a chic crimson pantsuit from Lafayette New York 148, matching T-bar Mary-Jane heels from CH by Carolina Herrera, and rectangular glasses.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Town & Country"
+        },
+        {
+          "category": "shoes",
+          "brand": "Carolina Herrera",
+          "name": "T-bar Mary-Jane heels",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/reese-witherspoon-just-carried-trend-182727718.html",
+          "source_note": "Town & Country (Sophie Dweck), identified, Jan 2025; read in AOL's copy",
+          "source_quote": "Witherspoon paired the artistic accessory perfectly with a black wrap coat from 'S Max Mara's Spring/Summer 2025 collection over a chic crimson pantsuit from Lafayette New York 148, matching T-bar Mary-Jane heels from CH by Carolina Herrera, and rectangular glasses.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Town & Country",
+          "candidate_url": "https://chcarolinaherrera.com/us/en/item/initials-insignia-100-leather-and-suede-slingback-point-toe-pumps-burgundy"
+        }
+      ]
     }
   ]
 }

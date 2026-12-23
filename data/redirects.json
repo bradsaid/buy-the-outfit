@@ -319,10 +319,6 @@
       "to": "/celebrities/sydney-sweeney/"
     },
     {
-      "from": "/brands/carolina-herrera/",
-      "to": "/celebrities/kate-hudson/"
-    },
-    {
       "from": "/brands/chopard/",
       "to": "/brands/"
     },
@@ -404,7 +400,7 @@
     },
     {
       "from": "/brands/lafayette-148-new-york/",
-      "to": "/brands/"
+      "to": "/celebrities/reese-witherspoon/"
     },
     {
       "from": "/brands/lein/",

@@ -5157,6 +5157,12 @@
       "label": "Aureum Collective Cassandra Clutch",
       "file": "data/appearances/tessa-thompson.json",
       "tried": "2026-12-22"
+    },
+    "https://cuyana.com/products/ola-bag?variant=49358199554363": {
+      "reason": "page HTTP 429",
+      "label": "Cuyana Ola Bag",
+      "file": "data/appearances/reese-witherspoon.json",
+      "tried": "2026-12-22"
     }
   }
 }

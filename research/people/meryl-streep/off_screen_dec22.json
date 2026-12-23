@@ -1,0 +1,35 @@
+{
+  "appearances": [
+    {
+      "celeb": "meryl-streep",
+      "date": "2026-04-20",
+      "event": "Good Morning America",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "kWIT's pink tourmaline Mood Orb ring, worn for her Good Morning America interview",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "kWIT",
+          "name": "Mood Orb ring",
+          "color": "Pink tourmaline",
+          "price": "$7,995 (Apr 2026)",
+          "product_url": "https://www.kwitjewelry.com/collections/rings/products/new-ring",
+          "name_in_link": "https://www.kwitjewelry.com/collections/rings/products/new-ring",
+          "alt_urls": [],
+          "photo": false,
+          "status": "identified",
+          "source": "https://www.jckonline.com/editorial-article/jewelry-devil-wears-prada-2/",
+          "source_note": "JCK, identified and text-linked, quoting kWIT designer Karla Witukiewicz, Apr 2026",
+          "source_quote": "The three-time Oscar winner has worn kWIT’s pink tourmaline Mood Orb ring everywhere, from an appearance last week on The Late Show With Stephen Colbert—that cerulean blue sweater from the original movie!—to Good Morning America on Monday.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        }
+      ]
+    }
+  ]
+}
