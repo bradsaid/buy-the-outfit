@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Checks the built site in dist/ (run node build.js first):
 //   - every JSON-LD block parses and has @context and @type
-//   - every Product has a USD Offer with a price and store URL; no Review or AggregateRating
+//   - no Product, Offer, Review or AggregateRating markup anywhere (we don't sell or rate)
 //   - WebSite only on the home page; a BreadcrumbList on every page with breadcrumbs
 //   - every Product's #anchor exists on its page; no duplicate ids on a page
 //   - <title> at most 60 characters and unique among indexed pages; a meta description on every page
@@ -23,7 +23,7 @@ const files = [];
 
 const fails = [];
 const fail = (file, msg) => fails.push(`${path.relative(DIST, file)}: ${msg}`);
-const FORBIDDEN_TYPES = /^(AggregateOffer|Review|AggregateRating|Rating)$/;
+const FORBIDDEN_TYPES = /^(Product|Offer|AggregateOffer|Review|AggregateRating|Rating)$/;
 const FORBIDDEN_KEYS = new Set(['lowPrice', 'highPrice', 'aggregateRating', 'review', 'reviewRating']);
 const titles = new Map();
 const descs = new Map();

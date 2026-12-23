@@ -416,8 +416,10 @@ function build() {
   // A brand gets its own page once two or more pieces are on file; one piece is too thin for a page.
   for (const b of allBrands) {
     b.page = b.items.length >= 2;
-    // Every brand page with sourced pieces is indexed and listed in the sitemap.
-    b.indexable = b.page;
+    // Indexed once it has 4+ pieces across two or more people or titles; thinner pages are noindex.
+    const people = new Set(b.items.map((i) => i.look.celeb && i.look.celeb.slug).filter(Boolean));
+    const tset = new Set(b.items.map((i) => i.look.title && i.look.title.slug).filter(Boolean));
+    b.indexable = b.items.length >= 4 && (people.size >= 2 || tset.size >= 2);
   }
   const brandLink = (it) => {
     const b = it.brandSlug && brands.get(it.brandSlug);
@@ -742,10 +744,11 @@ ${body}
     const paragraphs = String(bio || '').replace(/\r\n/g, '\n').split(/\n\s*\n/).map((p) => p.replace(/\s+/g, ' ').trim()).filter(Boolean);
     const first = paragraphs[0] || '';
     // Split on a sentence end, not on initials such as "K.C." or "U.S."
-    const m = /(?<=[a-z0-9)\]"'])[.!?](?=\s+[A-Z])/.exec(first);
-    const lead = m ? first.slice(0, m.index + 1) : first;
-    const rest = [m ? first.slice(m.index + 1).trim() : '', ...paragraphs.slice(1)].filter(Boolean);
-    return { lead, rest };
+    // The page shows a short introduction only: two sentences, or three when they stay brief.
+    const ends = [...first.matchAll(/(?<=[a-z0-9)\]"'])[.!?](?=\s+[A-Z])/g)].map((x) => x.index + 1);
+    ends.push(first.length);
+    const cut = ends.length >= 3 && ends[2] <= 420 ? ends[2] : ends[Math.min(1, ends.length - 1)];
+    return { lead: first.slice(0, cut).trim(), rest: [] };
   };
   const celebHref = (c) => c && c.url && liveCelebs.some((x) => x.slug === c.slug) ? c.url : '';
   const shopStrip = (items) => {
@@ -912,14 +915,16 @@ ${body}
     creator: { '@type': 'Person', name: ph.artist }, creditText: `${ph.artist} via Wikimedia Commons`,
     license: ph.license_url || undefined, acquireLicensePage: ph.file_page,
   });
-  // A piece as a Product when it has a numeric USD price, a store URL, and a local product photo.
-  // Otherwise it stays a named Thing in the ItemList, so Google never sees a Product without
-  // offers or an image. Description is a plain factual line, never HTML.
+  // No Product, Offer or price markup anywhere: we don't sell these pieces, and the price and
+  // stock belong to the store. Every piece is a named Thing in the ItemList. (productLd is kept
+  // for reference and returns null.)
   const productDescription = (it) => {
     const raw = String(it.note || '').trim() || [it.color, it.brandName, it.name || CATS[it.category]].filter(Boolean).join(' ');
     return raw.replace(/<[^>]+>/g, ' ').replace(/[*_`#]+/g, ' ').replace(/\s+/g, ' ').trim();
   };
+  const NO_PRODUCT_MARKUP = false;
   const productLd = (it, pagePath) => {
+    if (!NO_PRODUCT_MARKUP) return null;
     const price = priceOf(it);
     const shop = it.shop || (isHttp(it.product_url) ? it.product_url : null);
     if (!price || !shop || !it.img) return null;
@@ -1084,6 +1089,8 @@ ${appearances.length ? `<section class="wrap block">
       crumbs: [{ name: deptLabel(deptOf(c)), path: deptPath(deptOf(c)) }, { name: c.name, path: c.url }],
       shopping: true,
       lastmod: lastmodOf(c.items),
+      // A page with one or two pieces is too thin to index; it stays on the site and in search here.
+      noindex: c.items.length < 3,
       card: (() => {
         const shown = pinRows(c.items);
         const named = listedPieceAlt(c.items);
