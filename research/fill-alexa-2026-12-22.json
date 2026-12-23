@@ -1,0 +1,56 @@
+{
+  "appearances": [
+    {
+      "celeb": "alexa-demie",
+      "date": "2026-04-07",
+      "event": "Euphoria season 3 Los Angeles premiere",
+      "place": "TCL Chinese Theatre, Los Angeles",
+      "kind": "premiere",
+      "summary": "Archival silver, gold and black chevron-striped strapless Bob Mackie gown with Anita Ko diamond claw earrings and a baguette diamond choker",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Anita Ko",
+          "name": "Diamond Claw Earrings",
+          "color": null,
+          "price": "$13,400 (Dec 2026)",
+          "product_url": "https://www.anitako.com/products/diamond-tear-drop-earrings",
+          "name_in_link": "https://www.anitako.com/products/diamond-tear-drop-earrings?variant=31305558687877",
+          "photo": false,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/alexa-demie-vintage-bob-mackie-172811884.html",
+          "source_note": "Harper's Bazaar (Joel Calfee), identified, Apr 2026, read in Yahoo's copy; the words \"claw earrings\" link to Anita Ko's own product page. The text names no metal, so no photo",
+          "source_quote": "To accessorize her look, Demie turned to Anita Ko for a pair of diamond-encrusted claw earrings and a baguette choker.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Harper's Bazaar",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "necklace",
+          "brand": "Anita Ko",
+          "name": "Large Baguette Diamond Choker",
+          "color": null,
+          "price": "$68,425 (Dec 2026)",
+          "product_url": "https://www.anitako.com/products/large-baguette-diamond-choker",
+          "name_in_link": "https://www.anitako.com/products/large-baguette-diamond-choker?variant=42907187904755",
+          "photo": false,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/alexa-demie-vintage-bob-mackie-172811884.html",
+          "source_note": "Harper's Bazaar (Joel Calfee), identified, Apr 2026, read in Yahoo's copy; the words \"baguette choker\" link to Anita Ko's own product page. The text names no metal, so no photo",
+          "source_quote": "To accessorize her look, Demie turned to Anita Ko for a pair of diamond-encrusted claw earrings and a baguette choker.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Harper's Bazaar",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        }
+      ]
+    }
+  ]
+}
