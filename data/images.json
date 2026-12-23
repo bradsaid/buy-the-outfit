@@ -4669,6 +4669,20 @@
       "h": 600,
       "source": "https://www.datocms-assets.com/25216/1674253207-emerald-round-bezel-tennis-necklace-top-white.jpg",
       "fetched": "2026-12-23"
+    },
+    "https://www.zimmermann.com/us/valiant-draped-leather-top-chocolate.html": {
+      "image": "products/zimmermann-valiant-draped-leather-top-35bb3c.jpg",
+      "w": 265,
+      "h": 265,
+      "source": "https://www.zimmermann.com/media/catalog/product/1/_/1.9892tf261.cho.chocolate.jpg?quality=100&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "fetched": "2026-12-23"
+    },
+    "https://www.zimmermann.com/us/valiant-draped-leather-flare-chocolate.html": {
+      "image": "products/zimmermann-valiant-draped-leather-flare-e4c9f0.jpg",
+      "w": 265,
+      "h": 265,
+      "source": "https://www.zimmermann.com/media/catalog/product/1/_/1.9894pf261.cho.chocolate.jpg?quality=100&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "fetched": "2026-12-23"
     }
   },
   "failed": {
