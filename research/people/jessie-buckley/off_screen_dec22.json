@@ -1,0 +1,83 @@
+{
+  "appearances": [
+    {
+      "celeb": "jessie-buckley",
+      "date": "2025-12",
+      "event": "Hamnet press, London",
+      "place": "London",
+      "kind": "press tour",
+      "summary": "Red crew-neck top with two gold Otiumberg ear cuffs stacked on one ear",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Lower Lobe Ear Cuff",
+          "color": "Gold vermeil",
+          "price": "$220 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/camilla-and-marc-x-otiumberg-lower-lobe-ear-cuff",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; the card links to this ear cuff; photo dated December 2025 and credited to stylist Danielle Goldberg in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … Hamnet Press, London - Jessie wears our gold Lower Lobe Ear Cuff and Double Ear Cuff.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://otiumberg.com/products/camilla-and-marc-x-otiumberg-lower-lobe-ear-cuff"
+        },
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Double Ear Cuff",
+          "color": "Gold vermeil",
+          "price": "$220 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/vermeil-double-ear-cuff",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; photo dated December 2025 and credited to stylist Danielle Goldberg in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … Hamnet Press, London - Jessie wears our gold Lower Lobe Ear Cuff and Double Ear Cuff.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "jessie-buckley",
+      "date": "2025-10",
+      "event": "Hamnet press, Los Angeles",
+      "place": "Los Angeles",
+      "kind": "press tour",
+      "summary": "Grey blazer over a white shirt with silver Otiumberg Roscida drop hoops",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Roscida Drop Hoops",
+          "color": "Silver",
+          "price": "$235 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/silver-roscida-drop-hoops",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; the card links to the silver hoops; photo dated October 2025 in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … Hamnet Press, LA - Jessie is wearing our Roscida Drop Hoops",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://otiumberg.com/products/silver-roscida-drop-hoops"
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,66 @@
   "celeb": "florence-pugh",
   "appearances": [
     {
+      "date": "2026-12-14",
+      "event": "Avengers: Doomsday world premiere",
+      "place": "Inglewood, California",
+      "kind": "premiere",
+      "summary": "Black Dolce & Gabbana bustier midi dress under a canary-yellow ruffled couture robe, with black satin Andrea Wazen Loulou platform sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Andrea Wazen",
+          "name": "Loulou Platform 140",
+          "color": "Black satin",
+          "price": "$1,075 (Dec 2026)",
+          "product_url": "https://andreawazen.com/products/loulou-platform-14-black",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/florence-pugh-levitates-andrea-wazen-141157344.html",
+          "source_note": "Footwear News (via Yahoo), identified, Dec 15, 2026",
+          "source_quote": "The \"Dune\" star opted for the Andrea Wazen Loulou platform sandals in black satin, which have become a popular shoe style for the brand. The Loulou platform 140 is a sandal with the brand's signature crystal buckle, and they retail for $1,075.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "human"
+        },
+        {
+          "category": "dress",
+          "brand": "Dolce & Gabbana",
+          "name": "Bustier-style sleeveless midi dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/florence-pugh-levitates-andrea-wazen-141157344.html",
+          "source_note": "Footwear News (via Yahoo), identified, Dec 15, 2026",
+          "source_quote": "Pugh paired the shoes with a Dolce & Gabbana Bustier-Style sleeveless midi dress, also in black.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        },
+        {
+          "category": "other",
+          "brand": "Dolce & Gabbana",
+          "name": "Ruffled robe",
+          "color": "Canary yellow",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/florence-pugh-dolce-gabbana-cape-avengers-doomsday",
+          "source_note": "W Magazine, identified as a fall 2022 couture runway piece, Dec 15, 2026",
+          "source_quote": "And at the Avengers: Doomsday premiere yesterday, that finishing touch was a regal canary-yellow cape. … Pulling up to the green carpet in Los Angeles, the actor played into the superhero film’s chartreuse tones in a bright ruffled robe from Dolce & Gabbana’s fall 2022 couture show.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "event": "Avengers: Doomsday U.K. fan event",
       "place": "London",

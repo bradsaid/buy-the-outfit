@@ -246,6 +246,50 @@
       "tour": "Wednesday"
     },
     {
+      "date": "2025-08-05",
+      "event": "Wednesday season 2 New York premiere screening",
+      "place": "Paris Theater, New York",
+      "kind": "premiere",
+      "summary": "Black leather and silk Ann Demeulemeester slip dress with Miista Shana lace-up boots",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Ann Demeulemeester",
+          "name": "Slip dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/jenna-ortega-leather-slip-dress-kate-moss/",
+          "source_note": "Marie Claire, identified, Aug 2025",
+          "source_quote": "But on Tuesday evening, she returned to her character's roots in Ann Demeulemeester Fall 2025. … Ortega picked Look 4 from the 37-piece line: a '90s-inspired slip dress made of leather and silk.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "boots",
+          "brand": "Miista",
+          "name": "Shana boots",
+          "color": "Black",
+          "price": "$770 (Dec 2026)",
+          "product_url": "https://www.miista.com/en-US/product/shana-black-strech-lace-tall-boots",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/jenna-ortega-black-slip-dress-lace-up-boots-wednesday-premiere",
+          "source_note": "W Magazine, identified, Aug 2025",
+          "source_quote": "Ortega grounded her look with a pair of Miista’s “Shana” boots, a bold, witchy pick that echoed Wednesday Addams’s signature aesthetic. … For an extra subversive touch, the $685 boots have an inverted heel rather than a traditional pump.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "human"
+        }
+      ]
+    },
+    {
       "date": "2025-08-04",
       "event": "Good Morning America",
       "place": "New York",

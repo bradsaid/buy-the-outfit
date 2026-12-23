@@ -144,6 +144,35 @@
       "tour": "The Hunger Games: Sunrise on the Reaping"
     },
     {
+      "date": "2026-11-15",
+      "event": "Sunrise on the Reaping press tour, New York, November 15",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Black leather jacket with brown trim, brown miniskirt and knee-high boots with a chocolate suede Coach Tabby bag",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Coach",
+          "name": "Tabby Shoulder Bag 26 With Quilting",
+          "color": "Chocolate",
+          "price": "$575 (Dec 2026)",
+          "product_url": "https://www.coach.com/products/tabby-shoulder-bag-26-with-quilting/CEN48-B4Z5D.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/coach-tabby-bag-gen-z-trend",
+          "source_note": "Bustle (Alyssa Lapid), identified, Nov 2026",
+          "source_quote": "Taking cues from Katniss Everdeen’s iconic hunting jacket, the actor paired a vintage-style black leather piece with brown trim, a lighter brown miniskirt, and matching knee-high boots, anchored by a chocolate suede Coach Tabby. … The bag, which retails for $575, took the ensemble from Panem cosplay to street-style chic (and marks at least her second Tabby sighting this year, following a black version she carried in February).",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "name_in_link": "https://www.coach.com/products/tabby-shoulder-bag-26-with-quilting/CEN48.html?frp=CEN48+B4Z5D",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "human"
+        }
+      ]
+    },
+    {
       "date": "2026-11-10",
       "event": "Cultured magazine dinner, Los Angeles",
       "place": "Los Angeles",
@@ -198,6 +227,51 @@
           "checked_by": "script"
         }
       ]
+    },
+    {
+      "date": "2026-10-28",
+      "event": "Sunrise on the Reaping London premiere",
+      "place": "London",
+      "kind": "premiere",
+      "summary": "ALmée Couture gown depicting the Quarter Quell arena with Anabela Chan Canary Atlantis earrings",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "ALmée Couture",
+          "name": "Dress",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.eonline.com/news/1437592/mckenna-grace-more-fire-hunger-games-sunrise-on-the-reaping-premiere-fits",
+          "source_note": "E! News (Gabrielle Chung), identified, Oct 2026",
+          "source_quote": "The actress behind Maysilee Donner was a vision of the Quarter Quell arena in this ALmée Couture dress at the U.K. premiere.",
+          "source_where": "caption",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "earrings",
+          "brand": "Anabela Chan",
+          "name": "Canary Atlantis Earrings",
+          "color": "Yellow",
+          "price": "$2,985 (Nov 2026)",
+          "product_url": "https://anabelachan.com/products/canary-atlantis-drop-earrings",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://nationaljeweler.com/articles/15521-anabela-chan-s-canary-atlantis-earrings-enter-the-hunger-games-arena",
+          "source_note": "National Jeweler (Natalie Francisco), Piece of the Week, with comment from founder Anabela Chan, Nov 2026",
+          "source_quote": "Actress Mckenna Grace wore our Piece of the Week to the London premiere of “The Hunger Games: Sunrise on the Reaping.” … The Canary Atlantis earrings retail for $2,985 and are available on the Anabela Chan website.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "human"
+        }
+      ],
+      "tour": "The Hunger Games: Sunrise on the Reaping"
     },
     {
       "date": "2026-10-26",

@@ -1,0 +1,117 @@
+{
+  "appearances": [
+    {
+      "celeb": "ariana-grande",
+      "date": "2025-01-07",
+      "event": "National Board of Review Gala 2025",
+      "place": "New York",
+      "kind": "red carpet",
+      "summary": "Custom pastel pink satin Loewe gown with white Loewe Toy pumps and a Loewe Beaded Mini Squeeze Bag",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Loewe",
+          "name": "Toy pump",
+          "color": "White",
+          "price": "$1,150 (Dec 2026)",
+          "product_url": "https://www.loewe.com/usa/en/women/shoes/pumps/toy-pump-in-goatskin/LLSTS01X03-2100.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/ariana-grande-opts-unconventional-modern-162542525.html",
+          "source_note": "Footwear News, identified, Jan 2025",
+          "source_quote": "As for her shoes, Grande opted for a pair of Loewe's Toy leather stiletto pumps in white. … Grande posed on the red carpet giving a glimpse into the backless design of her gown and a slit on the back of her dress allowed for the shoe's heel to be visible, revealing the pumps' unique architectural drop heel that measures about 3.5 inches.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "dress",
+          "brand": "Loewe",
+          "name": "Satin gown",
+          "color": "Pastel pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.yahoo.com/entertainment/ariana-grande-opts-unconventional-modern-162542525.html",
+          "source_note": "Footwear News, identified, Jan 2025",
+          "source_quote": "Fresh off of the Golden Globes, which took place on Sunday, Grande arrived wearing a satin pastel pink gown, custom made for her by Loewe.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        },
+        {
+          "category": "bag",
+          "brand": "Loewe",
+          "name": "Beaded Mini Squeeze Bag",
+          "color": "Floral",
+          "price": "$7,400 (Jan 2025)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/ariana-grande-pink-dress-loewe-bag-ethan-slater-date-night/",
+          "source_note": "Marie Claire, identified, Jan 2025; Footwear News also names it, Jan 2025",
+          "source_quote": "Grande has developed something of an infatuation with Loewe's Beaded Mini Squeeze Bag, having carried the ornate style repeatedly in recent weeks. Last night was just another instance. … Grande's $7,400 bag, specifically, is totally sold-out, but other styles are still shoppable.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "ariana-grande",
+      "date": "2025-01",
+      "event": "Wicked press tour, London",
+      "place": "London",
+      "kind": "press tour",
+      "summary": "Irene Neuwirth South Sea pearl stud earrings and a pearl ring",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Irene Neuwirth",
+          "name": "Large Gumball Studs",
+          "color": "South Sea Pearl",
+          "price": "$7,610 (Dec 2026)",
+          "product_url": "https://ireneneuwirth.com/products/large-gumball-studs-pearl",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://ireneneuwirth.com/blogs/diary/worn-by-ariana-grande-4",
+          "source_note": "Irene Neuwirth, on its own site, Jan 2025",
+          "source_quote": "The singer, songwriter, and actress wore our Large South Sea Pearl Gumball Studs and Pearl Blossom Mixed Ring to London press events promoting \"Wicked.\"",
+          "source_where": "brand",
+          "brand_in_link": "https://ireneneuwirth.com/products/large-gumball-studs-pearl",
+          "name_in_link": "https://ireneneuwirth.com/products/large-gumball-studs-pearl",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "ring",
+          "brand": "Irene Neuwirth",
+          "name": "Pearl Blossom Mixed Ring",
+          "color": "Akoya Pearl",
+          "price": "$8,800 (Dec 2026)",
+          "product_url": "https://ireneneuwirth.com/products/akoya-pearl-blossom-mixed-ring",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://ireneneuwirth.com/blogs/diary/worn-by-ariana-grande-4",
+          "source_note": "Irene Neuwirth, on its own site, Jan 2025",
+          "source_quote": "The singer, songwriter, and actress wore our Large South Sea Pearl Gumball Studs and Pearl Blossom Mixed Ring to London press events promoting \"Wicked.\"",
+          "source_where": "brand",
+          "brand_in_link": "https://ireneneuwirth.com/products/akoya-pearl-blossom-mixed-ring",
+          "name_in_link": "https://ireneneuwirth.com/products/akoya-pearl-blossom-mixed-ring",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        }
+      ]
+    }
+  ]
+}

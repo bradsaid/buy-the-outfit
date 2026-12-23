@@ -5071,6 +5071,30 @@
       "label": "DeMellier The New York Shoulder",
       "file": "data/appearances/simone-ashley.json",
       "tried": "2026-12-22"
+    },
+    "https://andreawazen.com/products/loulou-platform-14-black": {
+      "reason": "page HTTP 429",
+      "label": "Andrea Wazen Loulou Platform 140",
+      "file": "data/appearances/florence-pugh.json",
+      "tried": "2026-12-22"
+    },
+    "https://www.coach.com/products/tabby-shoulder-bag-26-with-quilting/CEN48-B4Z5D.html": {
+      "reason": "page HTTP 403",
+      "label": "Coach Tabby Shoulder Bag 26 With Quilting",
+      "file": "data/appearances/mckenna-grace.json",
+      "tried": "2026-12-22"
+    },
+    "https://anabelachan.com/products/canary-atlantis-drop-earrings": {
+      "reason": "page HTTP 429",
+      "label": "Anabela Chan Canary Atlantis Earrings",
+      "file": "data/appearances/mckenna-grace.json",
+      "tried": "2026-12-22"
+    },
+    "https://www.miista.com/en-US/product/shana-black-strech-lace-tall-boots": {
+      "reason": "page HTTP 429",
+      "label": "Miista Shana boots",
+      "file": "data/appearances/jenna-ortega.json",
+      "tried": "2026-12-22"
     }
   }
 }
