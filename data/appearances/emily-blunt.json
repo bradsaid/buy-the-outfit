@@ -21,7 +21,16 @@
           "source_note": "WWD, identified as a Michael Kors Fall 2026 look, Apr 2026",
           "source_quote": "Blunt paired the sandals with a Michael Kors fall 2026 look, wearing a fitted black turtleneck with a high-waisted skirt covered in densely layered red floral appliqués.",
           "sourced_on": "2026-12-12",
-          "listed": false
+          "close_match": {
+            "brand": "Amazon Essentials",
+            "name": "Slim-Fit Long-Sleeve Turtleneck, pack of 2",
+            "color": "Black",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0BKLF12Z6",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "skirt",

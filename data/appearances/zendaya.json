@@ -23,7 +23,17 @@
           "source_quote": "Styled without a shirt, the blazer met wide-leg pants which pooled over a pair of inky patent-leather So Kates from Christian Louboutin.",
           "source_where": "text",
           "sourced_on": "2026-12-21",
-          "retailer": "Bergdorf Goodman"
+          "retailer": "Bergdorf Goodman",
+          "close_match": {
+            "brand": "Sam Edelman",
+            "name": "Hazel Pump",
+            "color": "Black Patent Leather",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0DDXL9MYH",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         }
       ],
       "tour": "Dune: Part Three"
@@ -439,7 +449,17 @@
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "close_match": {
+            "brand": "Calvin Klein",
+            "name": "Gayle Pump",
+            "color": "Black Leather",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B091DJ71M7",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "earrings",

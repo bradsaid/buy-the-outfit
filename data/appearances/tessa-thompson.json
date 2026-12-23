@@ -158,7 +158,17 @@
           "link_status": "unchecked_blocked",
           "checked_on": "2026-12-14",
           "checked_by": "script",
-          "sourced_on": "2026-12-12"
+          "sourced_on": "2026-12-12",
+          "close_match": {
+            "brand": "Sam Edelman",
+            "name": "Hazel Pump",
+            "color": "Black Patent Leather",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0DDXL9MYH",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         }
       ]
     },

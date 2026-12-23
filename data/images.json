@@ -5235,12 +5235,6 @@
       "file": "data/appearances/mckenna-grace.json",
       "tried": "2026-12-23"
     },
-    "https://anabelachan.com/products/canary-atlantis-drop-earrings": {
-      "reason": "page HTTP 429",
-      "label": "Anabela Chan Canary Atlantis Earrings",
-      "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-23"
-    },
     "https://www.miista.com/en-US/product/shana-black-strech-lace-tall-boots": {
       "reason": "page HTTP 429",
       "label": "Miista Shana boots",
@@ -5359,6 +5353,12 @@
       "reason": "page HTTP 429",
       "label": "Andrea Wazen Loulou Platform 140",
       "file": "data/appearances/florence-pugh.json",
+      "tried": "2026-12-23"
+    },
+    "https://anabelachan.com/products/canary-atlantis-drop-earrings": {
+      "reason": "page HTTP 429",
+      "label": "Anabela Chan Canary Atlantis Earrings",
+      "file": "data/appearances/mckenna-grace.json",
       "tried": "2026-12-23"
     }
   }

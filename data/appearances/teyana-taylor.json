@@ -289,7 +289,17 @@
           "product_url": "https://www.aquazzura.com/us_en/love-affair-pump-105-black-lvahigp0-pat-000",
           "source": "https://www.yahoo.com/entertainment/celebrity/articles/celebrity-shoes-netflixs-rip-york-184246930.html",
           "source_note": "Footwear News (Yahoo copy), identified by name, Jan 2026",
-          "source_quote": "She wore the Aquazzura Love Affair Pump 105 in black patent leather."
+          "source_quote": "She wore the Aquazzura Love Affair Pump 105 in black patent leather.",
+          "close_match": {
+            "brand": "Sam Edelman",
+            "name": "Hazel Pump",
+            "color": "Black Patent Leather",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0DDXL9MYH",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         }
       ],
       "instagram": "https://www.instagram.com/p/DTfld5dDcve/",
