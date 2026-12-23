@@ -43,6 +43,51 @@
       ]
     },
     {
+      "date": "2025-12-15",
+      "event": "The Housemaid Los Angeles premiere after-party",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "summary": "White strapless Shushu/Tong mini dress with floral appliqué and white lace Black Suede Studio pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Black Suede Studio",
+          "name": "Gia 100 Pump",
+          "color": "White",
+          "price": "$345 (Dec 2026)",
+          "product_url": "https://blacksuedestudio.com/products/gia-100-white",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-marilyn-monroe-white-halter-gown",
+          "source_note": "Bustle, identified and linked to the brand's product page, Dec 2025",
+          "source_quote": "The Anyone But You star completed the look with bridal-esque lace pumps from Black Suede Studio ($348) and a bold red lip.",
+          "source_where": "text",
+          "name_in_link": "https://blacksuedestudio.com/products/gia-100-white",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-23",
+          "checked_by": "human"
+        },
+        {
+          "category": "dress",
+          "brand": "Shushu/Tong",
+          "name": "Strapless mini dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://thezoereport.com/culture/sydney-sweeney-the-housemaid-premiere-marilyn-monroe-dress",
+          "source_note": "The Zoe Report, identified, Dec 2025",
+          "source_quote": "Sweeney later changed into a second white look for the after-party, opting for a strapless mini dress by Shushu Tong adorned with floral appliqué.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
       "date": "2025-12-01",
       "event": "The Housemaid press day, Midtown",
       "place": "New York",

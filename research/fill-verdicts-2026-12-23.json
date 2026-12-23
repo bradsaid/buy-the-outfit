@@ -1,0 +1,190 @@
+{
+  "appearances": [
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-12-15",
+      "event": "The Housemaid Los Angeles premiere after-party",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "summary": "White strapless Shushu/Tong mini dress with floral appliqué and white lace Black Suede Studio pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Black Suede Studio",
+          "name": "Gia 100 Pump",
+          "color": "White",
+          "price": "$345 (Dec 2026)",
+          "product_url": "https://blacksuedestudio.com/products/gia-100-white",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-marilyn-monroe-white-halter-gown",
+          "source_note": "Bustle, identified and linked to the brand's product page, Dec 2025",
+          "source_quote": "The Anyone But You star completed the look with bridal-esque lace pumps from Black Suede Studio ($348) and a bold red lip.",
+          "source_where": "text",
+          "name_in_link": "https://blacksuedestudio.com/products/gia-100-white",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-23",
+          "checked_by": "human"
+        },
+        {
+          "category": "dress",
+          "brand": "Shushu/Tong",
+          "name": "Strapless mini dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://thezoereport.com/culture/sydney-sweeney-the-housemaid-premiere-marilyn-monroe-dress",
+          "source_note": "The Zoe Report, identified, Dec 2025",
+          "source_quote": "Sweeney later changed into a second white look for the after-party, opting for a strapless mini dress by Shushu Tong adorned with floral appliqué.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "millie-bobby-brown",
+      "date": "2025-11-13",
+      "event": "Stranger Things 5 London screening",
+      "place": "London",
+      "kind": "premiere",
+      "summary": "Black Ashi Studio couture corset gown with a tulle train, transparent Wolford tights and black Aldo Stessy 2.0 pumps",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Ashi Studio",
+          "name": "Gothic gown",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/millie-bobby-brown-sadie-sink-naked-stranger-things-press-tour-looks",
+          "source_note": "Bustle, identified, Nov 2025; Elle (via AOL) also credits Ashi Studio, Nov 2025",
+          "source_quote": "At the same Nov. 13 screening, Brown chose a gothic gown from Ashi Studio’s fall 2025 couture collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "shoes",
+          "brand": "Aldo",
+          "name": "Custom Stessy 2.0 pumps with silver 011 embroidery",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://aldoshoes.co.uk/blogs/news/millie-bobbie-brown-in-stessy-2-0-heels",
+          "source_note": "Aldo's own blog, Nov 2025; Elle (via AOL) names the custom black Aldo pumps at the London screening, Nov 2025. Her pair was custom; Aldo links the plain Stessy 2.0 as the pair to buy.",
+          "source_quote": "Millie Bobby Brown recently stepped out in a custom pair of Stessy 2.0 heels, finished with silver ‘011’ embroidery — a subtle nod to her Stranger Things character.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "brand_in_link": "https://aldoshoes.co.uk/products/stessy2-0-black-13542783",
+          "close_match": {
+            "brand": "Aldo",
+            "name": "Stessy 2.0",
+            "color": "Black",
+            "price": "$110",
+            "retailer": "Aldo",
+            "product_url": "https://www.aldoshoes.com/products/stessy2-0-black"
+          }
+        },
+        {
+          "category": "tights",
+          "brand": "Wolford",
+          "name": "Transparent tights",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/millie-bobby-brown-wears-lingerie-151900808.html",
+          "source_note": "Elle, identified, Nov 2025",
+          "source_quote": "Brown styled the piece with transparent Wolford tights and pointed black heels—custom Aldo pumps that included a subtle \"011\" detail on the back as a nod to her character, Eleven.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Elle"
+        }
+      ]
+    },
+    {
+      "celeb": "maya-hawke",
+      "date": "2026-06-03",
+      "event": "Prada Mode opening night, New York",
+      "place": "New York (Hotel Chelsea)",
+      "kind": "event",
+      "summary": "Light blue shirtdress and floral coat with a small white Prada Galleria bag and black Prada pumps with cobalt blue straps",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Prada",
+          "name": "Galleria small leather bag",
+          "color": "White",
+          "price": "$5,300 (Dec 2026)",
+          "product_url": "https://www.prada.com/us/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0009_V_YO0",
+          "alt_urls": [],
+          "status": "identified",
+          "source_where": "text",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "source": "https://www.wmagazine.com/fashion/maya-hawke-prada-shirtdress-celebrity-style",
+          "source_note": "W Magazine (Aaron Royce), identified, Jun 2026",
+          "source_quote": "Naturally, she carried a coordinating Prada bag, as well: a small white version of the label’s signature Galleria tote.",
+          "name_in_link": "https://www.prada.com/us/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0009_V_YO0",
+          "link_status": "live",
+          "checked_on": "2026-12-23",
+          "checked_by": "human"
+        },
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Low-heeled pumps with cobalt blue straps",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source_where": "text",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "source": "https://www.wmagazine.com/fashion/maya-hawke-prada-shirtdress-celebrity-style",
+          "source_note": "W Magazine (Aaron Royce), identified, Jun 2026",
+          "source_quote": "The Stranger Things star’s outfit was finished with a low-heeled pair of black pumps from Prada’s fall 2026 collection, cinched with cobalt blue straps atop each of its pointed toes."
+        }
+      ]
+    },
+    {
+      "celeb": "keke-palmer",
+      "date": "2026-06-28",
+      "event": "BET Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "summary": "Black Gucci one-shoulder gown covered in crystals",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Gucci",
+          "name": "Embellished one-shoulder jersey gown",
+          "color": "Black",
+          "price": "$10,500 (Jun 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source_where": "text",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/2026-bet-awards-red-carpet-fashion/",
+          "source_note": "Marie Claire, identified, Jun 2026. The article links the gown to Mytheresa; no store link is shown here.",
+          "source_quote": "Picking up where her 2026 Vanity Fair Oscar Party look left off, Keke Palmer sourced Gucci again for a $10,500, one-shoulder dress crystalized from top-to-bottom.",
+          "candidate_url": "https://www.mytheresa.com/us/en/women/gucci-embellished-one-shoulder-jersey-gown-black-p01188560"
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,32 @@
   "celeb": "keke-palmer",
   "appearances": [
     {
+      "date": "2026-06-28",
+      "event": "BET Awards",
+      "place": "Los Angeles (Peacock Theater)",
+      "kind": "award show",
+      "summary": "Black Gucci one-shoulder gown covered in crystals",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Gucci",
+          "name": "Embellished one-shoulder jersey gown",
+          "color": "Black",
+          "price": "$10,500 (Jun 2026)",
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source_where": "text",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/2026-bet-awards-red-carpet-fashion/",
+          "source_note": "Marie Claire, identified, Jun 2026. The article links the gown to Mytheresa; no store link is shown here.",
+          "source_quote": "Picking up where her 2026 Vanity Fair Oscar Party look left off, Keke Palmer sourced Gucci again for a $10,500, one-shoulder dress crystalized from top-to-bottom.",
+          "candidate_url": "https://www.mytheresa.com/us/en/women/gucci-embellished-one-shoulder-jersey-gown-black-p01188560"
+        }
+      ]
+    },
+    {
       "date": "2026-06-08",
       "event": "Storytellers with Whoopi Goldberg at the Tribeca Festival",
       "place": "New York",

@@ -543,10 +543,6 @@
       "to": "/brands/"
     },
     {
-      "from": "/brands/wolford/",
-      "to": "/celebrities/jenna-ortega/"
-    },
-    {
       "from": "/brands/ymc/",
       "to": "/brands/"
     },

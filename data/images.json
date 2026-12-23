@@ -5285,6 +5285,18 @@
       "label": "Alexis Bittar Solanales Gold Crystal Skinny Collar",
       "file": "data/appearances/tyla.json",
       "tried": "2026-12-23"
+    },
+    "https://blacksuedestudio.com/products/gia-100-white": {
+      "reason": "page HTTP 429",
+      "label": "Black Suede Studio Gia 100 Pump",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-23"
+    },
+    "https://www.prada.com/us/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0009_V_YO0": {
+      "reason": "fetch failed",
+      "label": "Prada Galleria small leather bag",
+      "file": "data/appearances/maya-hawke.json",
+      "tried": "2026-12-23"
     }
   }
 }

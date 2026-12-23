@@ -30,6 +30,51 @@
       ]
     },
     {
+      "date": "2026-06-03",
+      "event": "Prada Mode opening night, New York",
+      "place": "New York (Hotel Chelsea)",
+      "kind": "event",
+      "summary": "Light blue shirtdress and floral coat with a small white Prada Galleria bag and black Prada pumps with cobalt blue straps",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Prada",
+          "name": "Galleria small leather bag",
+          "color": "White",
+          "price": "$5,300 (Dec 2026)",
+          "product_url": "https://www.prada.com/us/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0009_V_YO0",
+          "alt_urls": [],
+          "status": "identified",
+          "source_where": "text",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "source": "https://www.wmagazine.com/fashion/maya-hawke-prada-shirtdress-celebrity-style",
+          "source_note": "W Magazine (Aaron Royce), identified, Jun 2026",
+          "source_quote": "Naturally, she carried a coordinating Prada bag, as well: a small white version of the label’s signature Galleria tote.",
+          "name_in_link": "https://www.prada.com/us/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0009_V_YO0",
+          "link_status": "live",
+          "checked_on": "2026-12-23",
+          "checked_by": "human"
+        },
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Low-heeled pumps with cobalt blue straps",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source_where": "text",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "source": "https://www.wmagazine.com/fashion/maya-hawke-prada-shirtdress-celebrity-style",
+          "source_note": "W Magazine (Aaron Royce), identified, Jun 2026",
+          "source_quote": "The Stranger Things star’s outfit was finished with a low-heeled pair of black pumps from Prada’s fall 2026 collection, cinched with cobalt blue straps atop each of its pointed toes."
+        }
+      ]
+    },
+    {
       "date": "2024-06-10",
       "event": "Inside Out 2 world premiere",
       "place": "Los Angeles",
