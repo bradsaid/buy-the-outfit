@@ -2,6 +2,34 @@
   "celeb": "charlize-theron",
   "appearances": [
     {
+      "date": "2026-07-30",
+      "event": "The Odyssey photocall, Beijing",
+      "place": "Beijing",
+      "kind": "photo call",
+      "summary": "Gabriel & Co. white gold diamond huggie drop earrings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Gabriel & Co.",
+          "name": "Diamond Huggie Drop Earrings (style EG15066W45JJ)",
+          "color": "White gold",
+          "price": "$4,000 (Dec 2026)",
+          "product_url": "https://www.gabrielny.com/drop-earrings-huggie-14k-white-gold-diamond-0-75ct-eg15066w45jj",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.gabrielny.com/press/celebs?p=7",
+          "source_note": "Gabriel & Co. celebrity press page (the brand's own site), entry labelled August 2026; the entry gives the style number",
+          "source_quote": "Charlize Theron attended The Odyssey Beijing photocall, wearing Gabriel & Co. diamond huggie drop earrings in white gold. (Style#: EG15066W45JJ)",
+          "source_where": "brand",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-23",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
       "date": "2026-07-08",
       "event": "The Odyssey press tour, Paris (leaving her hotel)",
       "place": "Paris",

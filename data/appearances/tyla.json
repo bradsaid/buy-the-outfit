@@ -58,6 +58,50 @@
       ]
     },
     {
+      "date": "2025-06-21",
+      "event": "2025 Kids' Choice Awards",
+      "place": "Santa Monica",
+      "kind": "award show",
+      "summary": "Gabriel & Co. Bujukan necklace and bangle",
+      "items": [
+        {
+          "category": "bracelet",
+          "brand": "Gabriel & Co.",
+          "name": "Bujukan bangle (style BG4613-65Y45JJ)",
+          "color": "Yellow gold",
+          "price": "$5,600 (Dec 2026)",
+          "product_url": "https://www.gabrielny.com/14k-yellow-gold-bujukan-bead-cuff-bracelet-with-diamond-cluster-and-bezel-connectors-bg4613-65y45jj",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.gabrielny.com/press/celebs?p=29",
+          "source_note": "Gabriel & Co. celebrity press page (the brand's own site), entry labelled June 2025; the entry gives the style number",
+          "source_quote": "Singer Tyla hosted the 2025 Kids' Choice Awards wearing a Gabriel & Co. Bujukan necklace and bangle. (Style#: NK6204Y45JJ, BG4613-65Y45JJ)",
+          "source_where": "brand",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-23",
+          "checked_by": "script"
+        },
+        {
+          "category": "necklace",
+          "brand": "Gabriel & Co.",
+          "name": "Bujukan necklace (style NK6204Y45JJ)",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.gabrielny.com/press/celebs?p=29",
+          "source_note": "Gabriel & Co. celebrity press page (the brand's own site), entry labelled June 2025; the entry gives the style number",
+          "source_quote": "Singer Tyla hosted the 2025 Kids' Choice Awards wearing a Gabriel & Co. Bujukan necklace and bangle. (Style#: NK6204Y45JJ, BG4613-65Y45JJ)",
+          "source_where": "brand",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
       "date": "2024-05-06",
       "event": "Met Gala 2024",
       "place": "New York",

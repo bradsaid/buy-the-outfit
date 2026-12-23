@@ -45,6 +45,34 @@
           "original_publisher": "Footwear News"
         }
       ]
+    },
+    {
+      "date": "2025-07-14",
+      "event": "Jimmy Kimmel Live!",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "summary": "Gabriel & Co. white and yellow gold graduating diamond twisted ring",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "Gabriel & Co.",
+          "name": "Graduating Diamond Twisted Ring (style LR52789M45JJ)",
+          "color": "White and yellow gold",
+          "price": "$4,500 (Dec 2026)",
+          "product_url": "https://www.gabrielny.com/14k-white-yellow-gold-graduating-diamond-twisted-ring-lr52789m45jj",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.gabrielny.com/press/celebs?p=29",
+          "source_note": "Gabriel & Co. celebrity press page (the brand's own site), entry labelled July 2025; the entry gives the style number",
+          "source_quote": "Actress Hannah Waddingham appeared on Jimmy Kimmel Live on July 14th to promote Smurfs, wearing the Gabriel & Co. (Style#: LR52789M45JJ) 14K White and Yellow Gold Graduating Diamond Twisted Ring.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-23",
+          "checked_by": "script"
+        }
+      ]
     }
   ]
 }

@@ -116,6 +116,34 @@
       ]
     },
     {
+      "date": "2026-06",
+      "event": "Spotify Q&A at Cannes Lions",
+      "place": "Cannes",
+      "kind": "event",
+      "summary": "Gabriel & Co. white gold graduating diamond link stud drop earrings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Gabriel & Co.",
+          "name": "Graduating Diamond Link Stud Drop Earrings (style EG15220W45JJ)",
+          "color": "White gold",
+          "price": "$6,000 (Dec 2026)",
+          "product_url": "https://www.gabrielny.com/14k-white-gold-graduating-diamond-link-stud-drop-earrings-eg15220w45jj",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.gabrielny.com/press/celebs?p=12",
+          "source_note": "Gabriel & Co. celebrity press page (the brand's own site), entry labelled July 2026; the entry gives the style number",
+          "source_quote": "Keke Palmer attended Spotify’s Q&A in Cannes, wearing Gabriel & Co. graduating diamond link stud drop earrings in white gold. (Style#: EG15220W45JJ)",
+          "source_where": "brand",
+          "sourced_on": "2026-12-23",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-23",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
       "date": "2025-06-09",
       "event": "BET Awards",
       "place": "Los Angeles",

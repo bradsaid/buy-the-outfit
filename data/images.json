@@ -4683,6 +4683,69 @@
       "h": 265,
       "source": "https://www.zimmermann.com/media/catalog/product/1/_/1.9894pf261.cho.chocolate.jpg?quality=100&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
       "fetched": "2026-12-23"
+    },
+    "https://www.gabrielny.com/14k-white-gold-diamond-tennis-bracelet-tb4789w45jj": {
+      "image": "products/gabriel-and-co-diamond-tennis-bracelet-style-tb4789w45jj-877d63.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-White-Gold-Diamond-Tennis-Bracelet~TB4789W45JJ-1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gabrielny.com/14k-yellow-gold-diamond-stud-earrings-eg14943y44jj": {
+      "image": "products/gabriel-and-co-diamond-earrings-style-eg14943y44jj-77db26.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-Yellow-Gold-Diamond-Stud-Earrings~EG14943Y44JJ-1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gabrielny.com/14k-white-gold-diamond-fashion-tennis-bracelet-tb4779w45jj": {
+      "image": "products/gabriel-and-co-diamond-bracelet-style-tb4779w45jj-372cab.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-White-Gold-Diamond-Tennis-Bracelet~TB4779W45JJ-1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gabrielny.com/14k-white-gold-three-row-diamond-station-ring-lr52007w45jj": {
+      "image": "products/gabriel-and-co-diamond-ring-style-lr52007w45jj-e4d90a.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-White-Gold-Three-Row-Diamond-Station-Ring~LR52007W45JJ-1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gabrielny.com/14k-yellow-gold-geometric-baguette-diamond-signet-ring-lr52425y44jj": {
+      "image": "products/gabriel-and-co-diamond-ring-style-lr52425y44jj-2feffd.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-Yellow-Gold-Geometric-Baguette-Diamond-Signet-Ring~LR52425Y44JJ-1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gabrielny.com/14k-white-yellow-gold-graduating-diamond-twisted-ring-lr52789m45jj": {
+      "image": "products/gabriel-and-co-graduating-diamond-twisted-ring-style-lr52789-a5df1b.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-White-Yellow-Gold-Graduating-Diamond-Twisted-Ring~LR52789M45JJ-1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gabrielny.com/14k-white-gold-graduating-diamond-link-stud-drop-earrings-eg15220w45jj": {
+      "image": "products/gabriel-and-co-graduating-diamond-link-stud-drop-earrings-st-b671c2.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-White-Gold-Graduating-Diamond-Link-Stud-Drop-Earrings~EG15220W45JJ-1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gabrielny.com/drop-earrings-huggie-14k-white-gold-diamond-0-75ct-eg15066w45jj": {
+      "image": "products/gabriel-and-co-diamond-huggie-drop-earrings-style-eg15066w45-c35a1f.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/Drop-Earrings-Huggie-14K-White-Gold-Diamond-0-75ct~EG15066W45JJ-1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gabrielny.com/14k-yellow-gold-bujukan-bead-cuff-bracelet-with-diamond-cluster-and-bezel-connectors-bg4613-65y45jj": {
+      "image": "products/gabriel-and-co-bujukan-bangle-style-bg4613-65y45jj-ae5e2a.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://images.gabrielny.com/assets/14K-Yellow-Gold-Bujukan-Bead-Cuff-Bracelet-with-Diamond-Cluster-and-Bezel-Connectors~BG4613-65Y45JJ-1.jpg",
+      "fetched": "2026-12-23"
     }
   },
   "failed": {
@@ -4827,12 +4890,6 @@
     "https://www.chanel.com/us/fine-jewelry/p/J65375/lion-solaire-de-chanel-ring/": {
       "reason": "page HTTP 403",
       "label": "Chanel Lion Solaire de Chanel Ring",
-      "file": "data/appearances/jessie-buckley.json",
-      "tried": "2026-12-23"
-    },
-    "https://khaite.com/products/hilda-dress-in-black": {
-      "reason": "page HTTP 429",
-      "label": "Khaite Hilda Dress",
       "file": "data/appearances/jessie-buckley.json",
       "tried": "2026-12-23"
     },
@@ -5154,12 +5211,6 @@
       "file": "data/titles/do-revenge.json",
       "tried": "2026-12-16"
     },
-    "https://simongjewelry.com/products/le4632-earring": {
-      "reason": "page HTTP 429",
-      "label": "Simon G. Drop Earrings in 18k Gold with Diamonds",
-      "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-23"
-    },
     "https://simongjewelry.com/products/le4986": {
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Simon G. Triple Row Diamond Ear Cuff",
@@ -5176,12 +5227,6 @@
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Simon G. Layered Diamond Fashion Ring in 18k Gold",
       "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-23"
-    },
-    "https://demellierlondon.com/products/the-new-york-shoulder-black-small-grain?country=US": {
-      "reason": "page HTTP 429",
-      "label": "DeMellier The New York Shoulder",
-      "file": "data/appearances/simone-ashley.json",
       "tried": "2026-12-23"
     },
     "https://andreawazen.com/products/loulou-platform-14-black": {
@@ -5296,6 +5341,24 @@
       "reason": "fetch failed",
       "label": "Prada Galleria small leather bag",
       "file": "data/appearances/maya-hawke.json",
+      "tried": "2026-12-23"
+    },
+    "https://khaite.com/products/hilda-dress-in-black": {
+      "reason": "page HTTP 429",
+      "label": "Khaite Hilda Dress",
+      "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-23"
+    },
+    "https://simongjewelry.com/products/le4632-earring": {
+      "reason": "page HTTP 429",
+      "label": "Simon G. Drop Earrings in 18k Gold with Diamonds",
+      "file": "data/appearances/mckenna-grace.json",
+      "tried": "2026-12-23"
+    },
+    "https://demellierlondon.com/products/the-new-york-shoulder-black-small-grain?country=US": {
+      "reason": "page HTTP 429",
+      "label": "DeMellier The New York Shoulder",
+      "file": "data/appearances/simone-ashley.json",
       "tried": "2026-12-23"
     }
   }
