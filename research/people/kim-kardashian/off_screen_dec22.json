@@ -1,0 +1,94 @@
+{
+  "appearances": [
+    {
+      "celeb": "kim-kardashian",
+      "date": "2026-03-15",
+      "event": "Vanity Fair Oscar Party 2026",
+      "place": "Los Angeles",
+      "kind": "red carpet",
+      "summary": "Long-sleeved gold sequined Gucci gown with gold-mirrored Pleaser Flamingo-808 platform heels",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Pleaser",
+          "name": "Flamingo-808",
+          "color": "Clear/Gold Chrome",
+          "price": "$79.95 (Dec 2026)",
+          "product_url": "https://pleasershoes.com/products/flamingo-808cgch",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/kim-kardashians-2026-shoes-80-121556555.html",
+          "source_note": "Footwear News, identified, Oct 2026 (Yahoo copy)",
+          "source_quote": "She paired the high-necked, form-fitting, gold-sequined gown with towering, gold-mirrored Pleaser platforms: the $80 Flamingo-808 platform stiletto heel, complete with a clear vamp and ankle strap.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        },
+        {
+          "category": "dress",
+          "brand": "Gucci",
+          "name": "Long-sleeved gold gown",
+          "color": "Gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/kim-kardashians-2026-shoes-80-121556555.html",
+          "source_note": "Footwear News, identified as Gucci fall 2026, Oct 2026 (Yahoo copy)",
+          "source_quote": "She wore a shimmering, long-sleeved gold gown from Gucci's fall 2026 collection, which was designed by Demna.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        }
+      ]
+    },
+    {
+      "celeb": "kim-kardashian",
+      "date": "2025-02-16",
+      "event": "SNL50: The Anniversary Special",
+      "place": "New York",
+      "kind": "red carpet",
+      "summary": "Silver sequin Balenciaga couture gown with silver chrome Pleaser Adore-701 platform mules",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Pleaser",
+          "name": "Adore-701",
+          "color": "Clear/Silver Chrome",
+          "price": "$69.95 (Dec 2026)",
+          "product_url": "https://pleasershoes.com/products/adore-701csch",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/kim-kardashian-shows-off-sky-220925299.html",
+          "source_note": "Footwear News, identified, Feb 2025 (Yahoo copy)",
+          "source_quote": "Reaching new heights, the social media star popped into a pair of lofty Pleaser Adore 701 platform mules. The silhouette included high-shine silver chrome uppers accompanied by thick see-through vinyl straps that transitioned into breathable and flirty peep-toes.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        },
+        {
+          "category": "dress",
+          "brand": "Balenciaga",
+          "name": "Silver sequin couture gown",
+          "color": "Silver",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/kim-kardashian-shows-off-sky-220925299.html",
+          "source_note": "Footwear News, identified, Feb 2025 (Yahoo copy)",
+          "source_quote": "Opting for a matching moment, Kardashian donned a form-fitted Balenciaga couture gown. The garment was crafted of dazzling silver sequin fabric and included a plunging strappy neckline and a painted-on look that appeared as if the dress was tailor-made for the star's frame.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        }
+      ]
+    }
+  ]
+}

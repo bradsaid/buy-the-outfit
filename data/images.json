@@ -5169,6 +5169,18 @@
       "label": "Fleur du Mal Molded Luxe Triangle Bra",
       "file": "data/appearances/zendaya.json",
       "tried": "2026-12-22"
+    },
+    "https://pleasershoes.com/products/flamingo-808cgch": {
+      "reason": "page HTTP 429",
+      "label": "Pleaser Flamingo-808",
+      "file": "data/appearances/kim-kardashian.json",
+      "tried": "2026-12-22"
+    },
+    "https://pleasershoes.com/products/adore-701csch": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Pleaser Adore-701",
+      "file": "data/appearances/kim-kardashian.json",
+      "tried": "2026-12-22"
     }
   }
 }

@@ -1,4 +1,4 @@
-Context: I'm building a static site, Celeb Outfit List (celeboutfitlist.com), that lists what actors wore in their shows, films and public appearances, with a source for every identification and a link to buy each piece. We build one person at a time. Accuracy is the whole point: nothing is published without a source. Today is 2026-12-13.
+Context: I'm building a static site, Celeb Outfit List (celeboutfitlist.com), that lists what actors wore in their shows, films and public appearances, with a source for every identification and a link to buy each piece. We build one person at a time. Accuracy is the whole point: nothing is published without a source. Today is 2026-12-22.
 
 Person: Dakota Johnson (slug "dakota-johnson"). This is step 3 of 3: outfits worn OFF SCREEN at public appearances. (On-screen outfits are a separate step; don't do those.)
 
@@ -37,18 +37,32 @@ Appearances found in step 1 (a starting point, not the limit; find more, newest 
 - 2024-02-12 Madame Web Los Angeles premiere, Los Angeles (Regency Village Theatre) (premiere; buyable unlikely): https://www.marieclaire.com/fashion/dakota-johnson-naked-dress-madame-web-premiere/ , https://www.thezoereport.com/culture/madame-web-premiere-outfits , https://www.goodmorningamerica.com/style/story/see-what-dakota-johnson-sydney-sweeney-and-more-wore-for-the-madame-web-premiere-107186690
 
 Already on the site for this person (don't repeat these):
-- Nothing yet.
+- 2026-12-05 Variety Hitmakers 2026: Valentino Chenille and Shearling Coat; Wolford Buenos Aires Long-Sleeve Semi-Sheer Bodysuit; Khaite Ryden Pant; Valentino Rockstud Accents Leather Sandals; Valentino Rectangle Frame Sunglasses
+- 2026-10-03 Saturday Night Live, monologue: Versace Latex mini dress; Giuseppe Zanotti Intriigo Mule 90; Roberto Coin Wide Cobra Collar; Roberto Coin Cento Circle of Life Ring
+- 2026-09-29 Saturday Night Live host dinner, Lattanzi: The Row Fay Flat; Valentino Fall 2025 runway blazer; Levi's Straight-leg jeans
+- 2026-09-24 Verity UK premiere: Colleen Allen Draped Lace Dress; Fleur du Mal Luxe Triangle Bra; Fleur du Mal Luxe Cheeky
+- 2026-09-17 Verity press tour, New York: Khaite Jane Flat; Nili Lotan Cropped plaid blazer; Levi's Ripped jeans
+- 2026-09-15 Verity press junket: Toteme Everyday Dress; Jude Flip-flop wedges; Valentino Rockstud tote
+- 2026-02-13 Calvin Klein FW26 show, New York Fashion Week: Calvin Klein Blazer and draped skirt suit; Aquazzura Sellier Boot 105; Calvin Klein Leather bag; Khaite x Oliver Peoples 1993C Sunglasses
+- 2025-12-03 The Hollywood Reporter Women in Entertainment Gala 2025: Khaite Lotte Dress; Khaite Jett D’Orsay Pump; Métier Stowaway Crossbody; Sophie Buhai Lou Lou Drop Earrings; Sophie Buhai Onyx Division Ring
+- 2025-09-11 Kering Foundation Caring for Women Dinner 2025: Gucci Long-sleeve illusion lace gown; Jessica McCormack Moonshine Diamond Necklace; Jessica McCormack Asymmetrical diamond and emerald hoop earrings; Fleur du Mal Top Stitch Convertible Bra
+- 2025-08-19 Splitsville Los Angeles premiere: Gucci Strapless column dress; Roberto Coin Love In Verona Open Frame Bangle
+- 2025-06-07 Materialists New York premiere: Gucci Floor-length asymmetrical satin dress; Oliver Peoples x Khaite 1951C Sunglasses; Gucci Mini Horsebit 1955 Asymmetric Shoulder Bag
+- 2025-06-02 The Tonight Show Starring Jimmy Fallon: Ferragamo Single Breasted Blazer; Ferragamo Bouclé Mini Skirt; Ferragamo Eva Pumps
+- 2025-05-30 Materialists press tour, New York: Khaite Saraphina Jacket; Commando Classic Control Bodysuit; Khaite Colt Wedge
+- 2024-06-10 Daddio New York premiere, Tribeca Festival: Gucci See-through midi dress; Tiffany & Co. Pendant necklace
+- 2024-01-27 Saturday Night Live after-party: Alaïa Sheer hand-beaded gown; Jimmy Choo Bon Bon Velvet Bucket Bag; Verdura Night Band Ring
 
-Work newest first, from now back to 2024-01. For each appearance, find the pieces someone credible identified and where to buy each one. Prioritize appearances with buyable ready-to-wear pieces (press tours, talk shows, street style, daytime events and many premieres) over custom couture gowns that can't be bought; a red carpet look is worth recording only if at least one piece (shoes, jewelry, bag, the dress itself) is for sale. Aim for as many well-sourced, buyable appearances as exist; there is no cap.
+Work newest first, from now back to 2025-06. For each appearance, find the pieces someone credible identified and where to buy each one. Prioritize appearances with buyable ready-to-wear pieces (press tours, talk shows, street style, daytime events and many premieres) over custom couture gowns that can't be bought; a red carpet look is worth recording only if at least one piece (shoes, jewelry, bag, the dress itself) is for sale. Aim for as many well-sourced, buyable appearances as exist; there is no cap.
 
 
 Rules for every outfit item:
 
 Sources
 - Good sources: costume designer or stylist interviews, the brand's own post or press release, studio or network press (Netflix Tudum, HBO, Apple TV), the person themself, and established fashion or entertainment outlets (Vogue, ELLE, Harper's Bazaar, InStyle, Who What Wear, Glamour, Marie Claire, People, Us Weekly, E! News, WWD, Hollywood Reporter, Variety, PopSugar, Today, Page Six Style, Footwear News).
-- Never use fan outfit-ID sites, gossip sites or fan blogs as a source, and don't copy their data: WornOnTV, Spotern, ShopYourTV, TheTake, CelebMafia, Just Jared, Daily Mail, Tom & Lorenzo, Pinterest, Reddit, Instagram fan accounts. If an item is only identified there, skip it.
+- Never use fan outfit-ID sites, gossip sites or fan blogs as a source, and don't copy their data: WornOnTV, Spotern, ShopYourTV, TheTake, CelebMafia, Just Jared, Daily Mail, Tom & Lorenzo, Red Carpet Fashion Awards (also through Yahoo copies), Pinterest, Reddit, Instagram fan accounts. If an item is only identified there, skip it.
 - The source's domain must be in data/source-allowlist.json (publications and official sites), or be the brand's own site. To use a new publication, add it there first; only add outlets that write their own identifications.
-- Yahoo, AOL and MSN copies of another outlet's story are fine if you found them directly: record the outlet in original_publisher ("Elle", "People"). Don't go looking for a copy of a story whose own site refused you.
+- Yahoo, AOL and MSN copies of another outlet's story are fine if you found them directly: record the outlet in original_publisher ("Elle", "People"). A copy found directly in a search is fine even if the outlet's own site blocks us. What's not allowed is going looking for a copy of a specific story after that story's own page refused you.
 - Record who made the identification in source_note, e.g. "Stylist Law Roach to Vogue, May 2026" or "People, identified, March 2026".
 - source_quote (required): the source's own sentence that names the piece, copied exactly. Join two sentences from the same page with " … " if the brand and the piece are in different sentences. It must contain the brand (or, for unbranded pieces, the name's words), every model word of the name, and the kind of garment. node scripts/check-research.js rejects the piece otherwise.
 - source_where: where on the page the quote is: text (default), caption, credit_line ("On Lily Collins: Saint Laurent ..."), heading, brand (the brand's own page) or costume_designer. Shop boxes, product cards and "Get the look" lines are not sources (only_in_shop_widget).
@@ -63,13 +77,14 @@ Status
 
 Where to buy (this matters most)
 - The site promotes pieces people can buy, each shown with a product photo. A look is worth recording only if at least one of its pieces can be bought now; other pieces in that look can be recorded with product_url null.
+- Movie pages (Brad, Dec 19, 2026): exact buyable matches always come first. For a discontinued or archival film piece with no exact product_url, a buyable close match may be recorded in close_match ({ brand, name, color, price, product_url, image_source, retailer }). The site labels it "Get the look" / "Close match". Never put a lookalike in product_url. An archival film piece with neither an exact link nor a close match stays listed, with no shop button.
 - product_url: a live product page for the exact piece (same product name and color), on the brand's site or a major store. A product_url is only for a piece a source names, or links to, as that product; never match a described piece to a product yourself. Only URLs you opened or saw in search results for that exact product. Never a search page, a category page or a "similar" pick. A page for the exact color variant (?color=..., /black/) is fine.
-- The name rule: the source text must name the model we link to. "A Khaite python belt" doesn't name the Axel belt: the piece is "Python belt", with no link. Keep the link you found in candidate_url (the site doesn't show it) so a person can confirm it later. If the article text says "this dress" and its own link goes to the brand's product page, record that link in brand_in_link.
+- The name rule: the source text must name the model we link to. "A Khaite python belt" doesn't name the Axel belt: the piece is "Python belt", with no link. Keep the link you found in candidate_url (the site doesn't show it) so a person can confirm it later. If the article text says "this dress" and its own link goes to the brand's product page, record that link in brand_in_link. If the text names the brand and links those words to the exact product page ("mules from Black Suede Studio"), record that link in name_in_link; the product it opens is the model.
 - Never pick a variant the source doesn't state: a size, heel height, metal, stone or color. If the store has several and the source names none, the link goes in candidate_url (or, for color only, keep the link with "photo": false when the source names the exact product).
 - US store pages only, prices in US dollars. No /en-gb/, /ca/en/, en-int, .com.au, .co.uk or other-country pages; stores that only sell in pounds or euros go in data/source-allowlist.json under stores_not_usd and can't be linked.
 - Links in "Shop the Look", "Get the look" or product-carousel boxes are not identifications: magazines fill them with lookalikes. Use a link only when the article's own text names that product as the one worn. If the text says "an Alaïa set" and the box links an Alaïa bodysuit, the bodysuit is not the piece.
 - alt_urls: up to 2 more stores selling the same exact piece, so we can link to whichever store's page we can check. Large stores are best: Nordstrom, Net-a-Porter, Mr Porter, FWRD, Revolve, Shopbop, Saks, Bergdorf Goodman, Neiman Marcus, Ssense, Bloomingdale's, Mytheresa, Farfetch.
-- Don't load amazon.com pages, and never use Amazon as product_url.
+- Amazon: don't load amazon.com pages yourself. An Amazon product page is a shop link only for the exact product (same brand, same product, same colorway) sold by the brand or its official Amazon storefront, and only when the source's own link goes to that page (record it in name_in_link) or a person has read the seller on the page (recorded in amazon_seller). Never an Amazon search, never a similar item, and never as a close_match. If you find an Amazon link you can't confirm, put it in your notes for a person to check, not in product_url.
 - Sold out everywhere? Keep the product_url if the page still exists and set "link_status": "sold_out"; the site greys the button and offers resale searches (The RealReal, Vestiaire, eBay) and the brand's shop. If the page is gone, product_url null and say "sold out" in your notes file.
 - link_status: live, sold_out_color, sold_out, dead or unchecked_blocked (the store refuses our script; a person checks it in a browser). checked_on (YYYY-MM-DD) and checked_by (script, feed or human) record the last check. A person checking a page in their own browser is fine; a script never gets around a bot check.
 - Still sold, but not in the color worn? Give the product page anyway and add "color_sold_out": true to the item, so the site links the style without showing a photo in the wrong color.
@@ -88,6 +103,7 @@ Don't try to get around any site's bot protection, paywall, 403 or 429. If a sit
 If you fetch a page yourself (curl or a script) because your fetch tool cut it short, send our own User-Agent, never a browser's:
   curl -sL -A "$(node -p "require('/Users/bradsaid/Desktop/projects/buy-the-outfit/scripts/ua.js')")" <url>
 If a site refuses that, the site has refused us: note it and move on.
+A refusal covers the whole store: don't read it through another address instead (a Shopify products.json or .js endpoint, an API, a cached or archived copy). Record such a page as unchecked_blocked.
 No personal-life content: no relationships, family, health or home life, and nothing from private moments (paparazzi shots of the person at home, with family or with a partner). Public appearances only: premieres, red carpets, award shows, press tours, talk shows, fashion shows, brand events, and street style while working (on the way to a show taping or an event).
 
 Write JSON to /Users/bradsaid/Desktop/projects/buy-the-outfit/research/people/dakota-johnson/off_screen.json in exactly this shape:
@@ -99,7 +115,7 @@ Write JSON to /Users/bradsaid/Desktop/projects/buy-the-outfit/research/people/da
       "category": "dress", "brand": "Brand", "name": "Product name", "color": "Color",
       "price": "$1,290 (Apr 2026)", "product_url": "https://... or null", "alt_urls": ["https://..."],
       "status": "confirmed", "source": "https://...", "source_note": "Stylist X on Instagram, via Vogue, Apr 2026",
-      "source_quote": "The source's own sentence naming the piece, copied exactly", "source_where": "text", "sourced_on": "2026-12-13", "original_publisher": null
+      "source_quote": "The source's own sentence naming the piece, copied exactly", "source_where": "text", "sourced_on": "2026-12-22", "original_publisher": null
     }]
   }]
 }

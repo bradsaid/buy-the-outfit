@@ -1,0 +1,49 @@
+{
+  "appearances": [
+    {
+      "celeb": "selena-gomez",
+      "date": "2025-10-18",
+      "event": "Academy Museum Gala 2025",
+      "place": "Academy Museum of Motion Pictures, Los Angeles",
+      "kind": "event",
+      "summary": "Black velvet Armani Privé gown with a matching tuxedo jacket and De Beers five-line diamond drop earrings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "De Beers",
+          "name": "Arpeggia five line earrings in white gold",
+          "color": "18K white gold",
+          "price": "$75,000 (Dec 2026)",
+          "product_url": "https://www.debeers.com/en-us/arpeggia-five-line-earrings-in-white-gold/E102157.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://instoremag.com/selena-gomez-kristen-bell-and-julia-roberts-show-fringe-earrings-are-trending/",
+          "source_note": "INSTORE magazine, identified, Oct 2025",
+          "source_quote": "Most recently, Selena Gomez looked radiant in De Beers 18K white gold Arpeggia Five Line Diamond Earrings set with 16.87 carats of diamonds at the 5th Annual Academy of Music Gala.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "dress",
+          "brand": "Armani Privé",
+          "name": "Black velvet gown",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://thediamondcollective.world/culture-and-style/academy-museum-gala-2025/",
+          "source_note": "The Diamond Collective, identified, Oct 2025",
+          "source_quote": "Selena Gomez wore a black velvet Armani Privé gown with a matching tuxedo jacket and De Beers diamonds, including Arpeggia Five Line dangling earrings, featuring 16.87 carats of diamonds.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}
