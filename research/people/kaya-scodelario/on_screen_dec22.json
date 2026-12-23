@@ -1,0 +1,46 @@
+{
+  "titles": [
+    {
+      "slug": "the-gentlemen",
+      "title": "The Gentlemen",
+      "type": "series",
+      "years": "2024–",
+      "network": "Netflix",
+      "costume_designers": ["Loulou Bontemps"],
+      "costume_source": "https://www.netflix.com/tudum/features/the-gentlemen-season-2-style"
+    }
+  ],
+  "looks": [
+    {
+      "celeb": "kaya-scodelario",
+      "title": "the-gentlemen",
+      "character": "Susie Glass",
+      "season": 2,
+      "episode": null,
+      "episode_title": null,
+      "scene": "Susie in pearl encrusted cat-eye sunglasses in season 2",
+      "items": [
+        {
+          "category": "sunglasses",
+          "brand": "Swarovski",
+          "name": "SK7030 Cat Eye Sunglasses",
+          "color": "Silver",
+          "price": null,
+          "product_url": "https://www.sunglasshut.com/us/swarovski/sk7030-8056262454664",
+          "alt_urls": [],
+          "link_status": "unchecked_blocked",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/shopping/922244/the-gentlemen-susie-glass-outfits/",
+          "source_note": "Hello! (Carla Challis), identified, Sep 2026; the article's own text link on \"Swarovski Cat Eye Sunglasses\" goes to John Lewis's page for the SK7030 in Silver (EAN 8056262454664), the same EAN as the Sunglass Hut US page",
+          "source_quote": "Pearl encrusted sunglasses? Something we, and Susie Glass, all need! Hers are the Swarovski Cat Eye Sunglasses (shop here in the US).",
+          "source_where": "text",
+          "name_in_link": "https://www.johnlewis.com/swarovski-sk7030-womens-cat-eye-sunglasses/p113102568",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

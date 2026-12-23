@@ -1,0 +1,32 @@
+{
+  "appearances": [
+    {
+      "celeb": "sadie-sink",
+      "date": "2026-09-22",
+      "event": "Prada Spring/Summer 2027 show, Milan Fashion Week",
+      "place": "Milan",
+      "kind": "fashion show",
+      "summary": "White halter dress with black-and-white Prada slingback pumps, a white shoulder bag and oval sunglasses",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Prada",
+          "name": "Leather Slingback Pumps",
+          "color": "White/Black",
+          "price": null,
+          "product_url": "https://www.prada.com/us/en/p/leather-slingback-pumps/1I713O_P70_F0964_F_095",
+          "alt_urls": [],
+          "photo": false,
+          "link_status": "unchecked_blocked",
+          "status": "identified",
+          "source": "https://www.elle.com/uk/fashion/celebrity-style/a73848362/prada-slingback-heel-2026/",
+          "source_note": "ELLE UK (Naomi Pike), identified, Sep 2026",
+          "source_quote": "There was plenty to take from what those including Hunter Schafer (very Carolyn Bessette Kennedy) and Naomi Ackie (lime green crop top? Yes, please!) wore, but it was a particular pair of slingback pumps that really stole the limelight. … The slingback leather number was worn at the show on September 22 by Alexa Chung, Sadie Sink, Nara Smith, Benedetta Porcaroli and Charli D’Amelio. … These Prada leather slingbacks really can do it all.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

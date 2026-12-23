@@ -215,7 +215,7 @@ async function main() {
   const used = new Set();
   for (const df of files) {
     const groups = df.data.looks || df.data.appearances || [];
-    for (const g of groups) for (const it of g.items || []) {
+    for (const g of groups) for (let it of g.items || []) {
       if (ONLY && (g.celeb || df.data.celeb) !== ONLY) continue;
       if (it.status === 'custom' || it.color_sold_out || it.photo === false) continue;
       if (!isHttp(it.product_url) && !(it.close_match && isHttp(it.close_match.product_url))) continue;

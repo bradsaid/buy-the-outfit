@@ -149,6 +149,95 @@
       ]
     },
     {
+      "date": "2026-04-17",
+      "event": "The Devil Wears Prada 2 press day, New York, white minidress look",
+      "place": "New York",
+      "kind": "press tour",
+      "summary": "Pale long-sleeved minidress with a rolled, tie-detail hem, a black DeMellier shoulder bag and black Christian Louboutin sandals",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "DeMellier",
+          "name": "The New York Shoulder",
+          "color": "Black Small Grain",
+          "price": "$520 (Dec 2026)",
+          "product_url": "https://demellierlondon.com/products/the-new-york-shoulder-black-small-grain?country=US",
+          "alt_urls": [],
+          "name_in_link": "https://demellierlondon.com/products/the-new-york-shoulder-black-small-grain",
+          "status": "identified",
+          "source": "https://www.whowhatwear.com/fashion/shopping/demellier-new-york-shoulder-bag",
+          "source_note": "Who What Wear, identified in a photo caption that links the product, April 2026; Footwear News (via Yahoo, April 18, 2026) places the same bag at the April 17 press day",
+          "source_quote": "Simone Ashley wearing the DeMellier New York Shoulder Bag in Black.",
+          "source_where": "caption",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "shoes",
+          "brand": "Christian Louboutin",
+          "name": "Miss Z sandals",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/simone-ashley-turned-packed-york-194522213.html",
+          "source_note": "Footwear News, identified, April 2026",
+          "source_quote": "She tucked a black DeMellier New York shoulder bag high under her arm and finished with black Louboutin Miss Z sandals that left most of the foot exposed: one broad front strap, a slim ankle strap, an open heel and a high, thin stiletto.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        }
+      ]
+    },
+    {
+      "date": "2025-05-23",
+      "event": "Cannes Film Festival 2025, The Mastermind screening",
+      "place": "Cannes",
+      "kind": "red carpet",
+      "summary": "Ivory corseted Vivienne Westwood gown with white tulle Aquazzura pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Voile Pump",
+          "color": "White",
+          "price": "$1,160 (Dec 2026)",
+          "product_url": "https://www.aquazzura.com/us_en/voile-pump-105-white-vlehigbr-tst-fff",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/celebrities-wearing-crispy-white-shoes-154007567.html",
+          "source_note": "Footwear News, identified in its white shoes gallery, March 2026",
+          "source_quote": "Simone Ashley wore the Aquazzura Voile pump made of semi-sheer tulle to \"The Mastermind\" Premiere during The 78th Cannes Film Festival at Palais des Festivals on May 23, 2025 in Cannes, France.",
+          "source_where": "caption",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "dress",
+          "brand": "Vivienne Westwood",
+          "name": "Gown",
+          "color": "Ivory",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/hfm/fashion-trends/833941/simone-ashley-vivienne-westwood-gown-cannes",
+          "source_note": "Hello!, identified, May 2025",
+          "source_quote": "The 30-year-old took to the floor in an ivory gown hailing from Vivienne Westwood’s spring/summer 2025 collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
       "date": "2024-06-12",
       "event": "Bridgerton season 3 part 2 screening, London",
       "place": "London",

@@ -1,0 +1,122 @@
+{
+  "appearances": [
+    {
+      "celeb": "keri-russell",
+      "date": "2026-10-13",
+      "event": "The Diplomat screening at the SAG-AFTRA Foundation",
+      "place": null,
+      "kind": "event",
+      "summary": "Black Phoebe Philo knit crewneck sweater with gray mélange Junya Watanabe shorts, brown Saint Laurent slingbacks, Ray-Ban Wayfarers and a monogrammed Louis Vuitton Speedy Bandoulière",
+      "items": [
+        {
+          "category": "sweater",
+          "brand": "Phoebe Philo",
+          "name": "Knit crewneck sweater",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.vogue.com/article/keri-russell-fall-tailoring-it-brands-2026-10-13",
+          "source_note": "Vogue (Hannah Jackson), identified, Oct 2026; look styled by Frank Fleming",
+          "source_quote": "Take the look that Russell, styled by Frank Fleming, wore to SAG-AFTRA Foundation for a Diplomat screening today: a black Phoebe Philo knit crewneck sweater, sleeves artfully pushed up above the elbow; gray mélange shorts from Junya Watanabe’s Comme des Garçons with streams of black lining emerging from beneath the hem; and gathered brown Saint Laurent slingbacks, their toes sharpened to a knife point.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "shorts",
+          "brand": "Junya Watanabe",
+          "name": "Mélange shorts",
+          "color": "Gray",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.vogue.com/article/keri-russell-fall-tailoring-it-brands-2026-10-13",
+          "source_note": "Vogue (Hannah Jackson), identified, Oct 2026; look styled by Frank Fleming",
+          "source_quote": "Take the look that Russell, styled by Frank Fleming, wore to SAG-AFTRA Foundation for a Diplomat screening today: a black Phoebe Philo knit crewneck sweater, sleeves artfully pushed up above the elbow; gray mélange shorts from Junya Watanabe’s Comme des Garçons with streams of black lining emerging from beneath the hem; and gathered brown Saint Laurent slingbacks, their toes sharpened to a knife point.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "shoes",
+          "brand": "Saint Laurent",
+          "name": "Gathered slingbacks",
+          "color": "Brown",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.vogue.com/article/keri-russell-fall-tailoring-it-brands-2026-10-13",
+          "source_note": "Vogue (Hannah Jackson), identified, Oct 2026; look styled by Frank Fleming",
+          "source_quote": "Take the look that Russell, styled by Frank Fleming, wore to SAG-AFTRA Foundation for a Diplomat screening today: a black Phoebe Philo knit crewneck sweater, sleeves artfully pushed up above the elbow; gray mélange shorts from Junya Watanabe’s Comme des Garçons with streams of black lining emerging from beneath the hem; and gathered brown Saint Laurent slingbacks, their toes sharpened to a knife point.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "sunglasses",
+          "brand": "Ray-Ban",
+          "name": "Wayfarer",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "candidate_url": "https://ray-ban.com/usa/sunglasses/0RB2140-ORIGINAL%20WAYFARER%20CLASSIC-Black/805289126591",
+          "status": "identified",
+          "source": "https://www.vogue.com/article/keri-russell-fall-tailoring-it-brands-2026-10-13",
+          "source_note": "Vogue (Hannah Jackson), identified, Oct 2026; look styled by Frank Fleming",
+          "source_quote": "She finished the look with a pair of classic Ray-Ban Wayfarers and a monogrammed Louis Vuitton Speedy Bandoulière.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "bag",
+          "brand": "Louis Vuitton",
+          "name": "Speedy Bandoulière",
+          "color": "Monogram",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.vogue.com/article/keri-russell-fall-tailoring-it-brands-2026-10-13",
+          "source_note": "Vogue (Hannah Jackson), identified, Oct 2026; look styled by Frank Fleming",
+          "source_quote": "She finished the look with a pair of classic Ray-Ban Wayfarers and a monogrammed Louis Vuitton Speedy Bandoulière.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "keri-russell",
+      "date": "2026-09-13",
+      "event": "Netflix pre-Emmys party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Black Khaite Salm dress with a hardware-embellished Khaite clutch",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Khaite",
+          "name": "Salm dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "name_in_link": "https://khaite.com/products/salm-dress-in-black",
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/keri-russell-khaite-dress-emmys-2026-red-carpet-photos/",
+          "source_note": "Marie Claire, identified, Sep 2026; the article's text links \"Salm dress\" to Khaite's own product page; look styled by Frank Fleming",
+          "source_quote": "It should be no surprise that Russell wore Khaite to the 78th Emmy Awards. … The Cocaine Bear actor wore the brand's structured Salm dress, paired with a hardware-embellished clutch, also from the brand.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

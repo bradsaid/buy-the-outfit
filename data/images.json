@@ -4543,6 +4543,34 @@
       "h": 600,
       "source": "https://m.media-amazon.com/images/I/71KouNcSgjL._SX700_.jpg",
       "fetched": "2026-12-21"
+    },
+    "https://www.angara.com/p/basket-set-solitaire-diamond-stud-earrings-se0976d": {
+      "image": "products/angara-basket-set-solitaire-diamond-stud-earrings-afb765.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://assets.angara.com/product-media/earring/se0976d/se0976d-wg-gvs2-4_1.jpg",
+      "fetched": "2026-12-22"
+    },
+    "https://www.unode50.com/us/en_US/ring-with-black-murano-glass/ANI0845_DORADO.html": {
+      "image": "products/unode50-ring-with-black-murano-glass-f5d2b9.jpg",
+      "w": 470,
+      "h": 600,
+      "source": "https://www.unode50.com/on/demandware.static/-/Sites-ud50-master-catalog/default/dw28b20f0c/images/large/SS25/ANI0845NGRORO_1.jpg",
+      "fetched": "2026-12-22"
+    },
+    "https://www.olelynggaard.com/p/young-fish-neck-bangle-a3197-401": {
+      "image": "products/ole-lynggaard-young-fish-neck-bangle-37ed41.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://olelynggaard.centracdn.net/client/dynamic/images/779_febc3cecb2-a3197-401-1-square.jpg",
+      "fetched": "2026-12-22"
+    },
+    "https://www.aquazzura.com/us_en/voile-pump-105-white-vlehigbr-tst-fff": {
+      "image": "products/aquazzura-voile-pump-017415.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://admin.aquazzura.com/media/catalog/product/V/L/VLEHIGBR-TST-FFF_02.jpg",
+      "fetched": "2026-12-22"
     }
   },
   "failed": {
@@ -5013,6 +5041,36 @@
       "label": "Miracle Eye Jane Overall",
       "file": "data/titles/do-revenge.json",
       "tried": "2026-12-16"
+    },
+    "https://simongjewelry.com/products/le4632-earring": {
+      "reason": "page HTTP 429",
+      "label": "Simon G. Drop Earrings in 18k Gold with Diamonds",
+      "file": "data/appearances/mckenna-grace.json",
+      "tried": "2026-12-22"
+    },
+    "https://simongjewelry.com/products/le4986": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Simon G. Triple Row Diamond Ear Cuff",
+      "file": "data/appearances/mckenna-grace.json",
+      "tried": "2026-12-22"
+    },
+    "https://simongjewelry.com/products/le4628-earring": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Simon G. Flower Cuff Earring in 18k Gold with Diamonds",
+      "file": "data/appearances/mckenna-grace.json",
+      "tried": "2026-12-22"
+    },
+    "https://simongjewelry.com/products/lr2720-right-hand-ring": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Simon G. Layered Diamond Fashion Ring in 18k Gold",
+      "file": "data/appearances/mckenna-grace.json",
+      "tried": "2026-12-22"
+    },
+    "https://demellierlondon.com/products/the-new-york-shoulder-black-small-grain?country=US": {
+      "reason": "page HTTP 429",
+      "label": "DeMellier The New York Shoulder",
+      "file": "data/appearances/simone-ashley.json",
+      "tried": "2026-12-22"
     }
   }
 }
