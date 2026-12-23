@@ -26,7 +26,16 @@
           "original_publisher": "Footwear News",
           "candidate_url": "https://www.nordstrom.com/s/christian-louboutin-120mm-la-pigalle-pump/9096807",
           "note": "Footwear News says \"La Pigalle style, a classic pointed-toe\" with no heel height; the Pigalle comes in 85, 100 and 120 mm, so the 120 mm link is a candidate only.",
-          "listed": false
+          "close_match": {
+            "brand": "Sam Edelman",
+            "name": "Hazel Pump",
+            "color": "Black Patent Leather",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0DDXL9MYH",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "dress",

@@ -203,7 +203,17 @@
           "source_quote": "For footwear, Fanning chose a pair of black patent Alexandre Birman Tita Pumps.",
           "source_where": "text",
           "sourced_on": "2026-12-22",
-          "original_publisher": null
+          "original_publisher": null,
+          "close_match": {
+            "brand": "Calvin Klein",
+            "name": "Gayle Pump",
+            "color": "Black Patent",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B091DFGGWC",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "dress",

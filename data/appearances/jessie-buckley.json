@@ -21,7 +21,16 @@
           "source_note": "W Magazine, Mar 2026. Review (Dec 14): the sentence names a black fitted turtleneck from the Métiers d'Art runway and is not a store link. The collection words link another W story, so it stays unlinked.",
           "source_quote": "Buckley stepped out to New York premiere of Maggie Gyllenhaal’s The Bride! in a head-to-toe look from Matthieu Blazy’s 2026 Métiers d’Art collection for Chanel . Originally worn by Anok Yai on the runway, the ensemble centers on a wardrobe staple up top, and a work of art down below. Starting with a black fitted turtleneck, it then blossoms into a tiered ballgown skirt.",
           "sourced_on": "2026-12-12",
-          "listed": false
+          "close_match": {
+            "brand": "Amazon Essentials",
+            "name": "Slim-Fit Long-Sleeve Turtleneck, pack of 2",
+            "color": "Black",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0BKLF12Z6",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "skirt",

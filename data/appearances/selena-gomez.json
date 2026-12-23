@@ -36,7 +36,16 @@
           "source_note": "Footwear News 2026 shoe gallery caption for this Kimmel arrival, Nov 2026",
           "source_quote": "Selena Gomez’s Standout Shoe Moments in 2026 [Photos] Image Credit: GC Images She wore the Saint Laurent Goya Satin Slingback Pumps in black with a matching Saint Laurent Bow Dress in velvet and satin.",
           "sourced_on": "2026-12-12",
-          "listed": false
+          "close_match": {
+            "brand": "Jewel Badgley Mischka",
+            "name": "Ellery Pointed Toe Slingback",
+            "color": "Black Satin",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B0DX8DY7YJ",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         },
         {
           "category": "sunglasses",

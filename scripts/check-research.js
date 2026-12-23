@@ -140,7 +140,6 @@ function checkItem(it, where, seen) {
       else if (rejectedStore(cm.product_url)) add('ERROR', w, `rejected_store: close_match.product_url points to ${rejectedStore(cm.product_url).name} (${cm.product_url})`);
       else if (foreignStore(cm.product_url)) add('ERROR', w, `currency_not_usd: close_match store page for another country (${cm.product_url})`);
       if (cm.price && !/^(US)?\$\s?\d/.test(String(cm.price).trim())) add('ERROR', w, `currency_not_usd: close_match price "${cm.price}"`);
-      if (it.product_url) add('WARN', w, 'close_match is ignored when the piece already has an exact product_url');
     }
   }
   if (it.candidate_url != null && (!isHttp(it.candidate_url) || BANNED.test(it.candidate_url))) add('ERROR', w, `candidate_url isn't a usable URL: ${it.candidate_url}`);

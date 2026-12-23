@@ -24,7 +24,17 @@
           "link_status": "live",
           "checked_on": "2026-12-18",
           "checked_by": "script",
-          "sourced_on": "2026-12-18"
+          "sourced_on": "2026-12-18",
+          "close_match": {
+            "brand": "Calvin Klein",
+            "name": "Gayle Pump",
+            "color": "Black Leather",
+            "retailer": "Amazon",
+            "product_url": "https://www.amazon.com/dp/B091DJ71M7",
+            "amazon_seller": "Amazon.com",
+            "checked_by": "human",
+            "checked_on": "2026-12-23"
+          }
         }
       ]
     },
