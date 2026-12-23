@@ -168,6 +168,34 @@
           "listed": false
         }
       ]
+    },
+    {
+      "date": "2025-09",
+      "event": "Venice Film Festival 2025",
+      "place": "Venice",
+      "kind": "event",
+      "summary": "Silver pavé Otiumberg double ear cuff",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Pavé Double Ear Cuff",
+          "color": "Sterling silver",
+          "price": "$205 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/pave-double-ear-cuff-1",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; photo dated September 2025 in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … Venice Film Festival - Sadie wears our silver Pavé Double Ear Cuff.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        }
+      ]
     }
   ]
 }

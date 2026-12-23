@@ -54,6 +54,64 @@
           "source_quote": "The actress … wore Chloé’s Talis Platform Clogs in brown leather."
         }
       ]
+    },
+    {
+      "date": "2026-05",
+      "event": "Valentino Specula Mundi book launch",
+      "place": null,
+      "kind": "event",
+      "summary": "Irene Neuwirth Lily of the Valley ring in chalcedony and pink opal",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "Irene Neuwirth",
+          "name": "Lily of the Valley Ring",
+          "color": "Chalcedony and Pink Opal",
+          "price": "$4,380 (Dec 2026)",
+          "product_url": "https://ireneneuwirth.com/products/lily-of-the-valley-ring?variant=48315769028660",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://ireneneuwirth.com/blogs/diary/worn-by-maude-apatow-3",
+          "source_note": "Irene Neuwirth (the brand's own diary post), confirmed, May 2026; the post links to this product",
+          "source_quote": "Maude Apatow wore our One of a Kind Gemmy Gem Pink Tourmaline Double Drop Link Earrings , One of a Kind Gemmy Gem Round Stone Pink Tourmaline Ring , One of a Kind Gem Drop Pink Tourmaline Bezel Ring , and Lily of the Valley Chalcedony and Pink Opal Ring to the Maison Valentino & Alessandro Michele \"Specula Mundi\" Book Launch.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "brand_in_link": "https://ireneneuwirth.com/products/lily-of-the-valley-ring?variant=48315769028660"
+        }
+      ]
+    },
+    {
+      "date": "2026-04",
+      "event": "Jimmy Kimmel Live!",
+      "place": "Los Angeles",
+      "kind": "talk show",
+      "summary": "Irene Neuwirth rose-cut diamond ring",
+      "items": [
+        {
+          "category": "ring",
+          "brand": "Irene Neuwirth",
+          "name": "Rose-Cut Diamond Ring",
+          "color": "18k yellow and white gold",
+          "price": "$18,380 (Dec 2026)",
+          "product_url": "https://ireneneuwirth.com/products/rose-cut-diamond-ring",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://ireneneuwirth.com/blogs/diary/worn-by-maude-apatow-2",
+          "source_note": "Irene Neuwirth (the brand's own diary post), confirmed, April 2026; the post links to this product",
+          "source_quote": "Maude Apatow wore our Puffed Gold Pearl Gumball Huggies , Puffed Gold Pearl Gumball Dome Ring , and Rose-cut Diamond Ring for her appearance on Jimmy Kimmel Live!",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "brand_in_link": "https://ireneneuwirth.com/products/rose-cut-diamond-ring?variant=41238089105460"
+        }
+      ]
     }
   ]
 }

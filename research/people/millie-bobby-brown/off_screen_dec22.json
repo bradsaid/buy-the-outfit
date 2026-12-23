@@ -1,0 +1,66 @@
+{
+  "appearances": [
+    {
+      "celeb": "millie-bobby-brown",
+      "date": "2025-11-13",
+      "event": "Stranger Things season 5 London screening",
+      "place": "London",
+      "kind": "premiere",
+      "summary": "Black Ashi Studio couture corset gown with a tulle train, transparent Wolford tights and black Aldo Stessy 2.0 pumps",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Ashi Studio",
+          "name": "Gothic gown",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/millie-bobby-brown-sadie-sink-naked-stranger-things-press-tour-looks",
+          "source_note": "Bustle, identified, Nov 2025; Elle (via AOL) also credits Ashi Studio, Nov 2025",
+          "source_quote": "At the same Nov. 13 screening, Brown chose a gothic gown from Ashi Studio’s fall 2025 couture collection.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "shoes",
+          "brand": "Aldo",
+          "name": "Stessy 2.0",
+          "color": "Black",
+          "price": "$110 (Dec 2026)",
+          "product_url": "https://www.aldoshoes.com/products/stessy2-0-black",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://aldoshoes.co.uk/blogs/news/millie-bobbie-brown-in-stessy-2-0-heels",
+          "source_note": "Aldo's own blog, Nov 2025; Elle (via AOL) names the custom black Aldo pumps at the London screening, Nov 2025",
+          "source_quote": "Millie Bobby Brown recently stepped out in a custom pair of Stessy 2.0 heels, finished with silver ‘011’ embroidery — a subtle nod to her Stranger Things character.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "brand_in_link": "https://aldoshoes.co.uk/products/stessy2-0-black-13542783"
+        },
+        {
+          "category": "tights",
+          "brand": "Wolford",
+          "name": "Transparent tights",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.aol.com/articles/millie-bobby-brown-wears-lingerie-151900808.html",
+          "source_note": "Elle, identified, Nov 2025",
+          "source_quote": "Brown styled the piece with transparent Wolford tights and pointed black heels—custom Aldo pumps that included a subtle \"011\" detail on the back as a nod to her character, Eleven.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Elle"
+        }
+      ]
+    }
+  ]
+}

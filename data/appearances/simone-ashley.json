@@ -194,6 +194,35 @@
       ]
     },
     {
+      "date": "2026-04",
+      "event": "The Devil Wears Prada 2 press, London",
+      "place": "London",
+      "kind": "press tour",
+      "summary": "Silver Otiumberg chunky square huggie earrings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Chunky Square Huggie Earrings",
+          "color": "Sterling silver",
+          "price": "$220 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/silver-chunky-square-huggie-earrings",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; the card links to the silver earrings; photo dated April 2026 and credited to stylist Rebecca Corbin-Murray in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … The Devil Wears Parada 2 Press, London - Simone wears our Chunky Square Huggie Earrings.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://otiumberg.com/products/silver-chunky-square-huggie-earrings"
+        }
+      ]
+    },
+    {
       "date": "2025-05-23",
       "event": "Cannes Film Festival 2025, The Mastermind screening",
       "place": "Cannes",

@@ -1,0 +1,34 @@
+{
+  "celeb": "rosamund-pike",
+  "appearances": [
+    {
+      "date": "2026-05",
+      "event": "Ladies First press, London",
+      "place": "London",
+      "kind": "press tour",
+      "summary": "Otiumberg quartz heart hook earrings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Quartz Heart Hook Earrings",
+          "color": "Gold vermeil",
+          "price": "$260 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/carved-quartz-heart-hook-earrings",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; the card links to these earrings; photo dated May 2026 and credited to stylist Leith Clark in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … Ladies First Press, London - Rosamund wears our Quartz Heart Hook Earrings.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://otiumberg.com/products/carved-quartz-heart-hook-earrings"
+        }
+      ]
+    }
+  ]
+}

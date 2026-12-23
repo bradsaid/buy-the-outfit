@@ -1,0 +1,63 @@
+{
+  "celeb": "awkwafina",
+  "appearances": [
+    {
+      "date": "2026-10",
+      "event": "AFI Fest 2026 opening night, Wildwood premiere",
+      "place": "Los Angeles",
+      "kind": "premiere",
+      "summary": "Irene Neuwirth labradorite gumball studs",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Irene Neuwirth",
+          "name": "Large Gumball Studs",
+          "color": "Labradorite",
+          "price": "$1,620 (Dec 2026)",
+          "product_url": "https://ireneneuwirth.com/products/large-gumball-studs-18k-gold?variant=44718870134836",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://ireneneuwirth.com/blogs/diary/worn-by-awkwafina-6",
+          "source_note": "Irene Neuwirth (the brand's own diary post), confirmed, October 2026; the post links to this product",
+          "source_quote": "Awkwafina wore our Large Labradorite Gumball Studs and Classic Large Labradorite Ring to the 2026 AFI Fest Opening Night Gala Premiere her new film \"Wildwood.\"",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "brand_in_link": "https://ireneneuwirth.com/products/large-gumball-studs-18k-gold?variant=44718870134836"
+        }
+      ]
+    },
+    {
+      "date": "2026-07",
+      "event": "Descendants: Wicked Wonderland premiere",
+      "place": null,
+      "kind": "premiere",
+      "summary": "Irene Neuwirth purple multi-stone link bracelet",
+      "items": [
+        {
+          "category": "bracelet",
+          "brand": "Irene Neuwirth",
+          "name": "Small Classic Link Mixed Bracelet",
+          "color": "Purple Multi",
+          "price": "$5,340 (Dec 2026)",
+          "product_url": "https://ireneneuwirth.com/products/small-classic-link-mixed-bracelet-multi?variant=41137926668340",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://ireneneuwirth.com/blogs/diary/worn-by-awkwafina-4",
+          "source_note": "Irene Neuwirth (the brand's own diary post), confirmed, July 2026; the post links to this product",
+          "source_quote": "Awkwafina wore our One of a Kind Morganite and Chalcedony Gumball Earrings , Small Classic Link Purple Multi Mixed Bracelet , and Medium Chalcedony Gumball Ring to the premiere of her new film, “Descendants: Wicked Wonderland.”",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "brand_in_link": "https://ireneneuwirth.com/products/small-classic-link-mixed-bracelet-multi?variant=41137926668340"
+        }
+      ]
+    }
+  ]
+}

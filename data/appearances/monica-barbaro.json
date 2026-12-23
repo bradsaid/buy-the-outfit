@@ -27,6 +27,35 @@
           "retailer": "Paris Texas"
         }
       ]
+    },
+    {
+      "date": "2026-10",
+      "event": "BFI London Film Festival",
+      "place": "London",
+      "kind": "event",
+      "summary": "Silver Otiumberg Wave earrings",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Wave Earrings",
+          "color": "Sterling silver",
+          "price": "$210 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/wave-earrings",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; the card links to these earrings; photo dated October 2026, London, and credited to stylist Elizabeth Saltzman in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … BFI Film Festival - Monica wears our silver Wave Earrings.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://otiumberg.com/products/wave-earrings"
+        }
+      ]
     }
   ]
 }

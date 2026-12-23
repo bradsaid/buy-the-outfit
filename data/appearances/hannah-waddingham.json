@@ -1,0 +1,50 @@
+{
+  "celeb": "hannah-waddingham",
+  "appearances": [
+    {
+      "date": "2026-07-27",
+      "event": "Ted Lasso season 4 premiere",
+      "place": "Academy Museum of Motion Pictures, Los Angeles",
+      "kind": "premiere",
+      "summary": "Metallic gold Monique Lhuillier minidress with pink-nude Aquazzura So Nude sandals",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "So Nude Sandal 105",
+          "color": "Powder pink nappa leather",
+          "price": "$850 (Jul 2026)",
+          "product_url": "https://www.aquazzura.com/us_en/so-nude-sandal-105-powder-pink-snuhigs0-nap-pwp",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/hannah-waddingham-creates-optical-illusion-201835688.html",
+          "source_note": "Footwear News, identified, July 2026",
+          "source_quote": "The actress created an optical illusion with the Aquazzura So Nude Sandal 105 in a pink-nude shade that closely matched her golden tan. … The minimalist two-strap style was made from supple nappa leather.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "image_source": "https://media.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-NAP-PWP_01.jpg?auto=compress"
+        },
+        {
+          "category": "dress",
+          "brand": "Monique Lhuillier",
+          "name": "Metallic gold sculpted minidress",
+          "color": "Metallic gold",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/hannah-waddingham-creates-optical-illusion-201835688.html",
+          "source_note": "Footwear News, identified, July 2026",
+          "source_quote": "She paired the nude sandals with a Monique Lhuillier metallic gold sculpted minidress, featuring a strapless silhouette and eye-catching metallic raffia floral embroidery on tulle.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        }
+      ]
+    }
+  ]
+}

@@ -27,6 +27,65 @@
           "sourced_on": "2026-12-18"
         }
       ]
+    },
+    {
+      "date": "2026-04-29",
+      "event": "Billboard Women in Music 2026",
+      "place": "Hollywood Palladium, Los Angeles",
+      "kind": "award show",
+      "summary": "Metallic silver Gianvito Rossi Cher slingback sandals with clear PVC uppers",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Cher slingback sandals",
+          "color": "Metallic silver",
+          "price": "$945 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/cher/G32764.95RIC.GMETRAR.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://shopping.yahoo.com/style/shoes/articles/best-celebrity-shoes-billboard-women-143349829.html",
+          "source_note": "Footwear News, identified, Apr 2026",
+          "source_quote": "The singer wore Gianvito Rossi's Cher leather-trimmed PVC slingback sandals in metallic silver.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw5726a427/images/large/G32764.95RIC.GMETRAR_1.jpg"
+        }
+      ]
+    },
+    {
+      "date": "2024-05-06",
+      "event": "Met Gala 2024",
+      "place": "New York",
+      "kind": "red carpet",
+      "summary": "Alexis Bittar gold crystal skinny collar",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "Alexis Bittar",
+          "name": "Solanales Gold Crystal Skinny Collar",
+          "color": "Gold",
+          "price": "$295 (Dec 2026)",
+          "product_url": "https://www.alexisbittar.com/products/solanales-gold-crystal-skinny-collar",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.alexisbittar.com/pages/in-the-press",
+          "source_note": "Alexis Bittar (the brand's own press page), confirmed; the card links to this product",
+          "source_quote": "Tyla | Met Gala 2024 | Solanales Gold Crystal Skinny Collar",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://www.alexisbittar.com/products/solanales-gold-crystal-skinny-collar",
+          "brand_in_link": "https://www.alexisbittar.com/products/solanales-gold-crystal-skinny-collar"
+        }
+      ]
     }
   ]
 }

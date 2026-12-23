@@ -188,6 +188,52 @@
       "instagram_tie": "Posted by @nbcsnl hours after the Oct 3, 2026 episode: it shows her on the SNL stage with Taylor Swift in the red latex dress and red mules, and SheFinds embeds it in its story on the monologue."
     },
     {
+      "date": "2026-10-01",
+      "event": "Late Night with Seth Meyers",
+      "place": "New York",
+      "kind": "talk show",
+      "summary": "Backless little black dress by Gia Studios with a Roberto Coin Cobra diamond bracelet",
+      "items": [
+        {
+          "category": "bracelet",
+          "brand": "Roberto Coin",
+          "name": "Cobra Pavé Diamond Bracelet",
+          "color": "18K gold and diamond",
+          "price": "$55,910 (Oct 2026)",
+          "product_url": "https://us.robertocoin.com/products/cobra-pave-diamond-bracelet",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://us.robertocoin.com/blogs/stories/global-ambassador-dakota-johnson-celebrates-her-birthday-in-roberto-coin-at-snl",
+          "source_note": "Roberto Coin's own story page, Oct 2026 (stylist Kate Young credited); the page's \"Featured in this article\" card links this product",
+          "source_quote": "Johnson began the week in Roberto Coin during her October 1 appearance on Late Night with Seth Meyers, wearing an 18K gold and diamond Cobra bracelet ($55,910).",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "name_in_link": "https://us.robertocoin.com/products/cobra-pave-diamond-bracelet",
+          "photo": false,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "dress",
+          "brand": "Gia Studios",
+          "name": "Little black dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/best-celebrity-looks-of-the-week-october-2026/",
+          "source_note": "Marie Claire, identified, Oct 2026",
+          "source_quote": "For her first late-night look of the week (she's the host of the new Saturday Night Live episode), Dakota Johnson kept it classic in a little black dress by Vietnamese designer Gia Studios.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
       "date": "2026-09-29",
       "event": "Saturday Night Live host dinner, Lattanzi",
       "place": "New York",
@@ -442,6 +488,68 @@
           "sourced_on": "2026-12-13",
           "original_publisher": null,
           "listed": false
+        }
+      ]
+    },
+    {
+      "date": "2026-04-23",
+      "event": "TIME100 Gala 2026",
+      "place": "New York",
+      "kind": "red carpet",
+      "summary": "White Valentino gown with a matching cape, black Valentino Garavani snake mules and Roberto Coin diamond earrings",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Valentino Garavani",
+          "name": "Coeur Vipère Kidskin Slide Sandal 105mm",
+          "color": "Black/crystal",
+          "price": "$750 (Dec 2026)",
+          "product_url": "https://www.valentino.com/en-us/product-coeur-vip%C3%A8re-kidskin-slide-sandal-105mm-WS0PD7HIZ_EDM",
+          "alt_urls": [
+            "https://www.fwrd.com/product-valentino-garavani-vg-coeur-vipere-105-mule-in-nero-crystal/VENT-WZ1066/"
+          ],
+          "status": "identified",
+          "source": "https://shopping.yahoo.com/style/shoes/articles/dakota-johnson-shows-off-her-154705143.html",
+          "source_note": "Footwear News, identified, Apr 2026 (Yahoo copy; $1,250 in the article, $750 on Valentino's US page in Dec 2026)",
+          "source_quote": "She wore the Valentino Garavani 105mm Strass Snake Leather Mule Heels in black, which the brand refers to as their Coeur Vipère Kidskin Slide Sandal.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "dress",
+          "brand": "Valentino",
+          "name": "Gown",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/dakota-johnson-celebrity-style-time-100-gala",
+          "source_note": "W Magazine, identified, Apr 2026",
+          "source_quote": "Since taking the helm at Valentino, he’s dressed the actress in everything from lace hot pants to retro cutouts—a surprisingly maximalist streak for the typically minimalist Johnson, but one she’s wholeheartedly embraced. … Johnson floated onto the carpet at Jazz at Lincoln Center for the occasion in a sweeping white gown, complete with a smoothly draped bodice and thin spaghetti straps.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "earrings",
+          "brand": "Roberto Coin",
+          "name": "Diamond drop earrings",
+          "color": "Diamond",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.wmagazine.com/fashion/dakota-johnson-celebrity-style-time-100-gala",
+          "source_note": "W Magazine, identified, Apr 2026",
+          "source_quote": "Together, both pieces created an angelic effect, with added sparkle from Roberto Coin’s elegant diamond drop earrings, rings, and a diamond-covered bracelet.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
         }
       ]
     },

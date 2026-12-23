@@ -1,0 +1,292 @@
+{
+ "appearances": [
+  {
+   "celeb": "kim-kardashian",
+   "date": "2026-10-15",
+   "event": "Jimmy Kimmel Live!",
+   "place": "Los Angeles",
+   "kind": "talk show",
+   "summary": "Black Sportmax spring 2027 dress with matching strappy Dsquared2 Riri heeled sandals",
+   "items": [
+    {
+     "category": "shoes",
+     "brand": "Dsquared2",
+     "name": "Riri Heeled Sandals",
+     "color": "Black",
+     "price": "$1,230 (Dec 2026)",
+     "product_url": "https://www.dsquared2.com/us/riri-heeled-sandals/HSW0258189000012124.html",
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://www.yahoo.com/entertainment/celebrity/articles/kim-kardashians-2026-shoes-80-121556555.html",
+     "source_note": "Footwear News, identified, Oct 2026",
+     "source_quote": "She wore a Sportmax spring 2027 dress in black, with matching strappy Dsquared2 Riri Heeled Sandals.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News",
+     "link_status": "live",
+     "checked_on": "2026-12-22",
+     "checked_by": "script",
+     "image_source": "https://www.dsquared2.com/dw/image/v2/BJTL_PRD/on/demandware.static/-/Sites-dsquared2-master-catalog/default/dw6b843ffb/images/HSW0258189000012124M.jpg?sw=800&sh=1200&sm=fit&q=65"
+    },
+    {
+     "category": "dress",
+     "brand": "Sportmax",
+     "name": "Spring 2027 dress",
+     "color": "Black",
+     "price": null,
+     "product_url": null,
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://www.yahoo.com/entertainment/celebrity/articles/kim-kardashians-2026-shoes-80-121556555.html",
+     "source_note": "Footwear News, identified, Oct 2026",
+     "source_quote": "She wore a Sportmax spring 2027 dress in black, with matching strappy Dsquared2 Riri Heeled Sandals.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News"
+    }
+   ]
+  },
+  {
+   "celeb": "lupita-nyongo",
+   "date": "2026-07-06",
+   "event": "The Odyssey world premiere",
+   "place": "Odeon Luxe Leicester Square, London",
+   "kind": "premiere",
+   "summary": "Silver mirrored Aquazzura So Nude sandals on the world premiere red carpet",
+   "items": [
+    {
+     "category": "shoes",
+     "brand": "Aquazzura",
+     "name": "So Nude Sandal 105",
+     "color": "Silver",
+     "price": "$850 (Dec 2026)",
+     "product_url": "https://www.aquazzura.com/us_en/so-nude-sandal-105-silver-snuhigs0-ssy-ccc",
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://www.yahoo.com/entertainment/celebrity/articles/shoe-highlights-odyssey-press-tour-193558479.html",
+     "source_note": "Footwear News, identified, July 2026",
+     "source_quote": "Lupita Nyong'o wearing Aquazzura's So Nude Sandal 105 in silver at the world premiere of \"The Odyssey\" at Odeon Luxe Leicester Square on July 6, 2026 in London, England.",
+     "source_where": "caption",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News",
+     "link_status": "live",
+     "checked_on": "2026-12-22",
+     "checked_by": "script",
+     "image_source": "https://media.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-SSY-CCC_01.jpg?auto=compress"
+    }
+   ]
+  },
+  {
+   "celeb": "kate-middleton",
+   "date": "2026-03-09",
+   "event": "Commonwealth Day Service 2026",
+   "place": "Westminster Abbey, London",
+   "kind": "event",
+   "summary": "Navy Catherine Walker coat dress with navy suede Gianvito Rossi pumps",
+   "items": [
+    {
+     "category": "shoes",
+     "brand": "Gianvito Rossi",
+     "name": "Gianvito 105 Pumps",
+     "color": "Navy blue suede",
+     "price": "$850 (Dec 2026)",
+     "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/pumps/gianvito-105/G28470.15RIC.CAMNAVY.html",
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kate-middletons-best-shoe-moments-053040714.html",
+     "source_note": "Footwear News, identified, Nov 2026",
+     "source_quote": "She wore Gianvito Rossi Gianvito 105 Pumps in a rich navy blue suede.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News",
+     "link_status": "live",
+     "checked_on": "2026-12-22",
+     "checked_by": "script",
+     "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw0948b34a/images/large/G28470.15RIC.CAMNAVY_1.jpg"
+    },
+    {
+     "category": "dress",
+     "brand": "Catherine Walker",
+     "name": "Coat Dress",
+     "color": "Navy",
+     "price": null,
+     "product_url": null,
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kate-middletons-best-shoe-moments-053040714.html",
+     "source_note": "Footwear News, identified, Nov 2026",
+     "source_quote": "She paired them with a Catherine Walker Coat Dress, also in navy.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News"
+    }
+   ]
+  },
+  {
+   "celeb": "kaia-gerber",
+   "date": "2026-09-14",
+   "event": "The Walt Disney Company 78th Emmy Awards Party",
+   "place": "Vibiana, Los Angeles",
+   "kind": "event",
+   "summary": "Black Gianvito Rossi Sofia mules at the Disney Emmys after-party",
+   "items": [
+    {
+     "category": "shoes",
+     "brand": "Gianvito Rossi",
+     "name": "Sofia Mule 95",
+     "color": "Black",
+     "price": "$945 (Dec 2026)",
+     "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10155.95RIC.CRENERO.html",
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://www.yahoo.com/entertainment/celebrity/articles/best-celebrity-shoes-emmys-2026-171725849.html",
+     "source_note": "Footwear News, identified, Sept 2026",
+     "source_quote": "Gerber wore the Gianvito Rossi Sofia Mule 95, a black peep-toe stiletto high-heel mule.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News",
+     "link_status": "live",
+     "checked_on": "2026-12-22",
+     "checked_by": "script",
+     "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw2c3c1b9f/images/large/G10155.95RIC.CRENERO_1.jpg"
+    }
+   ]
+  },
+  {
+   "celeb": "tessa-thompson",
+   "date": "2026-01-10",
+   "event": "Vanity Fair and Amazon MGM Studios Celebrate Awards Season 2026",
+   "place": "Bar Marmont, Los Angeles",
+   "kind": "event",
+   "summary": "White brushed leather Jude Fame pumps",
+   "items": [
+    {
+     "category": "shoes",
+     "brand": "Jude",
+     "name": "Fame Pump",
+     "color": "White brushed leather",
+     "price": "$690 (Dec 2026)",
+     "product_url": "https://thejude.com/products/fame-pump-in-white-brushed-leather?currency=USD",
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://www.yahoo.com/entertainment/celebrity/articles/2026-awards-season-best-celebrity-155340324.html",
+     "source_note": "Footwear News, identified, Jan 2026",
+     "source_quote": "She wore the Jude Fame Pump in white brushed leather.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News",
+     "link_status": "live",
+     "checked_on": "2026-12-22",
+     "checked_by": "script",
+     "image_source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/JUDE_FamePump_White_125copy2.jpg?v=1748853163"
+    }
+   ]
+  },
+  {
+   "celeb": "tyla",
+   "date": "2026-04-29",
+   "event": "Billboard Women in Music 2026",
+   "place": "Hollywood Palladium, Los Angeles",
+   "kind": "award show",
+   "summary": "Metallic silver Gianvito Rossi Cher slingback sandals with clear PVC uppers",
+   "items": [
+    {
+     "category": "shoes",
+     "brand": "Gianvito Rossi",
+     "name": "Cher slingback sandals",
+     "color": "Metallic silver",
+     "price": "$945 (Dec 2026)",
+     "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/cher/G32764.95RIC.GMETRAR.html",
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://shopping.yahoo.com/style/shoes/articles/best-celebrity-shoes-billboard-women-143349829.html",
+     "source_note": "Footwear News, identified, Apr 2026",
+     "source_quote": "The singer wore Gianvito Rossi's Cher leather-trimmed PVC slingback sandals in metallic silver.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News",
+     "link_status": "live",
+     "checked_on": "2026-12-22",
+     "checked_by": "script",
+     "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw5726a427/images/large/G32764.95RIC.GMETRAR_1.jpg"
+    }
+   ]
+  },
+  {
+   "celeb": "tracee-ellis-ross",
+   "date": "2026-07-22",
+   "event": "Press interviews, New York",
+   "place": "New York City",
+   "kind": "press tour",
+   "summary": "Black brushed leather Jude Fame pumps for a round of press interviews",
+   "items": [
+    {
+     "category": "shoes",
+     "brand": "Jude",
+     "name": "Fame Pump",
+     "color": "Black Brushed Leather",
+     "price": "$690 (Dec 2026)",
+     "product_url": "https://thejude.com/products/fame-pump-in-black-brushed-leather?currency=USD",
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://shopping.yahoo.com/style/shoes/articles/celebrity-endorsed-jude-fame-pump-192518909.html",
+     "source_note": "Footwear News, identified, July 2026",
+     "source_quote": "Ross opted for the Jude Fame Pump in Black Brushed Leather.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News",
+     "link_status": "live",
+     "checked_on": "2026-12-22",
+     "checked_by": "script",
+     "image_source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/JUDE_Fame_Pump_Black_52_0982_copy.jpg?v=1748853142"
+    }
+   ]
+  },
+  {
+   "celeb": "hannah-waddingham",
+   "date": "2026-07-27",
+   "event": "Ted Lasso season 4 premiere",
+   "place": "Academy Museum of Motion Pictures, Los Angeles",
+   "kind": "premiere",
+   "summary": "Metallic gold Monique Lhuillier minidress with pink-nude Aquazzura So Nude sandals",
+   "items": [
+    {
+     "category": "shoes",
+     "brand": "Aquazzura",
+     "name": "So Nude Sandal 105",
+     "color": "Powder pink nappa leather",
+     "price": "$850 (Jul 2026)",
+     "product_url": "https://www.aquazzura.com/us_en/so-nude-sandal-105-powder-pink-snuhigs0-nap-pwp",
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://www.yahoo.com/entertainment/celebrity/articles/hannah-waddingham-creates-optical-illusion-201835688.html",
+     "source_note": "Footwear News, identified, July 2026",
+     "source_quote": "The actress created an optical illusion with the Aquazzura So Nude Sandal 105 in a pink-nude shade that closely matched her golden tan. … The minimalist two-strap style was made from supple nappa leather.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News",
+     "link_status": "live",
+     "checked_on": "2026-12-22",
+     "checked_by": "script",
+     "image_source": "https://media.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-NAP-PWP_01.jpg?auto=compress"
+    },
+    {
+     "category": "dress",
+     "brand": "Monique Lhuillier",
+     "name": "Metallic gold sculpted minidress",
+     "color": "Metallic gold",
+     "price": null,
+     "product_url": null,
+     "alt_urls": [],
+     "status": "identified",
+     "source": "https://www.yahoo.com/entertainment/celebrity/articles/hannah-waddingham-creates-optical-illusion-201835688.html",
+     "source_note": "Footwear News, identified, July 2026",
+     "source_quote": "She paired the nude sandals with a Monique Lhuillier metallic gold sculpted minidress, featuring a strapless silhouette and eye-catching metallic raffia floral embroidery on tulle.",
+     "source_where": "text",
+     "sourced_on": "2026-12-22",
+     "original_publisher": "Footwear News"
+    }
+   ]
+  }
+ ]
+}

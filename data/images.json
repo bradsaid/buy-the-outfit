@@ -1885,11 +1885,11 @@
       "fetched": "2026-12-18"
     },
     "https://www.aquazzura.com/us_en/so-nude-sandal-105-silver-snuhigs0-ssy-ccc": {
-      "image": "products/aquazzura-so-nude-sandal-b255fa.jpg",
+      "image": "products/aquazzura-so-nude-sandal-105-b255fa.jpg",
       "w": 480,
       "h": 600,
-      "source": "https://media.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-SSY-CCC_01.jpg",
-      "fetched": "2026-12-18"
+      "source": "https://media.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-SSY-CCC_01.jpg?auto=compress",
+      "fetched": "2026-12-23"
     },
     "https://us.levelshoes.com/ala-a-mesh-pumps-white-mesh-women-ankle-strap-7wguiw.html": {
       "image": "products/alaia-strappy-pumps-in-mesh-57633d.jpg",
@@ -4606,6 +4606,69 @@
       "h": 600,
       "source": "https://www.mikimotoamerica.com/media/catalog/product/w/d/wd-1746gi_dl_800_4.jpg",
       "fetched": "2026-12-22"
+    },
+    "https://otiumberg.com/en-us/products/silver-chunky-square-huggie-earrings": {
+      "image": "products/otiumberg-chunky-square-huggie-earrings-e0aa04.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://otiumberg.com/cdn/shop/files/Chunky_square_huggies_silver_web_3764ee68-d90d-4b9e-a234-d25c0c8232dc_2500x.jpg?v=1768298923",
+      "fetched": "2026-12-23"
+    },
+    "https://www.vrai.com/jewelry/earrings/oval-dome-hoop/lozenge-yellow-gold-41537184563293": {
+      "image": "products/vrai-oval-dome-hoops-913a88.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.datocms-assets.com/25216/1718426378-earing-hoops-lozenge_02.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.dsquared2.com/us/riri-heeled-sandals/HSW0258189000012124.html": {
+      "image": "products/dsquared2-riri-heeled-sandals-1d1eec.jpg",
+      "w": 400,
+      "h": 600,
+      "source": "https://www.dsquared2.com/dw/image/v2/BJTL_PRD/on/demandware.static/-/Sites-dsquared2-master-catalog/default/dw6b843ffb/images/HSW0258189000012124M.jpg?sw=800&sh=1200&sm=fit&q=65",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/pumps/gianvito-105/G28470.15RIC.CAMNAVY.html": {
+      "image": "products/gianvito-rossi-gianvito-105-pumps-b03f75.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw0948b34a/images/large/G28470.15RIC.CAMNAVY_1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/cher/G32764.95RIC.GMETRAR.html": {
+      "image": "products/gianvito-rossi-cher-slingback-sandals-a82fb1.jpg",
+      "w": 451,
+      "h": 600,
+      "source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw5726a427/images/large/G32764.95RIC.GMETRAR_1.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.aquazzura.com/us_en/so-nude-sandal-105-powder-pink-snuhigs0-nap-pwp": {
+      "image": "products/aquazzura-so-nude-sandal-105-195801.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://media.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-NAP-PWP_01.jpg?auto=compress",
+      "fetched": "2026-12-23"
+    },
+    "https://www.valentino.com/en-us/product-coeur-vip%C3%A8re-kidskin-slide-sandal-105mm-WS0PD7HIZ_EDM": {
+      "image": "products/valentino-garavani-coeur-vipere-kidskin-slide-sandal-105mm-ef6ddd.jpg",
+      "w": 474,
+      "h": 600,
+      "source": "https://valentino-cdn.thron.com/delivery/public/image/valentino/5eb56b89-6866-49d8-9105-d947bd5ab4f7/ihqstx/std/500x0/Coeur-Vip%C3%A8re-Kidskin-Slide-Sandal-105Mm?quality=80&size=35&format=auto",
+      "fetched": "2026-12-23"
+    },
+    "https://www.vrai.com/jewelry/necklaces/tapered-collar-drop-pendant/oval-yellow-gold-41614202208349": {
+      "image": "products/vrai-collar-with-drop-pendant-c4fbce.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.datocms-assets.com/25216/1708667548-tapered-collar-necklace-full-necklace-version-001-oval-detail-yellow.jpg",
+      "fetched": "2026-12-23"
+    },
+    "https://www.vrai.com/jewelry/necklaces/mixed-bezel-tennis-necklace/round-brilliant-emerald-white-gold-40875998085213": {
+      "image": "products/vrai-mixed-bezel-tennis-necklace-2c76dd.jpg",
+      "w": 600,
+      "h": 600,
+      "source": "https://www.datocms-assets.com/25216/1674253207-emerald-round-bezel-tennis-necklace-top-white.jpg",
+      "fetched": "2026-12-23"
     }
   },
   "failed": {
@@ -4613,13 +4676,13 @@
       "reason": "page HTTP 403",
       "label": "Adidas Superstar",
       "file": "data/titles/challengers.json",
-      "tried": "2026-12-16"
+      "tried": "2026-12-23"
     },
     "https://www.net-a-porter.com/en-us/shop/product/loewe/bags/clutch-bags/flamenco-large-leather-tote/1647597338470931": {
-      "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
+      "reason": "page HTTP 403",
       "label": "Loewe Flamenco tote",
       "file": "data/titles/challengers.json",
-      "tried": "2026-12-16"
+      "tried": "2026-12-23"
     },
     "https://www.anthropologie.com/shop/hybrid/adina-reyter-groovy-diamond-initial-hinged-charm": {
       "reason": "page HTTP 403",
@@ -4664,10 +4727,10 @@
       "tried": "2026-12-12"
     },
     "https://alietteny.com/products/zee-gown": {
-      "reason": "page HTTP 404",
+      "reason": "fetch failed",
       "label": "Aliétte Zee Dress",
       "file": "data/titles/malcolm-and-marie.json",
-      "tried": "2026-12-16"
+      "tried": "2026-12-23"
     },
     "https://www.coach.com/products/empire-carryall-bag-34/CCM57-B4%2FBK.html": {
       "reason": "no product photo named on the page",
@@ -4748,16 +4811,16 @@
       "tried": "2026-12-16"
     },
     "https://www.chanel.com/us/fine-jewelry/p/J65375/lion-solaire-de-chanel-ring/": {
-      "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
+      "reason": "page HTTP 403",
       "label": "Chanel Lion Solaire de Chanel Ring",
       "file": "data/appearances/jessie-buckley.json",
-      "tried": "2026-12-16"
+      "tried": "2026-12-23"
     },
     "https://khaite.com/products/hilda-dress-in-black": {
-      "reason": "page redirected to https://khaite.com/ (product may be gone)",
+      "reason": "page HTTP 429",
       "label": "Khaite Hilda Dress",
       "file": "data/appearances/jessie-buckley.json",
-      "tried": "2026-12-16"
+      "tried": "2026-12-23"
     },
     "https://www.sandyliang.info/products/ballet-pump-40-in-optic-white": {
       "reason": "page HTTP 429",
@@ -4832,16 +4895,16 @@
       "tried": "2026-12-16"
     },
     "https://www.net-a-porter.com/en-us/shop/product/victoria-beckham/clothing/blazers/twill-blazer/1647597357045888": {
-      "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
+      "reason": "page HTTP 403",
       "label": "Victoria Beckham Twill blazer",
       "file": "data/appearances/reese-witherspoon.json",
-      "tried": "2026-12-16"
+      "tried": "2026-12-23"
     },
     "https://www.celine.com/en-us/celine-shop-women/handbags/camille/small-camille-16-soft-bag-in-smooth-calfskin-120693FX9.04LU.html": {
-      "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
+      "reason": "page HTTP 403",
       "label": "Celine Small Camille 16 Soft Bag in Smooth Calfskin",
       "file": "data/appearances/reese-witherspoon.json",
-      "tried": "2026-12-16"
+      "tried": "2026-12-23"
     },
     "https://us.louisvuitton.com/eng-us/products/speedy-cargo-vibe-h34-nvprod6090079v/M12934": {
       "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
@@ -5042,10 +5105,10 @@
       "tried": "2026-12-13"
     },
     "https://www.net-a-porter.com/product/36856120585577434": {
-      "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
+      "reason": "page HTTP 403",
       "label": "Christian Louboutin Rosalie sandals",
       "file": "data/appearances/simone-ashley.json",
-      "tried": "2026-12-16"
+      "tried": "2026-12-23"
     },
     "https://www.net-a-porter.com/en-us/shop/product/gabriela-hearst/clothing/blazers/angela-double-breasted-wool-crepe-blazer/1647597325727990": {
       "reason": "host already blocked (403 or bot wall on an earlier run; not requested)",
@@ -5081,127 +5144,133 @@
       "reason": "page HTTP 429",
       "label": "Simon G. Drop Earrings in 18k Gold with Diamonds",
       "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://simongjewelry.com/products/le4986": {
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Simon G. Triple Row Diamond Ear Cuff",
       "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://simongjewelry.com/products/le4628-earring": {
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Simon G. Flower Cuff Earring in 18k Gold with Diamonds",
       "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://simongjewelry.com/products/lr2720-right-hand-ring": {
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Simon G. Layered Diamond Fashion Ring in 18k Gold",
       "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://demellierlondon.com/products/the-new-york-shoulder-black-small-grain?country=US": {
       "reason": "page HTTP 429",
       "label": "DeMellier The New York Shoulder",
       "file": "data/appearances/simone-ashley.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://andreawazen.com/products/loulou-platform-14-black": {
       "reason": "page HTTP 429",
       "label": "Andrea Wazen Loulou Platform 140",
       "file": "data/appearances/florence-pugh.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://www.coach.com/products/tabby-shoulder-bag-26-with-quilting/CEN48-B4Z5D.html": {
       "reason": "page HTTP 403",
       "label": "Coach Tabby Shoulder Bag 26 With Quilting",
       "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://anabelachan.com/products/canary-atlantis-drop-earrings": {
       "reason": "page HTTP 429",
       "label": "Anabela Chan Canary Atlantis Earrings",
       "file": "data/appearances/mckenna-grace.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://www.miista.com/en-US/product/shana-black-strech-lace-tall-boots": {
       "reason": "page HTTP 429",
       "label": "Miista Shana boots",
       "file": "data/appearances/jenna-ortega.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://www.loewe.com/usa/en/women/shoes/pumps/toy-pump-in-goatskin/LLSTS01X03-2100.html": {
       "reason": "photo HTTP 403",
       "label": "Loewe Toy pump",
       "file": "data/appearances/ariana-grande.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://ireneneuwirth.com/products/large-gumball-studs-pearl": {
-      "reason": "photo HTTP 429",
+      "reason": "page HTTP 429",
       "label": "Irene Neuwirth Large Gumball Studs",
       "file": "data/appearances/ariana-grande.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://ireneneuwirth.com/products/akoya-pearl-blossom-mixed-ring": {
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Irene Neuwirth Pearl Blossom Mixed Ring",
       "file": "data/appearances/ariana-grande.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://otiumberg.com/en-us/products/camilla-and-marc-x-otiumberg-lower-lobe-ear-cuff": {
       "reason": "page HTTP 429",
       "label": "Otiumberg Lower Lobe Ear Cuff",
       "file": "data/appearances/jessie-buckley.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://otiumberg.com/en-us/products/vermeil-double-ear-cuff": {
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Otiumberg Double Ear Cuff",
       "file": "data/appearances/jessie-buckley.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://otiumberg.com/en-us/products/silver-roscida-drop-hoops": {
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Otiumberg Roscida Drop Hoops",
       "file": "data/appearances/jessie-buckley.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://www.jenniferbehr.com/products/cruz-headband-black": {
       "reason": "page HTTP 429",
       "label": "Jennifer Behr Cruz Headband",
       "file": "data/appearances/elle-fanning.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://aureumcollective.com/products/cassandra-clutch-blkcroc": {
       "reason": "page HTTP 429",
       "label": "Aureum Collective Cassandra Clutch",
       "file": "data/appearances/tessa-thompson.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://cuyana.com/products/ola-bag?variant=49358199554363": {
       "reason": "page HTTP 429",
       "label": "Cuyana Ola Bag",
       "file": "data/appearances/reese-witherspoon.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://fleurdumal.com/products/molded-luxe-triangle-bra-ivory": {
       "reason": "page HTTP 429",
       "label": "Fleur du Mal Molded Luxe Triangle Bra",
       "file": "data/appearances/zendaya.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://pleasershoes.com/products/flamingo-808cgch": {
       "reason": "page HTTP 429",
       "label": "Pleaser Flamingo-808",
       "file": "data/appearances/kim-kardashian.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
     },
     "https://pleasershoes.com/products/adore-701csch": {
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Pleaser Adore-701",
       "file": "data/appearances/kim-kardashian.json",
-      "tried": "2026-12-22"
+      "tried": "2026-12-23"
+    },
+    "https://www.alexisbittar.com/products/solanales-gold-crystal-skinny-collar": {
+      "reason": "page HTTP 429",
+      "label": "Alexis Bittar Solanales Gold Crystal Skinny Collar",
+      "file": "data/appearances/tyla.json",
+      "tried": "2026-12-23"
     }
   }
 }

@@ -54,6 +54,36 @@
           "source_quote": "Emma Watson joined in on the slingback trend as she stepped out for Miu Miu’s spring 2026 show. The actress added some polish to her otherwise relaxed look with a pair of one of the brand’s most popular styles, their brushed leather slingbacks with buckles. The shoes, which retail for $1,290, have been among the most popular shoes for the brand in recent years"
         }
       ]
+    },
+    {
+      "date": "2023-03",
+      "event": "Elton John AIDS Foundation Oscars viewing party 2023",
+      "place": "West Hollywood",
+      "kind": "event",
+      "summary": "VRAI mixed bezel diamond tennis necklace",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "VRAI",
+          "name": "Mixed Bezel Tennis Necklace",
+          "color": "14k white gold",
+          "price": "$22,540 (Dec 2026)",
+          "product_url": "https://www.vrai.com/jewelry/necklaces/mixed-bezel-tennis-necklace/round-brilliant-emerald-white-gold-40875998085213",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.vrai.com/spotted",
+          "source_note": "VRAI (the brand's own 'Spotted in VRAI' page), confirmed; styled by Djuna Bel; the card links to this necklace",
+          "source_quote": "Actress and activist Emma Watson spotted in our Mixed Bezel Tennis Necklace at the 2023 Oscars viewing party for the Elton John AIDS Foundation. Styled by: Djuna Bel",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://www.vrai.com/jewelry/necklaces/mixed-bezel-tennis-necklace/round-brilliant-emerald-white-gold-40875998085213",
+          "brand_in_link": "https://www.vrai.com/jewelry/necklaces/mixed-bezel-tennis-necklace/round-brilliant-emerald-white-gold-40875998085213"
+        }
+      ]
     }
   ]
 }

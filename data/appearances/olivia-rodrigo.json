@@ -27,6 +27,36 @@
           "sourced_on": "2026-12-18"
         }
       ]
+    },
+    {
+      "date": "2026-01-31",
+      "event": "Music Is Universal Artist Showcase 2026",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Vintage Miu Miu with white gold Tacori diamond studs",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Tacori",
+          "name": "Allure Round Diamond Stud Earrings",
+          "color": "White gold",
+          "price": null,
+          "product_url": "https://www.tacori.com/products/jewelry-tacori-allure-fe823rdld",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.tacori.com/in-the-press",
+          "source_note": "Tacori (the brand's own 'In the Press' page), confirmed; styled by Chloe and Chenelle with Alex Bullock; the entry's Featured Creations link goes to this product",
+          "source_quote": "Styled by Chloe and Chenelle with Alex Bullock, Olivia Rodrigo wears vintage Miu Miu and Tacori Allure Round Diamond Stud Earrings in white gold at Sir Lucian Grainge’s Music Is Universal Artist Showcase in Los Angeles, where she received the 4th Annual UMG x REVERB Amplifier Award.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://www.tacori.com/products/jewelry-tacori-allure-fe823rdld",
+          "photo": false
+        }
+      ]
     }
   ]
 }

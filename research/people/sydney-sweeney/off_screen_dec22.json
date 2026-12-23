@@ -1,0 +1,111 @@
+{
+  "appearances": [
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2026-09-02",
+      "event": "83rd Venice International Film Festival, arrival",
+      "place": "Venice",
+      "kind": "street style",
+      "summary": "Archival Georges Chakra lace halter-neck top and matching Bermuda shorts with clear Gianvito Rossi Sofia mules",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Sofia Mule 95",
+          "color": "Pink",
+          "price": "$945 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/sandals-and-mules/sofia-mule-95/G10165.95RIC.GNUPRLP.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.hellomagazine.com/us/921463/sydney-sweeney-stuns-in-see-through-top-with-heatwave-look/",
+          "source_note": "HELLO!, identified, Sept 2026",
+          "source_quote": "The ensemble was completed with a mini handbag, skinny sunglasses, and a pair of clear mules by Gianvito Rossi in the brand's coveted Sofia Mule 95 style. … The soft-pink shoes featured a see-through Plexi upper.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "top",
+          "brand": "Georges Chakra",
+          "name": "Floral lace halter-neck top",
+          "color": "Nude",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.hellomagazine.com/us/921463/sydney-sweeney-stuns-in-see-through-top-with-heatwave-look/",
+          "source_note": "HELLO!, identified as Georges Chakra spring 2003, Sept 2026",
+          "source_quote": "The Euphoria star wore an archival outfit from Georges Chakra's spring 2003 collection. The look consisted of a floral lace halter-neck top that featured ruffled detailing on the bodice and a high neckline.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "shorts",
+          "brand": "Georges Chakra",
+          "name": "Bermuda shorts",
+          "color": "Nude",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.hellomagazine.com/us/921463/sydney-sweeney-stuns-in-see-through-top-with-heatwave-look/",
+          "source_note": "HELLO!, identified as Georges Chakra spring 2003, Sept 2026",
+          "source_quote": "The Euphoria star wore an archival outfit from Georges Chakra's spring 2003 collection. … Sydney styled the top with a pair of matching Bermuda shorts that featured a sleek silhouette and a belted accent at the waist.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
+      "celeb": "sydney-sweeney",
+      "date": "2025-12-15",
+      "event": "The Housemaid Los Angeles premiere after-party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "White strapless Shushu/Tong mini dress with floral appliqué and white lace Black Suede Studio pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Black Suede Studio",
+          "name": "Gia 100 lace pumps",
+          "color": "White",
+          "price": "$348 (Dec 2025)",
+          "product_url": "https://shop.simon.com/products/gia-lace-pumps",
+          "alt_urls": ["https://blacksuedestudio.com/products/gia-100-white"],
+          "status": "identified",
+          "source": "https://www.bustle.com/style/sydney-sweeney-marilyn-monroe-white-halter-gown",
+          "source_note": "Bustle, identified and linked to the brand's product page, Dec 2025",
+          "source_quote": "The Anyone But You star completed the look with bridal-esque lace pumps from Black Suede Studio ($348) and a bold red lip.",
+          "source_where": "text",
+          "name_in_link": "https://blacksuedestudio.com/products/gia-100-white?srsltid=AfmBOopAX3V9sk_kvkpc86JYWcAqdr0g-FH9VgbQyHFzPmQ_1Vy_GkHb",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "dress",
+          "brand": "Shushu/Tong",
+          "name": "Strapless mini dress",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://thezoereport.com/culture/sydney-sweeney-the-housemaid-premiere-marilyn-monroe-dress",
+          "source_note": "The Zoe Report, identified, Dec 2025",
+          "source_quote": "Sweeney later changed into a second white look for the after-party, opting for a strapless mini dress by Shushu Tong adorned with floral appliqué.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

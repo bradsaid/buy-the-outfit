@@ -27,6 +27,35 @@
           "sourced_on": "2026-12-18"
         }
       ]
+    },
+    {
+      "date": "2026-07-06",
+      "event": "The Odyssey world premiere",
+      "place": "Odeon Luxe Leicester Square, London",
+      "kind": "premiere",
+      "summary": "Silver mirrored Aquazzura So Nude sandals on the world premiere red carpet",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "So Nude Sandal 105",
+          "color": "Silver",
+          "price": "$850 (Dec 2026)",
+          "product_url": "https://www.aquazzura.com/us_en/so-nude-sandal-105-silver-snuhigs0-ssy-ccc",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/shoe-highlights-odyssey-press-tour-193558479.html",
+          "source_note": "Footwear News, identified, July 2026",
+          "source_quote": "Lupita Nyong'o wearing Aquazzura's So Nude Sandal 105 in silver at the world premiere of \"The Odyssey\" at Odeon Luxe Leicester Square on July 6, 2026 in London, England.",
+          "source_where": "caption",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "image_source": "https://media.aquazzura.com/media/catalog/product/S/N/SNUHIGS0-SSY-CCC_01.jpg?auto=compress"
+        }
+      ]
     }
   ]
 }

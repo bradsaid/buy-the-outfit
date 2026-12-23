@@ -196,6 +196,35 @@
           "candidate_url": "https://chcarolinaherrera.com/us/en/item/initials-insignia-100-leather-and-suede-slingback-point-toe-pumps-burgundy"
         }
       ]
+    },
+    {
+      "date": "2024-04-12",
+      "event": "PaleyFest LA 2024, The Morning Show screening",
+      "place": "Dolby Theatre, Hollywood",
+      "kind": "event",
+      "summary": "VRAI x Petra & Meehan Flannery gold oval dome hoops",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "VRAI",
+          "name": "Oval Dome Hoops",
+          "color": "14k yellow gold",
+          "price": "$6,900 (Dec 2026)",
+          "product_url": "https://www.vrai.com/jewelry/earrings/oval-dome-hoop/lozenge-yellow-gold-41537184563293",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.vrai.com/spotted",
+          "source_note": "VRAI (the brand's own 'Spotted in VRAI' page), confirmed; stylist Petra Flannery; the card links to these hoops",
+          "source_quote": "Reese Witherspoon attends a screening of \"The Morning Show\" at PaleyFest LA 2024 at Dolby Theatre on April 12, 2024 in Hollywood, California, wearing VRAI x Petra & Meehan Flannery Oval Dome Hoops. Stylist: Petra Flannery",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://www.vrai.com/jewelry/earrings/oval-dome-hoop/lozenge-yellow-gold-41537184563293"
+        }
+      ]
     }
   ]
 }

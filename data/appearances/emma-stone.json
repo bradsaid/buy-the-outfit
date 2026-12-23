@@ -260,6 +260,35 @@
           "listed": false
         }
       ]
+    },
+    {
+      "date": "2024-02",
+      "event": "Santa Barbara International Film Festival 2024, American Riviera Award",
+      "place": "Santa Barbara",
+      "kind": "event",
+      "summary": "VRAI gold collar with oval diamond drop pendant",
+      "items": [
+        {
+          "category": "necklace",
+          "brand": "VRAI",
+          "name": "Collar With Drop Pendant",
+          "color": "Yellow gold, oval diamond",
+          "price": "$20,930 (Dec 2026)",
+          "product_url": "https://www.vrai.com/jewelry/necklaces/tapered-collar-drop-pendant/oval-yellow-gold-41614202208349",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.vrai.com/spotted",
+          "source_note": "VRAI (the brand's own 'Spotted in VRAI' page), confirmed; stylist Petra Flannery; the card links to this necklace",
+          "source_quote": "Emma Stone spotted at the 39th Annual Santa Barbara International Film Festival: American Riviera Award Honoring Mark Ruffalo, wearing a VRAI Collar with Drop Oval Pendant. Stylist: Petra Flannery",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://www.vrai.com/jewelry/necklaces/tapered-collar-drop-pendant/oval-yellow-gold-41614202208349"
+        }
+      ]
     }
   ]
 }

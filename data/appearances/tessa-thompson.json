@@ -239,6 +239,35 @@
       ]
     },
     {
+      "date": "2026-01-10",
+      "event": "Vanity Fair and Amazon MGM Studios awards season party 2026",
+      "place": "Bar Marmont, Los Angeles",
+      "kind": "event",
+      "summary": "White brushed leather Jude Fame pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Jude",
+          "name": "Fame Pump",
+          "color": "White brushed leather",
+          "price": "$690 (Dec 2026)",
+          "product_url": "https://thejude.com/products/fame-pump-in-white-brushed-leather?currency=USD",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/2026-awards-season-best-celebrity-155340324.html",
+          "source_note": "Footwear News, identified, Jan 2026",
+          "source_quote": "She wore the Jude Fame Pump in white brushed leather.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "image_source": "https://cdn.shopify.com/s/files/1/0900/6910/7037/files/JUDE_FamePump_White_125copy2.jpg?v=1748853163"
+        }
+      ]
+    },
+    {
       "date": "2026-01-06",
       "event": "Golden Eve",
       "place": "The Beverly Hilton, Beverly Hills",

@@ -54,6 +54,51 @@
           "sourced_on": "2026-12-18"
         }
       ]
+    },
+    {
+      "date": "2026-03-09",
+      "event": "Commonwealth Day Service 2026",
+      "place": "Westminster Abbey, London",
+      "kind": "event",
+      "summary": "Navy Catherine Walker coat dress with navy suede Gianvito Rossi pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Gianvito Rossi",
+          "name": "Gianvito 105 Pumps",
+          "color": "Navy blue suede",
+          "price": "$850 (Dec 2026)",
+          "product_url": "https://www.gianvitorossi.com/us_en/woman/shoes/pumps/gianvito-105/G28470.15RIC.CAMNAVY.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kate-middletons-best-shoe-moments-053040714.html",
+          "source_note": "Footwear News, identified, Nov 2026",
+          "source_quote": "She wore Gianvito Rossi Gianvito 105 Pumps in a rich navy blue suede.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "image_source": "https://www.gianvitorossi.com/on/demandware.static/-/Sites-ggr-master-catalog/default/dw0948b34a/images/large/G28470.15RIC.CAMNAVY_1.jpg"
+        },
+        {
+          "category": "dress",
+          "brand": "Catherine Walker",
+          "name": "Coat Dress",
+          "color": "Navy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kate-middletons-best-shoe-moments-053040714.html",
+          "source_note": "Footwear News, identified, Nov 2026",
+          "source_quote": "She paired them with a Catherine Walker Coat Dress, also in navy.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        }
+      ]
     }
   ]
 }

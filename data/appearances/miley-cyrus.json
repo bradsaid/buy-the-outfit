@@ -27,6 +27,36 @@
           "sourced_on": "2026-12-18"
         }
       ]
+    },
+    {
+      "date": "2026-01",
+      "event": "Golden Globes after party",
+      "place": "Los Angeles",
+      "kind": "event",
+      "summary": "Gucci by Demna with white gold Tacori pear diamond hoops",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Tacori",
+          "name": "Stilla Hoop Pear Diamond Earrings",
+          "color": "18K White Gold",
+          "price": "$6,390 (Dec 2026)",
+          "product_url": "https://www.tacori.com/products/jewelry-earring-stilla-fe831c",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.tacori.com/in-the-press",
+          "source_note": "Tacori (the brand's own 'In the Press' page), confirmed; styled by Bradley Kenneth; the entry's Featured Creations link goes to this product",
+          "source_quote": "Spotted at the Golden Globes after party in Gucci by Demna, Miley Cyrus wore Tacori Stilla Hoop Pear Diamond Earrings in 18K White Gold, styled by the incredible Bradley Kenneth.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://www.tacori.com/products/jewelry-earring-stilla-fe831c",
+          "photo": false
+        }
+      ]
     }
   ]
 }
