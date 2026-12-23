@@ -1,0 +1,90 @@
+{
+  "appearances": [
+    {
+      "celeb": "emily-blunt",
+      "date": "2026-04-20",
+      "event": "The Devil Wears Prada 2 world premiere",
+      "place": "Lincoln Center, New York",
+      "kind": "premiere",
+      "summary": "Schiaparelli couture gown with a Mikimoto Les Pétales Place Vendôme pearl choker, matching earrings and bracelet",
+      "items": [
+        {
+          "category": "dress",
+          "brand": "Schiaparelli",
+          "name": "Couture gown",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/emily-blunt-devil-wears-prada-2-nyc-premiere-mikimoto-pearls-photos",
+          "source_note": "Marie Claire, identified (styled by Jessica Paster), Apr 2026",
+          "source_quote": "But on April 20, Blunt finally caught up with her co-stars at the New York City premiere, dressed in a Schiaparelli couture gown and Mikimoto jewelry worthy of an eight-page Runway magazine spread.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "necklace",
+          "brand": "Mikimoto",
+          "name": "Les Pétales Place Vendôme Roses Akoya Cultured Pearl and Diamond Choker Necklace in 18K Pink Gold",
+          "color": "18K pink gold",
+          "price": "$67,000 (Apr 2026)",
+          "product_url": "https://www.mikimotoamerica.com/us_en/les-petales-place-vendome-roses-akoya-cultured-pearl-and-diamond-choker-necklace-in-18k-pink-gold",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/emily-blunt-devil-wears-prada-2-nyc-premiere-mikimoto-pearls-photos",
+          "source_note": "Stylist Jessica Paster and Emily Blunt to Marie Claire, with a link to this necklace, Apr 2026",
+          "source_quote": "“I immediately fell in love with the Mikimoto Les Pétales choker the moment I saw it—it’s such a special piece with the most exquisite detailing and design,\" Blunt added in a statement. … But \"the moment Emily and I saw the choker, we both knew it was the perfect piece,\" Paster says of the $67,000 Rosés Akoya necklace, in all its 18-carat rose-gold glory.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "name_in_link": "https://www.mikimotoamerica.com/us_en/les-petales-place-vendome-roses-akoya-cultured-pearl-and-diamond-choker-necklace-in-18k-pink-gold",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "earrings",
+          "brand": "Mikimoto",
+          "name": "Les Pétales Place Vendôme Earrings in 18K Pink Gold",
+          "color": "18K pink gold",
+          "price": "$13,000 (Apr 2026)",
+          "product_url": "https://www.mikimotoamerica.com/us_en/les-petales-place-vendome-earrings-in-18k-pink-gold",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/emily-blunt-devil-wears-prada-2-nyc-premiere-mikimoto-pearls-photos",
+          "source_note": "Marie Claire, identified with a link to these earrings (exclusive with stylist Jessica Paster), Apr 2026",
+          "source_quote": "But on April 20, Blunt finally caught up with her co-stars at the New York City premiere, dressed in a Schiaparelli couture gown and Mikimoto jewelry worthy of an eight-page Runway magazine spread. … Slightly larger, 7.5 mm Akoya pearls stretched above the gown's sculptural bodice and onto matching, $13,000 stud earrings.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "name_in_link": "https://www.mikimotoamerica.com/us_en/les-petales-place-vendome-earrings-in-18k-pink-gold",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "bracelet",
+          "brand": "Mikimoto",
+          "name": "Les Pétales Place Vendôme Roses Triple Akoya Cultured Pearl Bracelet in 18K Pink Gold",
+          "color": "18K pink gold",
+          "price": "$33,000 (Apr 2026)",
+          "product_url": "https://www.mikimotoamerica.com/us_en/les-petales-place-vendome-roses-triple-akoya-cultured-pearl-bracelet-in-18k-pink-gold",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/emily-blunt-devil-wears-prada-2-nyc-premiere-mikimoto-pearls-photos",
+          "source_note": "Marie Claire, identified with a link to this bracelet (exclusive with stylist Jessica Paster), Apr 2026",
+          "source_quote": "First, the $33,000, Triple Akoya Cultured Pearl Bracelet was a miniature version of her choker, down to the 2.64-carat diamond, rose-gold petals. To finish, Mikimoto loaned Paster two additional, white gold strands of pearls—totaling in 243 pearls coating Blunt's wrist.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "name_in_link": "https://www.mikimotoamerica.com/us_en/les-petales-place-vendome-roses-triple-akoya-cultured-pearl-bracelet-in-18k-pink-gold",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        }
+      ]
+    }
+  ]
+}
