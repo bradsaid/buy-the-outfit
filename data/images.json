@@ -5163,6 +5163,12 @@
       "label": "Cuyana Ola Bag",
       "file": "data/appearances/reese-witherspoon.json",
       "tried": "2026-12-22"
+    },
+    "https://fleurdumal.com/products/molded-luxe-triangle-bra-ivory": {
+      "reason": "page HTTP 429",
+      "label": "Fleur du Mal Molded Luxe Triangle Bra",
+      "file": "data/appearances/zendaya.json",
+      "tried": "2026-12-22"
     }
   }
 }

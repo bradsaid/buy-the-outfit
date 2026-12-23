@@ -1,0 +1,67 @@
+{
+  "appearances": [
+    {
+      "celeb": "zendaya",
+      "date": "2026-12-09",
+      "event": "Dune: Part Three London press day",
+      "place": "London",
+      "kind": "press tour",
+      "summary": "Sheer white Asava long-sleeve shirt over an ivory Fleur du Mal triangle bra with sandy high-waisted Asava trousers",
+      "items": [
+        {
+          "category": "lingerie",
+          "brand": "Fleur du Mal",
+          "name": "Molded Luxe Triangle Bra",
+          "color": "Ivory",
+          "price": "$118 (Dec 2026)",
+          "product_url": "https://fleurdumal.com/products/molded-luxe-triangle-bra-ivory",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-press-tour-sheer-shirt-trend/",
+          "source_note": "Marie Claire, identified, Dec 9, 2026; the words \"Luxe Triangle Bra\" link (through an affiliate redirect) to Fleur du Mal's ivory Molded Luxe Triangle Bra page.",
+          "source_quote": "Zendaya layered the Luxe Triangle Bra from New York lingerie label Fleur du Mal underneath a sheer long-sleeve shirt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "name_in_link": "https://fleurdumal.com/products/molded-luxe-triangle-bra-ivory",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "shirt",
+          "brand": "Asava",
+          "name": "Sheer long-sleeve shirt",
+          "color": "White",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-press-tour-sheer-shirt-trend/",
+          "source_note": "Marie Claire, identified as Asava Fall 2026, Dec 9, 2026",
+          "source_quote": "After he sourced Thailand-based brand Asava for a Fall 2026 suit set, Roach shared close-ups of the look on Instagram. … Zendaya layered the Luxe Triangle Bra from New York lingerie label Fleur du Mal underneath a sheer long-sleeve shirt.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "pants",
+          "brand": "Asava",
+          "name": "High-waisted trousers",
+          "color": "Sandy",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-press-tour-sheer-shirt-trend/",
+          "source_note": "Marie Claire, identified as Asava Fall 2026, Dec 9, 2026",
+          "source_quote": "After he sourced Thailand-based brand Asava for a Fall 2026 suit set, Roach shared close-ups of the look on Instagram. … Then, thanks to the top's sheerness and center slit, Zendaya offered a sneak peek of her high-waisted trousers.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ],
+      "tour": "Dune: Part Three"
+    }
+  ]
+}
