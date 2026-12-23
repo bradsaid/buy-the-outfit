@@ -1,0 +1,211 @@
+{
+  "appearances": [
+    {
+      "celeb": "ariana-grande",
+      "date": "2025-01-07",
+      "event": "National Board of Review Gala 2025",
+      "place": "New York",
+      "kind": "red carpet",
+      "summary": "Custom pastel pink satin Loewe gown with white Loewe Toy pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Loewe",
+          "name": "Toy pump",
+          "color": "White",
+          "price": "$1,150 (Dec 2026)",
+          "product_url": "https://www.loewe.com/usa/en/women/shoes/pumps/toy-pump-in-goatskin/LLSTS01X03-2100.html",
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/ariana-grande-opts-unconventional-modern-162542525.html",
+          "source_note": "Footwear News, identified, Jan 2025",
+          "source_quote": "As for her shoes, Grande opted for a pair of Loewe's Toy leather stiletto pumps in white. … Grande posed on the red carpet giving a glimpse into the backless design of her gown and a slit on the back of her dress allowed for the shoe's heel to be visible, revealing the pumps' unique architectural drop heel that measures about 3.5 inches.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News",
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "dress",
+          "brand": "Loewe",
+          "name": "Satin gown",
+          "color": "Pastel pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "custom",
+          "source": "https://www.yahoo.com/entertainment/ariana-grande-opts-unconventional-modern-162542525.html",
+          "source_note": "Footwear News, identified, Jan 2025",
+          "source_quote": "Fresh off of the Golden Globes, which took place on Sunday, Grande arrived wearing a satin pastel pink gown, custom made for her by Loewe.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        }
+      ]
+    },
+    {
+      "celeb": "ariana-grande",
+      "date": "2025-01",
+      "event": "Wicked press tour, London",
+      "place": "London",
+      "kind": "press tour",
+      "summary": "Irene Neuwirth South Sea pearl stud earrings and a pearl ring",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Irene Neuwirth",
+          "name": "Large Gumball Studs",
+          "color": "South Sea Pearl",
+          "price": "$7,610 (Dec 2026)",
+          "product_url": "https://ireneneuwirth.com/products/large-gumball-studs-pearl",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://ireneneuwirth.com/blogs/diary/worn-by-ariana-grande-4",
+          "source_note": "Irene Neuwirth, on its own site, Jan 2025",
+          "source_quote": "The singer, songwriter, and actress wore our Large South Sea Pearl Gumball Studs and Pearl Blossom Mixed Ring to London press events promoting \"Wicked.\"",
+          "source_where": "brand",
+          "brand_in_link": "https://ireneneuwirth.com/products/large-gumball-studs-pearl",
+          "name_in_link": "https://ireneneuwirth.com/products/large-gumball-studs-pearl",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        },
+        {
+          "category": "ring",
+          "brand": "Irene Neuwirth",
+          "name": "Pearl Blossom Mixed Ring",
+          "color": "Akoya Pearl",
+          "price": "$8,800 (Dec 2026)",
+          "product_url": "https://ireneneuwirth.com/products/akoya-pearl-blossom-mixed-ring",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://ireneneuwirth.com/blogs/diary/worn-by-ariana-grande-4",
+          "source_note": "Irene Neuwirth, on its own site, Jan 2025",
+          "source_quote": "The singer, songwriter, and actress wore our Large South Sea Pearl Gumball Studs and Pearl Blossom Mixed Ring to London press events promoting \"Wicked.\"",
+          "source_where": "brand",
+          "brand_in_link": "https://ireneneuwirth.com/products/akoya-pearl-blossom-mixed-ring",
+          "name_in_link": "https://ireneneuwirth.com/products/akoya-pearl-blossom-mixed-ring",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "jessie-buckley",
+      "date": "2025-12",
+      "event": "Hamnet press, London",
+      "place": "London",
+      "kind": "press tour",
+      "summary": "Two gold Otiumberg ear cuffs",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Lower Lobe Ear Cuff",
+          "color": "Gold vermeil",
+          "price": "$220 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/camilla-and-marc-x-otiumberg-lower-lobe-ear-cuff",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; the card links to this ear cuff; photo dated December 2025 and credited to stylist Danielle Goldberg in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … Hamnet Press, London - Jessie wears our gold Lower Lobe Ear Cuff and Double Ear Cuff.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://otiumberg.com/products/camilla-and-marc-x-otiumberg-lower-lobe-ear-cuff"
+        },
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Double Ear Cuff",
+          "color": "Gold vermeil",
+          "price": "$220 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/vermeil-double-ear-cuff",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; photo dated December 2025 and credited to stylist Danielle Goldberg in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … Hamnet Press, London - Jessie wears our gold Lower Lobe Ear Cuff and Double Ear Cuff.",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script"
+        }
+      ]
+    },
+    {
+      "celeb": "jessie-buckley",
+      "date": "2025-10",
+      "event": "Hamnet press, Los Angeles",
+      "place": "Los Angeles",
+      "kind": "press tour",
+      "summary": "Silver Otiumberg Roscida drop hoops",
+      "items": [
+        {
+          "category": "earrings",
+          "brand": "Otiumberg",
+          "name": "Roscida Drop Hoops",
+          "color": "Silver",
+          "price": "$235 (Dec 2026)",
+          "product_url": "https://otiumberg.com/en-us/products/silver-roscida-drop-hoops",
+          "alt_urls": [],
+          "status": "confirmed",
+          "source": "https://otiumberg.com/blogs/journal/spotted-on",
+          "source_note": "Otiumberg (the brand's own 'Seen on' journal page), confirmed; the card links to the silver hoops; photo dated October 2025 in the brand's image file name",
+          "source_quote": "A curated collection of Otiumberg pieces as styled by our community. … Hamnet Press, LA - Jessie is wearing our Roscida Drop Hoops",
+          "source_where": "brand",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "name_in_link": "https://otiumberg.com/products/silver-roscida-drop-hoops"
+        }
+      ]
+    },
+    {
+      "celeb": "scarlett-johansson",
+      "date": "2026-10",
+      "event": "Press junket, New York",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Mary Jane sneakers with wide-leg houndstooth trousers, a long gray tailored wool coat and a skull-print scarf",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "adidas",
+          "name": "Samba Jane",
+          "color": null,
+          "price": null,
+          "product_url": "https://www.footlocker.com/product/adidas-originals-samba-jane-womens/JR1402.html",
+          "alt_urls": [],
+          "candidate_url": "https://www.adidas.com/us/samba-jane-shoes/IH6484.html",
+          "photo": false,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://graziamagazine.com/us/articles/goodbye-ballet-flats-scarlett-johansson-41-is-wearing-the-adidas-mary-jane-sneakers-with-wide-leg-trousers-25497/",
+          "source_note": "Grazia USA, identified, November 2026",
+          "source_quote": "Leaving a press junket in New York City in late October, the actress, 41, skipped heels and ballet flats for Adidas Samba Janes, a version of the classic Samba sneaker with a Mary Jane strap across the foot.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    }
+  ]
+}

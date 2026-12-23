@@ -5095,6 +5095,42 @@
       "label": "Miista Shana boots",
       "file": "data/appearances/jenna-ortega.json",
       "tried": "2026-12-22"
+    },
+    "https://www.loewe.com/usa/en/women/shoes/pumps/toy-pump-in-goatskin/LLSTS01X03-2100.html": {
+      "reason": "photo HTTP 403",
+      "label": "Loewe Toy pump",
+      "file": "data/appearances/ariana-grande.json",
+      "tried": "2026-12-22"
+    },
+    "https://ireneneuwirth.com/products/large-gumball-studs-pearl": {
+      "reason": "photo HTTP 429",
+      "label": "Irene Neuwirth Large Gumball Studs",
+      "file": "data/appearances/ariana-grande.json",
+      "tried": "2026-12-22"
+    },
+    "https://ireneneuwirth.com/products/akoya-pearl-blossom-mixed-ring": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Irene Neuwirth Pearl Blossom Mixed Ring",
+      "file": "data/appearances/ariana-grande.json",
+      "tried": "2026-12-22"
+    },
+    "https://otiumberg.com/en-us/products/camilla-and-marc-x-otiumberg-lower-lobe-ear-cuff": {
+      "reason": "page HTTP 429",
+      "label": "Otiumberg Lower Lobe Ear Cuff",
+      "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-22"
+    },
+    "https://otiumberg.com/en-us/products/vermeil-double-ear-cuff": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Otiumberg Double Ear Cuff",
+      "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-22"
+    },
+    "https://otiumberg.com/en-us/products/silver-roscida-drop-hoops": {
+      "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
+      "label": "Otiumberg Roscida Drop Hoops",
+      "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-22"
     }
   }
 }

@@ -1,0 +1,81 @@
+{
+  "appearances": [
+    {
+      "celeb": "tessa-thompson",
+      "date": "2026-01-23",
+      "event": "Celebrating Sundance Institute: A Tribute to Founder Robert Redford",
+      "place": "Park City, Utah",
+      "kind": "event",
+      "summary": "Toffee suede Khaite Saraphina jacket and Clover pant with a black croc-embossed Aureum Collective Cassandra clutch and Completedworks earrings",
+      "items": [
+        {
+          "category": "bag",
+          "brand": "Aureum Collective",
+          "name": "Cassandra Clutch",
+          "color": "Black Croc",
+          "price": "$1,450 (Dec 2026)",
+          "product_url": "https://aureumcollective.com/products/cassandra-clutch-blkcroc",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://uk.news.yahoo.com/tessa-thompson-adds-khaite-suede-223021113.html",
+          "source_note": "WWD (via Yahoo), identified, Jan 24, 2026",
+          "source_quote": "A black Aureum Collective Cassandra clutch — an elongated croc-embossed style with a structured top handle and tassel — brought in one more tight texture.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "WWD"
+        },
+        {
+          "category": "jacket",
+          "brand": "Khaite",
+          "name": "Saraphina Jacket",
+          "color": "Toffee Suede",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://uk.news.yahoo.com/tessa-thompson-adds-khaite-suede-223021113.html",
+          "source_note": "WWD (via Yahoo), identified, Jan 24, 2026",
+          "source_quote": "At Celebrating Sundance Institute: A Tribute to Founder Robert Redford at the Grand Hyatt Deer Valley, the \"Hedda\" star arrived in Khaite's Saraphina jacket and Clover pant from the label's resort 2026 collection in the Toffee Suede colorway, styled by Karla Welch.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "WWD"
+        },
+        {
+          "category": "pants",
+          "brand": "Khaite",
+          "name": "Clover Pant",
+          "color": "Toffee Suede",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://uk.news.yahoo.com/tessa-thompson-adds-khaite-suede-223021113.html",
+          "source_note": "WWD (via Yahoo), identified, Jan 24, 2026",
+          "source_quote": "At Celebrating Sundance Institute: A Tribute to Founder Robert Redford at the Grand Hyatt Deer Valley, the \"Hedda\" star arrived in Khaite's Saraphina jacket and Clover pant from the label's resort 2026 collection in the Toffee Suede colorway, styled by Karla Welch.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "WWD"
+        },
+        {
+          "category": "earrings",
+          "brand": "Completedworks",
+          "name": "The Depths of Time Earrings",
+          "color": null,
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://uk.news.yahoo.com/tessa-thompson-adds-khaite-suede-223021113.html",
+          "source_note": "WWD (via Yahoo), identified, Jan 24, 2026",
+          "source_quote": "As for jewelry, Thompson opted for Completedworks' The Depths of Time earrings along with stacked silver rings.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "WWD"
+        }
+      ]
+    }
+  ]
+}

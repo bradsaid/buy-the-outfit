@@ -47,6 +47,36 @@
       ]
     },
     {
+      "date": "2026-10",
+      "event": "Press junket, New York",
+      "place": "New York",
+      "kind": "street style",
+      "summary": "Mary Jane sneakers with wide-leg houndstooth trousers, a long gray tailored wool coat and a skull-print scarf",
+      "items": [
+        {
+          "category": "sneakers",
+          "brand": "adidas",
+          "name": "Samba Jane",
+          "color": null,
+          "price": null,
+          "product_url": "https://www.footlocker.com/product/adidas-originals-samba-jane-womens/JR1402.html",
+          "alt_urls": [],
+          "candidate_url": "https://www.adidas.com/us/samba-jane-shoes/IH6484.html",
+          "photo": false,
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://graziamagazine.com/us/articles/goodbye-ballet-flats-scarlett-johansson-41-is-wearing-the-adidas-mary-jane-sneakers-with-wide-leg-trousers-25497/",
+          "source_note": "Grazia USA, identified, November 2026",
+          "source_quote": "Leaving a press junket in New York City in late October, the actress, 41, skipped heels and ballet flats for Adidas Samba Janes, a version of the classic Samba sneaker with a Mary Jane strap across the foot.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
+    },
+    {
       "date": "2026-09-25",
       "event": "Paper Tiger premiere, New York Film Festival opening night",
       "place": "Alice Tully Hall, Lincoln Center, New York",
