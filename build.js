@@ -416,10 +416,10 @@ function build() {
   // A brand gets its own page once two or more pieces are on file; one piece is too thin for a page.
   for (const b of allBrands) {
     b.page = b.items.length >= 2;
-    // Indexed once it has 4+ pieces across two or more people or titles; thinner pages are noindex.
+    // Indexed once it has 3+ pieces across two or more people or titles; thinner pages are noindex.
     const people = new Set(b.items.map((i) => i.look.celeb && i.look.celeb.slug).filter(Boolean));
     const tset = new Set(b.items.map((i) => i.look.title && i.look.title.slug).filter(Boolean));
-    b.indexable = b.items.length >= 4 && (people.size >= 2 || tset.size >= 2);
+    b.indexable = b.items.length >= 3 && (people.size >= 2 || tset.size >= 2);
   }
   const brandLink = (it) => {
     const b = it.brandSlug && brands.get(it.brandSlug);
