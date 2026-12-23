@@ -2,6 +2,51 @@
   "celeb": "elle-fanning",
   "appearances": [
     {
+      "date": "2026-10-28",
+      "event": "Sunrise on the Reaping UK fan screening",
+      "place": "London",
+      "kind": "premiere",
+      "summary": "Pale pink Robert Wun couture gown with powder pink tulle and satin Aquazzura pumps",
+      "items": [
+        {
+          "category": "shoes",
+          "brand": "Aquazzura",
+          "name": "Voile Pump 105",
+          "color": "Powder pink",
+          "price": "$1,130 (Dec 2026)",
+          "product_url": "https://www.aquazzura.com/us_en/voile-pump-105-black-vlehigp0-tst-000",
+          "alt_urls": [],
+          "color_sold_out": true,
+          "link_status": "sold_out_color",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/elle-fanning-matches-dreamy-powder-162716550.html",
+          "source_note": "Footwear News, identified, October 2026 (Yahoo copy)",
+          "source_quote": "In lieu of traditional ballerina slippers, Fanning opted for the Aquazzura Voile Pump 105. The pumps' uppers and heel counter are built from a combination of semi-sheer tulle and lustrous satin in a dainty powder pink shade.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        },
+        {
+          "category": "dress",
+          "brand": "Robert Wun",
+          "name": "Haute Couture gown",
+          "color": "Pale pink",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/elle-fanning-matches-dreamy-powder-162716550.html",
+          "source_note": "Footwear News, identified, October 2026 (Yahoo copy)",
+          "source_quote": "The actress went all out in a pale pink Robert Wun fall 2026 Haute Couture gown and matching spinning ballerina music box headpiece.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": "Footwear News"
+        }
+      ]
+    },
+    {
       "date": "2026-09-09",
       "event": "Coach Spring 2027 show, New York Fashion Week",
       "place": "New York",
@@ -114,6 +159,85 @@
         }
       ],
       "instagram": "https://www.instagram.com/p/DdG9Ql5TqGU/"
+    },
+    {
+      "date": "2026-03",
+      "event": "Margo's Got Money Troubles press day",
+      "place": null,
+      "kind": "press tour",
+      "summary": "Vintage Balenciaga little black dress with a black Jennifer Behr headband and black patent Alexandre Birman pumps",
+      "items": [
+        {
+          "category": "accessory",
+          "brand": "Jennifer Behr",
+          "name": "Cruz Headband",
+          "color": "Black",
+          "price": "$198 (Dec 2026)",
+          "product_url": "https://www.jenniferbehr.com/products/cruz-headband-black",
+          "alt_urls": [],
+          "link_status": "live",
+          "checked_on": "2026-12-22",
+          "checked_by": "script",
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-headband-carolyn-bessette-kennedy-coded-vintage-balenciaga-little-black-dress/",
+          "source_note": "Marie Claire, identified, March 2026",
+          "source_quote": "She accessorized the look with a black Jennifer Behr Cruz Headband—reminiscent of a '90s trend made popular by CBK.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null,
+          "hedge_ok": "\"reminiscent of\" compares the headband with a '90s trend; the sentence names the headband worn outright"
+        },
+        {
+          "category": "shoes",
+          "brand": "Alexandre Birman",
+          "name": "Tita Pump 85",
+          "color": "Black patent",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "name_in_link": "https://alexandrebirman.com/products/tita-pump-85-black-pf25-pumps",
+          "candidate_url": "https://overthemoon.com/products/tita-pump-85-black",
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-headband-carolyn-bessette-kennedy-coded-vintage-balenciaga-little-black-dress/",
+          "source_note": "Marie Claire, identified, March 2026",
+          "source_quote": "For footwear, Fanning chose a pair of black patent Alexandre Birman Tita Pumps.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "dress",
+          "brand": "Balenciaga",
+          "name": "Sleeveless Sheath Dress",
+          "color": "Black",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "vintage",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-headband-carolyn-bessette-kennedy-coded-vintage-balenciaga-little-black-dress/",
+          "source_note": "Marie Claire, identified, March 2026",
+          "source_quote": "The sleek outfit consists of a vintage Balenciaga Sleeveless Sheath Dress from 1957, constructed from boucle wool and featuring an oversize bow at the waist.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        },
+        {
+          "category": "watch",
+          "brand": "Cartier",
+          "name": "Panthère de Cartier Watch",
+          "color": "Steel",
+          "price": null,
+          "product_url": null,
+          "alt_urls": [],
+          "status": "identified",
+          "source": "https://www.marieclaire.com/fashion/celebrity-style/elle-fanning-headband-carolyn-bessette-kennedy-coded-vintage-balenciaga-little-black-dress/",
+          "source_note": "Marie Claire, identified, March 2026",
+          "source_quote": "Her beloved steel Cartier Panthère de Cartier Watch completed the smart outfit.",
+          "source_where": "text",
+          "sourced_on": "2026-12-22",
+          "original_publisher": null
+        }
+      ]
     },
     {
       "date": "2026-02-03",

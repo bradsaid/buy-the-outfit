@@ -43,7 +43,7 @@ Already on the site for this person (don't repeat these):
 - 2025-09-30 Sentimental Value premiere, 63rd New York Film Festival: Fleur du Mal Satin bustier; The Row Double-breasted suit
 - 2025-05-21 Cannes Film Festival 2025, day look in custom Coach: Coach Tabby bag; Coach Silk chiffon dress; Cartier Baignoire Watch
 
-Work newest first, from now back to 2025-01. For each appearance, find the pieces someone credible identified and where to buy each one. Prioritize appearances with buyable ready-to-wear pieces (press tours, talk shows, street style, daytime events and many premieres) over custom couture gowns that can't be bought; a red carpet look is worth recording only if at least one piece (shoes, jewelry, bag, the dress itself) is for sale. Aim for as many well-sourced, buyable appearances as exist; there is no cap.
+Work newest first, from now back to 2025-06. For each appearance, find the pieces someone credible identified and where to buy each one. Prioritize appearances with buyable ready-to-wear pieces (press tours, talk shows, street style, daytime events and many premieres) over custom couture gowns that can't be bought; a red carpet look is worth recording only if at least one piece (shoes, jewelry, bag, the dress itself) is for sale. Aim for as many well-sourced, buyable appearances as exist; there is no cap.
 
 
 Rules for every outfit item:

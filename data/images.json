@@ -5131,6 +5131,18 @@
       "label": "Otiumberg Roscida Drop Hoops",
       "file": "data/appearances/jessie-buckley.json",
       "tried": "2026-12-22"
+    },
+    "https://www.jenniferbehr.com/products/cruz-headband-black": {
+      "reason": "page HTTP 429",
+      "label": "Jennifer Behr Cruz Headband",
+      "file": "data/appearances/elle-fanning.json",
+      "tried": "2026-12-22"
+    },
+    "https://aureumcollective.com/products/cassandra-clutch-blkcroc": {
+      "reason": "page HTTP 429",
+      "label": "Aureum Collective Cassandra Clutch",
+      "file": "data/appearances/tessa-thompson.json",
+      "tried": "2026-12-22"
     }
   }
 }
