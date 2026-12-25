@@ -54,6 +54,8 @@ for (const file of files) {
   if (is404) { /* the 404 page needs no description */ }
   else if (!desc || desc.length < 50) fail(file, 'no meta description (or under 50 characters)');
   else if (desc.length > 160) fail(file, `meta description over 160 characters (${desc.length})`);
+  else if (/…$|\.\.\.$/.test(desc)) fail(file, 'meta description is cut off');
+  else if (!noindex && (desc.length < 135 || desc.length > 155)) fail(file, `meta description is ${desc.length} characters (want 135-155)`);
   else if (!noindex) { if (descs.has(desc)) fail(file, `same meta description as ${descs.get(desc)}`); else descs.set(desc, rel); }
   for (const m of html.matchAll(/<(?:a|span) class="item-img"[^>]*>\s*<img [^>]*>/g)) if (!/alt="[^"]{10,}"/.test(m[0])) fail(file, 'product photo without alt text');
   for (const m of html.matchAll(/\b(?:href|src)=["']([^"']+)["']/g)) {
@@ -109,6 +111,16 @@ for (const file of files) {
     if (!/\bdata-item-name="/.test(tag)) fail(file, 'shop link missing data-item-name');
     if (!/\bdata-item-brand="/.test(tag)) fail(file, 'shop link missing data-item-brand');
     if (!/\bdata-affiliate="(true|false)"/.test(tag)) fail(file, 'shop link missing data-affiliate');
+  }
+  if ((html.match(/fetchpriority="high"/g) || []).length > 1) fail(file, 'more than one high-priority image');
+  for (const m of html.matchAll(/<img\b[^>]*>/g)) {
+    if (!/width="\d+"/.test(m[0]) || !/height="\d+"/.test(m[0]) || !/\salt="/.test(m[0])) fail(file, `image without width, height or alt: ${m[0].slice(0, 100)}`);
+    if (!/loading="(lazy|eager)"/.test(m[0]) && !/class="brand-mark"|favicon|logo/.test(m[0])) fail(file, `image without a loading attribute: ${m[0].slice(0, 100)}`);
+  }
+  if (/FAQPage|nosnippet|noarchive/.test(html)) fail(file, 'FAQPage, nosnippet or noarchive found');
+  for (const m of html.matchAll(/<a\b[^>]*data-affiliate="(true|false)"[^>]*>/g)) {
+    const paid = m[1] === 'true', sponsored = /rel="sponsored nofollow noopener"/.test(m[0]);
+    if (paid !== sponsored) fail(file, `${paid ? 'affiliate link not marked sponsored' : 'unpaid store link marked sponsored'}: ${m[0].slice(0, 100)}`);
   }
   for (const m of html.matchAll(/<a\b[^>]*rel="sponsored nofollow noopener"[^>]*>/g)) {
     if (!/\bdata-shop="/.test(m[0])) fail(file, 'sponsored shop link missing data-shop tracking attributes');

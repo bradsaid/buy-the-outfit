@@ -321,3 +321,7 @@ h2.item-name { font-size: inherit; margin: 0; }
 .how q { font-style: italic; }
 .how .how-w { color: var(--ink-3); }
 .item-dates { font-size: .74rem; color: var(--ink-3); margin: .25rem 0 0; }
+
+/* Long card grids: cards far down the page are laid out only as they come near the screen. */
+.grid > .card:nth-child(n+13) { content-visibility: auto; contain-intrinsic-size: auto 360px; }
+.verify-line { font-size: .85rem; color: var(--ink-2); margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid var(--line); }

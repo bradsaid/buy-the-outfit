@@ -76,6 +76,22 @@ function build() {
     return s.slice(0, s.lastIndexOf(' ', max - 1)).replace(/[,;:.\s]+$/, '') + '…';
   };
   const listify = (arr) => arr.length < 2 ? arr.join('') : arr.slice(0, -1).join(', ') + (arr.length > 2 ? ',' : '') + ' and ' + arr[arr.length - 1];
+  // Meta descriptions are whole sentences: the first candidate that lands between 135 and 155
+  // characters wins, with optional extra sentences added to reach it. Nothing is cut off mid-phrase.
+  const DESC_MIN = 135, DESC_MAX = 155;
+  const DESC_EXTRAS = ['Exact pieces and close matches are clearly labeled.', 'Every piece links the source that names it.', 'US store links only.', 'Photos are product shots, never paparazzi.', 'Each piece says how sure we are.'];
+  const fitDesc = (bases, extras = DESC_EXTRAS) => {
+    const cands = [];
+    for (const b of [].concat(bases)) for (let m = 0; m < (1 << extras.length); m++) cands.push([b, ...extras.filter((_, i) => m & (1 << i))].join(' ').replace(/\s+/g, ' ').replace(/([.!?])\.(\s|$)/g, '$1$2').trim());
+    // A title such as "And Just Like That..." must not end the description, or it reads as cut off.
+    const fits = cands.filter((c) => c.length >= DESC_MIN && c.length <= DESC_MAX);
+    if (fits.length) return fits.find((c) => !/\.\.\.$/.test(c)) || fits[0];
+    const under = cands.filter((c) => c.length <= DESC_MAX).sort((a, b) => b.length - a.length);
+    return under[0] || cands.sort((a, b) => a.length - b.length)[0];
+  };
+  // "A, B, and C and more": the first n names, saying so when there are others.
+  const some = (arr, k) => (arr.length > k ? `${arr.slice(0, k).join(', ')} and more` : listify(arr));
+  const down = (max, min = 1) => { const out = []; for (let i = Math.max(max, min); i >= min; i--) out.push(i); return out; };
   const possessive = (name) => /s$/i.test(name) ? `${name}’` : `${name}’s`;
   const cap = (s) => s ? s[0].toUpperCase() + s.slice(1) : s;
   const isHttp = (s) => typeof s === 'string' && /^https?:\/\//.test(s);
@@ -582,7 +598,17 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
     };
   }
 
-  function page({ path: p, title, description, body, crumbs, jsonld = [], noindex = false, bodyClass = '', shopping = false, card = null, ads = true, lastmod = null }) {
+  function page({ path: p, title, description, body, crumbs, jsonld = [], noindex = false, bodyClass = '', shopping = false, card = null, ads = true, lastmod = null, leadCards = 0 }) {
+    // Index grids: photos in the first row of cards load at once, the very first at high priority.
+    // Every other image on the site stays lazy.
+    if (leadCards) {
+      let seen = 0, first = true;
+      body = body.replace(/<a class="card"[^]*?<\/a>/g, (m) => (seen++ >= leadCards ? m : m.replace(/loading="lazy" decoding="async"/g, () => { const v = first ? 'loading="eager" fetchpriority="high"' : 'loading="eager"'; first = false; return v; })));
+    }
+    // A store link that earns nothing is an ordinary link: only links that go through an affiliate
+    // program (data-affiliate="true") are marked sponsored.
+    body = body.replace(/<a\b[^>]*data-affiliate="false"[^>]*>/g, (m) => m.replace('rel="sponsored nofollow noopener"', 'rel="noopener"'));
+    if (shopping) body += `\n<div class="wrap"><p class="verify-line">Every piece here names its source. <a href="${u('/methods/')}">How we verify each piece</a> · <a href="${u('/corrections/')}">Corrections</a> · <a href="${u('/about/')}">About this site</a></p></div>`;
     // A page with a rendered share card (src/assets/og/<key>.jpg) uses it; others use the default image.
     if (card) shareCards.push(card);
     const og = card && fs.existsSync(path.join(ROOT, 'src/assets/og', `${card.key}.jpg`))
@@ -591,6 +617,9 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
     let full = title === SITE ? `${SITE}: Celebrity Outfits and Where to Buy Them` : `${title} | ${SITE}`;
     if (full.length > 60) full = title;
     if (full.length > 60) warnings.push(`title over 60 chars (${full.length}): ${full}`);
+    description = String(description).replace(/\s+/g, ' ').trim();
+    if (!noindex && p !== '/404.html' && (description.length < DESC_MIN || description.length > DESC_MAX)) warnings.push(`description is ${description.length} chars (want ${DESC_MIN}-${DESC_MAX}): ${p}`);
+    if (description.length > 160) description = clip(description, 155);
     const cr = crumbsHtml(crumbs);
     const ld = [...jsonld, cr.ld].filter(Boolean);
     const nav = [['/celebrities/women/', 'Women'], ['/celebrities/men/', 'Men'], ['/shows/', 'Shows'], ['/movies/', 'Movies'], ['/brands/', 'Brands'], ['/press-tours/', 'Press Tours']];
@@ -601,12 +630,12 @@ if (location.hostname === ${JSON.stringify(liveHost)}) { window.dataLayer = wind
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="verification" content="7bff87a1810670112128d2805bef948f" />
 ${gaTag}<title>${esc(full)}</title>
-<meta name="description" content="${esc(clip(description))}">
+<meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${esc(abs(p))}">
 ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(SITE)}">
 <meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(clip(description))}">
+<meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(abs(p))}">
 <meta property="og:image" content="${esc(abs(og.path))}">
 <meta property="og:image:width" content="${og.w}">
@@ -763,7 +792,7 @@ ${body}
   <ul>${buyable.map((it) => {
     const name = [it.brandName, it.name].filter(Boolean).join(' ');
     const price = priceShort(it);
-    const img = it.img ? `<img src="${u('/assets/' + it.img.image)}" alt="" width="${it.img.w || 80}" height="${it.img.h || 100}" loading="lazy" decoding="async">` : '';
+    const img = it.img ? `<img src="${u('/assets/' + it.img.image)}" alt="${esc([it.brandName, it.name].filter(Boolean).join(' ') + (it.color ? ` in ${it.color}` : ''))}" width="${it.img.w || 80}" height="${it.img.h || 100}" loading="lazy" decoding="async">` : '';
     return `<li><a href="${esc(it.shopLink.url)}" ${AFF}${shopAttrs(it, 'product', shopRetailerName(it), it.shop, !!(it.shopLink && it.shopLink.via), it.name, it.brandName)}>${img}<span class="shop-strip-name">${esc(name)}</span>${price ? `<span class="shop-strip-price">${esc(price)}</span>` : ''}</a></li>`;
   }).join('')}</ul>
 </nav>`;
@@ -872,13 +901,19 @@ ${body}
     return listify(parts);
   };
   // Product photos only. A card with none shows no thumbnail, never a color or pattern swatch.
+  const photoAlt = (it) => {
+    const close = !it.shop && it.closeMatch;
+    const label = close ? [it.closeMatch.brand, it.closeMatch.name].filter(Boolean).join(' ') : [it.brandName, it.name || CATS[it.category]].filter(Boolean).join(' ');
+    const color = close ? it.closeMatch.color : it.color;
+    return `${label}${color ? ` in ${color}` : ''}`;
+  };
   const thumbRow = (items, max = 4) => {
     const withImg = items.filter((it) => it.img).slice(0, max);
     if (!withImg.length) return '';
-    return `<span class="thumbs">${withImg.map((it) => `<img src="${u('/assets/' + it.img.image)}" alt="" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async">`).join('')}</span>`;
+    return `<span class="thumbs">${withImg.map((it) => `<img src="${u('/assets/' + it.img.image)}" alt="${esc(photoAlt(it))}" width="${it.img.w || 400}" height="${it.img.h || 500}" loading="lazy" decoding="async">`).join('')}</span>`;
   };
   const celebCard = (c, { portraitOnly = false } = {}) => `<a class="card" href="${u(c.url)}">
-  ${(() => { const p = portraitFor(c.slug); return p ? `<span class="card-portrait"><img src="${u('/assets/' + p.image)}" alt="" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"></span>` : portraitOnly ? '' : thumbRow(c.items); })()}
+  ${(() => { const p = portraitFor(c.slug); return p ? `<span class="card-portrait"><img src="${u('/assets/' + p.image)}" alt="${esc(c.name)}" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"></span>` : portraitOnly ? '' : thumbRow(c.items); })()}
   <span class="card-title">${esc(c.name)}</span>
   <span class="card-sub">${esc(cap(celebSources(c)))}</span>
   <span class="card-meta">${statLine(c.items)}</span>
@@ -971,8 +1006,9 @@ ${body}
     const homeMen = portraitFirst(menCelebs);
     page({
       path: '/',
+      leadCards: 4,
       title: SITE,
-      description: `What ${listify(liveCelebs.slice(0, 4).map((c) => c.name))} and more wore on screen and off: ${allItems.length} pieces, each with its source and where to buy it.`,
+      description: fitDesc(down(5, 2).map((k) => `What ${some(liveCelebs.map((c) => c.name), k)} wore on screen and off: ${allItems.length} pieces, each with its source and where to buy it.`)),
       jsonld: [{ '@context': CTX, '@type': 'WebSite', '@id': abs('/#website'), name: SITE, url: abs('/'), publisher: orgRef }, { '@context': CTX, ...ORG }],
       body: `<section class="hero">
   <div class="wrap">
@@ -1020,9 +1056,10 @@ ${appearances.length ? `<section class="wrap block">
     const named = list.slice(0, 8).map((c) => c.name);
     page({
       path,
+      leadCards: 4,
       title: list.length ? `${label}: What They Wore and Where to Buy It` : `${label}: Outfits and Where to Buy Them`,
       description: list.length
-        ? `${label}'s outfits worn by ${listify(named)}${list.length > named.length ? ' and more' : ''}, on screen and off, with sources and where to buy.`
+        ? fitDesc(down(8, 2).map((k) => `${label}'s outfits worn by ${some(list.map((c) => c.name), k)}, on screen and off, with sources and where to buy.`))
         : `Public appearances for the men on the 2026 roster. A person is listed here once a look has a piece still for sale, with a real product photo.`,
       crumbs: [{ name: label, path }],
       body: `<section class="wrap page-head"><h1>${label}</h1><p class="lede">${list.length ? 'Pick someone to see every sourced piece from their shows, films and public appearances.' : 'No men are on the site yet. Each one is added when a public appearance has a piece that is still for sale, with a photo of the product.'}</p></section>
@@ -1033,8 +1070,9 @@ ${appearances.length ? `<section class="wrap block">
   deptIndex('men', menCelebs);
   page({
     path: '/celebrities/',
+    leadCards: 4,
     title: 'Celebrities: What They Wore and Where to Buy It',
-    description: `Outfits worn by ${listify(liveCelebs.slice(0, 8).map((c) => c.name))}${liveCelebs.length > 8 ? ' and more' : ''}, on screen and off, with sources and where to buy.`,
+    description: fitDesc(down(8, 2).map((k) => `Outfits worn by ${some(liveCelebs.map((c) => c.name), k)}, on screen and off, with sources and where to buy.`)),
     crumbs: [{ name: 'Celebrities', path: '/celebrities/' }],
     body: `<section class="wrap page-head"><h1>Celebrities</h1><p class="lede">Pick someone to see every sourced piece from their shows, films and public appearances. <a href="${u('/celebrities/women/')}">Women</a> and <a href="${u('/celebrities/men/')}">men</a> are listed separately too.</p></section>
 <section class="wrap block"><div class="block-head"><h2>Women</h2><a href="${u('/celebrities/women/')}">All women</a></div><div class="grid">${womenCelebs.map(celebCard).join('')}</div></section>
@@ -1083,8 +1121,10 @@ ${appearances.length ? `<section class="wrap block">
     if (title.length > 62) title = `${possessive(c.name)} Outfits`;
     const hasPressTour = c.appearances.some((a) => a.tour || a.kind === 'press tour');
     if (hasPressTour && !/press tour/i.test(title) && `${title} · Press Tour`.length <= 60) title = `${title} · Press Tour`;
-    let description = `What ${c.name} wore in ${celebSources(c, 4)}: ${plural(c.items.length, 'piece')} with sources${tb.length ? `, from ${listify(tb.slice(0, 3).map((x) => x.b.name))} and more` : ''}${buyTail(c.items, ', and where to buy them', ', and close matches to get the look')}.`;
-    if (hasPressTour && !/press tour/i.test(title) && !/press tour/i.test(description)) description = `Press tour outfits. ${description}`;
+    const descs = [];
+    for (const sn of [4, 3, 2, 1]) for (const bn of down(Math.min(3, tb.length), 0)) descs.push(`What ${c.name} wore in ${celebSources(c, sn)}: ${plural(c.items.length, 'piece')} with sources${bn ? `, from ${some(tb.map((x) => x.b.name), bn)}` : ''}${buyTail(c.items, ', and where to buy them', ', and close matches to get the look')}.`);
+    const tourLead = hasPressTour && !/press tour/i.test(title) && !/press tour/i.test(descs[0]);
+    const description = fitDesc(tourLead ? [...descs.map((d) => `Press tour outfits. ${d}`), ...descs] : descs);
     const bio = bioParts(c.bio);
     page({
       path: c.url,
@@ -1107,7 +1147,7 @@ ${appearances.length ? `<section class="wrap block">
       })(),
       jsonld: [collectionLd(`${possessive(c.name)} outfits`, c.url, { about: personLd(c), primaryImageOfPage: imageLd(portraitFor(c.slug)) || undefined, mainEntity: itemListLd(c.items, c.url) })],
       body: `<section class="wrap page-head${portraitFor(c.slug) ? ' has-portrait' : ''}">
-  ${(() => { const p = portraitFor(c.slug); return p ? `<figure class="portrait"><img src="${u('/assets/' + p.image)}" alt="${esc(c.name)}" width="${p.w}" height="${p.h}" decoding="async"><figcaption>${credit(p)}</figcaption></figure>` : ''; })()}
+  ${(() => { const p = portraitFor(c.slug); return p ? `<figure class="portrait"><img src="${u('/assets/' + p.image)}" alt="${esc(c.name)}" width="${p.w}" height="${p.h}" loading="eager" fetchpriority="high"><figcaption>${credit(p)}</figcaption></figure>` : ''; })()}
   <p class="eyebrow">${both ? 'On screen and off' : c.titleList.length ? 'On-screen wardrobe' : 'Public appearances'}</p>
   <h1>${esc(possessive(c.name))} outfits</h1>
   ${c.bio ? `<p class="lede">${esc(bio.lead)}${isHttp(c.bio_source) ? ` <a class="src" href="${esc(c.bio_source)}" ${EXT}>(source)</a>` : ''}</p>${bio.rest.length ? `<details class="bio-more"><summary>More about ${esc(c.name)}</summary>${bio.rest.map((p) => `<p>${esc(p)}</p>`).join('')}</details>` : ''}` : ''}
@@ -1155,10 +1195,9 @@ ${appearances.length ? `<section class="wrap block">
         // Up to 3 pieces, fewer if the description would run past 160 characters.
         const tail = a.buyable ? 'with sources and where to buy each piece' : a.items.some((it) => it.closeShop) ? 'with the source for each piece and close matches to get the look' : 'with the source for each piece';
         const when = a.date ? ` (${fmtDate(a.date)})` : '';
-        for (let n = Math.min(3, pieces.length); n >= 1; n--) {
-          const d = `What ${c.name} wore to ${a.event}${when}: ${listify(pieces.slice(0, n))}${a.items.length > n ? ' and more' : ''}, ${tail}.`;
-          if (d.length <= 160 || n === 1) return d;
-        }
+        const out = [];
+        for (const t2 of [tail, 'with sources']) for (const w2 of [when, '']) for (const k of down(Math.min(3, pieces.length))) out.push(`What ${c.name} wore to ${a.event}${w2}: ${listify(pieces.slice(0, k))}${a.items.length > k ? ' and more' : ''}, ${t2}.`);
+        return fitDesc(out);
       })(),
       crumbs: [{ name: deptLabel(deptOf(c)), path: deptPath(deptOf(c)) }, { name: c.name, path: c.url }, { name: a.event, path: a.url }],
       shopping: true,
@@ -1196,8 +1235,9 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
   for (const [kind, list, label] of [['shows', shows, 'TV Shows'], ['movies', films, 'Movies']]) {
     page({
       path: `/${kind}/`,
+      leadCards: 4,
       title: `${label}: Outfits and Where to Buy Them`,
-      description: `Sourced outfits from ${listify(list.map((t) => t.title))}.`,
+      description: fitDesc(down(8, 2).map((k) => `Sourced outfits from ${some(list.map((t) => t.title), k)}, with the source for every piece and where to buy it.`)),
       crumbs: [{ name: label, path: `/${kind}/` }],
       body: `<section class="wrap page-head"><h1>${label}</h1><p class="lede">${kind === 'shows' ? 'Episode-by-episode outfit guides.' : 'Outfit guides, scene by scene.'} Each piece shows who identified it and whether it was confirmed.</p></section>
 <section class="wrap block"><div class="grid">${list.map(titleCard).join('') || '<p>Nothing here yet.</p>'}</div></section>`,
@@ -1234,7 +1274,11 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
     page({
       path: t.url,
       title: seoTitle,
-      description: `${plural(t.items.length, 'sourced piece')} worn by ${listify(who)} in ${t.title}${t.designers.length ? `, dressed by ${listify(t.designers)}` : ''}. Brands include ${listify(tb.slice(0, 3).map((x) => x.b.name))}.`,
+      description: (() => {
+        const out = [];
+        for (const wn of down(Math.min(4, who.length))) for (const dn of t.designers.length ? [1, 0] : [0]) for (const bn of down(Math.min(3, tb.length), 0)) out.push(`${plural(t.items.length, 'sourced piece')} worn by ${some(who, wn)} in ${t.title}${dn ? `, dressed by ${listify(t.designers)}` : ''}.${bn ? ` Brands include ${listify(tb.slice(0, bn).map((x) => x.b.name))}.` : ''}`);
+        return fitDesc(out);
+      })(),
       crumbs: [{ name: t.film ? 'Movies' : 'TV Shows', path: t.film ? '/movies/' : '/shows/' }, { name: t.title, path: t.url }],
       shopping: true,
       lastmod: lastmodOf(t.items),
@@ -1284,7 +1328,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
     page({
       path: ch.url,
       title,
-      description: `Every sourced piece ${ch.celeb.name} wears as ${ch.name} in ${t.title}: ${plural(ch.items.length, 'piece')}${topBrands(ch.items).length ? ` from ${listify(topBrands(ch.items).slice(0, 3).map((x) => x.b.name))} and more` : ''}${buyTail(ch.items, ', with where to buy each', ', with close matches to get the look')}.`,
+      description: fitDesc(down(Math.min(3, topBrands(ch.items).length), 0).map((bn) => `Every sourced piece ${ch.celeb.name} wears as ${ch.name} in ${t.title}: ${plural(ch.items.length, 'piece')}${bn ? ` from ${some(topBrands(ch.items).map((x) => x.b.name), bn)}` : ''}${buyTail(ch.items, ', with where to buy each', ', with close matches to get the look')}.`)),
       crumbs: [{ name: t.film ? 'Movies' : 'TV Shows', path: t.film ? '/movies/' : '/shows/' }, { name: t.title, path: t.url }, { name: ch.name, path: ch.url }],
       shopping: true,
       lastmod: lastmodOf(ch.items),
@@ -1308,7 +1352,7 @@ ${more.length ? `<section class="block"><div class="block-head"><h2>More from ${
     page({
       path: e.url,
       title: `${t.title} Season ${e.season} Episode ${e.episode} Outfits`.length <= 60 ? `${t.title} Season ${e.season} Episode ${e.episode} Outfits` : `${t.title} S${e.season}E${e.episode} Outfits`,
-      description: `What ${listify(chars)} ${chars.length > 1 ? 'wear' : 'wears'} in ${t.title} season ${e.season}, episode ${e.episode}${e.episode_title ? ` ("${e.episode_title}")` : ''}: ${plural(e.items.length, 'sourced piece')}${buyTail(e.items, ', with where to buy each', ', with close matches to get the look')}.`,
+      description: fitDesc([1, 0].flatMap((et) => down(Math.min(4, chars.length)).map((k) => `What ${some(chars, k)} ${Math.min(k, chars.length) > 1 || chars.length > k ? 'wear' : 'wears'} in ${t.title} season ${e.season}, episode ${e.episode}${et && e.episode_title ? ` ("${e.episode_title}")` : ''}: ${plural(e.items.length, 'sourced piece')}${buyTail(e.items, ', with where to buy each', ', with close matches to get the look')}.`))),
       crumbs: [{ name: 'TV Shows', path: '/shows/' }, { name: t.title, path: t.url }, { name: `Season ${e.season}, Episode ${e.episode}`, path: e.url }],
       shopping: true,
       lastmod: lastmodOf(e.items),
@@ -1340,7 +1384,7 @@ ${epNav}</div>`,
     page({
       path: '/press-tours/',
       title: 'Press Tour Outfits',
-      description: `Every look from ${tourPhrase(tourPages.map((x) => x.name))} press tours, with sources and where to buy each piece.`,
+      description: fitDesc(['premieres, press days and appearances', 'premieres and press days'].flatMap((w) => down(Math.min(8, tourPages.length), 2).map((k) => `Press tour looks from ${some(tourPages.map((x) => x.name), k)}: ${w}, with sources and where to buy each piece.`))),
       crumbs: [{ name: 'Press tours', path: '/press-tours/' }],
       lastmod: lastmodOf(tourPages.flatMap((x) => x.items)),
       body: `<section class="wrap page-head"><h1>Press tours</h1><p class="lede">Premieres, press days and appearances promoting a film or show, gathered in one place.</p></section>
@@ -1352,7 +1396,7 @@ ${epNav}</div>`,
     page({
       path: tp.url,
       title: `${tp.name} Press Tour Outfits`,
-      description: `${plural(tp.looks.length, 'look')} from ${/^the\s/i.test(tp.name) ? tp.name : `the ${tp.name}`} press tour: what ${listify(tp.people.map((c) => c.name))} wore to premieres, press days and appearances, with sources${buyTail(tp.items, " and where to buy each piece", " and close matches to get the look")}.`,
+      description: fitDesc(['wore to premieres, press days and appearances', 'wore'].flatMap((w) => down(Math.min(5, tp.people.length)).map((k) => `${plural(tp.looks.length, 'look')} from ${/^the\s/i.test(tp.name) ? tp.name : `the ${tp.name}`} press tour: what ${some(tp.people.map((c) => c.name), k)} ${w}, with sources${buyTail(tp.items, " and where to buy each piece", " and close matches to get the look")}.`))),
       crumbs: [{ name: 'Press tours', path: '/press-tours/' }, { name: tp.name, path: tp.url }],
       shopping: true,
       lastmod: lastmodOf(tp.items),
@@ -1378,8 +1422,9 @@ ${epNav}</div>`,
     if (title.length > 60) title = full;
     page({
       path: pc.url,
+      noindex: !(people.length >= 2 || pc.looks.length >= 3),
       title,
-      description: `The ${full}, worn in ${plural(pc.looks.length, 'look')} by ${listify(people)}, with each source and where to buy it.`,
+      description: fitDesc(down(Math.min(4, people.length)).map((k) => `The ${full}, worn in ${plural(pc.looks.length, 'look')} by ${some(people, k)}, with each source${buyTail(pc.items, ' and where to buy it', ' and a close match to get the look')}.`)),
       crumbs: [{ name: 'Brands', path: '/brands/' }, ...(b && b.page ? [{ name: b.name, path: b.url }] : []), { name: pc.name, path: pc.url }],
       shopping: true,
       lastmod: lastmodOf(pc.items),
@@ -1399,7 +1444,7 @@ ${epNav}</div>`,
   page({
     path: '/brands/',
     title: 'Brands Worn by Celebrities',
-    description: `${allBrands.length} brands worn in ${listify(titles.slice(0, 4).map((t) => t.title))}${appearances.length ? ', at public appearances' : ''} and more, with every piece we've sourced.`,
+    description: fitDesc(down(5, 1).map((k) => `${allBrands.length} brands worn in ${titles.slice(0, k).map((t) => t.title).join(', ')}${appearances.length ? ', at public appearances' : ''} and more, with every piece we've sourced.`)),
     crumbs: [{ name: 'Brands', path: '/brands/' }],
     body: `<section class="wrap page-head"><h1>Brands</h1><p class="lede">Every label we've traced to a sourced outfit. Brands with two or more pieces have their own page.</p></section>
 <section class="wrap block"><ul class="brand-list">${allBrands.slice().sort((a, b) => a.name.localeCompare(b.name)).map((b) => `<li>${b.page ? `<a href="${u(b.url)}">${esc(b.name)}</a>` : esc(b.name)} <span>${b.items.length}</span></li>`).join('')}</ul></section>`,
@@ -1413,7 +1458,7 @@ ${epNav}</div>`,
     page({
       path: b.url,
       title: byTitle.length && !offScreen ? `${b.name} On Screen: Pieces Worn in TV and Film` : `${b.name}: Pieces Worn by Celebrities`,
-      description: `${plural(b.items.length, `${b.name} piece`)} worn by ${listify(people.map((c) => c.name))} in ${listify(where)}, with sources${buyTail(b.items, " and where to buy", " and close matches")}.`,
+      description: fitDesc(down(Math.min(5, people.length)).flatMap((pk) => down(Math.min(3, where.length)).map((wk) => `${plural(b.items.length, `${b.name} piece`)} worn by ${some(people.map((c) => c.name), pk)} in ${some(where, wk)}, with sources${buyTail(b.items, " and where to buy", " and close matches")}.`))),
       crumbs: [{ name: 'Brands', path: '/brands/' }, { name: b.name, path: b.url }],
       shopping: true,
       noindex: !b.indexable,
@@ -1434,7 +1479,7 @@ ${epNav}</div>`,
     path: '/about/',
     title: 'How We Source Outfits',
     ads: false,
-    description: `How ${SITE} identifies celebrity outfits, what each label means, and how the site makes money.`,
+    description: fitDesc(`How ${SITE} identifies celebrity outfits, what each label means, and how the site makes money.`, ['It is independent and names its sources.', 'Affiliate links are disclosed.']),
     crumbs: [{ name: 'How we source', path: '/about/' }],
     body: `<section class="wrap page-head prose">
   <h1>How we source outfits</h1>
@@ -1466,7 +1511,7 @@ ${epNav}</div>`,
     path: '/methods/',
     title: 'Methods: How Each Piece Is Checked',
     ads: false,
-    description: `The rules ${SITE} follows before a piece goes on the site: which sources count, the quote behind every piece, exact store links only, and how links and photos are checked.`,
+    description: fitDesc(`The rules ${SITE} follows before a piece goes live: which sources count, the quote behind each piece, and how links and photos are checked.`, []),
     crumbs: [{ name: 'Methods', path: '/methods/' }],
     body: `<section class="wrap page-head prose">
   <h1>Methods</h1>
@@ -1498,7 +1543,7 @@ ${epNav}</div>`,
       path: '/corrections/',
       title: 'Corrections',
       ads: false,
-      description: `Every correction ${SITE} has made to its outfit identifications, store links and photos, with the date and what changed.`,
+      description: fitDesc(`Every correction ${SITE} has made to its outfit identifications, store links and photos, with the date and what changed.`, ['Newest first.', 'Tell us if you spot a mistake.']),
       crumbs: [{ name: 'Corrections', path: '/corrections/' }],
       lastmod: log.length ? log[0].date : null,
       body: `<section class="wrap page-head prose">
@@ -1516,7 +1561,7 @@ ${epNav}</div>`,
     page({
       path: '/privacy/',
       title: 'Privacy',
-      description: `What ${SITE} collects, the cookies set by analytics, ads and the retailers we link to, and your choices.`,
+      description: fitDesc(`What ${SITE} collects, the cookies set by analytics, ads and the retailers we link to, and your choices.`, ['Plain language, no sign-up needed.', 'Opt-out links included.']),
       crumbs: [{ name: 'Privacy', path: '/privacy/' }],
       ads: false,
       body: `<section class="wrap page-head prose">
