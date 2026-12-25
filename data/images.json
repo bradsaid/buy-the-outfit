@@ -4746,6 +4746,13 @@
       "h": 600,
       "source": "https://images.gabrielny.com/assets/14K-Yellow-Gold-Bujukan-Bead-Cuff-Bracelet-with-Diamond-Cluster-and-Bezel-Connectors~BG4613-65Y45JJ-1.jpg",
       "fetched": "2026-12-23"
+    },
+    "https://www.alexisbittar.com/products/solanales-gold-crystal-skinny-collar": {
+      "image": "products/alexis-bittar-solanales-gold-crystal-skinny-collar-86b6ed.jpg",
+      "w": 480,
+      "h": 600,
+      "source": "https://www.alexisbittar.com/cdn/shop/files/AJN0060-DA1970_0003_3404x.jpg?v=1762473193",
+      "fetched": "2026-12-25"
     }
   },
   "failed": {
@@ -5235,21 +5242,9 @@
       "file": "data/appearances/mckenna-grace.json",
       "tried": "2026-12-23"
     },
-    "https://www.miista.com/en-US/product/shana-black-strech-lace-tall-boots": {
-      "reason": "page HTTP 429",
-      "label": "Miista Shana boots",
-      "file": "data/appearances/jenna-ortega.json",
-      "tried": "2026-12-23"
-    },
     "https://www.loewe.com/usa/en/women/shoes/pumps/toy-pump-in-goatskin/LLSTS01X03-2100.html": {
       "reason": "photo HTTP 403",
       "label": "Loewe Toy pump",
-      "file": "data/appearances/ariana-grande.json",
-      "tried": "2026-12-23"
-    },
-    "https://ireneneuwirth.com/products/large-gumball-studs-pearl": {
-      "reason": "page HTTP 429",
-      "label": "Irene Neuwirth Large Gumball Studs",
       "file": "data/appearances/ariana-grande.json",
       "tried": "2026-12-23"
     },
@@ -5257,12 +5252,6 @@
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Irene Neuwirth Pearl Blossom Mixed Ring",
       "file": "data/appearances/ariana-grande.json",
-      "tried": "2026-12-23"
-    },
-    "https://otiumberg.com/en-us/products/camilla-and-marc-x-otiumberg-lower-lobe-ear-cuff": {
-      "reason": "page HTTP 429",
-      "label": "Otiumberg Lower Lobe Ear Cuff",
-      "file": "data/appearances/jessie-buckley.json",
       "tried": "2026-12-23"
     },
     "https://otiumberg.com/en-us/products/vermeil-double-ear-cuff": {
@@ -5277,52 +5266,10 @@
       "file": "data/appearances/jessie-buckley.json",
       "tried": "2026-12-23"
     },
-    "https://www.jenniferbehr.com/products/cruz-headband-black": {
-      "reason": "page HTTP 429",
-      "label": "Jennifer Behr Cruz Headband",
-      "file": "data/appearances/elle-fanning.json",
-      "tried": "2026-12-23"
-    },
-    "https://aureumcollective.com/products/cassandra-clutch-blkcroc": {
-      "reason": "page HTTP 429",
-      "label": "Aureum Collective Cassandra Clutch",
-      "file": "data/appearances/tessa-thompson.json",
-      "tried": "2026-12-23"
-    },
-    "https://cuyana.com/products/ola-bag?variant=49358199554363": {
-      "reason": "page HTTP 429",
-      "label": "Cuyana Ola Bag",
-      "file": "data/appearances/reese-witherspoon.json",
-      "tried": "2026-12-23"
-    },
-    "https://fleurdumal.com/products/molded-luxe-triangle-bra-ivory": {
-      "reason": "page HTTP 429",
-      "label": "Fleur du Mal Molded Luxe Triangle Bra",
-      "file": "data/appearances/zendaya.json",
-      "tried": "2026-12-23"
-    },
-    "https://pleasershoes.com/products/flamingo-808cgch": {
-      "reason": "page HTTP 429",
-      "label": "Pleaser Flamingo-808",
-      "file": "data/appearances/kim-kardashian.json",
-      "tried": "2026-12-23"
-    },
     "https://pleasershoes.com/products/adore-701csch": {
       "reason": "page HTTP 429 (host refused earlier in this run; not retried)",
       "label": "Pleaser Adore-701",
       "file": "data/appearances/kim-kardashian.json",
-      "tried": "2026-12-23"
-    },
-    "https://www.alexisbittar.com/products/solanales-gold-crystal-skinny-collar": {
-      "reason": "page HTTP 429",
-      "label": "Alexis Bittar Solanales Gold Crystal Skinny Collar",
-      "file": "data/appearances/tyla.json",
-      "tried": "2026-12-23"
-    },
-    "https://blacksuedestudio.com/products/gia-100-white": {
-      "reason": "page HTTP 429",
-      "label": "Black Suede Studio Gia 100 Pump",
-      "file": "data/appearances/sydney-sweeney.json",
       "tried": "2026-12-23"
     },
     "https://www.prada.com/us/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0009_V_YO0": {
@@ -5360,6 +5307,60 @@
       "label": "Anabela Chan Canary Atlantis Earrings",
       "file": "data/appearances/mckenna-grace.json",
       "tried": "2026-12-23"
+    },
+    "https://www.miista.com/en-US/product/shana-black-strech-lace-tall-boots": {
+      "reason": "page HTTP 429",
+      "label": "Miista Shana boots",
+      "file": "data/appearances/jenna-ortega.json",
+      "tried": "2026-12-23"
+    },
+    "https://ireneneuwirth.com/products/large-gumball-studs-pearl": {
+      "reason": "page HTTP 429",
+      "label": "Irene Neuwirth Large Gumball Studs",
+      "file": "data/appearances/ariana-grande.json",
+      "tried": "2026-12-24"
+    },
+    "https://otiumberg.com/en-us/products/camilla-and-marc-x-otiumberg-lower-lobe-ear-cuff": {
+      "reason": "page HTTP 429",
+      "label": "Otiumberg Lower Lobe Ear Cuff",
+      "file": "data/appearances/jessie-buckley.json",
+      "tried": "2026-12-24"
+    },
+    "https://www.jenniferbehr.com/products/cruz-headband-black": {
+      "reason": "page HTTP 429",
+      "label": "Jennifer Behr Cruz Headband",
+      "file": "data/appearances/elle-fanning.json",
+      "tried": "2026-12-24"
+    },
+    "https://aureumcollective.com/products/cassandra-clutch-blkcroc": {
+      "reason": "page HTTP 429",
+      "label": "Aureum Collective Cassandra Clutch",
+      "file": "data/appearances/tessa-thompson.json",
+      "tried": "2026-12-24"
+    },
+    "https://cuyana.com/products/ola-bag?variant=49358199554363": {
+      "reason": "page HTTP 429",
+      "label": "Cuyana Ola Bag",
+      "file": "data/appearances/reese-witherspoon.json",
+      "tried": "2026-12-24"
+    },
+    "https://fleurdumal.com/products/molded-luxe-triangle-bra-ivory": {
+      "reason": "page HTTP 429",
+      "label": "Fleur du Mal Molded Luxe Triangle Bra",
+      "file": "data/appearances/zendaya.json",
+      "tried": "2026-12-24"
+    },
+    "https://pleasershoes.com/products/flamingo-808cgch": {
+      "reason": "page HTTP 429",
+      "label": "Pleaser Flamingo-808",
+      "file": "data/appearances/kim-kardashian.json",
+      "tried": "2026-12-25"
+    },
+    "https://blacksuedestudio.com/products/gia-100-white": {
+      "reason": "page HTTP 429",
+      "label": "Black Suede Studio Gia 100 Pump",
+      "file": "data/appearances/sydney-sweeney.json",
+      "tried": "2026-12-25"
     }
   }
 }
